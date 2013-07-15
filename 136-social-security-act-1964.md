@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 15 July 2013
 
 **Assent:** 4 December 1964
 
@@ -33,6 +33,16 @@ An Act to consolidate and amend the Social Security Act 1938 and its amendments
 
 (2) This Act shall come into force on 1 April 1965.
 
+<a id="DLM359116"></a>
+
+## Part 1 Purpose, principles, general definitions, examples, and transitional and savings provisions relating to amendments to this Act
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: replaced, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM1001030"></a>
 
 #### 1A Purpose
@@ -48,13 +58,16 @@ The purpose of this Act is—
   - (i) that where appropriate they should use the resources available to them before seeking financial support under this Act; and
   - (ii) any financial support that they are eligible for or already receive, otherwise than under this Act, from publicly funded sources:
 - (ca) to provide services to encourage and help young persons to move to education, training, and employment rather than to receiving financial support under this Act:
-- (d) to impose administrative and, where appropriate, work-related requirements on people seeking or receiving financial support under this Act, and, in the case of young persons, seeking or receiving financial support under this Act, educational, budget management, and (where appropriate) parenting requirements.
+- (d) to impose, on the following specified people or young persons, the following specified requirements or obligations:
+  - (i) on people seeking or receiving financial support under this Act, administrative and, where appropriate, work-related requirements; and
+  - (ii) on young persons who are seeking or receiving financial support under this Act, educational, budget management, and (where appropriate) parenting requirements; and
+  - (iii) on people receiving certain financial support under this Act, social obligations relating to the education and primary health care of their dependent children.
 
 <details><summary>Amendment history</summary>
 
 - Section 1A: inserted, on 24 September 2007, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 1A(ca): inserted, on 20 August 2012, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 1A(d): amended, on 20 August 2012, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 1A(d): replaced, on 15 July 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -75,10 +88,6 @@ Every person exercising or performing a function, duty or power under this Act m
 - Section 1B(c): amended, on 15 October 2012, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 
 </details>
-
-<a id="DLM359116"></a>
-
-## Part 1 Monetary benefits
 
 <a id="DLM359117"></a>
 
@@ -115,7 +124,7 @@ Every person exercising or performing a function, duty or power under this Act m
 
 **benefit**—
 
-- (a) means a monetary benefit payable under this Part or [Part 2](#DLM364892); and
+- (a) means a monetary benefit payable under any of [Parts 1A to 1P](#DLM5468363) or [Part 2](#DLM364892); and
 - (aa) *\[Repealed\]*
 - (b) includes—
   - (i) New Zealand superannuation payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) and veterans' pensions payable under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
@@ -183,7 +192,7 @@ Every person exercising or performing a function, duty or power under this Act m
   - (i) of whom the person is a parent within the meaning of that Act; and
   - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
   - (iii) who, under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act, is placed in the charge of the person:
-- (d) for the purposes only of [Schedules 3](#DLM366364), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), [17](#DLM366684), [18](#DLM366918), and [26](#DLM361203), does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
+- (d) for the purposes only of [Schedules 3](#DLM366364), [3A](#DLM5494605), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), [17](#DLM366684), [18](#DLM366918), and [26](#DLM361203), does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
 - (e) does not include a child in respect of whom a young parent payment is being paid except in relation to that child's parent or step-parent
 
 **disability services** has the same meaning as disability support services in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
@@ -215,8 +224,8 @@ Every person exercising or performing a function, duty or power under this Act m
 
 - (a) in full employment; or
 - (b) in receipt of a basic grant or an independent circumstances grant under the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277); or
-- (c) in receipt of payments under a Government-assisted scheme which the chief executive considers analogous to a benefit; or
-- (d) in receipt of a benefit under this Act
+- (c) in receipt of payments under a Government-assisted scheme which the chief executive considers analogous to a main benefit under this Act; or
+- (d) in receipt of a main benefit under this Act
 
 **friendly society** means any friendly society or branch thereof registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731)
 
@@ -329,19 +338,19 @@ and used for paying or reimbursing those costs
 
 **income-tested benefit** means any of the following benefits:
 
-- (a) an unemployment benefit:
-- (aa) a sickness benefit:
-- (b) a domestic purposes benefit:
+- (a) jobseeker support:
+- (aa) *\[Repealed\]*
+- (b) sole parent support:
 - (c) an emergency benefit:
 - (d) *\[Repealed\]*
-- (e) an invalid's benefit:
+- (e) a supported living payment:
 - (f) New Zealand superannuation payable at the appropriate rate in [clause 2](../2001/84-new-zealand-superannuation-act-2001.md#DLM115025) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001 or a veteran's pension payable—
   - (i) at the appropriate rate in clause 1 of Schedule 11 of the War Pensions Act 1954 if the pension is subject to abatement under [section 74D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act; or
   - (ii) at the appropriate rate in clause 2 of Schedule 11 of the War Pensions Act 1954:
 - (g) an orphan's benefit:
 - (h) *\[Repealed\]*
 - (i) an unsupported child's benefit:
-- (j) a widow's benefit:
+- (j) *\[Repealed\]*
 - (k) a youth payment:
 - (l) a young parent payment
 
@@ -354,7 +363,15 @@ and used for paying or reimbursing those costs
   - (iii) the person provides a substantial degree of care to the parent; or
   - (iv) the home is a hostel, boardinghouse, or similar lodging, and the person and the parent pay for accommodation in it
 
-**married rate**, in relation to New Zealand superannuation, means the aggregate rate payable to a couple who are married, in a civil union, or in a de facto relationship, both of whom are entitled to receive New Zealand superannuation
+**main benefit under this Act** means a benefit that is—
+
+- (a) sole parent support; or
+- (b) a supported living payment on the ground of sickness, injury, disability, or total blindness, under [section 40B](#DLM361695); or
+- (c) a supported living payment on the ground of caring for a patient requiring care, under [section 40D](#DLM5469766); or
+- (d) jobseeker support; or
+- (e) an emergency benefit; or
+- (f) a youth payment; or
+- (g) a young parent payment
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -378,7 +395,7 @@ and used for paying or reimbursing those costs
 
 **open employment** means employment other than sheltered employment
 
-**ordinarily resident**, in relation to any person, does not include being unlawfully resident in New Zealand
+**ordinarily resident in New Zealand**, in relation to any person, does not include being unlawfully resident in New Zealand
 
 **overseas epidemic management notice** means a notice under [section 61CE](#DLM362584)
 
@@ -401,9 +418,9 @@ and used for paying or reimbursing those costs
 
 - (a) a person with a youngest dependent child aged 5 or older, but under 14 years, who is—
   - (i) a work-tested spouse or partner; or
-  - (ii) a work-tested domestic purposes beneficiary; or
-  - (iii) a work-tested widow's beneficiary; or
-- (b) a person who is a work-tested sickness beneficiary
+  - (ii) a work-tested sole parent support beneficiary; or
+  - (iii) *\[Repealed\]*
+- (b) a person who is granted jobseeker support on the ground of sickness, injury, or disability and who, under [section 88F(4)](#DLM5478534), must comply with the work test
 
 **participation allowance** means a participation allowance under regulations made under [section 132F](#DLM366030)
 
@@ -472,45 +489,40 @@ and used for paying or reimbursing those costs
 
 **veteran's pension** means a veteran's pension payable under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954
 
-**work preparation exercise** has the meaning given to it in [section 60HA(2)](#DLM362309)
-
 **work test**, in relation to a person, means the person's obligations under [section 102A(1)](#DLM365297); and **work test obligations** has a corresponding meaning
 
-**work-test married rate**—
+**work-test couple rate**—
 
-- (a) means, in relation to an unemployment benefit or a sickness benefit, a rate in [Schedule 9](#DLM366597) that is payable to a person who is married or in a civil union or in a de facto relationship, other than a rate payable if the person's spouse or partner is entitled to a benefit in his or her own right:
-- (b) means, in relation to an invalid's benefit,—
+- (a) means, in relation to jobseeker support, a rate in [Schedule 9](#DLM366597) that is payable to a person who is married or in a civil union or in a de facto relationship, other than a rate payable if the person's spouse or partner is entitled to a benefit in his or her own right:
+- (b) means, in relation to a supported living payment,—
   - (i) a rate in [Schedule 6](#DLM366525) payable to a person who is married or in a civil union or in a de facto relationship, other than a rate payable if the person's spouse or partner is entitled to a benefit in his or her own right; and
-  - (ii) includes the rate payable under [section 42(2)](#DLM361810) to the spouse or partner of a person receiving long-term residential care in a hospital or rest home:
+  - (ii) includes the rate payable under [section 40I(5)](#DLM5469797) to the spouse or partner of a person receiving long-term residential care in a hospital or rest home:
 - (c) means, in relation to an emergency benefit,—
   - (i) a rate of the benefit payable to a person that includes a payment for the person's spouse or partner; and
   - (ii) includes an emergency benefit paid to the spouse or partner of a resident assessed as requiring care (as defined in [section 136](#DLM366050)) under regulations made under [section 155](#DLM366354)
 
 **work-tested beneficiary** means a person—
 
-- (a) who is granted an unemployment benefit; or
+- (a) who is granted jobseeker support (other than jobseeker support on the ground of sickness, injury, or disability); or
+- (aa) who is granted jobseeker support on the ground of sickness, injury, or disability, and who, under [section 88F(4)](#DLM5478534), must comply with the work test; or
 - (b) who is—
   - (i) a work-tested spouse or partner; or
-  - (ii) a work-tested domestic purposes beneficiary; or
-  - (iii) a work-tested widow's beneficiary; or
-  - (iv) a work-tested sickness beneficiary
+  - (ii) a work-tested sole parent support beneficiary; or
+  - (iii) *\[Repealed\]*
+  - (iv) *\[Repealed\]*
 
 **work-tested benefit**—
 
-- (a) except in relation to a work-tested domestic purposes beneficiary, a work-tested sickness beneficiary, or a work-tested widow's beneficiary, means an unemployment benefit; and
-- (b) in relation to a work-tested spouse or partner, includes a sickness benefit, an emergency benefit, and an invalid's benefit; and
-- (c) in relation to a work-tested domestic purposes beneficiary, means a domestic purposes benefit under [section 27B](#DLM361221) or [27C](#DLM361260); and
-- (d) in relation to a work-tested sickness beneficiary, means a sickness benefit; and
-- (e) in relation to a work-tested widow's beneficiary, means a widow's benefit
+- (a) except in relation to a work-tested sole parent support beneficiary or a beneficiary receiving jobseeker support on the ground of sickness, injury, or disability who is not, under [section 88F(4)](#DLM5478534), required to comply with the work test, means jobseeker support; and
+- (b) in relation to a work-tested spouse or partner, includes an emergency benefit and a supported living payment; and
+- (c) in relation to a work-tested sole parent support beneficiary, means sole parent support under [section 20D](#DLM5468358)
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
 
-**work-tested domestic purposes beneficiary** means a person who has been granted a domestic purposes benefit under [section 27B](#DLM361221) or [27C](#DLM361260); and—
+**work-tested sole parent support beneficiary** means a person—
 
-- (a) who has no dependent children; or
-- (b) whose youngest dependent child—
-  - (i) is aged 5 years or older, but under 18 years; or
-  - (ii) is aged 18 years or older, and is a child in respect of whom that benefit is paid, or continues to be paid, under [section 63A](#DLM363112)
-
-**work-tested sickness beneficiary** means a person granted a sickness benefit who is required under [section 54DA(1)](#DLM3775306) to comply with the work test
+- (a) who has been granted sole parent support under [section 20D](#DLM5468358); and
+- (b) whose youngest dependent child is aged 5 years or older
 
 **work-tested spouse or partner** means a person—
 
@@ -519,21 +531,14 @@ and used for paying or reimbursing those costs
   - (ii) is not subject to obligations under [section 171](#DLM4686088); and
   - (iii) has not been granted an exemption from the work test; and
 - (b) who—
-  - (i) is the spouse or partner of a person granted an unemployment benefit, a sickness benefit, or an invalid's benefit, (being, in each case, a benefit granted at a work-test married rate); or
+  - (i) is the spouse or partner of a person granted jobseeker support or a supported living payment, (being, in each case, a benefit granted at a work-test couple rate); or
   - (ii) both—
-    - (A) is the spouse or partner of a person granted an emergency benefit at a work-tested married rate; and
+    - (A) is the spouse or partner of a person granted an emergency benefit at a work-test couple rate; and
     - (B) has under [section 61A(1A)](#DLM362550) been required by the chief executive to comply with the work test; or
   - (iii) is—
     - (A) the spouse or partner of a person who is receiving long-term residential care in a hospital or rest home; and
     - (B) aged under 60 years; and
-    - (C) in receipt of an invalid's benefit under [section 42(2)](#DLM361810) or an emergency benefit under regulations under [section 155](#DLM366354)
-
-**work-tested widow's beneficiary** means a person who has been granted a widow's benefit; and—
-
-- (a) who has no dependent children; or
-- (b) whose youngest dependent child—
-  - (i) is aged 5 years or older, but under 18 years; or
-  - (ii) is aged 18 years or older, and is a child in respect of whom that benefit is paid, or continues to be paid, under [section 63A](#DLM363112)
+    - (C) in receipt of a supported living payment under [section 40I(5)](#DLM5469797) or an emergency benefit under regulations under [section 155](#DLM366354)
 
 **working day** means any day of the week other than—
 
@@ -574,7 +579,7 @@ and used for paying or reimbursing those costs
 - (f) whether the person has assigned his or her right to receive the payment or credit or service:
 - (g) any other matters that the chief executive considers, in the circumstances of the particular case, to be relevant.
 
-(5) For the avoidance of doubt, a dependent child of a person granted a benefit at a work-test married rate is also a dependent child of that person's spouse or partner for the purposes of the definition of the term work-tested spouse or partner in subsection (1).
+(5) For the avoidance of doubt, a dependent child of a person granted a benefit at a work-test couple rate is also a dependent child of that person's spouse or partner for the purposes of the definition of the term work-tested spouse or partner in subsection (1).
 
 (6) The definition of income in subsection (1) is at any time subject to any rules then in force under [section 132H](#DLM366034).
 
@@ -590,6 +595,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **average wage**: inserted, on 1 April 1997, by section 2(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) **beneficiary** proviso: repealed, on 1 April 1991, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 3(1) **benefit**: replaced, on 25 July 1990, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
+- Section 3(1) **benefit** paragraph (a): amended, on 15 July 2013, by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **benefit** paragraph (a): amended, on 1 July 2001, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) **benefit** paragraph (aa): repealed, on 1 July 2001, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) **benefit** paragraph (b)(i): replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -627,6 +633,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **dentist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **department**: replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) **dependent child**: replaced, on 24 August 2010, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) **dependent child** paragraph (d): amended, on 15 July 2013, by [section 81(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **dependent child** paragraph (d): amended, on 20 August 2012, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **dependent child** paragraph (e): inserted, on 20 August 2012, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **Director-General**: repealed, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -641,7 +648,9 @@ and used for paying or reimbursing those costs
 - Section 3(1) **family maintenance allowance**: repealed, on 20 October 1972, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
 - Section 3(1) **financially independent**: inserted, on 1 April 1991, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 3(1) **financially independent** paragraph (b): amended, on 1 October 1998, pursuant to [regulation 49](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260814) of the Student Allowance Regulations 1998 (SR 1998/277).
+- Section 3 **financially independent** paragraph (c): amended, on 15 July 2013, by [section 61(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **financially independent** paragraph (c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 3 **financially independent** paragraph (d): amended, on 15 July 2013, by [section 61(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **financially independent** paragraph (d): amended, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 3(1) **friendly society**: amended, on 1 April 1983, pursuant to [section 161(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
 - Section 3(1) **full employment** or **full-time employment**: inserted, on 1 October 1986, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
@@ -707,16 +716,21 @@ and used for paying or reimbursing those costs
 - Section 3(1) **Income Test 5**: repealed, on 27 September 2010, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) **income-tested benefit**: inserted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 3(1) **income-tested benefit** paragraph (a): replaced, on 1 July 2001, by [section 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 3(1) **income-tested benefit** paragraph (aa): inserted, on 1 July 2001, by [section 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 3(1) **income-tested benefit** paragraph (a): amended, on 15 July 2013, by [section 128(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **income-tested benefit** paragraph (aa): repealed, on 15 July 2013, by [section 99(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **income-tested benefit** paragraph (b): amended, on 15 July 2013, by [section 85(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1)  **income-tested benefit** paragraph (d): repealed, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) **income-tested benefit** paragraph (e): amended, on 15 July 2013, by [section 96(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **income-tested benefit** paragraph (f): replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) **income-tested benefit** paragraph (f): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) **income-tested benefit** paragraph (h): repealed, on 15 April 2005, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 3(1) **income-tested benefit** paragraph (j): repealed, on 15 July 2013, by [section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **income-tested benefit** paragraph (k): inserted, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **income-tested benefit** paragraph (l): inserted, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **job seeker contract**: repealed, on 1 July 2001, by [section 13(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) **living with a parent**: inserted, on 1 July 1998, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) **married rate**: replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 3(1) **main benefit under this Act**: inserted, on 15 July 2013, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **married rate**: repealed, on 15 July 2013, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **medical practitioner**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **Minister**: inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -731,7 +745,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **nurse**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **occupational therapist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **open employment**: inserted, on 1 September 1998, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) **ordinarily resident**: inserted, on 1 March 1991, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 3(1) **ordinarily resident in New Zealand**: amended, on 15 July 2013, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **organised activity**: repealed, on 1 July 2001, by [section 13(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) **overseas epidemic management notice**: inserted, on 19 December 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 3(1) **overseas pension**: inserted, on 2 October 1996, by section 2 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
@@ -744,6 +758,9 @@ and used for paying or reimbursing those costs
 - Section 3(1) **part-time work**: amended, on 1 October 1998, by [section 18(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) **part-time work-tested beneficiary**: replaced, on 2 May 2011, by [section 4(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) **part-time work-tested beneficiary** paragraph (a): replaced, on 15 October 2012, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) **part-time work-tested beneficiary** paragraph (a)(ii): amended, on 15 July 2013, by [section 85(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **part-time work-tested beneficiary** paragraph (a)(iii): repealed, on 15 July 2013, by [section 70(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **part-time work-tested beneficiary** paragraph (b): replaced, on 15 July 2013, by [section 99(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **pay day**: replaced, on 1 April 1990, by[section 37(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 3(1) **pay day**: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) **pay day**: amended, on 17 September 1997, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
@@ -780,26 +797,45 @@ and used for paying or reimbursing those costs
 - Section 3(1) **transitional retirement benefit**: repealed, on 15 April 2005, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 3(1) **union**: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) **veteran's pension**: replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 3(1) **work preparation exercise**: inserted, on 1 February 1999, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 3(1) **work preparation exercise**: repealed, on 15 July 2013, by [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **work test**: replaced, on 1 October 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) **work test**: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) **work-test married rate**: inserted, on 1 February 1999, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) **work-test married rate** paragraph (a): replaced, on 12 December 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/114-social-security-amendment-act-no-2-2012.md) of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
-- Section 3(1) **work-test married rate** paragraph (b)(i): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) **work-test married rate** paragraph (b)(i): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) **work-test married rate** paragraph (b)(ii): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 3(1) **work-test married rate** paragraph (b)(ii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) **work-test married rate** paragraph (c)(i): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) **work-test married rate** paragraph (c)(ii): replaced, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 3(1) **work-test married rate** paragraph (c)(ii): amended, on 1 July 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 3(1) **work-test couple rate**: amended, on 15 July 2013, by [section 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-test couple rate** paragraph (a): amended, on 15 July 2013, by [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-test couple rate** paragraph (a): amended, on 15 July 2013, by [section 128(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-test couple rate** paragraph (b): amended, on 15 July 2013, by [section 96(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-test couple rate** paragraph (b)(ii): amended, on 15 July 2013, by [section 87(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **work-tested beneficiary**: replaced, on 15 October 2012, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) **work-tested beneficiary** paragraph (a): replaced, on 15 July 2013, by [section 99(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested beneficiary** paragraph (aa): inserted, on 15 July 2013, by [section 99(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested beneficiary** paragraph (b)(ii): amended, on 15 July 2013, by [section 85(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested beneficiary** paragraph (b)(iii): repealed, on 15 July 2013, by [section 70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested beneficiary** paragraph (b)(iv): repealed, on 15 July 2013, by [section 99(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **work-tested benefit**: replaced, on 15 October 2012, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) **work-tested domestic purposes beneficiary**: replaced, on 15 October 2012, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) **work-tested sickness beneficiary**: inserted, on 2 May 2011, by [section 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) **work-tested benefit** paragraph (a): amended, on 15 July 2013, by [section 70(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested benefit** paragraph (a): amended, on 15 July 2013, by [section 70(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested benefit** paragraph (a): amended, on 15 July 2013, by [section 99(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested benefit** paragraph (a): amended, on 15 July 2013, by [section 128(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1)  **work-tested benefit** paragraph (b): amended, on 15 July 2013, by [section 96(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested benefit** paragraph (b): amended, on 15 July 2013, by [section 99(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested benefit** paragraph (c): amended, on 15 July 2013, by [section 70(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested benefit** paragraph (c): amended, on 15 July 2013, by [section 85(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested benefit** paragraph (d): repealed, on 15 July 2013, by [section 99(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested benefit** paragraph (e): repealed, on 15 July 2013, by [section 70(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested domestic purposes beneficiary**: repealed, on 15 July 2013, by [section 70(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested sickness beneficiary**: repealed, on 15 July 2013, by [section 99(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested sole parent support beneficiary**: inserted, on 15 July 2013, by [section 70(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **work-tested spouse**: repealed, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) **work-tested spouse or partner**: replaced, on 20 August 2012, by [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **work-tested spouse or partner** paragraph (a)(i): amended, on 15 October 2012, by [section 33(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) **work-tested widow's beneficiary**: inserted, on 15 October 2012, by [section 33(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) **work-tested spouse or partner** paragraph (b)(i): amended, on 15 July 2013, by [section 64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested spouse or partner** paragraph (b)(i): amended, on 15 July 2013, by [section 96(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested spouse or partner** paragraph (b)(i): amended, on 15 July 2013, by [section 99(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested spouse or partner** paragraph (b)(i): amended, on 15 July 2013, by [section 128(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested spouse or partner** paragraph (b)(ii)(A): amended, on 15 July 2013, by [section 64(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested spouse or partner** paragraph (b)(iii)(C): amended, on 15 July 2013, by [section 87(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested spouse or partner** paragraph (b)(iii)(C): amended, on 15 July 2013, by [section 96(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) **work-tested widow's beneficiary**: repealed, on 15 July 2013, by [section 70(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **working day**: inserted, on 30 June 1993, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 3(1) **working day** paragraph (aa): inserted, on 1 October 1998, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) **young parent payment**: inserted, on 20 August 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
@@ -822,6 +858,7 @@ and used for paying or reimbursing those costs
 - Section 3(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(4)(g): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(5): replaced, on 1 October 1998, by [section 18(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 3(5): amended, on 15 July 2013, by [section 64(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(5): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(5): amended, on 1 February 1999, by [section 58(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(6): inserted, on 2 July 2007, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
@@ -840,7 +877,31 @@ and used for paying or reimbursing those costs
 
 *\[Repealed\]*
 
-### Administration
+<a id="DLM5468303"></a>
+
+#### 3B Status of examples
+
+(1) An example used in an enactment in or made under this Act is only illustrative of the provisions to which it relates. It does not limit those provisions.
+
+(2) If an example and a provision to which it relates are inconsistent, the provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 3B: inserted, on 15 July 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5502375"></a>
+
+#### 3C Transitional and savings provisions relating to amendments to this Act
+
+[Schedule 32](#DLM5502377) contains transitional and savings provisions that affect this Act’s other provisions as from time to time amended, repealed, or repealed and replaced.
+
+<details><summary>Amendment history</summary>
+
+- Section 3C: inserted, on 15 July 2013, by [section 139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
 
 <a id="DLM360739"></a>
 
@@ -854,6 +915,24 @@ and used for paying or reimbursing those costs
 
 *\[Repealed\]*
 
+<a id="DLM5468363"></a>
+
+## Part 1A Administration: Ministerial directions, reviews, and appeals
+
+<details><summary>Amendment history</summary>
+
+- Part 1A heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+### Ministerial directions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM360741"></a>
 
 #### 5 Chief executive to comply with directions
@@ -862,12 +941,18 @@ and used for paying or reimbursing those costs
 
 (2) As soon as practicable after giving a direction under subsection (1), the Minister must publish in the *Gazette* and present to the House of Representatives a copy of the direction.
 
+(3) A direction given under this section for the purposes of all or any of [sections 60RAB(1)(b)](#DLM5470843), [125AA(5)](#DLM5156429), and [132AD(4)(c)](#DLM5156449) (other than a direction of that kind that relates exclusively to an individual)—
+
+- (a) is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); but
+- (b) is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
 <details><summary>Amendment history</summary>
 
 - Section 5: replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 5(1): amended, on 21 April 2005, pursuant to [section 5(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346469) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 5(1): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 5(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 5(3): inserted, on 15 July 2013, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -930,6 +1015,14 @@ and used for paying or reimbursing those costs
 </details>
 
 *\[Repealed\]*
+
+### Reviews by benefits review committee
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
 
 <a id="DLM360761"></a>
 
@@ -1000,6 +1093,72 @@ and used for paying or reimbursing those costs
 - Section 10A(4): replaced, on 1 April 1991, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/4-social-welfare-transitional-provisions-amendment-act-1991.md) of the Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4).
 - Section 10A(4): amended, on 1 April 1992, pursuant to [section 4(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) of the Social Security Amendment Act 1992 (1992 No 15).
 - Section 10A(4)(c): amended, on 1 April 1992, pursuant to [section 4(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) of the Social Security Amendment Act 1992 (1992 No 15).
+
+</details>
+
+### Appeals to medical board
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5487423"></a>
+
+#### 10B Right of appeal on medical grounds
+
+(1) Any applicant or beneficiary affected may appeal to the Board against a decision of the chief executive that is—
+
+- (a) a decision that a claim for a child disability allowance is declined, or that any such allowance is cancelled, in either case on the ground that the child is not a child with a serious disability (within the meaning of [section 39A(1) and (2)](#DLM361659)); or
+- (b) a decision that a claim for a supported living payment on the ground of sickness, injury, disability, or total blindness is declined, or that any such benefit is cancelled, in either case on medical grounds; or
+- (c) a decision under [section 60Q(1)(bb)](#DLM362513) that a person in receipt of a supported living payment on the ground of sickness, injury, disability, or total blindness has the capacity to comply with obligations under section 60Q(3); or
+- (d) a decision under [section 60Q(1)(bc)](#DLM362513) that a person in receipt of a supported living payment on the ground of caring for a patient requiring care has the capacity to comply with obligations under section 60Q(3); or
+- (e) a decision that a claim for jobseeker support on the ground of sickness, injury, or disability is declined on medical grounds or on grounds relating to a person's capacity for work, or that a person's jobseeker support on the ground of sickness, injury, or disability is cancelled on medical grounds or on grounds relating to the person's capacity for work; or
+- (f) a determination under [section 88F(2)](#DLM5478534) that a jobseeker support beneficiary on the ground of sickness, injury, or disability has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work, and so is required to comply with the work test on and after a date specified in a notice under section 88F(4); or
+- (g) a confirmation, amendment, revocation, or replacement under [section 88F(6)](#DLM5478534) of a determination, and that results in a determination of the kind specified in paragraph (f) of this subsection; or
+- (h) a decision on medical grounds under [section 88I(2)](#DLM5478537) to decline an application under [section 88H(2)](#DLM5478536) by a beneficiary granted jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability) for deferral of all or any of the beneficiary's work test obligations; or
+- (i) a decision on medical grounds under [section 88I(7)](#DLM5478537) to revoke a deferral granted under section 88I of all or any work test obligations of a beneficiary granted—
+  - (i) jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability); or
+  - (ii) jobseeker support granted on the ground of sickness, injury, or disability; or
+- (j) any of the following made in reliance on any work ability assessment by a health practitioner under [section 100B](#DLM5478810):
+  - (i) a determination whether the person assessed is entitled to a benefit and, if so, what kind of benefit:
+  - (ii) a determination whether the person assessed, being a person in receipt of jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability), is entitled on an application under [section 88H](#DLM5478536), or under [section 88I(4)](#DLM5478537), to deferral of work test obligations under section 88I:
+  - (iii) a determination whether the person assessed, being a person in receipt of jobseeker support on the ground of sickness, injury, or disability, has for the purposes of [section 88F(2)](#DLM5478534) the capacity to seek, undertake, and be available for part-time work:
+  - (iv) a determination whether the person assessed, being a person who is subject to work test obligations or work preparation obligations under [section 60Q](#DLM362513), has the capacity to meet those obligations; or
+- (k) a decision under [section 116C(2)(a)](#DLM5478874) to the effect that a beneficiary does not have a good and sufficient reason, on the ground that the beneficiary is addicted to, or dependent on, controlled drugs, for either or both:
+  - (i) not complying with a drug testing obligation under [section 102B(1)](#DLM5478831):
+  - (ii) failing to apply for suitable employment that requires candidates to undertake drug tests; or
+- (l) a decision to decline a claim for a veteran's pension under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, or to cancel any such pension, in either case on the ground of the applicant's or beneficiary's mental or physical infirmity.
+
+(2) An appeal under this section must be made within—
+
+- (a) 3 months after the decision has been communicated to that person; or
+- (b) any further period the Board may (if it considers there is good reason for the delay) allow on application made before or after the end of that 3-month period.
+
+(3) The chief executive is bound by the Board's decision on an appeal under this section.
+
+(4) The Board is to comprise 3 members to be appointed by the chief executive for the particular purpose, being medical practitioners, rehabilitation professionals (as defined in subsection (5)), or other persons having appropriate expertise in the fields of vocational training or vocational support for persons with sickness, injury, or disability.
+
+(5) **Rehabilitation professional**, in subsection (4), means a person who is—
+
+- (a) a person professionally engaged in the rehabilitation of persons from sickness or accident or with disabilities; or
+- (b) a nurse; or
+- (c) an occupational therapist; or
+- (d) a physiotherapist; or
+- (e) a psychologist.
+
+<details><summary>Amendment history</summary>
+
+- Section 10B: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+### Information and information-matching
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -1230,6 +1389,14 @@ may make a complaint to the Privacy Commissioner that the requirement breaches t
 
 </details>
 
+### Application process, pre-benefit activities, and investigation of claims for and grants of benefits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM1001034"></a>
 
 #### 11D Application process for benefits
@@ -1256,25 +1423,152 @@ may make a complaint to the Privacy Commissioner that the requirement breaches t
   - (ii) already holds enough other information to determine the matter for which the information concerned is needed; and
 - (b) may waive the requirement to complete an application form if satisfied that the department already holds a form relating to an application that has lapsed under subsection (8).
 
-(6) Subsection (1) is subject to subsection (5) and to [section 81(3)](#DLM364431).
+(6) Subsection (1) is subject to subsection (5) and to [section 81(3) and (4)](#DLM364431).
 
 (7) If the requirement stated in subsection (2) has been complied with, an application for a benefit must for the purposes of [sections 80](#DLM364308) and [80BA](#DLM364384) be treated as having been received on the date of first contact.
 
 (8) An application for a benefit lapses at the close of the period of 20 working days after the date of first contact (as from time to time extended under subsection (10)) unless, within the period, the requirement stated in subsection (2) has been complied with.
 
-(9) Subsection (8) does not apply to an application for a benefit made by a person resident in an overseas country to the competent authority of that country pursuant to an agreement or convention given effect in relation to New Zealand by an Order in Council made pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990.
+(9) Subsection (8) does not apply to an application for a benefit made by a person ordinarily resident in an overseas country to the competent authority of that country pursuant to an agreement or convention given effect in relation to New Zealand by an Order in Council made pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990.
 
 (10) Before or after the expiration of the period referred to in subsection (8), the chief executive may extend that period, if in any particular case he or she thinks that there is a good and sufficient reason for non-compliance with the requirement stated in subsection (2) within that period.
 
 (11) The combined effect of subsections (1) and (8) is that an applicant whose application for a benefit has lapsed cannot become entitled to the benefit without applying for it again and establishing his or her eligibility to receive it.
 
-(12) This section is subject to [section 96A](#DLM365225).
+(12) This section is subject to [sections 11E](#DLM5468309), [11G](#DLM5468313), and [11H](#DLM5468318).
 
 <details><summary>Amendment history</summary>
 
 - Section 11D: inserted, on 24 September 2007, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 11D(3A): inserted, on 20 August 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 11D(3B): inserted, on 20 August 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 11D(6): amended, on 15 July 2013, by [section 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 11D(9): amended, on 15 July 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 11D(12): amended, on 15 July 2013, by [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468309"></a>
+
+#### 11E Pre-benefit activities: requirements
+
+(1) This section applies to a person if the person is—
+
+- (a) a person who contacts the department on or after 15 July 2013 requesting financial assistance under this Act, if the chief executive considers that the appropriate financial assistance would be a benefit that is—
+  - (i) jobseeker support; or
+  - (ii) sole parent support; or
+  - (iii) an emergency benefit; or
+- (b) the spouse or partner (if, and only if, he or she is a spouse or partner who is not receiving or applying for a main benefit under this Act (as defined in [section 3(1)](#DLM359124)), New Zealand superannuation, or a veteran's pension, in his or her own right) of a person who contacts the department on or after 15 July 2013 requesting financial assistance under this Act, if the chief executive considers that the appropriate financial assistance would be a benefit that is—
+  - (i) jobseeker support; or
+  - (ii) a supported living payment on the ground of sickness, injury, disability, or total blindness; or
+  - (iii) an emergency benefit.
+
+(2) The chief executive may (for the purpose stated in [section 1A(a)(ii)](#DLM1001030)) require a person to whom this section applies (unless the chief executive has determined that the person has not the capacity to seek, undertake, and be available for part-time work) to do any or all of the following:
+
+- (a) undertake 1 or more stated pre-benefit activities:
+- (b) at any time before the benefit to which subsection (1)(a) or (b) applies commences, attend and participate in any interview for an opportunity of suitable employment to which the person is referred by the chief executive:
+- (c) at any time before the benefit to which subsection (1)(a) or (b) applies commences, accept any offer of suitable employment (whether or not the offer results from an interview of the kind described in paragraph (b)).
+
+(3) **Pre-benefit activity**, in this section and [sections 11F to 11H](#DLM5468312), means an activity that is not an activity in the community (as defined in [section 3(1)](#DLM359124)), but is all or any of the following:
+
+- (a) attending and participating in an employment related seminar provided by the department or by any other person approved by the chief executive for the purpose:
+- (b) attending and participating in employment related training approved by the chief executive for the purpose:
+- (c) attending and participating in any interview with an officer of the department:
+- (d) completing any self-assessment or planning required by the chief executive:
+- (e) any other activity stated in regulations under [section 132J](#DLM366038).
+
+(4) **Suitable employment**, for the purposes of subsection (2),—
+
+- (a) in relation to a person who has a dependent child aged under 14 years, and to whom this section applies by virtue of subsection (1)(a)(ii) or (b), means employment that would be suitable employment within the meaning of [section 3(1)](#DLM359124) if he or she were a part-time work-tested beneficiary:
+- (b) in relation to a person for whom the chief executive considers that the appropriate financial assistance under this Act would be jobseeker support on the ground of sickness, injury, or disability, means employment that would be suitable employment within the meaning of [section 3(1)](#DLM359124) if he or she were a part-time work-tested beneficiary:
+- (c) in relation to any other person, means employment that would be suitable employment within the meaning of [section 3(1)](#DLM359124) if he or she were a work-tested beneficiary.
+
+(5) A requirement under subsection (2) may be oral or written and, in the case only of a requirement under subsection (2)(a), may be revoked orally or in writing in accordance with subsection (7).
+
+(6) A pre-benefit activity stated under subsection (2)(a) must be available for the person to undertake not later than 10 working days after the date of first contact.
+
+(7) The chief executive may revoke a requirement that the person undertake a pre-benefit activity under subsection (2)(a) if, and only if, the chief executive considers the requirement is no longer reasonable.
+
+<details><summary>Amendment history</summary>
+
+- Section 11E: inserted, on 15 July 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468312"></a>
+
+#### 11F Pre-benefit activities: department must explain requirements
+
+The chief executive must take reasonable and appropriate steps to make every person on whom any requirements are placed under [section 11E(2)](#DLM5468309) aware of the following:
+
+- (a) the person's obligations in relation to the requirements; and
+- (b) the consequences of failure to comply with the requirements; and
+- (c) when a requirement is to be, or has been, revoked, and when the revocation takes, or took, effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 11F: inserted, on 15 July 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468313"></a>
+
+#### 11G Pre-benefit activities: consequences of non-compliance by applicant
+
+(1) In this section,—
+
+**applicant** means a person to whom [section 11E(1)(a)](#DLM5468309) applies
+
+**specified benefit** means the benefit to which [section 11E(1)(a)](#DLM5468309) applies.
+
+(2) The chief executive is not required to investigate under [section 12](#DLM360927) a claim for the specified benefit made by the applicant unless satisfied that the applicant has undertaken any required pre-benefit activities.
+
+(3) Subsection (2) applies whether or not the applicant has completed the form of application for the specified benefit.
+
+(4) If the applicant fails to undertake any required pre-benefit activities within 20 working days after the date of first contact, any application for the specified benefit the applicant has made lapses.
+
+(5) Subsection (4) overrides [section 11D(7)](#DLM1001034).
+
+(6) This subsection applies to an applicant if the chief executive considers that the applicant has, without a good and sufficient reason, failed to comply with a requirement under [section 11E(2)(b) or (c)](#DLM5468309).
+
+(7) If subsection (6) applies to an applicant, the chief executive must, as the case requires,—
+
+- (a) refuse to grant the applicant the specified benefit; or
+- (b) terminate any grant of the specified benefit already made to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 11G: inserted, on 15 July 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468318"></a>
+
+#### 11H Pre-benefit activities: consequences of non-compliance by applicant's spouse or partner
+
+(1) In this section,—
+
+**applicant** means a person who contacts the department in accordance with [section 11E(1)(b)](#DLM5468309)
+
+**applicant's spouse or partner** means an applicant's spouse or partner to whom [section 11E(1)(b)](#DLM5468309) applies
+
+**specified benefit** means the benefit to which [section 11E(1)(b)](#DLM5468309) applies.
+
+(2) This subsection applies to an applicant's spouse or partner if the chief executive considers that the applicant's spouse or partner—
+
+- (a) has failed to undertake a required pre-benefit activity within 20 working days after the date of the applicant's first contact; or
+- (b) has failed without a good and sufficient reason to comply with a requirement under [section 11E(2)(b) or (c)](#DLM5468309).
+
+(3) If subsection (2) applies to an applicant's spouse or partner, the applicant receives the following (if all or any of them is granted) at the following rate or rates only:
+
+- (a) the specified benefit—half of the rate of that benefit payable to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner is not granted a benefit in his or her own right:
+- (b) the accommodation supplement, temporary additional support, or both (if any), to which the applicant and the applicant's spouse or partner would apart from this subsection be entitled—half of the otherwise applicable rate or rates.
+
+(4) Subsection (3) overrides other provisions of this Act but does not preclude a review under [section 81](#DLM364431).
+
+<details><summary>Amendment history</summary>
+
+- Section 11H: inserted, on 15 July 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -1322,7 +1616,7 @@ may make a complaint to the Privacy Commissioner that the requirement breaches t
 
 </details>
 
-<a id="DLM360941"></a>
+<a id="DLM5517433"></a>
 
 #### 12A Social Security Appeal Authority
 
@@ -1338,7 +1632,7 @@ may make a complaint to the Privacy Commissioner that the requirement breaches t
 
 </details>
 
-<a id="DLM360943"></a>
+<a id="DLM5517434"></a>
 
 #### 12B Term of office of members
 
@@ -1461,13 +1755,21 @@ The Authority shall have a seal, which shall be judicially noticed by all courts
 
 </details>
 
+### Appeals to Appeal Authority
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM360964"></a>
 
 #### 12J Rights of appeal
 
 (1) Any applicant or beneficiary affected may appeal to the Appeal Authority against any decision or determination of the chief executive under—
 
-- (a) any of the provisions of [Part 1](#DLM359116), [Part 2](#DLM364892), [Part 4](#DLM366044), or [Part 5](#DLM4686044); or
+- (a) any of the provisions of [Parts 1A to 1P](#DLM5468363), [Part 2](#DLM364892), [Part 4](#DLM366044), or [Part 5](#DLM4686044); or
 - (b) [section 124(1)(d)](#DLM365476); or
 - (c) [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
 - (ca) [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001; or
@@ -1475,6 +1777,10 @@ The Authority shall have a seal, which shall be judicially noticed by all courts
 - (e) any regulations in force under [section 132A](#DLM366001) or [section 155](#DLM366354)—
 
 that has been confirmed or varied by a benefits review committee under [section 10A](#DLM360761), or that was made by the chief executive other than pursuant to a delegation.
+
+(1AA) No appeal lies under subsection (1)(a) against a decision under [section 88I(2) or (7)](#DLM5478537) against which an appeal lies under [section 10B(1)(h) or (i)](#DLM5487423) to the medical board.
+
+(1AB) No appeal lies under subsection (1)(a) against a decision under [section 116C(2)(a)](#DLM5478874) against which an appeal lies under [section 10B(1)(g)](#DLM5487423) to the medical board.
 
 (1A) An applicant or beneficiary or other person may appeal to the Appeal Authority against a decision—
 
@@ -1485,11 +1791,11 @@ that has been confirmed or varied by a benefits review committee under [section 
 
 (2) The Appeal Authority shall not have the authority to hear and determine any appeal on medical grounds or on grounds relating to incapacity, or capacity for work against any decision or determination of the chief executive in respect of—
 
-- (a) an invalid's benefit; or
+- (a) a supported living payment on the ground of sickness, injury, disability, or total blindness; or
 - (b) a child disability allowance under [section 39A](#DLM361659); or
 - (c) *\[Repealed\]*
 - (d) a veteran's pension under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
-- (e) a sickness benefit.
+- (e) jobseeker support on the ground of sickness, injury, or disability.
 
 (3) *\[Repealed\]*
 
@@ -1501,25 +1807,27 @@ that has been confirmed or varied by a benefits review committee under [section 
 - Section 12J heading: amended, on 20 August 2012, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 12J(1): replaced, on 17 September 1997, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12J(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12J(1)(a): amended, on 15 July 2013, by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 12J(1)(a): amended, on 20 August 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 12J(1)(a): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 12J(1)(a): amended, on 1 October 1998, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(1)(c): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 12J(1)(ca): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 12J(1)(ca): amended, on 21 April 2005, by[section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 12J(1)(e): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 12J(1AA): inserted, on 15 July 2013, by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 12J(1AB): inserted, on 15 July 2013, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 12J(1A): replaced, on 23 November 2000, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 12J(1B): inserted, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 12J(2): replaced, on 1 July 1993, by section 4(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 12J(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12J(2): amended, on 1 October 1998, by [section 19(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(2): amended, on 17 September 1997, by [section 6(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12J(2)(a): replaced, on 15 July 2013, by [section 96(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 12J(2)(b): amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(2)(c): repealed, on 17 November 2000, by [section 7(2)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 12J(2)(d): inserted, on 17 September 1997, by [section 6(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12J(2)(d): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 12J(2)(e): replaced, on 1 October 1998, by [section 19(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 12J(2)(e): amended, on 1 July 2001, by [section 15(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 12J(2)(e): replaced, on 15 July 2013, by [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 12J(3): repealed, on 8 March 2001, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 12J(4): repealed, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
@@ -1710,6 +2018,14 @@ On the determination of any appeal, the Secretary shall send to the chief execut
 
 </details>
 
+### Appeals to courts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM361031"></a>
 
 #### 12Q Appeals to High Court on questions of law only
@@ -1767,14 +2083,6 @@ On the determination of any appeal, the Secretary shall send to the chief execut
 <details><summary>Amendment history</summary>
 
 - Section 12S: inserted, on 7 July 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-
-</details>
-
-### National superannuation
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 1 April 1990, pursuant to [section 14(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990  (1990 No 26).
 
 </details>
 
@@ -1874,99 +2182,218 @@ On the determination of any appeal, the Secretary shall send to the chief execut
 
 *\[Repealed\]*
 
+<a id="DLM5468352"></a>
+
+## Part 1B Sole parent support
+
+<details><summary>Amendment history</summary>
+
+- Part 1B heading: inserted, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468353"></a>
+
+#### 20A Sole parent support: meaning of applicant
+
+**Applicant**, in this section and [sections 20B to 20H](#DLM5468355) and [Schedule 3A](#DLM5494605), means a person who is any of the following:
+
+- (a) a person who is the mother or father of 1 or more dependent children and who is living apart from, and has lost the support of or is being inadequately maintained by, the person's spouse or partner:
+- (b) a single person who is the mother or father of 1 or more dependent children:
+- (c) a person whose marriage or civil union has been dissolved, and who is the mother or father of 1 or more dependent children:
+- (d) a person who is the mother or father of 1 or more dependent children and who has lost the regular support of the person's spouse or partner because that spouse or partner is subject to a sentence of imprisonment and is—
+  - (i) serving the sentence in a prison (as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004); or
+  - (ii) subject to release conditions (as defined in [section 4(1)](../2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002) that prevent him or her undertaking employment:
+- (e) a person who is the mother or father of 1 or more dependent children and who has lost the regular support of the person's spouse or partner because that spouse or partner is subject to a sentence of supervision, intensive supervision, or home detention and is subject to conditions (including post-detention conditions of a sentence of home detention) that prevent that spouse or partner from undertaking employment:
+- (f) a person who is the mother or father of 1 or more dependent children and whose spouse or partner has died.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468355"></a>
+
+#### 20B Sole parent support: when dependent child may be regarded as applicant's child
+
+The chief executive may, in his or her discretion, regard a dependent child as being a child of an applicant, and the applicant as being the mother or father of the child, for the purposes of [sections 20A](#DLM5468353) and [20C to 20H](#DLM5468356) and [Schedule 3A](#DLM5494605), if—
+
+- (a) the child—
+  - (i) is being maintained by the applicant; and
+  - (ii) was at any time maintained by the applicant's spouse or partner; or
+- (b) neither an orphan's benefit nor an unsupported child's benefit is payable in respect of the child, but—
+  - (i) [section 28(a)](#DLM361606) is complied with for each of the child's natural or adoptive parents; or
+  - (ii) [section 29(b)](#DLM361613) is complied with for care for the child and full provision for the child's support; or
+- (c) the child's parents are unwilling to support the child because of circumstances the chief executive considers exceptional.
+
+<details><summary>Amendment history</summary>
+
+- Section 20B: inserted, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468356"></a>
+
+#### 20C Sole parent support: split custody
+
+(1) This section applies to the parents of 2 or more dependent children if—
+
+- (a) the parents are living apart; and
+- (b) each parent is the principal caregiver of 1 or more of the children; and
+- (c) but for this section, both parents would be entitled to sole parent support.
+
+(2) Only 1 of the 2 parents is entitled to sole parent support, and the parent who is entitled to sole parent support must be—
+
+- (a) the parent already receiving sole parent support in respect of any of the children; or
+- (b) the parent who the chief executive considers was the principal caregiver in respect of the children immediately before the parents began living apart, if no parent is already receiving sole parent support in respect of any of the children; or
+- (c) the parent who is the principal caregiver in respect of the youngest child, if neither parent was the principal caregiver in respect of the children before they began living apart, or the chief executive is unable to ascertain which parent was the principal caregiver in respect of the children immediately before they began living apart.
+
+(3) This section does not apply if each parent has become the principal caregiver in respect of at least 1 child under 1 or more orders—
+
+- (a) made by a court of competent jurisdiction; and
+- (b) about the role of providing day-to-day care for children.
+
+(4) **Child**, in this section, means a dependent child of the parents—
+
+- (a) born of their relationship; or
+- (b) adopted by the parents or by one of the parents during their marriage or civil union or de facto relationship.
+
+<details><summary>Amendment history</summary>
+
+- Section 20C: inserted, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468358"></a>
+
+#### 20D Sole parent support: standard eligibility requirements
+
+(1) An applicant is entitled to sole parent support if the chief executive is satisfied that the applicant—
+
+- (a) meets the residential requirements in [section 74AA](#DLM363796); and
+- (b) is aged 19 years or over; and
+- (c) is caring for a dependent child who is, or dependent children 1 or more of whom is or are, aged under 14 years; and
+- (d) is either—
+  - (i) a person in [section 20A(a), (b), (c), or (f)](#DLM5468353) who is not living together with his or her spouse or partner (if any), or the other parent (if any) of that dependent child or of all or any of those dependent children; or
+  - (ii) a person in [section 20A(d) or (e)](#DLM5468353).
+
+(2) Subsection (1) is subject to the other provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 20D: inserted, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468359"></a>
+
+#### 20E Sole parent support: obligations on beneficiaries
+
+A person who has been granted and receives sole parent support under [section 20D](#DLM5468358) must—
+
+- (a) comply with any obligation arising under [section 60Q](#DLM362504); and
+- (b) if he or she is a person to whom [section 60RA](#DLM5470842) applies, comply with the person's social obligations under section 60RA(3); and
+- (c) if he or she is a work-tested sole parent support beneficiary, comply with the work test.
+
+<details><summary>Amendment history</summary>
+
+- Section 20E: inserted, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468360"></a>
+
+#### 20F Sole parent support: payment
+
+(1) Sole parent support commences in accordance with [section 80](#DLM364308).
+
+(2) Sole parent support must be paid in weekly instalments, in accordance with [section 82](#DLM364441).
+
+(3) Payment of sole parent support may be suspended or cancelled in accordance with [sections 80 to 82](#DLM364308).
+
+(4) Subsection (3) does not limit any other provision in this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 20F: inserted, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468361"></a>
+
+#### 20G Sole parent support: rate
+
+(1) Sole parent support must be paid to a person granted that benefit at the rate in [Schedule 3A](#DLM5494605).
+
+(2) Subsection (1) is subject to the other provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 20G: inserted, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5468362"></a>
+
+#### 20H Sole parent support: expiry, and replacement with jobseeker support, when youngest dependent child 14
+
+(1) An applicant's sole parent support under [section 20D](#DLM5468358) expires on the date that the applicant's youngest dependent child turns 14 years old.
+
+(2) But the applicant's sole parent support is replaced with jobseeker support under [section 88B](#DLM5478527) that—
+
+- (a) commences on that date; and
+- (b) is deemed to be granted to him or her under [section 88B](#DLM5478527) as if he or she had applied for it.
+
+(3) However, if the chief executive believes on reasonable grounds that the applicant would not be eligible for jobseeker support on the date that the applicant’s youngest dependent child turns 14 years old,—
+
+- (a) the applicant is not transferred by subsection (2) to jobseeker support; and
+- (b) the chief executive must instead invite the applicant to apply for jobseeker support in accordance with [section 11D](#DLM1001034).
+
+(4) Obligations or exemptions that immediately before the expiry under this section of the applicant's sole parent support under [section 20D](#DLM5468358) apply to the applicant continue after that expiry in respect of jobseeker support to which the applicant is transferred by subsection (2), but only if those obligations or exemptions are all or any of the following:
+
+- (a) obligations under [sections 60GAG](#DLM5470820), [60RA](#DLM5470842), [60Q(2)](#DLM362513), [100B](#DLM5478810), [102](#DLM365290), and [102A](#DLM365297):
+- (b) exemptions under [section 105](#DLM365312) (other than any exemption that, under regulations made under [section 123D(a)](#DLM365471), is not available to a person receiving jobseeker support).
+
+(5) This section does not preclude a review under [section 81](#DLM364431) of whether the applicant satisfies the conditions of entitlement for jobseeker support under [section 88B](#DLM5478527).
+
+<details><summary>Amendment history</summary>
+
+- Section 20H: inserted, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 ### Widows' benefits
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
 
 <a id="DLM361067"></a>
 
 #### 21 Widows' benefits
 
-(1) Subject to the provisions of this Act,—
-
-- (a) every widow who is aged 19 years or over and is the mother of 1 or more dependent children; and
-- (b) every widow (not being a widow to whom paragraph (a) applies) who satisfies the following conditions, namely:
-  - (i) that she has had 1 or more children; and
-  - (ii) that the duration of her marriage (or, if she was married more than once, the aggregate of the periods of the duration of her marriages) was not less than 15 years, or, in the alternative, that the aggregate of the periods of the duration of her marriage or marriages and any subsequent period during which she had the care and control of at least 1 of her children under 16 years of age was not less than 15 years; and
-- (c) every widow who, on the expiration of not less than 5 years after the date of her marriage, became a widow after she had attained the age of 50 years; and
-- (d) every widow (not being a widow to whom paragraph (c) applies) who satisfies all of the following conditions, namely:
-  - (i) that she is not less than 50 years of age;
-  - (ii) that she became a widow after she had attained the age of 40 years;
-  - (iii) that the duration of her marriage (or, if she was married more than once, the aggregate of the periods of the duration of her marriages) was not less than 10 years; and
-  - (iv) that not less than 15 years has elapsed since the date of her marriage or, if she was married more than once, the date of her first marriage,—
-
-shall be entitled to receive a widow's benefit under this Act.
-
-(2) An applicant for a widow's benefit must meet the residential requirements in [section 74AA](#DLM363796).
-
-(2A) A woman who receives a benefit under this section must—
-
-- (a) comply with any obligation arising under [section 60Q](#DLM362513); and
-- (b) if she is a work-tested widow's beneficiary, comply with the work test.
-
-(2B) *\[Repealed\]*
-
-(2C) *\[Repealed\]*
-
-(2D) *\[Repealed\]*
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
-(6) For the purposes of this section, the chief executive may, in the chief executive's discretion, regard a dependent child as being a child of an applicant, and the applicant as being the mother of the child, if—
-
-- (a) the child—
-  - (i) is being maintained by the applicant; and
-  - (ii) was at any time maintained by the applicant's husband; or
-- (b) [section 28(a)](#DLM361606) or [29(b)](#DLM361613) applies to the child; or
-- (c) the child's parents are unwilling to support the child because of circumstances the chief executive considers exceptional.
-
-(7) For the purpose of determining eligibility for a benefit under this section, a woman whose civil union partner or de facto partner has died is treated in the same way as a widow is treated, and her civil union partner or de facto partner is treated in the same way as a husband of a widow is treated.
-
-(8) For the purpose of this section,—
-
-- (a) a reference in this section to a marriage must be read as a reference to a marriage or civil union or de facto relationship; and
-- (b) a reference in this section to being married must be read as a reference to being married or in a civil union or in a de facto relationship; and
-- (c) a reference in this section to a date of a marriage must be read as a reference to the date of a marriage or of entering into a civil union or a de facto relationship.
-
-1938 No 7 s 22; 1945 No 11 s 9(c); 1952 No 81[s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/81-finance-act-act-no-2-1952.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 21(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 21(1)(a): amended, on 20 August 2012, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 21(1)(a): amended, on 1 January 1984, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md) of the Social Security Amendment Act 1983 (1983 No 138).
-- Section 21(2): replaced, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(2A): replaced, on 15 October 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 21(2B): repealed, on 10 March 2003, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 21(2C): repealed, on 10 March 2003, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 21(2D): repealed, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 21(3): repealed, on 2 July 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(4): repealed, on 2 July 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(5): repealed, on 1 April 1990, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Section 21(6): replaced, on 2 July 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(7): replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 21(8): replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 21: repealed, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4807620"></a>
 
 #### 21A Widows' benefits: pre-benefit activities
 
-(1) This subsection applies to a person if—
-
-- (a) she contacts the department requesting financial assistance after the commencement of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012; and
-- (b) the chief executive considers that the appropriate financial assistance for her would be a widow's benefit.
-
-(2) [Section 96A(2) to (13)](#DLM365225) applies to a person to whom subsection (1) applies, but as if every reference to an unemployment benefit were a reference to a widow's benefit.
-
 <details><summary>Amendment history</summary>
 
-- Section 21A: inserted, on 15 October 2012, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 21A: repealed, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361093"></a>
 
@@ -1996,22 +2423,13 @@ shall be entitled to receive a widow's benefit under this Act.
 
 #### 24 Rates of widows' benefits
 
-(1) Subject to the provisions of this Act, the rate of the widow's benefit payable to any beneficiary shall be the appropriate rate specified in [Schedule 3](#DLM366364).
-
-(2) *\[Repealed\]*
-
-(3) *\[Repealed\]*
-
-1938 No 7 ss 23, 24; 1946 No 22 s 2(1); 1961 No 6 s 3(1); 1964 No 37 ss 8, 9
-
 <details><summary>Amendment history</summary>
 
-- Section 24(1): amended, on 1 February 1999, by [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 24(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 24(2): repealed, on 14 November 1973, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 24(3): repealed, on 14 November 1973, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 24: repealed, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361201"></a>
 
@@ -2053,7 +2471,7 @@ shall be entitled to receive a widow's benefit under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 14 November 1973, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
+- Heading: repealed, on 15 July 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -2061,222 +2479,73 @@ shall be entitled to receive a widow's benefit under this Act.
 
 #### 27A Interpretation
 
-(1) *\[Repealed\]*
-
-(2) *\[Repealed\]*
-
-(3) For the purposes of [sections 27B to 27D](#DLM361221) and [Schedule 16](#DLM366671), the chief executive may, in the chief executive's discretion, regard a dependent child as being a child of an applicant, and the applicant as being the mother or father of the child, if—
-
-- (a) the child—
-  - (i) is being maintained by the applicant; and
-  - (ii) was at any time maintained by the applicant's spouse or partner; or
-- (b) [section 28(a)](#DLM361606) or [29(b)](#DLM361613) applies to the child; or
-- (c) the child's parents are unwilling to support the child because of circumstances the chief executive considers exceptional.
-
 <details><summary>Amendment history</summary>
 
-- Section 27A: inserted, on 14 November 1973, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27A(1): repealed, on 2 July 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 27A(2): repealed, on 2 July 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 27A(3): replaced, on 2 July 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27A: repealed, on 15 July 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361221"></a>
 
 #### 27B Domestic purposes benefits for solo parents
 
-(1) In this section the term **applicant** means—
-
-- (a) a woman who is the mother of 1 or more dependent children and who is living apart from, and has lost the support of or is being inadequately maintained by, her spouse or partner:
-- (b) a single woman who is the mother of 1 or more dependent children:
-- (c) a woman whose marriage or civil union has been dissolved, and who is the mother of 1 or more dependent children:
-- (d) *\[Repealed\]*
-- (e) a woman who is the mother of 1 or more dependent children and who has lost the regular support of her spouse or partner because he or she is subject to a sentence of imprisonment and is—
-  - (i) serving the sentence in a prison; or
-  - (ii) subject to release conditions (as that term is defined in [section 4(1)](../2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002) that prevent him or her undertaking employment:
-  - (iii) serving the sentence on home detention, subject to detention conditions that prevent him or her undertaking employment:
-- (ea) a woman who is the mother of 1 or more dependent children and who has lost the regular support of her spouse or partner because he or she is subject to a sentence of supervision, intensive supervision, or home detention and is subject to conditions (including post-detention conditions of a sentence of home detention) that prevent him or her from undertaking employment:
-- (f) a man who is the father of 1 or more dependent children whose mother is dead or who for any other reason are not being cared for by their mother.
-
-(2) Subject to the provisions of this Act, an applicant shall be entitled to receive a domestic purposes benefit if the chief executive is satisfied that—
-
-- (aa) the applicant meets the residential requirements in [section 74AA](#DLM363796); and
-- (a) the applicant is aged 19 years or over; and
-- (b) the applicant is caring for a dependent child or children; and
-- (c) the applicant is not living together with his or her spouse or partner or with the other parent of the child, as the case may be.
-
-(2A) A person who receives a benefit under this section must—
-
-- (a) comply with all obligations arising under [section 60Q](#DLM362513); or
-- (b) comply with the work test if that person is a work-tested domestic purposes beneficiary.
-
-(2B) *\[Repealed\]*
-
-(2C) *\[Repealed\]*
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
-(6) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 27B: inserted, on 14 November 1973, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27B(1)(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27B(1)(b): replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27B(1)(c): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27B(1)(d): repealed, on 9 February 1977, by section 5(1) of the Social Security Amendment Act 1976 (1976 No 40).
-- Section 27B(1)(e): replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27B(1)(e)(ii): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 27B(1)(e)(iii): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 27B(1)(ea): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 27B(1)(f): replaced, on 23 June 1987, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 27B(2): replaced, on 23 June 1987, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 27B(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 27B(2): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 27B(2)(aa): inserted, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 27B(2)(a): replaced, on 20 August 2012, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 27B(2)(c): replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27B(2A): replaced, on 27 September 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 27B(2A)(a): replaced, on 15 October 2012, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 27B(2B): repealed, on 10 March 2003, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 27B(2C): repealed, on 10 March 2003, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 27B(3): repealed, on 9 February 1977, by section 5(3) of the Social Security Amendment Act 1976 (1976 No 40).
-- Section 27B(4): repealed, on 23 December 1977, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
-- Section 27B(5): repealed, on 9 February 1977, by section 5(3) of the Social Security Amendment Act 1976 (1976 No 40).
-- Section 27B(6): repealed, on 9 February 1977, by section 5(3) of the Social Security Amendment Act 1976 (1976 No 40).
+- Section 27B: repealed, on 15 July 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361253"></a>
 
 #### 27BA Split custody
 
-(1) If the parents of 2 or more dependent children—
-
-- (a) are living apart; and
-- (b) each parent is the principal caregiver of 1 or more of the children; and
-- (c) both parents are otherwise entitled to a domestic purposes benefit—
-
-only 1 parent shall be entitled to a domestic purposes benefit in respect of the children.
-
-(2) The parent entitled to a domestic purposes benefit under subsection (1) shall be—
-
-- (a) the parent already receiving a domestic purposes benefit in respect of any of the children; or
-- (b) the parent whom the chief executive considers was the principal caregiver in respect of the children immediately before the parents began living apart, if no parent is already receiving a domestic purposes benefit in respect of any of the children; or
-- (c) the parent who is the principal caregiver in respect of the youngest child, if neither parent was the principal caregiver in respect of the children before they began living apart, or the chief executive is unable to ascertain which parent was the principal caregiver in respect of the children immediately before they began living apart.
-
-(3) This section shall not apply where each parent has become the principal caregiver in respect of at least 1 child under 1 or more orders made by a court of competent jurisdiction, and about the role of providing day-to-day care for children.
-
-(4) This section shall apply only to a person who applies for a domestic purposes benefit on or after 1 October 1991, or where the department was not notified before 1 October 1991 that each parent was the principal caregiver in respect of 1 or more of the children.
-
-(5) In this section, **child** means a dependent child of the parents—
-
-- (a) born of their relationship; or
-- (b) adopted by the parents or by one of the parents during their marriage or civil union or de facto relationship.
-
 <details><summary>Amendment history</summary>
 
-- Section 27BA: inserted, on 1 October 1991, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
-- Section 27BA(2)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 27BA(2)(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 27BA(3): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 27BA(5): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27BA(5)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 27BA: repealed, on 15 July 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361260"></a>
 
 #### 27C Domestic purposes benefits for women alone
 
-(1) In this section—
-
-**marriage** includes a relationship in the nature of marriage although the 2 parties to the relationship are not legally married
-
-**relative** in relation to any person (**person A**) means any of the following:
-
-- (a) a parent or step-parent of person A:
-- (b) a child of person A or a stepchild of person A who is over the age of 16 years:
-- (c) a grandparent or great grandparent of person A:
-- (d) a sister or brother or stepsister or stepbrother of person A:
-- (f) an aunt or uncle of person A:
-- (g) a child of a brother or sister of person A, or of a person with whom a brother or sister of person A is in a marriage or civil union or de facto relationship:
-- (h) a child of an uncle or aunt of person A, or of a person with whom an uncle or aunt of the person is in a marriage or civil union or de facto relationship
-
-**woman alone** means a woman who has never been married, in a civil union, or in a de facto relationship, or who has lost the support of her spouse or partner.
-
-(2) The Minister may from time to time, by notice in the *Gazette*, amend the definition of the term relative in subsection (1) by—
-
-- (a) inserting any other class of relative:
-- (b) omitting any class of relative—
-
-and every such notice shall have effect according to its tenor.
-
-(3) Subject to the provisions of this Act, a woman alone with no dependent children shall be entitled to receive a domestic purposes benefit if—
-
-- (a) she has had the care and control of 1 or more dependent children for not less than 15 years and ceased to have the care and control of such child or children after she had attained the age of 50 years; or
-- (b) she has had 1 or more children and the aggregate of the periods during which she was married or in a civil union or in a de facto relationship and any subsequent period during which she had the care and control of at least one of her dependent children was not less than 15 years, and she ceased to have the care and control of such a child after she had attained the age of 50 years; or
-- (c) she was married or in a civil union or in a de facto relationship for not less than 5 years and lost the support of her spouse or partner after she had attained the age of 50 years; or
-- (d) she had the responsibility for the full-time care and attention of an incapacitated relative for not less than 5 years and ceased to have responsibility for the said relative after she had attained the age of 50 years.
-
-(4) A woman who receives a benefit under this section must comply with the work test.
-
-(5) *\[Repealed\]*
-
-(6) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 27C: inserted, on 14 November 1973, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27C(1) **relative**: replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(1) **relative** paragraph (g): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(1) **relative** paragraph (h): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(1) **woman alone**: replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(3): replaced, on 1 April 1978, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
-- Section 27C(3): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 27C(3)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(3)(c): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(3)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(4): replaced, on 15 October 2012, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 27C(5): repealed, on 10 March 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 27C(6): repealed, on 10 March 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 27C: repealed, on 15 July 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4807627"></a>
 
 #### 27CA Domestic purposes benefits under section 27B or 27C: pre-benefit activities
 
-(1) This subsection applies to a person if—
-
-- (a) he or she who contacts the department requesting financial assistance after the commencement of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012; and
-- (b) the chief executive considers that the appropriate financial assistance for him or her would be a domestic purposes benefit under [section 27B](#DLM361221) or [27C](#DLM361260).
-
-(2) [Section 96A(2) to (13)](#DLM365225) applies to a person to whom subsection (1) applies, but as if every reference to an unemployment benefit were a reference to a domestic purposes benefit under [section 27B](#DLM361221) or [27C](#DLM361260).
-
 <details><summary>Amendment history</summary>
 
-- Section 27CA: inserted, on 15 October 2012, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 27CA: repealed, on 15 July 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361293"></a>
 
 #### 27D Applicants for domestic purposes benefits for women alone to meet residential qualifications in section 74AA
 
-An applicant for a benefit under [section 27C](#DLM361260) must meet the residential requirements in [section 74AA](#DLM363796).
-
 <details><summary>Amendment history</summary>
 
-- Section 27D: replaced, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27D: repealed, on 15 July 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361299"></a>
 
@@ -2306,404 +2575,35 @@ An applicant for a benefit under [section 27C](#DLM361260) must meet the residen
 
 #### 27G Domestic purposes benefits for care at home of the sick or infirm
 
-(1) In this section, **patient** means any sick or infirm person receiving the full-time care and attention of an applicant for a domestic purposes benefit.
-
-(2) Subject to the provisions of this Act, an applicant who meets the residential requirements in [section 74AA](#DLM363796) is entitled to receive a domestic purposes benefit under this section if the chief executive is satisfied that the applicant is required to give full-time care and attention at home to some other person (other than the applicant's spouse or partner) who would otherwise have to receive—
-
-- (a) hospital care, rest home care, or residential disability care, within the meaning of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974); or
-- (b) care of the kind referred to in [section 141](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151029) of the Children, Young Persons, and Their Families Act 1989; or
-- (c) care of a kind equivalent to any of those kinds of care.
-
-(2A) An applicant must not be granted a domestic purposes benefit under this section unless,—
-
-- (a) in the case of an applicant without a dependent child, he or she is aged at least 18 years:
-- (b) in any other case, he or she is aged at least 19 years.
-
-(3) Every application for a domestic purposes benefit under this section shall be supported by the certificate of a medical practitioner certifying that the patient requires the full-time care and attention of the applicant and that but for that care and attention the patient would have to receive such services; and the chief executive may, in the chief executive's discretion, require that the patient be examined by a medical practitioner to be nominated by the chief executive for the purpose, who shall determine whether the patient would, but for the full-time care and attention of the applicant, have to receive such services.
-
-(4) Any benefit granted under this section may, in the discretion of the chief executive, be continued for any period not exceeding 4 weeks notwithstanding that the patient was not during that period in the full-time care of the beneficiary.
-
-(4A) It is a condition of a benefit under this section that the beneficiary shall attend and participate in a mandatory interview if requested to do so under [section 60HA](#DLM362309).
-
-(5) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 27G: inserted, on 14 November 1973, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27G(2): replaced, on 2 July 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 27G(2): amended, on 20 August 2012, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 27G(2A): replaced, on 20 August 2012, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 27G(3): amended, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Section 27G(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 27G(3): amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 27G(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 27G(4A): inserted, on 1 April 1997, by section 8 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 27G(5): repealed, on 1 April 1990, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 27G: repealed, on 15 July 2013, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361324"></a>
 
 #### 27H Rates of domestic purposes benefits
 
-(1) Subject to the provisions of this Act and to [section 70A](#DLM363583), the rate of domestic purposes benefit payable to any beneficiary under [section 27B](#DLM361221) or [section 27C](#DLM361260) shall be the appropriate rate specified in [Schedule 16](#DLM366671).
-
-(1A) *\[Repealed\]*
-
-(1B) Subject to the provisions of this Act, the rate of domestic purposes benefit payable to any beneficiary under [section 27G](#DLM361308) shall be the appropriate rate specified in [Schedule 17](#DLM366684).
-
-(2) In determining the rate of domestic purposes benefit payable to any applicant to whom paragraph (e), or paragraph (f) of subsection (1) of [section 27B](#DLM361221), or [section 27C](#DLM361260), applies, such income of the spouse or partner of the applicant (including any pension or allowance under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)) as the chief executive considers reasonable in the circumstances, having regard to the nature of the income and the means by which it was derived, shall be taken into account as if it were income derived by the applicant.
-
 <details><summary>Amendment history</summary>
 
-- Section 27H: inserted, on 14 November 1973, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27H(1): replaced, on 23 June 1987, by[section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 27H(1): amended, on 1 February 1999, by [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 27H(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 27H(1): amended, on 25 July 1990, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
-- Section 27H(1A): repealed, on 25 July 1990, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
-- Section 27H(1B): inserted, on 23 June 1987, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 27H(1B): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 27H(2): amended, on 1 April 2007, by[section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27H(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 27H(2): amended, on 9 February 1977, by section 6(1)(a) of the Social Security Amendment Act 1976 (1976 No 40).
-- Section 27H(2): amended, on 1 November 1976, by section 6(1)(b) of the Social Security Amendment Act 1976 (1976 No 40).
-
-</details>
-
-### Contribution towards cost of domestic purposes benefits for solo parents
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 1 July 1992, pursuant to section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-<a id="DLM361340"></a>
-
-#### 27I Interpretation
-
-<details><summary>Amendment history</summary>
-
-- Section 27I: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+- Section 27H: repealed, on 15 July 2013, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM361363"></a>
+<a id="DLM5468365"></a>
 
-#### 27J Maintenance order or agreement suspended while benefit is paid
-
-<details><summary>Amendment history</summary>
-
-- Section 27J: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361373"></a>
-
-#### 27K Liable parent to contribute towards cost of benefit and child supplement
+## Part 1C Orphans' benefits, and unsupported child's benefit
 
 <details><summary>Amendment history</summary>
 
-- Section 27K: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+- Part 1C heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
-
-*\[Repealed\]*
-
-<a id="DLM361383"></a>
-
-#### 27L Director-General to give liable parent notice of grant of benefit
-
-<details><summary>Amendment history</summary>
-
-- Section 27L: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361388"></a>
-
-#### 27M Liable parent to notify Director General of total income, etc
-
-<details><summary>Amendment history</summary>
-
-- Section 27M: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361399"></a>
-
-#### 27N Director-General to assess contribution and notify liable parent
-
-<details><summary>Amendment history</summary>
-
-- Section 27N: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361506"></a>
-
-#### 27O Notice of objection
-
-<details><summary>Amendment history</summary>
-
-- Section 27O: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361512"></a>
-
-#### 27P Grounds on which objection may be made
-
-<details><summary>Amendment history</summary>
-
-- Section 27P: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361523"></a>
-
-#### 27Q Procedure to be followed where objection received
-
-<details><summary>Amendment history</summary>
-
-- Section 27Q: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361527"></a>
-
-#### 27R Hearing of objection by court
-
-<details><summary>Amendment history</summary>
-
-- Section 27R: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361532"></a>
-
-#### 27S Findings of court
-
-<details><summary>Amendment history</summary>
-
-- Section 27S: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361540"></a>
-
-#### 27T Appeal from decisions of courts
-
-<details><summary>Amendment history</summary>
-
-- Section 27T: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361544"></a>
-
-#### 27U Proceedings not open to public
-
-<details><summary>Amendment history</summary>
-
-- Section 27U: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361547"></a>
-
-#### 27V Restriction of publication of reports
-
-<details><summary>Amendment history</summary>
-
-- Section 27V: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361550"></a>
-
-#### 27W Costs
-
-<details><summary>Amendment history</summary>
-
-- Section 27W: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361553"></a>
-
-#### 27X Recovery of unpaid contributions
-
-<details><summary>Amendment history</summary>
-
-- Section 27X: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361558"></a>
-
-#### 27Y Deduction notices
-
-<details><summary>Amendment history</summary>
-
-- Section 27Y: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361562"></a>
-
-#### 27Z Effect of deduction notices
-
-<details><summary>Amendment history</summary>
-
-- Section 27Z: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361569"></a>
-
-#### 27ZA Liability of employer
-
-<details><summary>Amendment history</summary>
-
-- Section 27ZA: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361573"></a>
-
-#### 27ZB Protected earnings
-
-<details><summary>Amendment history</summary>
-
-- Section 27ZB: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361577"></a>
-
-#### 27ZC Variation or discharge of deduction notice
-
-<details><summary>Amendment history</summary>
-
-- Section 27ZC: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361581"></a>
-
-#### 27ZD Transaction fee
-
-<details><summary>Amendment history</summary>
-
-- Section 27ZD: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361584"></a>
-
-#### 27ZE Wrongful treatment of employee
-
-<details><summary>Amendment history</summary>
-
-- Section 27ZE: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361587"></a>
-
-#### 27ZF Extent to which deduction notices bind the Crown
-
-<details><summary>Amendment history</summary>
-
-- Section 27ZF: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361590"></a>
-
-#### 27ZG Relief in cases of serious hardship
-
-<details><summary>Amendment history</summary>
-
-- Section 27ZG: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361595"></a>
-
-#### 27ZH Review of contributions
-
-<details><summary>Amendment history</summary>
-
-- Section 27ZH: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM361599"></a>
-
-#### 27ZI Service of notices, etc, by Director-General
-
-<details><summary>Amendment history</summary>
-
-- Section 27ZI: repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-</details>
-
-*\[Repealed\]*
-
-### Orphans' benefits
 
 <a id="DLM361606"></a>
 
@@ -2889,11 +2789,13 @@ Every orphan's benefit and every unsupported child's benefit shall, as the chief
 
 *\[Repealed\]*
 
-### Child disability allowance
+<a id="DLM5468366"></a>
+
+## Part 1D Child disability allowance
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 1 September 1998, by [section 12(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Part 1D heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -2901,7 +2803,7 @@ Every orphan's benefit and every unsupported child's benefit shall, as the chief
 
 #### 39A Child disability allowance
 
-(1) For the purposes of this section and of [sections 39B to 39F](#DLM361667), **child with a serious disability** means a dependent child who—
+(1) For the purposes of this section and of [sections 39B to 39E](#DLM361667), **child with a serious disability** means a dependent child who—
 
 - (a) has a physical or mental disability;
 - (b) because of that disability needs constant care and attention; and
@@ -2922,6 +2824,7 @@ Every orphan's benefit and every unsupported child's benefit shall, as the chief
 
 - Section 39A: inserted, on 18 October 1978, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 39A heading: amended, on 1 September 1998, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39A(1): amended, on 15 July 2013, by [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 39A(1): amended, on 1 September 1998, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 39A(1): amended, on 1 April 1991, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 39A(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -3003,40 +2906,58 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 
 </details>
 
-### Invalids' benefits
+<a id="DLM5468367"></a>
+
+## Part 1E Supported living payment
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 September 1998, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Part 1E heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
 <a id="DLM361691"></a>
 
-#### 39F Purpose of invalid's benefit
+#### 40A Supported living payment: purpose
 
-(1) The purpose of the invalid's benefit is to provide income support to people who—
+(1) The purpose of the supported living payment is to provide income support to people because they are people who fall within any one of the following 3 categories:
 
-- (a) have, and are likely to have in the future, a severely restricted capacity to support themselves through open employment because of sickness, injury, or disability; or
-- (b) are totally blind.
+- (a) people who have, and are likely to have in the future, a severely restricted capacity to support themselves through open employment because of sickness, injury, or disability:
+- (b) people who are totally blind:
+- (c) people who are required to give full-time care and attention at home to some other person (other than their spouse or partner) who is a patient requiring care.
 
-(2) The purpose in subsection (1) is to be considered in the context of the expectation that people of working age support themselves directly or indirectly through employment, and that other measures are available for people who are temporarily unable to support themselves.
+(2) The purpose in subsection (1) is to be considered in the context of—
+
+- (a) the expectation that people of working age support themselves directly or indirectly through employment; and
+- (b) the fact that other measures are available for people who are temporarily unable to support themselves.
 
 <details><summary>Amendment history</summary>
 
-- Section 39F: replaced, on 1 September 1998, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 40A: inserted, as section 39F, on 1 September 1998, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 40A section number: replaced, on 15 July 2013, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A heading: replaced, on 15 July 2013, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A(1): amended, on 15 July 2013, by [section 15(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A(1): amended, on 15 July 2013, by [section 15(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A(1)(a): amended, on 15 July 2013, by [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A(1)(b): amended, on 15 July 2013, by [section 15(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A(1)(c): inserted, on 15 July 2013, by [section 15(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A(2): replaced, on 15 July 2013, by [section 15(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
 <a id="DLM361695"></a>
 
-#### 40 Invalid's benefit
+#### 40B Supported living payment: on ground of sickness, injury, disability, or total blindness: eligibility and ineligibility
 
-(1) A person who is aged 16 years or more is eligible for an invalid's benefit if the chief executive is satisfied that—
+(1) A person is entitled to the supported living payment under this section if he or she satisfies the criteria in subsections (1A) and (1B), and—
 
-- (aa) the applicant meets the residential requirements in [section 74AA](#DLM363796); and
+- (aa) *\[Repealed\]*
 - (a) the person is totally blind; or
-- (b) the person is permanently and severely restricted in his or her capacity for work because of sickness, or because of injury or disability from accident or congenital defect.
+- (b) the person is permanently and severely restricted in his or her capacity for work because of sickness, or because of injury or disability arising (in either case) from accident or existing from birth.
+
+(1A) An applicant for the supported living payment under this section must be aged at least 16 years.
+
+(1B) An applicant for the supported living payment under this section must meet the residential requirements in [section 74AA](#DLM363796).
 
 (2) A person is permanently restricted in his or her capacity for work if the chief executive is satisfied that—
 
@@ -3045,23 +2966,225 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 
 (3) A person is severely restricted in his or her capacity for work if the chief executive is satisfied that the person is incapable of regularly working 15 or more hours a week in open employment.
 
-(3A) Subsection (3) is subject to [section 44A](#DLM361830).
+(3A) Subsection (3) is subject to [section 40K](#DLM5470509).
 
-(4) A person who is not both permanently and severely restricted in his or her capacity for work must not be granted an invalid's benefit, unless he or she is totally blind.
+(4) A person who is not both permanently and severely restricted in his or her capacity for work must not be granted a supported living payment under this section, unless he or she is totally blind.
 
-(5) A person must not be granted an invalid's benefit if the chief executive is satisfied that the person's restricted capacity for work, or total blindness, was self-inflicted and brought about by the person with a view to qualifying for a benefit.
+(5) A person must not be granted a supported living payment under this section if the chief executive is satisfied that the person's restricted capacity for work, or total blindness, was self-inflicted and brought about by the person with a view to qualifying for a benefit.
 
-(6) A person who is granted a benefit under this section must—
-
-- (a) comply with a requirement under [section 60Q](#DLM362513); and
-- (b) comply with any other obligation arising under any of [sections 60Q to 60S](#DLM362513).
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 40: replaced, on 1 September 1998, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 40(1)(aa): inserted, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 40(3A): inserted, on 1 July 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 40(6): inserted, on 24 September 2007, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 40B: replaced, as section 40, on 1 September 1998, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 40B section number: replaced, on 15 July 2013, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B heading: replaced, on 15 July 2013, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(1): amended, on 15 July 2013, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(1)(aa): repealed, on 15 July 2013, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(1)(b): amended, on 15 July 2013, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(1)(b): amended, on 15 July 2013, by [section 16(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(1A): inserted, on 15 July 2013, by [section 16(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(1B): inserted, on 15 July 2013, by [section 16(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(3A): inserted, on 1 July 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 40B(3A): amended, on 15 July 2013, by [section 16(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(4): amended, on 15 July 2013, by [section 16(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(5): amended, on 15 July 2013, by [section 16(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(6): repealed, on 15 July 2013, by [section 16(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5469765"></a>
+
+#### 40C Supported living payment: on ground of sickness, injury, disability, or total blindness: medical examination
+
+(1) This section applies to a person who is an applicant for, or a person in receipt of, a supported living payment on the ground of sickness, injury, disability, or total blindness.
+
+(2) The chief executive may require the applicant or beneficiary to submit himself or herself for examination by a medical practitioner or a psychologist. The medical practitioner or psychologist must be agreed for the purpose between the applicant or beneficiary and the chief executive, or, failing agreement, must be nominated by the chief executive.
+
+(3) The medical practitioner or psychologist must certify whether, in the medical practitioner's or psychologist's opinion, the applicant or beneficiary is, or is not, or whether there is doubt about whether the applicant or beneficiary is or is not,—
+
+- (a) permanently and severely restricted in his or her capacity for work; or (as the case may be)
+- (b) totally blind.
+
+(4) A certificate given under this section must state the grounds upon which the opinion is founded.
+
+(5) A certificate given under this section must, in the case of doubt referred to in subsection (3), and may, in any other case, indicate a date for review of the permanency, severity, or both, of the applicant's or beneficiary's sickness, injury, or disability.
+
+<details><summary>Amendment history</summary>
+
+- Section 40C: inserted, on 15 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5469766"></a>
+
+#### 40D Supported living payment: on ground of caring for patient requiring care: eligibility
+
+(1) A person is entitled to a supported living payment under this section if he or she satisfies the criteria in subsections (2) and (3), and the chief executive is satisfied that the person is required to give full-time care and attention at home to some other person (other than the person's spouse or partner) (in this section and [sections 40E](#DLM5469768), [40H](#DLM5469771), and [40HA](#DLM5469772) called the **patient**) who would otherwise have to receive care that is, or is equivalent to,—
+
+- (a) hospital care, rest home care, or residential disability care, within the meaning of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974); or
+- (b) care of the kind referred to in [section 141](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151029) of the Children, Young Persons, and Their Families Act 1989 (which is a section relating to care of severely disabled children and young persons).
+
+(2) An applicant must not be granted a supported living payment under this section unless,—
+
+- (a) in the case of an applicant without a dependent child, he or she is aged at least 18 years:
+- (b) in any other case, he or she is aged at least 19 years.
+
+(3) An applicant for a supported living payment under this section must meet the residential requirements in [section 74AA](#DLM363796).
+
+(4) A benefit granted under this section may, in the chief executive's discretion, be continued for a period not exceeding 28 days even though the patient was not during that period in the full-time care of the beneficiary.
+
+<details><summary>Amendment history</summary>
+
+- Section 40D: inserted, on 15 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5469768"></a>
+
+#### 40E Supported living payment: on ground of caring for patient requiring care: medical examination
+
+(1) Every application for a supported living payment on the ground of care at home for a patient requiring care must be supported by the certificate of a medical practitioner certifying—
+
+- (a) that the patient requires the applicant's full-time care and attention; and
+- (b) that, but for that care and attention, the patient would have to receive care that is, or that is equivalent to, care of a kind specified in [section 40D(1)(a) or (b)](#DLM5469766).
+
+(2) The chief executive may, in the chief executive's discretion, require that the patient be examined by a medical practitioner to be nominated for the purpose by the chief executive.
+
+(3) A medical practitioner nominated under subsection (2) must determine whether the patient would, but for the applicant's full-time care and attention, have to receive care that is, or is equivalent to, care of a kind specified in [section 40D(1)(a) or (b)](#DLM5469766).
+
+<details><summary>Amendment history</summary>
+
+- Section 40E: inserted, on 15 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5469769"></a>
+
+#### 40F Supported living payment: on ground of sickness, injury, disability, or total blindness: beneficiary's obligations
+
+A person who is granted a supported living payment on the ground of sickness, injury, disability, or total blindness, must,—
+
+- (a) if [section 60Q(1)(bb)](#DLM362513) applies to the person, comply with any requirements under section 60Q(3); and
+- (b) if he or she is a person to whom [section 60RA](#DLM5470842) applies, comply with the person's social obligations under section 60RA(3).
+
+<details><summary>Amendment history</summary>
+
+- Section 40F: inserted, on 15 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5469770"></a>
+
+#### 40G Supported living payment: on ground of sickness, injury, disability, or total blindness: spouse's or partner's obligations
+
+(1) This section applies to the spouse or partner of a person granted a supported living payment on the ground of sickness, injury, disability, or total blindness.
+
+(2) A person to whom this section applies—
+
+- (a) must comply with all obligations arising under [section 60Q](#DLM362513); and
+- (b) if he or she is a person to whom [section 60RA](#DLM5470842) applies, must comply with the person's social obligations under section 60RA(3); and
+- (c) if he or she is a work-tested spouse or partner, must comply with the work test.
+
+<details><summary>Amendment history</summary>
+
+- Section 40G: inserted, on 15 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5469771"></a>
+
+#### 40H Supported living payment: on ground of caring for patient requiring care: beneficiary's obligations
+
+A person who is granted a supported living payment on the ground of care at home for a patient requiring care, must,—
+
+- (a) if [section 60Q(1)(bc)](#DLM362513) applies to the person, comply with any requirements under section 60Q(3); and
+- (b) if he or she is a person to whom [section 60RA](#DLM5470842) applies, comply with the person's social obligations under section 60RA(3).
+
+<details><summary>Amendment history</summary>
+
+- Section 40H: inserted, on 15 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5469772"></a>
+
+#### 40HA Supported living payment: on ground of caring for patient requiring care: spouse's or partner's obligations
+
+A person must comply with the person's social obligations under [section 60RA(3)](#DLM5470842) if the person—
+
+- (a) is a person with 1 or more dependent children; and
+- (b) is the spouse or partner of (whether or not receiving all or any of the benefit instead of, or as well as) the person who is granted a benefit that is a supported living payment on the ground of care at home for a patient requiring care; and
+- (c) is not a young person on whom obligations are placed under [section 171(1) or (2)](#DLM4686088).
+
+<details><summary>Amendment history</summary>
+
+- Section 40HA: inserted, on 15 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5469797"></a>
+
+#### 40I Supported living payment: rates
+
+(1) A supported living payment must be paid to a person granted that benefit at the appropriate rate in [Schedule 6](#DLM366525).
+
+(2) Subsection (1) is subject to the provisions of this Act.
+
+(3) This subsection applies to a person who is married or in a civil union or in a de facto relationship and—
+
+- (a) has a psychiatric, intellectual, physical, or sensory disability; and
+- (b) is receiving long-term residential care in a hospital or rest home because he or she has that disability; but
+- (c) has not been means assessed under [Part 4](#DLM366044).
+
+(4) A supported living payment payable to a person to whom subsection (3) applies is not apportioned under [section 83](#DLM364464) and must be paid, despite subsection (1), at half of the appropriate rate in [Schedule 6](#DLM366525).
+
+(5) A supported living payment payable to the spouse or partner of a person to whom subsection (3) applies (being a spouse or partner who is not receiving long-term residential care in a hospital or rest home) is not apportioned under [section 83](#DLM364464) and must be paid, despite subsection (1), at the rate in [Schedule 6](#DLM366525) that would be appropriate if he or she were entitled to a supported living payment in his or her own right and were single.
+
+<details><summary>Amendment history</summary>
+
+- Section 40I: inserted, on 15 July 2013, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM361823"></a>
+
+#### 40J Supported living payment: subsidy on totally blind beneficiaries' earnings
+
+In addition to the benefit computed as provided in [section 40I](#DLM5469797), there shall be payable to every person who for the time being is in receipt of a supported living payment in respect of his total blindness and who is employed in any occupation an additional allowance equal to 25% of his average earnings for the year:
+
+provided that an allowance shall not be granted under this section of such an amount that the total amount from all sources, including any benefit and the value of any benefits in kind, received by the beneficiary for his own use in any year shall exceed the appropriate amount specified in clause 2 of Schedule 6.
+
+1938 No 7 s 35; 1964 No 37 s 12(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 40J (former section 43) section number: replaced, on 15 July 2013, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40J heading: replaced, on 15 July 2013, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40J: amended, on 15 July 2013, by [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40J: amended, on 15 July 2013, by [section 96(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40J proviso: amended, on 1 April 1991, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+
+</details>
+
+<a id="DLM5470509"></a>
+
+#### 40K Supported living payment: on ground of sickness, injury, or disability: encouraging open employment
+
+(1) The purpose of this section is to encourage specified recipients of a supported living payment to undertake open employment in order to establish whether they can sustain that employment and cease receiving that benefit.
+
+(2) This section applies to a person who—
+
+- (a) is receiving a supported living payment granted on the ground of permanent and severe restriction of capacity for work; but
+- (b) is with the chief executive's agreement undertaking open employment for a period agreed with the chief executive in order to establish whether the person can sustain open employment.
+
+(3) The period of open employment agreed with the chief executive under subsection (2)(b) must not exceed 26 weeks (even if that employment is, or is expected to be, for a period that is longer than the agreed period).
+
+(4) A person to whom subsection (2) applies does not lose his or her entitlement to a supported living payment by reason only of working 15 or more hours a week in open employment during the agreed period.
+
+<details><summary>Amendment history</summary>
+
+- Section 40K: inserted, on 15 July 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -3081,105 +3204,49 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 
 #### 42 Rates of invalids' benefits
 
-(1) Subject to the provisions of this Act, the rate of the invalid's benefit payable to any beneficiary shall be the appropriate rate specified in clause 1 of Schedule 6.
-
-(2) Despite [Schedule 6](#DLM366525), where a person who is married or in a civil union or in a de facto relationship (other than a person who has been means assessed under [Part 4](#DLM366044)) is receiving long-term residential care in a hospital or rest home because he or she has a psychiatric, intellectual, physical, or sensory disability,—
-
-- (a) the rate of invalid's benefit payable to the person receiving those services is one-half of the appropriate rate specified in that schedule; and
-- (b) the rate of invalid's benefit payable to that person's spouse or partner (being a spouse or partner who is not receiving long-term residential care in a hospital or rest home) is the appropriate rate of an invalid's benefit that would be payable under this Act if he or she was entitled to that benefit in his or her own right and was single,—
-
-and [section 83](#DLM364464) does not apply to either rate of benefit.
-
-1938 No 7 s 34; 1945 No 11 s 18; 1958 No 46 s 12; 1960 No 13 s 16(1); 1964 No 37 s 11(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 42(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 42(2): inserted (with effect on 1 July 1995), on 17 September 1997, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 42(2): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 42(2): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 42(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 42(2)(b): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 42(2)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 42: repealed, on 15 July 2013, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361819"></a>
 
 #### 42A Obligations on spouse or partner of invalid's beneficiary
 
-(1) This section applies to the spouse or partner of a person granted an invalid's benefit at a work-test married rate.
-
-(2) A person to whom this section applies—
-
-- (a) must comply with—
-  - (i) a requirement under [section 60Q](#DLM362513); and
-  - (ii) any other obligation arising under any of [sections 60Q to 60S](#DLM362513); or
-- (b) if he or she is a work-tested spouse or partner, must comply with the work test.
-
 <details><summary>Amendment history</summary>
 
-- Section 42A: inserted, on 1 February 1999, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 42A heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 42A(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 42A(2): replaced, on 24 September 2007, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 42A: repealed, on 15 July 2013, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
-<a id="DLM361823"></a>
-
-#### 43 Subsidy on earnings of blind beneficiaries
-
-In addition to the benefit computed as provided in [section 42](#DLM361810), there shall be payable to every person who for the time being is in receipt of an invalid's benefit in respect of his total blindness and who is employed in any occupation an additional allowance equal to 25% of his average earnings for the year:
-
-provided that an allowance shall not be granted under this section of such an amount that the total amount from all sources, including any benefit and the value of any benefits in kind, received by the beneficiary for his own use in any year shall exceed the appropriate amount specified in clause 2 of Schedule 6.
-
-1938 No 7 s 35; 1964 No 37 s 12(1)
-
-<details><summary>Amendment history</summary>
-
-- Section 43 proviso: amended, on 1 April 1991, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
-
-</details>
+*\[Repealed\]*
 
 <a id="DLM361825"></a>
 
 #### 44 Medical examination of invalids
 
-(1) The chief executive may require an applicant for an invalid's benefit, or a person in receipt of an invalid's benefit, to submit himself or herself for examination by a medical practitioner or a psychologist. The medical practitioner or psychologist must be agreed for the purpose between the applicant or beneficiary and the chief executive, or, failing agreement, must be nominated by the chief executive.
-
-(2) The medical practitioner or psychologist must certify whether, in his or her opinion, the applicant or beneficiary is, or is not, or whether there is doubt about whether he or she is or is not, permanently and severely restricted in his or her capacity for work, or totally blind.
-
-(3) A certificate given under this section must state the grounds upon which the opinion is founded.
-
-(4) A certificate given under this section must, in the case of doubt referred to in subsection (2), and may, in any other case, indicate a date for review of the permanency, severity, or both, of the applicant's or beneficiary's sickness, injury, or disability.
-
 <details><summary>Amendment history</summary>
 
-- Section 44: replaced, on 1 September 1998, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 44: repealed, on 15 July 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361830"></a>
 
 #### 44A Beneficiary receiving invalid's benefit may establish whether open employment is sustainable
 
-(1) The purpose of this section is to encourage persons who are receiving an invalid's benefit to undertake open employment in order to establish whether they can sustain that employment and cease receiving that benefit.
-
-(2) This section applies to a person who—
-
-- (a) is receiving an invalid's benefit granted on the ground of permanent and severe restriction of capacity for work; and
-- (b) with the agreement of the chief executive, is undertaking open employment for a period agreed with the chief executive to establish whether he or she can sustain such employment.
-
-(3) The period of open employment agreed with the chief executive under subsection (2)(b) must not exceed 26 weeks but the anticipated duration of that employment may be for a longer period than the agreed period.
-
-(4) A person to whom subsection (2) applies does not lose his or her entitlement to an invalid's benefit by reason only of working 15 or more hours a week in open employment during the agreed period.
-
 <details><summary>Amendment history</summary>
 
-- Section 44A: inserted, on 1 July 2004, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 44A: repealed, on 15 July 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361832"></a>
 
@@ -3301,7 +3368,7 @@ provided that an allowance shall not be granted under this section of such an am
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 October 1986, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
+- Heading: repealed, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -3309,151 +3376,57 @@ provided that an allowance shall not be granted under this section of such an am
 
 #### 53A Right of appeal on medical grounds
 
-(1) If—
-
-- (a) any claim for a child disability allowance is declined on the grounds that the child is not a child with a serious disability within the meaning of subsections (1) and (2) of [section 39A](#DLM361659), or if any such allowance is cancelled on those grounds; or
-- (b) any claim for an invalid's benefit is declined on medical grounds or any such benefit is cancelled on medical grounds; or
-- (ba) any claim for a sickness benefit is declined on medical grounds or on grounds relating to a person's capacity for work, or a person's sickness benefit is cancelled on medical grounds or on grounds relating to the person's capacity for work; or
-- (bab) under [section 54DA(1)](#DLM3775306), the chief executive requires a sickness beneficiary to comply with the work test; or
-- (bac) under [section 54DA(3)](#DLM3775306), the chief executive confirms a requirement under section 54DA(1) (that a sickness beneficiary complies with the work test); or
-- (bb) *\[Repealed\]*
-- (c) *\[Repealed\]*
-- (d) *\[Repealed\]*
-- (da) under [section 60Q(7)](#DLM362513), the chief executive refuses to exempt a person receiving an invalid's benefit from the application of section 60Q; or
-- (e) any claim for a veteran's pension under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, on the grounds of the applicant's mental or physical infirmity, is declined, or any such pension is cancelled on those grounds—
-
-the applicant or beneficiary shall, at any time within 3 months after the decision of the chief executive has been communicated to that person or (if the Board considers there is good reason for the delay) within such further period as the Board may allow on application made either before or after the expiration of that period of 3 months, have a right of appeal to a Board.
-
-(1A) The Board referred to in subsection (1) is to comprise 3 members to be appointed by the chief executive for the particular purpose, being medical practitioners, rehabilitation professionals, or other persons having appropriate expertise in the fields of vocational training or vocational support for persons with sickness, injury, or disability.
-
-(2) On any appeal heard pursuant to subsection (1), the chief executive shall be bound by the decision of the Appeal Board.
-
-(3) In this section, **rehabilitation professional** means—
-
-- (a) a person professionally engaged in the rehabilitation of persons from sickness or accident or with disabilities; and
-- (b) a nurse; and
-- (c) an occupational therapist; and
-- (d) a physiotherapist; and
-- (e) a psychologist.
-
 <details><summary>Amendment history</summary>
 
-- Section 53A: inserted, on 1 October 1986, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-- Section 53A heading: amended, on 1 July 1993, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 53A(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 53A(1): amended, on 1 September 1998, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 53A(1): amended, on 17 September 1997, by [section 10(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 53A(1)(a): amended, on 1 September 1998, by [section 12(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 53A(1)(a): amended, on 1 September 1998, by [section 12(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 53A(1)(ba): replaced, on 1 October 1998, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 53A(1)(ba): amended, on 1 July 2001, by [section 15(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 53A(1)(ba): amended, on 1 July 2001, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 53A(1)(bab): inserted, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 53A(1)(bac): inserted, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 53A(1)(bb): repealed, on 8 March 2001, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 53A(1)(c): repealed, on 30 June 1993, by [section 5(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 53A(1)(d): repealed, on 17 November 2000, by [section 7(2)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 53A(1)(da): inserted, on 24 September 2007, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 53A(1)(e): inserted, on 17 September 1997, by[section 10(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 53A(1)(e): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 53A(1A): inserted, on 1 September 1998, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 53A(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 53A(3): replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Sections 53A: repealed, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
+*\[Repealed\]*
+
 ### Sickness benefits
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 15 July 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
 
 <a id="DLM361900"></a>
 
 #### 54 Sickness benefit: standard eligibility requirements
 
-(1) A person is entitled to a sickness benefit if he or she satisfies the criteria in subsections (2), (3), and (4), and—
-
-- (a) is not in full-time employment, is willing to undertake it, but because of sickness, injury, or disability is limited in his or her capacity to seek, undertake, or be available for full-time employment; or
-- (b) is in employment, but is losing earnings because, through sickness or injury, he or she is not actually working, or is working only at a reduced level.
-
-(2) An applicant for a sickness benefit—
-
-- (a) must be aged at least 18 years, in the case of an applicant without a dependent child:
-- (b) must be aged at least 19 years, in any other case.
-
-(3) An applicant for a sickness benefit must meet the residential requirements in [section 74AA](#DLM363796).
-
-(4) An applicant for a sickness benefit must have—
-
-- (a) no income; or
-- (b) an income of less than the amount that would fully abate the benefit.
-
-(5) Nothing in subsection (4) affects the entitlement of a person to receive a sickness benefit if, during a temporary period, the person has income sufficient to fully abate the benefit but otherwise fulfils the conditions of entitlement to the benefit.
-
-(6) For the purposes of subsection (1)(b), any payment made by a person to any other person who acts as his or her substitute during a period of sickness or injury may be treated as a loss of earnings by the first-mentioned person.
-
-(7) A person who is granted a benefit under this section (other than a person required to comply with the work test under [section 54DA(1)](#DLM3775306)) must—
-
-- (a) comply with a requirement under [section 60Q](#DLM362513); and
-- (b) comply with any other obligation arising under any of [sections 60Q to 60S](#DLM362513).
-
 <details><summary>Amendment history</summary>
 
-- Section 54: replaced, on 1 July 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 54(2): replaced, on 20 August 2012, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 54(3): replaced, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 54(7): inserted, on 24 September 2007, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 54(7): amended, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 54: repealed, on 15 July 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361911"></a>
 
 #### 54A Sickness benefit: grounds of hardship
 
-(1) The chief executive may grant a sickness benefit under [section 54](#DLM361900) to a person who meets the criteria in subsections (1) and (2) of that section, but who does not meet the other criteria set out in that section, if—
-
-- (a) the person is suffering hardship; and
-- (b) the person is not qualified to receive any other benefit; and
-- (c) the person is unable to earn sufficient income to support the person and his or her spouse or partner and any dependent children.
-
-(2) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 54A: replaced, on 1 July 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 54A(1)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 54A(2): repealed, on 20 August 2012, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 54A: repealed, on 15 July 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361919"></a>
 
 #### 54B Sickness benefit: medical examinations
 
-(1) A person who applies for a sickness benefit must include in the application a certificate by—
-
-- (a) a medical practitioner; or
-- (b) a dentist (in respect of a condition that is within the ambit of his or her profession); or
-- (c) a midwife (in respect of a pregnancy, childbirth, or any related condition that is within the ambit of his or her profession); or
-- (d) a health practitioner of a kind specified in regulations made under [section 132](#DLM365893) (in respect of a condition within the ambit of his or her scope of practice).
-
-(2) The certificate under subsection (1) must—
-
-- (a) certify that the applicant's capacity for work is affected by sickness, injury, or disability; and
-- (b) indicate the nature of the sickness, injury, or disability, the extent to which the applicant's capacity for work is affected by it, and the length of time that effect is likely to last; and
-- (c) contain such other particulars as the chief executive may require.
-
-(3) The chief executive may at any time require an applicant for a sickness benefit or a sickness beneficiary to submit himself or herself for examination by a medical practitioner or psychologist. The medical practitioner or psychologist must be agreed for the purpose between the applicant or beneficiary and the chief executive or, failing agreement, must be nominated by the chief executive.
-
-(4) A medical practitioner or psychologist who conducts an examination under subsection (3) must prepare a report that states whether the applicant's or beneficiary's capacity for work is affected by sickness, injury, or disability, and how long that effect is likely to continue; and must send a copy of the report to the chief executive.
-
 <details><summary>Amendment history</summary>
 
-- Section 54B: inserted, on 1 July 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 54B(1)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 54B(1)(c): amended, on 27 September 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 54B(1)(c): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 54B(1)(d): inserted, on 27 September 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 54B: repealed, on 15 July 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361922"></a>
 
@@ -3471,95 +3444,49 @@ the applicant or beneficiary shall, at any time within 3 months after the decisi
 
 #### 54D Rates of sickness benefit
 
-(1) A sickness benefit must be paid to a sickness beneficiary at the appropriate rate in [Schedule 9](#DLM366597).
-
-(2) *\[Repealed\]*
-
-(3) If no payment is made under this section in respect of the spouse or partner of a sickness beneficiary, the chief executive may increase the rate of sickness benefit payable to the beneficiary by an amount not exceeding the amount specified in clause 2 of Schedule 9 in respect of any person who for the time being has the care of the home of the beneficiary.
-
-(4) An applicant is entitled to be paid the rate in clause 5 of Schedule 9 during any period when the applicant's spouse or partner is ineligible for a benefit because of—
-
-- (a) the application of [section 60H](#DLM362182) (which relates to voluntary unemployment or loss of employment through misconduct, etc); or
-- (b) a strike, either by himself or herself, or by fellow members of the same union at the same place of employment.
-
 <details><summary>Amendment history</summary>
 
-- Section 54D: inserted, on 1 July 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 54D(1): amended, on 27 September 2010, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 54D(2): repealed, on 27 September 2010, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 54D(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 54D(4): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 54D: repealed, on 15 July 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3775306"></a>
 
 #### 54DA Sickness beneficiary may be required to comply with work test
 
-(1) The chief executive may, by notice in writing, require a person who is granted a sickness benefit under [section 54](#DLM361900) to comply with the work test from a date specified in the notice if the chief executive, having regard to the certificate and any report obtained under [section 54B](#DLM361919), is satisfied that the person has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work.
-
-(2) The date specified in a notice under subsection (1),—
-
-- (a) in the case of a new grant of the benefit, may be the date on which the benefit is first paid; but
-- (b) in any case, must not be a date before the date on which the chief executive reasonably considers the person will receive the notice.
-
-(3) The chief executive may at any time, whether on the application of the person or otherwise, review a requirement under subsection (1) and may confirm or revoke it.
-
 <details><summary>Amendment history</summary>
 
-- Section 54DA: inserted, on 2 May 2011, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 54DA: repealed, on 15 July 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361928"></a>
 
 #### 54E Obligations of spouse or partner of sickness beneficiary
 
-From the time that payment of the sickness benefit commences, the spouse or partner of a person granted a sickness benefit at a work-test married rate—
-
-- (a) must comply with—
-  - (i) a requirement under [section 60Q](#DLM362513); and
-  - (ii) any other obligation arising under any of [sections 60Q](#DLM362513) to [60S](#DLM362517); or
-- (b) if he or she is a work-tested spouse or partner, must comply with the work test.
-
 <details><summary>Amendment history</summary>
 
-- Section 54E: replaced, on 24 September 2007, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 54E: repealed, on 15 July 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361932"></a>
 
 #### 54F Transfer from community wage to sickness benefit on 1 July 2001
 
-(1) This section applies to a person who, immediately before 1 July 2001, was—
-
-- (a) in receipt of a community wage on the ground of the person's sickness, injury, or disability; and
-- (b) either—
-  - (i) was fulfilling the conditions of entitlement to the community wage on that ground; or
-  - (ii) was eligible to be granted a community wage on that ground under former [section 90](#DLM365149).
-
-(2) On 1 July 2001, in relation to a person to whom this section applies,—
-
-- (a) the community wage becomes a sickness benefit as if it were granted under [section 54](#DLM361900); and
-- (b) the person ceases to be subject to the work test; and
-- (c) any sanctions to which the person was subject under any of former [sections 115](#DLM365386), [116](#DLM365391), or [118](#DLM365402) cease to apply.
-
-(3) For the avoidance of doubt, the operation of subsection (2) does not affect—
-
-- (a) the rate of benefit paid to the person and his or her spouse (if any); and
-- (b) in relation to the person's spouse, any of the following:
-  - (i) the requirements of [section 54E](#DLM361928):
-  - (ii) any exemption from the work test under [section 105](#DLM365312):
-  - (iii) a sanction under any of former [sections 115 to 118](#DLM365386) applying to the spouse.
-
-(4) In this section, **former section** means a section of this Act as it was before 1 July 2001.
-
 <details><summary>Amendment history</summary>
 
-- Section 54F: inserted, on 1 July 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 54F: repealed, on 15 July 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM361935"></a>
 
@@ -3597,14 +3524,6 @@ From the time that payment of the sickness benefit commences, the spouse or part
 
 *\[Repealed\]*
 
-### Unemployment benefits
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 1 October 1998, pursuant to [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-
-</details>
-
 <a id="DLM361955"></a>
 
 #### 58 Unemployment benefits
@@ -3640,14 +3559,6 @@ From the time that payment of the sickness benefit commences, the spouse or part
 </details>
 
 *\[Repealed\]*
-
-### Young job seekers' allowances
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 1 October 1998, pursuant to [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-
-</details>
 
 <a id="DLM361984"></a>
 
@@ -3897,11 +3808,13 @@ From the time that payment of the sickness benefit commences, the spouse or part
 
 *\[Repealed\]*
 
-### Further conditions of benefits
+<a id="DLM5468368"></a>
+
+## Part 1F Administration: further conditions of benefits, and obligations on beneficiaries
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 April 1997, by section 16 of the Social Security Amendment Act 1996 (1996 No 20).
+- Part 1F heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -3923,15 +3836,25 @@ The purpose of sections 60GAE and 60GAF is to improve the financial and social o
 
 (1) This section applies to a person (the **beneficiary parent**) who (whether or not by having given birth) becomes a caregiver, or the principal caregiver, of a dependent child (an **additional dependent child**) while the person—
 
-- (a) is receiving a domestic purposes benefit, an invalid's benefit, a sickness benefit, an unemployment benefit, a widow's benefit, or an emergency benefit (whether in his or her own right, or as the spouse or partner of the person granted the benefit); and
+- (a) is receiving sole parent support, a supported living payment, jobseeker support, or an emergency benefit (whether in his or her own right, or as the spouse or partner of the person granted the benefit); and
 - (b) is already a caregiver, or the principal caregiver, of a dependent child or children.
 
-(2) An additional dependent child aged 1 or over must not be included in the determination for the purposes of the definitions of **part-time work-tested beneficiary**, **work-tested domestic purposes beneficiary**, **work-tested spouse or partner**, and **work-tested widow’s beneficiary** in [section 3(1)](#DLM359124) and [section 60Q(1)](#DLM362504) of—
+(1A) Subsection (1) does not apply to a person at a time when—
+
+- (a) there is in force under [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 an order declaring that the provisions contained in an agreement or convention with the government of another country set out in a schedule to the order have force and effect so far as they relate to New Zealand; and
+- (b) he or she is ordinarily resident in that country.
+
+(2) An additional dependent child aged 1 or over must not be included in the determination for the purposes of the definitions of **part-time work-tested beneficiary**, **work-tested sole parent support beneficiary**, and **work-tested spouse or partner** in [section 3(1)](#DLM359124) and [section 60Q(1)](#DLM362504) or for the purposes of [section 20D(1)(c)](#DLM5468358) (which relates to eligibility for sole parent support) of—
 
 - (a) the age of the youngest dependent child of the beneficiary parent concerned; and
 - (b) whether the beneficiary parent concerned has a dependent child or children under 5 or 14 (and if so, how many).
 
 (3) Subsection (2) may apply to 2 or more additional dependent children of the same beneficiary parent.
+
+(3A) In applying subsection (2) to a beneficiary of a kind specified in one of the following paragraphs for the purposes only of [section 20D(1)(c)](#DLM5468358) (which relates to eligibility for sole parent support), “An additional dependent child aged 1 or over” must be read as “An additional dependent child at all times after that child is born”:
+
+- (a) a beneficiary transferred to jobseeker support by [clause 2(11)](#DLM5502382) of Schedule 32:
+- (b) a beneficiary whose sole parent support under [section 20D](#DLM5468358) expired on the date that the beneficiary's youngest dependent child turned 14 years old, and has been replaced with jobseeker support, under [section 20H](#DLM5468362).
 
 (4) The chief executive may apply this section in relation to any dependent child or children of whom a person who already has any dependent child or children becomes a caregiver, or the principal caregiver, if satisfied that—
 
@@ -3945,6 +3868,16 @@ The purpose of sections 60GAE and 60GAF is to improve the financial and social o
 <details><summary>Amendment history</summary>
 
 - Section 60GAE: inserted, on 15 October 2012, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 60GAE(1)(a): amended, on 15 July 2013, by [section 71(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60GAE(1)(a): amended, on 15 July 2013, by [section 85(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60GAE(1)(a): amended, on 15 July 2013, by [section 96(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60GAE(1)(a): amended, on 15 July 2013, by [section 113(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60GAE(1)(a): amended, on 15 July 2013, by [section 128(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60GAE(1A): inserted, on 15 July 2013, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60GAE(2): amended, on 15 July 2013, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60GAE(2): amended, on 15 July 2013, by [section 71(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60GAE(2): amended, on 15 July 2013, by [section 71(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60GAE(3A): inserted, on 15 July 2013, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -3960,6 +3893,34 @@ The chief executive may refrain (for any period he or she thinks fit) from apply
 <details><summary>Amendment history</summary>
 
 - Section 60GAF: inserted, on 15 October 2012, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+
+</details>
+
+<a id="DLM5470820"></a>
+
+#### 60GAG Obligations to work with contracted service providers
+
+(1) A person who is receiving in his or her own right, or as the spouse or partner of the person granted the benefit concerned, an emergency benefit, sole parent support, supported living payment, or jobseeker support, is subject to the following obligations:
+
+- (a) when required by the chief executive, to attend and participate in any interview with a contracted service provider specified by the chief executive:
+- (b) when required by the chief executive, to attend and participate in any assessment of the person undertaken on behalf of the chief executive by a contracted service provider specified by the chief executive:
+- (c) when required by the chief executive, to co-operate with a contracted service provider specified by the chief executive in facilitating the provision of the services that the provider has been contracted to provide in relation to the person’s obligations under all or any of the following:
+  - (i) [section 60Q](#DLM362504) (work preparation obligations):
+  - (ii) [section 60RA(3)](#DLM5470842) (social obligations):
+  - (iii) conditions (subject to which an emergency benefit is granted or continued) that the chief executive thinks fit to impose, or determines, under [section 61(1) or (3)](#DLM362536):
+  - (iv) [section 102A](#DLM365297) (work test obligations):
+- (d) when required by the chief executive, to report to a contracted service provider specified by the chief executive on the person's compliance with the person's obligations under this Act as often as, and in the manner that, the provider reasonably requires.
+
+(2) The chief executive must take reasonable and appropriate steps to make every person on whom obligations are imposed under subsection (1) aware of—
+
+- (a) those obligations; and
+- (b) the consequences of failure to comply with those obligations.
+
+(3) A person who fails without a good and sufficient reason to comply with an obligation imposed on the person under subsection (1) is subject to the sanctions under [section 117](#DLM365398).
+
+<details><summary>Amendment history</summary>
+
+- Section 60GAG: inserted, on 15 July 2013, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -3998,8 +3959,8 @@ The chief executive may refrain (for any period he or she thinks fit) from apply
 (2) This section applies to a person who is—
 
 - (a) a person who is an applicant for a benefit if, on the grant of the benefit, he or she would be a work-tested beneficiary; or
-- (ab) a person who is an applicant for a sickness benefit if the chief executive would be able to require him or her to comply with the work test under [section 54DA(1)](#DLM3775306) from the date on which the benefit is first paid; or
-- (b) a person who is the spouse or partner of an applicant for a married rate of benefit, if, on the grant of the benefit, he or she would be a work-tested spouse or partner; or
+- (ab) a person who is an applicant for jobseeker support on the ground of sickness, injury, or disability if, on the grant of that benefit, the chief executive would be able to determine, under [section 88F(2)](#DLM5478534), that the person has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work (as defined in section 3(1)); or
+- (b) a person who is the spouse or partner of an applicant for a couple rate of benefit, if, on the grant of the benefit, he or she would be a work-tested spouse or partner; or
 - (c) a work-tested beneficiary.
 
 (3) This section applies if the chief executive is satisfied that a person referred to in subsection (2)—
@@ -4034,7 +3995,8 @@ The chief executive may refrain (for any period he or she thinks fit) from apply
 - Section 60H(1) **regular**: repealed, on 1 October 1998, by [section 29(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 60H(1) **scheme**: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(2): replaced, on 1 October 1998, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 60H(2)(ab): inserted, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60H(2)(ab): replaced, on 15 July 2013, by [section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60H(2)(b): amended, on 15 July 2013, by [section 64(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 60H(2)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 60H(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(4): replaced, on 1 October 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
@@ -4052,27 +4014,13 @@ The chief executive may refrain (for any period he or she thinks fit) from apply
 
 #### 60HA Work preparation exercise
 
-(1) The chief executive may request a person to whom this section applies—
-
-- (a) to participate in 1 mandatory interview each year until the person is required to comply with the work test; and
-- (b) to participate in 1 activity under subsection (2)(b), but only in the year before the date that the person's youngest dependent child attains the particular age giving rise to an obligation on that person to comply with the work test.
-
-(2) A **work preparation exercise** is either or both of the following:
-
-- (a) a mandatory interview by or on behalf of the chief executive:
-- (b) an activity, set by the chief executive, for the purpose of preparing a person for employment.
-
-(3) This section applies to a beneficiary who is required under this Act to comply with a request under this section.
-
-(4) The chief executive may not make a request under subsection (1)(b) to a person who is granted a domestic purposes benefit under [section 27G](#DLM361308).
-
-(5) If a person fails without good and sufficient reason to comply with a request under this section, the chief executive must apply the appropriate penalty under this Act for a failure to comply with a request under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 60HA: replaced, on 1 February 1999, by [section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60HA: repealed, on 15 July 2013, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM362318"></a>
 
@@ -4300,17 +4248,29 @@ The purposes of [section 60Q](#DLM362513) are—
 
 (1) This section applies to every person (other than a person who is a work-tested beneficiary or is for the time being exempted under [section 105](#DLM365312)) who—
 
-- (a) is the recipient of a benefit under [section 21](#DLM361067) (the widow's benefit) and has a youngest dependent child under the age of 5 years; or
-- (b) is the recipient of a benefit under [section 27B](#DLM361221) (the domestic purposes benefit for solo parents) and has a youngest dependent child under the age of 5 years; or
+- (a) is the recipient of a benefit under [section 20D](#DLM5468358) (sole parent support) and has a youngest dependent child under the age of 5 years; or
+- (b) *\[Repealed\]*
+- (ba) is a sole parent with a dependent child under the age of 1 year, and is a recipient of a benefit under [section 88B](#DLM5478527) (jobseeker support) instead of a benefit under [section 20D](#DLM5468358) (sole parent support) solely because that child is an additional dependent child (within the meaning of [section 60GAE(1)](#DLM4807663)); or
+- (bb) is the recipient of a benefit under [section 40B](#DLM361695) (supported living payment on the ground of sickness, injury, disability, or total blindness) if the chief executive is satisfied that the person has the capacity to comply with obligations under subsection (3); or
+- (bc) is the recipient of a benefit under [section 40D](#DLM5469766) (supported living payment on the ground of caring for patient requiring care) if the chief executive is satisfied that the person has the capacity to comply with requirements under subsection (3); or
 - (c) is the spouse or partner of a person who—
-  - (i) is the recipient of an emergency benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit; and
+  - (i) is the recipient of an emergency benefit, a supported living payment, or jobseeker support; and
   - (ii) has a youngest dependent child aged under 5 years.
 
-(2) A person to whom this section applies has a general obligation to take all steps that are reasonably practicable in his or her particular circumstances to prepare for employment and (in particular) an obligation to comply with any requirement under subsection (3).
+(1A) This section also applies (despite subsection (1)) to a person who—
 
-(3) The chief executive may, from time to time, require a person to whom this section applies—
+- (a) is a work-tested beneficiary (other than one to whom subsection (1)(ba) applies); and
+- (b) has been granted under [section 88I](#DLM5478537) a deferral of the person's work test obligations.
+
+(1B) The chief executive may require a recipient of a benefit under [section 40B](#DLM361695) or [40D](#DLM5469766) to attend and participate in an interview with an officer of the department, or other person on behalf of the chief executive, for the purpose of helping the chief executive to determine under subsection (1)(bb) or (bc) whether the recipient has the capacity to comply with obligations under subsection (3).
+
+(2) A person to whom this section applies (other than a person to whom subsection (1)(bb) or (bc) applies) has a general obligation to take all steps that are reasonably practicable in his or her particular circumstances to prepare for employment and (in particular) an obligation to comply with any requirement under subsection (3).
+
+(3) The chief executive may, from time to time, require a person to whom this section applies (including, without limitation, a person to whom subsection (1)(bb) or (bc) applies)—
 
 - (a) to undertake planning for employment:
+- (aa) to attend and participate in an interview (other than one for the purpose specified in subsection (1B)) with an officer of the department or other person on behalf of the chief executive:
+- (ab) to report to the department or to any other person acting on behalf of the chief executive on the person's compliance with the person's obligations under this section as often as, and in the manner that, the chief executive reasonably requires:
 - (b) to participate in or undertake (as the case requires) any of the following activities specified by the chief executive that the chief executive considers suitable to improve his or her work-readiness or prospects for employment:
   - (i) a work assessment:
   - (ii) a programme or seminar to increase particular skills or enhance motivation:
@@ -4322,6 +4282,20 @@ The purposes of [section 60Q](#DLM362513) are—
 <details><summary>Amendment history</summary>
 
 - Section 60Q: replaced, on 15 October 2012, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 60Q(1)(a): amended, on 15 July 2013, by [section 72(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(1)(b): repealed, on 15 July 2013, by [section 72(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(1)(ba): inserted, on 15 July 2013, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(1)(bb): inserted, on 15 July 2013, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(1)(bc): inserted, on 15 July 2013, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(1)(c)(i): amended, on 15 July 2013, by [section 96(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(1)(c)(i): amended, on 15 July 2013, by [section 113(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(1)(c)(i): amended, on 15 July 2013, by [section 128(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(1A): inserted, on 15 July 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(1B): inserted, on 15 July 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(2): amended, on 15 July 2013, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(3): amended, on 15 July 2013, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(3)(aa): inserted, on 15 July 2013, by [section 25(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60Q(3)(ab): inserted, on 15 July 2013, by [section 25(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -4337,6 +4311,114 @@ The chief executive must take reasonable and appropriate steps to make every per
 <details><summary>Amendment history</summary>
 
 - Section 60R: replaced, on 15 October 2012, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+
+</details>
+
+<a id="DLM5470842"></a>
+
+#### 60RA Social obligations of certain beneficiaries with dependent children
+
+(1) This section applies to a person if the person—
+
+- (a) is a person with 1 or more dependent children; and
+- (b) is the person granted a benefit that is jobseeker support, sole parent support, a supported living payment, or an emergency benefit, or is the spouse or partner of (whether or not receiving all or any of the benefit instead of, or as well as) that person; and
+- (c) is not a young person on whom obligations are placed under [section 171(1) or (2)](#DLM4686088).
+
+(2) A dependent child (as defined in [section 3(1)](#DLM359124)) of a person granted a benefit described in subsection (1)(b) is (despite section 3) for the purposes of this section and of all related provisions in this Act (for example, for the purposes of [section 60RC](#DLM5470847)) also a dependent child of that person’s spouse or partner (if any).
+
+(3) A person to whom this section applies has the following social obligations:
+
+- (a) to take all reasonable steps to ensure that every dependent child aged 3 years or more but less than 5 years and who is not enrolled at and regularly attending a registered school (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) is—
+  - (i) enrolled in a recognised early childhood education programme (as defined in [section 60RAB(1)](#DLM5470843)); and
+  - (ii) attending that programme to the minimum extent prescribed, or otherwise in the manner prescribed, for the purposes of this subparagraph by regulations made under [section 132](#DLM361628); and
+- (b) to take all reasonable steps to ensure that every dependent child aged 5 years or more but less than 6 years, and who is not a dependent child in respect of whom the person would qualify for an exemption from some or all of the person's work test obligations on the active teaching out of school grounds in [section 60RAB(2)](#DLM5470843), is—
+  - (i) enrolled in a recognised early childhood education programme (as defined in [section 60RAB(1)](#DLM5470843)) and attending that programme to the minimum extent prescribed, or otherwise in the manner prescribed, for the purposes of this subparagraph by regulations made under [section 132](#DLM365893); or
+  - (ii) enrolled at a registered school (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) and regularly attending that registered school; and
+- (c) to take all reasonable steps to ensure that every dependent child aged 6 years or more but less than 16 years is (except insofar as the child is excepted or exempted from the requirements of [sections 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989)—
+  - (i) enrolled at a registered school (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act); and
+  - (ii) regularly attending that registered school; and
+- (d) to take all reasonable steps to ensure that every dependent child is enrolled with a primary health care provider (for example, a primary health organisation, or a medical practitioner whose scope of practice is or includes general practice); and
+- (e) to take all reasonable steps to ensure that every dependent child under the age of 5 years is up to date with core checks (as defined in [section 60RAB(4)](#DLM5470843)) under—
+  - (i) the programme that immediately before 15 July 2013 was known as Well Child; or
+  - (ii) any similar programme established in its place; and
+- (f) when required by the chief executive, to attend and participate in any interview with an officer of the department or other person on behalf of the chief executive; and
+- (g) when required by the chief executive, to report to the department or to any other person acting on behalf of the chief executive on the person's compliance with the person's social obligations as often as, and in the manner that, the chief executive reasonably requires.
+
+<details><summary>Amendment history</summary>
+
+- Section 60RA: inserted, on 15 July 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5470843"></a>
+
+#### 60RAB Social obligations: definitions, work test obligations exemption grounds, and regulations
+
+(1) **Recognised early childhood education programme**, in [section 60RA](#DLM5470842) and this section, means—
+
+- (a) an approved early childhood education programme (as defined for the purposes of [section 60RA(3)](#DLM5470842) in regulations made under [section 132AC](#DLM366008)); or
+- (b) an early childhood education programme approved by the chief executive having regard to all relevant approval criteria (if any) prescribed for the purposes of this paragraph in any general or special directions given to the chief executive in writing by the Minister under [section 5](#DLM360741); or
+- (c) a programme of early childhood education provided by a school that is currently designated under [section 152(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 as a correspondence school.
+
+(2) The active teaching out of school grounds mentioned in [section 60RA(3)(b)](#DLM5470842) on which a person to whom section 60RA applies would qualify for an exemption from some or all of the person's work test obligations in respect of a dependent child (aged 5 years or more but less than 6 years) of the person, are the grounds specified in—
+
+- (a) [regulation 6(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) of the Social Security (Exemptions under Section 105) Regulations 1998; or
+- (b) an enactment that, with or without modification, replaces, or that corresponds to, that enactment.
+
+(3) Regulations made under [section 132](#DLM365893) that prescribe, for the purposes of [section 60RA(3)(a)(ii) and (b)(i)](#DLM5470842), the minimum extent of, or other required manner of, attending a recognised early childhood education programme may, without limitation,—
+
+- (a) prescribe, for all or any recognised early childhood programmes, target numbers of hours of attendance:
+- (b) prescribe different minimum numbers of hours of attendance for all or any different recognised early childhood programmes.
+
+(4) **Core check**, for a child and a programme to which [section 60RA(3)(e)](#DLM5470842) applies, means a check—
+
+- (a) of the child's health and well-being; and
+- (b) done under, and identified in contract or funding arrangements as an essential part of, the programme; and
+- (c) funded, directly or indirectly, through Vote Health.
+
+<details><summary>Amendment history</summary>
+
+- Section 60RAB: inserted, on 15 July 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5470846"></a>
+
+#### 60RB Social obligations: department must explain requirements
+
+The chief executive must take reasonable and appropriate steps to make every beneficiary who has social obligations under [section 60RA(3)](#DLM5470842) aware of—
+
+- (a) the beneficiary's social obligations under [section 60RA(3)](#DLM5470842); and
+- (b) the consequences of failure to comply with them.
+
+<details><summary>Amendment history</summary>
+
+- Section 60RB: inserted, on 15 July 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5470847"></a>
+
+#### 60RC Social obligations: sanctions for failures to comply
+
+(1) A beneficiary who fails without good and sufficient reason to comply with a social obligation is, except as provided in subsections (2) and (3), subject to the sanctions in [section 117](#DLM365398).
+
+(2) A beneficiary's failure to comply with the social obligation in [section 60RA(3)(c)](#DLM5470842) (which relates to specified dependent children being enrolled at and regularly attending a registered school) cannot be the subject of sanctions under [section 117](#DLM365398) if that failure is the subject of a prosecution commenced against the beneficiary, and not withdrawn before it is finally determined, for an offence against—
+
+- (a) [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (failure to enrol); or (as the case requires)
+- (b) [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (irregular attendance).
+
+(3) Before giving the beneficiary a notice under [section 113](#DLM365374), and imposing a sanction under [section 117](#DLM365398), for a beneficiary's failure to comply with a social obligation under [section 60RA(3)](#DLM5470842), the chief executive must first be satisfied that, on at least 3 previous occasions, the department has had communication (of any kind, and in any manner) with the beneficiary in respect of the beneficiary's compliance with, or an actual or potential failure of the beneficiary to comply with, any social obligation of the beneficiary.
+
+(4) This subsection applies to a beneficiary on whom sanctions in [section 117](#DLM365398) have been imposed in respect of a failure by the beneficiary without good and sufficient reason to comply with a social obligation.
+
+(5) The chief executive may give a beneficiary to whom subsection (4) applies a notice (to be delivered in accordance with [section 86J](#DLM364887)) to the effect that the department is to intensify its case management support in respect of the beneficiary.
+
+(6) A beneficiary to whom a notice under subsection (5) has been delivered in accordance with [section 86J](#DLM364887) must, when required by the chief executive, attend and participate in any interview with an officer of the department.
+
+<details><summary>Amendment history</summary>
+
+- Section 60RC: inserted, on 15 July 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -4436,7 +4518,15 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 *\[Repealed\]*
 
-### Emergency benefits
+<a id="DLM5468369"></a>
+
+## Part 1G Emergency benefits
+
+<details><summary>Amendment history</summary>
+
+- Part 1G heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
 
 <a id="DLM362536"></a>
 
@@ -4445,27 +4535,19 @@ The chief executive must take reasonable and appropriate steps to make every per
 (1) The chief executive may, in the chief executive's discretion and subject to such conditions as the chief executive thinks fit to impose, grant an emergency benefit under this Act on account of hardship to any person who satisfies the following conditions, namely:
 
 - (a) that by reason of age, or of physical or mental disability, or of domestic circumstances, or for any other reason, he is unable to earn a sufficient livelihood for himself and his dependants (if any); and
-- (b) that he is not qualified to be granted any benefit:
+- (b) that he is not qualified to be granted a main benefit under this Act, New Zealand superannuation, or a veteran's pension:
 
-provided that the chief executive may at any time, in the chief executive's discretion, grant an emergency benefit instead of or in substitution for an invalid's benefit, a domestic purposes benefit, a widow's benefit, or an unemployment benefit or a sickness benefit:
+provided that the chief executive may at any time, in the chief executive's discretion, grant an emergency benefit instead of or in substitution for a supported living payment, sole parent support, or jobseeker support:
 
-provided also that, where the chief executive is of the opinion that a person applying for or in receipt of an invalid's benefit, a domestic purposes benefit, a widow's benefit, or an unemployment benefit or a sickness benefit should undergo a course of training in any occupation, or should submit himself for examination at any medical or psychological clinic, or should receive any medical or other treatment, or should undergo any course of training for the improvement of his physical or mental capacities, or should do any work required of him, or should take more adequate steps to secure suitable employment, the chief executive may, in the chief executive's discretion, grant an emergency benefit instead of or in substitution for an invalid's benefit, a domestic purposes benefit, a widow's benefit, an independent youth benefit, or an unemployment benefit or a sickness benefit; and in any such case the grant or continuance of the emergency benefit may be made subject to the condition that he shall comply with the requirements of the chief executive in respect of any such matters.
+provided also that, where the chief executive is of the opinion that a person applying for or in receipt of a supported living payment, sole parent support, or jobseeker support should undergo a course of training in any occupation, or should submit himself for examination at any medical or psychological clinic, or should receive any medical or other treatment, or should undergo any course of training for the improvement of his physical or mental capacities, or should do any work required of him, or should take more adequate steps to secure suitable employment, the chief executive may, in the chief executive's discretion, grant an emergency benefit instead of or in substitution for a supported living payment, sole parent support, or jobseeker support; and in any such case the grant or continuance of the emergency benefit may be made subject to the condition that he shall comply with the requirements of the chief executive in respect of any such matters.
 
-(1A) Where the chief executive is considering granting an emergency benefit on the grounds of hardship under subsection (1), the chief executive must first consider whether to grant a sickness benefit under [section 54A](#DLM361911) or an unemployment benefit under [section 90](#DLM365149) or a youth payment under [section 161](#DLM4686076) or a young parent payment under [section 167](#DLM4686083).
+(1A) Where the chief executive is considering granting an emergency benefit on the grounds of hardship under subsection (1), the chief executive must first consider whether to grant jobseeker support under [section 88C](#DLM5478530) or a youth payment under [section 161](#DLM4686076) or a young parent payment under [section 167](#DLM4686083).
 
-(1B) This subsection applies to a person if, after the commencement of this subsection and before 15 July 2013, the person is aged 65 years old or older and is receiving a benefit under this Act that is not—
+(1B) *\[Repealed\]*
 
-- (a) a domestic purposes benefit for care of the sick or infirm; or
-- (b) an emergency benefit; or
-- (c) an invalid’s benefit; or
-- (d) temporary additional support.
+(1C) *\[Repealed\]*
 
-(1C) The chief executive may cancel the benefit being received by a person to whom subsection (1B) applies and grant the person instead an emergency benefit payable at the same rate of benefit as the benefit the person was receiving.
-
-(1D) In exercising the power given by subsection (1C), the chief executive is not required to—
-
-- (a) exercise discretion; or
-- (b) determine whether the person would meet the requirements in subsection (1) for an emergency benefit.
+(1D) *\[Repealed\]*
 
 (2) The rate of the emergency benefit shall, in each case, be in the discretion of the chief executive, but, except in any case where the beneficiary is receiving medical or other treatment, shall not exceed the rate to which the beneficiary would be entitled if he were qualified to receive such other benefit as in the opinion of the chief executive is analogous to the emergency benefit.
 
@@ -4481,26 +4563,49 @@ provided also that, where the chief executive is of the opinion that a person ap
 - Section 61(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61(1): amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 61(1): amended, on 6 September 1971, by section 2(1) of the Social Security Amendment Act 1971 (1971 No 8).
+- Section 61(1)(b): amended, on 15 July 2013, by [section 61(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61(1)(b): amended, on 1 March 1991, by [section 17(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 61(1) first proviso: amended, on 15 July 2013, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) first proviso: amended, on 15 July 2013, by [section 96(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) first proviso: amended, on 15 July 2013, by [section 113(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) first proviso: amended, on 15 July 2013, by [section 128(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61(1) first proviso: amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 61(1) first proviso: amended, on 1 July 2001, by [section 15(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 61(1) first proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 61(1) first proviso: amended, on 1 October 1998, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19)
 - Section 61(1) first proviso: amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 61(1) second proviso: amended, on 15 July 2013, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) second proviso: amended, on 15 July 2013, by [section 96(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) second proviso: amended, on 15 July 2013, by [section 113(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) second proviso: amended, on 15 July 2013, by [section 128(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61(1) second proviso: amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 61(1) second proviso: amended, on 1 July 2001, by [section 15(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 61(1) second proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 61(1) second proviso: amended, on 1 October 1998, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61(1) second proviso: amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 61(1A): inserted, on 1 October 1998, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61(1A): amended, on 15 July 2013, by [section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1A): amended, on 15 July 2013, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1A): amended, on 15 July 2013, by [section 128(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61(1A): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 61(1A): amended, on 1 July 2001, by [section 15(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 61(1B): inserted, on 17 April 2013, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61(1C): inserted, on 17 April 2013, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61(1D): inserted, on 17 April 2013, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1B): repealed, on 15 July 2013, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1C): repealed, on 15 July 2013, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1D): repealed, on 15 July 2013, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61(3): amended, on 6 September 1971, by section 2(2) of the Social Security Amendment Act 1971 (1971 No 8).
+
+</details>
+
+<a id="DLM5470890"></a>
+
+#### 61AA Social obligations of person granted emergency benefit
+
+A person must comply with the person's social obligations under [section 60RA(3)](#DLM5470842) if the person—
+
+- (a) is a person with 1 or more dependent children; and
+- (b) is a person granted a benefit that is an emergency benefit; and
+- (c) is not a young person on whom obligations are placed under [section 171(1) or (2)](#DLM4686088).
+
+<details><summary>Amendment history</summary>
+
+- Section 61AA: inserted, on 15 July 2013, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -4510,12 +4615,12 @@ provided also that, where the chief executive is of the opinion that a person ap
 
 (1) This section applies to—
 
-- (a) the spouse or partner of a person granted an emergency benefit at a work-test married rate; or
+- (a) the spouse or partner of a person granted an emergency benefit at a work-test couple rate; or
 - (b) a person (being a person who is under the age of 60) granted an emergency benefit under regulations made under [section 155](#DLM366354).
 
-(1A) The chief executive may, by notice in writing, require the spouse or partner of a person granted an emergency benefit at a work-test married rate to comply with the work test if the chief executive is satisfied that it is appropriate and reasonable to require that spouse or partner to seek, undertake, and be available for—
+(1A) The chief executive may, by notice in writing, require the spouse or partner of a person granted an emergency benefit at a work-test couple rate to comply with the work test if the chief executive is satisfied that it is appropriate and reasonable to require that spouse or partner to seek, undertake, and be available for—
 
-- (a) part-time work, in the case of a spouse or partner whose youngest dependent child is aged 6 or older but under 18 years; or
+- (a) part-time work, in the case of a spouse or partner whose youngest dependent child is aged 5 or older but under 18 years; or
 - (b) full-time employment, in any other case.
 
 (2) A person to whom this section applies—
@@ -4525,14 +4630,24 @@ provided also that, where the chief executive is of the opinion that a person ap
   - (ii) any other obligation arising under any of [sections 60Q to 60S](#DLM362513); or
 - (b) if he or she is a work-tested spouse or partner, must comply with the work test.
 
+(3) A person must comply with the person's social obligations under [section 60RA(3)](#DLM5470842) if the person—
+
+- (a) is a person with 1 or more dependent children; and
+- (b) is the spouse or partner of (whether or not receiving all or any of the benefit instead of, or as well as) a person granted a benefit that is an emergency benefit; and
+- (c) is not a young person on whom obligations are placed under [section 171(1) or (2)](#DLM4686088).
+
 <details><summary>Amendment history</summary>
 
 - Section 61A: inserted, on 1 February 1999, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61A heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61A(1)(a): amended, on 15 July 2013, by [section 64(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61A(1)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61A(1)(b): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 61A(1A): inserted, on 27 September 2010, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 61A(1A): amended, on 15 July 2013, by [section 64(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61A(1A)(a): amended, on 15 July 2013, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61A(2): replaced, on 24 September 2007, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 61A(3): inserted, on 15 July 2013, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -4547,6 +4662,16 @@ provided also that, where the chief executive is of the opinion that a person ap
 </details>
 
 *\[Repealed\]*
+
+<a id="DLM5468370"></a>
+
+## Part 1H Administration: maintenance proceedings, and maintenance payable to the Crown
+
+<details><summary>Amendment history</summary>
+
+- Part 1H heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
 
 <a id="DLM362561"></a>
 
@@ -4596,11 +4721,13 @@ In respect of any period in which a benefit is payable, any officer of the depar
 
 </details>
 
-### Epidemics
+<a id="DLM5468371"></a>
+
+## Part 1I Epidemics
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 19 December 2006, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
+- Part 1I heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -4721,11 +4848,13 @@ While a domestic epidemic management notice is in force, and for any period afte
 
 </details>
 
-### Lump sum payments after death
+<a id="DLM5468372"></a>
+
+## Part 1J Funeral grants
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 28 September 1982, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) of the Social Security Amendment Act 1982 (1982 No 16).
+- Part 1J heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -4896,11 +5025,13 @@ If a child dies the chief executive may, in the chief executive's discretion, pa
 
 *\[Repealed\]*
 
-### Accommodation supplement
+<a id="DLM5468373"></a>
+
+## Part 1K Accommodation supplement
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 1993, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Part 1K heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -4935,7 +5066,7 @@ The purpose of [sections 61E to 61EC](#DLM362802) and [Schedule 18](#DLM366918) 
 
 **beneficiary** means any person who is being paid—
 
-- (a) an unemployment benefit or a sickness benefit, a widow's benefit, a domestic purposes benefit, an invalid's benefit, a youth payment, a young parent payment, or an emergency benefit; or
+- (a) jobseeker support, sole parent support, a supported living payment, a youth payment, a young parent payment, or an emergency benefit; or
 - (b) New Zealand superannuation or a veteran's pension
 
 **cash assets**—
@@ -5002,6 +5133,10 @@ and **owned** has a corresponding meaning
 - Section 61E(1) **accommodation costs** paragraph (c): amended, on 1 July 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
 - Section 61E(1) **accommodation costs** paragraph (c) proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61E(1) **beneficiary** paragraph (a): replaced, on 1 October 1998, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61E(1) **beneficiary** paragraph (a): amended, on 15 July 2013, by [section 85(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61E(1) **beneficiary** paragraph (a): amended, on 15 July 2013, by [section 96(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61E(1) **beneficiary** paragraph (a): amended, on 15 July 2013, by [section 113(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61E(1) **beneficiary** paragraph (a): amended, on 15 July 2013, by [section 128(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61E(1) **beneficiary** paragraph (a): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 61E(1) **beneficiary** paragraph (a): amended, on 1 July 2001, by [section 15(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 61E(1) **beneficiary** paragraph (b): replaced, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
@@ -5209,11 +5344,13 @@ shall be deemed to be $1 a week of income.
 
 *\[Repealed\]*
 
-### Temporary additional support
+<a id="DLM5468374"></a>
+
+## Part 1L Temporary additional support
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 1 April 2006, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Part 1L heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -5275,11 +5412,13 @@ shall be deemed to be $1 a week of income.
 
 </details>
 
-### Childcare assistance
+<a id="DLM5468375"></a>
+
+## Part 1M Childcare assistance
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 4 October 2004, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Part 1M heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -5302,6 +5441,16 @@ shall be deemed to be $1 a week of income.
 
 </details>
 
+<a id="DLM5468376"></a>
+
+## Part 1N Administration: rates of benefits, and other provisions on monetary benefits
+
+<details><summary>Amendment history</summary>
+
+- Part 1N heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 ### Alteration of rates of benefits
 
 <details><summary>Amendment history</summary>
@@ -5321,7 +5470,7 @@ shall be deemed to be $1 a week of income.
 - (b) amend the definitions, in [section 3(1)](#DLM359124), of the terms Income Test 1, Income Test 2, Income Test 3, and Income Test 4; and
 - (c) amend [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990; and
 - (ca) amend [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; and
-- (d) amend [Schedules 3](#DLM366364), [16](#DLM366671), and [31](#DLM367714), and [Schedules 4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [17 to 19](#DLM366684), [22](#DLM367163), [23](#DLM367400), [26](#DLM367410), [27](#DLM367436), and [28](#DLM367486)—
+- (d) amend [Schedules 3](#DLM366364), [3A](#DLM5494605),[16](#DLM366671), and [31](#DLM367714), and [Schedules 4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [18](#DLM361057), [19](#DLM361060), [22](#DLM367163), [23](#DLM367400), [26](#DLM367410), [27](#DLM367436), and [28](#DLM367486)—
 
 by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of any component, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those schedules, and by decreasing the amount of any average regional rental.
 
@@ -5371,6 +5520,8 @@ This order deemed expired on 1 March 2014 (1 year after it was laid before the H
 - Section 61H(1)(ca): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 61H(1)(ca): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 61H(1)(d): replaced, on 1 February 1999, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61H(1)(d): amended, on 15 July 2013, by [section 81(3)](#DLM364431) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61H(1)(d): amended, on 15 July 2013, by [section 95(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61H(1)(d): amended, on 4 June 2004, by [section 12(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61H(1A): inserted, on 1 April 1997, by section 30(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 61H(2): amended, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
@@ -5387,7 +5538,7 @@ This order deemed expired on 1 March 2014 (1 year after it was laid before the H
 
 (1) In this section, **CPI** means the consumers price index-all groups published by Statistics New Zealand.
 
-(2) The rates of benefits set out in [Schedules 3](#DLM366364), [4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), [17](#DLM366684), and [26](#DLM367410) (other than any rate of incentive payment), and in clause 1 of [Schedule 22](#DLM367163) must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate at that date adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
+(2) The rates of benefits set out in [Schedules 3](#DLM366364), [3A](#DLM5494605), [4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), and [26](#DLM367410) (other than any rate of incentive payment), and in clause 1 of [Schedule 22](#DLM367163) must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate at that date adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
 
 (3) The adjustments (by any percentage movement upwards in the CPI) required under subsection (2) as at 1 April in any year from 2011 to 2017 (inclusive) must, despite subsections (1) and (2), be calculated,—
 
@@ -5403,6 +5554,8 @@ This order deemed expired on 1 March 2014 (1 year after it was laid before the H
 <details><summary>Amendment history</summary>
 
 - Section 61HA: inserted, on 27 September 2010, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 61HA(2): amended, on 15 July 2013, by [section 81(4)](#DLM364431) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61HA(2): amended, on 15 July 2013, by [section 95(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61HA(2): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 61HA(3): amended, on 24 October 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/82-social-security-indexationbudget-measures-amendment-act-2012.md) of the Social Security (Indexation—Budget Measures) Amendment Act 2012 (2012 No 82).
 
@@ -5550,7 +5703,7 @@ Where a child aged 18 years or over is not financially independent and is attend
 
 #### 66 Exemption of income from friendly or like society
 
-(1) Notwithstanding anything to the contrary in this Act, where an applicant for New Zealand superannuation, a widow's benefit, a domestic purposes benefit, an invalid's benefit, or a sickness benefit, or the husband or the wife or the partner of any such applicant, is in receipt of a sick benefit from a friendly society or a like benefit from any other source, the chief executive, in computing pursuant to this Act the rate of any such benefit, shall take no account of any income up to, in the aggregate, the amount specified in [Schedule 10](#DLM366655) received by way of sick benefit from a friendly society or by way of like benefit from any other source.
+(1) Notwithstanding anything to the contrary in this Act, where an applicant for New Zealand superannuation, sole parent support, a supported living payment, or jobseeker support on the ground of sickness, injury, or disability, or the husband or the wife or the partner of any such applicant, is in receipt of a sick benefit from a friendly society or a like benefit from any other source, the chief executive, in computing pursuant to this Act the rate of any such benefit, shall take no account of any income up to, in the aggregate, the amount specified in [Schedule 10](#DLM366655) received by way of sick benefit from a friendly society or by way of like benefit from any other source.
 
 (2) If any question arises as to whether any income received or receivable is of a like nature to a sick benefit payable by a friendly society, it shall be determined by the chief executive.
 
@@ -5558,14 +5711,15 @@ Where a child aged 18 years or over is not financially independent and is attend
 
 <details><summary>Amendment history</summary>
 
+- Section 66(1): amended, on 15 July 2013, by [section 85(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 66(1): amended, on 15 July 2013, by [section 96(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 66(1): amended, on 15 July 2013, by [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 66(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 66(1): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
-- Section 66(1): amended, on 1 July 2001, by [section 15(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 66(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 66(1): amended, on 1 October 1998, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 66(1): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 66(1): amended, on 1 April 1994, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 66(1): amended, on 14 November 1973, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 66(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
@@ -5735,13 +5889,23 @@ being a payment made to the person or to some other person on behalf of or for t
 
 *\[Repealed\]*
 
+<a id="DLM5468377"></a>
+
+## Part 1O Disability provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 1O heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM363196"></a>
 
 #### 69C Disability allowance
 
 (1) The chief executive may, in the chief executive's discretion, grant a disability allowance at a rate not exceeding the amount specified in [Schedule 19](#DLM367136), to or on account of—
 
-- (a) any person who is in receipt of an invalid's benefit, a widow's benefit, a domestic purposes benefit, an unemployment benefit or a sickness benefit, a youth payment, or a young parent payment, or a related emergency benefit payable under [section 61](#DLM362536); or
+- (a) any person who is in receipt of a supported living payment, sole parent support, jobseeker support, a youth payment, or a young parent payment, or a related emergency benefit payable under [section 61](#DLM362536); or
 - (b) *\[Repealed\]*
 - (c) any person whose income, including the income of the person's spouse or partner and any New Zealand superannuation or veteran's pension payable to the person or the person's spouse or partner, is less than the appropriate amount in [Part 3](#DLM367720) of Schedule 31; or
 - (d) the dependent spouse or partner or dependent child of any person referred to in paragraphs (a) to (c).
@@ -5775,7 +5939,7 @@ being a payment made to the person or to some other person on behalf of or for t
 
 (5) Notwithstanding anything in this section but subject to [section 68A](#DLM363168), if—
 
-- (a) a person who is married or in a civil union or in a de facto relationship (the **recipient**) is in receipt of New Zealand superannuation or a veteran's pension, or of an invalid's benefit, or an unemployment benefit or a sickness benefit, or a related emergency benefit; and
+- (a) a person who is married or in a civil union or in a de facto relationship (the **recipient**) is in receipt of New Zealand superannuation or a veteran's pension, or of a supported living payment on the ground of sickness, injury, disability, or total blindness, or jobseeker support, or a related emergency benefit; and
 - (b) the recipient's spouse or partner is either—
   - (i) a patient in a hospital (as defined in [section 75(1)](#DLM363920)) who is in receipt of a reduced benefit under section 75(3) or (4); or
   - (ii) a resident assessed as requiring care (as defined in [section 136](#DLM366050)), and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](#DLM366308) or [142](#DLM366311),—
@@ -5845,6 +6009,10 @@ and that the person would otherwise have been entitled to receive a disability a
 - Section 69C(1): amended, on 17 April 2013, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69C(1): amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 69C(1)(a): amended, on 15 July 2013, by [section 85(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(1)(a): amended, on 15 July 2013, by [section 96(1)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(1)(a): amended, on 15 July 2013, by [section 113(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(1)(a): amended, on 15 July 2013, by [section 128(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(1)(a): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 69C(1)(a): amended, on 15 April 2005, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 69C(1)(a): amended, on 1 July 2001, by [section 15(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
@@ -5872,6 +6040,9 @@ and that the person would otherwise have been entitled to receive a disability a
 - Section 69C(5): amended, on 2 October 1994, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/86-social-security-amendment-act-1994.md) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 69C(5): amended (with effect on 6 November 1985), on 12 December 1985, by section 15(2) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 69C(5)(a): replaced, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 69C(5)(a): amended, on 15 July 2013, by [section 96(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(5)(a): amended, on 15 July 2013, by [section 113(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 69C(5)(a): amended, on 15 July 2013, by [section 128(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 69C(5)(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(5)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(5)(a): amended, on 15 April 2005, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
@@ -6025,6 +6196,16 @@ or that person's spouse or partner has directly or indirectly deprived himself o
 - Section 69FA(8): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69FA(8): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 69FA(9): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+
+</details>
+
+<a id="DLM5468378"></a>
+
+## Part 1P Administration: overseas pensions, other conditions of benefits, reviews, and payments, debts, and deductions
+
+<details><summary>Amendment history</summary>
+
+- Part 1P heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -6293,6 +6474,14 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
 
 </details>
 
+### Other conditions of benefits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM363583"></a>
 
 #### 70A Rates of benefits for sole parents may be reduced
@@ -6301,14 +6490,13 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
 
 - (a) who is a sole parent; and
 - (b) who is in receipt of one of the following benefits:
-  - (i) a domestic purposes benefit granted under [section 27B](#DLM361221); or
-  - (ii) a widow's benefit granted, on an application made after 24 July 1990, under [section 21](#DLM361067); or
-  - (iii) an invalid's benefit granted, on an application made after 24 July 1990, under [section 40](#DLM361695); or
+  - (i) sole parent support under [section 20D](#DLM5468358); or
+  - (ii) *\[Repealed\]*
+  - (iii) a supported living payment on the ground of sickness, injury, disability, or total blindness, under [section 40B](#DLM361695); or
   - (iiia) *\[Repealed\]*
-  - (iv) a sickness benefit; or
-  - (v) an unemployment benefit; or
+  - (iv) *\[Repealed\]*
+  - (v) jobseeker support; or
   - (va) a young parent payment; or
-  - (va) *\[Repealed\]*
   - (vi) an emergency benefit granted, on an application made after 31 July 1991, under [section 61](#DLM362536); and
 - (c) who, in respect of any dependent child in the care of the beneficiary, fails or refuses—
   - (i) to identify who is in law the other parent of that child; or
@@ -6351,9 +6539,12 @@ by an amount equal to $22.
 <details><summary>Amendment history</summary>
 
 - Section 70A: replaced, on 1 July 1992, by section 9(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+- Section 70A(1)(b)(i): replaced, on 15 July 2013, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)(b)(ii): repealed, on 15 July 2013, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)(b)(iii): replaced, on 15 July 2013, by [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 70A(1)(b)(iiia): repealed, on 15 April 2005, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 70A(1)(b)(iv): replaced, on 1 July 2001, by [section 15(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 70A(1)(b)(v): replaced, on 1 July 2001, by [section 15(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 70A(1)(b)(iv): repealed, on 15 July 2013, by [section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)(b)(v): replaced, on 15 July 2013, by [section 128(1)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 70A(1)(b)(va): replaced, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 70A(1)(c): replaced, on 15 April 2005, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(2): amended, on 1 October 1993, by section 92(5) of the Income Tax Amendment Act (No 3) 1993 (1993 No 130).
@@ -6480,7 +6671,7 @@ Notwithstanding anything to the contrary in this Act,—
 
   provided also that, if a mother's allowance is payable to a widow under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), the rate of benefit shall not exceed the benefit that could be paid to that widow if she had no dependent child or children:
 
-  provided further that any person may receive an invalid's benefit or a sickness benefit, or a youth payment or young parent payment granted pursuant to [section 158(2)(c)(ii)](#DLM4686072) or [164(2)(c)(ii)](#DLM4686080) to a person who qualifies for an exemption under [section 105](#DLM365312) from the obligation to undertake education or training or work-based learning in [section 170(1)(a)](#DLM4686087) on the ground of his or her sickness, injury, or disability or a child disability allowance, in addition to a child's pension under [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), or [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
+  provided further that any person may receive a supported living payment on the ground of sickness, injury, disability, or total blindness, or jobseeker support on the ground of sickness, injury, or disability, or a youth payment or young parent payment granted pursuant to [section 158(2)(c)(ii)](#DLM4686072) or [164(2)(c)(ii)](#DLM4686080) to a person who qualifies for an exemption under [section 105](#DLM365312) from the obligation to undertake education or training or work-based learning in [section 170(1)(a)](#DLM4686087) on the ground of his or her sickness, injury, or disability or a child disability allowance, in addition to a child's pension under [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), or [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
 
 - (c) where any part of a benefit is payable in respect of the spouse or partner of an applicant, that part shall not be paid for any period when a personal benefit is payable in respect of the spouse or partner.
 
@@ -6498,6 +6689,8 @@ Notwithstanding anything to the contrary in this Act,—
 - Section 72(b)(iii): amended, on 7 June 1967, by section 2(a) of the Social Security Amendment Act 1967 (1967 No 4).
 - Section 72(b) first proviso: repealed, on 1 April 1990, by [section 14(11)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 72(b) second proviso: inserted, on 20 October 1972, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
+- Section 72(b) second proviso: amended, on 15 July 2013, by [section 96(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 72(b) second proviso: amended, on 15 July 2013, by [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 72(b) second proviso: amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 72(b) third proviso: inserted, on 20 October 1972, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/133-social-security-amendment-act-1972.md) of the Social Security Amendment Act 1972 (1972 No 133).
 - Section 72(b) third proviso: amended, on 1 July 2001, by [section 15(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
@@ -6592,20 +6785,31 @@ Notwithstanding anything to the contrary in this Act,—
 
 - (a) is a New Zealand citizen, or is a person who holds a residence class visa under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); and
 - (b) is ordinarily resident in New Zealand when he or she first applies for the benefit; and
-- (c) except in the case of a person who is recognised as a refugee or a protected person in New Zealand under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), has resided continuously in New Zealand for a period of at least 2 years at any one time after the day on which paragraph (a) first applied to him or her.
+- (c) except in the case of a person who is recognised as a refugee or a protected person in New Zealand under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), has resided continuously in New Zealand for a period of at least 2 years at any one time,—
+  - (i) if subsection (1A) applies to the person,—
+    - (A) before he or she applies for the benefit; or
+    - (B) before a decision on his or her claim for the benefit is made under [section 12](#DLM360927); and
+  - (ii) in any other case, after the day on which paragraph (a) first applied to him or her.
 
-(1A) Subsection (1) does not apply to a person at a time when—
+(1A) Subsection (1)(a) and (b) do not apply to a person at a time when—
 
 - (a) there is in force under [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 an order declaring that the provisions contained in an agreement or convention with the government of another country set out in a schedule to the order have force and effect so far as they relate to New Zealand; and
 - (b) he or she is ordinarily resident in that country.
 
-(2) The benefits referred to in subsection (1) are a domestic purposes benefit, a youth payment, a young parent payment, an invalid's benefit, a sickness benefit, an unemployment benefit, and a widow's benefit.
+(2) The benefits referred to in subsection (1) are a youth payment, a young parent payment, a supported living payment, jobseeker support, and sole parent support.
 
 <details><summary>Amendment history</summary>
 
 - Section 74AA: inserted, on 2 July 2007, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 74AA(1): replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 74AA(1)(c): replaced, on 15 July 2013, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 74AA(1A): inserted, on 7 July 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 74AA(1A): amended, on 15 July 2013, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 74AA(2): amended, on 15 July 2013, by [section 75(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 74AA(2): amended, on 15 July 2013, by [section 75(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 74AA(2): amended, on 15 July 2013, by [section 96(1)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 74AA(2): amended, on 15 July 2013, by [section 113(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 74AA(2): amended, on 15 July 2013, by [section 128(1)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 74AA(2): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 
 </details>
@@ -6676,16 +6880,16 @@ Notwithstanding anything to the contrary in this Act,—
 
 (1) For the purposes of this section, **hospital** means a hospital operated by a district health board within the meaning of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
 
-(2) Notwithstanding anything to the contrary in this Act or in the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, if a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who is in receipt of a benefit (other than an unsupported child's benefit or an orphan's benefit), or who becomes entitled to receive such a benefit, is a patient in a hospital for a period of 13 weeks or less, the rate of the benefit shall not be affected.
+(2) If a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who is in receipt of a main benefit under this Act), or who becomes entitled to receive such a benefit, is a patient in a hospital for a period of 13 weeks or less, the rate of the benefit is, despite anything to the contrary in this Act, unaffected.
 
-(3) If a person to whom subsection (2) applies (other than a person in receipt of, or entitled to receive, a veteran's pension or a person who is a resident assessed as requiring care (as defined in [section 136](#DLM366050)) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](#DLM366308) or [section 142](#DLM366311)) is a patient in a hospital for more than 13 weeks, the rate of benefit payable on and after the commencement of the 14th week of hospitalisation, subject to subsection (4), shall be the rate specified in [Schedule 22](#DLM367163).
+(3) If a person to whom subsection (2) applies is a patient in a hospital for more than 13 weeks, the rate of benefit payable on and after the commencement of the 14th week of hospitalisation, subject to subsection (4), shall be the rate specified in [Schedule 22](#DLM367163).
 
 (4) Notwithstanding the provisions of subsection (3), the chief executive may in the chief executive's discretion—
 
 - (a) pay to any patient to whom that subsection applies a higher rate than the rate specified in [Schedule 22](#DLM367163) after having regard to the patient's personal financial circumstances.
 - (b) *\[Repealed\]*
 
-(5) If, after 13 weeks' hospitalisation, the benefit of a person who is married or in a civil union or in a de facto relationship is reduced under subsection (3) or subsection (4), and that person's spouse or partner either is not in hospital or has been in hospital for less than 13 weeks, any benefit payable to or in respect of the spouse or partner must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between—
+(5) If, after 13 weeks' hospitalisation, the benefit of a person who is married or in a civil union or in a de facto relationship is reduced under subsection (3) or subsection (4), and that person's spouse or partner either is not in hospital or has been in hospital for less than 13 weeks, a main benefit under this Act payable to or in respect of the spouse or partner must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between—
 
 - (a) the maximum rate of benefit payable to a single person; and
 - (b) the maximum rate of benefit payable in respect of a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is receiving a benefit.
@@ -6694,35 +6898,32 @@ Notwithstanding anything to the contrary in this Act,—
 
 (7) Nothing in this section shall be construed to entitle a single person or a couple who are married or in a civil union or in a de facto relationship to receive a greater amount of benefit, as a result of hospitalisation, than would otherwise have been payable.
 
-(8) Nothing in this section applies to New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923).
+(8) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 75: replaced, on 28 September 1982, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) of the Social Security Amendment Act 1982 (1982 No 16).
 - Section 75(1): replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 75(1): amended, on 1 July 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 75(2): amended, on 15 July 2013, by [section 61(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 75(2): amended, on 15 July 2013, by [section 61(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 75(2): amended, on 15 July 2013, by [section 61(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 75(2): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 75(2): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 75(2): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 75(2): amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 75(2): amended, on 1 April 1991, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 75(3): replaced, on 6 November 1985, by section 17(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
-- Section 75(3): amended, on 1 July 2005, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 75(3): amended, on 30 June 1993, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 75(3): amended, on 1 April 1990, by [section 14(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 75(3): amended, on 15 July 2013, by [section 61(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 75(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 75(4): amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 75(4)(a): amended, on 10 September 2008, by [section 18(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404062) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 75(4)(a): amended, on 6 November 1985, by section 17(2)(a) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 75(4)(b): repealed, on 10 September 2008, by [section 18(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404062) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 75(5): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 75(5): amended, on 15 July 2013, by [section 61(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 75(5): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(5)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(7): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(7): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 75(8): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
-- Section 75(8): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 75(8): repealed, on 15 July 2013, by [section 61(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -6738,6 +6939,69 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - Section 75A: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 75A: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 75A: amended, on 1 November 1992, pursuant to [section 137(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+
+</details>
+
+<a id="DLM5475102"></a>
+
+#### 75B Effect on benefit of warrant to arrest beneficiary
+
+(1) This section applies to a beneficiary who is not an excluded beneficiary (as defined in subsection (2)) if the chief executive is satisfied (based on information available to the chief executive) that—
+
+- (a) criminal proceedings have been commenced against the beneficiary in a New Zealand court for an offence (other than an offence of a class, description, or kind excluded from the operation of this paragraph by regulations made under [section 132L](#DLM5479844)); and
+- (b) a New Zealand court has (or 1 or more of the court's Judges or Registrars has or have) in, or in connection with, those criminal proceedings, issued a warrant for the beneficiary's arrest; and
+- (c) at least 28 days have elapsed since the date on which the warrant was issued.
+
+(2) **Excluded beneficiary**, in subsection (1), means,—
+
+- (a) for the purposes of subsections (3) to (6), a beneficiary who is—
+  - (i) a young person (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989); or
+  - (ii) a beneficiary who is not receiving a main benefit under this Act, New Zealand superannuation, or a veteran’s pension; or
+  - (iii) a beneficiary (for example, one who is receiving a main benefit under this Act, New Zealand superannuation, or a veteran’s pension, but) who falls within a class, description, or kind of beneficiary excluded from the operation of all of the provisions of this section by regulations made under [section 132L](#DLM5479844); and
+- (b) for the purposes of subsections (7) and (8), a beneficiary who is—
+  - (i) a young person (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989); or
+  - (ii) a beneficiary who falls within a class, description, or kind of beneficiary excluded from the operation of all of the provisions of this section by regulations made under [section 132L](#DLM5479844).
+
+(3) The chief executive must as soon as practicable give the beneficiary a notice (to be delivered in accordance with [section 86J](#DLM364887)) that—
+
+- (a) allows a period of 10 working days within which the beneficiary may dispute that he or she is the person to whom the warrant to arrest applies or take steps to resolve the warrant; and
+- (b) specifies the steps that the beneficiary may take to dispute that he or she is the person to whom the warrant to arrest applies or to resolve the warrant; and
+- (c) specifies the consequences of the beneficiary's not resolving the warrant within that 10-working-day period.
+
+(4) A notice under subsection (3) involving information supplied by the Ministry of Justice under [section 126AC](#DLM5479838) may be combined with a notice of adverse action given under [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+(5) This subsection applies to the beneficiary unless, at the end of the 10-working-day period specified in the notice, the chief executive is satisfied (based on evidence provided by the beneficiary, or other information available to the chief executive, or both) of 1 of the following:
+
+- (a) that the beneficiary is not the person to whom the warrant applies; or
+- (b) that the beneficiary has taken all reasonable steps to resolve the warrant, but the warrant has for reasons beyond the beneficiary's control not been resolved; or
+- (c) that the warrant has been resolved.
+
+(6) The benefit of a beneficiary to whom subsection (5) applies is not payable until the chief executive is satisfied (based on information provided by the beneficiary, otherwise available to the chief executive, or both) of 1 of the following:
+
+- (a) that the beneficiary is not the person to whom the warrant applies; or
+- (b) that the warrant has been resolved.
+
+(7) Despite subsections (1)(c) and (3) to (6), the chief executive may suspend immediately the benefit of a beneficiary to whom subsection (1)(a) and (b) apply if satisfied that—
+
+- (a) the department has received from the New Zealand Police a written request to suspend the beneficiary's benefit on the ground that the Commissioner of Police on reasonable grounds considers the beneficiary to be a risk to public safety; and
+- (b) that request is signed by the Commissioner of Police or a constable who is of or above the level of position of inspector.
+
+(8) As soon as is reasonably practicable after a suspension under subsection (7) of the benefit of a beneficiary, the chief executive must give the beneficiary a notice (to be delivered in accordance with [section 86J](#DLM364887)) that—
+
+- (a) communicates the fact of, and reason for, the suspension; and
+- (b) specifies the steps that the beneficiary may take to dispute that he or she is the person to whom the warrant applies or to resolve the warrant.
+
+(9) The following apply to a benefit that is not payable under subsection (6), or that is suspended under subsection (7), as if the benefit had been suspended under [section 117](#DLM365398):
+
+- (a) [section 80C](#DLM364414) (effect of work test on entitlement to supplementary benefits and on spouses or partners):
+- (b) [section 120](#DLM365415) (modified effect in some cases of sanctions on rate of benefit for people married or in civil union or de facto relationship):
+- (c) [section 121](#DLM365427) (effect of sanctions on benefit of sole parent).
+
+(10) However, [section 120(1)](#DLM365415) (which protects a spouse or partner), but no other provision of section 120, ceases to apply under subsection (9)(b) to the benefit at the close of the 28th day after the date on which it becomes not payable under subsection (6) or, as the case requires, is suspended under subsection (7).
+
+<details><summary>Amendment history</summary>
+
+- Section 75B: inserted, on 15 July 2013, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -6784,55 +7048,99 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 
 <a id="DLM363974"></a>
 
-#### 77 Effect of absence of beneficiary from New Zealand
+#### 77 Effect of absence of beneficiary from New Zealand: provisions
 
-(1) Except as provided in this section or in any agreement or convention adopted under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 or in [sections 21 to 35](../2001/84-new-zealand-superannuation-act-2001.md#DLM114251) of the New Zealand Superannuation and Retirement Income Act 2001 or in [sections 74E to 74T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, a benefit is not payable while a beneficiary is absent from New Zealand.
+(1) A benefit is not payable while a beneficiary is absent from New Zealand unless the benefit is so payable under—
 
-(2) A benefit (other than an unemployment benefit or a sickness benefit, an emergency benefit, or an invalid's benefit, for a work-tested beneficiary, or a youth payment or young parent payment) that would otherwise be payable to a beneficiary shall be payable in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied that the absence does not affect the beneficiary's eligibility for the benefit.
+- (a) the other provisions of this section; or
+- (b) any agreement or convention adopted under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990; or
+- (c) [sections 21 to 35](../2001/84-new-zealand-superannuation-act-2001.md#DLM114251) of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (d) [sections 74E to 74T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
 
-(3) The chief executive may, in the chief executive's discretion, pay an unemployment benefit or a sickness benefit, an emergency benefit, or an invalid's benefit, for a work-tested beneficiary, or a youth payment or young parent payment that would otherwise be payable to a beneficiary in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied—
+(2) A benefit is payable to a beneficiary in respect of any 1 or more absences of the beneficiary from New Zealand equal to or shorter than 4 weeks in total in any 52-week period if—
 
-- (a) that the requirements set out in subsection (2) have been met; or
-- (b) that for humanitarian reasons the beneficiary is required to be absent from New Zealand.
+- (a) the benefit is not a benefit of a kind specified in subsection (2A); and
+- (b) the benefit would, but for those 1 or more absences, be payable to the beneficiary; and
+- (c) the chief executive is satisfied that the 1 or more absences do not affect the beneficiary's eligibility for the benefit.
 
-(3A) The chief executive may, in the chief executive's discretion, pay an invalid's benefit for a period (not exceeding 6 weeks) in which a beneficiary (not being a work-tested spouse or partner of an invalid's beneficiary) is absent from New Zealand, where the chief executive is satisfied that the beneficiary would, but for his or her absence from New Zealand, continue to be eligible for the invalid's benefit.
+(2A) The kinds of benefits referred to in subsections (2)(a) and (3)(a) are—
+
+- (a) sole parent support for a work-tested beneficiary:
+- (ab) supported living payment on the ground of sickness, injury, disability, or total blindness, under [section 40B](#DLM361695), for a work-tested spouse or partner:
+- (b) jobseeker support (other than jobseeker support for a spouse or partner who is not a work-tested spouse or partner):
+- (c) an emergency benefit:
+- (d) any benefit that, but for the 1 or more absences referred to in subsection (2) or (3), would be payable to a beneficiary who is subject to 1 or more requirements made under [section 60Q(3)](#DLM362513):
+- (e) a youth payment or young parent payment.
+
+(3) The chief executive may, in the chief executive's discretion, pay a benefit to a beneficiary in respect of any 1 or more absences of the beneficiary from New Zealand equal to or shorter than 4 weeks in total in any 52-week period if—
+
+- (a) the benefit is a benefit of a kind specified in subsection (2A); and
+- (b) the benefit would, but for those 1 or more absences, be payable to the beneficiary; and
+- (c) the chief executive is satisfied that the payment of the benefit complies with any applicable criteria prescribed for the purposes of this subsection by regulations made under [section 132](#DLM365893).
+
+(3AA) If satisfied that relevant qualifying circumstances (as defined for the purposes of this subsection by regulations made under [section 132](#DLM365893)) apply to or in respect of a beneficiary, the chief executive may, in the chief executive's discretion, determine that a benefit may be paid under subsection (2) or (3) in respect of any 1 or more absences of the beneficiary from New Zealand longer than 4 weeks in total in any 52-week period.
+
+(3A) The chief executive may, in the chief executive's discretion, pay a supported living payment on the ground of sickness, injury, disability, or total blindness for a period (not exceeding 6 weeks) in which a beneficiary (not being a work-tested spouse or partner of a supported living payment beneficiary) is absent from New Zealand for the sole or predominant purpose of competing in any overseas multinational or international Special Olympic or Paralympic Games competition, if the chief executive is satisfied that the beneficiary would, but for his or her absence from New Zealand, continue to be eligible for the supported living payment.
 
 (4) The chief executive may, in the chief executive's discretion, pay a benefit to any person who would otherwise be entitled to receive it, but who is absent from New Zealand for any period or periods not exceeding 2 years in total because—
 
 - (a) that person or his or her spouse or partner, dependent child, or sibling is receiving medical treatment overseas for which the Ministry of Health is granting assistance; or
-- (b) the person is in receipt of an invalid's benefit granted on the grounds of his or her sickness, injury, disability, or total blindness, and is absent from New Zealand in order to receive vocational training or disability assistance-dog training; and the chief executive is satisfied that—
+- (b) the person is in receipt of a supported living payment granted on the grounds of his or her sickness, injury, disability, or total blindness, and is absent from New Zealand in order to receive vocational training or disability assistance-dog training; and the chief executive is satisfied that—
   - (i) the training is an activity, or is linked to a goal, included in the person's employment plan; and
   - (ii) the person could not obtain the training in New Zealand during the period or periods of absence.
 
 (5) For the purposes of this section, if a person who is absent from New Zealand would have become entitled to a benefit during his or her absence but for subsection (1), the person's absence shall be regarded as having commenced on the day he or she would have become so entitled.
 
+(6) A beneficiary who proposes to be absent from New Zealand has a duty imposed by this subsection to notify an officer of the department, before that absence, of the beneficiary's forthcoming absence from New Zealand. No beneficiary has any entitlement under subsection (2), (3), (3AA), (3A), or (4) to be paid a benefit while overseas unless that beneficiary has performed that duty, and therefore notified an officer of the department, before that absence, of the beneficiary's forthcoming absence.
+
+(7) In particular, if the beneficiary fails to perform his or her duty to notify under subsection (6), and after departing from New Zealand notifies an officer of the department of the beneficiary's current absence from New Zealand, the beneficiary's entitlement under subsection (2), (3), (3AA), (3A), or (4) to be paid a benefit while overseas (if the beneficiary is otherwise qualified to be paid that benefit) commences no earlier than the date of the notification.
+
+(8) Despite subsections (6) and (7), the chief executive may, in his or her discretion, authorise the beneficiary's entitlement under subsection (2), (3), (3AA), (3A), or (4) to commence on or after the beneficiary's departure if the chief executive is satisfied that—
+
+- (a) both the beneficiary's absence from New Zealand, and the beneficiary's failure to notify an officer of the department, before that absence, of the beneficiary's forthcoming absence from New Zealand, are justified for 1 or more good and sufficient humanitarian reasons (as the term humanitarian reasons is defined for the purposes of this paragraph by regulations made under [section 132](#DLM365893)); and
+- (b) the beneficiary after departing from New Zealand notified an officer of the department of the beneficiary's current absence from New Zealand as soon as was reasonably practicable in the circumstances.
+
+(9) Nothing in subsections (2) to (8) applies to the following:
+
+- (a) New Zealand superannuation payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
+- (b) veterans' pensions payable under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
+- (c) entitlements pursuant to an agreement or convention that is given effect in relation to New Zealand by an Order in Council made pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990.
+
 <details><summary>Amendment history</summary>
 
 - Section 77: replaced, on 1 August 1991, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
-- Section 77(1): replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 77(1): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 77(2): replaced (with effect on 1 July 1993), on 24 June 1996, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/42-social-security-amendment-no-2-act-1996.md) of the Social Security Amendment Act (No 2) 1996 (1996 No 42).
-- Section 77(2): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 77(2): amended, on 24 September 2007, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 77(2): amended, on 1 July 2001, by [section 15(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 77(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 77(2): amended, on 1 October 1998, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 77(3): replaced, on 1 April 1997, by section 33(2) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 77(3): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 77(3): amended, on 24 September 2007, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 77(3): amended, on 1 July 2001, by [section 15(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 77(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 77(3): amended, on 1 October 1998, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 77(3)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 77(3A): inserted, on 1 July 1996, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/42-social-security-amendment-no-2-act-1996.md) of the Social Security Amendment Act (No 2) 1996 (1996 No 42).
-- Section 77(3A): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 77(3A): amended, on 1 February 1999, by [section 75(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 77(3A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 77 heading: amended, on 15 July 2013, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(1): replaced, on 15 July 2013, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(2): replaced, on 15 July 2013, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(2A): inserted, on 15 July 2013, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(3): replaced, on 15 July 2013, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(3AA): inserted, on 15 July 2013, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(3A): replaced, on 15 July 2013, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 77(4)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 77(4)(a): amended, on 1 July 1993, pursuant to [section 38(3)(a)](../1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
 - Section 77(4)(b): replaced, on 24 September 2007, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 77(4)(b): amended, on 15 July 2013, by [section 96(1)(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(4)(b)(i): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 77(6): inserted, on 15 July 2013, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(7): inserted, on 15 July 2013, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(8): inserted, on 15 July 2013, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(9): inserted, on 15 July 2013, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5475131"></a>
+
+#### 77A Effect of absence of beneficiary from New Zealand: department must explain provisions
+
+The chief executive must take reasonable and appropriate steps to make every person who is, or appears to the chief executive to be likely to be, affected by a provision of [section 77](#DLM363974) aware of—
+
+- (a) the existence, and substance, of the provision; and
+- (b) the consequences or possible consequences of the operation of the provision.
+
+<details><summary>Amendment history</summary>
+
+- Section 77A: inserted, on 15 July 2013, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -6888,7 +7196,7 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 (2) A benefit is subject to a stand down, and commences on a date calculated in accordance with [section 80BA](#DLM364384), if—
 
 - (a) the benefit is a work-tested benefit or a youth payment or a young parent payment (other than a youth payment or a young parent payment granted to a person undertaking employment-related training or who is enrolled in a course of secondary instruction) and the applicant is not subject to a non-entitlement period; or
-- (b) the benefit is a widow's benefit, a domestic purposes benefit, a sickness benefit, or an invalid's benefit.
+- (b) the benefit is sole parent support, jobseeker support on the ground of sickness, injury, or disability, or a supported living payment.
 
 (3) Subsection (2) is subject to subsections (5) to (10) (which relate to exemptions from the benefit stand down).
 
@@ -6903,14 +7211,14 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 
 (5) A benefit shall commence on the latest of the date the person became entitled to receive it, or the day after the date the person's employment ceased, or the date the application for it was received, if—
 
-- (a) the benefit is an unemployment benefit, a youth payment, or a young parent payment and the person is participating in a training course approved by the chief executive; or
-- (b) the benefit is a domestic purposes benefit, a youth payment, a young parent payment, an invalid's benefit, a sickness benefit, or an unemployment benefit applied for by a person who has entered a refuge following the breakdown of the person's marriage, civil union, or de facto relationship; or
-- (c) the benefit is a sickness benefit, and the applicant—
+- (a) the benefit is a youth payment or a young parent payment and the person is participating in a training course approved by the chief executive; or
+- (b) the benefit is sole parent support, a youth payment, a young parent payment, a supported living payment, or jobseeker support applied for by a person who has entered a refuge following the breakdown of the person's marriage, civil union, or de facto relationship; or
+- (c) the benefit is jobseeker support on the ground of sickness, injury, or disability, and the applicant—
   - (i) is suffering from a chronic illness; and
-  - (ii) has applied for a sickness benefit, or a community wage on the grounds of sickness, injury, or disability, for that illness on a prior occasion; or
-- (ca) the benefit is an invalid's benefit, and the applicant—
-  - (i) is sick or is suffering from an injury or disability from accident or congenital defect; and
-  - (ii) has applied for an invalid's benefit on the grounds of that sickness, injury, or disability on a prior occasion; or
+  - (ii) has applied for a sickness benefit, or a community wage or jobseeker support (in either case) on the grounds of sickness, injury, or disability, for that illness on a prior occasion; or
+- (ca) the benefit is a supported living payment on the ground of sickness, injury, disability, or total blindness, and the applicant—
+  - (i) is sick or is suffering from an injury or disability from accident or existing from birth; and
+  - (ii) has applied for an invalid's benefit or a supported living payment (in either case) on the ground of that sickness, injury, or disability on a prior occasion; or
 - (d) the applicant for the benefit—
   - (i) previously received a benefit which was cancelled because he or she was imprisoned or detained for less than 31 days in a prison (as defined in the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)); and
   - (ii) applied for the benefit immediately following his or her release from the prison.
@@ -6946,8 +7254,8 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 
 (14) A disability allowance shall commence on the same day that a benefit commences if that allowance was applied for at the same time as the benefit and the benefit is—
 
-- (a) a widow's benefit, a domestic purposes benefit, a young parent payment, or a sickness benefit; or
-- (b) an invalid's benefit.
+- (a) sole parent support, a young parent payment, or jobseeker support on the ground of sickness, injury, or disability; or
+- (b) a supported living payment.
 
 <details><summary>Amendment history</summary>
 
@@ -6959,19 +7267,30 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - Section 80(2)(a): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 80(2)(a): amended, on 24 September 2007, by [section 36(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(2)(a): amended, on 24 September 2007, by [section 36(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80(2)(b): amended, on 15 July 2013, by [section 85(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(2)(b): amended, on 15 July 2013, by [section 96(1)(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(2)(b): amended, on 15 July 2013, by [section 113(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80(3): amended, on 2 July 2007, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(4): replaced, on 26 September 2002, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 80(5): amended, on 3 June 1998, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80(5)(a): replaced, on 1 October 1998, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80(5)(a): amended, on 15 July 2013, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80(5)(a): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 80(5)(a): amended, on 1 July 2001, by [section 43(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(5)(b): replaced, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 80(5)(b): amended, on 15 July 2013, by [section 85(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)(b): amended, on 15 July 2013, by [section 96(1)(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)(b): amended, on 15 July 2013, by [section 113(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)(b): amended, on 15 July 2013, by [section 128(1)(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80(5)(b): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 80(5)(b): amended, on 2 July 2007, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(5)(c): amended, on 1 July 2001, by[section 15(10)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80(5)(c): amended, on 15 July 2013, by [section 106(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80(5)(c): amended, on 1 October 1998, by [section 49(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80(5)(c)(ii): amended, on 15 July 2013, by [section 106(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80(5)(c)(ii): amended, on 1 October 1998, by [section 49(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80(5)(ca): inserted, on 1 July 2004, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 80(5)(ca): amended, on 15 July 2013, by [section 96(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)(ca)(i): amended, on 15 July 2013, by [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)(ca)(ii): amended, on 15 July 2013, by [section 96(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80(5)(d)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 80(5)(d)(ii): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 80(6): repealed, on 1 July 2001, by [section 43(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
@@ -6983,10 +7302,11 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 - Section 80(10): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 80(11): repealed, on 2 July 2007, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(12): repealed, on 2 July 2007, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80(14)(a): amended, on 15 July 2013, by [section 85(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(14)(a): amended, on 15 July 2013, by [section 106(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80(14)(a): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 80(14)(a): amended, on 1 July 2001, by [section 15(10)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(14)(a): amended, on 1 October 1998, by [section 49(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80(14)(b): amended, on 15 April 2005, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 80(14)(b): replaced, on 15 July 2013, by [section 96(1)(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -7074,6 +7394,9 @@ In this section and in [sections 80BA to 80BC](#DLM364384) and in [Schedule 28](
   - (xii) *\[Repealed\]*
   - (xiii) *\[Repealed\]*
 - (ab) the amount of any youth payment or young parent payment received by the person:
+- (ac) the amount of any sole parent support received by the person:
+- (ad) the amount of any supported living payment received by the person:
+- (ae) the amount of any jobseeker support received by the person:
 - (b) the amount of any tax withheld or deducted for any of those benefits under [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007
 
 **redundancy payment** means a payment (before the deduction of income tax) made in relation to the termination of a person's employment if—
@@ -7128,6 +7451,9 @@ but does not include—
 - Section 80B **income** paragraph (a)(xii): repealed, on 17 May 2001, by [section 7(3)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 80B **income** paragraph (a)(xiii): repealed, on 17 May 2001, by [section 7(3)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 80B **income** paragraph (ab): inserted, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 80B **income** paragraph (ac): inserted, on 15 July 2013, by [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80B **income** paragraph (ad): inserted, on 15 July 2013, by [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80B **income** paragraph (ae): inserted, on 15 July 2013, by [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80B **income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80B **redundancy payment** paragraph (f): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 80B **retirement payment** paragraph (d): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -7155,11 +7481,14 @@ but does not include—
 - (a) benefits except those described in paragraph (b) commence on the later of—
   - (i) the day on which the stand down period ends; or
   - (ii) the day on which the application for the benefit is received:
-- (b) a benefit—
-  - (i) that is a widow's benefit, a domestic purposes benefit, an invalid's benefit, a youth payment, a young parent payment or a sickness benefit; and
-  - (ii) for which the application is received within 28 days after the date on which the person becomes entitled to the benefit—
-
-  commences on the day on which the stand down period ends.
+- (b) a benefit commences on the day on which the stand down period ends if the application for the benefit is received within 28 days after the date on which the person becomes entitled to the benefit, and the benefit is—
+  - (i) sole parent support; or
+  - (ii) a supported living payment; or
+  - (iii) jobseeker support granted on the ground of sickness, injury, or disability; or
+  - (iv) jobseeker support granted to a sole parent; or
+  - (v) jobseeker support granted to a person who has recently lost the financial support of his or her spouse or partner by reason of death, the spouses or partners commencing to live apart, or the ending of a de facto relationship; or
+  - (vi) a youth payment; or
+  - (vii) a young parent payment.
 
 (5) This section is subject to [section 80BB](#DLM364394) (which relates to delayed redundancy and retirement payments) and [section 80BC](#DLM364398) (which relates to seasonal workers made redundant after a seasonal lay-off).
 
@@ -7171,11 +7500,7 @@ but does not include—
 - Section 80BA(4): replaced (with effect on 1 April 1997), on 17 September 1997, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 80BA(4)(a)(i): amended, on 3 June 1998, by [section 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)(a)(ii): amended, on 3 June 1998, by [section 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 80BA(4)(b): amended, on 3 June 1998, by [section 9(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 80BA(4)(b)(i): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 80BA(4)(b)(i): amended, on 15 April 2005, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 80BA(4)(b)(i): amended, on 1 July 2001, by [section 15(10)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80BA(4)(b)(i): amended, on 1 October 1998, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80BA(4)(b): replaced, on 15 July 2013, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -7237,49 +7562,140 @@ but does not include—
 - (a) a date no earlier than the pay day before the date on which entitlement to the benefit ceased; and
 - (b) a date no later than the pay day after that date.
 
-(2) The general provision in subsection (1) is subject to subsections (3) to (7).
+(2) The general provision in subsection (1) is subject to subsections (3) to (8).
 
-(3) Subsection (4) applies to a person receiving New Zealand superannuation, a veteran's pension, a widow's, domestic purposes, invalid's, or youth payment, or young parent payment, or an unemployment benefit or a sickness benefit, or a related emergency benefit.
+(3) Subsection (4) applies to a person receiving New Zealand superannuation, a veteran's pension, sole parent support, a supported living payment, jobseeker support, a youth payment, or a young parent payment or a related emergency benefit.
 
 (4) If a person referred to in subsection (3) dies, the benefit ends 4 weeks following the death if—
 
 - (a) the person leaves a spouse or partner or a child; and
 - (b) the spouse or partner or child are not entitled to a lump sum payment under section 56 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 444 of the Accident Insurance Act 1998 or [section 382](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104500) of the Accident Compensation Act 2001.
 
-(5) In all other cases—
+(5) In all other cases, every benefit ends on a date set by the chief executive (being a date no later than 28 days after the date of the beneficiary's death).
 
-- (a) *\[Repealed\]*
-- (b) every benefit ends—
-  - (i) on the date of the beneficiary's death; or
-  - (ii) on a date set by the chief executive (being a date no later than 4 weeks after the date of the beneficiary's death).
+(6) A benefit or a rate of benefit payable to a sole parent ends 28 days after the beneficiary stops caring for the dependent child concerned if the beneficiary stops caring for the child because of a sudden change of circumstances beyond the beneficiary's control.
 
-(6) A benefit or a rate of benefit payable to a sole parent ends 8 weeks after the beneficiary stops caring for the dependent child concerned if the beneficiary stops caring for the child because of a sudden change of circumstances beyond the beneficiary's control.
-
-(6A) A domestic purposes benefit under [section 27G](#DLM361308) or a rate of that benefit ends 8 weeks after the beneficiary stops caring for the sick or infirm person concerned if the beneficiary stops caring for the sick or infirm person because the person dies, or is admitted to hospital, or enters residential care.
+(6A) A supported living payment under [section 40D](#DLM5469766) or a rate of that benefit ends 28 days after the beneficiary stops caring for the patient requiring care concerned if the beneficiary stops caring for that patient because that patient dies, or is admitted to hospital, or enters residential care.
 
 (7) An orphan's benefit or unsupported child's benefit ends—
 
 - (a) on the date the child ceases to be entitled to the benefit; or
 - (b) on a date set by the chief executive (being a date no later than 4 weeks after the date the child ceases to be entitled to the benefit).
 
+(8) A supported living payment on the ground of sickness, injury, disability, or total blindness and that is cancelled on medical grounds ends on a date set by the chief executive (being a date no later than 28 days after that cancellation of that benefit).
+
 <details><summary>Amendment history</summary>
 
 - Section 80BD: inserted, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 80BD(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 80BD(3): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 80BD(2): amended, on 15 July 2013, by [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80BD(3): amended, on 15 July 2013, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80BD(3): amended, on 15 April 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 80BD(3): amended, on 1 July 2001, by [section 15(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80BD(3): amended, on 1 October 1998, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80BD(4)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 80BD(4)(b): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 80BD(4)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 80BD(4)(b): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
-- Section 80BD(5)(a): repealed, on 26 September 2002, by [section 18(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 80BD(5)(b): amended, on 26 September 2002, by [section 18(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 80BD(5)(b)(ii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80BD(5): replaced, on 15 July 2013, by [section 38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80BD(6): replaced, on 24 September 2007, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80BD(6): amended, on 15 July 2013, by [section 38(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80BD(6A): inserted, on 24 September 2007, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80BD(6A): amended, on 15 July 2013, by [section 38(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80BD(6A): amended, on 15 July 2013, by [section 38(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80BD(6A): amended, on 15 July 2013, by [section 38(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80BD(7)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80BD(8): inserted, on 15 July 2013, by [section 38(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5475148"></a>
+
+#### 80BE Expiry and re-grant of specified benefits
+
+(1) If it has not ceased earlier, a beneficiary's entitlement to a specified benefit ceases on the expiry date for that specified benefit (as those terms are defined in subsection (5)), and that benefit expires on that date. The specified benefit may be re-granted if that beneficiary reapplies for it in accordance with requirements in this Act or in regulations under [section 132M](#DLM5479846) for re-grant of it.
+
+(2) The chief executive must, not less than 20 working days before the expiry date for the specified benefit, give notice to that beneficiary stating—
+
+- (a) that entitlement to that benefit will cease unless the beneficiary reapplies for that benefit and it is re-granted; and
+- (b) the date on which entitlement to that benefit will cease; and
+- (c) what the beneficiary must do to reapply for that benefit and the period within which he or she must do so.
+
+(3) Subsection (2) does not apply if, at the time the chief executive is required to give notice under that subsection, the specified benefit—
+
+- (a) is suspended because the beneficiary is undertaking temporary employment; or
+- (b) is not for the time being payable under this Act (for example, under [section 76](#DLM363957) or [77](#DLM363974)); or
+- (c) is suspended under any provision of this Act other than [section 117](#DLM365398).
+
+(4) However, if at any time before the expiry date for that benefit any of the circumstances described in subsection (3) no longer exist, then the chief executive must, as soon as practicable, take reasonable steps to advise the beneficiary of the matters set out in subsection (2)(a) to (c).
+
+(5) In this section and [section 80BF](#DLM5475153),—
+
+**expiry date**, in relation to a specified benefit, means the expiry date prescribed for that specified benefit by regulations under [section 132M](#DLM5479846)
+
+**specified benefit** means a benefit that is—
+
+- (a) jobseeker support; or
+- (b) sole parent support, supported living payment, or emergency benefit, unless that benefit is for the time being declared not to be a specified benefit for the purposes of this section and [section 80BF](#DLM5475153) by regulations under [section 132M(1)(a)](#DLM5479846).
+
+(6) Regulations under [section 132M(1)(a)](#DLM5479846) that declare a benefit referred to in subsection (5)(b) of this section not to be a specified benefit for the purposes of this section and [section 80BF](#DLM5475153) may, without limitation, declare not to be a specified benefit for those purposes either or both of the following:
+
+- (a) that benefit as granted on only 1 or more specified available eligibility grounds:
+- (b) that benefit as granted to only 1 or more specified categories, classes, or kinds of beneficiaries.
+
+(7) However, a specified benefit that expires under this section in the week that is, or is the week immediately before, the week that includes 26 December in a year must (despite [section 80BD(1)](#DLM364402) and the rest of this section) continue to be paid until the first Monday after 2 January in the immediately following year.
+
+(8) However, the chief executive may, in any circumstances in which an exemption from expiry may be considered that are specified for the purposes of this section by regulations under [section 132M](#DLM5479846), and by notice in writing copied as soon as practicable to every beneficiary concerned, exempt from expiry under this section, until an identified event or situation or time, and on identified conditions (if any), all or any specified benefits of an identified beneficiary or of all beneficiaries who fall within an identified class or description.
+
+<details><summary>Amendment history</summary>
+
+- Section 80BE: inserted, on 15 July 2013, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5475153"></a>
+
+#### 80BF Requirements for re-grant of specified benefits
+
+(1) No specified benefit may be re-granted under this section to a person to whom [section 80BE](#DLM5475148) applies unless—
+
+- (a) the department has received—
+  - (i) a reapplication form (provided by the chief executive for the purpose) completed by or on behalf of the beneficiary and his or her spouse or partner (if any) to the chief executive's satisfaction; and
+  - (ii) any supporting evidence reasonably required by the chief executive; and
+- (b) the beneficiary and the beneficiary's work-tested spouse or partner (if any) have participated, to the satisfaction of the chief executive, in a comprehensive work assessment of a kind specified by the chief executive.
+
+(2) Subsection (1)(b) is subject to subsection (8).
+
+(3) If, in relation to a person, the requirements of subsection (1) are completed on or before the expiry date (as defined in [section 80BE(5)](#DLM5475148)) for the person's specified benefit,—
+
+- (a) the chief executive must re-grant the person's specified benefit if the chief executive is satisfied that the person meets or continues to meet the eligibility criteria for that benefit; and
+- (b) if re-granted, that benefit commences on that expiry date.
+
+(4) If, in relation to a person, the requirements of subsection (1) are completed after, but within 20 working days after, the expiry date for the person's specified benefit, and the chief executive is satisfied that there were exceptional circumstances that prevented those requirements from being completed on or before that expiry date,—
+
+- (a) the chief executive must re-grant the person's specified benefit if the chief executive is satisfied that—
+  - (i) the person meets the eligibility criteria for that benefit set out in [section 88B](#DLM5478527); and
+  - (ii) after that expiry date, and unless exceptional circumstances prevented the person from doing so, the person continued to meet the eligibility criteria for that benefit; and
+- (b) if re-granted, that benefit commences on that expiry date.
+
+(5) If a person intending to reapply for the specified benefit contacts the department on or before the expiry date for the person's specified benefit,—
+
+- (a) the chief executive may set a time (being a time within 10 working days after that expiry date) before which the requirements of subsection (1) are to be completed; and
+- (b) if those requirements are completed before that time, the chief executive may re-grant that benefit under subsection (4).
+
+(6) Subsections (1) to (5) override [section 11D(1)](#DLM1001034).
+
+(7) The specified benefit must not be re-granted under this section to a person, and any reapplication form received from or on behalf of that person must be treated as an application form for the purposes of [section 11D(2)](#DLM1001034), if the requirements of subsection (1)—
+
+- (a) are not completed within 20 working days after the expiry date for the person's specified benefit; or
+- (b) were completed within that time but after that expiry date, and the chief executive is satisfied that there were no exceptional circumstances that prevented those requirements from being completed on or before that expiry date.
+
+(8) For the purposes of this section, a failure of a beneficiary's work-tested spouse or partner to participate in a comprehensive work assessment in accordance with subsection (1)(b)—
+
+- (a) must not be treated as a failure to complete the requirements of subsection (1); but
+- (b) must be treated as a failure by that spouse or partner to comply with his or her work test obligations.
+
+<details><summary>Amendment history</summary>
+
+- Section 80BF: inserted, on 15 July 2013, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -7340,6 +7756,14 @@ whichever is the later date.
 
 </details>
 
+### Reviews, payments, debts, and deductions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM364431"></a>
 
 #### 81 Review of benefits
@@ -7355,6 +7779,11 @@ and for that purpose may require the beneficiary or his or her spouse or partner
 
 (3) If, after reviewing a benefit under subsection (1), the chief executive considers the beneficiary is more appropriately entitled to receive some other benefit, the chief executive may, in his or her discretion, cancel the benefit the beneficiary was receiving and grant that other benefit commencing from the date of cancellation.
 
+(4) If, after reviewing under subsection (1) a benefit granted on a stated eligibility ground for that benefit, the chief executive considers that the beneficiary is more appropriately entitled to receive that benefit on another eligibility ground for that benefit, the chief executive may—
+
+- (a) cancel that benefit on the stated eligibility ground; and
+- (b) grant that benefit instead on the other eligibility ground commencing from the date of cancellation.
+
 <details><summary>Amendment history</summary>
 
 - Section 81: replaced, on 1 April 1990, by [section 37(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
@@ -7365,6 +7794,7 @@ and for that purpose may require the beneficiary or his or her spouse or partner
 - Section 81(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 81(3): inserted, on 1 March 1991, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 81(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 81(4): inserted, on 15 July 2013, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -7376,7 +7806,7 @@ and for that purpose may require the beneficiary or his or her spouse or partner
 
 (2) The amount of a weekly instalment of a benefit that is payable at an annual rate shall be ascertained by dividing the annual rate by 52.
 
-(2A) The following benefits are paid in respect of a 7-day week: a domestic purposes benefit, a youth payment, a young parent payment, an invalid's benefit, a sickness benefit, an emergency benefit, an unemployment benefit, and a widow's benefit.
+(2A) The following benefits are paid in respect of a 7-day week: sole parent support, a youth payment, a young parent payment, a supported living payment, an emergency benefit, and jobseeker support.
 
 (3) Except as otherwise provided in this Act, every instalment of a benefit shall be paid to or on account of the beneficiary personally:
 
@@ -7453,6 +7883,11 @@ and every instalment of the benefit may be paid by the chief executive into such
 - Section 82(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(1): amended, on 17 September 1997, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 82(2A): inserted, on 2 July 2007, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 82(2A): amended, on 15 July 2013, by [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 82(2A): amended, on 15 July 2013, by [section 85(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 82(2A): amended, on 15 July 2013, by [section 96(1)(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 82(2A): amended, on 15 July 2013, by [section 113(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 82(2A): amended, on 15 July 2013, by [section 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 82(2A): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 82(3): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 82(3) proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -8029,84 +8464,14 @@ that person shall be liable to pay to the department a penalty calculated as fol
 
 </details>
 
-<a id="DLM364890"></a>
-
-## Part 1A Family care grants
-
-<details><summary>Amendment history</summary>
-
-- Part 1A: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-<a id="DLM3264819"></a>
-
-#### 86L Renewal of family care grants
-
-<details><summary>Amendment history</summary>
-
-- Section 86L: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264820"></a>
-
-#### 86M Duty to advise change of circumstances, etc, affecting entitlement to grant
-
-<details><summary>Amendment history</summary>
-
-- Section 86M: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264821"></a>
-
-#### 86N Method of ascertaining income
-
-<details><summary>Amendment history</summary>
-
-- Section 86N: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264822"></a>
-
-#### 86O Overpayments
-
-<details><summary>Amendment history</summary>
-
-- Section 86O: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM3264823"></a>
-
-#### 86P Application to family care grants of certain provisions of Part 1
-
-<details><summary>Amendment history</summary>
-
-- Section 86P: repealed, on 1 October 1986, by [section 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-
-</details>
-
-*\[Repealed\]*
-
 <a id="DLM364892"></a>
 
-## Part 2 Unemployment benefit and work testing
+## Part 2 Jobseeker support, and administration: assessing work ability, work-testing, and sanctions
 
 <details><summary>Amendment history</summary>
 
 - Part 2: replaced, on 1 October 1998, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Part 2 heading: replaced, on 1 July 2001, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Part 2 heading: replaced, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -8134,15 +8499,52 @@ that person shall be liable to pay to the department a penalty calculated as fol
 
 *\[Repealed\]*
 
+### Definitions of terms in this Part
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 124](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM365118"></a>
 
 #### 88A Interpretation
 
 In this Part, unless the context otherwise requires,—
 
+**controlled drug** has the same meaning as in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
+
+**drug test**, for a person, means a test to detect the presence in the person’s body of 1 or more controlled drugs
+
+**evidential drug test**, for a person, means a drug test that, when undertaken by the person, complies with a standard that is—
+
+- (a) a standard for drug tests for evidential purposes; and
+- (b) a New Zealand standard, joint Australian/New Zealand standard, or other national or international standard; and
+- (c) prescribed (whether under [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988, or otherwise) in regulations made under [section 132](#DLM365893)
+
+**fail**, for a person and a drug test, means,—
+
+- (a) if the drug test is a screening drug test or an evidential drug test, not to pass the drug test; or
+- (b) if the drug test is an evidential drug test, to waive in the situation specified in [section 102B(4)](#DLM5478831), and so under that section be taken for the purposes of this Act to have failed, that evidential drug test
+
 **job-search activity** means an activity undertaken by a work-tested beneficiary for the purpose of seeking or obtaining employment
 
+**pass**, for a person and a drug test, means to undertake the drug test with the consequence that the drug test produces a valid result that,—
+
+- (a) if the drug test is a screening drug test, does not indicate the presence in the person's body of 1 or more controlled drugs at or above the minimum level identified in the standard (prescribed in regulations made under [section 132](#DLM365893)) with which the test complies; and
+- (b) if the drug test is an evidential drug test, does not detect for evidential purposes the presence in the person’s body of 1 or more controlled drugs at or above the minimum level identified in the standard (prescribed in regulations made under [section 132](#DLM365893)) with which the test complies
+
 **recognised community activity** means voluntary work
+
+**screening drug test**, for a person, means a drug test that—
+
+- (a) may indicate the presence in the person’s body of 1 or more controlled drugs; and
+- (b) is quicker, less formal, and less expensive than, and is designed for use in conjunction with, a drug test for evidential purposes; and
+- (c) complies with a standard that is—
+  - (i) a standard for drug tests for screening purposes; and
+  - (ii) a New Zealand standard, joint Australian/New Zealand standard, or other national or international standard; and
+  - (iii) prescribed (whether under [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988, or otherwise) in regulations made under [section 132](#DLM365893)
 
 **voluntary work** means work undertaken by a person for no remuneration (other than any reimbursement of direct expenses) for a non-profit community organisation or other person, and that is of benefit to the community; but does not include activities in the community, or work undertaken as part of a work experience or work exploration activity.
 
@@ -8150,9 +8552,313 @@ In this Part, unless the context otherwise requires,—
 
 - Section 88A: inserted, on 1 July 2001, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 88A **activity in the community**: repealed, on 2 July 2007, by [section 14(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 88A **controlled drug**: inserted, on 15 July 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 88A **drug test**: inserted, on 15 July 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 88A **evidential drug test**: inserted, on 15 July 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 88A **fail**: inserted, on 15 July 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 88A **job seeker agreement**: repealed, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 88A **job seeker development activity**: repealed, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 88A **pass**: inserted, on 15 July 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 88A **recognised community activity**: amended, on 2 July 2007, by [section 14(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 88A **screening drug test**: inserted, on 15 July 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+### Jobseeker support
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478527"></a>
+
+#### 88B Jobseeker support: standard eligibility requirements
+
+(1) A person is entitled to jobseeker support if he or she satisfies the criteria in subsections (2), (3), and (4), and—
+
+- (a) is not in full-time employment, but—
+  - (i) is seeking it; and
+  - (ii) is available for it; and
+  - (iii) is willing and able to undertake it; and
+  - (iv) has taken reasonable steps to find it; or
+- (b) is not in full-time employment, but would comply with subparagraphs (i) to (iv) of paragraph (a) but for circumstances that would qualify the person for an exemption under [section 105](#DLM365312) from some or all work test obligations; or
+- (c) is not in full-time employment and is willing to undertake it but, because of sickness, injury, or disability, is limited in his or her capacity to seek, undertake, or be available for it; or
+- (d) is in employment, but is losing earnings because, through sickness or injury, he or she is not working at all, or is working only at a reduced level.
+
+(2) An applicant for jobseeker support—
+
+- (a) must be aged at least 18 years, in the case of an applicant without a dependent child:
+- (b) must be aged at least 19 years, in any other case.
+
+(3) An applicant for jobseeker support must meet the residential requirements in [section 74AA](#DLM363796).
+
+(4) An applicant for jobseeker support must have—
+
+- (a) no income; or
+- (b) an income of less than the amount that would fully abate that benefit.
+
+(5) Nothing in subsection (4) affects the entitlement of a person to receive jobseeker support if, during a temporary period, the person has income sufficient to fully abate that benefit but the person otherwise fulfils the conditions of entitlement to that benefit.
+
+(6) Nothing in subsection (1)(a) or (4) affects the entitlement of a person receiving jobseeker support at the rate in clause 1(ab) or (ba) of [Schedule 9](#DLM366597) to receive jobseeker support if, during a temporary period, the person engages in full-time employment, and the income from that employment and the person's other income when calculated over a 52-week period under [section 64(2A)](#DLM363115) is less than the amount that would fully abate the benefit.
+
+(7) A sick or injured person (**A**) may treat as a loss of A's earnings for the purposes of subsection (1)(d) a payment A makes to any other person (**B**) who acts as A's substitute during A's sickness or injury.
+
+<details><summary>Amendment history</summary>
+
+- Section 88B: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478530"></a>
+
+#### 88C Jobseeker support: grounds of hardship
+
+(1) The chief executive may grant jobseeker support under [section 88B](#DLM5478527) to a person who meets the criteria in section 88B(1) and (2) but who does not meet the other criteria in section 88B if—
+
+- (a) the person is suffering hardship; and
+- (b) the person is not qualified to receive any other benefit; and
+- (c) the person is unable to earn sufficient income to support the person and his or her spouse or partner and any dependent children.
+
+(2) The chief executive may, under the exception in [section 88D(a)](#DLM5478531), during the period between the end of one academic year and the start of the next, grant jobseeker support under [section 88B](#DLM5478527) to a full-time student.
+
+(3) The chief executive may, under the exception in [section 88D(a)](#DLM5478531), during the period between the end of one academic year and the start of the next, grant jobseeker support under [section 88B](#DLM5478527) to a full-time student who is aged 16 years or 17 years if the chief executive is satisfied that—
+
+- (a) any of paragraphs (a) to (c) of [section 159(2)](#DLM4686073) applies to the student; or
+- (b) the student is married or in a civil union or in a de facto relationship.
+
+<details><summary>Amendment history</summary>
+
+- Section 88C: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478531"></a>
+
+#### 88D Jobseeker support: ineligibility
+
+No person is eligible to be granted jobseeker support if he or she—
+
+- (a) is a full-time student (other than in the situation described in [section 88C(2) or (3)](#DLM5478530)); or
+- (b) is unemployed because of a strike undertaken by himself or herself, or by fellow members of the same union at the same place of employment; or
+- (c) became unemployed or took leave with or without pay from the person's employment for the purpose, in the opinion of the chief executive, of undertaking employment-related training.
+
+<details><summary>Amendment history</summary>
+
+- Section 88D: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478532"></a>
+
+#### 88E Jobseeker support: on ground of sickness, injury, or disability: medical examination
+
+(1) A person making an application for jobseeker support on the ground of sickness, injury, or disability (the **applicant**) must include in the application a certificate that complies with subsections (2) and (3).
+
+(2) A certificate complies with this subsection only if it is given—
+
+- (a) by a medical practitioner in respect of any condition; or
+- (b) by a dentist in respect of a condition that is within the ambit of his or her profession; or
+- (c) by a midwife in respect of a pregnancy, childbirth, or any related condition that is within the ambit of his or her profession; or
+- (d) by a health practitioner of a kind specified for the purposes of this paragraph in regulations made under [section 132](#DLM365893) and in respect of a condition within the ambit of his or her scope of practice.
+
+(3) A certificate complies with this subsection only if it—
+
+- (a) certifies that the applicant's capacity for work is affected by sickness, injury, or disability; and
+- (b) indicates the nature of the sickness, injury, or disability concerned, the extent to which the applicant's capacity for work is affected by it, and the length of time that effect is likely to last; and
+- (c) contains any other particulars the chief executive may under this paragraph require.
+
+(4) The chief executive may at any time require the applicant or a jobseeker support beneficiary to submit himself or herself for examination by a medical practitioner or psychologist. The medical practitioner or psychologist must be agreed for the purpose between the applicant or beneficiary and the chief executive or, failing agreement, must be nominated by the chief executive.
+
+(5) The medical practitioner or psychologist must prepare, and must send the chief executive a copy of, a report that indicates—
+
+- (a) whether the applicant's or beneficiary's capacity for work is affected by sickness, injury, or disability; and
+- (b) the extent to which the applicant's or beneficiary's capacity for work is affected by the sickness, injury, or disability concerned; and
+- (c) whether, and if so, for how long, that capacity is likely to continue to be affected by the sickness, injury, or disability concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 88E: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478534"></a>
+
+#### 88F Jobseeker support: obligations on beneficiaries
+
+(1) A person granted jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability) must (subject to [sections 88J](#DLM5478538) and [105](#DLM365312)) comply with the work test from the time that payment of jobseeker support commences.
+
+(2) The chief executive must after granting a person jobseeker support on the ground of sickness, injury, or disability, and may at any later time, determine whether the person has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work (as defined in [section 3(1)](#DLM359124)).
+
+(3) A determination under subsection (2) must be made after having had regard to—
+
+- (a) the relevant certificate, and any relevant report obtained, under [section 88E](#DLM5478532); and
+- (b) any relevant work ability assessment under [sections 100B](#DLM5478810) and [100C](#DLM5478811).
+
+(4) A determination under subsection (2) that the person granted jobseeker support on the ground of sickness, injury, or disability has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work has the consequence that the person is required to comply with the work test on and after a date specified in a written notice (of the determination's making and effects) that the chief executive must give the person.
+
+(5) The date specified in a written notice under subsection (4),—
+
+- (a) in the case of a new grant of jobseeker support, may be the date on which that benefit is first paid; but
+- (b) in any case, must not be a date before the date on which the chief executive reasonably considers the person will receive the notice.
+
+(6) The chief executive may at any time, whether on the application of the person or otherwise, review a determination under subsection (2), and may confirm, amend, revoke, or revoke and replace it and any related written notice under subsection (4).
+
+(7) A determination under subsection (2) that the person granted jobseeker support on the ground of sickness, injury, or disability has not, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work has the consequence that the person is entitled to (even if he or she has not sought one) a deferral under [section 88I(6)](#DLM5478537) of all of the person's work test obligations.
+
+(8) A person must comply with the person's social obligations under [section 60RA(3)](#DLM5470842) if the person—
+
+- (a) is a person with 1 or more dependent children; and
+- (b) is the person granted a benefit that is jobseeker support; and
+- (c) is not a young person on whom obligations are placed under [section 171(1) or (2)](#DLM4686088).
+
+<details><summary>Amendment history</summary>
+
+- Section 88F: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478535"></a>
+
+#### 88G Jobseeker support: obligations of spouse or partner of person granted it
+
+From the time that payment of the jobseeker support commences, the spouse or partner of a person granted jobseeker support,—
+
+- (a) if the benefit is granted at a work-test couple rate, must comply with a requirement under [section 60Q](#DLM362513); and
+- (b) if he or she is a person to whom [section 60RA](#DLM5470842) applies, must comply with his or her social obligations under section 60RA(3); and
+- (c) if he or she is a work-tested spouse or partner, must comply with the work test.
+
+<details><summary>Amendment history</summary>
+
+- Section 88G: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478536"></a>
+
+#### 88H Jobseeker support: application for deferral of work test obligations
+
+(1) A person granted jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability) may apply to the chief executive for a deferral of all of the person's work test obligations on the grounds that he or she—
+
+- (a) is a sole parent with a dependent child under the age of 1 year; and
+- (b) is a recipient of jobseeker support instead of sole parent support under [section 20D](#DLM5468358) solely because that child is an additional dependent child (within the meaning of [section 60GAE(1)](#DLM4807663)).
+
+(2) A person granted jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability) may apply to the chief executive for a deferral of all of the person's work test obligations on the grounds that he or she has, because of his or her sickness, injury, or disability (being a sickness, injury, or disability that arose or became apparent only after he or she was granted jobseeker support), either—
+
+- (a) no capacity for work; or
+- (b) capacity only for work that is less than part-time work (as defined in [section 3(1)](#DLM359124)).
+
+(3) The chief executive may require an applicant to verify any particulars relevant to an application under this section in such manner as the chief executive specifies either generally or specifically.
+
+<details><summary>Amendment history</summary>
+
+- Section 88H: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478537"></a>
+
+#### 88I Jobseeker support: chief executive's powers and duties to defer work test obligations
+
+(1) The chief executive may defer all of the beneficiary’s work test obligations if satisfied, on an application under [section 88H(1)](#DLM5478536) or in accordance with subsection (4) of this section, that the beneficiary complies with both of paragraphs (a) and (b) of section 88H(1).
+
+(2) The chief executive may defer all of the beneficiary's work obligations if satisfied, on an application by the beneficiary under [section 88H(2)](#DLM5478536) or in accordance with subsection (4) of this section, that the beneficiary has, because of his or her sickness, injury, or disability, either—
+
+- (a) no capacity for work; or
+- (b) capacity only for work that is less than part-time work (as defined in [section 3(1)](#DLM359124)).
+
+(3) A deferral under this section must be in writing and may be granted—
+
+- (a) for a time set by the chief executive; or
+- (b) on conditions set by the chief executive; or
+- (c) for both a time and on conditions set by the chief executive.
+
+(4) The chief executive may grant to a beneficiary granted jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability) a deferral under this section on the ground set out in (as the case may be) [section 88H(1) or (2)](#DLM5478536) whether or not a formal application is made by or on behalf of the beneficiary to whom it relates.
+
+(5) A determination under subsection (1) or (2) must be made after having had regard to—
+
+- (a) the relevant certificate, and any relevant report obtained, under [section 88E](#DLM5478532); and
+- (b) any relevant work ability assessment under [sections 100B](#DLM5478810) and [100C](#DLM5478811).
+
+(6) The chief executive must grant a deferral under this section to a person who is the subject of a determination of the kind referred to in [section 88F(7)](#DLM5478534) (even if the person has not applied for, or otherwise sought, the deferral).
+
+(7) The chief executive may from time to time review a deferral granted under this section, and may extend, vary, or revoke it.
+
+<details><summary>Amendment history</summary>
+
+- Section 88I: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478538"></a>
+
+#### 88J Jobseeker support: effect of deferral
+
+While a deferral under [section 88I](#DLM5478537) is in force,—
+
+- (a) the work test obligations of the beneficiary concerned are deferred for the time specified in the deferral; and
+- (b) [sections 60P](#DLM362511), [60Q](#DLM362513), and [60R](#DLM362515) apply to the beneficiary concerned as if he or she were not a work-tested beneficiary.
+
+<details><summary>Amendment history</summary>
+
+- Section 88J: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478539"></a>
+
+#### 88K Jobseeker support: deferred or exempted people must notify change of circumstances
+
+(1) This section applies to a person who is, or is deemed to have been, granted a deferral under [section 88I](#DLM5478537).
+
+(2) A person to whom this section applies must notify the chief executive as soon as practicable of any change in the person's circumstances that may affect his or her entitlement to the deferral.
+
+(3) This section does not limit or affect the obligation under [section 105(5A)](#DLM365312) of a person who is, or is deemed to have been, granted an exemption under section 105 (for example, an exemption under section 105 from work test obligations) to notify the chief executive as soon as practicable of any change in the person's circumstances that may affect his or her entitlement to the exemption.
+
+<details><summary>Amendment history</summary>
+
+- Section 88K: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478540"></a>
+
+#### 88L Jobseeker support: payment
+
+(1) Payment of jobseeker support commences in accordance with [section 80](#DLM364308).
+
+(2) Jobseeker support must be paid in weekly instalments in accordance with [section 82](#DLM364441).
+
+(3) Payment of jobseeker support may be suspended or cancelled in accordance with [sections 80 to 82](#DLM364308).
+
+(4) Subsection (3) does not limit any other provision in this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 88L: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478541"></a>
+
+#### 88M Jobseeker support: rates
+
+(1) Jobseeker support must be paid to a person granted that benefit at the appropriate rate in [Schedule 9](#DLM366597).
+
+(2) If no payment is made under this section in respect of the spouse or partner of a person granted jobseeker support, the chief executive may increase the rate of jobseeker support payable to a beneficiary by an amount not exceeding the amount specified in clause 2 of [Schedule 9](#DLM366597) in respect of any person who for the time being has the care of the home of that beneficiary.
+
+(3) Subsection (4) applies to an applicant for jobseeker support who has a spouse or partner who is ineligible for a benefit for a period because of—
+
+- (a) the application of [section 60H](#DLM362182) (which relates to voluntary unemployment or loss of employment through misconduct, etc); or
+- (b) the application of [section 117](#DLM365398) (which relates to sanctions that may be imposed for failures to comply with work test or other obligations and work preparation interviews and exercises); or
+- (c) a strike, either by himself or herself, or by fellow members of the same union at the same place of employment.
+
+(4) The rate of jobseeker support that an applicant to whom this subsection applies under subsection (3) is entitled to receive during the period of non-entitlement of his or her spouse or partner is the appropriate rate in clause 5 of [Schedule 9](#DLM366597).
+
+<details><summary>Amendment history</summary>
+
+- Section 88M: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -8160,7 +8866,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2001, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Heading: repealed, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -8168,105 +8874,37 @@ In this Part, unless the context otherwise requires,—
 
 #### 89 Unemployment benefit: standard eligibility requirements
 
-(1) A person is entitled to an unemployment benefit if he or she satisfies the criteria in subsections (2), (3), and (4), and—
-
-- (a) is not in full-time employment, but—
-  - (i) is seeking it; and
-  - (ii) is available for it; and
-  - (iii) is willing and able to undertake it; and
-  - (iv) has taken reasonable steps to find it; or
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
-
-(2) An applicant for an unemployment benefit—
-
-- (a) must be aged at least 18 years, in the case of an applicant without a dependent child:
-- (b) must be aged at least 19 years, in any other case.
-
-(3) An applicant for an unemployment benefit must meet the residential requirements in [section 74AA](#DLM363796).
-
-(4) An applicant for an unemployment benefit must have—
-
-- (a) no income; or
-- (b) an income of less than the amount that would fully abate the benefit.
-
-(5) Nothing in subsection (4) affects the entitlement of a person to receive an unemployment benefit if, during a temporary period, the person has income sufficient to fully abate the benefit but the person otherwise fulfils the conditions of entitlement to the benefit.
-
-(6) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 89: replaced, on 1 October 1998, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 89 heading: amended, on 1 July 2001, by [section 20(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(1): amended, on 1 July 2001, by [section 20(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(1)(b): repealed, on 1 July 2001, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(1)(c): repealed, on 1 July 2001, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(2): replaced, on 20 August 2012, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 89(3): amended, on 2 July 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 89(3): amended, on 1 July 2001, by [section 20(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(4): amended, on 1 July 2001, by [section 20(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(4)(b): amended, on 1 July 2001, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(5): amended, on 1 July 2001, by [section 20(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(5): amended, on 1 July 2001, by [section 20(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(5): amended, on 1 July 2001, by [section 20(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(6): repealed, on 1 July 2001, by [section 20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89: repealed, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365149"></a>
 
 #### 90 Unemployment benefit: grounds of hardship
 
-(1) The chief executive may grant an unemployment benefit under [section 89](#DLM365136) to a person who meets the criteria in section 89(1) and (2), but who does not meet the other criteria in that section, if—
-
-- (a) the person is suffering hardship; and
-- (b) the person is not qualified to receive any other benefit; and
-- (c) the person is unable to earn sufficient income to support the person and his or her spouse or partner and any dependent children.
-
-(2) Despite [section 91](#DLM365159), the chief executive may, during the period between the end of one academic year and the start of the next, grant an unemployment benefit under [section 89](#DLM365136) to a full-time student.
-
-(3) Despite [section 91](#DLM365159), the chief executive may, during the period between the end of one academic year and the start of the next, grant an unemployment benefit under [section 89](#DLM365136) to a full-time student who is aged 16 or 17 if the chief executive is satisfied that—
-
-- (a) any of paragraphs (a) to (d) of [section 159(2)](#DLM4686073) applies to the student; or
-- (b) the student is married or in a civil union or in a de facto relationship.
-
 <details><summary>Amendment history</summary>
 
-- Section 90: replaced, on 1 October 1998, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 90 heading: amended, on 1 July 2001, by [section 21(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 90(1): amended, on 1 July 2001, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 90(1): amended, on 1 July 2001, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 90(1)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 90(2): amended, on 1 July 2001, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 90(3): inserted, on 1 July 2001, by [section 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 90(3)(a): replaced, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 90(3)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 90(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 90: repealed, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365159"></a>
 
 #### 91 Unemployment benefit: ineligibility
 
-(1) No person is eligible to be granted an unemployment benefit if he or she—
-
-- (a) is a full-time student (other than in the situation described in [section 90(2)](#DLM365149) or [(3)](#DLM365149)); or
-- (b) is unemployed because of a strike undertaken by himself or herself, or by fellow members of the same union at the same place of employment; or
-- (c) became unemployed or took leave with or without pay from the person's employment for the purpose, in the opinion of the chief executive, of undertaking employment-related training.
-
-(2) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 91: replaced, on 1 October 1998, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 91 heading: amended, on 1 July 2001, by [section 22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 91(1): amended, on 1 July 2001, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 91(1)(a): amended, on 1 July 2001, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 91(1)(b): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 91(2): repealed, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 91: repealed, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365171"></a>
 
@@ -8356,104 +8994,37 @@ In this Part, unless the context otherwise requires,—
 
 #### 96A Unemployment benefit: pre-benefit activities
 
-(1) This section applies to a person if—
-
-- (a) he or she contacts the department requesting financial assistance after the commencement of this section; and
-- (b) the chief executive considers that the appropriate financial assistance for him or her would be an unemployment benefit.
-
-(2) The chief executive may (for the purpose stated in [section 1A(a)(ii)](#DLM1001030)) require a person to whom this section applies to do any or all of the following:
-
-- (a) undertake 1 or more stated pre-benefit activities:
-- (b) at any time before an unemployment benefit commences, attend and participate in any interview for an opportunity of suitable employment to which the person is referred by the chief executive:
-- (c) at any time before an unemployment benefit commences, accept any offer of suitable employment (whether or not the offer results from an interview of the kind described in paragraph (b)).
-
-(2A) For the purposes of subsection (2), **suitable employment**,—
-
-- (a) in relation to a person who has a dependent child aged under 14 years, and to whom this section applies by virtue of [section 21A](#DLM4807620) or [27CA](#DLM4807627), means employment that would be suitable employment within the meaning of section 3(1) if he or she were a part-time work-tested beneficiary:
-- (b) in relation to any other person, means employment that would be suitable employment within the meaning of [section 3(1)](#DLM359124) if he or she were a work-tested beneficiary.
-
-(3) A requirement under subsection (2) may be oral or written.
-
-(4) A pre-benefit activity stated under subsection (2)(a) must be available for the person to undertake not later than 10 working days after the date of first contact.
-
-(5) The chief executive is not required to investigate the person's claim for an unemployment benefit under [section 12](#DLM360927) unless satisfied that the person has undertaken any required pre-benefit activities.
-
-(6) Subsection (5) applies whether or not the person has completed the form of application for an unemployment benefit.
-
-(7) If the person fails to undertake any required pre-benefit activities within 20 working days after the date of first contact, any application for an unemployment benefit the person has made lapses.
-
-(8) Subsection (7) overrides [section 11D(7)](#DLM1001034).
-
-(9) This subsection applies to a person if the chief executive considers that he or she has, without a good and sufficient reason, failed to comply with a requirement under paragraph (b) or (c) of subsection (2).
-
-(10) If subsection (9) applies to a person, the chief executive must, as the case requires,—
-
-- (a) refuse to grant the person an unemployment benefit; or
-- (b) terminate any grant of unemployment benefit already made to the person.
-
-(11) This subsection applies to a person if—
-
-- (a) his or her application for an unemployment benefit has lapsed under subsection (7); or
-- (b) he or she has been refused an unemployment benefit under subsection (10)(a); or
-- (c) his or her grant of unemployment benefit has been terminated under subsection (10)(b).
-
-(12) A person to whom subsection (11) applies cannot become entitled to an unemployment benefit without applying for it again and establishing his or her eligibility to receive it.
-
-(13) In this section, **pre-benefit activity**—
-
-- (a) means any of the following:
-  - (i) attending and participating in an employment related seminar provided by the department, or by any other person approved by the chief executive for the purpose:
-  - (ii) attending and participating in employment related training approved by the chief executive for the purpose:
-  - (iii) attending and participating in any interview with an officer of the department:
-  - (iv) completing any self-assessment or planning required by the chief executive:
-  - (v) any other activity specified in regulations under [section 132J](#DLM366038); but
-- (b) does not include activity in the community.
-
 <details><summary>Amendment history</summary>
 
-- Section 96A: inserted, on 24 September 2007, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
--
-- Section 96A(1): replaced, on 15 October 2012, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 96A(2): amended, on 15 October 2012, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 96A(2A): inserted, on 15 October 2012, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 96A(8): amended, on 7 July 2010, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 96A: repealed, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365226"></a>
 
 #### 96B Department must explain obligations in relation to pre-benefit activities
 
-The chief executive must take reasonable and appropriate steps to make every person on whom requirements are placed under [section 96A(2)](#DLM365225) aware of—
-
-- (a) the person's obligations in relation to the requirements; and
-- (b) the consequences of failure to comply with the requirements.
-
 <details><summary>Amendment history</summary>
 
-- Section 96B: inserted, on 24 September 2007, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 96B: repealed, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365227"></a>
 
 #### 97 Unemployment benefit: obligations on beneficiaries
 
-(1) A person granted an unemployment benefit is subject to the work test from the time that payment of the unemployment benefit commences.
-
-(2) From the time that payment of an unemployment benefit commences, the spouse or partner of a person granted an unemployment benefit at a work-tested married rate—
-
-- (a) must comply with—
-  - (i) a requirement under [section 60Q](#DLM362513); and
-  - (ii) any other obligation arising under any of [sections 60Q to 60S](#DLM362513); or
-- (b) if he or she is a work-tested spouse or partner, must comply with the work test.
-
 <details><summary>Amendment history</summary>
 
-- Section 97: replaced, on 1 July 2001, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 97(2): replaced, on 24 September 2007, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 97: repealed, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365242"></a>
 
@@ -8471,176 +9042,61 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 #### 98 Unemployment benefit: payment
 
-(1) Payment of an unemployment benefit commences in accordance with [section 80](#DLM364308).
-
-(2) An unemployment benefit must be paid in weekly instalments, in accordance with [section 82](#DLM364441).
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) Payment of an unemployment benefit may be suspended or cancelled in accordance with [sections 80 to 82](#DLM364308). This provision does not limit any other provision in this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 98: replaced, on 1 July 2001, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 98(3): repealed, on 2 July 2007, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 98(4): repealed, on 2 July 2007, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 98: repealed, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365254"></a>
 
 #### 99 Unemployment benefit: rates
 
-(1) An unemployment benefit must be paid to a person granted the benefit at the appropriate rate in [Schedule 9](#DLM366597).
-
-(2) *\[Repealed\]*
-
-(3) If no payment is made under this section in respect of the spouse or partner of a person granted an unemployment benefit, the chief executive may increase the rate of unemployment benefit payable to a beneficiary by an amount not exceeding the amount specified in clause 2 of Schedule 9 in respect of any person who for the time being has the care of the home of the beneficiary.
-
-(4) If an applicant for an unemployment benefit has a spouse or partner who is ineligible for a benefit because of—
-
-- (a) the application of [section 60H](#DLM362182) (which relates to voluntary unemployment or loss of employment through misconduct etc); or
-- (ab) the application of [section 117](#DLM365398) (which relates to sanctions that may be imposed for failures to comply with work test or other obligations and work preparation interviews and exercises); or
-- (b) a strike, either by himself or herself, or by fellow members of the same union at the same place of employment,—
-
-then the rate of unemployment benefit that the applicant is entitled to receive during the period of non-entitlement of the spouse or partner is the appropriate rate in clause 5 of Schedule 9.
-
 <details><summary>Amendment history</summary>
 
-- Section 99: replaced, on 1 October 1998, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 99 heading: amended, on 1 July 2001, by [section 26(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 99(1): amended, on 1 July 2001, by section [26(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 99(1): amended, on 1 July 2001, by section [26(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 99(2): repealed, on 1 July 2001, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 99(3): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 99(3): amended, on 1 July 2001, by [section 26(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 99(3): amended, on 1 July 2001, by [section 26(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 99(3): amended, on 1 July 2001, by [section 26(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 99(4): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 99(4): amended, on 1 July 2001, by [section 26(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 99(4): amended, on 1 July 2001, by [section 26(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 99(4)(ab): inserted, on 15 April 2005, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 99(4)(ab): amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 99(4)(b): amended, on 1 July 2001, by [section 26(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 99: repealed, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3272600"></a>
 
 #### 99AA Unemployment benefit: expiry
 
-(1) If it has not ceased earlier, an unemployment beneficiary's entitlement to the unemployment benefit ceases on the expiry date for that benefit (as defined in subsection (5)), and the benefit expires on that date (but an unemployment benefit may be re-granted under [section 99AB](#DLM3272605) if the beneficiary reapplies for the benefit in accordance with that section).
-
-(2) The chief executive must, not less than 20 working days before the expiry date for an unemployment benefit, give notice to the beneficiary stating—
-
-- (a) that entitlement to the benefit will cease unless the beneficiary reapplies for the benefit and it is re-granted; and
-- (b) the date on which entitlement to the benefit will cease; and
-- (c) what the beneficiary must do to reapply for the benefit and the time within which he or she must do so.
-
-(3) Subsection (2) does not apply if, at the time the chief executive is required to give notice under that subsection, the unemployment benefit—
-
-- (a) is suspended because the beneficiary is undertaking temporary employment; or
-- (b) is not for the time being payable under this Act (for example, under [section 76](#DLM363957) or [77](#DLM363974)); or
-- (c) is suspended under any provision of this Act other than [section 117](#DLM365398).
-
-(4) However, if at any time before the expiry date for the benefit any of the circumstances described in subsection (3) no longer exist, then the chief executive must, as soon as practicable, take reasonable steps to advise the beneficiary of the matters set out in paragraphs (a) to (c) of subsection (2).
-
-(5) In this section and in [section 99AB](#DLM3272605),—
-
-**expiry date**, in relation to an unemployment benefit, means the day that is the 12-month anniversary of the date on which the benefit commenced or last commenced, as the case may be
-
-**unemployment beneficiary** means—
-
-- (a) a person who has been granted an unemployment benefit under [section 89](#DLM365136); or
-- (b) a person who has been re-granted an unemployment benefit under [section 99AB](#DLM3272605).
-
 <details><summary>Amendment history</summary>
 
-- Section 99AA: inserted, on 27 September 2010, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 99AA: repealed, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3272605"></a>
 
 #### 99AB Unemployment benefit: requirements for re-grant
 
-(1) No unemployment benefit may be re-granted under this section to a person to whom [section 99AA](#DLM3272600) applies unless—
-
-- (a) the department has received—
-  - (i) a reapplication form (provided by the chief executive for the purpose) completed by or on behalf of the beneficiary and his or her spouse or partner (if any) to the chief executive's satisfaction; and
-  - (ii) any supporting evidence reasonably required by the chief executive; and
-- (b) the beneficiary and the beneficiary's work-tested spouse or partner (if any) have participated, to the satisfaction of the chief executive, in a comprehensive work assessment of a kind specified by the chief executive.
-
-(2) Subsection (1)(b) is subject to subsection (8).
-
-(3) If, in relation to a person, the requirements of subsection (1) are completed on or before the expiry date for the person's unemployment benefit,—
-
-- (a) the chief executive must re-grant the person's unemployment benefit if the chief executive is satisfied that the person meets or continues to meet the eligibility criteria for the benefit set out in [section 89](#DLM365136):
-- (b) if re-granted, the benefit commences on that expiry date.
-
-(4) If, in relation to a person, the requirements of subsection (1) are completed after, but within 20 working days after, the expiry date for the person's unemployment benefit, and the chief executive is satisfied that there were exceptional circumstances why those requirements could not have been completed on or before that date,—
-
-- (a) the chief executive must re-grant the person's unemployment benefit if the chief executive is satisfied that—
-  - (i) the person meets the eligibility criteria for the benefit set out in [section 89](#DLM365136); and
-  - (ii) after that expiry date, and unless exceptional circumstances prevented the person from doing so, the person continued to—
-    - (A) seek, and be available for, full-time employment; and
-    - (B) be willing and able to undertake it; and
-    - (C) take reasonable steps to find it:
-- (b) if re-granted, the benefit commences on that expiry date.
-
-(5) If a person intending to reapply for an unemployment benefit contacts the department on or before the expiry date for the person's unemployment benefit,—
-
-- (a) the chief executive may set a time (not later than 10 working days after that expiry date) for completing the requirements of subsection (1); and
-- (b) if those requirements are completed within that time, the chief executive may re-grant the benefit under subsection (4).
-
-(6) Subsections (1) to (5) override [section 11D(1)](#DLM1001034).
-
-(7) An unemployment benefit must not be re-granted under this section to a person, and any reapplication form received from or on behalf of that person must be treated as an application form for the purposes of [section 11D(2)](#DLM1001034), if the requirements of subsection (1)—
-
-- (a) are not completed within 20 working days after the expiry date for the person's unemployment benefit; or
-- (b) were completed within that time but after that expiry date, and the chief executive is satisfied that there were no exceptional circumstances why those requirements could not have been completed on or before that expiry date.
-
-(8) For the purposes of this section, a failure of a beneficiary's work-tested spouse or partner to participate in a comprehensive work assessment in accordance with subsection (1)(b)—
-
-- (a) must not be treated as a failure to complete the requirements of subsection (1); but
-- (b) must be treated as a failure by that spouse or partner to comply with his or her work test obligations.
-
 <details><summary>Amendment history</summary>
 
-- Section 99AB: inserted, on 27 September 2010, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 99AB: repealed, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365271"></a>
 
 #### 99A Transfer from community wage to unemployment benefit on 1 July 2001
 
-(1) This section applies to a person who, immediately before 1 July 2001, was—
-
-- (a) in receipt of a community wage on a ground other than the person's sickness, injury, or disability; and
-- (b) either—
-  - (i) was fulfilling the conditions of entitlement to the community wage; or
-  - (ii) was eligible to be granted a community wage under former [section 90](#DLM365149).
-
-(2) On 1 July 2001, in relation to a person to whom this section applies, the community wage becomes an unemployment benefit as if it were granted under [section 89](#DLM365136).
-
-(3) For the avoidance of doubt, the operation of subsection (2) does not affect, in relation to a person to whom this section applies and his or her spouse (if any),—
-
-- (a) the rate of benefit paid; and
-- (b) the obligations under [section 97](#DLM365227); and
-- (c) any requirement to undertake an organised activity under former [section 111](#DLM365360); and
-- (d) any exemption from the work test under [section 105](#DLM365312); and
-- (e) a sanction applying under any of former [sections 115 to 118](#DLM365386).
-
-(4) In this section, **former section** means a section of this Act as it was before 1 July 2001.
-
 <details><summary>Amendment history</summary>
 
-- Section 99A: inserted, on 1 July 2001, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 99A: repealed, on 15 July 2013, by [section 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365273"></a>
 
@@ -8665,6 +9121,85 @@ then the rate of unemployment benefit that the applicant is entitled to receive 
 </details>
 
 *\[Repealed\]*
+
+### Work ability assessment
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478810"></a>
+
+#### 100B Chief executive may require person to undergo assessment
+
+(1) This subsection applies to a person who is, or who is the spouse or partner of, a beneficiary in receipt of—
+
+- (a) sole parent support; or
+- (b) a supported living payment (except as provided in subsection (2)); or
+- (c) an emergency benefit; or
+- (d) jobseeker support.
+
+(2) Subsection (1)(b) does not apply to a person receiving a supported living payment on the ground of sickness, injury, or disability if, in the chief executive’s opinion,—
+
+- (a) the person is terminally ill; or
+- (b) the person has little or no capacity for work, and the person's condition is deteriorating or not likely to improve.
+
+(3) The chief executive may at any time require a person to whom subsection (1) applies to attend and participate in a work ability assessment made to determine, or help to determine, all or any of the following matters:
+
+- (a) whether the person is entitled to a benefit and, if so, what kind of benefit:
+- (b) if the person is in receipt of jobseeker support (other than jobseeker support granted on the ground of sickness, injury, or disability), whether the person is entitled on an application under [section 88H](#DLM5478536), or under [section 88I(4)](#DLM5478537), to a deferral of work test obligations under section 88I:
+- (c) if the person is in receipt of jobseeker support granted on the ground of sickness, injury, or disability, whether the person has for the purposes of [section 88F(2)](#DLM5478534) the capacity to seek, undertake, and be available for part-time work:
+- (d) whether the person is entitled on an application under [section 105](#DLM365312) on the ground of limited capacity to meet those obligations to an exemption from work test obligations or work preparation obligations under [section 60Q](#DLM362513):
+- (e) whether the person, being a person who is subject to work test obligations or work preparation obligations under [section 60Q](#DLM362513), has the capacity to meet those obligations:
+- (f) what is suitable employment for the person for the purposes of [section 102A(1)(a), (b), or (c)](#DLM365297):
+- (g) what are suitable activities for the person for the purposes of [section 60Q(3)](#DLM362513) or [102A(1)(f)](#DLM365297):
+- (h) what assistance and supports the person needs to obtain employment.
+
+(4) An assessment under subsection (3) must be undertaken in accordance with a procedure determined by the chief executive.
+
+(5) After an assessment under subsection (3) is made, the chief executive may determine the matter or matters in subsection (3) for which that assessment was made—
+
+- (a) in reliance on that assessment; or
+- (b) having regard to the assessment and to any alternative assessment under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 100B: inserted, on 15 July 2013, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478811"></a>
+
+#### 100C Reassessment
+
+(1) The chief executive may from time to time reassess under [section 100B](#DLM5478810) a person to whom section 100B(1) applies and who has earlier been assessed under section 100B.
+
+(2) A reassessment may be at a time, or after an interval, the chief executive thinks appropriate.
+
+(3) After a reassessment, the chief executive may determine the matter or matters in [section 100B(3)](#DLM5478810) for which that reassessment was made.
+
+<details><summary>Amendment history</summary>
+
+- Section 100C: inserted, on 15 July 2013, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478812"></a>
+
+#### 100D Assessment or reassessment: department must explain requirements
+
+The chief executive must take reasonable and appropriate steps to make every person on whom requirements are imposed under [section 100B](#DLM5478810), or under sections 100B and [100C](#DLM5478811), aware of—
+
+- (a) those requirements; and
+- (b) the consequences of failure to comply with those requirements.
+
+<details><summary>Amendment history</summary>
+
+- Section 100D: inserted, on 15 July 2013, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
 
 ### Work test
 
@@ -8697,7 +9232,7 @@ The purpose of sections [102 to 123D](#DLM365290) is—
 
 (1) The work test applies to a person while he or she is a work-tested beneficiary, and unless subsection (2) applies, the person is subject to the obligations of the work test set out in [section 102A](#DLM365297) from,—
 
-- (a) in the case of a work-tested sickness beneficiary, the date specified in the chief executive's notice under [section 54DA(1)](#DLM3775306); or
+- (a) in the case of a person granted jobseeker support on the ground of sickness, injury, or disability, the date specified in the chief executive's notice under [section 88F(4)](#DLM5478534); and
 - (b) in any other case, the date on which the work-tested benefit is first paid.
 
 (2) The work test does not apply to a work-tested beneficiary if the chief executive is satisfied that the beneficiary is undertaking employment of the kind required to satisfy the work test for that beneficiary.
@@ -8710,7 +9245,7 @@ The purpose of sections [102 to 123D](#DLM365290) is—
 <details><summary>Amendment history</summary>
 
 - Section 102: replaced, on 27 September 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 102(1): replaced, on 2 May 2011, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 102(1): replaced, on 15 July 2013, by [section 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -8731,23 +9266,153 @@ The purpose of sections [102 to 123D](#DLM365290) is—
   - (iii) a work experience or work exploration activity specified by the chief executive:
   - (iv) employment-related training specified by the chief executive:
   - (v) any other activity specified by the chief executive (including rehabilitation but not medical treatment); and
-- (g) to report to the department on his or her compliance with his or her work test obligations as often, and in the manner, as the chief executive from time to time reasonably requires; and
-- (h) in the case of a person in respect of whom a job seeker agreement was in force immediately before the commencement of [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010, and until directed otherwise by the chief executive,—
-  - (i) to undertake the job-search activities set out in the agreement; and
-  - (ii) to undertake and complete any job seeker development activity or recognised community activity described in the agreement (subject to the chief executive's taking reasonable steps to arrange for the person to undertake the activity); and
-  - (iii) to undertake and complete any other activities set out in the agreement.
+- (g) to report to the department on his or her compliance with his or her work test obligations as often, and in the manner, as the chief executive from time to time reasonably requires.
+- (h) *\[Repealed\]*
+
+(1A) The drug testing obligations under [section 102B(1)](#DLM5478831) are included in, and form part of, each of the work test obligations under subsection (1)(a), (c), and (f)(ii) and (iv) (each of which obligations is extended, and not limited, by this subsection).
 
 (2) Subsection (1)(f) applies whether or not a beneficiary is subject to a sanction for failing to comply with the work test.
 
-(3) A person cannot be required under subsection (1) to undertake activity in the community (whether or not it is included in a job seeker agreement that continues to apply to him or her under subsection (1)(h)).
+(3) A person cannot be required under subsection (1) to undertake activity in the community.
 
-(4) The failure by a beneficiary to undertake or complete a recognised community activity or activity in the community, as set out in a job seeker agreement that continues to apply to him or her, is not a failure to comply with a work test obligation for the purpose of [section 115(1)(a)](#DLM365386).
+(4) *\[Repealed\]*
 
 (5) If the chief executive requires a beneficiary to undertake an activity under subsection (1)(f), the chief executive must take reasonable steps to arrange for the beneficiary to undertake that activity.
 
 <details><summary>Amendment history</summary>
 
 - Section 102A: replaced, on 27 September 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 102A(1)(g): amended, on 15 July 2013, by [section 131(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 102A(1)(h): repealed, on 15 July 2013, by [section 131(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 102A(1A): inserted, on 15 July 2013, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 102A(3): amended, on 15 July 2013, by [section 131(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 102A(4): repealed, on 15 July 2013, by [section 131(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478831"></a>
+
+#### 102B Work test obligations: drug testing obligations
+
+(1) The drug testing obligations referred to in [section 102A(1A)](#DLM365297) are to undertake, and to pass, a drug test that a potential employer or a training provider requests candidates for employment or training to undertake, and to pass, by a specified time, and that is recognised by this Act because it is a drug test—
+
+- (a) of a kind described in subsection (2); and
+- (b) requested, and undertaken, lawfully (in particular, for a lawful health or safety purpose, or other lawful purpose), even though the employer or provider is not authorised or required by or under this Act to compel the candidate to undertake it.
+
+(2) A drug test is of a kind described in this subsection for the purposes of subsection (1)(a) if the drug test is—
+
+- (a) a screening drug test of the candidate undertaken without any associated later evidential drug test of the candidate; or
+- (b) an evidential drug test of the candidate if he or she has failed any associated prior screening drug test under paragraph (a); or
+- (c) an evidential drug test of the candidate undertaken without any associated prior screening drug test of the candidate.
+
+(3) A drug test undertaken by a candidate for employment or training on a request by the potential employer or training provider is for the purposes of subsection (1)(b) presumed to be requested, and undertaken, lawfully, unless the contrary is proved.
+
+(4) A candidate for employment or training is taken for the purposes of this Act to have failed an evidential drug test requested by a potential employer or a training provider if the candidate—
+
+- (a) fails an associated prior screening drug test requested by the employer or provider; and
+- (b) waives (in any manner) the evidential drug test.
+
+(5) For the purposes of subsection (1), the chief executive may, in the absence of evidence available to the chief executive and to the contrary effect, act on information given by the potential employer or training provider to the effect that a candidate has failed a screening drug test, an evidential drug test, or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 102B: inserted, on 15 July 2013, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478832"></a>
+
+#### 102C Work test obligations: drug testing obligations on referral to opportunity of suitable employment
+
+(1) This section applies to a work-tested beneficiary who has a work test obligation,—
+
+- (a) under [section 102A(1)(c)](#DLM365297), to attend and participate in an interview for any opportunity of suitable employment to which the beneficiary is referred by the chief executive; and
+- (b) that, under [section 102A(1A)](#DLM365297), includes the drug testing obligations under [section 102B(1)](#DLM5478831).
+
+(2) The employer providing the opportunity of suitable employment may, or may authorise the appropriate drug testing provider to, provide to the department (with or without the beneficiary's consent) the results of a screening drug test, an evidential drug test, or both if—
+
+- (a) that employer has (in accordance with [section 102B(1) to (3)](#DLM5478831)) requested the beneficiary to undergo, and to pass, by a specified time, a screening drug test, an evidential drug test, or both; and
+- (b) the beneficiary has by the specified time failed that drug test, or both of those drug tests.
+
+(3) The chief executive may reimburse the employer for the actual and reasonable costs (if, or insofar as, they do not exceed the maximum reimbursement amount prescribed for the purposes of this subsection by regulations made under [section 132](#DLM365893)) of a screening drug test, an evidential drug test, or both that the employer has (in accordance with [section 102B(1) to (3)](#DLM5478831)) requested in respect of a work-tested beneficiary, if the chief executive—
+
+- (a) is provided under subsection (2) with the results of that drug test or those drug tests; and
+- (b) is satisfied that those results relate to the beneficiary, and that the beneficiary has failed that drug test or those drug tests.
+
+(4) Regulations made under [section 132](#DLM365893) prescribing maximum reimbursement amounts for the purposes of subsection (3) may, without limitation, prescribe different amounts of that kind based on either or both of the following:
+
+- (a) different kinds of drug tests:
+- (b) the same or different kinds of drug tests having been provided by different providers or by different agents or employees of the same or different providers.
+
+(5) Costs of a screening drug test requested (in accordance with [section 102B(1) to (3)](#DLM5478831)) by an employer in respect of, and failed by, a work-tested beneficiary cannot be reimbursed under subsection (3) if the beneficiary has undertaken, and passed, an associated later evidential drug test requested (in accordance with [section 102B(1) to (3)](#DLM5478831)) by that employer.
+
+(6) Costs reimbursed under subsection (3) are a debt due to the Crown from the beneficiary for the purpose of [section 85A(e)](#DLM364804).
+
+<details><summary>Amendment history</summary>
+
+- Section 102C: inserted, on 15 July 2013, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478833"></a>
+
+#### 102D Work test obligations: drug testing obligations: challenging sanction based solely on failing screening drug test
+
+(1) This section applies to a beneficiary if—
+
+- (a) an employer or a training provider has (in accordance with [section 102B(1) to (3)](#DLM5478831)) requested the beneficiary to undertake a screening drug test; and
+- (b) the beneficiary has failed that screening drug test; and
+- (c) that employer or training provider has not (in accordance with [section 102B(1) to (3)](#DLM5478831)) requested the beneficiary to undertake an associated later evidential drug test because the beneficiary has failed that screening drug test; and
+- (d) a sanction is to be imposed on the beneficiary (the beneficiary's benefit is to be reduced, suspended, or cancelled), under [section 117](#DLM365398), based on the beneficiary having failed that screening drug test.
+
+(2) The beneficiary may dispute the sanction to be imposed under [section 117](#DLM365398) by making to the department a request that the sample taken from the beneficiary for the screening drug test be subjected to an evidential drug test.
+
+(3) A request under subsection (2) must be made by the beneficiary in writing in a form approved by the chief executive, and must be made—
+
+- (a) after the beneficiary is given under [section 113](#DLM365374) a written notice relating to the sanction to be imposed; and
+- (b) after the beneficiary disputes the reduction, suspension, or cancellation (within the period for that purpose, of 5 working days from the giving of that written notice, that [section 113(2)(e)](#DLM365374) requires to be stated in that written notice); and
+- (c) within a period that starts when the beneficiary disputes the reduction, suspension, or cancellation, and is a reasonable period specified by the department for the purpose.
+
+(4) A request under subsection (2) must include the beneficiary's consent to the department contacting the employer or training provider and a drug testing provider to arrange for the evidential drug test of the sample, and must authorise the drug testing provider that does the evidential drug test of the sample to provide to the department the results of that evidential drug test.
+
+(5) The department may proceed to impose the appropriate sanction as if the beneficiary had not disputed the sanction if—
+
+- (a) a request under subsection (2) does not include the consent and authorisation required by subsection (4); and
+- (b) that consent and authorisation is not provided in the period specified under subsection (3)(c).
+
+(6) If a request under subsection (2) is made to the department and includes the consent and authorisation required by subsection (4), then until the department is advised of the results of an evidential drug test of the beneficiary arranged by the department in accordance with the request,—
+
+- (a) any sanction imposed under [section 117](#DLM365398), and based on the beneficiary's having failed the associated prior screening drug test, is suspended:
+- (b) any failure for the purposes of [sections 119](#DLM365408) and [122(2)](#DLM365432), and based on the beneficiary's having failed the associated prior screening drug test, is suspended:
+- (c) the beneficiary is not liable under [section 102C(6)](#DLM5478832) for the actual and reasonable costs (if any) reimbursed to the employer under section 102C(3) of the beneficiary's associated prior screening drug test.
+
+(7) The actual and reasonable costs incurred by a drug testing provider in doing an evidential drug test arranged by the department in accordance with a request under subsection (2) are payable by the department.
+
+(8) If the beneficiary fails an evidential drug test arranged by the department in accordance with a request under subsection (2), that failure is for the purposes of [section 116B(1)(e)](#DLM5478873) treated as a new failure of the beneficiary’s work test and drug test obligations.
+
+(9) If the beneficiary fails an evidential drug test arranged by the department in accordance with a request under subsection (2), the following are a debt due to the Crown from the beneficiary for the purpose of [section 85A(e)](#DLM364804):
+
+- (a) the actual and reasonable costs incurred by a drug testing provider in doing that evidential drug test:
+- (b) the actual and reasonable costs (if any) reimbursed to the employer under [section 102C(3)](#DLM5478832) of the beneficiary's associated prior screening drug test.
+
+<details><summary>Amendment history</summary>
+
+- Section 102D: inserted, on 15 July 2013, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478834"></a>
+
+#### 102E Work test obligations: drug testing obligations: use and communication of drug test results
+
+Drug test results provided under, or under an authorisation given under, [section 102B](#DLM5478831), [102C](#DLM5478832), or [102D](#DLM5478833)—
+
+- (a) may be used by the chief executive or the department for the purposes of, or for the purposes of a review or appeal against a decision under, that section and all or any of [sections 116B](#DLM5478873), [116C](#DLM5478874), [117](#DLM365398), [119](#DLM365408), and [122](#DLM365432); but
+- (b) must not be used or communicated by the chief executive or the department for any other purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 102E: inserted, on 15 July 2013, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -8798,7 +9463,7 @@ The purpose of sections [102 to 123D](#DLM365290) is—
 
 #### 105 Exemption from obligations
 
-(1) A person of a category specified in regulations made under [section 123D](#DLM365471) may apply to the chief executive for an exemption from some or all of his or her work test obligations, or obligations under [section 60Q](#DLM362513), or obligations under [section 170](#DLM4686087) or [171](#DLM4686088) or from complying with [section 60HA](#DLM362309).
+(1) A person of a category specified in regulations made under [section 123D](#DLM365471) may apply to the chief executive for an exemption from some or all of his or her work test obligations, or obligations under [section 60Q](#DLM362513), or obligations under [section 170](#DLM4686087) or [171](#DLM4686088).
 
 (2) The chief executive may grant the exemption on any ground specified in regulations made for the purpose under [section 123D](#DLM365471).
 
@@ -8812,7 +9477,7 @@ The purpose of sections [102 to 123D](#DLM365290) is—
 
 (5) A beneficiary who has been granted an exemption from all of his or her work test obligations, or obligations under [section 60Q](#DLM362513), or obligations under [section 170](#DLM4686087) or [171](#DLM4686088) may be required to attend an interview with an officer of the department or other person on behalf of the chief executive. Failure to attend or participate in the interview may result in sanctions under [section 117](#DLM365398) or (as the case requires) [section 173](#DLM4686091) or [174](#DLM4686092) being imposed.
 
-(5A) A person granted an exemption must notify the chief executive as soon as practicable of any change in the person's circumstances that may affect his or her entitlement to the exemption.
+(5A) A person who is, or is deemed to be, granted an exemption under this section must notify the chief executive as soon as practicable of any change in the person's circumstances that may affect his or her entitlement to the exemption.
 
 (6) The chief executive may from time to time review an exemption granted under this section, and may extend, vary, or revoke it.
 
@@ -8821,6 +9486,7 @@ The purpose of sections [102 to 123D](#DLM365290) is—
 <details><summary>Amendment history</summary>
 
 - Section 105: replaced, on 1 October 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 105(1): amended, on 15 July 2013, by [section 98(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 105(1): amended, on 15 October 2012, by [section 42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 105(1): amended, on 20 August 2012, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 105(1): amended, on 27 September 2010, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -8831,6 +9497,7 @@ The purpose of sections [102 to 123D](#DLM365290) is—
 - Section 105(5): amended, on 20 August 2012, by [section 17(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 105(5): amended, on 27 September 2010, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 105(5A): inserted, on 1 July 2001, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 105(5A): amended, on 15 July 2013, by [section 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -9048,6 +9715,11 @@ The chief executive must take reasonable and appropriate steps to make every wor
 - (f) advising the beneficiary to contact the department if the beneficiary wants to dispute or discuss the decision to reduce or suspend or cancel the benefit; and
 - (g) containing a clear statement of the beneficiary's right, under [section 10A](#DLM360761), to apply for a review of the decision, and of the procedure for applying for a review.
 
+(2A) A notice given under this section to a beneficiary who on 2 or more occasions has failed to comply with 1 or more (whether the same or different) specified obligations under this Act may relate to and include those 2 or more failures, but for the purposes of [sections 117](#DLM365398) and [119](#DLM365408)—
+
+- (a) all the 2 or more failures included in the notice (so long as at least 2 of them are not disputed by the beneficiary) are treated as 1 failure; and
+- (b) the beneficiary must be sanctioned on that basis of that 1 failure (as a first, second, or third failure).
+
 (3) The reduction, suspension, or cancellation of the benefit must not take effect before the close of the 5 working days specified in the notice under subsection (2)(e).
 
 <details><summary>Amendment history</summary>
@@ -9062,6 +9734,7 @@ The chief executive must take reasonable and appropriate steps to make every wor
 - Section 113(2)(e): replaced, on 12 December 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/114-social-security-amendment-act-no-2-2012.md) of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
 - Section 113(2)(f): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 113(2)(f): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 113(2A): inserted, on 15 July 2013, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 113(3): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 113(3): amended, on 1 July 2001, by [section 43(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 
@@ -9092,36 +9765,13 @@ A notice may be given under [section 113](#DLM365374) to a person—
 
 #### 115 Failure to comply with work test
 
-(1) The sanctions in [section 117](#DLM365398) may be imposed on a beneficiary if the chief executive considers that the beneficiary has, without a good and sufficient reason,—
-
-- (a) in the case of a work-tested beneficiary, failed to comply with any of the work test obligations as set out in [section 102](#DLM365290); or
-- (b) in the case of a beneficiary granted an exemption from the work test, failed to attend an interview as required under [section 105(5)](#DLM365312).
-
-(2) *\[Repealed\]*
-
-(3) A beneficiary has a good and sufficient reason for not undertaking or completing an activity if—
-
-- (a) doing so was dependent upon the provision by the department of any assistance specified by the department; and
-- (b) that assistance was either not supplied, or not supplied to the extent, or in the manner, specified by the department.
-
-(4) A beneficiary who has 1 or more dependent children has a good and sufficient reason for not participating in or completing any activity required under [section 102A(1)(f)](#DLM365297) or job seeker development activity if the activity involves participation during hours when it would be unreasonable to expect any dependent child of the person to be without that person's supervision.
-
-(5) A full-time work-tested beneficiary who leaves, without good and sufficient reason, or is dismissed for misconduct from, part-time work or employment averaging less than 15 hours a week is treated as someone to whom subsection (1) applies.
-
-(6) A part-time work-tested beneficiary who leaves, without good and sufficient reason, or is dismissed for misconduct from, employment averaging less than 15 hours a week is treated as someone to whom subsection (1) applies.
-
-(7) [Section 60H(6)](#DLM362182) and [(7)](#DLM362182) applies to subsections (5) and (6), with all necessary modifications.
-
 <details><summary>Amendment history</summary>
 
-- Section 115: replaced, on 1 July 2001, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 115(2): repealed, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 115(3): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 115(3)(a): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 115(3)(b): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 115(4): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 115: repealed, on 15 July 2013, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM365390"></a>
 
@@ -9151,11 +9801,83 @@ A notice may be given under [section 113](#DLM365374) to a person—
 
 #### 116A Failure to comply with obligations under section 60Q(2)
 
-The sanctions stated in [section 117](#DLM365398) must be imposed on a person on whom an obligation has been imposed under [section 60Q(2)](#DLM362513) if the chief executive considers that the person has, without a good and sufficient reason, failed to comply with it.
+<details><summary>Amendment history</summary>
+
+- Section 116A: repealed, on 15 July 2013, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM5478873"></a>
+
+#### 116B Failures to comply with obligations
+
+(1) The sanctions stated in [section 117](#DLM365398) must be imposed on a person when any of the following paragraphs applies to the person:
+
+**Obligations related to contracted service providers**
+
+- (a) the chief executive considers that the person has, without a good and sufficient reason, failed to comply with an obligation under [section 60GAG(1)](#DLM5470820) to comply with a requirement under section 60GAG(1)(a) to (d); or
+
+**Social obligations of certain beneficiaries with dependent children**
+
+- (b) the chief executive considers that the person has, without a good and sufficient reason, failed to comply with a social obligation that the person has under [section 60RA(3)](#DLM5470842), and that the person's failure to comply with that social obligation is a failure in respect of which [section 60RC(3)](#DLM5470847) permits the chief executive to impose a sanction under [section 117](#DLM365398); or
+
+**Obligations related to work preparation or to work ability assessment**
+
+- (c) the chief executive considers that the person has, without a good and sufficient reason, failed to comply with a general obligation under [section 60Q(2)](#DLM362513) or an obligation under section 60Q(2) to comply with a requirement under section 60Q(3); or
+- (d) the chief executive considers that the person has, without a good and sufficient reason, failed to undergo an assessment that the person is required to undergo under [section 100B](#DLM5478810); or
+
+**Work test obligations (including drug testing obligations) and work-tested beneficiaries**
+
+- (e) the person is a work-tested beneficiary, and the chief executive considers that the person has, without a good and sufficient reason, failed to comply with any of the work test obligations as set out in [section 102A](#DLM365297) (including, without limitation, any drug testing obligations under [section 102B(1)](#DLM5478831) that, under section 102A(1A), are included in, and form part of, a work test obligation under section 102A(1)(a), (c), or (f)(ii) or (iv)); or
+- (f) the person is required by this paragraph to be treated as a person to whom paragraph (e) applies because the person fails, without good and sufficient reason, to apply for suitable employment that requires candidates to undertake drug tests; or
+- (g) the person is required by this paragraph to be treated as a person to whom paragraph (e) applies because the person is a full-time work-tested beneficiary who leaves, without good and sufficient reason, or is dismissed for misconduct from, part-time work or employment averaging less than 15 hours a week; or
+- (h) the person is required by this paragraph to be treated as a person to whom paragraph (e) applies because the person is a part-time work-tested beneficiary who leaves, without good and sufficient reason, or is dismissed for misconduct from, employment averaging less than 15 hours a week; or
+
+**Interview obligation of beneficiary exempted from work test**
+
+- (i) the person is a beneficiary granted an exemption from the work test, and the chief executive considers that the person has, without a good and sufficient reason, failed to attend an interview as required under [section 105(5)](#DLM365312).
+
+(2) [Section 60H(6) and (7)](#DLM362182) (which relate to dealing with voluntary unemployment or loss of employment through misconduct, etc) apply with all necessary modifications to a person to whom subsection (1)(g) or (h) of this section applies.
+
+(3) A work-tested beneficiary who indicates that he or she would fail a drug test that an employer would require for an opportunity of suitable employment is for the purposes of subsection (1)(f) taken to be a person who fails, without good and sufficient reason, to apply for suitable employment that requires candidates to undertake drug tests (and therefore to be a person required by subsection (1)(f) to be treated as a person to whom subsection (1)(e) applies).
+
+(4) Subsection (3) does not limit the generality of subsections (1)(e) and (f).
 
 <details><summary>Amendment history</summary>
 
-- Section 116A: inserted, on 15 October 2012, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 116B: inserted, on 15 July 2013, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5478874"></a>
+
+#### 116C Good and sufficient reasons for specified failures to comply
+
+(1) A beneficiary has for the purposes of [section 116B](#DLM5478873) a good and sufficient reason for not undertaking or completing an activity if—
+
+- (a) doing so was dependent upon the provision by the department of any assistance specified by the department; and
+- (b) that assistance was either not supplied, or not supplied to the extent, or in the manner, specified by the department.
+
+(2) A beneficiary has for the purposes of [section 116B](#DLM5478873) a good and sufficient reason for not complying with a drug testing obligation under [section 102B(1)](#DLM5478831), or for failing to apply for suitable employment that requires candidates to undertake drug tests, or for both, if the chief executive is satisfied—
+
+- (a) that the person is addicted to, or dependent on, 1 or more controlled drugs; or
+- (b) that the person is undertaking treatment—
+  - (i) for addiction to, or dependence on, 1 or more controlled drugs; and
+  - (ii) provided by a health practitioner, or other person, who is professionally engaged in the treatment or rehabilitation of people using, or who have used, controlled drugs; and
+  - (iii) of a kind approved by the chief executive; or
+- (c) that the person should be treated as one to whom paragraph (b) applies because he or she is awaiting assessment for, or an opportunity to undertake, treatment of the kind specified in paragraph (b); or
+- (d) that, insofar as the person is using a particular controlled drug of a kind the presence of which in the person's body can be or may be detected by an evidential drug test, that particular controlled drug has been lawfully prescribed, and the person is using only the dosage of that particular controlled drug lawfully prescribed, for the person by a health practitioner; or
+- (e) that the person falls within, or the person's circumstances fall within, another ground or other grounds specified for the purposes of this paragraph by regulations made under [section 132](#DLM365893).
+
+(3) A beneficiary who has 1 or more dependent children has for the purposes of [section 116B](#DLM5478873) a good and sufficient reason for not participating in or completing any activity required under [section 102A(1)(f)](#DLM365297) if the activity involves participation during hours when it would be unreasonable to expect any dependent child of the person to be without that person's supervision.
+
+(4) This section does not limit the generality of [section 116B](#DLM5478873).
+
+<details><summary>Amendment history</summary>
+
+- Section 116C: inserted, on 15 July 2013, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -9163,30 +9885,52 @@ The sanctions stated in [section 117](#DLM365398) must be imposed on a person on
 
 #### 117 Sanctions that may be imposed for failures
 
-(1) The sanctions that the chief executive must apply in respect of failures under [section 115](#DLM365386) or [section 116A](#DLM4808511) are,—
+(1AA) If 2 or more failures of a beneficiary to comply with 1 or more specified obligations under this Act are under [section 113(2A)](#DLM365374) included by the chief executive in a notice given to the beneficiary under section 113,—
+
+- (a) all the 2 or more failures included in the notice (so long as at least 2 of them are not disputed by the beneficiary) are treated as 1 failure for the purposes of this section and [section 119](#DLM365408); and
+- (b) the beneficiary must be sanctioned on that basis of that 1 failure (as a first, second, or third failure).
+
+(1) The sanctions that the chief executive must apply in respect of failures under [section 116B](#DLM5478873) are,—
 
 - (a) for a first failure,—
-  - (i) the person's benefit must be reduced by 50% until the person recomplies; and
-  - (ii) if the person has not recomplied within 4 weeks after the date on which the reduction took effect, the person's benefit must be reduced by a further 50% (so that the total reduction is 100%) until the person recomplies:
-- (b) for a second failure (being a failure that occurs after the person has recomplied following a first failure), suspension of the person's benefit until the person recomplies:
-- (c) for a third failure (being a failure that occurs after the person has recomplied following a second failure), cancellation of the benefit.
+  - (i) the person's benefit (unless it is not a main benefit under this Act) must be reduced by 50% until the person recomplies; and
+  - (ii) if the person has not recomplied within 4 weeks after the date on which the reduction took effect, the person's benefit (unless it is not a main benefit under this Act) must be reduced by a further 50% (so that the total reduction is 100%) until the person recomplies:
+- (b) for a second failure (being a failure that occurs after the person has recomplied following a first failure), suspension of the person's benefit (unless it is not a main benefit under this Act) until the person recomplies:
+- (c) for a third failure (being a failure that occurs after the person has recomplied following a second failure), cancellation of the person's benefit (unless it is not a main benefit under this Act).
 
-(2) A person whose benefit is cancelled under subsection (1)(c)—
+(1A) Subsection (1) is subject to subsections (1B) and (1C).
 
-- (a) is not entitled to receive any benefit for 13 weeks from the date of cancellation; and
-- (b) if the person wishes to again become entitled to a benefit, must apply for the benefit and establish his or her eligibility for it.
+(1B) Cancellation under subsection (1)(c) of the person's benefit (unless it is not a main benefit under this Act) is the sanction that the chief executive must apply if any failure referred to in subsection (1) is a failure under [section 116B(1)(e)](#DLM5478873) to comply with the obligation in [section 102A(1)(b)](#DLM365297) (the work test obligation to accept any offer of suitable employment).
+
+(1C) Subsection (1B) applies whether the failure under [section 116B(1)(e)](#DLM5478873) and that is mentioned in subsection (1B) is for the purposes of subsection (1) a first, a second, or a third failure.
+
+(2) A person whose main benefit under this Act is cancelled under subsection (1)(c)—
+
+- (a) is not entitled to receive any main benefit under this Act for 13 weeks from the date of cancellation; and
+- (b) if the person wishes to again become entitled to a main benefit under this Act, must apply for the benefit and establish his or her eligibility for it.
 
 (3) Subsection (2) is subject to [sections 120](#DLM365415) and [121](#DLM365427), and to [sections 123 to 123B](#DLM365439).
 
-(4) If a person's unemployment benefit is reduced or suspended under subsection (1) and the person is re-granted an unemployment benefit under [section 99AB](#DLM3272605), the reduction or suspension continues to apply to the re-granted unemployment benefit on and after its commencement until the person recomplies.
+(4) If a person's specified benefit (as defined in [section 80BE(5)](#DLM5475148)) is reduced or suspended under subsection (1) of this section and the person is re-granted a specified benefit under [section 80BF](#DLM5475153), the reduction or suspension continues to apply to the re-granted specified benefit on and after its commencement until the person recomplies.
 
 <details><summary>Amendment history</summary>
 
 - Section 117: replaced, on 1 July 2001, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 117(1): amended, on 15 October 2012, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 117(1AA): inserted, on 15 July 2013, by [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 117(1): amended, on 15 July 2013, by [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 117(1): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 117(1)(a): replaced, on 27 September 2010, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 117(4): inserted, on 27 September 2010, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 117(1)(a)(i): amended, on 15 July 2013, by [section 61(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 117(1)(a)(ii): amended, on 15 July 2013, by [section 61(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 117(1)(b): amended, on 15 July 2013, by [section 61(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 117(1)(c): amended, on 15 July 2013, by [section 61(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 117(1A): inserted, on 15 July 2013, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 117(1B): inserted, on 15 July 2013, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 117(1C): inserted, on 15 July 2013, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 117(2): amended, on 15 July 2013, by [section 61(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 117(2)(a): amended, on 15 July 2013, by [section 61(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 117(2)(b): amended, on 15 July 2013, by [section 61(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 117(4): replaced, on 15 July 2013, by [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -9208,36 +9952,63 @@ The sanctions stated in [section 117](#DLM365398) must be imposed on a person on
 
 (1) In calculating the number of failures under [section 117](#DLM365398), the chief executive—
 
-- (a) may count applicable failures only while the same benefit has been continuously paid in respect of the beneficiary; and
-- (ab) if the benefit being paid in respect of the beneficiary is a work-tested benefit (**benefit A**), may count applicable failures incurred while another work-tested benefit was earlier paid in respect of the beneficiary (**benefit B**) if benefit A and benefit B have been paid continuously in respect of the beneficiary; but
-- (b) may not count any failure if—
-  - (i) it is not of a kind to which that particular section applies; or
-  - (ii) it occurred more than 12 months before the failure for which the calculation is made if, during that period, that beneficiary has not incurred a failure to which any of those sections applies.
+- (a) may count applicable failures only during a period of continuous payment in respect of the beneficiary of the same benefit or of 2 or more different benefits; and
+- (ab) if the benefit being paid in respect of the beneficiary is a benefit (**benefit A**), may count applicable failures incurred while another benefit was earlier paid in respect of the beneficiary (**benefit B**) if benefit A and benefit B have been paid continuously in respect of the beneficiary; but
+- (b) must not count a failure if—
+  - (i) it is not a failure of a kind to which [section 117](#DLM365398) applies under [section 116B(1)](#DLM5478873); or
+  - (ii) it occurred more than 12 months before the failure for which the calculation is made if, during that period, that beneficiary has not incurred a failure of a kind in [section 116B(1)](#DLM5478873) to which [section 117](#DLM365398) applies.
 
-(2) For the purpose of subsection (1)(b)(ii), a failure under [section 115](#DLM365386) or [section 116A](#DLM4808511) is considered to have occurred on the date the chief executive decides he or she is satisfied the beneficiary has failed, without a good and sufficient reason, to comply with the appropriate work test obligation or other obligation imposed by this Act.
+(1A) Subsections (1)(a) and (ab) and (3) apply only to 1 or more main benefits under this Act.
+
+(1B) For the purposes of subsection (1)(a), 2 or more different benefits paid to a beneficiary do not give rise to a period of continuous payment in respect of the beneficiary of those 2 or more different benefits if—
+
+- (a) one of those 2 or more different benefits is a youth payment or a young parent payment; and
+- (b) the other of, or (as the case may be) the rest of, those 2 or more different benefits is any 1 or more or all of sole parent support, supported living payment, jobseeker support, and emergency benefit.
+
+(1C) Subsection (1B) does not limit or affect subsection (1)(a) applying (under [section 176(2)](#DLM4686094)) with all necessary modifications to the imposition of sanctions under [sections 173](#DLM4686091) and [174](#DLM4686092) in respect of failures—
+
+- (a) by a young person receiving a youth payment or a young parent payment; and
+- (b) that are failures, without good and sufficient reason, to comply with an obligation placed on him or her by [section 170](#DLM4686087); and
+- (c) during a period of continuous payment in respect of the young person of the same benefit (being a youth payment or a young parent payment) or of 2 or more different benefits (being a youth payment and a young parent payment, in whatever sequence paid).
+
+(2) For the purpose of subsection (1)(b)(ii), a failure under [section 116B](#DLM5478873)  is considered to have occurred on the date the chief executive decides he or she is satisfied the beneficiary has failed, without a good and sufficient reason, to comply with the appropriate work test obligation or other obligation imposed by this Act.
 
 (3) In determining whether a benefit has been continuously paid in respect of the beneficiary, the chief executive must disregard any period during which the benefit was cancelled or suspended because the beneficiary commenced in employment that continued for less than 10 working days.
 
-(3A) For the purpose of subsection (1)(a), the chief executive must treat an unemployment benefit that expires under [section 99AA](#DLM3272600), and an unemployment benefit re-granted to the beneficiary under [section 99AB](#DLM3272605), as the same benefit.
+(3A) For the purpose of subsection (1)(a), the chief executive must treat a specified benefit that expires under [section 80BE](#DLM5475148), and a specified benefit re-granted to the beneficiary under [section 80BF](#DLM5475153), as the same benefit.
 
 (4) Nothing in subsection (1)(b)(ii) affects the implementation, after the 12-month period, of a sanction based on any prior calculation of the number of failures by a person to comply with the appropriate work test obligation or other obligation imposed by this Act.
 
 (5) In this section, **working day** means a day on which a person was required to work in the employment referred to in subsection (3).
+
+(6) This section is subject to [sections 113(2A)](#DLM365374) and [117(1AA)](#DLM365398) (which relate to 2 or more failures of a person to comply with 1 or more specified obligations under this Act being—
+
+- (a) included in a notice given to the person under [section 113](#DLM365374); and
+- (b) treated for the purposes of [section 117](#DLM365398) and this section as 1 failure).
 
 <details><summary>Amendment history</summary>
 
 - Section 119: replaced, on 1 October 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 119(1): amended, on 1 July 2001, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(1)(a): replaced, on 1 July 2001, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 119(1)(a): amended, on 15 July 2013, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 119(1)(a): amended, on 27 September 2010, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 119(1)(ab): inserted, on 27 September 2010, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 119(2): amended, on 15 October 2012, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 119(1)(ab): amended, on 15 July 2013, by [section 50(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 119(1)(b): replaced, on 15 July 2013, by [section 50(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 119(1A): inserted, on 15 July 2013, by [section 61(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 119(1B): inserted, on 15 July 2013, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 119(1C): inserted, on 15 July 2013, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 119(2): amended, on 15 July 2013, by [section 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 119(2): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 119(2): amended, on 24 September 2007, by [section 42(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 119(2): amended, on 1 July 2001, by [section 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(3A): inserted, on 27 September 2010, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 119(3A): amended, on 15 July 2013, by [section 119(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 119(3A): amended, on 15 July 2013, by [section 119(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 119(3A): amended, on 15 July 2013, by [section 119(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 119(4): amended, on 24 September 2007, by [section 42(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 119(5): amended, on 27 September 2010, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 119(6): inserted, on 15 July 2013, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -9245,17 +10016,17 @@ The sanctions stated in [section 117](#DLM365398) must be imposed on a person on
 
 #### 120 Modified effect in some cases of sanctions on rate of benefit for people married or in civil union or de facto relationship
 
-(1) If the reduction, suspension, or cancellation under [section 117](#DLM365398) of a benefit payable at a work-test married rate results from the failure of one of the spouses or partners in respect of whom the benefit is paid to comply with a work-test obligation—
+(1) If the reduction, suspension, or cancellation under [section 117](#DLM365398) of a benefit payable at a work-test couple rate results from the failure of one of the spouses or partners in respect of whom the benefit is paid to comply with a work-test obligation—
 
 - (a) it applies to only half the applicable rate of the benefit before any abatement on account of income; and
 - (b) the other spouse or partner is entitled to receive half of that rate (and the appropriate income test applies to that rate, but at half the abatement rate in that test).
 
-(1A) If the reduction, suspension, or cancellation under [section 117](#DLM365398) of a benefit payable at a work-test married rate results from failures of both spouses or partners to comply with work test obligations, and they have no dependent children,—
+(1A) If the reduction, suspension, or cancellation under [section 117](#DLM365398) of a benefit payable at a work-test couple rate results from failures of both spouses or partners to comply with work test obligations, and they have no dependent children,—
 
 - (a) the reduction, suspension, or cancellation in respect of each spouse or partner applies only to 50% of the applicable rate of the benefit before abatement on account of income payable in respect of that spouse or partner; and
 - (b) any amount of the benefit payable to the spouses or partners after that reduction, suspension, or cancellation is applied is subject to the appropriate income test but at half the abatement rate under that test.
 
-(2) If the suspension or cancellation under [section 60H](#DLM362182) or [117](#DLM365398) of a benefit payable at a work-test married rate results from section 60H(3) applying to both work-tested spouses or partners or the failure of both work-tested spouses or partners in respect of whom the benefit is paid to comply with work-test obligations, and they have 1 or more dependent children,—
+(2) If the suspension or cancellation under [section 60H](#DLM362182) or [117](#DLM365398) of a benefit payable at a work-test couple rate results from section 60H(3) applying to both work-tested spouses or partners or the failure of both work-tested spouses or partners in respect of whom the benefit is paid to comply with work-test obligations, and they have 1 or more dependent children,—
 
 - (a) the suspension or cancellation applies to only half the applicable rate of the benefit before any abatement on account of income; and
 - (b) the spouses or partners are entitled to receive half that rate (and the appropriate income test applies to that rate).
@@ -9265,8 +10036,11 @@ The sanctions stated in [section 117](#DLM365398) must be imposed on a person on
 <details><summary>Amendment history</summary>
 
 - Section 120: replaced, on 24 September 2007, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 120(1): amended, on 15 July 2013, by [section 64(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 120(1): amended, on 27 September 2010, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 120(1A): inserted, on 27 September 2010, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 120(1A): amended, on 15 July 2013, by [section 64(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 120(2): amended, on 15 July 2013, by [section 64(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 120(2): amended, on 27 September 2010, by [section 27(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 120(2): amended, on 27 September 2010, by [section 27(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
@@ -9288,7 +10062,7 @@ The sanctions stated in [section 117](#DLM365398) must be imposed on a person on
 
 #### 121 Effect of sanctions on benefit of sole parent
 
-Where under [section 60H](#DLM362182) or [section 117](#DLM365398) the payment of a benefit of a person who is a sole parent is to be suspended or cancelled,—
+Where under [section 60H](#DLM362182) or [section 117](#DLM365398) the payment of a main benefit under this Act of a person who is a sole parent is to be suspended or cancelled,—
 
 - (a) the suspension or cancellation applies only to 50% of the applicable rate of the benefit before any abatement on account of income; and
 - (b) the person is entitled during the period of suspension or cancellation to receive 50% of that rate of benefit, and the appropriate income test applies to that rate but at half the abatement rate in that income test.
@@ -9296,6 +10070,7 @@ Where under [section 60H](#DLM362182) or [section 117](#DLM365398) the payment o
 <details><summary>Amendment history</summary>
 
 - Section 121: replaced, on 1 October 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 121: amended, on 15 July 2013, by [section 61(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 121: amended, on 1 July 2001, by [section 43(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 
 </details>
@@ -9312,53 +10087,105 @@ Where under [section 60H](#DLM362182) or [section 117](#DLM365398) the payment o
 
 #### 122 Meaning of recompliance
 
-In relation to a failure under [section 115](#DLM365386) or [section 116A](#DLM4808511), a person **recomplies** (for the purpose of [section 117](#DLM365398)) if the person remedies the relevant failure or, if it is not possible to remedy the failure, the person undertakes to the satisfaction of the chief executive,—
+(1) A person **recomplies** (for the purpose of [section 117](#DLM365398)) in relation to a failure (or, as the case may be, to 2 or more failures) under [section 116B](#DLM5478873) and that has (or have) been included in a notice given to the person under [section 113](#DLM365374) (the **relevant failure or failures**) if the person remedies the relevant failure (or, if the person has failed to comply with 2 or more obligations of a kind referred to in section 116B(1), the person remedies all the relevant failures) included in the notice.
 
-- (a) in the case of a work-tested beneficiary, an activity that is the same as, or substantially similar to, the activity that the person failed to comply with under the applicable work test obligation; or
-- (b) *\[Repealed\]*
+(2) Despite subsection (1), a person who is a work-tested beneficiary recomplies (for the purpose of [section 117](#DLM365398)) in relation to each relevant failure it is not possible to remedy if the person undertakes to the chief executive's satisfaction an activity that is the same as, or substantially similar to, the activity that the person failed to comply with under the applicable work test obligation.
+
+(3) Despite subsection (1), a person **recomplies** (for the purpose of [section 117](#DLM365398)) in relation to a relevant failure under [section 116B(1)(e)](#DLM5478873) to comply with any drug testing obligations under [section 102B(1)](#DLM5478831) if,—
+
+- (a) in the case of a first failure of that kind in a 12-month period, the person undertakes in a manner that is satisfactory to the chief executive that the person will not use controlled drugs (except any use of a particular controlled drug that is lawfully prescribed, and only the dosage of that particular controlled drug that is lawfully prescribed, for the person by a health practitioner):
+- (b) in the case of a second failure of that kind in a 12-month period, the person undertakes in a manner that is satisfactory to the chief executive to do both of the following:
+  - (i) to pass a drug test of the kind stated in [section 122A(2)(a) or (b)](#DLM365432), and to do so within 25 working days after the date of the person's undertaking; and
+  - (ii) to provide evidence that satisfies the chief executive that the person has passed a drug test of that kind, and to do so within 30 working days after the date of the person's undertaking.
+
+(4) The calculation of the number of failures for the purposes of subsection (3) is independent and separate from, and therefore does not affect, the calculation (in accordance with [section 119](#DLM365408)) of the number of failures for the purposes of [section 117](#DLM365398).
+
+(5) The department must take reasonable and appropriate steps to make a person who has given an undertaking in accordance with subsection (3)(b) aware of the following matters:
+
+- (a) the consequences of failing to comply with the undertaking; and
+- (b) the location of a drug testing provider that the person can use to undertake a drug test of the kind stated in [section 122A(2)(a) or (b)](#DLM365432); and
+- (c) that the actual and reasonable costs charged by the provider for performing, on 1 occasion only within the period, a drug test of the kind stated in [section 122A(2)(a) or (b)](#DLM365432) are paid by the department, but are also recoverable from the person as a debt due to the Crown for the purposes of [section 85A(e)](#DLM364804).
 
 <details><summary>Amendment history</summary>
 
-- Section 122: replaced, on 1 July 2001, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 122: amended, on 15 October 2012, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 122: amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 122(a): replaced, on 27 September 2010, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 122(b): repealed, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 122: replaced, on 15 July 2013, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5523114"></a>
+
+#### 122A Recomplying after second failure to comply with drug testing obligations
+
+(1) This section applies to a work-tested beneficiary who has undertaken under [section 122(3)(b)](#DLM365432) to do both of the following:
+
+- (a) to pass a drug test of the kind stated in subsection (2)(a) or (b) of this section, and to do so within the 25-working-day period in [section 122(3)(b)(i)](#DLM365432) (the **testing period**); and
+- (b) to provide evidence that satisfies the chief executive that the person has passed a drug test of that kind, and to do so within the 30-working-day period in [section 122(3)(b)(ii)](#DLM365432) (the **results period**).
+
+(2) The beneficiary must at a time that is within the testing period attend at the location of a drug testing provider for the purpose of undertaking a drug test that is—
+
+- (a) a screening drug test of the beneficiary and, if the beneficiary fails that screening drug test, an evidential drug test of the beneficiary; or
+- (b) an evidential drug test of the beneficiary undertaken without any associated prior screening drug test of the beneficiary.
+
+(3) The actual and reasonable costs charged by the provider for performing, on 1 occasion only within the testing period, a drug test in accordance with subsection (2)(a) or (b) are—
+
+- (a) payable by the department; but also
+- (b) a debt due to the Crown from the beneficiary for the purpose of [section 85A(e)](#DLM364804).
+
+(4) A beneficiary who fails a screening drug test or an evidential drug test or both performed within the testing period may (in order to try to comply with the beneficiary's undertaking despite that failure) undertake, at the beneficiary's expense, further drug testing within the testing period.
+
+(5) A beneficiary who does not pass a drug test of the kind stated in subsection (2)(a) or (b) within the testing period must for the purpose of [section 117(1)(c)](#DLM365398) be treated as a person who has failed a third time within a 12-month period to comply with any drug testing obligations in [section 102B(1)](#DLM5478831).
+
+<details><summary>Amendment history</summary>
+
+- Section 122A: inserted, on 15 July 2013, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
 <a id="DLM365439"></a>
 
-#### 123 Effect of ceasing to be subject to obligation to comply with section 60HA or work test or section 170 or 171
+#### 123 Effect of ceasing to be subject to obligation to comply with work test or section 170 or 171, social obligation, or work preparation obligation
 
 (1) This section applies to a person—
 
-- (a) whose benefit has been suspended, or who is not entitled to a benefit for 13 weeks, under [section 60H](#DLM362182) or [section 117](#DLM365398) or [section 173](#DLM4686091) or [174](#DLM4686092); and
+- (a) whose benefit has been suspended or reduced, or who is not entitled to a main benefit under this Act for 13 weeks, under [section 60H](#DLM362182) or [section 117](#DLM365398) or [section 173](#DLM4686091) or [174](#DLM4686092); and
 - (b) who either—
   - (i) ceases to be a work-tested beneficiary (other than because of the imposition of that suspension or 13-week period); or
-  - (ia) ceases to be a beneficiary who is required to comply with a request under [section 60HA](#DLM362309) or obligations under [section 170](#DLM4686087) or [171](#DLM4686088) (other than because of the imposition of that suspension or 13-week period); or
-  - (ii) obtains, under [section 105](#DLM365312), an exemption from the work test or an exemption from complying with [section 60HA](#DLM362309) or [section 170](#DLM4686087) or [171](#DLM4686088).
+  - (ia) ceases to be a beneficiary who is required to comply with obligations under [section 170](#DLM4686087) or [171](#DLM4686088) (other than because of the imposition of that suspension or 13-week period); or
+  - (ii) obtains, under [section 105](#DLM365312), an exemption from the work test or [section 170](#DLM4686087) or [171](#DLM4686088).
 
 (2) From the date the chief executive decides he or she is satisfied this section applies to a person,—
 
-- (a) the period of suspension of the benefit ends; or
+- (a) the period of suspension or reduction of the benefit ends; or
 - (b) the person is no longer subject to the 13-week period and that period lapses.
 
-(3) If a person to whom subsection (2)(b) applies wishes to again become entitled to a benefit, the person must apply for the benefit and establish the person's eligibility to receive it.
+(3) If a person to whom subsection (2)(b) applies wishes to again become entitled to a main benefit under this Act, the person must apply for the benefit and establish the person's eligibility to receive it.
+
+(3A) A sanction imposed on a person under [section 117](#DLM365398) (as applied by [sections 60RC(1)](#DLM5470847) and [116B(1)(b)](#DLM5478873)) in respect of a social obligation that the person had under [section 60RA(3)](#DLM5470842) ceases to apply to the person on the person ceasing to have that social obligation under section 60RA(3).
+
+(3B) A sanction imposed on a person under [section 117](#DLM365398) (as applied by [section 116B(1)(c)](#DLM5478873)) in respect of either a general obligation of the person under [section 60Q(2)](#DLM362513), or an obligation of the person under section 60Q(2) or (3) to comply with a requirement under section 60Q(3), ceases to apply to the person on the person ceasing to have that obligation.
 
 (4) In subsection (1), **benefit** includes part of a benefit.
 
 <details><summary>Amendment history</summary>
 
 - Section 123: replaced, on 1 October 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 123 heading: amended, on 15 July 2013, by [section 98(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 123 heading: amended, on 15 July 2013, by [section 115(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123 heading: amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 123(1)(a): amended, on 15 July 2013, by [section 61(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 123(1)(a): amended, on 15 July 2013, by [section 115(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123(1)(a): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123(1)(a): amended, on 1 July 2001, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 123(1)(b)(ia): inserted, on 1 July 2001, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 123(1)(b)(ia): amended, on 15 July 2013, by [section 98(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123(1)(b)(ia): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123(1)(b)(ia): amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 123(1)(b)(ii): amended, on 15 July 2013, by [section 98(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123(1)(b)(ii): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 123(1)(b)(ii): amended, on 1 July 2001, by [section 39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 123(2)(a): amended, on 15 July 2013, by [section 115(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 123(3): amended, on 15 July 2013, by [section 61(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 123(3A): inserted, on 15 July 2013, by [section 115(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 123(3B): inserted, on 15 July 2013, by [section 115(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -9366,7 +10193,7 @@ In relation to a failure under [section 115](#DLM365386) or [section 116A](#DLM4
 
 #### 123A Effect of employment on non-entitlement period
 
-(1) This section applies to a person who is not entitled to a benefit for 13 weeks because of the operation of [section 60H](#DLM362182) or [section 117](#DLM365398).
+(1) This section applies to a person who is not entitled to a main benefit under this Act for 13 weeks because of the operation of [section 60H](#DLM362182) or [section 117](#DLM365398).
 
 (2) If a person to whom this section applies completes a period of employment approved by the chief executive for the purposes of this section of not less than 6 weeks, the remainder of the 13-week period lapses.
 
@@ -9377,6 +10204,7 @@ In relation to a failure under [section 115](#DLM365386) or [section 116A](#DLM4
 <details><summary>Amendment history</summary>
 
 - Section 123A: replaced, on 1 October 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 123A(1): amended, on 15 July 2013, by [section 61(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123A(1): amended, on 1 July 2001, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 123A(3): repealed, on 1 July 2001, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 
@@ -9397,16 +10225,16 @@ In relation to a failure under [section 115](#DLM365386) or [section 116A](#DLM4
 (2) If a person to whom this section applies participates satisfactorily in the approved activity or activities for a continuous period of 6 weeks,—
 
 - (a) the remainder of the period of non-entitlement lapses; and
-- (b) if the person wishes to again become entitled to a benefit, the person must apply for the benefit and establish his or her eligibility for it.
+- (b) if the person wishes to again become entitled to a main benefit under this Act, the person must apply for the benefit and establish his or her eligibility for it.
 
-(3) Despite subsection (2)(b), if the person applies for a benefit, the chief executive must grant the person a benefit during the person's satisfactory participation in the approved activity or activities.
+(3) Despite subsection (2)(b), if the person applies for a main benefit under this Act, the chief executive must grant the person a main benefit under this Act during the person's satisfactory participation in the approved activity or activities.
 
 (4) Payment of a benefit granted under subsection (3) is subject to the condition that the person is liable to repay the whole of any amount paid during the non-entitlement period if he or she fails to complete a continuous period of 6 weeks of satisfactory participation in an approved activity or activities, or fails to continue satisfactory participation until the end of the non-entitlement period (whichever is earlier).
 
 (5) No obligation to repay under subsection (4) arises if the reason for the person's failure is that he or she—
 
-- (a) ceases to be a work-tested beneficiary or a beneficiary required to comply with a request under [section 60HA](#DLM362309) or obligations under [section 170](#DLM4686087) or [171](#DLM4686088); or
-- (b) obtains, under [section 105](#DLM365312), an exemption from the work test or an exemption from complying with [section 60HA](#DLM362309) or [section 170](#DLM4686087) or [171](#DLM4686088).
+- (a) ceases to be a work-tested beneficiary or a beneficiary required to comply with obligations under [section 170](#DLM4686087) or [171](#DLM4686088); or
+- (b) obtains, under [section 105](#DLM365312), an exemption from the work test or an exemption from complying with [section 170](#DLM4686087) or [171](#DLM4686088).
 
 (6) If the person is still entitled to the benefit at the end of the period of satisfactory participation or non-entitlement (as the case may be), payment of the benefit is no longer subject to the condition in subsection (4).
 
@@ -9417,8 +10245,12 @@ In relation to a failure under [section 115](#DLM365386) or [section 116A](#DLM4
 - Section 123B: replaced, on 1 July 2001, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 123B(1)(a): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123B(1)(b)(i): replaced, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 123B(2)(b): amended, on 15 July 2013, by [section 61(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 123B(3): amended, on 15 July 2013, by [section 61(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 123B(5)(a): amended, on 15 July 2013, by [section 98(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123B(5)(a): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123B(5)(a): amended, on 24 September 2007, by [section 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 123B(5)(b): amended, on 15 July 2013, by [section 98(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123B(5)(b): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123B(7): amended, on 26 September 2002, by[section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 
@@ -9454,13 +10286,14 @@ In relation to a failure under [section 115](#DLM365386) or [section 116A](#DLM4
 
 Without limiting the general power to make regulations conferred by [section 132](#DLM365893), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) specifying the categories of persons who may be exempted under [section 105](#DLM365312) from some or all of their work test obligations, or obligations under [section 60Q](#DLM362513), or obligations under [section 170](#DLM4686087) or [171](#DLM4686088) or the obligation to comply with [section 60HA](#DLM362309) and specifying the grounds on which exemptions may be granted for each of those categories.
+- (a) specifying the categories of persons who may be exempted under [section 105](#DLM365312) from some or all of their work test obligations, or obligations under [section 60Q](#DLM362513), or obligations under [section 170](#DLM4686087) or [171](#DLM4686088) and specifying the grounds on which exemptions may be granted for each of those categories.
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 123D: inserted, on 1 October 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 123D(a): amended, on 15 July 2013, by [section 98(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123D(a): amended, on 15 October 2012, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123D(a): amended, on 20 August 2012, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123D(a): amended, on 27 September 2010, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -9472,7 +10305,21 @@ Without limiting the general power to make regulations conferred by [section 132
 
 <a id="DLM365475"></a>
 
-## Part 3 General provisions
+## Part 3 Administration: young persons services, welfare programmes and other money payable, preferred suppliers, contracts with administration service providers, artificial limbs, information disclosure, application of Human Rights Act 1993, and offences and general penalty
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: replaced, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+### Young persons services
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
 
 <a id="DLM4649325"></a>
 
@@ -9562,6 +10409,14 @@ The chief executive may do either or both of the following things:
 
 </details>
 
+### Welfare programmes and other money payable
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM365476"></a>
 
 #### 124 Money payable out of Crown Bank Account
@@ -9616,12 +10471,12 @@ The chief executive may do either or both of the following things:
 
 - (a) either—
   - (i) it was obtained by fraud; or
-  - (ii) the spouse or partner of the person made a false statement to or otherwise misled an officer engaged in the administration of [Part 1](#DLM359116), in relation to his or her income or other personal circumstances; and
+  - (ii) the spouse or partner of the person made a false statement to or otherwise misled an officer engaged in the administration of this Act, in relation to his or her income or other personal circumstances; and
 - (b) as a result, it exceeded the amount (if any) that, in the chief executive's opinion, would otherwise have been paid.
 
 (2A) [Sections 81](#DLM364431) and [86](#DLM364809), as far as they are applicable and with any necessary modifications, apply to a payment to which subsection (2) applies—
 
-- (a) as if it were made by way of benefit under [Part 1](#DLM359116); and
+- (a) as if it were made by way of benefit under [Parts 1A to 1P](#DLM1001030); and
 - (b) as if the person to whom it was made were a beneficiary entitled to a benefit of the amount (if any) that, in the chief executive's opinion, would have been payable if (as the case may be)—
   - (i) the fraud had not occurred; or
   - (ii) the false statement had not been made; or
@@ -9657,7 +10512,9 @@ The chief executive may do either or both of the following things:
 - Section 124(1BD): inserted, on 17 April 2013, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(1C): inserted, on 19 December 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 124(2): replaced, on 19 December 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
+- Section 124(2)(a)(ii): amended, on 15 July 2013, by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(2A): inserted, on 19 December 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/90-social-security-amendment-act-2006.md) of the Social Security Amendment Act 2006 (2006 No 90).
+- Section 124(2A)(a): amended, on 15 July 2013, by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(3): repealed, on 1 November 1976, by section 34(3) of the Social Security Amendment Act 1976 (1976 No 40).
 - Section 124(4): repealed, on 5 November 1976, by [section 28(3)(a)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437145) of the Disabled Persons Community Welfare Act 1975 (1975 No 122).
 
@@ -9719,28 +10576,41 @@ The chief executive may do either or both of the following things:
 
 *\[Repealed\]*
 
+### Contracts with administration service providers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM4649323"></a>
 
 #### 125A Chief executive may contract with service providers
 
 (1) The chief executive may from time to time, on behalf of the Crown, enter into a contract with any person, body, or organisation (a **contracted service provider**) for the provision by the contracted service provider of services—
 
-- (a) that are—
+- (a) that, in relation to young persons, are—
   - (i) services of the kind referred to in [section 123E(a)](#DLM4649325); or
-  - (ii) services in relation to Part 5; and
+  - (ii) services in relation to [Part 5](#DLM4686044); and
+- (ab) that, in relation to persons other than young persons, are services in relation to all or any of [Parts 1 to 1P](#DLM359116) and [2](#DLM364892); and
 - (b) that are services of a kind or description stated for the purposes of this section by regulations under this Act.
 
 (2) The chief executive must not enter into a contract with a person, body, or organisation for the provision of services of a kind stated in subsection (1) unless the chief executive is satisfied that it—
 
 - (a) is suitable to provide the services specified in the contract; and
-- (b) is suitable to work with young persons in providing those services; and
+- (b) is suitable to work with persons to whom the services relate in providing those services; and
 - (c) has the powers and capacity to enter into and perform a contract for those services.
 
-(3) In this section, **young person** has the meaning given by section 157.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 125A: inserted, on 27 July 2012, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 125A(1)(a): amended, on 15 July 2013, by [section 55(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125A(1)(ab): inserted, on 15 July 2013, by [section 55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125A(2)(b): amended, on 15 July 2013, by [section 55(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125(3): repealed, on 15 July 2013, by [section 55(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -9770,14 +10640,14 @@ The chief executive may do either or both of the following things:
 
 (1) The purpose of this section is—
 
-- (a) to authorise the department and any contracted service provider to disclose to each other relevant personal information about young persons to whom the provider's contract under [section 125A](#DLM4649323) applies; and
-- (b) to assist the department to exercise and perform powers and functions under [Part 5](#DLM4686044) and [section 123E(a)](#DLM4649325) and the provider to provide services under the contract; and
+- (a) to authorise the department and any contracted service provider to disclose to each other relevant personal information about persons to whom the provider's contract under [section 125A](#DLM4649323) applies; and
+- (b) to assist the department to exercise and perform powers and functions under the provisions specified in [section 125A(1)(a)](#DLM4649323) or, as the case requires, 125A(1)(ab) and the provider to provide services under the contract; and
 - (c) to enable the prescription of—
   - (i) the circumstances in which the personal information may be disclosed; and
   - (ii) conditions governing the disclosure of the personal information; and
   - (iii) conditions governing the way in which the personal information is to be dealt with by the person to whom it is disclosed.
 
-(2) This section applies to any personal information about a young person or young persons to whom a contract under [section 125A](#DLM4649323) applies that is held by the contracted service provider concerned or the department.
+(2) This section applies to any personal information about a person or persons to whom a contract under [section 125A](#DLM4649323) applies that is held by the contracted service provider concerned or the department.
 
 (3) For the purposes of this section, regulations under this Act may state—
 
@@ -9801,6 +10671,9 @@ The chief executive may do either or both of the following things:
 <details><summary>Amendment history</summary>
 
 - Section 125C: inserted, on 20 August 2012, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 125C(1)(a): amended, on 15 July 2013, by [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125C(1)(b): amended, on 15 July 2013, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125C(2): amended, on 15 July 2013, by [section 56(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -9926,6 +10799,14 @@ The chief executive must ensure that there are published, no later than 1 Octobe
 
 </details>
 
+### Artificial limbs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM365820"></a>
 
 #### 126 Cost of repair and replacement of artificial limbs
@@ -9941,6 +10822,14 @@ There shall from time to time be paid out of a Crown Bank Account out of money a
 - Section 126: amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 126: amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 126: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+</details>
+
+### Information disclosure
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -10018,6 +10907,39 @@ There shall from time to time be paid out of a Crown Bank Account out of money a
 
 </details>
 
+<a id="DLM5479838"></a>
+
+#### 126AC Disclosure to department of warrant to arrest beneficiary for determining effect on benefit
+
+(1) The purpose of this section is to authorise and require the disclosure of information by the Ministry of Justice to the department for the purpose of enabling the department to implement effectively [section 75B](#DLM5475102) (which relates to the effect on a benefit of a warrant to arrest the beneficiary).
+
+(2) For the purpose of this section, the chief executive of the Ministry of Justice must from time to time, in accordance with arrangements made with the chief executive of the department for the time being responsible for the administration of this Act, provide the latter chief executive with information about individuals for whose arrest a New Zealand court has (or 1 or more of the court's Judges or Registrars has or have) at least 28 days before the provision of the information issued a warrant to arrest in criminal proceedings against the individual for an offence (being a warrant of that kind that has not been executed or withdrawn).
+
+(3) The information must be provided unless provision of the information is limited or prohibited by any enactment or by any order or direction of the court.
+
+(4) The information provided must, without limitation, include the individual’s name (including any alias), date of birth, and last known address, and the nature of the offence charged.
+
+(5) The chief executive of the department responsible for the administration of this Act may supply the information received to any officer or employee who is—
+
+- (a) an officer or employee of the department; and
+- (b) authorised by that chief executive to receive it.
+
+(6) The information must be provided in a form determined by agreement between the 2 chief executives.
+
+<details><summary>Amendment history</summary>
+
+- Section 126AC: inserted, on 15 July 2013, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+### Application of Human Rights Act 1993
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM365845"></a>
 
 #### 126B Certain grounds of discrimination in Human Rights Act 1993 not to apply
@@ -10043,6 +10965,14 @@ to anything done, before 31 December 2001, which—
 - Section 126B(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126B(c)(i): amended, on 1 October 1999, by [section 7(b)](../1999/100-human-rights-amendment-act-1999.md#DLM39245) of the Human Rights Amendment Act 1999 (1999 No 100).
 - Section 126B(c)(ii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+</details>
+
+### Offences and general penalty
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -10210,6 +11140,16 @@ Any declaration required for the purposes of this Act may be made before any per
 
 *\[Repealed\]*
 
+<a id="DLM5514430"></a>
+
+## Part 3A Administration: regulations and rules, annual reports, and repeals and savings
+
+<details><summary>Amendment history</summary>
+
+- Part 3A heading: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
 <a id="DLM365893"></a>
 
 #### 132 Regulations
@@ -10358,6 +11298,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (4) *\[Repealed\]*
 
+(5) Regulations under this section that define the term approved early childhood education programme for the purposes of all or specified provisions of those regulations also define that term for the purposes of [sections 60RA(3)](#DLM5470842) and [170(2)(c)](#DLM4686087).
+
 <details><summary>Amendment history</summary>
 
 - Section 132AC: inserted, on 4 June 2004, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -10366,6 +11308,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 132AC(2): repealed, on 24 August 2010, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 132AC(3): repealed, on 24 August 2010, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 132AC(4): repealed, on 24 August 2010, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 132AC(5): inserted, on 15 July 2013, by [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -10609,7 +11552,7 @@ Without limiting the general power to make regulations conferred by [section 132
 
 #### 132J Regulations stating pre-benefit activities
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations stating pre-benefit activities for the purposes of [section 96A](#DLM365225).
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations stating pre-benefit activities for the purposes of [sections 11E](#DLM5468309), [11G](#DLM5468313), and [11H](#DLM5468318).
 
 (2) The Minister must not recommend the making of regulations under subsection (1) unless, in his or her opinion, each pre-benefit activity concerned is likely to—
 
@@ -10622,6 +11565,7 @@ Without limiting the general power to make regulations conferred by [section 132
 <details><summary>Amendment history</summary>
 
 - Section 132J: inserted, on 24 September 2007, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 132J(1): amended, on 15 July 2013, by [section 68](#DLM363162) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -10640,6 +11584,48 @@ Without limiting the general power to make regulations conferred by [section 132
 <details><summary>Amendment history</summary>
 
 - Section 132K: inserted, on 24 August 2010, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+
+</details>
+
+<a id="DLM5479844"></a>
+
+#### 132L Regulations relating to effect on benefit of warrant to arrest beneficiary
+
+(1) The Governor-General may by Order in Council make regulations for the purpose of [section 75B](#DLM5475102) (which relates to the effect on a benefit of a warrant to arrest a beneficiary), including, without limitation,—
+
+- (a) provisions prescribing classes, descriptions, or kinds of offences excluded from the operation of [section 75B(1)(a)](#DLM5475102):
+- (b) provisions prescribing for the purposes of [section 75B(2)(a)(iii)](#DLM5475102) or, as the case requires, section 75B(2)(b)(ii), classes, descriptions, or kinds of beneficiary excluded from the operation of all of the provisions of section 75B, and who are therefore **excluded beneficiaries** for the purposes of section 75B(3) to (6) or, as the case requires, section 75B(7) and (8):
+- (c) provisions for any other matters contemplated by [section 75B](#DLM5475102), necessary for its administration, or necessary for giving it full effect.
+
+(2) Nothing in this section limits [section 132](#DLM366001).
+
+<details><summary>Amendment history</summary>
+
+- Section 132L: inserted, on 15 July 2013, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5479846"></a>
+
+#### 132M Regulations relating to expiry and re-grant of specified benefits
+
+(1) The Governor-General may by Order in Council make regulations for the purpose of [sections 80BE and 80BF](#DLM5475148) (which relate to expiry and re-grant of specified benefits), including, without limitation, provisions that—
+
+- (a) declare a benefit that is sole parent support, supported living payment, or emergency benefit (including, without limitation, that benefit as granted in either or both of the ways specified in [section 80BE(6)(a) and (b)](#DLM5475148)) not to be a specified benefit for the purposes of [sections 80BE](#DLM5475148) and [80BF](#DLM5475153):
+- (b) prescribe the expiry date or expiry dates for every benefit that is a specified benefit for the purposes of [sections 80BE](#DLM5475148) and [80BF](#DLM5475153):
+- (c) specify circumstances in which the chief executive may under [section 80BE(8)](#DLM5475148) consider an exemption from expiry under section 80BE.
+
+(2) Regulations under subsection (1)(b) may, without limitation, prescribe the same expiry date, or 2 or more different expiry dates, for all or any combination of the following:
+
+- (a) each specified benefit for the purposes of [sections 80BE](#DLM5475148) and [80BF](#DLM5475153):
+- (b) each specified benefit for the purposes of [sections 80BE](#DLM5475148) and [80BF](#DLM5475153) insofar as that benefit is granted on each of 2 or more different specified eligibility grounds:
+- (c) each specified benefit for the purposes of [sections 80BE](#DLM5475148) and [80BF](#DLM5475153) insofar as that benefit is (on all, or any specified, eligibility grounds) granted to a specified category, class, or kind of applicants, recipients, or beneficiaries.
+
+(3) Nothing in this section limits [section 132](#DLM365893).
+
+<details><summary>Amendment history</summary>
+
+- Section 132M: inserted, on 15 July 2013, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -11379,8 +12365,8 @@ In this Part and in Schedule 26,—
 
 **specified beneficiary** means a person who is married, in a civil union, or in a de facto relationship and receives in his or her own right—
 
-- (a) a domestic purposes benefit under [section 27G](#DLM361308); or
-- (b) an emergency benefit, invalid's benefit, sickness benefit, or unemployment benefit; or
+- (a) *\[Repealed\]*
+- (b) an emergency benefit, supported living payment, or jobseeker support; or
 - (c) New Zealand superannuation paid at a rate specified in clause 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; or
 - (d) a veteran’s pension paid at a rate specified in clause 2 of [Schedule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954
 
@@ -11398,6 +12384,10 @@ In this Part and in Schedule 26,—
 <details><summary>Amendment history</summary>
 
 - Section 157: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 157 **specified beneficiary** paragraph (a): repealed, on 15 July 2013, by [section 93(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 157 **specified beneficiary** paragraph (b): amended, on 15 July 2013, by [section 93(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 157 **specified beneficiary** paragraph (b): amended, on 15 July 2013, by [section 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 157 **specified beneficiary** paragraph (b): amended, on 15 July 2013, by [section 128(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -11519,15 +12509,19 @@ The chief executive may grant a youth payment under [section 159](#DLM4686073) o
 
 (2) While a youth payment continues by virtue of subsection (1)(a), the young person concerned is not eligible to be granted any of the following benefits:
 
-- (a) a widow’s benefit:
-- (b) a domestic purposes benefit:
-- (c) a sickness benefit:
+- (a) sole parent support:
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) an emergency benefit:
-- (e) an unemployment benefit.
+- (e) jobseeker support.
 
 <details><summary>Amendment history</summary>
 
 - Section 162: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 162(2)(a): replaced, on 15 July 2013, by [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 162(2)(b): repealed, on 15 July 2013, by [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 162(2)(c): repealed, on 15 July 2013, by [section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 162(2)(e): replaced, on 15 July 2013, by [section 128(1)(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -11671,15 +12665,19 @@ The chief executive may grant a young parent payment under [section 165](#DLM468
 
 (2) While a young parent payment continues by virtue of subsection (1)(a), the young person concerned is not eligible to be granted the following benefits:
 
-- (a) a widow’s benefit:
-- (b) a domestic purposes benefit:
-- (c) a sickness benefit:
+- (a) sole parent support:
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) an emergency benefit:
-- (e) an unemployment benefit.
+- (e) jobseeker support.
 
 <details><summary>Amendment history</summary>
 
 - Section 168: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 168(2)(a): replaced, on 15 July 2013, by [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 168(2)(b): repealed, on 15 July 2013, by [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 168(2)(c): repealed, on 15 July 2013, by [section 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 168(2)(e): replaced, on 15 July 2013, by [section 128(1)(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -11734,7 +12732,7 @@ The chief executive may grant a young parent payment under [section 165](#DLM468
 - (b) to keep every dependent child under the age of 5 years up-to-date with checks under—
   - (i) the programme that immediately before the commencement of [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 was known as WellChild; or
   - (ii) any similar programme established in its place:
-- (c) to ensure the child’s attendance at an approved early childhood education programme (as defined in regulations under this Act) or other suitable childcare while the young person is in education, training, work-based learning, or part-time work.
+- (c) to ensure the child’s attendance at an approved early childhood education programme (as defined for the purposes of this paragraph in regulations under [section 132AC](#DLM366008)) or other suitable childcare while the young person is in education, training, work-based learning, or part-time work.
 
 (3) Except as provided in subsection (4), the obligations in subsections (1) and (2) apply to a young person receiving a youth support payment from the time that it is first paid to the young person.
 
@@ -11751,6 +12749,7 @@ The chief executive may grant a young parent payment under [section 165](#DLM468
 <details><summary>Amendment history</summary>
 
 - Section 170: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 170(2)(c): amended, on 15 July 2013, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -11771,13 +12770,14 @@ The chief executive may grant a young parent payment under [section 165](#DLM468
 (3) A failure without good and sufficient reason to comply with any of the obligations placed on a young person under this section,—
 
 - (a) for a young person who would, but for subsection (1)(b) or (2)(b), be subject to the work test, is a failure to comply with the work test for the purposes of [section 117](#DLM365398); and
-- (b) for a person who would, but for subsection (1)(b) or (2)(b), be subject to obligations under [section 60Q](#DLM362513), is a failure to comply with [section 60Q(2)](#DLM362513) for the purposes of [section 116A](#DLM4808511).
+- (b) for a person who would, but for subsection (1)(b) or (2)(b), be subject to obligations under [section 60Q](#DLM362513), is a failure to comply with [section 60Q(2)](#DLM362513) for the purposes of [section 116B](#DLM5478873).
 
 <details><summary>Amendment history</summary>
 
 - Section 171: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 171(1)(b): amended, on 15 October 2012, by [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 171(2)(b): amended, on 15 October 2012, by [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 171(3)(b): amended, on 15 July 2013, by [section 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 171(3)(b): amended, on 15 October 2012, by [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 171(3)(b): amended, on 15 October 2012, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 
@@ -11821,8 +12821,8 @@ The chief executive must take reasonable and appropriate steps to make every you
 
 (2) A person whose benefit is cancelled under subsection (1)(b)—
 
-- (a) is not entitled to be granted any benefit for 13 weeks from the date of the cancellation; and
-- (b) if he or she wishes to become entitled to a benefit again, must apply for it and establish his or her eligibility for it.
+- (a) is not entitled to be granted a main benefit under this Act for 13 weeks from the date of the cancellation; and
+- (b) if he or she wishes to become entitled to a main benefit under this Act again, must apply for it and establish his or her eligibility for it.
 
 (3) Subsection (2) is subject to [sections 123 to 123B](#DLM365439).
 
@@ -11837,6 +12837,8 @@ The chief executive must take reasonable and appropriate steps to make every you
 <details><summary>Amendment history</summary>
 
 - Section 173: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 173(2)(a): amended, on 15 July 2013, by [section 61(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 173(2)(b): amended, on 15 July 2013, by [section 61(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -11853,8 +12855,8 @@ The chief executive must take reasonable and appropriate steps to make every you
 
 (2) A person whose benefit is cancelled under subsection (1)(b)—
 
-- (a) is not entitled to be granted any benefit for 13 weeks from the date of the cancellation; and
-- (b) if he or she wishes to become entitled to a benefit again, must apply for it and establish his or her eligibility for it.
+- (a) is not entitled to be granted a main benefit under this Act for 13 weeks from the date of the cancellation; and
+- (b) if he or she wishes to become entitled to a main benefit under this Act again, must apply for it and establish his or her eligibility for it.
 
 (3) Subsection (2) is subject to [sections 123 to 123B](#DLM365439) and [section 177](#DLM4686099).
 
@@ -11871,6 +12873,8 @@ The chief executive must take reasonable and appropriate steps to make every you
 <details><summary>Amendment history</summary>
 
 - Section 174: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 174(2)(a): amended, on 15 July 2013, by [section 61(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 174(2)(b): amended, on 15 July 2013, by [section 61(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -12079,13 +13083,14 @@ The chief executive may assign a contracted service provider to a young person,�
 
 <a id="DLM366364"></a>
 
-## Schedule 3 Rates of widows' benefits
+## Schedule 3 Rates of generally abolished former widows' benefits under section 21 as saved by clause 3 of Schedule 32 for reciprocity agreement applicants or recipients
 
-[ss 21](#DLM361067), [24](#DLM361097)
+[s 3C](#DLM5502375)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3: replaced, on 10 March 2003, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Schedule 3 heading: replaced, on 15 July 2013, by [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -12102,6 +13107,39 @@ The chief executive may assign a contracted service provider to a young person,�
 - Schedule 3 clause 2: amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 
 </details>
+
+<a id="DLM5494605"></a>
+
+## Schedule 3A Rate of sole parent support
+
+[ss 20A](#DLM5468353), [20B](#DLM5468355), [20G](#DLM5468361)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A: inserted, on 15 July 2013, by [section 81(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM5494606"></a>
+
+#### 1
+
+To a beneficiary with 1 or more dependent children: $295.37 a week, subject to Income Test 1.
+
+<a id="DLM5494607"></a>
+
+#### 2
+
+For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children.
+
+<a id="DLM5494608"></a>
+
+#### 3
+
+For the purposes of clause 1, the chief executive may, in his or her discretion, treat all or any part of the income (including, without limitation, any pension or allowance under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)) of the spouse or partner of an applicant to whom [section 20A(d) or (f)](#DLM5468353) applies as if it were income derived by that applicant if the chief executive—
+
+- (a) has had regard to its nature and the means by which it was derived; and
+- (b) considers that treatment of it to be reasonable in the circumstances.
 
 <a id="DLM366390"></a>
 
@@ -12143,13 +13181,15 @@ The chief executive may assign a contracted service provider to a young person,�
 
 <a id="DLM366525"></a>
 
-## Schedule 6 Rates of invalids' benefits
+## Schedule 6 Rates of supported living payment benefits
 
-[ss 42](#DLM361810), [43](#DLM361823)
+[ss 40I](#DLM5469797), [40J](#DLM361823)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6: replaced, on 1 July 1996, by section 39(1) of the Social Security Amendment Act 1996 (1996 No 20).
+- Schedule 6 heading: amended, on 15 July 2013, by [section 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 6 heading: amended, on 15 July 2013, by [section 94(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -12160,12 +13200,14 @@ The chief executive may assign a contracted service provider to a young person,�
 |  | (c) | To a single beneficiary with 1 or more dependent children | $338.60 a week, subject to Income Test 1 |
 |  | (d) |  |  |
 |  | (e) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $214.79 a week, subject to Income Test 2 |
-|  | (f) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $214.79 a week, increased by $214.79 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1 |
+|  | (f) | To a beneficiary (with or without dependent children) receiving a supported living payment under [section 40B](#DLM361695) on the ground of sickness, injury, disability, or total blindness who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $214.79 a week, increased by $214.79 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1 |
 |  | (g) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran's pension | $214.79 a week, subject to Income Test 1 |
+|  | (h) | To a beneficiary (with or without dependent children) receiving a supported living payment under [section 40D](#DLM5469766) on the ground of caring for a patient requiring care, if the beneficiary is married or in a civil union, or in a de facto relationship, and the beneficiary's spouse or partner is not granted a benefit in his or her own right | $214.79 a week, subject to Income Test 1 |
 | provided that, in computing the income of any beneficiary for the purpose of this schedule, the chief executive shall— |  |  |  |
 |  | (a) | disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and |  |
 |  | (b) | disregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |
-| 2 |  | Maximum amount from all sources where subsidy paid on earnings of blind invalid, in every case | $344.79 a week, increased by $42.96 a week if the beneficiary is a single person |
+| 2 |  | Maximum amount from all sources where subsidy paid on earnings of blind beneficiary, in every case | $344.79 a week, increased by $42.96 a week if the beneficiary is a single person |
+| 3 |  | Despite paragraphs (e), (g), and (h) of clause 1, the rate of a supported living payment on the ground of caring for a patient requiring care under any of those paragraphs must not be less than the rates that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive the benefit on those grounds; but the rate of benefit payable by virtue of this clause must not exceed $214.79 a week. |  |
 
 <details><summary>Amendment history</summary>
 
@@ -12173,22 +13215,26 @@ The chief executive may assign a contracted service provider to a young person,�
 - Schedule 6 clause 1(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(b): amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 6 clause 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 6 clause 1(c): amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 6 clause 1(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
+- Schedule 6 clause 1(c): amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 6 clause 1(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(d): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
 - Schedule 6 clause 1(e): amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 6 clause 1(e): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(e): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 6 clause 1(f): amended, on 15 July 2013, by [section 94(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 6 clause 1(f): amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 6 clause 1(f): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(f): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(g): amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 6 clause 1(g): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(g): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 6 clause 1(h): inserted, on 15 July 2013, by [section 94(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 6 clause 1 proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Schedule 6 clause 2: amended, on 15 July 2013, by [section 94(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 6 clause 2: amended, on 1 April 2013, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 6 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 6 clause 3: inserted, on 15 July 2013, by [section 94(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -12218,15 +13264,17 @@ The chief executive may assign a contracted service provider to a young person,�
 
 <a id="DLM366597"></a>
 
-## Schedule 9 Rates of unemployment benefits and sickness benefits
+## Schedule 9 Rates of jobseeker support
 
-[ss 60JA](#DLM362362), [99](#DLM365254)
+[ss 3C](#DLM5502375), [88M](#DLM5478541)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 9: replaced, on 1 July 1996, by section 39(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Schedule 9 heading: replaced, on 1 July 2001, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Schedule 9 heading: amended, on 1 October 1998, by section 56(1)(a) of the Social Security Amendment Act 1998 (1998 No 19).
+- Schedule 9 heading: amended, on 15 July 2013, by [section 127(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 9 heading: amended, on 15 July 2013, by [section 127(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 9 heading: amended, on 15 July 2013, by [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -12236,8 +13284,12 @@ The chief executive may assign a contracted service provider to a young person,�
 |  |  | (i) | living with a parent (as that term is defined in [section 3(1)](#DLM359124)); and |  |
 |  |  | (ii) | whose benefit commenced on or after 1 July 1998 |  |
 |  | (a) | To any other single beneficiary under the age of 25 years without dependent children |  | $171.84 a week, subject to Income Test 3 |
+|  | (ab) | To any other single beneficiary without dependent children and who was on 15 July 2013 transferred to jobseeker support— |  | $214.79 a week, subject to Income Test 1 |
+|  |  | (i) | by [clause 2(9) and (11)](#DLM5502382) of Schedule 32; or |  |
+|  |  | (ii) | by [clause 10(6) and (8)](#DLM5502393) of Schedule 32 |  |
 |  | (b) | To any other single beneficiary without dependent children |  | $206.21 a week, subject to Income Test 3 |
-|  | (c) | To a single beneficiary with 1 or more dependent children |  | $295.37 a week, subject to Income Test 3 |
+|  | (ba) | To any single beneficiary whose youngest dependent child is aged at least 14 years (including, without limitation, any such beneficiary who is a beneficiary of a kind specified in clause 5A(a), (b), or (c), and *see also* the chief executive's discretion (to disregard specified income used to meet the cost of childcare) under clause 5B) |  | $295.37 a week, subject to Income Test 1 |
+|  | (c) | To any other single beneficiary with 1 or more dependent children |  | $295.37 a week, subject to Income Test 1 |
 |  | (d) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) |  | $171.84 a week, subject to Income Test 4 |
 |  | (e) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is not granted a benefit in his or her own right |  | $171.84 a week, increased by $171.84 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 3 |
 |  | (f) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a veteran's pension |  | $171.84 a week, subject to Income Test 3 |
@@ -12248,7 +13300,12 @@ The chief executive may assign a contracted service provider to a young person,�
 | 2 | Maximum increase in respect of a housekeeper |  |  | $171.84 a week |
 | 3 | \[*Repealed*\] |  |  |  |
 | 4 | \[*Repealed*\] |  |  |  |
-| 5 | Special rate of benefit for persons to whom [section 99(4)](#DLM365254) applies |  |  | $171.84 a week, subject to Income Test 4 |
+| 5 | Special rate of benefit for persons to whom [section 88M(4)](#DLM5478541) applies |  |  | $171.84 a week, subject to Income Test 4 |
+| 5A | A single beneficiary whose youngest dependent child is aged at least 14 years, referred to in clause 1(ba), includes, without limitation, any such beneficiary who is— |  |  |  |
+|  | (a) | a beneficiary who (as a person with a dependent child aged under 14 years) was on 15 July 2013 transferred by [clause 2(6) and (8)](#DLM5502382) of Schedule 32 to sole parent support that after 14 July 2013 and under [section 20H(1) and (2)](#DLM5468362) expired, and was replaced with jobseeker support that commenced, on the date that the beneficiary's youngest dependent child turned 14 years old; or |  |  |
+|  | (b) | a beneficiary who (as a person without a dependent child aged under 14 years) was on 15 July 2013 transferred to jobseeker support by [clause 2(9) and (11)](#DLM5502382) of Schedule 32; or |  |  |
+|  | (c) | a beneficiary whose entitlement to jobseeker support arose from applying for it, and being granted it, after 14 July 2013. |  |  |
+| 5B | For the purposes of clause 1(ba) and of clause 1(c), the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary’s personal earnings used to meet the cost of childcare for any of the beneficiary’s dependent children. |  |  |  |
 | 6 | \[*Repealed*\] |  |  |  |
 
 <details><summary>Amendment history</summary>
@@ -12261,9 +13318,13 @@ The chief executive may assign a contracted service provider to a young person,�
 - Schedule 9 clause 1(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(a): amended, on 1 July 2001, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Schedule 9 clause 1(a): amended, on 1 July 1998, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Schedule 9 clause 1(ab): inserted, on 15 July 2013, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 9 clause 1(b): amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 9 clause 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 9 clause 1(ba): inserted, on 15 July 2013, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 9 clause 1(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
+- Schedule 9 clause 1(c): amended, on 15 July 2013, by [section 60(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 9 clause 1(c): amended, on 15 July 2013, by [section 60(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 9 clause 1(c): amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 9 clause 1(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(d): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -12286,28 +13347,38 @@ The chief executive may assign a contracted service provider to a young person,�
 - Schedule 9 clause 3: repealed, on 1 July 1996, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/49-social-security-amendment-act-no-3-1996.md) of the Social Security Amendment Act (No 3) 1996 (1996 No 49).
 - Schedule 9 clause 4: repealed, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 - Schedule 9 clause 5: replaced, on 1 October 1998, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Schedule 9 clause 5: amended, on 15 July 2013, by [section 127(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 9 clause 5: amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 9 clause 5: amended, on 1 July 2001, by [section 44(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Schedule 9 clause 5A: inserted, on 15 July 2013, by [section 60(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 9 clause 5B: inserted, on 15 July 2013, by [section 60(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 9 clause 6: repealed, on 1 October 1998, by [section 40(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 
 </details>
 
 <a id="DLM366655"></a>
 
-## Schedule 10 Special income exemption in respect of sick benefits from friendly or like society (New Zealand superannuation payable under section 16, invalids', widows', domestic purposes, and sickness benefits only)
+## Schedule 10 Special income exemption in respect of sick benefits from friendly or like society (stated benefits only)
 
 [s 66](#DLM363139)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 10: replaced, on 20 July 1983, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md) of the Social Security Amendment Act 1983 (1983 No 138).
-- Schedule 10 heading: amended, on 1 April 1994, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Schedule 10 heading: amended, on 15 July 2013, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
 |  |  |
 | --- | --- |
-| Maximum rate | $2 a week in the case of a sickness benefit, and $104 a year in any other case |
+| Maximum rate | $2 a week in the case of jobseeker support on the ground of sickness, injury, or disability, and $104 a year in the case of New Zealand Superannuation, supported living payment on the ground of sickness, injury, disability, or total blindness, or sole parent support |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10: amended, on 15 July 2013, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 10: amended, on 15 July 2013, by [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
 
 <a id="DLM366660"></a>
 
@@ -12499,13 +13570,14 @@ The chief executive may assign a contracted service provider to a young person,�
 
 <a id="DLM366671"></a>
 
-## Schedule 16 Rates of domestic purposes benefits
+## Schedule 16 Rates of generally abolished former DPB for solo parents under section 27B as saved by clause 3 of Schedule 32 for reciprocity agreement applicants or recipients
 
-[ss 27B](#DLM361221), [27C](#DLM361260), [27H](#DLM361324)
+[s 3C](#DLM5502375)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 16: replaced, on 10 March 2003, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Schedule 16 heading: replaced, on 15 July 2013, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -12531,42 +13603,7 @@ The chief executive may assign a contracted service provider to a young person,�
 
 <details><summary>Amendment history</summary>
 
-- Schedule 17: replaced, on 1 July 1996, by section 39(1) of the Social Security Amendment Act 1996 (1996 No 20).
-
-</details>
-
-|  |  |  |
-| --- | --- | --- |
-| 1 | To a single beneficiary under the age of 18 years without dependent children | $208.58 a week, subject to Income Test 1 |
-| 2 | To any other single beneficiary without dependent children | $257.75 a week, subject to Income Test 1 |
-| 3 | To a single beneficiary with 1 or more dependent children | $338.60 a week, subject to Income Test 1 |
-| 4 |  |  |
-| 5 | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than New Zealand superannuation or a veteran's pension) | $214.79 a week, subject to Income Test 2 |
-| 6 | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $214.79 a week, subject to Income Test 1 |
-| 7 | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, New Zealand superannuation or a veteran's pension) | $214.79 a week, subject to Income Test 1 |
-| 8 | Notwithstanding anything in clauses 5 to 7, the rate of the domestic purposes benefit paid to a beneficiary under any provision of those clauses shall not be less than the aggregate of the rates of domestic purposes benefits that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive a domestic purposes benefit; but the rate of benefit payable by virtue of this clause shall not exceed $214.79 a week. |  |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 17 clause 1: amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 17 clause 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 2: amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 17 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 3: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 17 clause 3: amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 17 clause 3: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 4: repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 17 clause 5: amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 17 clause 5: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 5: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 6: amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 17 clause 6: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 6: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 7: amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 17 clause 7: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 7: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 17 clause 8: amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
-- Schedule 17 clause 8: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 17: repealed, on 15 July 2013, by [section 95(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -12716,19 +13753,19 @@ For the purposes of this schedule—
 
 **base rate** means, subject to clause 4A,—
 
-- (a) in relation to a single beneficiary under the age of 25 years, the maximum weekly rate of benefit he or she would have been entitled to receive, before any abatement or deduction, if he or she had attained the age of 25 years:
-- (b) in relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007:
-- (c) in relation to any other single beneficiary, the maximum weekly rate of benefit he or she would be entitled to receive before any abatement or deduction:
-- (d) in relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
-- (da) in relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner is not entitled to an accommodation supplement under [section 80C](#DLM364414), the rate specified in paragraph (d) as if a rate of benefit were paid in respect of that spouse or partner:
+- (a) in relation to a single beneficiary under the age of 25 years, the maximum weekly rate of a main benefit under this Act he or she would have been entitled to receive, before any abatement or deduction, if he or she had attained the age of 25 years:
+- (b) in relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of a main benefit under this Act he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007:
+- (c) in relation to any other single beneficiary, the maximum weekly rate of a main benefit under this Act he or she would be entitled to receive before any abatement or deduction:
+- (d) in relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) applies), the maximum weekly rate of a main benefit under this Act he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007, plus the maximum weekly rate of a main benefit under this Act paid in respect of his or her spouse or partner:
+- (da) in relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner is not entitled to an accommodation supplement under [section 80C](#DLM364414), the rate specified in paragraph (d) as if a rate of a main benefit under this Act were paid in respect of that spouse or partner:
 - (e) in relation to a single non-beneficiary with 1 or more dependent children,—
-  - (i) the appropriate maximum weekly rate of unemployment benefit; plus
+  - (i) the appropriate maximum weekly rate of jobseeker support; plus
   - (ii) the annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable):
-- (f) in relation to any other single non-beneficiary, the weekly rate of unemployment benefit at the rate in clause 1(b) of Schedule 9 before any abatement or deduction:
+- (f) in relation to any other single non-beneficiary, the weekly rate of jobseeker support at the rate in clause 1(b) of Schedule 9 before any abatement or deduction:
 - (g) in relation to a non-beneficiary who is married or in a civil union or in a de facto relationship,—
-  - (i) the appropriate maximum weekly rate of unemployment benefit; plus
+  - (i) the appropriate maximum weekly rate of jobseeker support; plus
   - (ii) (if he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable); plus
-  - (iii) the maximum weekly rate of unemployment benefit that would have been payable in respect of his or her spouse or partner.
+  - (iii) the maximum weekly rate of jobseeker support that would have been payable in respect of his or her spouse or partner.
 
 <details><summary>Amendment history</summary>
 
@@ -12738,9 +13775,13 @@ For the purposes of this schedule—
 - Schedule 18 Part 1 clause 1 **Area 4**: inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 18 Part 1 clause 1 **Auckland**: repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 18 Part 1 clause 1 **base rate**: amended, on 20 May 2010, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/30-social-security-amendment-act-2010.md) of the Social Security Amendment Act 2010 (2010 No 30).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (a): amended, on 15 July 2013, by [section 61(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (b): amended, on 15 July 2013, by [section 61(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (b): amended (with effect on 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (b): amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (c): amended, on 15 July 2013, by [section 61(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 15 July 2013, by [section 61(25)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended (with effect on 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
@@ -12749,18 +13790,23 @@ For the purposes of this schedule—
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (d): amended, on 1 October 1995, by section 40(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (da): inserted, on 1 October 1995, by section 40(2) of the Social Security Amendment Act 1996 (1996 No 20).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (da): amended, on 15 July 2013, by [section 61(24)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (da): amended, on 12 December 2012, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/114-social-security-amendment-act-no-2-2012.md) of the Social Security Amendment Act (No 2) 2012 (2012 No 114).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (da): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (da): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (e): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (e)(i): amended, on 15 July 2013, by [section 128(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (e)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (e)(ii): amended (with effect on 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (f): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (f): amended, on 15 July 2013, by [section 128(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (g): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (g): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (g): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (g)(i): amended, on 15 July 2013, by [section 128(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (g)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (g)(ii): amended (with effect on 1 April 2007), on 19 December 2007, by [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 18 Part 1 clause 1 **base rate** paragraph (g)(iii): amended, on 15 July 2013, by [section 128(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 18 Part 1 clause 1 **base rate** paragraph (g)(iii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 1 clause 1 **Wellington**: repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -12773,7 +13819,7 @@ For the purposes of this schedule—
 The amount of accommodation supplement assessed under this schedule shall be reduced—
 
 - (a) *\[Repealed\]*
-- (b) in the case of a non-beneficiary, by 25 cents for every $1 of the combined weekly income of the applicant and any spouse or partner of the applicant in excess of the amount of income that would prevent payment of an unemployment benefit—
+- (b) in the case of a non-beneficiary, by 25 cents for every $1 of the combined weekly income of the applicant and any spouse or partner of the applicant in excess of the amount of income that would prevent payment of jobseeker support—
   - (i) in the case of a single applicant without dependent children, at the maximum rate in clause 1(b) of [Schedule 9](#DLM366597); or
   - (ii) in the case of any other applicant, at the appropriate maximum rate in [Schedule 9](#DLM366597).
 
@@ -12781,6 +13827,7 @@ The amount of accommodation supplement assessed under this schedule shall be red
 
 - Schedule 18 Part 1 clause 2(a): repealed, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 18 Part 1 clause 2(b): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 2(b): amended, on 15 July 2013, by [section 128(1)(p)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 18 Part 1 clause 2(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
@@ -12789,10 +13836,11 @@ The amount of accommodation supplement assessed under this schedule shall be red
 
 #### 3
 
-In assessing the income of a person in receipt of a widow's benefit or a domestic purposes benefit or a young parent payment for the purposes of [section 61EC](#DLM362884) and of this schedule, the chief executive, in his or her discretion, may disregard an amount of up to $20 a week of that person's earnings which are used to meet the cost of placing his or her dependent child or dependent children in a day-care centre registered under the Child Care Centre Regulations 1985 or in any other day-care facility approved by the chief executive.
+In assessing the income of a person in receipt of sole parent support or a young parent payment for the purposes of [section 61EC](#DLM362884) and of this schedule, the chief executive, in his or her discretion, may disregard an amount of up to $20 a week of that person's earnings which are used to meet the cost of placing his or her dependent child or dependent children in a day-care centre registered under the Child Care Centre Regulations 1985 or in any other day-care facility approved by the chief executive.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 18 Part 1 clause 3: amended, on 15 July 2013, by [section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 18 Part 1 clause 3: amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Schedule 18 Part 1 clause 3: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
@@ -12975,21 +14023,17 @@ In determining the base rate in relation to a person in respect of any period th
 
 </details>
 
-| 1 | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a benefit (other than New Zealand superannuation, a veteran's pension, an orphan's benefit, or an unsupported child's benefit) | $42.64 a week |
+| 1 | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a main benefit under this Act | $42.64 a week |
 | --- | --- | --- |
-| 2 | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of New Zealand superannuation under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) | An amount which, after income tax is withheld pursuant to tax code “M” (as specified in [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994) is equal to the amount specified in clause 1. |
+| 2 |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 22 clause 1: amended, on 15 July 2013, by [section 61(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 22 clause 1: amended, on 1 April 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 22 clause 1: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 22 clause 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 22 clause 1: amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Schedule 22 clause 2: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Schedule 22 clause 2: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 22 clause 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 22 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 22 clause 2: amended, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Schedule 22 clause 2: repealed, on 15 July 2013, by [section 61(27)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -13374,7 +14418,7 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
 
 In this schedule, **specified outgoings**, in relation to any person, means the annual total of—
 
-- (a) the maximum rate for the time being of an invalid's benefit that would be payable to the person if he or she was qualified to receive such a benefit:
+- (a) the maximum rate for the time being of a supported living payment that would be payable to the person if he or she was qualified to receive such a benefit:
 - (b) an amount of $10 per week (for the purpose of paying costs incidental to the provision of home help):
 - (c) the following employment-related expenses of the person and his or her spouse or partner, calculated on an annual basis:
   - (i) fees or subscriptions payable on an annual or regular basis to any union:
@@ -13388,6 +14432,7 @@ In this schedule, **specified outgoings**, in relation to any person, means the 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 30 clause 1(a): amended, on 15 July 2013, by [section 96(1)(p)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 30 clause 1(c): amended, on 26 April 2005, by[section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 30 clause 1(c)(i): replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
@@ -13537,6 +14582,557 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 </details>
 
+<a id="DLM5502377"></a>
+
+## Schedule 32 Transitional and savings provisions related to amendments to this Act
+
+[s 3C](#DLM5502375)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32: inserted, on 15 July 2013, by [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+### Social Security Amendment Act 2001
+
+<a id="DLM5502379"></a>
+
+#### 1 Transfer from community wage to unemployment benefit on 1 July 2001
+
+(1) This clause applies to a person who, immediately before 1 July 2001, was—
+
+- (a) in receipt of a community wage on a ground other than the person's sickness, injury, or disability; and
+- (b) either—
+  - (i) fulfilling the conditions of entitlement to the community wage; or
+  - (ii) eligible to be granted a community wage under former section 90.
+
+(2) On 1 July 2001, in relation to a person to whom this clause applies, the community wage becomes an unemployment benefit as if it were granted under section 89 (as in force on 1 July 2001).
+
+(3) For the avoidance of doubt, the operation of subclause (2) does not affect, in relation to a person to whom this clause applies and his or her spouse (if any),—
+
+- (a) the rate of benefit paid; and
+- (b) the obligations under section 97 (as in force on 1 July 2001); and
+- (c) any requirement to undertake an organised activity under former section 111; and
+- (d) any exemption from the work test under [section 105](#DLM365312); and
+- (e) a sanction applying under any of former [sections 115 to 118](#DLM365386).
+
+(4) In this clause, **former section** means a section of this Act as it was before 1 July 2001.
+
+### Social Security (Benefit Categories and Work Focus) Amendment Act 2013
+
+<a id="DLM5502382"></a>
+
+#### 2 Transfer from DPBs for solo parents and widows' benefits to sole parent support or jobseeker support on 15 July 2013
+
+**Widows' benefits and DPBs for solo parents abolished**
+
+(1) The following are (subject to the savings in [clause 3](#DLM5502384)) abolished on 15 July 2013:
+
+- (a) domestic purposes benefits under section 27B:
+- (b) widows' benefits under section 21.
+
+**Applications made, but not determined, before 15 July 2013, or made after 14 July 2013 but before 15 August 2013**
+
+(2) The chief executive must after 14 July 2013 determine under this subclause, in accordance with the applicant's entitlement immediately before 15 July 2013 to the abolished benefit, an application that is either—
+
+- (a) an application for a domestic purposes benefit under section 27B or for a widow's benefit under section 21, and that is made, but is not decided or determined by the chief executive, before 15 July 2013; or
+- (b) an application for a domestic purposes benefit under section 27B or for a widow's benefit under section 21, and that is made after 14 July 2013 but before 15 August 2013.
+
+(3) If it is determined under subclause (2) that the applicant had an entitlement to the abolished benefit,—
+
+- (a) he or she must be treated as a person to whom subclause (6)(a) applies if, at the close of 14 July 2013, he or she was a person with a dependent child aged under 14 years; and
+- (b) he or she must be treated as a person to whom subclause (9)(a) applies if, at the close of 14 July 2013, he or she was a person without a dependent child aged under 14 years; but
+- (c) he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
+
+(4) If it is determined under subclause (2) that the applicant had no entitlement to the abolished benefit, the applicant's application may be treated,—
+
+- (a) if made in respect of a person with a dependent child aged under 14 years, as an application for sole parent support; and
+- (b) if made in respect of a person without a dependent child aged under 14 years, as an application for jobseeker support.
+
+(5) Requirements or consequences of failures that apply to the applicant under section 21A or 27CA at the close of 14 July 2013 continue to apply to the applicant after 14 July 2013 as if they could be, and had been, imposed under [sections 11E to 11G](#DLM5468309) in respect of an application that under subclause (4) is treated as an application for sole parent support or, as the case requires, jobseeker support.
+
+**Transfer to sole parent support of beneficiaries with dependent child aged under 14 years**
+
+(6) This subclause applies to a person with a dependent child aged under 14 years who, immediately before 15 July 2013,—
+
+- (a) was receiving, or had been granted and was entitled to receive, a domestic purposes benefit under section 27B or a widow's benefit under section 21; or
+- (b) had been granted a domestic purposes benefit under section 27B, or a widow's benefit under section 21, that was subject to a stand down period under [sections 80 to 80BA](#DLM364308).
+
+(7) Subclause (6) applies to a person even if the benefit in subclause (6)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under [section 117](#DLM365398) or another provision of this Act, but in that case no sole parent support to which the person is transferred by subclause (8) commences until the suspension or reduction would have ended, or the benefit in subclause (6)(a) or (b) would otherwise have become payable again.
+
+(8) A person to whom subclause (6) applies is, subject to subclauses (7) and (13) to (18) and to a review under [section 81](#DLM364431), entitled to sole parent support at the appropriate rate in [Schedule 3A](#DLM5514430) (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
+
+- (a) on 15 July 2013, if subclause (6)(a) applies to the person; or
+- (b) at the end of the stand down period referred to in subclause (6)(b).
+
+**Transfer to jobseeker support of beneficiaries without dependent child aged under 14 years**
+
+(9) This subclause applies to a person without a dependent child aged under 14 years who, immediately before 15 July 2013,—
+
+- (a) was receiving, or had been granted and was entitled to receive, a domestic purposes benefit under section 27B or a widow's benefit under section 21; or
+- (b) had been granted a domestic purposes benefit under section 27B, or a widow's benefit under section 21, that was subject to a stand down period under [sections 80 to 80BA](#DLM364308).
+
+(10) Subclause (9) applies to a person even if the benefit in subclause (9)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (11) commences until the suspension or reduction would have ended, or the benefit in subclause (9)(a) or (b) would otherwise have become payable again.
+
+(11) A person to whom subclause (9) applies is, subject to subclauses (10) and (12) to (18) and to a review under [section 81](#DLM364431), entitled to jobseeker support at the appropriate rate in Schedule 9 (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
+
+- (a) on 15 July 2013, if subclause (9)(a) applies to the person; or
+- (b) at the end of the stand down period referred to in subclause (9)(b).
+
+**Savings relating to transfer to sole parent or jobseeker support**
+
+(12) If a person to whom subclause (9) applies is, immediately before 15 July 2013 and under [section 80BD(6)](#DLM364402), continuing to receive a domestic purposes benefit under section 27B or a widow's benefit under section 21(1)(a) for 8 weeks after the person stops caring for the child because of a sudden change of circumstances beyond the person's control,—
+
+- (a) the person is after transferring to jobseeker support not entitled to the rate of jobseeker support in clause 1(ab) of [Schedule 9](#DLM366597) unless immediately before 15 July 2013 he or she would have been entitled to a domestic purposes benefit for women alone under section 27C, or to a widow's benefit on a ground specified in section 21(1)(b), (c), or (d); and
+- (b) the person’s jobseeker support commences at the end of that 8-week period.
+
+(13) Despite [section 80BE(5)](#DLM5475148), the **expiry date** of jobseeker support to which a person to whom subclause (9) applies is entitled under subclause (11) is the 12-month anniversary of the date on which the person's domestic purposes benefit under section 27B, or widow's benefit under section 21, commenced or, as the case may be, last commenced.
+
+(14) Obligations under [sections 60Q(2)](#DLM362513), [102](#DLM365290), and [102A](#DLM365297), and exemptions from the work test under [section 105](#DLM365312) (other than any exemption that, under regulations made under [section 123D(a)](#DLM365471), is not available to a person receiving jobseeker support), that immediately before 15 July 2013 apply to a person to whom subclause (6)(a) or (9)(a) applies continue after 14 July 2013 in respect of sole parent support or jobseeker support to which the person is entitled under subclause (8) or (11).
+
+(15) A person to whom subclause (6) applies who at the close of 14 July 2013 is subject to an exemption under [section 105](#DLM365312) from some or all of his or her work test obligations on the ground in [regulation 6(2)(d) or (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) of the Social Security (Exemptions under Section 105) Regulations 1998 is deemed to have all of his or her work test obligations deferred under [section 88I](#DLM5478537) for a period that is the same as the period for which the exemption was granted under [section 105](#DLM365312).
+
+(16) Failures under section 115 or 116A by a person to whom subclause (6)(a) or (9)(a) applies, and sanctions for those failures under section 117(1)(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of sole parent support or jobseeker support to which the person is entitled under subclause (8) or (11).
+
+(17) A person whose domestic purposes benefit under section 27B, or widow's benefit under section 21, was cancelled before 15 July 2013 under [section 117(1)(c)](#DLM365398) is not entitled to receive sole parent support or jobseeker support for 13 weeks from the date of cancellation.
+
+(18) Subclause (17) does not limit [section 117(2)(a)](#DLM365398).
+
+**Clause does not apply to reciprocity agreement applicants or recipients**
+
+(19) Subclauses (2) to (18) do not apply to a person to whom [clause 3(1) or (3)](#DLM5502384) applies.
+
+<a id="DLM5502384"></a>
+
+#### 3 Reciprocity agreement applicants for, or recipients of, certain DPBs for solo parents or widows' benefits
+
+**Reciprocity agreement applicants may be granted former benefit as if it had not been abolished**
+
+(1) This subclause applies to a widow or widower who, immediately before 15 July 2013, was ordinarily resident in New Zealand or an overseas country, and had made an application pursuant to an agreement or convention given effect in relation to New Zealand by an Order in Council made pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 for, and had entitlement to, but had not yet in response to the application been granted,—
+
+- (a) a widow's benefit under section 21; or
+- (b) a domestic purposes benefit under section 27B for an applicant as defined in section 27B(1)(f).
+
+(2) A widow or widower to whom subclause (1) applies may be granted the benefit in subclause (1)(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and if granted to the widow or widower that benefit commences as it would have done had those provisions not been repealed, and continues so long as—
+
+- (a) the widow or widower continues to meet the conditions of entitlement to that benefit in those provisions; and
+- (b) the agreement or convention, or any replacement agreement or convention, continues in force in relation to New Zealand; and
+- (c) the widow or widower continues to be ordinarily resident in New Zealand or the overseas country to which that agreement or convention applies.
+
+**Reciprocity agreement recipients' entitlement continues as if former benefits not abolished**
+
+(3) This subclause applies to a person who, immediately before 15 July 2013, was ordinarily resident in an overseas country, and was receiving, or granted and entitled to receive, pursuant to an agreement or convention given effect in relation to New Zealand by an Order in Council made pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990,—
+
+- (a) a widow's benefit under section 21; or
+- (b) a domestic purposes benefit under section 27B for an applicant as defined in section 27B(1)(f).
+
+(4) Subclause (3) applies to a person even if the benefit in subclause (3)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under [section 117](#DLM365398) or another provision of this Act, but in that case no benefit of the person that is continued by subclause (5) commences until the suspension or reduction would have ended, or the benefit in subclause (3)(a) or (b) would otherwise have become payable again.
+
+(5) A person to whom subclause (3) applies is, subject to subclause (4) and to a review under [section 81](#DLM364431), entitled to the benefit in subclause (3)(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and that benefit continues so long as—
+
+- (a) the person continues to meet the conditions of entitlement to that benefit in those provisions; and
+- (b) the agreement or convention, or any replacement agreement or convention, continues in force in relation to New Zealand; and
+- (c) the person continues to be ordinarily resident in New Zealand or the overseas country to which that agreement or convention applies.
+
+**Alteration, and annual CPI adjustment, of rates of saved former benefits**
+
+(6) [Sections 61H](#DLM362960) and [61HA](#DLM3267056) must for the purposes of subclauses (2) and (5) be treated as continuing to authorise amendments and require adjustments to [Schedules 3](#DLM366364) and [16](#DLM366671) on and after 15 July 2013.
+
+<a id="DLM5502385"></a>
+
+#### 4 Transfer from invalids' benefits and DPBs for care of sick or infirm to supported living payment on 15 July 2013
+
+**Invalids' benefits renamed, and DPBs under section 27G abolished**
+
+(1) On 15 July 2013,—
+
+- (a) invalids' benefits under section 40 are renamed as the supported living payment under [section 40B](#DLM361695):
+- (b) domestic purposes benefits under section 27G are abolished and replaced with the supported living payment under [section 40D](#DLM5469766).
+
+**Applications made, but not determined, before 15 July 2013, or made after 14 July 2013 but before 15 August 2013**
+
+(2) The chief executive must after 14 July 2013 determine under this subclause, in accordance with the applicant's entitlement immediately before 15 July 2013 to the invalids' benefit, an application that is either—
+
+- (a) an application for an invalid's benefit, and that is made, but not decided or determined by the chief executive, before 15 July 2013; or
+- (b) an application for an invalid's benefit, and that is made after 14 July 2013 but before 15 August 2013.
+
+(3) If it is determined under subclause (2) that the applicant had an entitlement to the invalids' benefit before it was renamed, he or she must be treated as a person to whom subclause (8)(a) applies, but he or she must be granted the invalids' benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the invalids' benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the invalids' benefit would have.
+
+(4) If it is determined under subclause (2) that the applicant had no entitlement to the invalids' benefit before it was renamed, the applicant's application may (without limiting [section 11D(4)](#DLM1001034)) be treated as an application for a supported living payment under [section 40B](#DLM361695) on the ground of sickness, injury, disability, or total blindness.
+
+(5) An application for a domestic purposes benefit under section 27G made, but not decided or determined by the chief executive, before 15 July 2013, must after 14 July 2013 be determined under this subclause in accordance with the applicant's entitlement immediately before 15 July 2013 to the abolished benefit.
+
+(6) If it is determined under subclause (5) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (15)(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
+
+(7) If it is determined under subclause (5) that the applicant had no entitlement to the abolished benefit, the applicant's application may (without limiting [section 11D(4)](#DLM1001034)) be treated as an application for a supported living payment under [section 40D](#DLM5469766) on the ground of caring for a patient requiring care.
+
+**Transfer from invalid's benefit to supported living payment under section 40B**
+
+(8) This subclause applies to a person who, immediately before 15 July 2013,—
+
+- (a) was receiving, or had been granted and was entitled to receive, an invalid's benefit; or
+- (b) had been granted an invalid's benefit that was subject to a stand down period under [sections 80 to 80BA](#DLM364308).
+
+(9) Subclause (8) applies to a person even if the benefit in subclause (8)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no supported living payment to which the person is transferred by subclause (10) commences until the suspension or reduction would have ended, or the benefit in subclause (8)(a) or (b) would otherwise have become payable again.
+
+(10) A person to whom subclause (8) applies is, subject to subclauses (9) and (11) to (14) and to a review under section 81, entitled to a supported living payment under [section 40B](#DLM361695) at the appropriate rate in [Schedule 6](#DLM5502387) (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
+
+- (a) on 15 July 2013, if subclause (8)(a) applies to the person; or
+- (b) at the end of the stand down period referred to in subclause (8)(b).
+
+**Transitional and savings provisions related to transfer to supported living payment under section 40B**
+
+(11) Obligations under [section 60Q(2)](#DLM362513), and exemptions from the work test under section 105, that immediately before 15 July 2013 apply to the spouse or partner (if any) of a person to whom subclause (8)(a) applies continue after 14 July 2013 in respect of a supported living payment under [section 40B](#DLM361695) to which the person is entitled under subclause (10).
+
+(12) Failures under section 116A by the spouse or partner (if any) of a person to whom subclause (8)(a) applies, and sanctions for those failures under [section 117(1)(a) or (b)](#DLM365398), continue after 14 July 2013 and are failures or sanctions in respect of a supported living payment under [section 40B](#DLM361695) to which the person is entitled under subclause (10).
+
+(13) A person whose invalid's benefit was cancelled before 15 July 2013 under [section 117(1)(c)](#DLM365398) is not entitled to receive a supported living payment under [section 40B](#DLM361695) for 13 weeks from the date of cancellation.
+
+(14) Subclause (13) does not limit [section 117(2)(a)](#DLM365398).
+
+**Transfer from DPB for care of sick or infirm to supported living payment under section 40D**
+
+(15) This subclause applies to a person who, immediately before 15 July 2013,—
+
+- (a) was receiving, or had been granted and was entitled to receive, a domestic purposes benefit under section 27G; or
+- (b) had been granted a domestic purposes benefit under section 27G that was subject to a stand down period under [sections 80 to 80BA](#DLM364308).
+
+(16) Subclause (15)(a) applies, without limitation, to a domestic purposes benefit under section 27G that the person is entitled to continue to receive under the savings provision that is [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012.
+
+(17) Subclause (15) applies to a person even if the benefit in subclause (15)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under [section 117](#DLM365398) or another provision of this Act, but in that case no supported living payment to which the person is transferred by subclause (18) commences until the suspension or reduction would have ended, or the benefit in subclause (15)(a) or (b) would otherwise have become payable again.
+
+(18) A person to whom subclause (15) applies is, subject to subclauses (17) and (19) and to a review under [section 81](#DLM364431), entitled to a supported living payment under [section 40D](#DLM5469766) at the appropriate rate in [Schedule 6](#DLM366525) as if the person had applied for it, and commencing—
+
+- (a) on 15 July 2013, if subclause (15)(a) applies to the person; or
+- (b) at the end of the stand down period referred to in subclause (15)(b).
+
+**Transitional and savings provisions related to transfer to supported living payment under section 40D**
+
+(19) The following so far as they relate to a person to whom subclause (15) applies cease to exist on 15 July 2013, but the person may if considered to have the capacity to do so be required to comply with [section 60Q(3)](#DLM362513):
+
+- (a) requests under [section 60HA](#DLM362309) made before 15 July 2013:
+- (b) applications under [section 105](#DLM365312) to be exempted from complying with any such requests:
+- (c) exemptions under [section 105](#DLM365312) arising from applications of that kind:
+- (d) the imposition or effects of sanctions imposed under section 60U (as repealed on 15 October 2012 by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012) because of failures to comply with any such requests.
+
+<a id="DLM5502386"></a>
+
+#### 5 Social Security (Supported Living Payments Benefit) Regulations 1998
+
+The [Social Security (Supported Living Payments Benefit) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/241-social-security-invalids-benefit-regulations-1998.md), as renamed and amended on 15 July 2013 by the [Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), after 14 July 2014—
+
+- (a) must be treated as if they set out a period for the purposes of [section 40B(2)(a)](#DLM361695); and
+- (b) may be further amended, revoked, or revoked and replaced, accordingly.
+
+<a id="DLM5502387"></a>
+
+#### 6 Transfer to emergency benefit of certain people 65 years old or older
+
+The repeal of subsections (1B) to (1D) of [section 61](#DLM362536) (effected on 15 July 2013 by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013) does not limit or affect any transfer, or entitlement arising from a transfer, under those subsections before their repeal.
+
+<a id="DLM5502388"></a>
+
+#### 7 Transfer from unemployment benefit to jobseeker support on 15 July 2013
+
+**Unemployment benefit abolished**
+
+(1) The unemployment benefit is abolished on 15 July 2013.
+
+**Applications made, but not determined, before 15 July 2013, or made after 14 July 2013 but before 15 August 2013**
+
+(2) The chief executive must after 14 July 2013 determine under this subclause, in accordance with the applicant's entitlement immediately before 15 July 2013 to the abolished benefit, an application that is either—
+
+- (a) an application for the unemployment benefit, and that is made, but not decided or determined by the chief executive, before 15 July 2013; or
+- (b) an application for the unemployment benefit, and that is made after 14 July 2013 but before 15 August 2013.
+
+(3) If it is determined under subclause (2) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (6)(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
+
+(4) If it is determined under subclause (2) that the applicant had no entitlement to the abolished benefit, the applicant's application may (without limiting [section 11D(4)](#DLM1001034)) be treated as an application for jobseeker support.
+
+(5) Requirements or consequences of failures that apply to the applicant under section 96A at the close of 14 July 2013 continue to apply to the applicant after 14 July 2013 as if they could be, and had been, imposed under [sections 11E to 11G](#DLM5468309) in respect of an application that under subclause (4) is treated as an application for jobseeker support.
+
+**Transfer from unemployment benefit to jobseeker support**
+
+(6) This subclause applies to a person who, immediately before 15 July 2013,—
+
+- (a) was receiving, or had been granted and was entitled to receive, an unemployment benefit; or
+- (b) had been granted an unemployment benefit that was subject to a stand down period under [sections 80 to 80BA](#DLM364308).
+
+(7) Subclause (6) applies to a person even if the benefit in subclause (6)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (8) commences until the suspension or reduction would have ended, or the benefit in subclause (6)(a) or (b) would otherwise have become payable again.
+
+(8) A person to whom subclause (6) applies is, subject to subclauses (7) and (9) to (14) and to a review under [section 81](#DLM364431), entitled to jobseeker support at the appropriate rate in [Schedule 9](#DLM366597) (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
+
+- (a) on 15 July 2013, if subclause (6)(a) applies to the person; or
+- (b) at the end of the stand down period referred to in subclause (6)(b).
+
+**Savings relating to transfer to jobseeker support**
+
+(9) A notice given to a person under section 99AA(2) before 15 July 2013, and stating that the person's entitlement to the unemployment benefit will cease unless the person reapplies for that benefit and it is re-granted, continues in force after 14 July 2013 as if given under section 80BE(2) in respect of the jobseeker support to which the person is entitled under subclause (8).
+
+(10) Despite [section 80BE(5)](#DLM5475148), the **expiry date** of jobseeker support to which a person to whom subclause (6) of this clause applies is entitled under subclause (8) of this clause is the 12-month anniversary of the date on which the person's unemployment benefit commenced or, as the case may be, last commenced.
+
+(11) Obligations under [sections 60Q(2)](#DLM362513), [97(1) and (2)(b)](#DLM365227), [102](#DLM365290), and [102A](#DLM365297), and exemptions from the work test under [section 105](#DLM365312), that immediately before 15 July 2013 apply to a person to whom subclause (6)(a) applies or to his or her spouse or partner (if any) continue after 14 July 2013 in respect of jobseeker support to which the person is entitled under subclause (8).
+
+(12) Failures under section 115 or 116A by a person to whom subclause (6)(a) applies or by his or her spouse or partner (if any), and sanctions for those failures under section 117(1)(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of jobseeker support to which the person is entitled under subclause (8).
+
+(13) A person whose unemployment benefit was cancelled before 15 July 2013 under [section 117(1)(c)](#DLM365398) is not entitled to receive jobseeker support for 13 weeks from the date of cancellation.
+
+(14) Subclause (13) does not limit [section 117(2)(a)](#DLM365398).
+
+<a id="DLM5502390"></a>
+
+#### 8 Transfer from sickness benefit to jobseeker support on 15 July 2013
+
+**Sickness benefit abolished**
+
+(1) The sickness benefit is abolished on 15 July 2013.
+
+**Applications made, but not determined, before 15 July 2013, or made after 14 July 2013 but before 15 August 2013**
+
+(2) The chief executive must after 14 July 2013 determine under this subclause, in accordance with the applicant's entitlement immediately before 15 July 2013 to the abolished benefit, an application that is either—
+
+- (a) an application for a sickness benefit, and that is made, but not decided or determined by the chief executive, before 15 July 2013; or
+- (b) an application for a sickness benefit, and that is made after 14 July 2013 but before 15 August 2013.
+
+(3) If it is determined under subclause (2) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (5)(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
+
+(4) If it is determined under subclause (2) that the applicant had no entitlement to the abolished benefit, the applicant's application may (without limiting [section 11D(4)](#DLM1001034)) be treated as an application for jobseeker support on the ground of sickness, injury, or disability.
+
+**Transfer from sickness benefit to jobseeker support**
+
+(5) This subclause applies to a person who, immediately before 15 July 2013,—
+
+- (a) was receiving, or had been granted and was entitled to receive, a sickness benefit under section 54 or 54A or
+- (b) had been granted a sickness benefit that was subject to a stand down period under [sections 80 to 80BA](#DLM364308).
+
+(6) Subclause (5) applies to a person even if the benefit in subclause (5)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under [section 117](#DLM365398) or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (7) commences until the suspension or reduction would have ended, or the benefit in subclause (5)(a) or (b) would otherwise have become payable again.
+
+(7) A person to whom subclause (5) applies is, subject to subclauses (6) and (8) to (14) and to a review under section 81, entitled to jobseeker support on the ground of sickness, injury, or disability at the appropriate rate in Schedule 9 (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
+
+- (a) on 15 July 2013, if subclause (5)(a) applies to the person; or
+- (b) at the end of the stand down period referred to in subclause (5)(b).
+
+**Savings relating to transfer to jobseeker support**
+
+(8) Despite [section 80BE(5)](#DLM5475148), the **expiry date** of jobseeker support to which a person to whom subclause (5) applies is entitled under subclause (5) is the 12-month anniversary of the date on which the person's sickness benefit commenced or, as the case may be, last commenced.
+
+(9) Obligations under [sections 54(7)](#DLM361900), [54E](#DLM361928), [60Q(2)](#DLM362513), [102](#DLM365290), and [102A](#DLM365297), and exemptions from the work test under [section 105](#DLM365312) (other than any exemption that, under regulations made under [section 123D(a)](#DLM365471), is not available to a person receiving jobseeker support), that immediately before 15 July 2013 apply to a person to whom subclause (5)(a) applies or to his or her spouse or partner (if any) continue after 14 July 2013 in respect of jobseeker support to which the person is entitled under subclause (7).
+
+(10) A determination, and a requirement to comply with the work test, that are made under [section 54DA(1)](#DLM3775306) in respect of a person to whom subclause (5) applies are, after 14 July 2013, deemed to be a determination under [section 88F(2)](#DLM5478534) and notice under section 88F(4) in respect of that person.
+
+(11) A person to whom subclause (5) applies, and in respect of whom no determination and requirement under [section 54DA(1)](#DLM3775306) have been made before 15 July 2013, is deemed to have been granted on 15 July 2013 a deferral under [section 88I(2)](#DLM5478537) of all his or her work test obligations for the rest of the period (which the chief executive must identify by reference to the medical evidence supplied to the chief executive before 15 July 2013) of the beneficiary’s limited capacity to engage in full-time employment because of sickness, injury, or disability.
+
+(12) Failures under section 115 or 116A by a person to whom subclause (5)(a) applies, and sanctions for those failures under [section 117(1)(a) or (b)](#DLM365398), continue after 14 July 2013 and are failures or sanctions in respect of jobseeker support to which the person is entitled under subclause (7).
+
+(13) A person whose sickness benefit was cancelled before 15 July 2013 under [section 117(1)(c)](#DLM365398) is not entitled to receive jobseeker support for 13 weeks from the date of cancellation.
+
+(14) Subclause (13) does not limit [section 117(2)(a)](#DLM365398).
+
+<a id="DLM5502392"></a>
+
+#### 9 Social Security (Jobseeker Support—Medical Examinations) Regulations 2010
+
+The Social Security (Jobseeker Support—Medical Examinations) Regulations 2010, as renamed and amended on 15 July 2013 by the [Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), after 14 July 2013—
+
+- (a) must be treated as if they specify a kind of health practitioner for the purposes of [section 88E(2)(d)](#DLM5478532); and
+- (b) may be further amended, revoked, or revoked and replaced, accordingly.
+
+<a id="DLM5502393"></a>
+
+#### 10 Transfer from DPBs for women alone to jobseeker support on 15 July 2013
+
+**DPBs for women alone abolished**
+
+(1) Domestic purposes benefits under section 27C are abolished on 15 July 2013.
+
+**Applications made, but not determined, before 15 July 2013, or made after 14 July 2013 but before 15 August 2013**
+
+(2) The chief executive must after 14 July 2013 determine under this subclause, in accordance with the applicant's entitlement immediately before 15 July 2013 to the abolished benefit, an application that is either—
+
+- (a) an application for a domestic purposes benefit under section 27C, and that is made, but not decided or determined by the chief executive, before 15 July 2013; or
+- (b) an application for a domestic purposes benefit under section 27C, and that is made after 14 July 2013 but before 15 August 2013.
+
+(3) If it is determined under subclause (2) that the applicant had an entitlement to the abolished benefit, he or she must be treated as a person to whom subclause (6)(a) applies, but he or she must be granted the abolished benefit in respect of a period before 15 July 2013 for which he or she had entitlement to the abolished benefit unless (because of a stand down or otherwise) it would not have commenced until after 14 July 2013, and no new benefit to which he or she is transferred by this clause commences before the abolished benefit would have.
+
+(4) If it is determined under subclause (2) that the applicant had no entitlement to the abolished benefit, the applicant's application may (without limiting [section 11D(4)](#DLM1001034)) be treated as an application for jobseeker support.
+
+(5) Requirements or consequences of failures that apply to the applicant under section 27CA at the close of 14 July 2013 continue to apply to the applicant after 14 July 2013 as if they could be, and had been, imposed under [sections 11E to 11G](#DLM5468309) in respect of an application that under subclause (4) is treated as an application for jobseeker support.
+
+**Transfer from DPBs for women alone to jobseeker support**
+
+(6) This subclause applies to a person who, immediately before 15 July 2013,—
+
+- (a) was receiving, or had been granted and was entitled to receive, a domestic purposes benefit under section 27C; or
+- (b) had been granted a domestic purposes benefit under section 27C that was subject to a stand down period under [sections 80 to 80BA](#DLM364308).
+
+(7) Subclause (6) applies to a person even if the benefit in subclause (6)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (8) commences until the reduction or suspension would have ended, or the benefit in subclause (6)(a) or (b) would otherwise have become payable again.
+
+(8) A person to whom subclause (6) applies is, subject to subclauses (7) and (9) to (14) and to a review under [section 81](#DLM364431), entitled to jobseeker support at the appropriate rate in [Schedule 9](#DLM366597) (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
+
+- (a) on 15 July 2013, if subclause (6)(a) applies to the person; or
+- (b) at the end of the stand down period referred to in subclause (6)(b).
+
+**Savings relating to transfer to jobseeker support**
+
+(9) Despite [section 80BE(5)](#DLM5475148), the **expiry date** of jobseeker support to which a person to whom subclause (6) applies is entitled under subclause (8) is the 12-month anniversary of the date on which the person's domestic purposes benefit under section 27C commenced or, as the case may be, last commenced.
+
+(10) Obligations under [sections 102](#DLM365290) and [102A](#DLM365297), and exemptions from the work test under section 105, that immediately before 15 July 2013 apply to a person to whom subclause (6)(a) applies continue after 14 July 2013 in respect of jobseeker support to which the person is entitled under subclause (8).
+
+(11) A person to whom subclause (6) applies who at the close of 14 July 2013 is subject to an exemption under [section 105](#DLM365312) from some or all of his or her work test obligations on the ground in [regulation 6(2)(d) or (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) of the Social Security (Exemptions under Section 105) Regulations 1998 is deemed to have all of his or her work test obligations deferred under [section 88I](#DLM5478537) for a period that is the same as the period for which the exemption was granted under [section 105](#DLM365312).
+
+(12) Failures under section 115 by a person to whom subclause (6)(a) applies, and sanctions for those failures under [section 117(1)(a) or (b)](#DLM365398), continue after 14 July 2013 and are failures or sanctions in respect of jobseeker support to which the person is entitled under subclause (8).
+
+(13) A person whose domestic purposes benefit under section 27C was cancelled before 15 July 2013 under [section 117(1)(c)](#DLM365398) is not entitled to receive jobseeker support for 13 weeks from the date of cancellation.
+
+(14) Subclause (13) does not limit [section 117(2)(a)](#DLM365398).
+
+<a id="DLM5502395"></a>
+
+#### 11 Appeals, and appeal boards, under section 53A
+
+**Appeals made, but not decided, before 15 July 2013**
+
+(1) An appeal made under section 53A but not decided before 15 July 2013 continues, and must be decided under [section 10B](#DLM5487423), after 14 July 2013, as if it had been made under section 10B.
+
+**Boards appointed under section 53A**
+
+(2) Every Board appointed under section 53A for an appeal to which subclause (1) applies continues after 14 July 2013 as if it had been appointed, and the appeal had been made, under [section 10B](#DLM5487423).
+
+<a id="DLM5502396"></a>
+
+#### 12 Temporary exemption from full-time student ineligibility for certain transferees to jobseeker support
+
+(1) This subclause applies to a person who is a full-time student (as defined in [section 3(1)](#DLM359124)) at the close of 14 July 2013, is receiving a main benefit under this Act (as defined in subclause (3)) at the close of 14 July 2013, and is transferred to jobseeker support on 15 July 2013—
+
+- (a) under [clause 2(11)](#DLM5502382) in respect of a domestic purposes benefit under section 27B or 27C; or
+- (b) under [clause 2(11)](#DLM5502382) in respect of a widow's benefit under section 21; or
+- (c) under [clause 8(7)](#DLM5502390) in respect of a sickness benefit under section 54 or 54A.
+
+(2) This subclause applies to a person who is a full-time student (as defined in section 3(1)) at the close of 14 July 2013, is receiving a main benefit under this Act (as defined in subclause (3)) at the close of 14 July 2013, and is transferred to jobseeker support at any time after 14 July 2013—
+
+- (a) from that main benefit (either directly, or via 1 or more other benefits); and
+- (b) under [section 20H](#DLM5468362), or after a review under [section 81(1)](#DLM364431) and under section 81(3).
+
+(3) **Main benefit under this Act**, in subclauses (1) and (2), means a benefit that is—
+
+- (a) a widow's benefit under section 21; or
+- (b) a domestic purposes benefit under section 27B, 27C, or 27G; or
+- (c) an invalid's benefit under section 40; or
+- (d) a sickness benefit under section 54 or 54A; or
+- (e) an unemployment benefit under section 89 or 90; or
+- (f) an emergency benefit under [section 61](#DLM362536); or
+- (g) a youth payment (under [Part 5](#DLM4686044)); or
+- (h) a young parent payment (under [Part 5](#DLM4686044)).
+
+(4) A person to whom subclause (1) or (2) applies is, for the period in subclause (5),—
+
+- (a) excepted from the application of the jobseeker support ineligibility ground in [section 88D(a)](#DLM5478531); and
+- (b) deemed to have been exempted under [section 105](#DLM365312) from all his or her work test obligations or, as the case may be, work preparation obligations under [section 60Q](#DLM362513).
+
+(5) The period referred to in subclause (4)—
+
+- (a) begins,—
+  - (i) for a person to whom subclause (1) applies, on 15 July 2013:
+  - (ii) for a person to whom subclause (2) applies, on the date on which the person transfers to jobseeker support under [section 20H](#DLM5468362) or [81(3)](#DLM364431); and
+- (b) ends (whether subclause (1) or (2) applies to the person) at the earliest of the following times:
+  - (i) the close of 14 July 2015:
+  - (ii) the time when the person’s jobseeker support ends:
+  - (iii) the time when the person ceases to be a full-time student (as defined in section 3(1)):
+  - (iv) the time when the person's exception and exemption under this clause end under subclause (7).
+
+(6) Despite subclause (5)(b), the chief executive may, in his or her discretion, decide that the period referred to in subclause (4) does not end at the time specified in subclause (5)(b)(ii) or (iii).
+
+(7) The exception and exemption under subclause (4)(a) and (b) of a person to whom subclause (1) or (2) applies end under this subclause if the chief executive is satisfied at a time before 15 July 2015 that the amount of work (if any) passed by the person in any period (for example, a semester) in a course in which the person was enrolled was equivalent to half of, or less than half of, a full-time course.
+
+(8) **Full-time course**, in subclause (7), has the same meaning as in regulation 2(1) of the Student Allowances Regulations 1998.
+
+<a id="DLM5502399"></a>
+
+#### 13 Residential requirements: overseas residents' entitlements under reciprocity agreements unaffected by section 74AA(1)(c)
+
+Nothing in [section 74AA(1)(c)](#DLM363796) (as replaced on 15 July 2013) applies on or after 15 July 2013 to a benefit granted to a person pursuant to an agreement or convention with the government of another country and at a time before 15 July 2013 when—
+
+- (a) there is in force under [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 an order declaring that the provisions contained in the agreement or convention set out in a schedule of the order had force and effect so far as they relate to New Zealand; and
+- (b) the person is ordinarily resident in that country.
+
+<a id="DLM5514400"></a>
+
+#### 14 When beneficiaries can be paid benefit while overseas: travel booked before, but occurring after, 15 July 2013
+
+(1) This clause applies to a beneficiary's absence overseas, but only if that absence involves travel from New Zealand that—
+
+- (a) occurs on or after 15 July 2013; but
+- (b) was booked before 15 July 2013.
+
+(2) The chief executive may, for the purpose of avoiding any net adverse effects on the beneficiary of [section 77](#DLM363974) (as amended on 15 July 2013), and in the chief executive's discretion, determine the beneficiary's entitlements in respect of the absence under [section 77](#DLM363974) (as in force immediately before 15 July 2013).
+
+<a id="DLM5514401"></a>
+
+#### 15 Saving of failures and sanctions not saved by other clauses
+
+(1) This clause applies to a person's failure before 15 July 2013 if it is—
+
+- (a) a failure under [section 115(1)(a)](#DLM365386) (to comply with work test obligations in [sections 102](#DLM365290) and [102A](#DLM365297)); or
+- (b) a failure under [section 115(1)(b)](#DLM365386) (for a beneficiary granted an exemption from the work test, to attend an interview as required under [section 105(5)](#DLM365312)); or
+- (c) a failure before 20 August 2012 under [section 115A](#DLM365390) (to comply with independent youth benefits obligations under [section 60GAB](#DLM362173)); or
+- (d) a failure under [section 116A](#DLM4808511) (to comply with work preparation obligations under [section 60Q(2)](#DLM362513) (as replaced on 15 October 2012)); or
+- (e) a failure that, under [section 171(3)(a)](#DLM4686088), is a failure to comply with the work test for the purposes of [section 117](#DLM365398) because it is a failure by a young person (as defined in [section 157](#DLM4686046)) who is the spouse or partner of a specified beneficiary (as so defined) to comply with obligations placed on that young person under [section 171](#DLM4686088); or
+- (f) a failure that, under [section 171(3)(b)](#DLM4686088), is a failure to comply with [section 60Q(2)](#DLM362513) (as replaced on 15 October 2012) for the purposes of [section 116A](#DLM4808511) because it is a failure by a young person (as defined in [section 157](#DLM4686046)) who is the spouse or partner of a specified beneficiary (as so defined) to comply with obligations placed on that young person under [section 171](#DLM4686088).
+
+(2) The failure and any related sanction under [section 117](#DLM365398) before 15 July 2013 both continue to count for determining the number of failures of the person, and every appropriate related sanction under section 117, after 14 July 2013.
+
+(3) This clause does not limit any other provisions of this schedule that save or transfer obligations, failures, or sanctions that applied to a person immediately before 15 July 2013.
+
+<a id="DLM5514402"></a>
+
+#### 16 Unamended references to former benefits or amounts
+
+(1) This clause applies to a reference only if the reference is in an enactment that is—
+
+- (a) in force on or after 15 July 2013; and
+- (b) not an enactment that is the whole of, or a portion of, or made under, the Social Security Act 1964; and
+- (c) not amended by the [Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md).
+
+(2) A reference in column 1 of a row of the following table to a former benefit or amount under this Act must, unless the context otherwise requires, be read as a reference to the new benefit or amount in column 2 of that row.
+
+| **Column 1**<br>**Former benefit or amount** | **Column 2**<br>**New benefit or amount** |
+| --- | --- |
+| Widow's benefit under, or under section 21 of, this Act, and payable to a person with 1 or more dependent children | Sole parent support under [section 20D](#DLM5468358) (if the person has a dependent child aged under 14 years) |
+| Widow's benefit under, or under section 21 of, this Act, and payable to a person with no, or with 1 or more, dependent children | Jobseeker support under section 88B (if the person has no dependent child aged under 14 years) |
+| Domestic purposes benefit under section 27B, or payable to a person with 1 or more dependent children | Sole parent support under [section 20D](#DLM5468358) (if the person has a dependent child aged under 14 years) |
+| Domestic purposes benefit under section 27B, or payable to a person with 1 or more dependent children | Jobseeker support under [section 88B](#DLM5478527) (if the person has no dependent child aged under 14 years) |
+| Domestic purposes benefit under section 27C, or payable to a person, or to a woman alone, with no dependent children | Jobseeker support under [section 88B](#DLM5478527) |
+| An amount in Schedule 16 (rates of domestic purposes benefits under section 27B or 27C) | The corresponding amount in [Schedule 3A](#DLM5494605) (for sole parent support) |
+| An amount in Schedule 16 (rates of domestic purposes benefits under section 27B or 27C) | The amount in clause 1(ba) of [Schedule 9](#DLM366597) (for jobseeker support) |
+| Domestic purposes benefit under section 27G, or for the care at home of the sick or infirm | Supported living payment under [section 40D](#DLM5469766) on the ground of caring for a patient requiring care |
+| An amount in Schedule 17 (rates of domestic purposes benefits under section 27G) | The appropriate amount in [Schedule 6](#DLM366525) (rates of supported living payment benefits) |
+| Invalid's benefit under, or under section 40 of, this Act | Supported living payment under [section 40B](#DLM361695) on the ground of sickness, injury, disability, or total blindness |
+| Sickness benefit | Jobseeker support under [section 88B](#DLM5478527) |
+| Unemployment benefit | Jobseeker support under [section 88B](#DLM5478527) |
+
+<a id="DLM5514404"></a>
+
+#### 17 Regulations for transitional and savings purposes
+
+(1) The Governor-General may, by Order in Council made on the Minister's recommendation, make regulations prescribing transitional provisions, savings provisions, or both, for either or both of the following purposes:
+
+- (a) facilitating or ensuring the orderliness of the transition to the amendments made to this Act by the [Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md):
+- (b) ensuring that existing rights or obligations continue as part of, or despite, that transition.
+
+(2) The Minister must not recommend the making of regulations under subclause (1) unless satisfied that those regulations—
+
+- (a) are reasonably necessary for either or both of the purposes in subclause (1)(a) and (b); and
+- (b) are consistent with the purposes of this Act.
+
+(3) The transitional provisions or savings provisions prescribed by regulations under subclause (1) may be provisions in addition to or instead of clauses 2 to 16, and may—
+
+- (a) provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions (including definitions) of those amendments to this Act do not apply, or apply with modifications or additions:
+- (b) provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions repealed, amended, or revoked by those amendments to this Act are to continue to apply, or apply with modifications or additions, as if they had not been repealed, amended, or revoked:
+- (c) provide for any other matter necessary for either or both of the purposes in subclause (1)(a) and (b).
+
+(4) No regulations made under this clause may be made, or continue in force, after the close of 14 July 2016.
+
 **Social Security Amendment Act 1972**
 
 1972-10-20
@@ -13608,33 +15204,6 @@ This Act may be cited as the [Social Security Amendment Act 1975](https://github
 
 </details>
 
-**Social Security Amendment Act (No 2) 1977**
-
-1977-12-23
-
-23 December 1977
-
-#### 1 Short Title
-
-This Act may be cited as the [Social Security Amendment Act (No 2) 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/133-social-security-amendment-act-no-2-1977.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
-
-## Part 1 Monetary benefits
-
-#### 6 Domestic purposes benefit for women alone
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Notwithstanding the provisions of subsection (1), if any person was, immediately before the commencement of this section, in receipt of a domestic purposes benefit under section 27C of the principal Act, the chief executive may, in the chief executive's discretion, continue to pay the benefit as if this section had not been enacted.
-
-(3) This section shall come into force on 1 April 1978.
-
-<details><summary>Amendment history</summary>
-
-- Section 6(2): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 6(2): amended, on 23 June 1987, pursuant to [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
-
-</details>
-
 **Social Security Amendment Act 1978**
 
 1978-10-11
@@ -13662,169 +15231,6 @@ This Act may be cited as the [Social Security Amendment Act 1978](https://github
 - Section 16(2): amended, on 23 June 1987, pursuant to [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 
 </details>
-
-**Social Security Amendment Act 1983**
-
-1983-12-16
-
-see section 1(2)
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Social Security Amendment Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/138-social-security-amendment-act-1983.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
-
-(2) Except as provided in sections 2(2), 3(3), 7(5), 8(6), 9(2), 11(2), 12(3), 13(5), and 14(5), this Act shall come into force on the day on which it receives the Governor-General's assent.
-
-#### 8 Repealing provisions relating to sickness benefit for a married person
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *\[Repealed\]*
-
-(3) *Amendment(s) incorporated in the Act(s).*
-
-(4) Notwithstanding the provisions of subsections (1) to (3), if any person was, immediately before the commencement of this section, in receipt of a sickness benefit under section 54A of the principal Act, the chief executive shall continue to pay that benefit as if this section had not been enacted.
-
-(5) Notwithstanding the provisions of subsections (1) to (3), any application for a sickness benefit under section 54A of the principal Act received by the chief executive in respect of any period of incapacity which commenced before 1 January 1984 shall be dealt with and determined as if this section had not been enacted.
-
-(6) This section shall come into force on 1 January 1984.
-
-<details><summary>Amendment history</summary>
-
-- Section 8(2): repealed, on 1 October 1986, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) of the Social Security Amendment Act 1986 (1986 No 39).
-- Section 8(4): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 8(5): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-
-</details>
-
-#### 16 Validating notices given to liable parents
-
-Every notice of grant of a domestic purposes benefit under section 27L of the principal Act, and every notice of required contribution under section 27N of that Act, given to a liable parent on or after 1 April 1981 and before the date of commencement of this Act, shall be valid and effective notwithstanding any want of form because it does not sufficiently conform to the forms prescribed in the Social Security (Contribution Towards Cost of Domestic Purposes Benefit) Regulations 1981; and the liability of any liable parent who has received any such notice shall be deemed to have commenced in the manner and at the time provided by section 27K(2) of the principal Act notwithstanding that there may have been a defect of that kind in the notice given to him.
-
-**Social Security Amendment Act 1986**
-
-1986-08-06
-
-see section 1
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Social Security Amendment Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
-
-(2) Except as provided in subsection (3) and in sections 3(2) and 22(3), this Act shall come into force on 1 October 1986.
-
-(3) Part 2 (other than section 22) shall come into force on a date to be appointed by the Governor-General by Order in Council, and different dates may be so appointed in respect of different provisions of Part 2.
-
-<details><summary>Amendment history</summary>
-
-- Section 1(3): Part 2 brought into force, on 1 October 1986, by the Social Security Amendment Act Commencement Order 1986 (SR 1986/291).
-
-</details>
-
-## Part 1 Monetary benefits
-
-#### 10 Abolition of Handicapped Child's Appeal Board
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Notwithstanding anything in subsection (1), any appeal that has been commenced under section 39F of the principal Act and is pending at the commencement of this section shall be heard and determined,—
-
-- (a) if the hearing of the appeal has not commenced, under section 53A of the principal Act; and
-- (b) if the hearing of the appeal has commenced, as if this Act had not been passed.
-
-#### 11 Abolition of Appeal Board in respect of invalid's benefit
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Notwithstanding anything in subsection (1), any appeal that has been commenced under section 45 of the principal Act and is pending at the commencement of this section shall be heard and determined,—
-
-- (a) if the hearing of the appeal has not commenced, under section 53A of the principal Act; and
-- (b) if the hearing of the appeal has commenced, as if this Act had not been passed.
-
-#### 14 Child supplement discontinued
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *\[Repealed\]*
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5), (6) *Amendment(s) incorporated in the Act(s).*
-
-(7) Notwithstanding the provisions of subsections (l) to (6), the discontinuance of child supplement shall not affect, reduce, or extinguish any entitlement under the principal Act to a child supplement in respect of any period before 1 October 1986, and any application for a child supplement under section 61A of the principal Act received by the chief executive in respect of any period before 1 October 1986 shall be dealt with and determined as if subsections (1) to (6) had not been enacted.
-
-<details><summary>Amendment history</summary>
-
-- Section 14(2): repealed, on 25 July 1990, by section 5(2) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
-- Section 14(3): repealed, on 1 July 1992, by section 7(2)(g) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-- Section 14(4): repealed, on 3 June 1998, by section 10(b) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 14(7): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-
-</details>
-
-#### 17 Family care grants discontinued
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Notwithstanding the provisions of subsection (1), the discontinuance of family care grants shall not affect, reduce, or extinguish any entitlement under the principal Act to a family care grant in respect of any period before 1 October 1986, and any application for a family care grant under Part 1A of the principal Act received by the chief executive in respect of any period before 1 October 1986 shall be dealt with and determined as if subsection (1) had not been enacted.
-
-<details><summary>Amendment history</summary>
-
-- Section 17(2): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-
-</details>
-
-**Social Security Amendment Act 1987**
-
-1987-06-23
-
-23 June 1987
-
-#### 1 Short Title
-
-This Act may be cited as the [Social Security Amendment Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
-
-## Part 1 Amendments to principal Act
-
-#### 10 Removal of exemption from liable parent scheme
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Notwithstanding subsection (1), if any person, immediately before the commencement of this section, was in receipt of a domestic purposes benefit to which section 2 of the Social Security Amendment Act 1980 applied, the chief executive shall continue to assess and pay the benefit as if subsection (1) had not been enacted until the benefit is first renewed under section 80(4) of the principal Act.
-
-(3) This section shall come into force on 1 October 1987.
-
-<details><summary>Amendment history</summary>
-
-- Section 10(2): amended, on 1 October 1998, pursuant to [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-
-</details>
-
-**Social Security Amendment Act (No 2) 1991**
-
-1991-08-01
-
-see section 1(2)
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Social Security Amendment Act (No 2) 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md), and shall be read together with and deemed part of the Social Security Act 1964 (hereinafter referred to as “the principal Act”).
-
-(2) Except as provided in sections 5(2), 18(3), and 23(2), this Act shall come into force on 1 August 1991.
-
-#### 4 Domestic purposes benefits for sole parents
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Notwithstanding the provisions of section 27B(2)(a) of the principal Act (as substituted by subsection (1)), a person who is under the age of 18 years but who would otherwise be entitled to receive a domestic purposes benefit, shall be entitled to receive a domestic purposes benefit if he or she was a sole parent in receipt of a benefit immediately before the commencement of this section.
-
-#### 7 Invalids' benefits
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Notwithstanding the provisions of section 40 of the principal Act (as amended by subsection (1)), a person who is under the age of 16 years but who would otherwise be entitled to receive an invalid's benefit, shall be entitled to receive an invalid's benefit if he or she was in receipt of, or had applied for, an invalid's benefit before 1 August 1991.
 
 **Child Support Act 1991**
 
@@ -14156,91 +15562,6 @@ is determined by the law in force immediately before 1 January 1998.
 (1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) It is declared that the Minister of Social Welfare or, as the case may require, the Minister of Social Security has always had the power under section 124(1)(d) of the principal Act to establish and approve any welfare programme for special assistance for the purposes of that section; and every such welfare programme that has at any time been so approved, and any payments or grants of special assistance and actions taken under it, are confirmed and declared to be and always to have been valid.
-
-**Social Security Amendment Act 1998**
-
-1998-05-19
-
-see section 1
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the Social Security Amendment Act 1998, and is part of the Social Security Act 1964 (“the principal Act”).
-
-(2) Part 1 comes into force on 1 July 1998.
-
-(3) Part 2 comes into force on 1 September 1998.
-
-(4) Part 3 and Schedule 1 come into force on 1 October 1998.
-
-(5) Part 4 and Schedule 2 come into force on 1 February 1999.
-
-## Part 1 Amendments to principal Act coming into force on 1 July 1998
-
-#### 3 Sickness benefits
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) If a person was receiving a sickness benefit immediately before 1 July 1998, nothing in subsection (1) affects the person's entitlement to continue to receive that benefit.
-
-#### 5 Unemployment benefits
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) If a person was receiving an unemployment benefit immediately before 1 July 1998, nothing in subsection (1) affects the person's entitlement to continue to receive that benefit.
-
-#### 6 Young job seekers' allowances
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) If a person was receiving a young job seeker's allowance immediately before 1 July 1998, nothing in subsection (1) affects the person's entitlement to continue to receive that benefit.
-
-#### 7 Training benefits: qualifications
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) If a person was receiving a training benefit immediately before 1 July 1998, nothing in subsection (1) affects the person's entitlement to continue to receive that benefit.
-
-#### 8 Independent youth benefits: basic qualifications
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) If a person was receiving an independent youth benefit immediately before 1 July 1998, nothing in subsection (1) affects the person's entitlement to continue to receive that benefit.
-
-**Social Security (Work Test) Amendment Act 1998**
-
-1998-08-20
-
-see section 1(2)
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the Social Security (Work Test) Amendment Act 1998, and is part of the Social Security Act 1964 (“the principal Act”).
-
-(2) This Act comes into force on 1 October 1998.
-
-## Part 1 Amendments to principal Act
-
-#### 4 Voluntary unemployment or loss of employment through misconduct, etc
-
-(1), (2) *Amendment(s) incorporated in the Act(s).*
-
-(3) Nothing in subsection (1) entitles a person who, before 1 October 1998, had his or her benefit reduced under section 60H of the principal Act, to receive the benefit without that reduction until either the expiry of the period for which the reduction was imposed under that section, or the person becomes entitled to another rate of benefit under the principal Act.
-
-## Part 2 Repeals and transitional provisions
-
-#### 10 Transitional provisions relating to persons subject to sanction on commencement of this section
-
-(1) This section applies to every person who, immediately before the date of commencement of this section, was subject to a non-entitlement period of 13 weeks or a reduced benefit for 13 weeks, under section 60H or section 60JA of the principal Act.
-
-(2) A person to whom this section applies may,—
-
-- (a) in the case of a person who was participating in a programme or project referred to in section 60KA of the principal Act, continue to participate in that programme or project; or
-- (b) in any other case, continue his or her non-entitlement period or continue to receive a reduced benefit and, subject to section 60KA, participate in a programme or project referred to in that section.
-
-(3) Section 60KA of the principal Act is deemed to continue to apply to persons referred to in subsection (2) of this section as if that section had not been repealed by section 8.
-
-(4) Where a person was, immediately before the date of commencement of this section, subject to any sanction under the principal Act other than a sanction referred to in subsection (1), that sanction is revoked with effect on the commencement of this section and any work-test failure on the person's part that occurred before that date is not to be counted as a work-test failure on or after that date.
 
 **Social Security (Personal Development and Employment) Amendment Act 2002**
 
@@ -14816,7 +16137,7 @@ On the commencement of this Part of this Act, the following cease to have effect
 
 ### 1 General
 
-This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security Act 1964. The reprint incorporates all the amendments to the Act as at 15 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
