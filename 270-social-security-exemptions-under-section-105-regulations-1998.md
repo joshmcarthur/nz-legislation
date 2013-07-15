@@ -10,9 +10,9 @@ gazetted: "1998-09-17"
 
 # Social Security (Exemptions under Section 105) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2012-10-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 October 2012
+**Version as at:** 15 July 2013
 
 **Former title:** Social Security (Reciprocal Obligations: Exemptions and Deferrals) Regulations 1998
 
@@ -73,7 +73,8 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) a physical or intellectual disability:
 - (b) a medical condition:
 - (c) a chronic or recurring illness:
-- (d) a learning or behavioural difficulty.
+- (d) a learning or behavioural difficulty:
+- (e) a need to adjust to a new placement as a foster child.
 
 (2) Unless the context otherwise requires, terms and expressions used, but not defined, in these regulations but defined in the Act have the same meaning as in the Act.
 
@@ -81,6 +82,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 
 - Regulation 2(1) **family violence**: inserted, on 20 August 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
 - Regulation 2(1) **foster child**: inserted, on 27 September 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
+- Regulation 2(1) **special needs** paragraph (e): inserted, on 15 July 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 2(2): inserted, on 20 August 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
 
 </details>
@@ -89,34 +91,13 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 3 Exemption from obligations under section 60HA
 
-(1) Any beneficiary who is required to comply with a request under [section 60HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act may apply, under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, to be exempted from complying with that request, on any ground specified in subclauses (2) or (3).
-
-(2) A person referred to in subclause (1) may be granted an exemption from complying with a request under [section 60HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act on the grounds that—
-
-- (a) for at least 12 months it will be unreasonable to expect the person to take up, or begin preparing for, employment because—
-  - (i) the person is the principal caregiver of a dependent child with special needs whose welfare would be unduly harmed if the person attended employment or training, and for whom satisfactory alternative care arrangements are not available, or are unable to be made, by the caregiver; or
-  - (ii) the person is caring on a full-time basis for a person with a sickness, injury, or disability of a kind that requires the person to be cared for full-time; or
-- (b) the person would qualify for an invalid’s benefit under the Act; or
-- (c) the person is aged 60 years or older; or
-- (d) the person has, since turning 55 years of age, had at least 1 mandatory interview since being granted his or her current benefit; or
-- (e) the person’s benefit is being paid under a reciprocal agreement, and the person resides in a country other than New Zealand.
-
-(3) Without limiting subclause (2), a person referred to in subclause (1) may be exempted from complying with a request under [section 60HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to participate in a work preparation exercise (other than a mandatory interview) on the grounds that—
-
-- (a) the person is pregnant; or
-- (b) the person is actively engaged in teaching a dependent child of the person, and the child is—
-  - (i) aged 5 years; or
-  - (ii) exempt from enrolment in school under an exemption granted under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
-- (c) the person has primary responsibility for the day-to-day care of a child, other than on a temporary basis, and the child—
-  - (i) is aged less than 5 years; and
-  - (ii) is not a dependent child of that person.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 3(3)(b): substituted, on 13 July 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/175-social-security-exemptions-under-section-105-amendment-regulations-2001.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2001 (SR 2001/175).
-- Regulation 3(3)(c)(i): amended, on 15 October 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
+- Regulation 3: revoked, on 15 July 2013, by [section 98(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4809601"></a>
 
@@ -124,17 +105,40 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (1) A person to whom [section 60Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act applies may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of his or her obligations under section 60Q, on a ground specified in subclause (2).
 
-(2) A person described in subclause (1) may be granted an exemption from some or all of his or her obligations under [section 60Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) on the grounds that—
+(1A) A person receiving a supported living payment under section 40B or 40D of the Act to whom [section 60Q(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act applies by virtue of section 40F or 40H of the Act may apply for an exemption from his or her obligations under section 60Q(3) of the Act on any ground listed in subclause (2).
+
+(2) A person described in subclause (1) or (1A) may be granted an exemption from some or all of his or her obligations under [section 60Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) on the grounds that—
 
 - (a) the person has recently changed his or her living circumstances because of family violence and needs time to adjust to the change; or
-- (b) in the case of a person who falls within [section 60Q(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the person needs time to adjust because—
+- (b) in the case of a person who falls within [section 60Q(1)(a), (ba), (bb), or (bc)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the person needs time to adjust because—
   - (i) the person's spouse or partner has recently died; or
   - (ii) the person has recently separated from or ceased to live together with his or her spouse or partner; or
-  - (iii) the person's de facto relationship has recently ended.
+  - (iii) the person's de facto relationship has recently ended; or
+- (c) the person is caring full-time for another person whose sickness, injury, or disability requires full-time care; or
+- (d) the person has a sickness, injury, or disability that prevents the person from meeting his or her obligations; or
+- (e) the person is the principal caregiver of a dependent child or foster child with special needs (as defined in [regulation 2(1)](#DLM258953))—
+  - (i) whose welfare would be unduly harmed if the person met his or her obligations; and
+  - (ii) for whom satisfactory alternative care arrangements are not available, or are unable to be made, by the caregiver; or
+- (f) the person’s capacity to meet his or her obligations is limited because that person is subject to—
+  - (i) a sentence of supervision under the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341); or
+  - (ii) release conditions (as that term is defined in [section 4(1)](../../../act/public/2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002); or
+  - (iii) conditions of release on bail under any enactment; or
+  - (iv) any other sentence or order imposed by a court.
+
+(3) Nothing in this regulation limits or affects clause 12 of Schedule 32 of the Act (which, for the period that must end before 15 July 2015 and is specified in clause 12(5) of Schedule 32 of the Act, deems a full-time student to whom clause 12(1) or (2) of Schedule 32 of the Act applies to have been exempted under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from all his or her work preparation obligations under [section 60Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: inserted, on 15 October 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
+- Regulation 3A(1A): inserted, on 15 July 2013, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 3A(2): amended, on 15 July 2013, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 3A(2)(b): amended, on 15 July 2013, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 3A(2)(b)(iii): amended, on 15 July 2013, by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 3A(2)(c): inserted, on 15 July 2013, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 3A(2)(d): inserted, on 15 July 2013, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 3A(2)(e): inserted, on 15 July 2013, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 3A(2)(f): inserted, on 15 July 2013, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 3A(3): inserted, on 15 July 2013, by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 
 </details>
 
@@ -150,7 +154,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - (b) *\[Revoked\]*
 - (c) *\[Revoked\]*
 - (ca) *\[Revoked\]*
-- (cb) the person is engaged in full-time study of a kind approved by the chief executive; or
+- (cb) *\[Revoked\]*
 - (cc) the person has recently changed his or her living circumstances because of family violence and needs time to adjust to the change; or
 - (d) the person’s benefit is being paid under a reciprocal agreement, and the person resides in a country other than New Zealand; or
 - (e) the person is serving a sentence of home detention under the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341); or
@@ -169,7 +173,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) the person is living in temporary accommodation (for example, a refuge) while seeking a more permanent accommodation:
 - (b) the exemption is required to allow the person to help any children who are in the person's care to adjust to the new family situation.
 
-(4) *\[Revoked\]*
+(4) Nothing in this regulation limits or affects clause 12 of Schedule 32 of the Act (which, for the period that must end before 15 July 2015 and is specified in clause 12(5) of Schedule 32 of the Act, deems a full-time student to whom clause 12(1) or (2) of Schedule 32 of the Act applies to have been exempted under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from all his or her work test obligations).
 
 <details><summary>Amendment history</summary>
 
@@ -179,7 +183,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - Regulation 4(2)(b): revoked, on 24 September 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/231-social-security-exemptions-under-section-105-amendment-regulations-2007.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2007 (SR 2007/231).
 - Regulation 4(2)(c): revoked, on 8 December 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/311-social-security-exemptions-under-section-105-amendment-regulations-2003.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2003 (SR 2003/311).
 - Regulation 4(2)(ca): revoked, on 27 September 2010, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
-- Regulation 4(2)(cb): inserted, on 1 July 2001, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Regulation 4(2)(cb): revoked, on 15 July 2013, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 4(2)(cc): inserted, on 27 September 2010, by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
 - Regulation 4(2)(d): amended, on 13 July 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/175-social-security-exemptions-under-section-105-amendment-regulations-2001.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2001 (SR 2001/175).
 - Regulation 4(2)(e): added, on 13 July 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/175-social-security-exemptions-under-section-105-amendment-regulations-2001.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2001 (SR 2001/175).
@@ -191,7 +195,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - Regulation 4(2)(f)(iv): amended, on 15 October 2012, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
 - Regulation 4(2)(g): inserted, on 15 October 2012, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
 - Regulation 4(3): added, on 27 September 2010, by [regulation 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
-- Regulation 4(4): revoked, on 20 August 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
+- Regulation 4(4): replaced, on 15 July 2013, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 
 </details>
 
@@ -205,9 +209,10 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 
 - (a) it would be unreasonable to expect the person to undertake employment because—
   - (i) the person is the principal caregiver of a dependent child or foster child with special needs whose welfare would be unduly harmed if the person attended employment or training, and for whom satisfactory alternative care arrangements are not available, or are unable to be made, by the caregiver; or
-  - (ii) the person would qualify for an invalid’s benefit under the Act; or
+  - (ii) the person would qualify for a supported living payment on the ground of sickness, injury, disability, or total blindness under section 40B of the Act; or
   - (iii) the person is engaged in study of a kind approved by the chief executive, and was so engaged when he or she became subject to the work test; or
 - (b) the person is caring on a full-time basis for a person with a sickness, injury, or disability of a kind that requires that person to be cared for full-time; or
+- (caa) the person is engaged in full-time study of a kind approved by the chief executive; or
 - (c) both the following apply:
   - (i) the person is actively engaged in teaching the person's dependent child or foster child who is aged 5 years or is exempt from enrolment in school under an exemption granted under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
   - (ii) it would be unreasonable to expect the child to attend school because of the family's circumstances; or
@@ -218,7 +223,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
   - (i) at least 27 weeks pregnant; or
   - (ii) less than 27 weeks pregnant, if the chief executive is satisfied that the person is suffering from complications arising from the pregnancy; or
 - (f) *\[Revoked\]*
-- (g) the person meets the criteria for a sickness benefit in [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act and is not, on or after 2 May 2011, a person to whom section 54DA(1) of the Act applies.
+- (g) the person meets the criteria for jobseeker support on the sickness, injury, or disability ground in section 88B(1)(c) or (d) of the Act.
 
 (3) In determining whether to grant an exemption from some or all of a person's work test obligations on the ground that subclause (2)(c)(ii) applies to the person, the chief executive may consider, among other things, whether—
 
@@ -235,67 +240,82 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - Regulation 5(1): amended, on 10 March 2003, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Regulation 5(2): amended, on 27 September 2010, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
 - Regulation 5(2)(a)(i): amended, on 24 September 2007, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/231-social-security-exemptions-under-section-105-amendment-regulations-2007.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2007 (SR 2007/231).
+- Regulation 5(2)(a)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 5(2)(a)(iii): amended, on 27 September 2010, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
+- Regulation 5(2)(caa): inserted, on 15 July 2013, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 5(2)(c): substituted, on 27 September 2010, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
 - Regulation 5(2)(d)(i): amended, on 15 October 2012, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
 - Regulation 5(2)(d)(ii): amended, on 8 December 2003, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/311-social-security-exemptions-under-section-105-amendment-regulations-2003.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2003 (SR 2003/311).
 - Regulation 5(2)(e): substituted, on 27 September 2010, by [regulation 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
 - Regulation 5(2)(f): revoked, on 27 September 2010, by [regulation 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
-- Regulation 5(2)(g): added, on 27 September 2010, by [regulation 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
+- Regulation 5(2)(g): replaced, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 5(3): substituted, on 27 September 2010, by [regulation 6(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
 
 </details>
 
 <a id="DLM258973"></a>
 
-#### 6 Exemption from work test obligations: work-tested sole parents and widows
+#### 6 Exemption from work test obligations: work-tested sole parents receiving jobseeker support
 
-(1) A work-tested sole parent may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of his or her work test obligations, on any ground specified in regulation 4 or in subclause (2).
-
-(1A) A work-tested widow's beneficiary may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of her work test obligations on any of the following grounds:
+(1) A work-tested beneficiary who is a sole parent in receipt of jobseeker support may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of that beneficiary's work test obligations on any of the following grounds:
 
 - (a) any ground specified in [regulation 4](#DLM258962):
-- (b) any ground specified in subclause (2):
-- (c) any ground specified in [regulation 7(2)(b) or (c)](#DLM258976).
+- (b) any ground specified in subclause (2).
+
+(1A) *\[Revoked\]*
 
 (2) A person described in subclause (1) may be granted an exemption from some or all of his or her work test obligations on the grounds that—
 
-- (a) it would be unreasonable to expect the person to undertake employment because—
-  - (i) the person is the principal caregiver of a dependent child or foster child with special needs whose welfare would be unduly harmed if the person attended employment or training, and for whom satisfactory alternative care arrangements are not available, or unable to be made, by the caregiver; or
-  - (ii) the person would qualify for an invalid's benefit under the Act; or
+- (a) it would be unreasonable to expect the person to undertake employment because the person is the principal caregiver of a dependent child or foster child with special needs whose welfare would be unduly harmed if the person attended employment or training, and for whom satisfactory alternative care arrangements are not available, or unable to be made, by the caregiver; or
 - (b) *\[Revoked\]*
 - (c) both the following apply:
   - (i) the person is actively engaged in teaching the person's dependent child or foster child who is aged 5 years or is exempt from enrolment in school under an exemption granted under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
   - (ii) it would be unreasonable to expect the child to attend school because of the family's circumstances; or
-- (d) the person is—
-  - (i) at least 27 weeks pregnant; or
-  - (ii) less than 27 weeks pregnant, if the chief executive is satisfied that the person is suffering from complications arising from the pregnancy; or
-- (e) the person meets the criteria for a sickness benefit in [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act and is not, on or after 2 May 2011, a person to whom [section 54DA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act applies.
+- (d) the person has primary responsibility for the day-to-day care of a child, other than on a temporary basis, and the child—
+  - (i) is aged less than 5 years; and
+  - (ii) is not a dependent child of that person.
+- (e) *\[Revoked\]*
 
 (3) In determining whether to grant an exemption from some or all of a person's work test obligations on the ground that subclause (2)(c)(ii) applies to the person, the chief executive may consider, among other things, whether—
 
 - (a) there are particular needs or reasons that prevent the child from attending school (for example, the child has special needs or has been excluded or expelled from school):
 - (b) there are other mitigating circumstances involved (for example, home schooling is a reasonable option because the nearest school is a significant distance away).
 
+(4) The replacement or revocation of subclause (2)(d) and (e) on or, as the case may be, immediately after, the beginning of 15 July 2013 (by [regulation 8(4) and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013) does not limit or affect a deemed work test obligations deferral under section 88I, and either of the following clauses of Schedule 32, of the Act:
+
+- (a) clause 2(15) (transfer from DPBs for solo parents and widows' benefits to sole parent support or jobseeker support on 15 July 2013):
+- (b) clause 10(11) (transfer from DPBs for women alone to jobseeker support on 15 July 2013).
+
 <details><summary>Amendment history</summary>
 
 - Regulation 6: substituted, on 27 September 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
-- Regulation 6 heading: amended, on 15 October 2012, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
-- Regulation 6(1A): inserted, on 15 October 2012, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
+- Regulation 6 heading: amended, on 15 July 2013, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 6(1): replaced, on 15 July 2013, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 6(1A): revoked, on 15 July 2013, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 6(2)(a): replaced, on 15 July 2013, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 6(2)(b): revoked, on 15 October 2012, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
+- Regulation 6(2)(d): replaced, on 15 July 2013, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 6(2)(e): revoked, on 15 July 2013, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 6(4): inserted, on 15 July 2013, by [regulation 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 
 </details>
 
 <a id="DLM258976"></a>
 
-#### 7 Exemption from work test obligations: work-tested domestic purposes beneficiaries
+#### 7 Exemption from work test obligations: work-tested sole parent support beneficiaries
 
-(1) A work-tested domestic purposes beneficiary may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of his or her work test obligations, on any ground specified in [regulation 4](#DLM258962) or [6](#DLM258973) or in subclause (2).
+(1) A work-tested sole parent support beneficiary may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of his or her work test obligations, on any ground specified in [regulation 4](#DLM258962) or [6](#DLM258973) or in subclause (2).
 
 (2) A person described in subclause (1) may be granted an exemption from some or all of his or her work test obligations on the grounds that—
 
+- (aaa) it would be unreasonable to expect the person to undertake employment because the person would qualify for a supported living payment on the ground of sickness, injury, disability, or total blindness under section 40B of the Act; or
+- (aab) the person is—
+  - (i) at least 27 weeks pregnant; or
+  - (ii) less than 27 weeks pregnant, if the chief executive is satisfied that the person is suffering from complications arising from the pregnancy; or
+- (aac) the person meets the criteria for jobseeker support on the sickness, injury, or disability ground in section 88B(1)(c) or (d) of the Act; or
 - (a) the person is engaged in full-time study at a level higher than NCEA level 3 on the National Qualifications Framework developed by the New Zealand Qualifications Authority under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
 - (b) the person is engaged in study of a kind approved by the chief executive, and was so engaged when he or she became subject to the work test; or
+- (ba) the person is engaged in full-time study of a kind approved by the chief executive; or
 - (c) the person has primary responsibility for the day-to-day care of a child, other than on a temporary basis, and the child—
   - (i) is aged less than 5 years; and
   - (ii) is not a dependent child of that person.
@@ -303,7 +323,13 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 <details><summary>Amendment history</summary>
 
 - Regulation 7: substituted, on 27 September 2010, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
+- Regulation 7 heading: amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 7(1): amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 7(2)(aaa): inserted, on 15 July 2013, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 7(2)(aab): inserted, on 15 July 2013, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 7(2)(aac): inserted, on 15 July 2013, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 7(2)(b): amended, on 2 May 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/105-social-security-exemptions-under-section-105-amendment-regulations-2011.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2011 (SR 2011/105)
+- Regulation 7(2)(ba): inserted, on 15 July 2013, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 7(2)(c): added, on 2 May 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/105-social-security-exemptions-under-section-105-amendment-regulations-2011.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2011 (SR 2011/105).
 - Regulation 7(2)(c)(i): amended, on 15 October 2012, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
 
@@ -313,20 +339,13 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 8 Exemption from work test obligations: work-tested sickness beneficiaries
 
-(1) A work-tested sickness beneficiary may apply under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to be exempted from some or all of his or her work test obligations on any ground specified in [regulation 4](#DLM258962) or subclause (2).
-
-(2) A person described in subclause (1) may be granted an exemption from some or all of his or her work test obligations on the grounds that—
-
-- (a) the person is engaged in study of a kind approved by the chief executive, and was so engaged when he or she became subject to the work test; or
-- (b) the person is a patient in hospital care.
-
-(3) In subclause (2)(b), **hospital care** has the meaning given to it in [section 4(1)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8: substituted, on 2 May 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/105-social-security-exemptions-under-section-105-amendment-regulations-2011.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2011 (SR 2011/105).
+- Regulation 8: revoked, on 15 July 2013, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4688406"></a>
 
@@ -337,8 +356,8 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 (2) A person referred to in subclause (1) may be granted an exemption from some or all of his or her obligations under [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) on the ground that—
 
 - (a) the person has recently changed his or her living circumstances because of family violence and needs time to adjust to the change; or
-- (b) the person would qualify for an invalid's benefit under the Act; or
-- (c) the person would meet the criteria (except for his or her age) for a sickness benefit in [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, and the person's capacity to meet his or her obligations is limited because of sickness, injury, or disability; or
+- (b) the person would qualify for a supported living payment on the ground of sickness, injury, disability, or total blindness under section 40B of the Act; or
+- (c) the person would meet the criteria (except for his or her age) for jobseeker support on the sickness, injury, or disability ground in section 88B(1)(c) or (d) of the Act; or
 - (d) the person is caring full-time for his or her spouse or partner (who has a sickness, injury, or disability of a kind that requires that person to be cared for full-time); or
 - (e) the person is serving a sentence of home detention under the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341); or
 - (f) the person’s capacity to meet his or her obligations under [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is limited because the person is subject to—
@@ -350,6 +369,8 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 20 August 2012, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/208-social-security-exemptions-under-section-105-amendment-regulations-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2012 (SR 2012/208).
+- Regulation 8A(2)(b): amended, on 15 July 2013, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 8A(2)(c): replaced, on 15 July 2013, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 
 </details>
 
@@ -414,7 +435,7 @@ Date of notification in *Gazette*: 17 September 1998.
 
 ### 1 General
 
-This is a reprint of the Social Security (Exemptions under Section 105) Regulations 1998. It incorporates all the amendments to the regulations as at 15 October 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Exemptions under Section 105) Regulations 1998. It incorporates all the amendments to the regulations as at 15 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -454,6 +475,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Social Security (Exemptions under Section 105) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) (SR 2013/250)
+
+Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [98(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 [Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) (SR 2012/268)
 
