@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 15 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -117,11 +117,11 @@ In these regulations, unless the context otherwise requires,—
 
 **specified benefits** means the following:
 
-- (a) an unemployment benefit; and
-- (b) a sickness benefit; and
-- (c) a widow’s benefit; and
-- (d) a domestic purposes benefit; and
-- (e) an invalid’s benefit; and
+- (a) jobseeker support; and
+- (b) *\[Revoked\]*
+- (c) *\[Revoked\]*
+- (d) sole parent support; and
+- (e) a supported living payment; and
 - (f) an independent youth benefit; and
 - (g) an emergency benefit; and
 - (h) New Zealand superannuation; and
@@ -139,9 +139,14 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 4 **ACC earner levies**: amended, on 3 March 2010, by [section 49](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Regulation 4 **Canterbury earthquake**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/41-social-security-temporary-additional-support-amendment-regulations-no-3-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2011 (SR 2011/41).
-- Regulation 4  **Canterbury earthquake-related temporary accommodation costs**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
-- Regulation 4  **Canterbury Earthquake TAA Programme**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
+- Regulation 4 **Canterbury earthquake-related temporary accommodation costs**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
+- Regulation 4 **Canterbury Earthquake TAA Programme**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
 - Regulation 4 **Individual Support Payments Programme**: inserted, on 19 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/100-social-security-temporary-additional-support-amendment-regulations-no-4-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 4) 2011 (SR 2011/100).
+- Regulation 4 **specified benefits** paragraph (a): replaced, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 4 **specified benefits** paragraph (b): revoked, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 4 **specified benefits** paragraph (c): revoked, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 4 **specified benefits** paragraph (d): replaced, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 4 **specified benefits** paragraph (e): replaced, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 4 **standard costs**: amended, on 1 April 2006, by[regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
 - Regulation 4 **upper limit**: substituted, on 1 April 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/71-social-security-temporary-additional-support-amendment-regulations-no-2-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2006 (SR 2006/71).
 
@@ -151,9 +156,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Status of examples
 
-(1) An example used in these regulations is only illustrative of the provisions to which it relates. It does not limit those provisions.
+<details><summary>Amendment history</summary>
 
-(2) If an example and a provision to which it relates are inconsistent, the provision prevails.
+- Regulation 5: revoked, on 15 July 2013, by [section 66(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+*\[Revoked\]*
 
 ### Eligibility
 
@@ -490,11 +499,12 @@ In these regulations, unless the context otherwise requires,—
 (3) The **upper limit** is 30% of the total before abatement on account of income or other deduction of the net rate per week—
 
 - (a) of the 1 or more specified benefits payable to the applicant and his or her spouse or partner (if any); or
-- (b) if the applicant and his or her spouse or partner (if any) are non-beneficiaries, of the benefit that would be payable to him or her or them if an unemployment benefit were payable to him or her or them.
+- (b) if the applicant and his or her spouse or partner (if any) are non-beneficiaries, of the benefit that would be payable to him or her or them if jobseeker support were payable to him or her or them.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10(1)(a): amended, on 1 April 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/71-social-security-temporary-additional-support-amendment-regulations-no-2-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2006 (SR 2006/71).
+- Regulation 10(3)(b): amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -570,14 +580,14 @@ If an applicant’s chargeable income changes, his or her allowable costs change
 
 **Example**
 
-**Example 1—single unemployment beneficiary with 2 dependent children**
+**Example 1—single jobseeker support beneficiary with 2 dependent children**
 
-P is a single unemployment beneficiary with 2 dependent children, both of whom are younger than 13 years of age.
+P is a single jobseeker support beneficiary with 2 dependent children, both of whom are younger than 13 years of age.
 
 |  |  |  |
 | --- | --- | --- |
 | 1 | P’s weekly chargeable income is $503.14, and is made up of— |  |
-|  | $249.10 | net unemployment benefit; and |
+|  | $249.10 | net jobseeker support; and |
 |  | $119.00 | family tax credit—a credit of tax under subparts MA to MF and MZ of the Income Tax Act 2007; and |
 |  | $84.00 | accommodation supplement for a resident renting in area 1; and |
 |  | $51.04 | disability allowance (paid at the maximum). |
@@ -588,23 +598,23 @@ P is a single unemployment beneficiary with 2 dependent children, both of whom a
 |  | $313.96 | P’s weekly allowable costs; from |
 |  | $503.14 | P’s weekly chargeable income. |
 | 4 | P’s standard costs are $257.67, and are made up of— |  |
-|  | $174.37 | 70% of the net unemployment benefit; and |
+|  | $174.37 | 70% of the net jobseeker support; and |
 |  | $83.30 | 70% of family tax credit. |
 | 5 | P’s standard costs, $257.67, exceed P’s disposable income, $189.18, by $68.49. The deficiency is therefore $68.49. |  |
-| 6 | The upper limit is $74.73 (which is 30% of the net unemployment benefit). |  |
+| 6 | The upper limit is $74.73 (which is 30% of the net jobseeker support). |  |
 
 If P is eligible for temporary additional support under regulations 6 to 8, and an application form for that support is completed as required by regulation 9, then the amount of that support that P may be granted per week, under regulation 10, is $68.49, which is the lesser of the deficiency, $68.49, and the upper limit, $74.73. (Although P has disability costs included in his or her allowable costs, the disability exception amount is not available to P under regulation 11, because P’s deficiency does not exceed the upper limit.)
 
 **Example**
 
-**Example 2—married unemployment beneficiary with 3 dependent children**
+**Example 2—married jobseeker support beneficiary with 3 dependent children**
 
-S is a married unemployment beneficiary with 3 dependent children, all of whom are younger than 13 years of age.
+S is a married jobseeker support beneficiary with 3 dependent children, all of whom are younger than 13 years of age.
 
 |  |  |  |
 | --- | --- | --- |
 | 1 | S’s weekly chargeable income is $557.92, and is made up of— |  |
-|  | $289.84 | net unemployment benefit; and |
+|  | $289.84 | net jobseeker support; and |
 |  | $166.00 | family tax credit—a credit of tax under subparts MA to MF and MZ of the Income Tax Act 2007; and |
 |  | $102.08 | disability allowance × 2 (paid at the maximum). |
 | 2 | S’s weekly allowable costs are $327.48, and are made up of— |  |
@@ -614,10 +624,10 @@ S is a married unemployment beneficiary with 3 dependent children, all of whom a
 |  | $327.48 | S’s weekly allowable costs; from |
 |  | $557.92 | S’s weekly chargeable income. |
 | 4 | S’s standard costs are $319.09, and are made up of— |  |
-|  | $202.89 | 70% of the net unemployment benefit; and |
+|  | $202.89 | 70% of the net jobseeker support; and |
 |  | $116.20 | 70% of family tax credit. |
 | 5 | S’s standard costs, $319.09, exceed S’s disposable income, $230.44, by $88.65. The deficiency is therefore $88.65. |  |
-| 6 | The upper limit is $86.95 (which is 30% of the net unemployment benefit). |  |
+| 6 | The upper limit is $86.95 (which is 30% of the net jobseeker support). |  |
 | 7 | The disability exception amount is $13.91 (which is 30% of the excess disability costs total). |  |
 
 If S is eligible for temporary additional support under regulations 6 to 8, and an application form for that support is completed as required by regulation 9, then the amount of that support that S may be granted per week, under regulations 10 and 11, is $100.86.
@@ -629,14 +639,14 @@ That amount, $100.86, is the sum of—
 
 **Example**
 
-**Example 3—single unemployment beneficiary with no dependent children**
+**Example 3—single jobseeker support beneficiary with no dependent children**
 
-X is a single unemployment beneficiary who is 26 years of age and has no dependent children.
+X is a single jobseeker support beneficiary who is 26 years of age and has no dependent children.
 
 |  |  |  |
 | --- | --- | --- |
 | 1 | X’s weekly chargeable income is $193.92, and is made up of— |  |
-|  | $173.92 | net unemployment benefit; and |
+|  | $173.92 | net jobseeker support; and |
 |  | $20.00 | disability allowance. |
 | 2 | X’s weekly allowable costs are $159.48, and are made up of— |  |
 |  | $130.00 | Housing New Zealand rent in area 1 (deduct $20.96 loading from accommodation costs); and |
@@ -645,23 +655,38 @@ X is a single unemployment beneficiary who is 26 years of age and has no depende
 | 3 | X’s disposable income is therefore $34.44, which is the remainder (a positive amount) obtained by subtracting— |  |
 |  | $159.48 | X’s weekly allowable costs; from |
 |  | $193.92 | X’s weekly chargeable income. |
-| 4 | X’s standard costs are $121.74 (which is 70% of the net unemployment benefit). |  |
+| 4 | X’s standard costs are $121.74 (which is 70% of the net jobseeker support). |  |
 | 5 | X’s standard costs, $121.74, exceed X’s disposable income, $34.44, by $87.30. The deficiency is therefore $87.30. |  |
-| 6 | The upper limit is $52.18 (which is 30% of the net unemployment benefit). |  |
+| 6 | The upper limit is $52.18 (which is 30% of the net jobseeker support). |  |
 
 If X is eligible for temporary additional support under regulations 6 to 8, and an application form for that support is completed as required by regulation 9, then the amount of that support that X may be granted per week, under regulation 10, is $52.18, which is the lesser of the deficiency, $87.30, and the upper limit, $52.18. (Although X has disability costs included in his or her allowable costs, the disability exception amount is not available to X under regulation 11, because his or her disability costs are met by his or her disability allowance.)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13 example 1: substituted, on 1 April 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
+- Regulation 13 example 1 heading: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13 example 1: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13 example 1 item 1: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13 example 1 item 1: amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 13 example 1 item 1: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 13 example 1 item 4: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13 example 1 item 4: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 13 example 1 item 6: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13 example 2: substituted, on 1 April 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
+- Regulation 13 example 2 heading: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13 example 2: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13 example 2 item 1: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13 example 2 item 1: amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 13 example 2 item 1: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 13 example 1 item 4: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13 example 2 item 4: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 13 example 2 item 6: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13 example 3: substituted, on 1 April 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
+- Regulation 13 example 3 heading: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13 example 3: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13 example 3 item 1: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13 example 3 item 4: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13 example 3 item 6: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -1008,7 +1033,7 @@ In [clause 3(k)](#DLM363283), **gross costs of essential childcare**, in relatio
 | 1 | Person who is a beneficiary | 70% of the total before any abatement on account of income or other deduction of the amount per week of— |
 |  |  | - (a) the net rate of the 1 or more specified benefits payable to the person and his or her spouse or partner (if any); and |
 |  |  | - (b) any family tax credit payable to the person or the person’s spouse or partner under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 |
-| 2 | Person who is a non-beneficiary | The amount in [clause 1](#DLM362486), calculated as if an unemployment benefit were payable to the person and to his or her spouse or partner (if any) |
+| 2 | Person who is a non-beneficiary | The amount in [clause 1](#DLM362486), calculated as if jobseeker support were payable to the person and to his or her spouse or partner (if any) |
 
 <details><summary>Amendment history</summary>
 
@@ -1016,6 +1041,7 @@ In [clause 3(k)](#DLM363283), **gross costs of essential childcare**, in relatio
 - Schedule 3 clause 1(a): amended, on 1 April 2006, by [regulation 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
 - Schedule 3 clause 1(b): amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 3 clause 1(b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 3 clause 2: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -1038,7 +1064,7 @@ Date of notification in *Gazette*: 15 December 2005.
 
 ### 1 General
 
-This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Temporary Additional Support) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 15 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1078,6 +1104,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 66(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 [Social Security (Temporary Additional Support) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/22-social-security-temporary-additional-support-amendment-regulations-2013.md) (SR 2013/22)
 
