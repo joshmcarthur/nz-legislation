@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2013-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2013
+**Version as at:** 15 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -224,7 +224,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (b) who lives with that student at least half of the time; and
 - (c) who is not in receipt of—
   - (i) an allowance continued by [regulation 3(a) to (c)](#DLM259987); or
-  - (ii) a sickness benefit, an unemployment benefit, a domestic purposes benefit, an emergency benefit, an invalid's benefit, or a widow's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+  - (ii) jobseeker support, sole parent support, an emergency benefit, or a supported living payment under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
   - (iii) New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); or
   - (iv) payments under any government-assisted scheme (other than the Student Loan Scheme) which, in the opinion of the chief executive, is similar to a benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
   - (v) income before tax from employment or self-employment which exceeds $80 per week; and
@@ -309,7 +309,10 @@ SR 1991/295 r 2
 - Regulation 2(1) **standard tax**: revoked, on 1 September 2005, by [regulation 4(c)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 - Regulation 2(1) **step-parent**: inserted, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(5)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **supported child**: amended, on 1 January 2009, by [regulation 4(5)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
-- Regulation 2(1) **supported child** paragraph (c)(ii): amended, on 1 October 2002, by [regulation 3](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142945) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
+- Regulation 2(1) **supported child** paragraph (c)(ii): amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 2(1) **supported child** paragraph (c)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 2(1) **supported child** paragraph (c)(ii): amended, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 2(1) **supported child** paragraph (c)(ii): amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 2(1) **supported child** paragraph (c)(iii): substituted, on 15 April 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Regulation 2(1) **supported child** paragraph (c)(iii): amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Regulation 2(1) **supported child** paragraph (c)(iii): amended, on 7 October 2004, by [regulation 3(7)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
@@ -675,13 +678,13 @@ SR 1991/295 rr 9, 22(3)
 
 (1) No student is eligible for an allowance continued by [regulation 3(a) to (c)](#DLM259987) while that student or that student's spouse or partner is receiving any of the following benefits under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 
-- (a) a sickness benefit:
-- (ab) an unemployment benefit:
-- (b) a domestic purposes benefit:
+- (a) *\[Revoked\]*
+- (ab) jobseeker support:
+- (b) sole parent support:
 - (c) an emergency benefit:
 - (d) *\[Revoked\]*
-- (e) an invalid's benefit:
-- (f) a widow's benefit:
+- (e) a supported living payment:
+- (f) *\[Revoked\]*
 - (g) a youth payment:
 - (h) a young parent payment.
 
@@ -699,9 +702,12 @@ SR 1991/295 r 19
 - Regulation 13 heading: amended, on 1 October 2010, by [regulation 6(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 13 heading: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 13(1): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 13(1)(a): substituted, on 1 October 2002, by [regulation 5](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142947) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
-- Regulation 13(1)(ab): inserted, on 1 October 2002, by [regulation 5](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142947) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
+- Regulation 13(1)(a): revoked, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13(1)(ab): replaced, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13(1)(b): replaced, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13(1)(d): revoked, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Regulation 13(1)(e): replaced, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13(1)(f): revoked, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13(1)(g): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Regulation 13(1)(h): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Regulation 13(2): added, on 1 October 2010, by [regulation 6(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
@@ -1796,7 +1802,7 @@ Date of notification in *Gazette*: 9 August 2012.
 
 ### 1 General
 
-This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 April 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 15 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1836,6 +1842,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 [Student Allowances Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/23-student-allowances-amendment-regulations-2013.md) (SR 2013/23)
 
