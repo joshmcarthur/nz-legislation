@@ -10,9 +10,9 @@ gazetted: "1996-06-27"
 
 # Social Welfare (Reciprocity with Canada) Order 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/178-social-welfare-reciprocity-with-canada-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/178-social-welfare-reciprocity-with-canada-order-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/178-social-welfare-reciprocity-with-canada-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/178/en/2003-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/178-social-welfare-reciprocity-with-canada-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/178-social-welfare-reciprocity-with-canada-order-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/178-social-welfare-reciprocity-with-canada-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/178/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 April 2003
+**Version as at:** 15 July 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -72,9 +72,21 @@ In this order, unless the context otherwise requires,—
 
 shall have effect subject to such modifications as may be required for the purpose of giving effect to the agreements.
 
+(3) A reference (however expressed) in either of the following to a widow's benefit, or a domestic purposes benefit paid to a widower, under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 15 July 2013 (unless the savings provisions in clause 3 of Schedule 32 of the Social Security Act 1964 apply) be read as a reference to sole parent support under the Social Security Act 1964 for a woman or, as the case requires, a man, whose spouse or partner has died:
+
+- (a) a provision of the agreement set out in [Schedule 1](#DLM215295):
+- (b) a provision of a document related to the operation on or after 15 July 2013 of this order.
+
+(4) A reference (however expressed) in either of the following to an invalid's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 15 July 2013 be read as a reference to a supported living payment on the ground of sickness, injury, disability, or total blindness under the Social Security Act 1964:
+
+- (a) a provision of the agreement set out in [Schedule 1](#DLM215295):
+- (b) a provision of a document related to the operation on or after 15 July 2013 of this order.
+
 <details><summary>Amendment history</summary>
 
 - Clause 3(2)(aa): inserted, on 15 April 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Clause 3(3): inserted, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Clause 3(4): inserted, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
 
@@ -546,7 +558,7 @@ Date of notification in *Gazette*: 27 June 1996.
 
 ### 1 General
 
-This is a reprint of the Social Welfare (Reciprocity with Canada) Order 1996. The reprint incorporates all the amendments to the order as at 15 April 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Welfare (Reciprocity with Canada) Order 1996. The reprint incorporates all the amendments to the order as at 15 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -586,6 +598,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 War Pensions Amendment Act 2003 (2003 No 18): [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md)
 
