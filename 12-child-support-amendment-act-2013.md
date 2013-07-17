@@ -9,11 +9,19 @@ assent: "2013-04-16"
 
 # Child Support Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/12-child-support-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/12/en/2013-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/12-child-support-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/12/en/2013-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 July 2013
 
 **Assent:** 16 April 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -71,7 +79,7 @@ The Long Title is repealed.
 
 #### 5 Interpretation
 
-(1) [Section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) is amended by repealing the following definitions: **child support percentage**, **eligible applicant**, **eligible custodian**, **liable parent**, **principal provider of ongoing daily care**, **properly made**, **qualifying custodian**, **relevant average weekly earnings amount**, **shared custody child**, **substantially equal sharing of ongoing daily care**, and **taxable income**.
+(1) [Section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) is amended by repealing the following definitions: **child support percentage**, **eligible applicant**, **eligible custodian**, **income amount order**, **last relevant tax year**, **liable parent**, **principal provider of ongoing daily care**, **qualifying custodian**, **relevant average weekly earnings amount**, **shared custody child**, **substantially equal sharing of ongoing daily care**, and **taxable income**.
 
 (2) [Section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) is amended by inserting the following definitions in their appropriate alphabetical order:
 
@@ -99,7 +107,18 @@ The Long Title is repealed.
 >
 > **child support group**, in relation to a parent who, at a particular time, has more than 1 qualifying child, means the qualifying children of that parent who all share the same other parent and in relation to whom child support for that time has been assessed or is being assessed
 >
+> **income amount order** means a determination under Part 5A, 6A, or 6B, or an order under Part 7, that, in relation to a person who is subject to a formula assessment, substitutes a new—
+>
+> - (a) child support income amount; or
+> - (b) amount of taxable income or adjusted taxable income; or
+> - (c) annual amount of child support
+>
 > **income percentage** means, in relation to a parent of a qualifying child, that parent's percentage of the combined child support income amounts of all the child's parents, as determined under [section 33](../1991/142-child-support-act-1991.md#DLM253958)
+>
+> **last relevant tax year** means,—
+>
+> - (a) in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income, and has no adjustments of the sort referred to in section 35(1), the calendar year ending in that tax year:
+> - (b) in any other case, the tax year immediately preceding the most recent tax year
 >
 > **liable parent** means,—
 >
@@ -113,6 +132,15 @@ The Long Title is repealed.
 > **taxable income** has the meaning in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 .
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 17 July 2013, by [section 166(1)](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342404) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 5(1): amended, on 17 July 2013, by [section 166(2)](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342404) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 5(2) **income amount order**: inserted, on 17 July 2013, by [section 166(3)](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342404) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 5(2) **last relevant tax year**: inserted, on 17 July 2013, by [section 166(3)](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342404) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM4837603"></a>
 
@@ -155,7 +183,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 
 > #### 4A Overview of child support payable under formula assessment
 >
-> (1) A parent or non-parent carer of a qualifying child, who does not live with a parent of the child in a marriage, civil union, or de facto relationship, may apply to the Commissioner for a formula assessment of child support payable for that child by a liable parent.
+> (1) A parent or non-parent carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable for that child by a liable parent.
 >
 > (2) The Commissioner will then determine the proportion of care that each carer of the child provides, and the income of each parent of the child, and, using that information, will identify the parent or parents who are liable to pay child support, and the carer or carers who are entitled to receive child support, in respect of the child.
 >
@@ -164,6 +192,12 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 > (4) If annual child support is payable by a liable parent for a qualifying child, the amount is determined under Part 2. It is worked out by deducting the liable parent's care cost percentage from their income percentage, and then multiplying the result by the appropriate amount set out in the relevant child expenditure table (which identifies, amongst other things, the average annual expenditure on children in New Zealand, by reference to average weekly earnings).
 >
 > (5) This section is by way of explanation only. If it is inconsistent with any other provision of this Act, the other provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: amended, on 17 July 2013, by [section 167](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342410) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 ### Amendments to Part 1 (liability to pay)
 
@@ -204,7 +238,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >
 > #### 8 Who may apply for formula assessment
 >
-> (1) Any parent or carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable by a liable parent in respect of the child, if the applicant is not living with a parent of the child in a marriage, civil union, or de facto relationship.
+> (1) Any parent or carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable by a liable parent in respect of the child, if the applicant is not living with that parent in a marriage, civil union, or de facto relationship.
 >
 > (2) However, if a qualifying child is a child in respect of whom payments are being made under section 363 of the Children, Young Persons, and Their Families Act 1989, then, despite subsection (1), the only person who may apply for a formula assessment in relation to the child is either of the following:
 >
@@ -340,6 +374,8 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >
 > (3) A parent of a qualifying child is a receiving carer of the child if the parent's income percentage is less than their care cost percentage for the child.
 >
+> (3A) Despite subsections (2) and (3), a parent whose income percentage is 100% and whose care cost percentage is also 100% is a receiving carer.
+>
 > (4) A non-parent carer of a qualifying child is a receiving carer of the child if the carer provides at least 35% of ongoing daily care to the child.
 >
 > #### 18 Effect of being liable parent or receiving carer
@@ -363,6 +399,12 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >
 > - (a) a court later declares person P to be the parent of the child, or person P is later declared to be a parent of the child by an order made by a court or a public authority in an overseas jurisdiction; and
 > - (b) the Commissioner determines under this Part that person P is a liable parent of the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: amended, on 17 July 2013, by [section 168](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342411) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM4071778"></a>
 
@@ -462,7 +504,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 > - (c) for a parent to whom section 36A applies (whether or not section 36 also applies),—
 >   - (i) the amount determined in accordance with the formula set out in section 30(1); or
 >   - (ii) if the multi-group cap applies, the amount determined under the multi-group cap applying to the child, but only if it is less than the amount referred to in subparagraph (i); or
->   - (iii) the amount payable in respect of a receiving carer under section 36A, but only if it is less than either amount referred to in subparagraph (i) or (ii).
+>   - (iii) the amount payable in respect of a receiving carer under section 36A, but only if it is less than each of the amounts referred to in subparagraph (i) or (ii).
 >
 > (3) The **multi-group cap** for a child is the amount determined as follows:
 >
@@ -512,11 +554,11 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 > - (b) income referred to in section MB 11 of the Income Tax Act 2007 (income derived by dependent children):
 > - (c) income referred to in section MB 12 of the Income Tax Act 2007 (non-residents' foreign-sourced income of the person's spouse or partner).
 >
-> (2) However, in relation to any period before the close of the day before 1 April 2015, a person's adjusted taxable income for a child support year is the person's taxable income without the adjustments referred to in subsection (1).
+> (2) However, for the purposes of an assessment of child support for the child support year commencing 1 April 2014 only, the adjustments referred to in subsection (1) must not be applied to a person's taxable income.
 >
-> (3) A person's taxable income must be taken to be their income from employment for the calendar year immediately preceding the start of the child support year if—
+> (3) A person's taxable income must be taken to be their income from employment for the calendar year immediately preceding the start of the child support year if, in the most recent tax year,—
 >
-> - (a) it was derived solely from withholding income; and
+> - (a) the person's taxable income was derived solely from withholding income; and
 > - (b) no adjustments of the sort referred to in subsection (1) are made.
 >
 > (4) If subsection (3) does not apply, a person's taxable income for a child support year must be taken to be their taxable income in the tax year immediately preceding the most recent tax year, inflated by the inflation percentage for the child support year.
@@ -657,6 +699,12 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 > - (b) at all reasonable times, on an Internet site maintained by or on behalf of the Inland Revenue Department.
 >
 > (3) Whenever an income amount is used in relation to the child expenditure table, the income amount must be truncated to whole dollars.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: amended, on 17 July 2013, by [section 169](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342412) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM4837610"></a>
 
@@ -1035,6 +1083,35 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 [Section 92](../1991/142-child-support-act-1991.md#DLM255131) is amended by inserting the following subsection after subsection (3):
 
 > (3A) An objection against a decision referred to in section 90(1)(b) (about the proportion of care that a carer provides to a child) must be based only on the information that was before the Commissioner at the time the decision establishing the proportion of care was made.
+
+### Amendments to Part 6A
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 July 2013, by [section 170](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342413) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5479930"></a>
+
+#### 22A Application for determination
+
+(1) [Section 96B(1)](../1991/142-child-support-act-1991.md#DLM255143) is amended by omitting “A qualifying custodian or a liable parent” and substituting “Any liable parent or receiving carer of a qualifying child”.
+
+(2) [Section 96B(2)(a)](../1991/142-child-support-act-1991.md#DLM255143) is amended by omitting “, the qualifying custodian, and the liable parent concerned”.
+
+(3) [Section 96B](../1991/142-child-support-act-1991.md#DLM255143) is amended by repealing subsection (3) and substituting the following subsection:
+
+> (3) The parties to the application are—
+>
+> - (a) the applicant; and
+> - (b) every other liable parent or receiving carer of the qualifying child.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 17 July 2013, by [section 170](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342413) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 ### Amendment to Part 6B (Commissioner-initiated administrative reviews)
 
@@ -2062,8 +2139,6 @@ Omit “custodian” and substitute “carer”.
 
 #### Section 38
 
-Omit “taxable income” in each place where it appears and substitute in each case “adjusted taxable income”.
-
 Subsection (5)(a): omit “the annual rate of child support payable by a liable parent” and substitute “the annual amount of child support payable by a person”.
 
 Subsection (5)(b): omit “the liable parent” and substitute “any parent”.
@@ -2176,17 +2251,43 @@ Omit “accepts an application for formula assessment of child support under sec
 
 Omit “section 100” and substitute “section 102”.
 
-<a id="DLM4071959"></a>
-
-#### Section 96B
-
-Omit “qualifying custodian” in each place where it appears and substitute in each case “receiving carer”.
-
-<a id="DLM4071960"></a>
+<a id="DLM5479938"></a>
 
 #### Section 96C(1)(b)(ii)(A)
 
-Omit “qualifying custodian” and substitute “receiving carer”.
+Omit “, the qualifying custodian, and the liable parent” and substitute “and all parties to the application”.
+
+<a id="DLM5479939"></a>
+
+#### Section 96D(2)
+
+Omit “both parties” and substitute “each party”.
+
+<a id="DLM5479940"></a>
+
+#### Section 96H
+
+Heading: omit “**party**” and substitute “**parties**”.
+
+Subsection (1): omit “the other” and substitute “each other”.
+
+Subsection (2)(b)(i): omit “the other party” and substitute “the party”.
+
+Subsection (3): replace with:
+
+> (3) The Commissioner must send a copy of any reply and accompanying documentation to the applicant, and may send a copy of any reply and accompanying documentation to the other parties.
+
+<a id="DLM5479941"></a>
+
+#### Section 96I
+
+Subsection (1)(a): omit “the reply (if any)” and substitute “any reply received”.
+
+Subsection (2): omit “the other party” and substitute “each other party”.
+
+Subsection (3)(a): omit “the other party” and substitute “any other party”.
+
+Subsection (4): omit “the other party” and substitute “any other party”.
 
 <a id="DLM4071961"></a>
 
@@ -2347,11 +2448,13 @@ Subsection (3): omit “liable person in relation to whom the assessment was mad
 
 Subsection (6): omit “liable person” and substitute “persons”.
 
-<a id="DLM4071977"></a>
+<a id="DLM5479942"></a>
 
-#### Section 103B(1)
+#### Section 103B
 
-Omit “qualifying custodian” in each place where it appears and substitute in each case “receiving carer”.
+Subsection (1): omit “qualifying custodian” in each place where it appears and substitute in each case “receiving carer”.
+
+Subsection (4)(b): omit “the other party” and substitute “any other party”.
 
 <a id="DLM4071978"></a>
 
@@ -2535,20 +2638,55 @@ Subsection (2)(a)(ii): omit “spouse or partner” in each place where it appea
 
 Subsection (9): omit “returns of income supplied by” and substitute “income of”.
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-2011-10-05 Introduction (Bill 337–1)
+- Schedule 3: amended, on 17 July 2013, by [section 171](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342416) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-2012-05-08 First reading and referral to Social Services Committee
+</details>
 
-2012-10-31 Reported from Social Services Committee (Bill 337–2)
+**Notes**
 
-2013-02-26 Second reading
+### 1 General
 
-2013-02-27 Committee of the whole House
+This is a reprint of the Child Support Amendment Act 2013. The reprint incorporates all the amendments to the Act as at 17 July 2013, as specified in the list of amendments at the end of these notes.
 
-2013-04-09 Third reading
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-2013-04-16 Royal assent
+### 2 Status of reprints
 
-This Act is administered by the Inland Revenue Department.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 166–171](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342404)
