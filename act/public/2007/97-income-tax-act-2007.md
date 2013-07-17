@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2013
+**Version as at:** 17 July 2013
 
 **Assent:** 1 November 2007
 
@@ -1392,7 +1392,8 @@ amount , dispose , income , standing timber
 - (a) the income from the disposal by a person (the **entity**) of the share is excluded income under [section CX 55](#DLM1513475) (Proceeds from disposal of investment shares); and
 - (b) a dividend from the share is—
   - (i) declared before the disposal; and
-  - (ii) paid to a holder of the share who, after the disposal, becomes entitled to the dividend.
+  - (ii) paid to a holder of the share who, after the disposal, becomes entitled to the dividend; and
+- (c) the entity attributes the proceeds from the disposal to investors who are not entitled to the benefit of the dividend.
 
 **Income**
 
@@ -1419,6 +1420,8 @@ amount , company , dividend , excluded income , fully imputed , ICA company , in
 <details><summary>Amendment history</summary>
 
 - Section CB 26: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 8(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400118) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CB 26(1)(b)(ii): amended (with effect on 1 April 2012), on 17 July 2013, by [section 4](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256201) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CB 26(1)(c): inserted (with effect on 1 April 2012), on 17 July 2013, by [section 4](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256201) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -1821,7 +1824,7 @@ amount , income , partner , partnership
 
 **Surrender of unit: emissions relating to post-1989 forest land**
 
-(4) The person is treated as selling the unit for an amount of zero if the person surrenders the emissions unit for emissions in relation to post-1989 forest land.
+(4) The person is treated as selling the unit for an amount of zero if the person surrenders the emissions unit in relation to post-1989 forest land.
 
 **Surrender of unit: under forest sink covenant**
 
@@ -1863,11 +1866,12 @@ amount , income , partner , partnership
 
 (10) [Section CX 51C](#DLM3227607) (Disposal of fishing quota emissions units) applies to the disposal to another person of a fishing quota emissions unit.
 
-amount , convert , emissions unit , fishing quota emissions unit , forest land emissions unit , forest sink emissions unit Kyoto emissions unit, New Zealand emissions unit , pre-1990 forest land emissions unit , post-1989 forest land emissions unit , surrender
+amount , convert , emissions unit , fishing quota emissions unit , forest land emissions unit , forest sink emissions unit , Kyoto emissions unit , New Zealand emissions unit , pre-1990 forest land emissions unit , post-1989 forest land emissions unit , surrender
 
 <details><summary>Amendment history</summary>
 
 - Section CB 36: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 10](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178406) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CB 36(4): amended (with effect on 1 July 2010), on 17 July 2013, by [section 5](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256202) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CB 36(4B) heading: inserted (with effect on 1 January 2009), on 7 September 2010, by [section 6(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(4B): inserted (with effect on 1 January 2009), on 7 September 2010, by [section 6(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by [section 6(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546311) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -1910,6 +1914,10 @@ amount , convert , emissions unit , fishing quota emissions unit , forest land e
 - (f) a payment for the benefit of a statutory privilege:
 - (g) other revenues.
 
+**Amounts derived from certain assets**
+
+(2B) Despite subsections (1) and (2), an amount referred to in [section CW 8B](#DLM5490851) (Certain amounts derived from use of assets) is not a payment of rent or another amount for the purposes of this section.
+
 **Relationship with section GC 5**
 
 (3) The treatment of leases of property to related parties for less than an adequate rent is dealt with in [section GC 5](#DLM1517081) (Leases for inadequate rent).
@@ -1917,6 +1925,71 @@ amount , convert , emissions unit , fishing quota emissions unit , forest land e
 amount , business , income , lease , own , pay
 
 2004 No 35 s [CC 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CC 1(2B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 6(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165808) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CC 1(2B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 6(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165808) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5490808"></a>
+
+#### CC 1B Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence
+
+**When this section applies**
+
+(1) This section applies when a person (the **payee**) derives an amount as consideration for the agreement by the payee to the grant, renewal, extension, or transfer of a right (the **land right**) that is a leasehold estate, or a licence to use land.
+
+**Exception for payment to holder by transferee**
+
+(2) This section does not apply to an amount derived—
+
+- (a) by the payee as the holder of a land right; and
+- (b) as consideration for the transfer of the land right to the person paying the amount.
+
+**Income**
+
+(3) The amount is income of the payee.
+
+**Exception for tenant or licensee of residential premises**
+
+(4) The amount is not income if a payee is a natural person and derives the amount as a tenant or licensee of residential premises whose expenditure on the residential premises does not meet the requirements of the general permission.
+
+amount , general permission , income , land , leasehold estate , pay
+
+<details><summary>Amendment history</summary>
+
+- Section CC 1B: inserted (with effect on 1 April 2013 and applying to an amount that is derived on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 17 July 2013, by [section 7(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256203) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5490810"></a>
+
+#### CC 1C Consideration for agreement to surrender leasehold estate or terminate licence
+
+**When this section applies**
+
+(1) This section applies when a person (the **payee**) derives an amount as consideration for the agreement by the payee to the surrender or termination of a right (the **land right**) that is a leasehold estate or licence to use land, and the payee is—
+
+- (a) the person who owns the estate in land from which the land right is granted:
+- (b) the person who owns the land right.
+
+**Income**
+
+(2) The amount is income of the payee.
+
+**Exception for tenant or licensee of residential premises**
+
+(3) The amount is not income if the payee is a natural person and derives the amount as a tenant or licensee of residential premises whose expenditure on the residential premises does not meet the requirements of the general permission.
+
+amount , general permission , income , land , leasehold estate , own
+
+<details><summary>Amendment history</summary>
+
+- Section CC 1C: inserted (with effect on 1 April 2013 and applying to an amount that is derived on or after that date), on 17 July 2013, by [section 7(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256203) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1512509"></a>
 
@@ -3146,6 +3219,40 @@ dividend , non-taxable bonus issue
 
 2004 No 35 s [CD 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="DLM5490825"></a>
+
+#### CD 29B Issues to shareholders of rights to subscribe for or sell back shares
+
+**Issue of rights to subscribe for shares**
+
+(1) The issue by a company to a shareholder of a right to subscribe for a share, or to sell a share in the company to the company, is not a dividend.
+
+**Issue of shares under rights to subscribe for shares**
+
+(2) The issue by a company of a share to a person for consideration less than the market value, immediately before the issue, of a share in the same class of shares, is not a dividend if—
+
+- (a) the person subscribes for the share under a right (a **subscription right**) issued by the company to a shareholder holding shares before the issue of the right; and
+- (b) the company does not, as part of the issue of the subscription right, give the person a right to dispose of the share to the company.
+
+**Premiums from issue of rights to subscribe for shares**
+
+(3) A distribution by a company to a shareholder is not a dividend if—
+
+- (a) the company issues to the shareholder a right (the **shareholder right**) to subscribe for, or dispose of to the company, a share in the company at a given price (the **shareholder price**); and
+- (b) the shareholder fails or is ineligible to exercise the shareholder right; and
+- (c) another person pays to the company an amount—
+  - (i) for the shareholder right:
+  - (ii) greater than the shareholder price, for the issue of a share under the shareholder right; and
+- (d) the distribution is from the amount of the payment that does not increase the company's available subscribed capital.
+
+available subscribed capital , bonus issue in lieu , company , consideration , dividend , pay , share , shareholder
+
+<details><summary>Amendment history</summary>
+
+- Section CD 29B: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later tax years), on 17 July 2013, by [section 8(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165809) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1512641"></a>
 
 #### CD 30 Transfer by unit trust of legal interest after beneficial interest vests
@@ -3544,7 +3651,7 @@ accounting period , amount , amount of tax , attributed repatriation , CFC , Com
 
 **Relationship with subpart RM**
 
-(4) The refund is made despite [sections RM 2 to RM 6](#DLM1520416) (which relate to refunds of excess tax) and [RM 18 to RM 21](#DLM1520452) (which relate to limits on refunds), but subject to the other provisions of this Act.
+(4) The refund is made despite [sections RM 2 to RM 5](#DLM1520416) (which relate to refunds of excess tax) and [RM 18 to RM 21](#DLM1520452) (which relate to limits on refunds), but subject to the other provisions of this Act.
 
 **Adjustments to accounts**
 
@@ -3556,6 +3663,12 @@ accounting period , amount , amount of tax , attributed repatriation , CFC , Com
 assessment , Commissioner , company , dividend , FDP , FDP account , FDP credit , FDP penalty tax , FDPA company , ICA company , imputation credit , imputation credit account , income tax , notice , NRWT , RWT , shareholder
 
 2004 No 35 s [CD 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CD 40(4): amended (with effect on 1 April 2013), on 17 July 2013, by [section 9](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165812) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1512670"></a>
 
@@ -3583,9 +3696,9 @@ assessment , Commissioner , company , dividend , FDP , FDP account , FDP credit 
 
 (4) If the Commissioner is given notice of the repayment, the Commissioner must refund any relevant tax of the shareholder.
 
-**Relationship with sections RM 2 to RM 6**
+**Relationship with sections RM 2 to RM 5**
 
-(5) The refund is made despite [sections RM 2 to RM 6](#DLM1520416) (which relate to refunds of excess tax), but subject to the other provisions of this Act.
+(5) The refund is made despite [sections RM 2 to RM 5](#DLM1520416) (which relate to refunds of excess tax), but subject to the other provisions of this Act.
 
 **Repayment of pre-1992 loans**
 
@@ -3594,6 +3707,13 @@ assessment , Commissioner , company , dividend , FDP , FDP account , FDP credit 
 amount , assessment , close company , Commissioner , company , dividend , notice , pay , shareholder , tax
 
 2004 No 35 s [CD 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CD 41(5) heading: amended (with effect on 1 April 2013), on 17 July 2013, by [section 10(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165813) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CD 41(5): amended (with effect on 1 April 2013), on 17 July 2013, by [section 10(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165813) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1512672"></a>
 
@@ -5453,6 +5573,10 @@ amount , business , fixed establishment , general insurance , gross , income , i
   - (ii) is a life insurer who has general insurance contracts; and
 - (b) general insurance contracts, excluding contracts having premiums to which [section CR 3](#DLM1512898) (Income of non-resident general insurer) applies.
 
+**When this section does not apply**
+
+(1B) This section does not apply for contracts that [section DZ 10](#DLM1514232) (General insurance with risk period straddling 1 July 1993) applies to.
+
 **Formula for insurer's OCR income**
 
 (2) For an income year (the **current year**), an insurer has income of the amount by which zero is less than the amount calculated using the formula—
@@ -5473,6 +5597,8 @@ amount , IFRS 4 , income , income year , insurer , life insurer , outstanding cl
 <details><summary>Amendment history</summary>
 
 - Section CR 4: added (with effect on 1 April 2008), on 6 October 2009, by [section 34(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2120700) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CR 4(1B) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years), on 17 July 2013, by [section 11(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165814) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CR 4(1B): inserted (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years), on 17 July 2013, by [section 11(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165814) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CR 4 list of defined terms **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 11(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955104) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CR 4 list of defined terms **premium**: added (with effect on 1 April 2008), on 7 September 2010, by [section 11(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955104) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -7172,6 +7298,20 @@ amount , Commissioner , exempt income , foreign-sourced amount , income , income
 
 *\[Repealed\]*
 
+<a id="DLM5490846"></a>
+
+#### CV 18 Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests
+
+The amount of income that a person has under [section EM 6](#DLM5502550) (Income and expenditure for fair dividend rate hedge portions) is income of the person.
+
+amount, income
+
+<details><summary>Amendment history</summary>
+
+- Section CV 18: inserted, on 17 July 2013, by [section 12](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165815) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1513125"></a>
 
 ### Subpart CW Exempt income
@@ -7399,6 +7539,33 @@ exempt income , income tax , interest , New Zealand , pay , resident in New Zeal
 commercial bill , exempt income , interest , local authority , money lent , New Zealand , non-resident , pay , public authority , redemption payment
 
 2004 No 35 s [CW 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM5490851"></a>
+
+#### CW 8B Certain amounts derived from use of assets
+
+**When this section applies**
+
+(1) This section applies when a person derives income from the use of an asset described in [section DG 3](#DLM5494506) (Meaning of asset for this subpart).
+
+**When person opts out of assets expenditure rules**
+
+(2) Income that the person derives from the use of the asset is exempt income if—
+
+- (a) they meet the requirements of [section DG 21](#DLM5494590) (Opting out of treatment under this subpart); and
+- (b) they choose under that section to treat the income as exempt income.
+
+**Below-market use and use by associates**
+
+(3) An amount of income that the person derives in relation to the private use of an asset as described in [section DG 4(1)](#DLM5494511) (Meaning of private use for this subpart) is exempt income.
+
+amount , asset , exempt income , income
+
+<details><summary>Amendment history</summary>
+
+- Section CW 8B: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 13(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165818) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 ### Income from equity
 
@@ -7738,9 +7905,12 @@ The following are exempt income:
 - (a) the allowance of the Governor-General, paid under [section 6](../2010/122-governor-general-act-2010.md#DLM2999123) of the Governor-General Act 2010:
 - (b) any benefit or privilege provided under an agreement made under [section 11(1)](../2010/122-governor-general-act-2010.md#DLM2999128) of the Governor-General Act 2010 or an agreement referred to in [section 28(1)(d)](../2010/122-governor-general-act-2010.md#DLM2999154) of that Act.
 
+exempt income
+
 <details><summary>Amendment history</summary>
 
 - Section CW 16: substituted, on 23 November 2010, by [section 23](../2010/122-governor-general-act-2010.md#DLM2999145) of the Governor-General Act 2010 (2010 No 122).
+- Section CW 16 list of defined terms **exempt income**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 14](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256210) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -8191,13 +8361,21 @@ employment income , exempt income , foreign-sourced amount , income , transition
 (2) In this section, **overseas pension** means—
 
 - (a) an overseas pension, to the extent of sums subtracted under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, by the department currently responsible for administering that Act, from—
-  - (i) a monetary benefit paid under Part 1 of the Act; or
+  - (i) a monetary benefit paid under that Act; or
   - (ii) a monetary benefit, other than New Zealand superannuation or a veteran’s pension, paid under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md):
-- (b) an overseas pension to the extent to which it is subject to an arrangement under [section 70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 but not to the extent of the equivalent amount of New Zealand superannuation, veteran’s pension, or income-tested benefit paid under section 70(3)(b) of that Act.
+- (b) an overseas pension to the extent to which it is subject to an arrangement under [section 70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
 
-amount , exempt income , income-tested benefit , New Zealand superannuation , overseas pension , pay , portable New Zealand superannuation , portable veteran’s pension , veteran’s pension
+amount , exempt income , New Zealand superannuation , overseas pension , pay , portable New Zealand superannuation , portable veteran’s pension , veteran’s pension
 
 2004 No 35 s [CW 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 28(2)(a)(i): amended, on 17 July 2013, by [section 15(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 28(2)(b): amended, on 17 July 2013, by [section 15(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 28 list of defined terms **income-tested benefit**: repealed, on 17 July 2013, by [section 15(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1513232"></a>
 
@@ -8248,18 +8426,22 @@ exempt income , New Zealand , pay , tax
 
 #### CW 31 Services for members of Parliament
 
-Travel, accommodation, attendance, and communication services, as defined in [section 20A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the Civil List Act 1979, are exempt income if they—
+An amount is exempt income of a person to the extent to which it is income of the person and is not exempt income under another provision of [subpart CW](#DLM1513125), if the amount is travel, accommodation, attendance, and communication services, as defined in [section 20A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the Civil List Act 1979, and—
 
-- (a) are—
+- (a) the amount is––
   - (i) referred to in [section 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of that Act:
   - (ii) paid under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of that Act; and
-- (b) are provided to—
-  - (i) a person to whom any of [section 25(1)(b) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of that Act applies:
-  - (ii) a member of the family of a person described in subparagraph (i).
+- (b) the amount is––
+  - (i) provided to a person to whom any of [section 25(1)(b) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of that Act applies:
+  - (ii) provided to a member of the family of a person described in subparagraph (i).
 
-exempt income , pay
+amount , exempt income , income
 
-2004 No 35 s [CW 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
+
+- Section CW 31: replaced (with effect on 1 April 2008), on 17 July 2013, by [section 16](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165822) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1513238"></a>
 
@@ -8918,19 +9100,23 @@ exempt income , income
 (2) An amount of income derived by the person in the tax year is exempt income if—
 
 - (a) the income is none of—
-  - (i) a PAYE income payment:
+  - (i) a PAYE income payment from which the person's employer is required to withhold tax under the PAYE rules:
   - (ii) resident passive income:
   - (iii) non-resident passive income:
   - (iv) excluded income:
   - (v) exempt income under another provision; and
 - (b) the person derives in the tax year a total amount of income meeting the requirements of paragraph (a) that is less than $2,340.
 
-absentee , excluded income , exempt income , income , non-resident passive income , PAYE income payment , resident passive income , tax year
+absentee , employer , excluded income , exempt income , income , non-resident passive income , PAYE income payment , PAYE rules , resident passive income , tax , tax year
 
 <details><summary>Amendment history</summary>
 
 - Section CW 55BB: inserted, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 4(1)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482513) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section CW 55BB(1)(b)(ia): inserted, on 13 June 2013, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section CW 55BB(2)(a)(i): replaced (with effect on 29 May 2012 and applying for the 2012–13 and later tax years), on 17 July 2013, by [section 17(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 55BB list of defined terms **employer**: inserted (with effect on 29 May 2012), on 17 July 2013, by [section 17(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 55BB list of defined terms **PAYE rules**: inserted (with effect on 29 May 2012), on 17 July 2013, by [section 17(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 55BB list of defined terms **tax**: inserted (with effect on 29 May 2012), on 17 July 2013, by [section 17(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256211) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -9250,6 +9436,39 @@ amount , exempt income , income , income tax
 
 2004 No 35 s [CW 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+### Restructuring under New Zealand Railways Corporation Restructuring Act 1990
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 18](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256212) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5490880"></a>
+
+#### CW 65 New Zealand Railways Corporation restructure: exempt income
+
+**Railways vesting and land-related payments**
+
+(1) The following are exempt income of KiwiRail Holdings Limited and any company in which it directly or indirectly owns 100% of the shares (**wholly-owned subsidiary**):
+
+- (a) an amount derived from the Railways vesting:
+- (b) an amount derived by KiwiRail Holdings Limited or a wholly-owned subsidiary in relation to––
+  - (i) a disposal or grant of land, if that land is owned on 31 December 2012 by the Crown or New Zealand Railways Corporation:
+  - (ii) the termination or variation of a lease granted by the Crown or New Zealand Railways Corporation over land, if that land is owned on 31 December 2012 by the Crown or New Zealand Railways Corporation.
+
+**Meaning of Railways vesting**
+
+(2) In this section, **Railways vesting** has the same meaning as in [section EZ 68](#DLM5505269) (Definitions).
+
+amount , company , dispose , exempt income , land , lease , Railways vesting , share
+
+<details><summary>Amendment history</summary>
+
+- Section CW 65: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 18](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256212) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1513326"></a>
 
 ### Subpart CX Excluded income
@@ -9349,7 +9568,7 @@ assessable income , employee , employer , employment , fringe benefit
 
 (2) Subsection (1) does not apply to—
 
-- (a) a payment of a premium on a life insurance policy that is excluded from being expenditure on account of an employee under  [section CE 5(3)(f) to (i)](#DLM1512790) (Meaning of expenditure on account of an employee):
+- (a) a payment of a premium on a life insurance policy that is excluded from being expenditure on account of an employee under [section CE 5(3)(f) to (i)](#DLM1512790) (Meaning of expenditure on account of an employee):
 - (b) an allowance that is exempt income under [section CW 17](#DLM1513183) (Expenditure on account, and reimbursement, of employees) to the extent to which it is made to enable the employee to provide a benefit to another person.
 
 **Exempt cash payment not fringe benefit**
@@ -9511,11 +9730,21 @@ arrangement , associated person , employee , employer , employment-related loan 
 
 #### CX 12 Services for members of Parliament
 
-A fringe benefit arises when travel, accommodation, attendance, and communications services are exempt income under [section CW 31](#DLM1513236) (Services for members of Parliament).
+**When fringe benefit arises**
+
+(1) A fringe benefit arises when travel, accommodation, attendance, and communications services are exempt income under [section CW 31](#DLM1513236) (Services for members of Parliament).
+
+**Relationship with sections CX 5 and CX 28**
+
+(2) This section overrides [sections CX 5](#DLM1513339) and [CX 28](#DLM1513391).
 
 exempt income , fringe benefit
 
-2004 No 35 s [CX 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
+
+- Section CX 12: replaced (with effect on 1 April 2008), on 17 July 2013, by [section 19](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165825) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1513358"></a>
 
@@ -9639,6 +9868,10 @@ contribution , employee , employer , friendly society , fringe benefit , life in
 
 (5) The company or trustee must give notice to the Commissioner of the election referred to in subsection (2) in the time allowed for filing a fringe benefit tax return for the period in which the benefit was provided.
 
+**Relationship with subpart DG**
+
+(6) [Section DG 2(4)](#DLM5494504) (Application of this subpart) may apply to require a company to treat a benefit under this section as a dividend.
+
 Commissioner , company , dividend , employee , employment , FBT rules , fringe benefit , fringe benefit tax , group investment fund , investor , non-executive director , notice, return , share , shareholder , trustee , unclassified benefit
 
 2004 No 35 s [CX 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -9646,6 +9879,8 @@ Commissioner , company , dividend , employee , employment , FBT rules , fringe b
 <details><summary>Amendment history</summary>
 
 - Section CX 17(4)(a): amended (with effect on 1 April 2008), on 7 September 2010, by [section 17(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955106) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CX 17(6) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 20(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256217) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 17(6): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 20(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256217) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -9946,7 +10181,21 @@ deduction , fringe benefit , superannuation fund
 
 arrangement , associated person , employee , employer , fringe benefit
 
-2004 No 35 s [CX 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 [s CX 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM5493720"></a>
+
+#### CX 33B Benefits for members of Parliament
+
+Reasonable estimates may be used to determine, for the purposes of the FBT rules, what benefit provided under the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) to a member of Parliament is a fringe benefit, or excluded from being a fringe benefit, or valued at zero.
+
+FBT rules , fringe benefit
+
+<details><summary>Amendment history</summary>
+
+- Section CX 33B: inserted (with effect on 1 July 2013), on 17 July 2013, by [section 22](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256218) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 ### Definitions
 
@@ -11739,6 +11988,20 @@ amount , capital limitation , depreciation loss
 
 2004 No 35 s [DA 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="DLM5493727"></a>
+
+#### DA 5 Treatment of expenditure for commercial fit-out
+
+When applying the capital limitation to expenditure, to the extent to which the expenditure relates to a building's item of commercial fit-out (the **item**), the expenditure is treated as relating to the item, and not the building.
+
+capital limitation , commercial fit-out , expenditure
+
+<details><summary>Amendment history</summary>
+
+- Section DA 5: inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 23(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165829) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1513570"></a>
 
 ### Subpart DB Specific rules for expenditure types
@@ -11963,6 +12226,10 @@ amount , assessment , Commissioner , deduction , employment limitation , general
 
 (1) A person is allowed a deduction for expenditure incurred in borrowing money that is used as capital in deriving their income.
 
+**Relationship with subpart DG**
+
+(1B) [Subpart DG](#DLM5494500) (Expenditure related to use of certain assets) overrides this section for expenditure to which that subpart relates.
+
 **Link with subpart DA**
 
 (2) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
@@ -11970,6 +12237,13 @@ amount , assessment , Commissioner , deduction , employment limitation , general
 capital limitation , deduction , general limitation , general permission , income
 
 2004 No 35 s [DB 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DB 5(1B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 24(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165832) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 5(1B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 24(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165832) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1513584"></a>
 
@@ -12034,6 +12308,10 @@ capital limitation , deduction , general limitation , general permission , inter
 
 (6) [Section FM 12](#DLM1516650) (Expenditure when deduction would be denied to consolidated group) may apply to allow a deduction under this section to a company that is part of a consolidated group.
 
+**Relationship with subpart DG**
+
+(6B) [Subpart DG](#DLM5494500) (Expenditure related to use of certain assets) overrides this section for expenditure to which that subpart relates.
+
 **Conduit financing arrangements**
 
 (7) *\[Repealed\]*
@@ -12048,6 +12326,8 @@ business , capital limitation , company , consolidated group , deduction , divid
 
 <details><summary>Amendment history</summary>
 
+- Section DB 7(6B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 25(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165833) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 7(6B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 25(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165833) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 7(7) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 70(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400235) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 7(7): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 70(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400235) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -12081,6 +12361,10 @@ business , capital limitation , company , consolidated group , deduction , divid
 
 (6) [Section FM 12](#DLM1516650) (Expenditure when deduction would be denied to consolidated group) may apply to allow a deduction under this section to a company that is part of a consolidated group.
 
+**Relationship with subpart DG**
+
+(6B) [Subpart DG](#DLM5494500) (Expenditure related to use of certain assets) overrides this section for expenditure to which that subpart relates.
+
 **Conduit financing arrangements**
 
 (7) *\[Repealed\]*
@@ -12095,6 +12379,8 @@ company , consolidated group , deduction , exempt income limitation , general li
 
 <details><summary>Amendment history</summary>
 
+- Section DB 8(6B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 26(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165834) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 8(6B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 26(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165834) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 8(7) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 71(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400236) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 8(7): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 71(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400236) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -12393,6 +12679,64 @@ accounting year , capital limitation , deduction , general limitation , general 
 capital limitation , deduction , general limitation , general permission , loss , supplement , temporary building
 
 2004 No 35 s [DB 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM5493736"></a>
+
+#### DB 20B Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person (the **payer**) incurs an amount of expenditure as consideration for the agreement by another person (the **payee**) to the grant, renewal, extension, or transfer of a right (the **land right**) that is a leasehold estate, or a licence to use land; and
+- (b) the payer is the person who owns—
+  - (i) the land right:
+  - (ii) the estate in land from which the land right is granted; and
+- (c) the payee is the person who is obtaining the land right.
+
+**Deduction**
+
+(2) The payer is allowed a deduction for the amount.
+
+**Relationship with subpart DA**
+
+(3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+
+amount , capital limitation , deduction , depreciable intangible property , estate , general limitation , general permission , land , leasehold estate , own
+
+<details><summary>Amendment history</summary>
+
+- Section DB 20B: inserted (with effect on 1 April 2013 and applying to an amount that is incurred on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 17 July 2013, by [section 27(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256221) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5493738"></a>
+
+#### DB 20C Consideration for agreement to surrender leasehold estate or terminate licence
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person (the **payer**) incurs an amount of expenditure as consideration for the agreement by another person (the **payee**) to the surrender or termination of a right (the **land right**) that is a leasehold estate or licence to use land; and
+- (b) the payer is a person who owns the land right or a person who owns the estate in land from which the land right is granted; and
+- (c) the payee is a person who owns the estate in land from which the land right is granted or a person who owns the land right.
+
+**Deduction**
+
+(2) The payer is allowed a deduction for the amount.
+
+**Relationship with subpart DA**
+
+(3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+
+amount , capital limitation , deduction , estate , general limitation , general permission , land , leasehold estate , own
+
+<details><summary>Amendment history</summary>
+
+- Section DB 20C: inserted (with effect on 1 April 2013 and applying to an amount that is incurred on or after that date), on 17 July 2013, by [section 27(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256221) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1513620"></a>
 
@@ -13625,7 +13969,7 @@ amount , attributed PIE loss , attribution period , deduction , exit period , ge
 
 <a id="DLM1513738"></a>
 
-#### DB 54 Treatment of credits for investment fees
+#### DB 54 No deductions for fees relating to interests in multi-rate PIEs
 
 **When this section applies**
 
@@ -13646,6 +13990,7 @@ amount , deduction , general permission , investor , investor class , investor i
 <details><summary>Amendment history</summary>
 
 - Section DB 54: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 78(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400242) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 54 heading: replaced, on 17 July 2013, by [section 28](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256226) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -13953,22 +14298,30 @@ amount , capital limitation , deduction , general limitation , general permissio
 (1) This section applies if,—
 
 - (a) a person has derived a capital contribution after 20 May 2010; and
-- (b) in the absence of this section, the person would be allowed a deduction for an amount of depreciation loss for an item of depreciable property for which the capital contribution is a contribution (*see*: definition of **capital contribution**); and
+- (b) in the absence of this section, the person would be allowed a deduction for the relevant capital contribution property, or for the relevant expenditure for the capital contribution property; and
 - (c) the person has chosen to apply this section in a return of income for the income year in which the capital contribution is derived.
 
-**Deduction**
+**Deductions**
 
-(2) For the purposes of quantifying the amount of depreciation loss for the income year under [subpart EE](#DLM1514489) (Depreciation), the item's adjusted tax value, base value, cost, or value, as applicable, is reduced by the amount of the capital contribution.
+(2) For the purposes of quantifying the amount of depreciation loss under [subpart EE](#DLM1514489) (Depreciation) in relation to the capital contribution property or the amount of deduction under [subpart DO](#DLM1513913) (Farming and aquacultural business expenditure) in relation to expenditure for the capital contribution property,––
+
+- (a) the capital contribution property's adjusted tax value, base value, cost, or value, as applicable, is reduced by the amount of the capital contribution, under [subpart EE](#DLM1514489):
+- (b) the relevant expenditure for the capital contribution property is reduced by the amount of the capital contribution, under [subpart DO](#DLM1513913).
 
 **Links with subpart DA**
 
 (3) This section overrides the general permission.
 
-adjusted tax value , amount , capital contribution , deduction , general permission , income , income year , return of income
+adjusted tax value , amount , capital contribution , capital contribution property , deduction , expenditure , general permission , income , income year , return of income
 
 <details><summary>Amendment history</summary>
 
-- Section DB 64: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by [section 76(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981144) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section DB 64: inserted (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by [section 76(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981144) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section DB 64(1)(b): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 29(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165835) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 64(2) heading: replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 29(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165835) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 64(2): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 29(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165835) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 64 list of defined terms **capital contribution property**: inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 29(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165835) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 64 list of defined terms **expenditure**: inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 29(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165835) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -14030,7 +14383,7 @@ adjusted tax value , amount , assessable income , building , capital limitation 
 
 <details><summary>Amendment history</summary>
 
-- Section DB 65: added, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 39(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425518) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section DB 65: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 39(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425518) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -15406,6 +15759,1120 @@ capital limitation , deduction , excluded income , general limitation , general 
 
 </details>
 
+<a id="DLM5494500"></a>
+
+### Subpart DG Expenditure related to use of certain assets
+
+<details><summary>Amendment history</summary>
+
+- Subpart DG: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+### Introductory provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494502"></a>
+
+#### DG 1 What this subpart does
+
+This subpart sets out the rules for the deductibility and apportionment of expenditure incurred for an income year in relation to an asset when the asset is used partly for income-earning purposes and partly for private purposes, and for a time during the income year, the asset is not in use.
+
+asset , deduction , income , income year
+
+<details><summary>Amendment history</summary>
+
+- Section DG 1: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494504"></a>
+
+#### DG 2 Application of this subpart
+
+**Asset by asset**
+
+(1) The rules in this subpart apply on an asset by asset basis.
+
+**Relationship with sections DB 5, DB 7, and DB 8**
+
+(2) The rules in this subpart override [sections DB 5](#DLM1513582), [DB 7](#DLM1513586), and [DB 8](#DLM1513590) (which relate to deductions for financing expenditure) in relation to expenditure that this subpart applies to.
+
+**Relationship with subpart DD**
+
+(3) [Subpart DD](#DLM1513808) (Entertainment expenditure) does not apply to expenditure incurred in relation to the private use of an asset to which this subpart applies.
+
+**Relationship with FBT rules and dividend rules**
+
+(4) No liability to pay fringe benefit tax arises from the private use of an asset to which this subpart applies. In circumstances where [section CX 17](#DLM1513367) (Benefits provided to employees who are shareholders or investors) applies to a company to which this subpart also applies, the company must choose to treat a non-cash benefit referred to in that section as a dividend.
+
+**Application to groups of and interests in companies**
+
+(5) For the purposes of this subpart,—
+
+- (a) a group of companies is treated as a wholly-owned group of companies:
+- (b) a voting interest in a company includes a market value interest when a market value circumstance exists for the company.
+
+**Rules for identifying voting and market value interests**
+
+(6) In this subpart,—
+
+- (a) for the purposes of determining the extent to which a company (**company A**) has a voting interest or market value interest in another company (**company B**), the look-through rule in [section YC 4](#DLM1523065) (Look-through rule for corporate shareholders) does not apply to treat company A's voting interest or market value interest as held by company A's shareholders or anyone else; and
+- (b) for the purposes of determining the extent to which company A has a voting interest or market value interest of more than 10% in an associated company, the look-through rule in [section YC 4](#DLM1523065) does not apply to treat a voting interest or a market value interest of company A in the associated company as held by their respective shareholders or anyone else; and
+- (c) a zero voting interest is not a voting interest, and a zero market value interest is not a market value interest.
+
+asset , associated , company , deduction , dividend , fringe benefit tax , group of companies , market value circumstance , market value interest , private use , voting interest , wholly-owned group of companies
+
+<details><summary>Amendment history</summary>
+
+- Section DG 2: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494506"></a>
+
+#### DG 3 Meaning of asset for this subpart
+
+**Meaning of asset**
+
+(1) For the purposes of this subpart, an **asset**, for an income year, means an item of property described in subsection (2) held by a person described in subsection (3) to the extent to which the item—
+
+- (a) is used by the person in the income year partly to derive income and partly for private use; and
+- (b) is not in use—
+  - (i) for at least 62 days in the income year; or
+  - (ii) when the asset is typically used only on working days, for at least 62 working days in the income year.
+
+**What items of property?**
+
+(2) Subsection (1) applies to an asset that, in the complete form in which the person uses it for income-earning purposes,—
+
+- (a) is 1 of the following:
+  - (i) land, including improvements to land:
+  - (ii) a ship, boat, or craft used in navigation on or under water, whether or not it has a means of propulsion:
+  - (iii) an aircraft; and
+- (b) for an item referred to in paragraph (a)(ii) and (iii), has—
+  - (i) a cost to the person of $50,000 or more; or
+  - (ii) a market value on the date of acquisition of the asset of $50,000 or more, if the asset was not acquired at market value; and
+- (c) includes any related items, things, or accessories pertaining to the asset.
+
+**Which persons?**
+
+(3) A person excludes a company other than a close company and, for the purposes of this subpart, a reference in the definition of **close company** to a natural person includes a reference to a trustee.
+
+**Exclusions**
+
+(4) Despite subsection (2), an asset is excluded from the operation of the rules in this subpart if—
+
+- (a) the use of the asset meets the following criteria:
+  - (i) the private use of the asset is minor; and
+  - (ii) the main use of the asset is use in a business that is not a rental or charter business; and
+  - (iii) for a company or a trustee of a trust, the use of the asset places an obligation on the company or the trustee, as applicable, to pay fringe benefit tax or income tax:
+- (b) the asset is a residential property and its only income-earning use is as a long-term rental property:
+- (c) the asset—
+  - (i) is being used in an income year by a person (**person A**); and
+  - (ii) during the income year, undergoes a change of use; and
+  - (iii) the only uses made of the asset for the income year are the use by person A and the use by another person from which person A derives income.
+
+**Meaning of market value**
+
+(5) For the purposes of this subpart, other than subsection (2)(b)(ii), **market value** means the price at which the asset is provided for use at a particular time or for a particular season—
+
+- (a) in the open market; and
+- (b) freely offered; and
+- (c) made on ordinary terms; and
+- (d) to a member of the public at arm's length.
+
+**Partnerships and look-through companies**
+
+(6) For the purposes of this section, if the asset is held through a partnership or a look-through company, the value of the interests in the asset held by all the partners in the partnership or all the shareholders in the look-through company, as applicable, is aggregated.
+
+**What constitutes use**
+
+(7) For the purposes of this subpart, the use of an asset is the active use of the asset for its intended purpose.
+
+**Example**
+
+**Example**
+
+Graeme owns a yacht that he used with his family for a 4-week holiday. He also rented the yacht at market rates to other people who were not associates on 4 occasions, totalling 3 weeks. The cost of the yacht (including some capital improvements and items such as lifejackets and a dinghy) is $85,000. The rules in this subpart apply to Graeme.
+
+amount , asset , business , close company , company , deduction , fringe benefit tax , income , income tax , income year , land , look-through company , market value , partnership , private use , shareholder , tax , trustee , working day
+
+<details><summary>Amendment history</summary>
+
+- Section DG 3: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494511"></a>
+
+#### DG 4 Meaning of private use for this subpart
+
+**What is private use?**
+
+(1) For the purposes of this subpart, **private use** of an asset—
+
+- (a) means the use of the asset by a person described in subsection (2), whether or not—
+  - (i) the use is exclusive:
+  - (ii) an amount of income is derived in relation to its use:
+- (b) includes the use of an asset when income derived in relation to the use of the asset is an amount that is less than 80% of the market value amount:
+- (c) excludes the use of the asset referred to in subsections (3) to (5).
+
+**Use by natural persons**
+
+(2) The person referred to in subsection (1)(a) is a natural person who is—
+
+- (a) the person who owns, leases, licenses, or otherwise has the asset; or
+- (b) a person associated with them.
+
+**Ordinary business use**
+
+(3) The use of an asset is not private use if—
+
+- (a) the asset is used to derive income for a particular period; and
+- (b) the person uses the asset during the period solely in the ordinary course of their business.
+
+**Repairs**
+
+(4) The use of an asset is not private use if—
+
+- (a) the asset is used to derive income for a particular period; and
+- (b) damage is caused to the asset during the period; and
+- (c) the damage is not the result of ordinary wear and tear; and
+- (d) the person uses the asset after the end of the period to repair the damage; and
+- (e) the use of the asset referred to in paragraph (d) is necessary in order for the person to carry out the repairs.
+
+**Relocation expenses**
+
+(5) The use of an asset is not private use if—
+
+- (a) the asset is used to derive income for a particular period in an income year; and
+- (b) the person uses the asset before the start of the period, or after the end of the period, or both, to relocate the asset; and
+- (c) the use referred to in paragraph (b) and the relocation of the asset are necessary for the income-earning purposes; and
+- (d) the income the person derives for the income year from the use of the asset includes an amount payable for the cost of relocation.
+
+**Exempt income**
+
+(6) Subsections (3) to (5) do not apply if the person derives an amount of exempt income in relation to the use of the asset. For the treatment of certain amounts of income derived from the use of assets as described in this section, *see* [section CW 8B](#DLM5490851) (Certain amounts derived from use of assets).
+
+**Example**
+
+**Example**
+
+Mary owns a launch. During the course of an income year, she takes her family out on the launch, she lets her brother use the launch (paying the market rate of $200 per day) and she lets her friend use the launch (paying fuel costs only at the rate of $50 per day). All these uses are instances of private use. When Mary rents out the launch to non-associates at market rates, takes the launch to another port for rental to non-associates at $250 per day and then back again to the home port, or takes the launch to a boatyard for repair after damage was caused by a non-associate during a rental period, none of these instances is private use.
+
+amount , asset , associated person , business , exempt income , income , lease , market value , pay , private use
+
+<details><summary>Amendment history</summary>
+
+- Section DG 4: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494514"></a>
+
+#### DG 5 Meaning and treatment of interest expenditure for this subpart
+
+**Interest expenditure**
+
+(1) In this subpart, **interest expenditure**, for a person to whom this subpart applies, means expenditure on interest, and includes an amount of interest on the sum of the outstanding balances of financial arrangements entered into by the person, if the financial arrangement—
+
+- (a) provides funds to the person; and
+- (b) gives rise to an amount for which the person would have a deduction.
+
+**Apportionment**
+
+(2) For the purposes of this subpart,—
+
+- (a) if the person is not a company, an amount of interest expenditure incurred in relation to an asset is included in the item **expenditure** in [section DG 9(3)(a)](#DLM5494524):
+- (b) if the person is a company other than a qualifying company, an amount of interest expenditure incurred in relation to an asset is apportioned under [section DG 11](#DLM5494531):
+- (c) if the person is a qualifying company, they are treated for the purposes of this subpart as a person that is not a company.
+
+**Exchange rate fluctuations**
+
+(3) Interest expenditure does not include a deduction for an amount that arises only from movement in currency exchange rates.
+
+amount , asset , company , deduction , financial arrangement , interest , interest expenditure , qualifying company
+
+<details><summary>Amendment history</summary>
+
+- Section DG 5: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494517"></a>
+
+#### DG 6 Associated persons: company rule modified
+
+Despite [section YB 3(1)](#DLM1523003), for the purposes of this subpart, a company and a person other than a company are associated persons if—
+
+- (a) the person has a voting interest in the company of 5% or more; or
+- (b) the person's share in the company gives them a right to use the asset.
+
+asset , associated person , company , share , voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section DG 6: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+### When assets held simply
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494520"></a>
+
+#### DG 7 Expenditure related to income-earning use
+
+**Expenditure on certain business and regulatory requirements**
+
+(1) A person is allowed a deduction for expenditure or loss, including an amount of depreciation loss, to the extent to which the amount incurred—
+
+- (a) relates solely to the use of an asset for deriving income of the person, other than exempt income; and
+- (b) is expenditure—
+  - (i) from which the person would not reasonably expect to receive a personal benefit, or for a company, an associate of the person:
+  - (ii) that the person must reasonably incur to meet a regulatory requirement so that they may use the asset for deriving income and that would not have been incurred but for the requirement.
+
+**Expenditure that must be apportioned**
+
+(2) Despite subsection (1) and for the avoidance of doubt, all expenditure on repairs and maintenance incurred in relation to an asset must be treated as expenditure that is limited under [section DG 8](#DLM5494522). However, this subsection does not apply to the cost of repairing damage described in [section DG 4(4)](#DLM5494511).
+
+**Example**
+
+**Example**
+
+John operates a charter boat which he also uses privately. He incurs expenses including costs in meeting Maritime New Zealand survey requirements, advertising costs, and general maintenance costs. The advertising costs are fully deductible because they deliver no personal benefit. The survey costs are fully deductible if they are incurred only for charter purposes. The maintenance costs are not deductible under this provision because they deliver a personal benefit as well as an income-earning benefit. A portion of these maintenance costs may be allowed as a deduction under section DG 8.
+
+amount , asset , associated person , company , deduction , depreciation loss , exempt income , income
+
+<details><summary>Amendment history</summary>
+
+- Section DG 7: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494522"></a>
+
+#### DG 8 Expenditure limitation rule
+
+**Limited deduction**
+
+(1) A person is allowed a deduction for expenditure or loss, including an amount of depreciation loss, that they incur in relation to the income-earning use of an asset to the extent of the amount calculated using the formula in [section DG 9(2)](#DLM5494524).
+
+**Depreciation recovery and loss on disposal**
+
+(2) In the treatment of assets generally,—
+
+- (a) if some or all of the expenditure on an asset is apportioned for tax purposes on the basis of space, floor area, or on another similar basis, that method of apportionment overrides the rules in this subpart to the extent of the amount of the deduction:
+- (b) depreciation recovery income on disposal is dealt with in [section EE 49](#DLM1514662) (Amount of depreciation recovery income when item partly used for business):
+- (c) depreciation loss on disposal is dealt with in [sections EE 44 to EE 48](#DLM1514649), and [EE 50(6) and (7)](#DLM1514670) (which relate to amounts of depreciation loss).
+
+**Relationship with other sections**
+
+(3) This section—
+
+- (a) supplements the general permission and overrides the capital limitation and the private limitation, but the other limitations still apply:
+- (b) overrides [section EE 50(2)](#DLM1514670) (Amount of depreciation loss when item partly used to produce income).
+
+amount , asset , capital limitation , deduction , depreciation loss , depreciation recovery income , general permission , private limitation
+
+<details><summary>Amendment history</summary>
+
+- Section DG 8: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494524"></a>
+
+#### DG 9 Apportionment formula
+
+**What this section does**
+
+(1) This section provides the formula for use in [sections DG 8](#DLM5494522) and [DG 11 to DG 13](#DLM5494531) to calculate the way in which an amount of expenditure or loss that a person incurs in relation to an asset is apportioned between its income-earning use and its private or other use.
+
+**Formula**
+
+(2) The apportionment formula is—
+
+|  |  |  |
+| --- | --- | --- |
+| expenditure × |  | income-earning days |
+|  | (income-earning days + counted days). |  |
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **expenditure** is the total expenditure or loss that is incurred by the person for an income year in relation to the asset, and that would be deductible in the absence of this subpart, other than expenditure that is—
+  - (i) related solely to the income-earning use of the asset as described in [section DG 7](#DLM5494520); or
+  - (ii) related solely to the private use of the asset:
+- (b) **income-earning days** is the total number of days in the income year for which the person derives income from the use of the asset, other than exempt income under [section CW 8B(3)](#DLM5490851) (Certain amounts derived from use of assets), including any days on which—
+  - (i) the use made of the asset is use described in [section DG 4(3) to (5)](#DLM5494500):
+  - (ii) the asset has become unavailable for use because another person who had earlier reserved the asset for their own use, subsequently did not take advantage of that reservation:
+  - (iii) a fringe benefit tax liability arises:
+- (c) **counted days** is the total number of days in the income year on which the asset is in use, and the day is not an income-earning day as described in paragraph (b).
+
+**Other units of measurement**
+
+(4) A unit of measurement of time other than days, whether relating to hours, or nights, or anything else, is to be used in the formula and in subsection (3)(b) and (c), if it achieves a more appropriate apportionment. For this purpose, the same unit must be used in relation to both items in subsection (3)(b) and (c).
+
+**Example**
+
+**Example**
+
+Jim rents out his aeroplane at market value for 100 hours in an income year, and uses it for his personal enjoyment for 50 hours. Jim incurs expenditure of $10,000 for general repairs and maintenance of the plane. He may deduct two-thirds of the expenditure (section DG 9(2)). The formula is $10,000 × (100/(100 + 50)) = $6,666.67.
+
+amount , asset , deduction , exempt income , fringe benefit tax , income , income year , market value , private use
+
+<details><summary>Amendment history</summary>
+
+- Section DG 9: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+### When assets held in corporate structures
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494529"></a>
+
+#### DG 10 Interest expenditure rules
+
+**Groups of companies**
+
+(1) [Sections DG 11 to DG 14](#DLM5494531) provide for the apportionment of interest expenditure incurred by a company that has an asset to which this subpart applies, and by other companies that are in the same group of companies as the company, and by shareholders. Companies must provide information disclosure statements under [section 30D](../1994/166-tax-administration-act-1994.md#DLM5476902) of the Tax Administration Act 1994 to enable the calculations to be made.
+
+**Exclusions: group companies**
+
+(2) A company (**company A**) that is treated as part of a wholly-owned group under this subpart, but is not part of a wholly-owned group for the other purposes of this Act, is excluded from the interest expenditure rules in [sections DG 11 to DG 14](#DLM5494531) for an income year if—
+
+- (a) no private use of an asset of a company in the group has been made in the income year by a shareholder of company A:
+- (b) no tax losses have been made available under [subpart IC](#DLM1517715) (Grouping tax losses) between company A and other companies in the group.
+
+**Exclusion: corporate shareholders**
+
+(3) [Section DG 13](#DLM5494550) does not apply to a corporate shareholder if—
+
+- (a) the shareholder has a direct or indirect interest of less than 50% in the company that has the asset; and
+- (b) the shareholder has not enjoyed any private use of the asset.
+
+**Exclusion: non-corporate shareholders**
+
+(4) [Section DG 14](#DLM5494560) does not apply to a shareholder if—
+
+- (a) the shareholder has a direct or indirect interest of less than 50% in the company that has the asset; and
+- (b) the shareholder has not enjoyed any private use of the asset.
+
+**Treatment of qualifying companies**
+
+(5) The interest expenditure rules apply to a qualifying company in the following way:
+
+- (a) the company is treated as if [section DG 11(3)](#DLM5494531) applied to it in order to calculate the amount of the company's net asset balance; and
+- (b) [sections DG 12 to DG 14](#DLM5494541) then apply to determine the amount of the deduction to which the company, another company, or a shareholder is entitled.
+
+**Associated persons**
+
+(6) For the purposes of subsections (2), (3), and (4), a reference to a shareholder includes a person associated with the shareholder, unless the associated person is also a shareholder.
+
+amount , asset , associated person , company , deduction , group of companies , income year , interest expenditure , net asset balance , private use , qualifying company , shareholder , tax loss , wholly-owned group
+
+<details><summary>Amendment history</summary>
+
+- Section DG 10: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494531"></a>
+
+#### DG 11 Interest expenditure: close companies
+
+**What this section does**
+
+(1) This section quantifies the amount of a deduction that a close company is allowed for an income year when—
+
+- (a) the company has an asset to which this subpart applies; and
+- (b) the company incurs interest expenditure for the income year.
+
+**Determining values and deductions**
+
+(2) The company must first determine the amount of its debt value and its asset value for the income year, and then apply either subsection (3) or subsections (4) to (6).
+
+**Debt value less than asset value**
+
+(3) If the debt value for the income year is equal to or less than the asset value for the income year, the company is allowed a deduction of a portion of interest expenditure incurred for the income year—
+
+- (a) of an amount calculated using the formula in section DG 9(2); and
+- (b) treating the company's total interest expenditure for the income year as if it were the item **expenditure** in the formula.
+
+**Debt value more than asset value**
+
+(4) If the debt value for the income year is more than the asset value for the income year, the company must calculate a reduced amount of interest expenditure for the income year using the formula—
+
+|  |  |  |
+| --- | --- | --- |
+| interest expenditure × |  | company's asset value |
+|  | company's debt value. |  |
+
+**Definition of items in formula**
+
+(5) In the formula,—
+
+- (a) **interest expenditure** is the total amount of interest expenditure incurred by the company for the income year:
+- (b) **company's asset value** is the amount of the company's asset value for the income year:
+- (c) **company's debt value** is the amount of the company's debt value for the income year.
+
+**Apportionment of reduced amounts**
+
+(6) The company is allowed a deduction for the income year of a portion of the reduced amount described in subsection (4),—
+
+- (a) of an amount calculated using the formula in [section DG 9(2)](#DLM5494524); and
+- (b) treating the reduced amount as if it were the item **expenditure** in the formula.
+
+**Net asset balance**
+
+(7) When subsection (3) applies for an income year, the amount that remains outstanding after subtracting the debt value for the income year from the asset value for the income year (the **net asset balance**), must be used under [sections DG 12 to DG 14](#DLM5494541), as applicable.
+
+**Meaning of asset value**
+
+(8) For the purposes of this subpart, **asset value** means the value of the asset at the end of an income year, using—
+
+- (a) for land, including an improvement to land, the amount given by the later of either its most recent capital value or annual value (as set by the relevant local authority), or its cost on acquisition (or market value, if the transaction involves an associated person):
+- (b) for other property, its adjusted tax value.
+
+**Meaning of debt value**
+
+(9) For the purposes of this subpart, **debt value**—
+
+- (a) means the average outstanding amount that gives rise to the interest payable by the company, measured by reference to the amounts outstanding at the start of and at the end of an income year; and
+- (b) for a person who has, in the income year, more than 1 asset to which this subpart applies, is reduced in subsection (5)(c), [sections DG 12(6)(c)](#DLM5494541) and [DG 13(8)(c)](#DLM5494550), by an amount previously taken into account under this subpart for the income year.
+
+**Example**
+
+**Example**
+
+Holiday Home Ltd holds a holiday home with a rateable value of $200,000. The company has debt of $40,000, with associated interest expenditure of $4,000. Since the debt value is less than the asset value, all the interest expenditure must be apportioned (section DG 11(3)).
+
+Boat Ltd has a charter boat whose cost is \$60,000. The company has debt of \$100,000, with associated interest expenditure of \$10,000. Since the debt value is more than the asset value, the company must apportion interest expenditure of \$6,000 (section DG 11(4)–(6)). The formula is \$10,000 × (\$60,000/\$100,000) = \$6,000.
+
+adjusted tax value , amount , asset , asset value , associated person , close company , cost , debt value , deduction , income , income year , interest , interest expenditure , land , market value , net asset balance , pay
+
+<details><summary>Amendment history</summary>
+
+- Section DG 11: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494541"></a>
+
+#### DG 12 Interest expenditure: group companies
+
+**When this section applies**
+
+(1) This section applies for an income year when—
+
+- (a) a close company or a qualifying company (**company A**) has a net asset balance; and
+- (b) company A is part of the same group of companies as another company (**company B**); and
+- (c) company B has interest expenditure for which it is allowed a deduction.
+
+**How this section applies: looping rule**
+
+(2) This section applies sequentially to every group company B until—
+
+- (a) the net asset balance for the income year is reduced to zero, or is treated as reduced to zero; or
+- (b) no other group companies exist to which this section applies.
+
+**Debt value less than net asset balance**
+
+(3) If company B's debt value for the income year is equal to or less than the net asset balance for the income year, company B is allowed a deduction of a portion of interest expenditure incurred for the income year,—
+
+- (a) of an amount calculated by company A using the formula in [section DG 9(2)](#DLM5494524); and
+- (b) treating company B's total interest expenditure for the income year as if it were the item **expenditure** in the formula.
+
+**Recalculation of net asset balance**
+
+(4) In the application of subsection (3), the amount of the net asset balance must be recalculated on each application, being reduced by an amount equal to each counted group company's debt value.
+
+**Debt value more than net asset balance**
+
+(5) If company B's debt value for the income year is more than the net asset balance for the income year, company B must calculate a reduced amount of interest expenditure for the income year using the formula—
+
+|  |  |  |
+| --- | --- | --- |
+| interest expenditure × |  | net asset balance |
+|  | company B's debt value. |  |
+
+**Definition of items in formula**
+
+(6) In the formula,—
+
+- (a) **interest expenditure** is the total amount of interest expenditure incurred by company B for the income year:
+- (b) **net asset balance** is the amount of the net asset balance for the income year:
+- (c) **company B's debt value** is the amount of company B's debt value for the income year.
+
+**Apportionment of reduced amounts**
+
+(7) Company B is allowed a deduction for the income year of a portion of the reduced amount described in subsection (5),—
+
+- (a) of an amount calculated by company A using the formula in [section DG 9(2)](#DLM5494524); and
+- (b) treating the reduced amount as if it were the item **expenditure** in the formula.
+
+**Net asset balance zero**
+
+(8) Once a calculation is made under subsection (5), company B's net asset balance is treated as zero.
+
+**Net asset balance**
+
+(9) If a net asset balance remains outstanding after the application of this section for an income year, the amount must be used under [sections DG 13](#DLM5494550) and [DG 14](#DLM5494560), as applicable.
+
+**Example**
+
+**Example**
+
+Holiday Home Ltd has an asset balance of $160,000 ($200,000 less $40,000) and is wholly owned by Parent Ltd. Parent has debt of $30,000, with associated interest expenditure of $3,000. Since Parent's debt value is less than the asset balance, all of Parent's interest expenditure must be apportioned (section DG 12(3)).
+
+amount , asset value , close company , company , debt value , deduction , group of companies , income year , interest expenditure , net asset balance , qualifying company
+
+<details><summary>Amendment history</summary>
+
+- Section DG 12: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494550"></a>
+
+#### DG 13 Interest expenditure: corporate shareholders
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a net asset balance remains outstanding for an income year after the application of—
+  - (i) first, [section DG 12](#DLM5494541), if applicable; or
+  - (ii) secondly, [section DG 11](#DLM5494531); and
+- (b) 1 or more of the following companies, none of which is part of a group of companies that includes company A, exists:
+  - (i) a company that is a shareholder in company A:
+  - (ii) a company that is a shareholder in a company that is part of the same group of companies as company A and has a voting interest in company A:
+  - (iii) a company that has a voting interest in a company referred to in subparagraph (i) or (ii).
+
+**How this section applies: looping rule**
+
+(2) This section applies sequentially as follows:
+
+- (a) first, to the companies referred to in subsection (1)(b)(i) and (ii); and
+- (b) secondly, to the extent to which the debt value of the company for the income year remains less than the company's share of the net asset balance, to the companies that are shareholders in a company referred to in paragraph (a); and
+- (c) so on, until either—
+  - (i) the company's share of the net asset balance for the income year is reduced to zero or is treated as reduced to zero; or
+  - (ii) no other corporate shareholders exist to which this section applies.
+
+**Limitation by share in asset balance**
+
+(3) The deduction that the company is allowed for interest expenditure incurred for the income year is limited by its share of the net asset balance. The share of the asset balance is calculated using the formula—
+
+|  |
+| --- |
+| net asset balance × company's interest. |
+
+**Definition of items in formula**
+
+(4) In the formula in subsection (3),—
+
+- (a) **net asset balance** is the amount of the net asset balance after the application of [section DG 11](#DLM5494531) or [DG 12](#DLM5494541), as applicable, and as recalculated under subsection (6):
+- (b) **company's interest** is the relevant voting interest in company A, expressed as a percentage.
+
+**Debt value less than asset balance**
+
+(5) If the debt value for the company for the income year is equal to or less than its share of the net asset balance for the income year, the company is allowed a deduction of a portion of interest expenditure incurred for the income year,—
+
+- (a) of an amount calculated by company A using the formula in [section DG 9(2)](#DLM5494524); and
+- (b) treating the total interest expenditure for the income year as if it were the item **expenditure** in the formula.
+
+**Recalculation of asset balance**
+
+(6) In the application of subsection (5), the amount that is the company's share of the net asset balance must be recalculated on each application, being reduced by an amount equal to each counted company's debt value.
+
+**Debt value more than asset balance**
+
+(7) If the debt value for the company for the income year is more than its share of the net asset balance, the company must calculate a reduced amount of interest expenditure incurred for the income year using the formula—
+
+|  |  |  |
+| --- | --- | --- |
+| interest expenditure | × | company's share of net asset balance |
+|  | company's debt value. |  |
+
+**Definition of items in formula**
+
+(8) In the formula in subsection (7),—
+
+- (a) **interest expenditure** is the total amount of interest expenditure incurred by the company for the income year:
+- (b) **company's share of net asset balance** is the amount calculated for the company under subsection (3):
+- (c) **company's debt value** is the amount of the debt value of the company for the income year.
+
+**Apportionment of reduced amounts**
+
+(9) The company is allowed a deduction for the income year of a portion of the reduced amount described in subsection (7),—
+
+- (a) of an amount calculated by company A using the formula in [section DG 9(2)](#DLM5494524); and
+- (b) treating the reduced amount as if it were the item **expenditure** in the formula.
+
+**Net asset balance zero**
+
+(10) Once a calculation is made under subsection (7), the amount that is the company's share of the net asset balance is treated as zero.
+
+**Net asset balance**
+
+(11) If a net asset balance remains outstanding after the application of this section for an income year, the amount must be used under [section DG 14](#DLM5494560).
+
+**Example**
+
+**Example**
+
+Parent Ltd has 2 equal corporate shareholders, company Y, which has debt of \$20,000 with associated interest expenditure of \$2,000, and company Z, which has debt of \$70,000 with associated interest expenditure of \$7,000. Both companies' share of the net asset balance is \$65,000 (\$130,000 × 50%). Since company Y's debt value is less than its share of the net asset balance, all its interest expenditure must be apportioned (section DG 13(5)). Company Z's debt value is greater than its share of the net asset balance, so it must apportion interest expenditure of \$6,500 (section DG 13(7)–(9)). The formula is \$7,000 × (\$65,000/\$70,000) = \$6,500.
+
+amount , company , debt value , deduction , group of companies , income year , interest expenditure , net asset balance , shareholder , voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section DG 13: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494560"></a>
+
+#### DG 14 Interest expenditure: non-corporate shareholders
+
+**When this section applies**
+
+(1) This section applies for an income year when—
+
+- (a) a net asset balance remains outstanding for an income year after the application of—
+  - (i) first, [section DG 13](#DLM5494550), if applicable:
+  - (ii) secondly, [section DG 12](#DLM5494541), if applicable:
+  - (iii) thirdly, [section DG 11](#DLM5494531), if neither applies; and
+- (b) a person exists who—
+  - (i) is not a company, other than a company acting as a trustee; and
+  - (ii) has a voting interest in company A; and
+  - (iii) has interest expenditure for which they are allowed a deduction.
+
+**Amount to be apportioned**
+
+(2) For a natural person, the amount of interest expenditure that must be apportioned is only the amount of interest that the person incurs on money borrowed to acquire shares in company A or in a company referred to in [section DG 13(1)(b)](#DLM5494550).
+
+**Method of apportionment**
+
+(3) The apportionment is made using the rules set out in [section DG 13(2) to (10)](#DLM5494550), treating the person as if they were the company.
+
+**Example**
+
+**Example**
+
+Company Y has 2 shareholders: Thomas, who has borrowed $200,000 to acquire a 50% interest in the company, and Brent, who has borrowed $10,000 to buy his 50% interest. Each has a share of the remaining net asset balance of $22,500. The formula is ($65,000 − $20,000) × 50% = $22,500. Since Thomas's debt value is greater than his share of the net asset balance, Thomas must apportion 11.25% of his total interest expenditure (sections DG 14 and DG 13(7)–(9)). The formula is 22,500/200,000. Since Brent's debt value is less than his share of the net asset balance, all Brent's interest expenditure must be apportioned (sections DG 14 and DG 13(5)).
+
+amount , company , deduction , income year , interest , interest expenditure , net asset balance , share , trustee , voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section DG 14: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+### Quarantined expenditure
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494563"></a>
+
+#### DG 15 Quarantined expenditure rules
+
+[Sections DG 16](#DLM5494565) and [DG 18](#DLM5494576) provide the rules that limit the amount of a person's deduction under [sections DG 7](#DLM5494520), [DG 8](#DLM5494522), and [DG 11 to DG 14](#DLM5494531) for an income year when the income derived from the use of the asset does not reach a specified threshold. The excess expenditure is quarantined and denied as a deduction for the income year. [Sections DG 17](#DLM5494570) and [DG 19](#DLM5494581) provide for the allocation of the quarantined amount to a later income year when the income derived is sufficient to offset the expenditure. Companies must provide information disclosure statements under [section 30D](../1994/166-tax-administration-act-1994.md#DLM5476902) of the Tax Administration Act 1994 to enable the calculations to be made.
+
+amount , asset , company , deduction , income , income year
+
+<details><summary>Amendment history</summary>
+
+- Section DG 15: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494565"></a>
+
+#### DG 16 Quarantined expenditure when asset activity negative
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person incurs expenditure for which they are allowed a deduction that is limited under [section DG 7](#DLM5494520), [DG 8](#DLM5494522), or [DG 11](#DLM5494531), as applicable, for an income year; and
+- (b) the amount of income derived for the income year from the use of an asset, other than an amount of exempt income, is less than 2% of—
+  - (i) for land, including an improvement to land, the amount given by the later of either its most recent capital value or annual value, as set by the relevant local authority, or its cost on acquisition or market value, if the transaction involves an associated person:
+  - (ii) for other property to which this subpart applies, its adjusted tax value.
+
+**Quarantined amount**
+
+(2) The amount of the person's excess expenditure for the income year is calculated using the formula—
+
+expenditure − asset income.
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **expenditure** is the total of the following amounts:
+  - (i) the total amount of deductions that the person is allowed for the income year under [sections DG 7](#DLM5494520), [DG 8](#DLM5494522), and [DG 11](#DLM5494531), as applicable and after any necessary apportionment; and
+  - (ii) an amount of the person that was quarantined under this section for an earlier income year and is not yet allocated to an income year:
+- (b) **asset income** is the total amount of income, other than an amount of exempt income, derived for the income year from the use of the asset.
+
+**No deduction for quarantined amount**
+
+(4) The excess expenditure calculated under subsection (2) is quarantined and denied as a deduction for the income year.
+
+**Outstanding profit balance**
+
+(5) If the amount of expenditure for the income year is less than the amount of income for the income year, the excess income is the **outstanding profit balance** for the income year to be used under [section DG 18](#DLM5494576). If the amount of expenditure for the income year is equal to or more than the amount of income for the income year, the outstanding profit balance is treated as zero.
+
+**Zero result**
+
+(6) For the purposes of the formula in subsection (2), if the amount of income for the income year is greater than the amount of expenditure for the income year, the result of the formula is treated as zero.
+
+**Example**
+
+**Example**
+
+David has a city apartment with a rateable value of $300,000. He rents out the apartment and also uses it privately. He receives market rate rental of $4,000 from non-associates, and $6,000 from associates. David's total allowable expenditure, under sections DG 7, DG 8, and DG 11, is $15,000. Since David's income from non-associates is less than 2% of the apartment's rateable value, the excess expenditure of $5,000 is denied as a deduction. The amount denied may be allocated to a later income year under section DG 17.
+
+adjusted tax value , amount , asset , associated person , cost , deduction , exempt income , income , income year , land , market value
+
+<details><summary>Amendment history</summary>
+
+- Section DG 16: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494570"></a>
+
+#### DG 17 Allocation of amounts quarantined under section DG 16
+
+**When this section applies**
+
+(1) This section applies for an income year (the **current year**) when—
+
+- (a) a person has an amount of excess expenditure quarantined under [section DG 16](#DLM5494565) in relation to an asset for an income year before the current year; and
+- (b) the person's income for the current year from the use of the asset is more than the amount of their deductions under [sections DG 7](#DLM5494520), [DG 8](#DLM5494522), and [DG 11](#DLM5494531), as applicable.
+
+**Deduction and allocation**
+
+(2) The amount of previously quarantined expenditure that the person is allowed as a deduction for the current year must not be more than the lesser of—
+
+- (a) the amount referred to in subsection (1)(a):
+- (b) the amount calculated using the formula—
+
+asset income − expenditure.
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **asset income** is the total amount of income derived for the current year from the use of the asset:
+- (b) **expenditure** is the total amount of deductions that the person is allowed in relation to the asset for the current year under [sections DG 7](#DLM5494520), [DG 8](#DLM5494522), and [DG 11](#DLM5494531), as applicable, and after any necessary apportionment.
+
+**Outstanding profit balance**
+
+(4) If the lesser amount in subsection (2) is the quarantined amount referred to in subsection (2)(a), an outstanding profit balance arises of an amount that is the difference between the amount of income for the current year and the amount of expenditure for the current year, including the quarantined amount allocated to the current year. The outstanding profit balance is available for use under [section DG 19](#DLM5494581).
+
+**Zero result**
+
+(5) For the purposes of the formula in subsection (2), if the amount of expenditure for the current year is greater than the amount of income for the current year, the result of the formula is treated as zero.
+
+**Modification for certain assets**
+
+(6) For the purposes of subsection (1)(a), a quarantined amount that is related to an asset may be used in relation to another asset of the person if—
+
+- (a) the first asset is damaged, destroyed, or lost, and is no longer held by the person; and
+- (b) a second asset is acquired to replace the first asset; and
+- (c) the 2 assets are identical or substantially the same.
+
+**Example**
+
+**Example, continued from section DG 16**
+
+In the following income year, David derives $10,000 from renting his city apartment at market rates to a non-associate. David's total allowable expenditure, under sections DG 7, DG 8, and DG 11, is $8,000. He also has expenditure of $5,000 quarantined from the previous income year. David is able to deduct $2,000 of that quarantined expenditure. The remaining $3,000 continues to be quarantined and may be allowed as a deduction for a later income year.
+
+amount , asset , deduction , income , income year
+
+<details><summary>Amendment history</summary>
+
+- Section DG 17: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494576"></a>
+
+#### DG 18 Quarantined expenditure: group companies and shareholders
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person incurs expenditure for an income year for which they are allowed a deduction that is limited under 1 or more of [sections DG 12 to DG 14](#DLM5494541); and
+- (b) the income year is an income year in which [section DG 16(1)(b)](#DLM5494565) applies.
+
+**How this section applies: first looping rule**
+
+(2) The first application of this section is to every group company B in sequence until no other group companies exist to which this subsection applies.
+
+**How this section applies: second looping rule**
+
+(3) The second application of this section is sequentially to—
+
+- (a) first, 1 or more of the following persons, none of which is a company referred to in subsection (2):
+  - (i) a person who is a shareholder in company A:
+  - (ii) a person who is a shareholder in a company that is part of the same group of companies as company A and has a voting interest in company A; and
+- (b) secondly, a person who is a shareholder in a company referred to in paragraph (a); and
+- (c) so on, until no other persons exist to which this subsection applies.
+
+**Quarantined amount**
+
+(4) The amount of the person's excess expenditure for the income year is calculated using the formula—
+
+expenditure − outstanding profit balance.
+
+**Definition of items in formula**
+
+(5) In the formula,—
+
+- (a) **expenditure** is the total of the following amounts:
+  - (i) the total amount of deductions that the person is allowed for the income year under [sections DG 12 to DG 14](#DLM5494541), as applicable and after any necessary apportionment; and
+  - (ii) an amount of the person that was quarantined under this section for an earlier income year and is not yet allocated to an income year:
+- (b) **outstanding profit balance**,—
+  - (i) for company B, is the amount of the outstanding profit balance referred to in [section DG 16(5)](#DLM5494565):
+  - (ii) for a shareholder, is the amount that is the person's share of the outstanding profit balance referred to in [section DG 16(5)](#DLM5494565), calculated using the formula in [section DG 13(3)](#DLM5494550), treating the outstanding profit balance as if it were the net asset balance.
+
+**No deduction for quarantined amount**
+
+(6) The excess expenditure calculated under subsection (4) is either quarantined or remains quarantined, as applicable, and is denied as a deduction for the income year.
+
+**Recalculation of outstanding profit balance**
+
+(7) For the purposes of subsections (4) and (5)(b), the amount that is the outstanding profit balance must be recalculated on each application, being reduced by an amount equal to the amount of any deduction counted.
+
+**Zero result**
+
+(8) For the purposes of the formula in subsection (4), if the amount of the outstanding profit balance for the income year is greater than the amount of expenditure for the income year, the result of the formula is treated as zero.
+
+**Example**
+
+**Example**
+
+Aircraft Ltd owns an aircraft to which the rules in this subpart apply; the income derived from the asset in the current year is less than 2% of the cost of the aircraft. The company has calculated an outstanding profit balance of $12,000 after the application of section DG 16. Aircraft is 100% owned by Parent Ltd, which has apportioned interest expenditure of $5,000 calculated under section DG 12. Parent has 2 equal shareholders, Alisa who has apportioned interest expenditure of $8,000, and Hamish who has apportioned interest expenditure of $1,000, both calculated under section DG 14. Parent must apply section DG 18 first, and is not required to quarantine any of its interest expenditure; the outstanding profit balance is reduced to $7,000 ($12,000 − $5,000). Alisa’s and Hamish’s share of the outstanding profit balance is $3,500 each ($7,500 × 50%). Alisa must quarantine $4,500 of interest expenditure ($8,000 − $3,500); Hamish is not required to quarantine any interest expenditure.
+
+amount , asset , company , deduction , group of companies , income year , net asset balance , shareholder , voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section DG 18: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494581"></a>
+
+#### DG 19 Allocation of amounts quarantined under section DG 18
+
+**When this section applies**
+
+(1) This section applies for an income year (the **current year**) when—
+
+- (a) a person has an amount of excess expenditure quarantined under [section DG 18](#DLM5494576) for an income year before the current year; and
+- (b) an outstanding profit balance referred to in [section DG 17(4)](#DLM5494570) is available for use for the current year.
+
+**How this section applies**
+
+(2) This section applies sequentially in the order set out in [section DG 18(2) and (3)](#DLM5494576) until the outstanding profit balance is reduced to zero.
+
+**Deduction and allocation**
+
+(3) The amount of previously quarantined expenditure that the person is allowed as a deduction for the current year must not be more than the lesser of—
+
+- (a) the quarantined amount referred to in subsection (1)(a):
+- (b) the amount calculated using the formula—
+
+outstanding profit balance − expenditure.
+
+**Definition of items in formula**
+
+(4) In the formula,—
+
+- (a) **outstanding profit balance**,—
+  - (i) for company B, is the amount of the outstanding profit balance determined for the company for the current year under [section DG 18(5)](#DLM5494576), if applicable, or otherwise under [section DG 17(4)](#DLM5494570):
+  - (ii) for a shareholder, is the amount that is the person's share of the outstanding profit balance for the current year under [section DG 18(5)](#DLM5494576), if applicable, or otherwise under [section DG 17(4)](#DLM5494570), calculated using the formula in [section DG 13(3)](#DLM5494550), treating the outstanding profit balance as if it were the net asset balance:
+- (b) **expenditure** is the total amount of deductions that the person is allowed for the current year under [sections DG 12 to DG 14](#DLM5494541), as applicable, and after any necessary apportionment.
+
+**Recalculation of outstanding profit balance**
+
+(5) For the purposes of subsections (3) and (4)(a), the amount that is the outstanding profit balance must be recalculated on each application, being reduced by an amount equal to the amount of any deduction for quarantined expenditure counted.
+
+**Zero result**
+
+(6) For the purposes of the formula in subsection (3), if the amount of expenditure for the current year is greater than the amount of the outstanding profit balance for the current year, the result of the formula is treated as zero.
+
+**Example**
+
+**Example, continued from section DG 18**
+
+In the following income year, Aircraft has calculated an outstanding profit balance of $16,000 after the application of section DG 18. Section DG 19 does not apply to Parent or Alisa because they have no previously quarantined interest expenditure. However, the section does apply to Hamish because he has $4,500 of quarantined interest expenditure from the previous year. Hamish’s current year apportioned interest expenditure is $7,000, calculated under section DG 14, and his share of the outstanding profit balance is $8,000 ($16,000 × 50%). Hamish is allowed a deduction for $1,000 of previously quarantined expenditure ($8,000 − $7,000). His remaining quarantined expenditure is $3,500 ($4,500 − $1,000).
+
+amount , company , deduction , income year , net asset balance , shareholder
+
+<details><summary>Amendment history</summary>
+
+- Section DG 19: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+### Certain modifications to rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494588"></a>
+
+#### DG 20 When income cannot be separately attributed
+
+**Exclusion from rules**
+
+(1) [Sections DG 16](#DLM5494565) and [DG 18](#DLM5494576) do not apply to the use of an asset for an income year when—
+
+- (a) the person derives an amount of income for the income year from the use of the asset in a business activity; and
+- (b) because of the nature of the activity, an amount cannot be separately attributed to the use of the asset.
+
+**Re-inclusion**
+
+(2) Subsection (1) does not apply if—
+
+- (a) the person also uses the asset in deriving an amount of income that is separately attributable to the use of the asset; and
+- (b) the use of the asset referred to in paragraph (a) is at least 80% of the total use of the asset both in the business activity referred to in subsection (1) and as described in paragraph (a).
+
+**Example**
+
+**Example**
+
+Paul uses a helicopter on his farm to check stock for 50 hours in an income year, rents it out for 50 hours, and also uses it privately. While the income from the rental is clear, the income Paul derives in relation to the use of the helicopter in farming operations is not. The use of the helicopter falls outside the rules under the exclusion in section DG 20(1), and does not meet the requirements for re-inclusion under section DG 20(2) as the use of the helicopter to earn rental income is only 50% of the total income-earning use of the helicopter. Any loss attributable to the helicopter is not quarantined.
+
+amount , asset , business , income , income year
+
+<details><summary>Amendment history</summary>
+
+- Section DG 20: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494590"></a>
+
+#### DG 21 Opting out of treatment under this subpart
+
+**Opt-out threshold**
+
+(1) If the amount of income derived for an income year from the use of an asset is less than $4,000, the person who has the asset may choose to treat the income as exempt income under [section CW 8B(2)](#DLM5490851) (Certain amounts derived from use of assets). The threshold amount does not include an amount of income exempt under section CW 8B(3).
+
+**Quarantined expenditure**
+
+(2) If, in relation to the use of an asset in an income year, the person has an amount of quarantined expenditure for the income year, they may choose to treat the amount of income derived that gives rise to the quarantined expenditure as exempt income under [section CW 8B](#DLM5490851) for the income year.
+
+**Consequences of opting out**
+
+(3) When a person who has an asset chooses under subsection (1) or (2) to treat the income derived from the use of the asset as exempt income, any interest expenditure that must be apportioned under [section DG 9](#DLM5494524) is treated as expenditure incurred in deriving exempt income.
+
+**No application to companies**
+
+(4) This section does not apply when the person who has the asset is a company.
+
+**Example**
+
+**Example**
+
+Mike rents his bach out through the Internet to a non-associate. The gross amount he receives for an income year is $3,000. Mike can opt out of the rules in this subpart, which would mean that he would not be liable to tax on the amount, but would also not be entitled to claim any deductions in relation to the bach.
+
+amount , asset , exempt income , income , income year , interest expenditure
+
+<details><summary>Amendment history</summary>
+
+- Section DG 21: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5494592"></a>
+
+#### DG 22 Application of rules to part years
+
+**When this section applies**
+
+(1) This section applies when the total income-earning use, private use, and non-use of an asset of a person relates to only part of an income year.
+
+**Non-use period**
+
+(2) For the purposes of [section DG 3(1)(b)](#DLM5494506), the number of days is calculated using the formula—
+
+|  |  |
+| --- | --- |
+| days | × 62. |
+| 365 |  |
+
+**When assets acquired during year: debt value**
+
+(3) For the purposes of [section DG 11(9)](#DLM5494531), if the company acquires the asset during the income year, the debt value is treated as the outstanding amount at the end of the income year.
+
+**When assets disposed of during year: debt value**
+
+(4) For the purposes of [section DG 11(9)](#DLM5494531), if the company disposes of the asset during the income year, the debt value is treated as the outstanding amount at the start of the income year.
+
+**When assets both acquired and disposed of during year**
+
+(5) For the purposes of [section DG 11(9)](#DLM5494531), if the company both acquires and disposes of the asset during the income year, the debt value is treated as the average of the outstanding amounts on the date on which the asset was acquired and the date of its disposal.
+
+**When assets acquired during year: interest expenditure**
+
+(6) For the purposes of [sections DG 11 to DG 14](#DLM5494531), when company A acquires or disposes of an asset during an income year, the amount of interest expenditure that must be apportioned is calculated on a pro rata basis.
+
+**Ring-fenced losses in part years**
+
+(7) For the purposes of [section DG 16(1)(b)](#DLM5494565), the threshold is calculated using the formula—
+
+|  |  |
+| --- | --- |
+| days | × 2%. |
+| 365 |  |
+
+**Definition of item in formulas**
+
+(8) In the formulas in subsections (2) and (7), **days** is the number of days in the income year on which the person has the asset, and for the purposes of the calculation, [section DG 9(4)](#DLM5494524) similarly applies.
+
+amount , asset , company , debt value , income year , interest expenditure , private use
+
+<details><summary>Amendment history</summary>
+
+- Section DG 22: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 30(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165836) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1513892"></a>
 
 ### Subpart DN Attributed losses from foreign equity
@@ -15744,7 +17211,7 @@ accounting period , amount , attributed CFC income , attributable FIF income met
 
 <a id="DLM1513915"></a>
 
-#### DO 1 Enhancements to land, except trees
+#### DO 1 Enhancements to land
 
 **Deduction**
 
@@ -15766,9 +17233,15 @@ business , capital limitation , deduction , general limitation , general permiss
 
 2004 No 35 s [DO 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section DO 1 heading: amended (with effect on 1 April 2011), on 17 July 2013, by [section 31](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165930) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1513917"></a>
 
-#### DO 2 Erosion and shelter plantings
+#### DO 2 Plantings for erosion, shelter, and water protection purposes
 
 **When this section applies**
 
@@ -15776,10 +17249,11 @@ business , capital limitation , deduction , general limitation , general permiss
 
 **Deduction**
 
-(2) The person is allowed a deduction for expenditure that they incur in planting or maintaining trees, whether or not on the land, for the purpose of—
+(2) The person is allowed a deduction for expenditure that they incur in planting or maintaining trees or plants, whether or not on the land, for the purpose of—
 
-- (a) preventing or combating erosion of the land; or
-- (b) providing shelter to the land.
+- (a) preventing or combating erosion of the land:
+- (b) providing shelter to the land:
+- (c) preventing or mitigating detrimental effects on a watercourse or body of water from the discharge of farming or agricultural contaminants.
 
 **Link with subpart DA**
 
@@ -15788,6 +17262,13 @@ business , capital limitation , deduction , general limitation , general permiss
 business , capital limitation , deduction , general limitation , general permission , New Zealand
 
 2004 No 35 s [DO 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DO 2 heading: replaced (with effect on 1 April 2011), on 17 July 2013, by [section 32(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165931) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 2(2): replaced (with effect on 1 April 2011 and applying to a person for expenditure incurred in the 2011–12 or a later income year or in an income year corresponding to a tax year beginning on or after 1 April 2008 and before 1 April 2011 if the person includes the expenditure as a deduction in a tax return made on or before the due date for a tax return for the income year), on 17 July 2013, by [section 32(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165931) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1513919"></a>
 
@@ -15912,7 +17393,7 @@ amount , business , capital limitation , deduction , diminished value , general 
 
 (4) For expenditure to which subsections (6) and (7) do not apply for the income year, the amount of the deduction under subsection (2) is calculated using the formula—
 
-1.2 × rate × diminished value.
+rate × diminished value.
 
 **Definition of items in formula**
 
@@ -15944,6 +17425,12 @@ amount , business , capital limitation , deduction , diminished value , general 
 assessable income , business , capital limitation , deduction , diminished value , general limitation , general permission , income year , listed horticultural plant , planting , return of income
 
 2004 No 35 s [DO 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DO 5(4) formula: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 33(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165932) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1513931"></a>
 
@@ -16127,14 +17614,14 @@ business , deduction , estate , lease , leasehold estate , New Zealand , own , t
 (1) This section applies when, in an income year of a person,—
 
 - (a) the person owns land, or operates a business on land, to which an improvement described in [schedule 20](#DLM1523373) (Expenditure on farming, horticultural, aquacultural, and forestry improvements) has been made for the purposes of the business; and
-- (b) the improvement is destroyed or irreparably damaged and made useless for the purpose of deriving income; and
-- (c) the person would be entitled for the income year to a deduction under [section DO 4](#DLM1513921) or [DO 5](#DLM1513926) for expenditure on the improvement if the improvement had not been destroyed or irreparably damaged and made useless; and
-- (d) the damage occurs in an income year that corresponds to the 2005–06 tax year or a later tax year; and
-- (e) the damage is caused other than as a result of the action or failure to act of the person, an agent of the person, or an associated person.
+- (b) the improvement is destroyed or made useless for the purpose of deriving the person's income; and
+- (c) the person would be entitled for the income year to a deduction under [section DO 4](#DLM1513921) or [DO 5](#DLM1513926) for expenditure on the improvement if the improvement had not been destroyed or made useless; and
+- (d) the uselessness occurs in an income year that corresponds to the 2005–06 tax year or a later tax year; and
+- (e) the uselessness is caused other than as a result of the action or failure to act of the person, an agent of the person, or an associated person.
 
 **Deduction: diminished value of expenditure**
 
-(2) The person is allowed a deduction of the amount of the diminished value, for the income year, of the expenditure on the improvement.
+(2) The person is allowed a deduction of the amount of the diminished value, for the income year, of the expenditure on the improvement plus a deduction for the amount of expenditure for removing the improvement from the land referred to in subsection (1)(a).
 
 **Link with subpart DA**
 
@@ -16143,6 +17630,16 @@ business , deduction , estate , lease , leasehold estate , New Zealand , own , t
 business , capital limitation , deduction , diminished value , general limitation , general permission , income , income year , tax year
 
 2004 No 35 s [DO 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DO 11(1)(b): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by [section 34(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165934) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 11(1)(c): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by [section 34(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165934) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 11(1)(d): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by [section 34(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165934) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 11(1)(e): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by [section 34(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165934) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 11(2): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by [section 34(5)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165934) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1621371"></a>
 
@@ -17097,18 +18594,20 @@ amount , assessment , Commissioner , deduction , film income , film reimbursemen
 
 **Associated persons**
 
-(5) For the purposes of subsection (3), a shareholder in a loss-attributing qualifying company and the company are associated persons, in addition to the associated persons described in [subpart YB](#DLM1522997) (Associated persons and nominees).
+(5) *\[Repealed\]*
 
-amount , arrangement , associated person , deduction , film income , film reimbursement scheme , film right , income loss-attributing qualifying company, shareholder
+amount , arrangement , associated person , deduction , film income , film reimbursement scheme , film right , income , shareholder
 
 2004 No 35 s [DS 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section DS 4(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 96(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 4(5) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DS 4(5): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DS 4 list of defined terms **1973 version provisions**: repealed, on 1 April 2010, by [section 96(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 4 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 96(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 4 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 96(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400265) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DS 4 list of defined terms **loss-attributing qualifying company**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -19072,6 +20571,26 @@ amount , attributed CFC net loss , deduction , FIF net loss , general limitation
 
 </details>
 
+<a id="DLM5498060"></a>
+
+#### DV 25 Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests
+
+**Deduction**
+
+(1) A person is allowed a deduction for the amount of expenditure that the person has under [section EM 6](#DLM5502550) (Income and expenditure for fair dividend rate hedge portions).
+
+**Link with subpart DA**
+
+(2) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+
+amount , deduction , general limitation , general permission
+
+<details><summary>Amendment history</summary>
+
+- Section DV 25: inserted, on 17 July 2013, by [section 35](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165935) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1514187"></a>
 
 ### Subpart DW Expenditure specific to certain industries
@@ -19180,6 +20699,10 @@ amount , deduction , depreciation loss , film , general permission , income , in
   - (ii) is a life insurer who has general insurance contracts; and
 - (b) general insurance contracts, excluding contracts having premiums to which [section CR 3](#DLM1512898) (Income of non-resident general insurer) applies.
 
+**When this section does not apply**
+
+(1B) This section does not apply for contracts that [section DZ 10](#DLM1514232) (General insurance with risk period straddling 1 July 1993) applies to.
+
 **No deduction on account of claims**
 
 (2) For an insurer's general insurance contracts, the insurer is denied a deduction relating to the insurer's outstanding claims liability or for a claim's expenditure or loss, except as provided by this section.
@@ -19212,6 +20735,8 @@ amount , capital limitation , deduction , general limitation , general permissio
 <details><summary>Amendment history</summary>
 
 - Section DW 4: added (with effect on 1 April 2008), on 6 October 2009, by [section 109(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2120703) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DW 4(1B) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 36(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165938) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DW 4(1B): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 36(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165938) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DW 4(6): amended (with effect on 7 September 2010), on 2 November 2012, by [section 27(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505105) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DW 4 list of defined terms **capital limitation**: inserted (with effect on 7 September 2010), on 2 November 2012, by [section 27(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505105) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section DW 4 list of defined terms **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 26(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955116) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -19875,6 +21400,38 @@ deduction , general limitation , general permission , income , income year , los
 
 </details>
 
+<a id="DLM5498070"></a>
+
+#### DZ 21 Expenditure on certain assets before 31 March 2013
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a company has on 31 March 2013 an asset described in [section DG 3](#DLM5494506) (Meaning of asset for this subpart); and
+- (b) the asset is transferred before the end of the company's 2013–14 income year to—
+  - (i) 1 or more of the company's shareholders in proportion to their shareholding:
+  - (ii) 1 or more of the shareholders of a shareholder in proportion to their shareholding; and
+- (c) the company chooses to apply this section.
+
+**Depreciation recovery income and adjusted tax value**
+
+(2) For the purposes of [sections CG 1](#DLM1512830) (Amount of depreciation recovery income), [EE 1(3)](#DLM1514491) (What this subpart does), [EE 21 to EE 24](#DLM1514561), and [EE 55 to EE 60](#DLM1514698) (which relate to depreciation), the transfer is treated as if it were a disposal and acquisition for an amount equal to the adjusted tax value of the asset on the date of the transfer.
+
+**Example**
+
+**Example**
+
+BoatCo has a boat on 31 March 2013 which meets the various requirements set out in subpart DG. All the shares in BoatCo are owned by Michelle. The boat has a market value of $75,000, and an adjusted tax value of $55,000. BoatCo transfers the boat to Michelle without payment (which is treated as a dividend of $75,000). For depreciation purposes, BoatCo is treated as disposing of the boat for $55,000, and Michelle is treated as acquiring it for $55,000.
+
+adjusted tax value , amount , asset , company , income year , shareholder
+
+<details><summary>Amendment history</summary>
+
+- Section DZ 21: inserted (with effect on 1 April 2013), on 17 July 2013, by [section 37](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256319) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1514266"></a>
 
 ## Part E Timing and quantifying rules
@@ -19963,6 +21520,7 @@ deduction , excepted financial arrangement , film , film right , financial arran
 - (b) trading stock valued under [subpart EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)):
 - (c) livestock valued under [subpart EC](#DLM1514340) (Valuation of livestock):
 - (d) an excepted financial arrangement valued under [subpart ED](#DLM1514482) (Valuation of excepted financial arrangements):
+- (db) a leasehold estate, or licence to use land, to which [section EI 4B](#DLM5502507) (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence) applies:
 - (e) a film or a film right to which [sections EJ 4 to EJ 8](#DLM1515097) (which relate to films) apply:
 - (f) a specified lease or a lease to which [section EJ 10](#DLM1515118) (Personal property lease payments) applies:
 - (g) property that arises as a result of petroleum development expenditure or petroleum exploration expenditure to which [sections EJ 12 to EJ 20](#DLM1515128) (which relate to petroleum mining) apply:
@@ -19998,13 +21556,16 @@ deduction , excepted financial arrangement , film , film right , financial arran
 
 (8) The Commissioner may excuse a person from complying with this section under [section 91AAC](../1994/166-tax-administration-act-1994.md#DLM353632) of the Tax Administration Act 1994.
 
-amount , Commissioner , deduction , employee , film , film right , goods , income , income year , pay , revenue account property , services
+amount , Commissioner , deduction , employee , film , film right , goods , income , income year , land , leasehold estate , pay , revenue account property , services
 
 2004 No 35 s [EA 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EA 3(2)(db): inserted (with effect on 1 April 2013), on 17 July 2013, by [section 38(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256322) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EA 3(7): amended (with effect on 1 April 2008), on 6 October 2009, by [section 111](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178468) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EA 3 list of defined terms **land**: inserted (with effect on 1 April 2013), on 17 July 2013, by [section 38(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256322) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EA 3 list of defined terms **leasehold estate**: inserted (with effect on 1 April 2013), on 17 July 2013, by [section 38(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256322) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -20687,7 +22248,7 @@ closing stock , cost , income year , low-turnover trader
 
 (4) A low-turnover trader who makes a change as described in subsection (3) must keep sufficient details of the change, and the reasons for the change, under [section 22](../1994/166-tax-administration-act-1994.md#DLM350462) of the Tax Administration Act 1994.
 
-closing stock , cost , generally accepted accounting practice , income tax liability , income year , low-turnover trader ,  NZIAS 8 , trading stock
+closing stock , cost , generally accepted accounting practice , income tax liability , income year , low-turnover trader , NZIAS 8 , trading stock
 
 2004 No 35 s [EB 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -20873,6 +22434,99 @@ business , Commissioner , company , income year , net income , resident in New Z
 
 2004 No 35 s [EC 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="DLM5498089"></a>
+
+#### EC 4B Compulsory use of herd scheme method for associated persons
+
+**When this section applies**
+
+(1) This section applies if, in an income year (the **current year**), a person (the **transferor**) disposes of livestock of a type for which they use the herd scheme (the **transfer**) to an associated person (the **transferee**), and the transfer is not in the ordinary course of business.
+
+**When this section does not apply**
+
+(2) This section does not apply to the transfer of livestock if,––
+
+- (a) the transferor and the transferee would not be associated if the transferee or an associate were not the descendants in relation to the transferor or an associate of the transferor; and
+- (b) the transfer is at market value and the transfer’s consideration is wholly on arm’s length commercial terms and conditions, ignoring terms and conditions relating to financing; and
+- (c) for the transferor and associates of the transferor, but excluding their descended associates,––
+  - (i) all of their specified livestock in the income year of the transfer have been disposed of; and
+  - (ii) they do not derive income from the disposal of specified livestock that are part of a farming business in the next 4 income years.
+
+**When this section does not apply: deceased treated as alive and transferor**
+
+(3) This section does not apply if it would not apply treating a transfer of livestock to or from the estate of a deceased or under a will of a deceased as a transfer made by the deceased immediately before their death to the relevant transferee. However, this subsection does not apply if the will of the deceased creates a life interest in the relevant livestock.
+
+**Compulsory use of herd scheme method**
+
+(4) Despite [sections EC 7(2)](#DLM1514357), [EC 12(1)](#DLM1514367), [EC 22(1)](#DLM1514397), and [EC 25(1)](#DLM1514405), the transferee is treated as choosing and giving a notice of election, with application beginning for the current year, to use the herd scheme for a type of livestock, if the formula in subsection (5) calculates zero or a positive amount for a class in the type of livestock.
+
+**Formula**
+
+(5) The formula, for the purposes of subsections (1) and (4), is––
+
+hypothetical end herd scheme amount − minimum herd scheme amount.
+
+**Definition of items in formula**
+
+(6) In the formula,—
+
+- (a) **hypothetical end herd scheme amount** is the lesser of the following 2 amounts, or the first amount if they are the same:
+  - (i) the number of animals in the current year that the person would have of a class (the **relevant class**), adding back animals in all transfers described in subsection (1) that this section would apply to:
+  - (ii) the number of animals of the relevant class that the person valued under the herd scheme at the end of the year before the current year:
+- (b) **minimum herd scheme amount** is the number of animals of the relevant class that the person has in the current year.
+
+**Definitions**
+
+(7) In this section,—
+
+- (a) **descendant** means the son, daughter, or grandchild of the transferor or of an associate of the transferor:
+- (b) **descended associate** means––
+  - (i) an associate (the **associate**) of the transferor that would not be associated if the associate or another associate were not descendants in relation to the transferor or another associate of the transferor:
+  - (ii) an associate (the **associate**) of the transferor that carries on a farming business separately from the transferor, and would not be associated if the associate or another associate were not relatives in relation to the transferor or another associate of the transferor.
+
+amount , associated , class , descendant , descended associate , herd scheme , income year , notice
+
+<details><summary>Amendment history</summary>
+
+- Section EC 4B: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 39](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165939) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5498096"></a>
+
+#### EC 4C Value and timing of transfers
+
+**When this section applies**
+
+(1) This section applies to a transfer (the **transfer**) of specified livestock that [section EC 4B](#DLM5498089) applies to.
+
+**Same tax year**
+
+(2) If the transfer occurs in the same tax year for both the transferor and transferee, then the transfer is treated as a disposal and acquisition at the value of the relevant livestock under the herd scheme at the end of the transferor's corresponding income year.
+
+**Different tax year**
+
+(3) If the transfer occurs in different tax years for the transferor and transferee, then subsection (4) or (5) applies.
+
+**Different tax year: transferee earlier**
+
+(4) If the transferee acquires the relevant livestock in a tax year earlier than the tax year in which the transferor disposes of it, then the transfer is treated as a disposal and acquisition at the value of the relevant livestock under the herd scheme at the beginning of the transferor's corresponding income year.
+
+**Different tax year: transferee later**
+
+(5) If the transferee acquires the relevant livestock in a tax year (the **later tax year**) later than the tax year in which the transferor disposes of it, then––
+
+- (a) the transfer is treated as a disposal and acquisition at the value of the relevant livestock under the herd scheme at the end of the transferor's corresponding income year:
+- (b) for the purposes of the transferee's opening value under [section EC 16](#DLM1514379), the transferee is treated as owning and valuing the relevant livestock under the herd scheme on the last day of the transferee's income year corresponding to the tax year before the later tax year.
+
+herd scheme , income year , specified livestock , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section EC 4C: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 39](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165939) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1514352"></a>
 
 #### EC 5 Transfer of livestock because of self-assessed adverse event
@@ -20939,42 +22593,86 @@ specified livestock
 
 (4) If a person chooses a valuation method that is not available to them and they later make no effective election, the Commissioner must determine the method to be used. In doing so, the Commissioner must consult the person.
 
-**Restrictions**
+**Restrictions on use of valuation methods**
 
-(5) Restrictions apply to the use of valuation methods, as described in [sections EC 8 to EC 10](#DLM1514359), and the making of elections, as described in [section EC 11](#DLM1514365).
+(5) Restrictions apply to the use of valuation methods, as described in [sections EC 8 to EC 10](#DLM1514359).
 
-Commissioner , cost price , herd scheme , income year , national standard cost scheme , return of income , specified livestock
+**Exception to subsection (2): express written notice required in certain cases**
+
+(6) Subsection (2) does not apply to the extent to which an election requires a notice under [section EC 11](#DLM1514365).
+
+Commissioner , cost price , herd scheme , income year , national standard cost scheme , notice , return of income , specified livestock
 
 2004 No 35 s [EC 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EC 7(5) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 40(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165947) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 7(5): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 40(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165947) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 7(6) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 40(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165947) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 7(6): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 40(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165947) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 7 list of defined terms **notice**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 40(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165947) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1514359"></a>
 
 #### EC 8 Restrictions arising from use of herd scheme
 
-**Herd scheme: first restriction on use of other method**
+**First restriction**
 
-(1) A valuation method other than the herd scheme is not available to a person, in an income year, for animals of a class for which they use the herd scheme if the animals remaining to be valued under the herd scheme would be reduced to a number smaller than the number of any animals of the class that the person valued under the herd scheme at the end of the previous income year.
-
-**Herd scheme: second restriction on use of other method**
-
-(2) A person who values livestock of a particular type under the herd scheme must value all male breeding stock of that type under the herd scheme in an income year if, in the income year, they also value any livestock of that type under the national standard cost scheme or under the cost price method.
-
-**No election after 18 August 2011 to change from use of herd scheme**
-
-(3) A valuation method other than the herd scheme is not available to a person, in an income year after the 2011–12 income year, for a type of specified livestock if the person—
+(1) A valuation method other than the herd scheme is not available to a person, in an income year after the 2011–12 income year, for a type of specified livestock if the person—
 
 - (a) gives a notice of election, with application beginning for or before the income year, to use the herd scheme for the type of specified livestock; and
 - (b) does not give before 18 August 2011 a later notice of election, with application beginning for or before the income year, to use another valuation method for the type of specified livestock.
 
-class , cost price , herd scheme , income year , national standard cost scheme , type
+**First exception: election after 18 August 2011 for fattening business**
 
-2004 No 35 s [EC 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(2) Despite subsection (1), a valuation method other than the herd scheme is available to a person in an income year after the 2011–12 income year, if––
+
+- (a) the person gives a notice of election as described in subsection (1)(a); and
+- (b) the person gives, on or after 18 August 2011, a later notice of election to use another valuation method for the relevant type of specified livestock (the **livestock**); and
+- (c) the later notice is given, with application beginning for the income year (the **starting income year**) in which all female breeding livestock cease being intended to be used for breeding purposes; and
+- (d) the livestock are used in a fattening farming business for and after the starting income year.
+
+**Second exception: increase in a class**
+
+(3) Despite subsection (1), a valuation method other than the herd scheme is available to a person in an income year, to the extent of a person's animals of a class, in an income year (the **current year**), that are in excess of the person's class closing animal balance.
+
+**A definition and a formula**
+
+(4) **Class closing animal balance** means the number of animals of a class calculated using the formula––
+
+|  |
+| --- |
+| last year's class amount + associated class transfers. |
+
+**Definition of items in formula**
+
+(5) In the formula,––
+
+- (a) **last year's class amount** is the animals of the relevant class that the person valued under the herd scheme at the end of the year before the current year:
+- (b) **associated class transfers** is the amount, if positive, calculated under [section EC 4B(5)](#DLM5498089), for the relevant class, that are transferred in the current year to the person to the extent to which section EC 4B(4) applies to the type of animals transferred.
+
+**Second restriction**
+
+(6) A person who values livestock of a particular type under the herd scheme must value all male breeding stock of that type under the herd scheme in an income year if, in the income year, they also value any livestock of that type under the national standard cost scheme or under the cost price method.
+
+amount , class , class closing animal balance , cost price , herd scheme , income year , national standard cost scheme
 
 <details><summary>Amendment history</summary>
 
-- Section EC 8 heading: amended (with effect on 18 August 2011), on 29 May 2012, by [section 5(1)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482516) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section EC 8(3) heading: inserted (with effect on 18 August 2011), on 29 May 2012, by [section 5(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482516) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section EC 8(3): inserted (with effect on 18 August 2011), on 29 May 2012, by [section 5(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482516) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section EC 8: replaced (with effect on 18 August 2011), on 17 July 2013, by [section 41(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8(3) heading: replaced (with effect on 28 March 2012), on 17 July 2013, by [section 41(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8(3): replaced (with effect on 28 March 2012), on 17 July 2013, by [section 41(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8(4) heading: replaced (with effect on 28 March 2012), on 17 July 2013, by [section 41(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8(4): replaced (with effect on 28 March 2012), on 17 July 2013, by [section 41(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8(5) heading: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 41(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8(5): inserted (with effect on 28 March 2012), on 17 July 2013, by [section 41(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8(6) heading: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 41(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8(6): inserted (with effect on 28 March 2012), on 17 July 2013, by [section 41(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8 list of defined terms **amount**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 41(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8 list of defined terms **class closing animal balance**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 41(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -21053,7 +22751,8 @@ associated person , Commissioner , cost price , income year , lease , long-term 
 (2) For the elections described in this subsection, a person must give notice by the date of filing their return of income for the income year in which the election is first to apply. The elections are—
 
 - (a) an election to value livestock of a particular type under the herd scheme, as described in [section EC 14](#DLM1514374); and
-- (b) an election to adopt a herd value ratio or the Chatham Islands adjustment to the herd value ratio for livestock of any type when the income year is the first income year in which the particular livestock is valued under the herd scheme, as described in [sections EC 17 to EC 19](#DLM1514381).
+- (b) an election to adopt a herd value ratio or the Chatham Islands adjustment to the herd value ratio for livestock of any type when the income year is the first income year in which the particular livestock is valued under the herd scheme, as described in [sections EC 17 to EC 19](#DLM1514381); and
+- (c) a later election, described in [section EC 8(2)(b) and (c)](#DLM1514359), to value livestock of a particular type under a valuation method other than the herd scheme.
 
 **When 2 years’ notice required**
 
@@ -21079,6 +22778,13 @@ associated person , Commissioner , cost price , income year , lease , long-term 
 class , Commissioner , cost price , herd scheme , herd value ratio , income year , national standard cost scheme , notice , notify , return of income , specified livestock , type
 
 2004 No 35 s [EC 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EC 11(2)(b): amended (with effect on 18 August 2011), on 17 July 2013, by [section 42](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165955) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 11(2)(c): inserted (with effect on 18 August 2011), on 17 July 2013, by [section 42](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165955) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1514367"></a>
 
@@ -21306,9 +23012,13 @@ Commissioner , herd livestock , herd scheme , herd value , herd value ratio , in
 
 (1) This section applies when, in an income year, a person—
 
-- (a) stops deriving income from specified livestock; and
-- (b) disposes of herd livestock before the 1 February that precedes the determination of the national average market values for the income year; and
-- (c) gives notice to the Commissioner before that 1 February that they choose that this section applies to the valuation of the herd livestock.
+- (a) stops deriving income from the disposal of specified livestock; and
+- (b) disposes of specified livestock before the 1 November that precedes the determination of the national average market values for the income year; and
+- (c) *\[Repealed\]*
+
+**When this section does and does not apply**
+
+(1B) This section does not apply when, in an income year, a person's specified livestock is disposed of, and [section EC 4B(4)](#DLM5498089) applies to the transfer. However, if [section EC 4C(4)](#DLM5498096) applies to the transfer, then this section may apply.
 
 **Value of herd livestock**
 
@@ -21318,25 +23028,27 @@ Commissioner , herd livestock , herd value , herd value ratio , income , income 
 
 2004 No 35 s [EC 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section EC 20(1)(a): amended (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by [section 43(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165956) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 20(1)(b): amended (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by [section 43(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165956) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 20(1)(c): repealed (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by [section 43(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165956) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 20(1B) heading: inserted (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by [section 43(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165956) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 20(1B): inserted (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by [section 43(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165956) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1514394"></a>
 
 #### EC 21 Herd livestock on death before values determined
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when—
+- Section EC 21: repealed (with effect on 28 March 2012), on 17 July 2013, by [section 44](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165957) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-- (a) a person dies; and
-- (b) herd livestock owned by the person is disposed of before the 1 February that precedes the determination of the national average market values for the income year in which the person dies; and
-- (c) the person’s return of income to the date of death is filed before the national average market values for the income year are determined.
+</details>
 
-**Value of herd livestock**
-
-(2) The value of herd livestock that is disposed of is either the herd value of the livestock for the previous income year or, if the person has adopted a herd value ratio, the herd value multiplied by the ratio applying in the previous income year.
-
-herd livestock , herd value , herd value ratio , income year , national average market value , return of income
-
-2004 No 35 s [EC 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### National standard cost scheme
 
@@ -22329,6 +24041,33 @@ amount , deduction , general insurance , IFRS 4 , income , income tax liability 
 
 </details>
 
+<a id="DLM5499759"></a>
+
+#### ED 4 Valuation of certain excepted financial arrangements denominated in foreign currency
+
+**Who this section applies to**
+
+(1) This section applies to a person who, in an income year (the **current year**),—
+
+- (a) has an excepted financial arrangement, of a type (the **arrangement type**) described in [section EW 5(21) to (25)](#DLM1515242) (What is an excepted financial arrangement?), denominated in a foreign currency; and
+- (b) has an amount of foreign currency payable or receivable under the excepted financial arrangement (a **foreign currency payment**) at the end of the current year.
+
+**Person may choose valuation timing used for financial statements**
+
+(2) The person may choose to value a foreign currency payment at the close of trading spot exchange rate applicable at the end of the current year, if the person, in preparing financial statements, determines values at the end of the income year for amounts of foreign currency payable or receivable by the person.
+
+**Consistent valuation timing for excepted financial arrangement**
+
+(3) If foreign currency payments under a person's excepted financial arrangement are valued under subsection (2) for an income year, the amounts of foreign currency payable or receivable under all of the person's excepted financial arrangements of the arrangement type are valued in the same way for the income year and later income years.
+
+amount , close of trading spot exchange rate , excepted financial arrangement , financial arrangement , income year
+
+<details><summary>Amendment history</summary>
+
+- Section ED 4: inserted (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013, in a return of income received by the Commissioner before that date or under a determination or binding ruling made by the Commissioner before that date), on 17 July 2013, by [section 45(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256325) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1514489"></a>
 
 ### Subpart EE Depreciation
@@ -22546,24 +24285,28 @@ acquire , assessable income , business , depreciable intangible property , depre
 
 The following property is not **depreciable property**:
 
-- (a) land, although buildings, fixtures, and the improvements listed in [schedule 13](#DLM1523346) (Depreciable land improvements) are depreciable property if they are described by [section EE 6(1)](#DLM1514508):
+- (a) land other than depreciable intangible property, although buildings, fixtures, and the improvements listed in [schedule 13](#DLM1523346) (Depreciable land improvements) are depreciable property if they are described by [section EE 6(1)](#DLM1514508):
 - (b) trading stock:
 - (c) livestock to which [subpart EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)) applies:
 - (d) financial arrangements:
-- (e) excepted financial arrangements:
+- (e) excepted financial arrangements other than depreciable intangible property:
 - (f) property that will not decline in value, as far as its owner is concerned, because, when they dispose of it, they have a right to be compensated for any decline in its value:
 - (g) property that its owner chooses, under [section EE 8](#DLM1514515), to treat as not depreciable:
 - (h) property that its owner chooses, under [section EE 38](#DLM1514633), to deal with under that section:
 - (i) property for whose cost a person other than the property’s owner is allowed a deduction:
 - (j) property for whose cost a person is allowed a deduction under a provision of this Act outside this subpart or under a provision of an earlier Act, except for an asset to which [section DU 6(4)](#DLM1514106) (Depreciation) applies.
 
-building , deduction , depreciable property , dispose , excepted financial arrangement , financial arrangement , own , property , trading stock
+building , deduction , depreciable intangible property , depreciable property , dispose , excepted financial arrangement , financial arrangement , land , own , property , trading stock
 
 2004 No 35 s [EE 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EE 7(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 46(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256328) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EE 7(e): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 46(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256328) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 7 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 7 list of defined terms **depreciable intangible property**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 46(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256328) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EE 7 list of defined terms **land**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 46(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256328) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -24702,7 +26445,7 @@ acquire , amount , associated person , deduction , depreciation loss , own , pet
 - (c) section EG 19(5) of the Income Tax Act 1994:
 - (d) the provision described in [section EZ 22(4)](#DLM1516058) (Base value and total deductions in [section EE 56](#DLM1514702): before 1 April 1995).
 
-**Second amount for purposes of subsection (1)**
+**Treatment of assets not available for use**
 
 (3) The amount is all deductions for amounts of depreciation loss, calculated using the method described in subsection (4), that, in the period described in subsection (5),—
 
@@ -24711,9 +26454,9 @@ acquire , amount , associated person , deduction , depreciation loss , own , pet
   - (ii) if the item is a geothermal well that a person acquired under [section EE 53(2)](#DLM1514692), for the well before the person acquired it under that section; or
 - (b) the person would have been allowed if they had used the item wholly in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
 
-**Treatment of mothballed assets**
+**Treatment of assets not available for use**
 
-(3B) Subsection (3)(b) does not apply in relation to an amount of depreciation loss for an item that has been withdrawn from use in deriving assessable income or carrying on a business for the purpose of deriving assessable income. However, this exclusion does not apply to an amount of depreciation loss for which the person has a deduction under [section EE 39](#DLM1514635).
+(3B) Subsection (3)(b) does not apply in relation to an amount of depreciation loss for an item that is not available for use in deriving assessable income or carrying on a business for the purpose of deriving assessable income. However, this exclusion does not apply to an amount of depreciation loss for which the person has a deduction under [section EE 39](#DLM1514635).
 
 **Method**
 
@@ -24742,8 +26485,9 @@ acquire , adjusted tax value , amount , assessable income , associated person , 
 
 <details><summary>Amendment history</summary>
 
-- Section EE 60(3B) heading: inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 31(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955119) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EE 60(3B) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 47(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165958) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 60(3B): inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 31(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955119) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EE 60(3B): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 47(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165958) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 60(5)(a)(ii): amended (with effect on 1 April 2008), on 2 November 2012, by [section 37](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505111) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -27335,6 +29079,65 @@ income , income year , patent right
 
 ### Land
 
+<a id="DLM5502507"></a>
+
+#### EI 4B Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence
+
+**When this section applies**
+
+(1) This section applies when a person, in an income year, derives an amount that is income under [section CC 1B](#DLM5490808) (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence), or incurs an amount of expenditure that is allowed as a deduction under [section DB 20B](#DLM5493736) (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence), and the amount is incurred or derived—
+
+- (a) in relation to a right (the **land right**) that is a leasehold estate or a licence to use land; and
+- (b) in relation to a period (the **spreading period**)—
+  - (i) beginning with the commencement, or a renewal or extension, of the land right; and
+  - (ii) ending before the earliest following date on which the land right may be terminated, or may expire, if not extended or renewed.
+
+**Exception for amount of income under section CC 1 or CG 8**
+
+(2) This section does not apply to an amount that is income under [section CC 1](#DLM1512507) or [CG 8](#DLM3019315) (which relate to income from land or capital contributions).
+
+**Timing of income and deductions for land right with spreading period**
+
+(3) If the amount is incurred or derived—
+
+- (a) before the end of the spreading period, the amount is allocated in equal portions to each month that—
+  - (i) includes part of the spreading period; and
+  - (ii) ends after the amount is incurred or derived; and
+  - (iii) is included in an income year ending within 50 years from the beginning of the spreading period; and
+- (b) at or after the end of the spreading period, the amount is allocated to the income year in which it is incurred or derived.
+
+**Effect for income of person ceasing to have estate in land**
+
+(4) If an amount of income would be allocated to a spreading period of a land right under subsection (3) for a person in the absence of this subsection, the amount is allocated to an income year (the **balance year**) ending before the end of the spreading period, if—
+
+- (a) at the beginning of the balance year, the person holds the land right, or the estate in land from which the land right is granted; and
+- (b) in the balance year, the person ceases to hold the land right, or the estate in land from which the land right is granted; and
+- (c) the amount would be allocated under subsection (3) to an income year—
+  - (i) ending before, or including, the end of the spreading period; and
+  - (ii) after the balance year.
+
+**Effect for deduction of person ceasing to have leasehold estate or licence**
+
+(5) If an amount of a deduction would be allocated to a spreading period of a land right under subsection (3) for a person (the **affected person**) in the absence of this subsection, the amount is allocated to an income year (the **balance year**) ending before the end of the spreading period, if—
+
+- (a) at the beginning of the balance year, either or both of the land right and the estate in land from which the land right is granted are held by the affected person or a person associated with the affected person; and
+- (b) at the end of the balance year, neither of the land right and the estate in land from which the land right is granted are held by the affected person or a person associated with the affected person; and
+- (c) the amount would be allocated under subsection (3) to an income year—
+  - (i) ending before, or including, the end of the spreading period; and
+  - (ii) after the balance year.
+
+**Relationship between subsections**
+
+(6) Subsections (4) and (5) override subsection (3).
+
+amount, associated , deduction , estate , income , income year , land , leasehold estate , own
+
+<details><summary>Amendment history</summary>
+
+- Section EI 4B: inserted (with effect on 1 April 2013 and applying to an amount that is incurred or derived on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 17 July 2013, by [section 48(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256329) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1515073"></a>
 
 #### EI 5 Amount paid to lessor for non-compliance with covenant for repair
@@ -28965,6 +30768,349 @@ business , Commissioner , environmental restoration account , income tax , incom
 
 </details>
 
+<a id="DLM5502523"></a>
+
+### Subpart EM Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests
+
+<details><summary>Amendment history</summary>
+
+- Subpart EM: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5502524"></a>
+
+#### EM 1 Australian non-attributing shares and attributing FDR method interests
+
+**Application of this subpart**
+
+(1) This subpart applies to determine the income and expenditure for a person's hedges, to the extent to which their hedges have a fair dividend rate hedge portion (*see*: subsection (2) below, and [sections EM 5 to EM 7](#DLM5502532)), and their hedges hedge––
+
+- (a) Australian non-attributing shares for which––
+  - (i) amounts derived from disposal would be either excluded income of the person under [section CX 55](#DLM1513475) (Proceeds from disposal of investment shares), or the person's capital receipt; and
+  - (ii) the person determines the market value for each of a number of periods making up the income year:
+- (b) attributing interests in a FIF for which the person––
+  - (i) calculates FIF income using the fair dividend rate method; and
+  - (ii) uses [section EX 53](#DLM1515604) (Fair dividend rate method for unit-valuing funds and others by choice).
+
+**Specific rules**
+
+(2) In this subpart,––
+
+- (a) [section EM 2](#DLM5502526) provides rules for who this subpart applies to:
+- (b) [section EM 3](#DLM5502528) provides rules for what hedges this subpart applies to:
+- (c) [section EM 4](#DLM5502530) provides rules for irrevocable elections to choose that eligible hedges are subject to this subpart:
+- (d) [section EM 5](#DLM5502532) provides rules that set maximum fair dividend rate hedge portions for a person's eligible hedges:
+- (e) [section EM 6](#DLM5502550) provides the calculation to determine the income and expenditure for a person's fair dividend rate hedge portions:
+- (f) [section EM 7](#DLM5502557) provides a quarterly test of the person's fair dividend rate hedge portions, and provides rules that apply if the value of hedge portions to eligible hedged assets exceeds 1.05, including a rule to not apply this subpart:
+- (g) [section EM 8](#DLM5502567) provides some definitions for this subpart.
+
+**Relationship with financial arrangements rules**
+
+(3) This subpart, and not [subpart EW](#DLM1515229) (Financial arrangements rules), determines a person's income and expenditure for their fair dividend rate hedge portions.
+
+attributing interests , Australian non-attributing shares , eligible hedge , excluded income , fair dividend rate hedge portion , fair dividend rate method , FIF , hedge , income
+
+<details><summary>Amendment history</summary>
+
+- Section EM 1: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5502526"></a>
+
+#### EM 2 Who does this subpart apply to?
+
+**Who does this subpart apply to?**
+
+(1) This subpart applies to a person if [section EM 1](#DLM5502524) applies to the person, to the extent to which the person––
+
+- (a) is listed in schedule 29, [part A](#DLM2904600) or [B](#DLM2904601) (Portfolio investment entities: listed investors), but is not a life insurer:
+- (b) is a separate identifiable fund forming part of a life insurer that holds investment subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund:
+- (c) is a fund that is equivalent to an investor class described in [section HM 22(1)](#DLM2888750) (Exceptions for certain funds):
+- (d) is a group investment fund, superannuation fund, or unit trust in which––
+  - (i) 20 or more people hold an investor interest, and each person who holds an investor interest has 20% or less of the total investor interests for the fund or trust:
+  - (ii) a person described in paragraph (a) or (b) (a **listed person**) or a person whose only income is charitable income (a **charitable person**) holds an investor interest, and each person who is not a listed person or a charitable person holds an investor interest of 20% or less of the total investor interests for the fund or trust.
+
+**Combining people and investor interests**
+
+(2) For the purposes of applying subsection (1)(d)(i) and (ii), if a person is associated with another person, they are treated as 1 person who holds their combined investor interests, if their combined investor interests total 5% or more of the total investor interests for the fund or trust. Subsection (3) overrides this subsection.
+
+**Exception to combining people and investor interests**
+
+(3) Subsection (2) does not apply to make 2 associated people into 1 person, or to combine investor interests of 2 associated persons, if 1 of them is a listed person.
+
+associated person , exempt income , group investment fund , income , investor class , investor interest , life insurance policies , life insurer , superannuation fund , unit trust
+
+<details><summary>Amendment history</summary>
+
+- Section EM 2: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5502528"></a>
+
+#### EM 3 What hedges does this subpart apply to?
+
+This subpart applies to a person's hedge (an **eligible hedge**) if [section EM 1](#DLM5502524) applies to the hedge, and the hedge––
+
+- (a) is a contract to conditionally or unconditionally acquire or dispose of foreign exchange in return for New Zealand currency, or is a swap with one leg denominated in a foreign currency and the other leg denominated in New Zealand currency; and
+- (b) is not an option; and
+- (c) is not entered into with an associated person; and
+- (d) has, under IFRSs, a fair value of zero when it is first entered into; and
+- (e) is subject to an election under [section EM 4](#DLM5502530).
+
+associated person , eligible hedge , hedge , IFRS
+
+<details><summary>Amendment history</summary>
+
+- Section EM 3: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5502530"></a>
+
+#### EM 4 Irrevocable elections
+
+**Elections**
+
+(1) This subpart applies to a person's eligible hedge, to the extent of their fair dividend rate hedge portion for the eligible hedge, if the person has made an election to apply this subpart under subsection (2) or (3).
+
+**Elections: specific**
+
+(2) For the purposes of subsection (1), for each eligible hedge, an election under this subsection must, unless subsection (3) applies, be made––
+
+- (a) when the hedge is first entered into; and
+- (b) when a hedge of the hedge is first entered into.
+
+**Election: general**
+
+(3) For the purposes of subsection (1), a general election under this subsection may be made before the eligible hedge or a hedge of the hedge is entered into, and that election will apply automatically to the relevant hedge when it is entered into.
+
+**Elections: effect irrevocable**
+
+(4) An election under this section is irrevocable and cannot be amended, except a general election under subsection (3) may be changed before a relevant hedge is entered into. The income and expenditure for the fair dividend rate hedge portion of the relevant hedge must be determined under this subpart.
+
+**Elections: effect on some or all**
+
+(5) The portion of a person's eligible hedge that is not a fair dividend rate hedge portion does not give rise to income and expenditure under this subpart, despite an election for the eligible hedge, and [subpart EW](#DLM1515229) (Financial arrangements rules) determines a person's income and expenditure for that portion.
+
+eligible hedge , fair dividend rate hedge portion , income
+
+<details><summary>Amendment history</summary>
+
+- Section EM 4: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5502532"></a>
+
+#### EM 5 Fair dividend rate hedge portions
+
+**Maximum calculated**
+
+(1) This section calculates the maximum fair dividend rate hedge portion for a person's eligible hedge.
+
+**Choice of fair dividend rate hedge portion: cannot be changed**
+
+(2) A person must, subject to the maximum calculated under this section, irrevocably choose the fair dividend rate hedge portion for a person's eligible hedge.
+
+**Choice of formulas**
+
+(3) A person may choose to use either subsections (4) and (5), or subsections (6) to (10), to calculate the maximum fair dividend rate hedge portions for all of the person's eligible hedges when the hedge is first entered into. They may not choose to use, for example, subsection (4) for some hedges and subsection (6) for other hedges.
+
+**First formula**
+
+(4) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of 100% and the amount, expressed as a percentage, calculated, using the formula in this subsection, when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is––
+
+|  |
+| --- |
+| 1.05 × (eligible currency assets + proxied currency assets) − FDR hedges amount |
+| calculation hedge amount. |
+
+**Definition of items in formula**
+
+(5) In the formula in subsection (4), all items are expressed in the calculation currency (*see*: **eligible currency assets**), and––
+
+- (a) **eligible currency assets** is the total market value of a person's assets described in [section EM 1(1)(a) and (b)](#DLM5502524) that are denominated in the same currency (the **calculation currency**) that the calculation hedge hedges:
+- (b) **proxied currency assets** is,––
+  - (i) unless subparagraph (ii) or (iii) applies, the total market value of a person's assets described in [section EM 1(1)(a) and (b)](#DLM5502524) that are denominated in a currency (the **proxied currency**) other than the calculation currency, if an eligible hedge that is denominated in the calculation currency acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and the calculation currency:
+  - (ii) zero, if the person has hedges denominated in the proxied currency:
+  - (iii) zero, if the person has a hedge, denominated in a currency other than the proxied currency or the calculation currency, that acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and that other currency:
+- (c) **FDR hedges amount** is the amount of calculation currency hedged by a person’s fair dividend rate hedge portions, but excluding the portion for the calculation hedge:
+- (d) **calculation hedge amount** is the amount of foreign currency that is hedged by the calculation hedge.
+
+**Second formula**
+
+(6) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of the amounts, expressed as percentages, calculated using the formula in this subsection and the formula in subsection (9), when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is––
+
+|  |  |  |
+| --- | --- | --- |
+| 1 − |  | non-eligible currency assets |
+|  | hedges amount. |  |
+
+**Definition of items in formula**
+
+(7) In the formula in subsection (6), all items are expressed in New Zealand currency, and––
+
+- (a) **non-eligible currency assets** is the total market value of a person's assets that:
+  - (i) are denominated in a foreign currency; and
+  - (ii) are not described in [section EM 1(1)(a) and (b)](#DLM5502524):
+- (b) **hedges amount** is the amount of foreign currency that is hedged by a person's hedges including the calculation hedge.
+
+**Exception for more than 100% non-eligible currency asset hedges**
+
+(8) If the maximum fair dividend rate hedge portion for the calculation hedge is less than zero, then the fair dividend rate hedge portion for the hedge is zero.
+
+**Formula for purposes of subsection (6)**
+
+(9) The formula for the purposes of subsection (6) is:
+
+|  |
+| --- |
+| 1.05 × eligible currency assets − FDR hedges amount |
+| current hedge amount. |
+
+**Definition of items in formula**
+
+(10) In the formula in subsection (9), all items are expressed in New Zealand currency, and––
+
+- (a) **eligible currency assets** is the total market value of a person's assets described in [section EM 1(1)(a) and (b)](#DLM5502524):
+- (b) **FDR hedges amount** is the amount of foreign currency hedged by a person’s fair dividend rate hedge portions, but excluding the portion for the calculation hedge:
+- (c) **current hedge amount** is the amount of foreign currency that is hedged by the calculation hedge.
+
+**Relationship with subject matter**
+
+(11) [Section EM 7](#DLM5502557) overrides this section.
+
+eligible hedge , fair dividend rate hedge portion , hedge , income
+
+<details><summary>Amendment history</summary>
+
+- Section EM 5: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5502550"></a>
+
+#### EM 6 Income and expenditure for fair dividend rate hedge portions
+
+**Using the formula to calculate income and expenditure**
+
+(1) A person uses the formula in subsection (2) for each valuation period described in subsection (3)(b) that this subpart applies to them. A positive amount from the formula is a person's income for their fair dividend rate hedge portions. A negative amount from the formula is a person's expenditure for their fair dividend rate hedge portions.
+
+**Formula**
+
+(2) The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is––
+
+|  |  |  |
+| --- | --- | --- |
+| FDR portions' value × 0.05 × |  | valuation period |
+|  | days in the year. |  |
+
+**Definition of items in formula**
+
+(3) In the formula,––
+
+- (a) **FDR portions' value** is the market value of a person's fair dividend rate hedge portions at the start of a relevant valuation period in New Zealand currency:
+- (b) **valuation period** is the number of days in whichever of the following periods is relevant:
+  - (i) the period described in [section EM 1(1)(a)(ii)](#DLM5502524):
+  - (ii) the unit valuation period described in [section EX 53](#DLM1515604) (Fair dividend rate method for unit-valuing funds and others by choice):
+- (c) **days in the year** is the number of days in the income year in which the relevant period falls.
+
+amount , fair dividend rate hedge portion , income , income year
+
+<details><summary>Amendment history</summary>
+
+- Section EM 6: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5502557"></a>
+
+#### EM 7 Quarterly test of fair dividend rate hedge portions
+
+**Quarterly FDR hedging ratio**
+
+(1) A person must use the first formula, in subsection (2), on the last day of a quarter of an income year, to calculate their quarterly FDR hedging ratio.
+
+**First formula**
+
+(2) The formula for calculating the person's quarterly FDR hedging ratio is––
+
+|  |
+| --- |
+| FDR hedges amount |
+| eligible currency assets. |
+
+**Definition of items in formula**
+
+(3) In the formula in subsection (2), all items are expressed in New Zealand currency, and––
+
+- (a) **FDR hedges amount** is the total amount of foreign currency that is hedged by a person’s fair dividend rate hedge portions:
+- (b) **eligible currency assets** is the total market value of a person's assets described in [section EM 1(1)(a) and (b)](#DLM5502524).
+
+**Second formula**
+
+(4) If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite [section EM 5](#DLM5502532), the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the last day of the quarter, is calculated using the formula––
+
+|  |  |
+| --- | --- |
+| 0.85 | × FDR hedge portion. |
+| quarterly FDR hedging ratio |  |
+
+**Definition of items in second formula**
+
+(5) In the formula in subsection (4),––
+
+- (a) **FDR hedge portion** is the fair dividend rate hedge portion of the relevant eligible hedge:
+- (b) **quarterly FDR hedging ratio** is the person's quarterly FDR hedging ratio for the relevant quarter.
+
+**Subpart not applied for over-hedging**
+
+(6) If a person's quarterly FDR hedging ratio is greater than 1.05 on the last day of 2 consecutive quarters, then this subpart will not apply to the person for the next 2 quarters. [Subpart EW](#DLM1515229) (Financial arrangements rules) applies.
+
+eligible hedge , fair dividend rate hedge portion , hedge , income year , person , quarterly FDR hedging ratio
+
+<details><summary>Amendment history</summary>
+
+- Section EM 7: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5502567"></a>
+
+#### EM 8 Some definitions
+
+In this subpart,––
+
+**Australian non-attributing shares** means a person's rights in a FIF in an income year if the rights––
+
+- (a) are a share in a company resident in Australia at all times in the year when the person holds a right in the company; and
+- (b) are not an attributing interest, because of the application of [section EX 31](#DLM1515516) (Exemption for ASX-listed Australian companies)
+
+**eligible hedge** means a hedge described in [section EM 3](#DLM5502528)
+
+**fair dividend rate hedge portion** means the percentage portion of the hedging of the foreign currency exchange rate movements in the value of a person's assets for an eligible hedge under this subpart
+
+**hedge**––
+
+- (a) means 1 or more related financial arrangements that a person enters into with the sole purpose and net effect of offsetting exposure to foreign currency exchange rate movements in the value of their assets, and **hedging** is the effect of holding a hedge for that purpose; and
+- (b) includes, in a hedge described in paragraph (a), a hedge of that hedge
+
+**investor interest** means––
+
+- (a) if the relevant entity is a company, a shareholding that gives the holder an entitlement to a distribution of the proceeds from the entity's investments; or
+- (b) if the relevant entity is not a company, an interest that, under the rules of the entity, gives the holder an entitlement to a proportion of the funds available for distribution of the proceeds from the entity's investments, and that distribution is the same as if the entity were a company and the holder were a shareholder in that company
+
+**quarterly FDR hedging ratio** means the ratio calculated using the formula in [section EM 7(2)](#DLM5502557).
+
+<details><summary>Amendment history</summary>
+
+- Section EM 8: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1515229"></a>
 
 ### Subpart EW Financial arrangements rules
@@ -29304,23 +31450,19 @@ excepted financial arrangement , financial arrangement
 
 <a id="DLM1515249"></a>
 
-#### EW 8 Election to treat certain excepted financial arrangements as financial arrangements
+#### EW 8 Some short-term agreements for sale and purchase acquired in business: election to treat as financial arrangements
+
+**Who this section applies to**
+
+(1) This section applies to a person carrying on a business of acquiring short-term agreements for sale and purchase for the purpose of collecting amounts owing, under the agreements, at the time of acquisition.
 
 **Election**
 
-(1) A person may choose to treat as financial arrangements all the excepted financial arrangements to which the person is a party that are described in any of [section EW 5(21) to (25)](#DLM1515242).
-
-**Election for class of short-term agreements**
-
-(2) A person may choose to treat a class of short-term agreements for sale and purchase as financial arrangements. The person must identify the class by—
-
-- (a) the currency that applies to the agreements; or
-- (b) the term of the agreements; or
-- (c) both the currency and the term.
+(2) The person may choose to treat all such acquired short-term agreements for sale and purchase as financial arrangements.
 
 **How election made**
 
-(3) The person makes an election by returning income derived or expenditure incurred under the chosen arrangements under the financial arrangements rules in their return of income.
+(3) The person makes an election by returning income derived or expenditure incurred under the acquired arrangements under the financial arrangements rules in their return of income.
 
 **How election revoked**
 
@@ -29328,11 +31470,23 @@ excepted financial arrangement , financial arrangement
 
 **Effect of revocation**
 
-(5) The revocation applies to financial arrangements the person enters into after the income year in which the notice is given.
+(5) The revocation applies to excepted financial arrangements the person enters into after the income year in which the notice is given.
 
 Commissioner , excepted financial arrangement , financial arrangement , financial arrangements rules , income , income year , notice , return of income , short-term agreement for sale and purchase
 
 2004 No 35 s [EW 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EW 8 heading: replaced (with effect on 27 September 2012), on 17 July 2013, by [section 50(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EW 8(1) heading: replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by section 50(2) and (3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013, in a return of income received by the Commissioner before that date or under a determination or binding ruling made by the Commissioner before that date), on 17 July 2013, by [section 50(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EW 8(1): replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by section 50(2) and (3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013, in a return of income received by the Commissioner before that date or under a determination or binding ruling made by the Commissioner before that date), on 17 July 2013, by [section 50(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EW 8(2) heading: replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by section 50(2) and (3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013, in a return of income received by the Commissioner before that date or under a determination or binding ruling made by the Commissioner before that date), on 17 July 2013, by [section 50(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EW 8(2): replaced (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by section 50(2) and (3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013, in a return of income received by the Commissioner before that date or under a determination or binding ruling made by the Commissioner before that date), on 17 July 2013, by [section 50(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EW 8(3): amended (with effect on 27 September 2012 and applying for a person and an excepted financial arrangement on and after that date, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by section 50(2) and (3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013, in a return of income received by the Commissioner before that date or under a determination or binding ruling made by the Commissioner before that date), on 17 July 2013, by [section 50(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EW 8(5): amended (with effect on 1 April 2008), on 17 July 2013, by [section 50(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256332) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 ### Application of financial arrangements rules
 
@@ -33106,7 +35260,7 @@ accounting period , attributable FIF income method , CFC , deductible foreign eq
 - (db) [section CW 9](#DLM1513146) (Dividend derived from foreign company):
 - (dc) [section CW 10](#DLM1513148) (Dividend within New Zealand wholly-owned group:
 - (e) [section CW 40(1)](#DLM1513267) (Local and regional promotion bodies):
-- (f) [sections DO 1](#DLM1513915) (Enhancements to land, except trees) and [DO 2](#DLM1513917) (Erosion and shelter plantings):
+- (f) [sections DO 1](#DLM1513915) (Enhancements to land) and [DO 2](#DLM1513917) (Plantings for erosion, shelter, and water protection purposes):
 - (g) [sections EW 9](#DLM1515252) (Persons to whom financial arrangements rules apply) and [EW 11(b)](#DLM1515256) (What financial arrangements rules do not apply to):
 - (h) [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation):
 - (i) [section GB 5](#DLM1516884) (Arrangements involving trust beneficiaries):
@@ -33245,6 +35399,8 @@ absolute value , accounting period , adjusted tax value , amount , annual gross 
 - Section EX 21(7): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(13)(db): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(13)(dc): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(13)(f): amended (with effect on 1 April 2011), on 17 July 2013, by [section 51(a)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166020) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 21(13)(f): amended (with effect on 1 April 2011), on 17 July 2013, by [section 51(b)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166020) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 21(15): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 161(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(15): amended (with effect on 1 April 2008), on 6 October 2009, by [section 161(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(16) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 161(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -34837,7 +36993,7 @@ net attributable FIF income or loss × income interest.
 
 (4C) A foreign company making payments to a FIF meets the requirements of this subsection if—
 
-- (a) the person uses the attributable FIF income method for the foreign company; and
+- (a) the person uses the attributable FIF income method for the foreign company or would be able to use that method in the absence of [section EX 35](#DLM1515530); and
 - (b) the foreign company, if it were a CFC, would be a non-attributing active CFC under [section EX 21B(2)](#DLM2550747) in the absence of [section EX 20B(5)(c)(i), (7)(c), and (12)(a)](#DLM2547211); and
 - (c) a group of persons holds total voting interests of more than 50% in the FIF and in the foreign company; and
 - (d) the FIF and the foreign company each have a taxed FIF connection with the same country or territory.
@@ -34912,7 +37068,7 @@ interest × FIF’s FIF income or loss.
 
 (12) Subsection (10) also applies if the amount of FIF loss is more than any corresponding economic loss suffered by the person, whether because of the application of the rules for calculating the person’s income interest or any other reason.
 
-accounting period , attributable FIF income method , amount , attributed CFC income , attributing interest , CFC , FIF , FIF income , FIF loss , foreign company , income interest , income tax , loss , net attributable CFC income , net attributable FIF income , non-attributing active CFC , non-complying trust , non-resident , NZIAS 28 , NZIAS 31 , NZIAS 39 , quarter , tax , taxable distribution taxed FIF relationship, voting interest
+accounting period , attributable FIF income method , amount , attributed CFC income , attributing interest , CFC , FIF , FIF income , FIF loss , foreign company , income interest , income tax , loss , net attributable CFC income , net attributable FIF income , non-attributing active CFC , non-complying trust , non-resident , NZIAS 28 , NZIAS 31 , NZIAS 39 , quarter , tax , taxable distribution , taxed FIF relationship , voting interest
 
 2004 No 35 s [EX 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -34927,6 +37083,7 @@ accounting period , attributable FIF income method , amount , attributed CFC inc
 - Section EX 50(4B): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(4C) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(4C): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50(4C)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by [section 52(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256333) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 50(5)(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(5)(c): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 50(7B) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -36036,7 +38193,7 @@ accounting period , accounting profits method , attributable FIF income method ,
 (2) The person is treated as having—
 
 - (a) disposed of the interest to an unrelated person immediately before the start of the first accounting period to which the new method applies; and
-- (b) reacquired it immediately after the start of the period; and
+- (b) reacquired the interest at the start of the period; and
 - (c) received for the disposal and paid for the reacquisition an amount equal to the interest’s market value at the time.
 
 **Changes from comparative value method or fair dividend rate method to cost method or deemed rate of return method**
@@ -36044,7 +38201,7 @@ accounting period , accounting profits method , attributable FIF income method ,
 (3) If a person holding an attributing interest in a FIF changes from either of the comparative value method and the fair dividend rate method to either of the cost method and the deemed rate of return method for calculating FIF income or loss from the interest, the person is treated as having—
 
 - (a) disposed of the interest to an unrelated person immediately before the start of the first income year to which the new method applies; and
-- (b) reacquired it immediately after the start of the income year; and
+- (b) reacquired the interest at the start of the income year; and
 - (c) received for the disposal and paid for the reacquisition an amount equal to the interest’s market value at the time of the disposal.
 
 **Changes from cost method or deemed rate of return method to comparative value method or fair dividend rate method**
@@ -36052,7 +38209,7 @@ accounting period , accounting profits method , attributable FIF income method ,
 (4) If a person holding an attributing interest in a FIF changes from either of the cost method or the deemed rate of return method to either of the comparative value method or fair dividend rate method for calculating FIF income or loss from the interest, the person is treated as having—
 
 - (a) disposed of the interest to an unrelated person immediately before the start of the first income year to which the new method applies; and
-- (b) reacquired it immediately after the start of the income year; and
+- (b) reacquired the interest at the start of the income year; and
 - (c) received for the disposal and paid for the reacquisition an amount equal to,—
   - (i) for a person changing from the cost method, what would have been the interest’s opening value under [section EX 56](#DLM1515660) if the person had applied the cost method for the income year; or
   - (ii) for a person changing from the deemed rate of return method, the interest’s closing book value under [section EX 55(7)](#DLM1515639) for the preceding income year.
@@ -36073,6 +38230,9 @@ accounting period , accounting profits method , amount , attributable FIF income
 
 - Section EX 63(1)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 42(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324047) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 63(1)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 42(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324047) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 63(2)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by [section 53(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256334) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 63(3)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by [section 53(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256334) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 63(4)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by [section 53(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256334) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 63(5) heading: added, on 1 April 2008, by [section 399](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172543) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 63(5): added, on 1 April 2008, by [section 399](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172543) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 63 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 42(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324047) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -36755,7 +38915,7 @@ amount , assessment , attributable FIF income method , attributed CFC income , a
 
 (12) A notice to the Commissioner under this section must be given in the form and by the means prescribed by the Commissioner.
 
-attributable FIF income method , attributed CFC loss , CFC , Commissioner , elective attributing CFC , elective attributing FIF , FIF , income interest , income year , net attributable FIF loss , non-attributing active CFC non-attributing active FIF, non-attributing Australian CFC , notice
+attributable FIF income method , attributed CFC loss , CFC , Commissioner , elective attributing CFC , elective attributing FIF , FIF , income interest , income year , net attributable FIF loss , non-attributing active CFC , non-attributing active FIF , non-attributing Australian CFC , notice
 
 <details><summary>Amendment history</summary>
 
@@ -37702,7 +39862,7 @@ life risk claims incurred + life risk claims reported <br>+ risk margin.
 - (b) **life risk claims reported** is the present values (gross) of the life risk components of claims reported but not yet paid. The life risk components must take into account the probability of the claims being paid, and future expenses for administering the claims, but the present values (gross) of relevant life reinsurance claims must be subtracted from the total:
 - (c) **risk margin** is the appropriate margin for the life risk components of claims described in paragraph (a) or (b), to the extent to which the margin is actuarially determined, reflects the uncertainty of the estimates that arise from the use of the relevant best estimate assumptions, and is not already included in the life risk components of the claims.
 
-amount , best estimate assumptions , claim , class of policies , income year , life insurer , life reinsurance , life risk , life risk component mortality profit, present value (gross)
+amount , best estimate assumptions , claim , class of policies , income year , life insurer , life reinsurance , life risk , life risk component , mortality profit , present value (gross)
 
 <details><summary>Amendment history</summary>
 
@@ -41106,7 +43266,7 @@ actuarial reserves , amount , claim , income year , life insurance policy , life
 - (b) on the assumption that the life insured died at the start of the income year; and
 - (c) using the same assumptions and bases of calculation as are used to calculate the life insurer’s actuarial reserves for the income year.
 
-actuarial reserves , income year , life insurance policy , life insured , life insurer payment, present value (net)
+actuarial reserves , income year , life insurance policy , life insured , life insurer , payment , present value (net)
 
 <details><summary>Amendment history</summary>
 
@@ -41134,7 +43294,7 @@ actuarial reserves , income year , life insurance policy , life insured , life i
 - (b) on the assumption that the life insured survived to the date or age; and
 - (c) using the same assumptions and bases of calculation as are used to calculate the life insurer’s actuarial reserves for the income year.
 
-actuarial reserves , income year , life insurance policy , life insured , life insurer , pay payment, present value (net)
+actuarial reserves , income year , life insurance policy , life insured , life insurer , pay , payment , present value (net)
 
 <details><summary>Amendment history</summary>
 
@@ -41337,6 +43497,150 @@ actuarial reserves , amount , dispose , early life regime application day , inco
 
 - Section EZ 63: added, on 30 June 2010, by [section 200](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178535) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EZ 63 list of defined terms **portfolio-listed company**: repealed (with effect on 30 June 2010), on 2 November 2012, by [section 66](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985856) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
+### Restructuring under New Zealand Railways Corporation Restructuring Act 1990
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 54](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256335) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5505261"></a>
+
+#### EZ 64 New Zealand Railways Corporation restructure: purpose and initial amounts for tax purposes
+
+**Purpose**
+
+(1) The purpose of this section, [sections CW 65](#DLM5490880), [EZ 65 to EZ 67](#DLM5505263), and [YC 18C](#DLM5522756) (which relate to the New Zealand Railways Corporation restructure) is to ensure that the Railways vesting gives rise to no tax consequences other than those necessary to account for the vesting of the Railways assets and liabilities from a public authority to a state enterprise. The treatments of KiwiRail Holdings Limited, New Zealand Railways Corporation, and associated companies in those sections also applies for the purposes of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
+
+**Depreciation**
+
+(2) For a Railways asset that is depreciable property, KiwiRail Holdings Limited calculates, on and after 31 December 2012, depreciation recovery income and deductions for amounts of depreciation loss as if KiwiRail Holdings Limited had acquired the asset on 31 December 2012 for the amount recorded in a schedule prepared by KiwiRail Holdings Limited for the purposes of this section.
+
+**Financial arrangements: consideration**
+
+(3) KiwiRail Holdings Limited is treated as––
+
+- (a) paying an amount of consideration, for a Railways asset that is a financial arrangement, equal to the amount recorded in KiwiRail Holdings Limited's financial accounts for that arrangement on 31 December 2012:
+- (b) being paid an amount of consideration, for a Railways liability that is a financial arrangement, equal to the amount recorded in KiwiRail Holdings Limited's financial accounts for that arrangement on 31 December 2012.
+
+**Financial arrangements: overrides**
+
+(4) [Sections EW 38](#DLM1515326), [EW 42](#DLM1515335), and [GB 21](#DLM1516953) (which relate to financial arrangements) do not apply for the Railways vesting.
+
+amount , assessable income , associate , company , consideration , depreciation loss , depreciable property , depreciation recovery income , financial arrangement , pay , public authority , Railways assets and liabilities , Railways vesting , state enterprise
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 64: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 54](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256335) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5505263"></a>
+
+#### EZ 65 Expenditure or loss incurred, and amounts derived
+
+**Expenditure or loss incurred, and amounts derived**
+
+(1) KiwiRail Holdings Limited and New Zealand Railways Corporation are treated as the same person for the period prior to and including 31 December 2012 for the purpose of determining the following:
+
+- (a) whether a deduction is allowed for an amount of expenditure or loss incurred by KiwiRail Holdings Limited in connection with the Railways assets or liabilities:
+- (b) the amount of any deduction of KiwiRail Holdings Limited in connection with the Railways assets or liabilities:
+- (c) whether an amount derived by KiwiRail Holdings Limited in connection with the Railways assets or liabilities is income:
+- (d) the amount of any income of KiwiRail Holdings Limited in connection with the Railways assets or liabilities.
+
+**Treatment of New Zealand Railways Corporation**
+
+(2) For the purposes of subsection (1), New Zealand Railways Corporation is treated as if it was a company that was not a public authority.
+
+amount , company , deduction , income , public authority , Railways assets and liabilities
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 65: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 54](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256335) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5505265"></a>
+
+#### EZ 66 Prepayments
+
+**Deduction**
+
+(1) KiwiRail Holdings Limited has, for the 2012–13 income year, a deduction under [section DB 50](#DLM1513728) (Adjustment for prepayments) for an unexpired portion that is connected with a Railways asset or liability, as described in subsection (2).
+
+**Unexpired portion**
+
+(2) For the purposes of subsection (1), the **unexpired portion** is the unexpired portion that New Zealand Railways Corporation would have had by applying [section EA 3(4) to (7)](#DLM1514272) (Prepayments) on 30 December 2012 to an amount of expenditure incurred by New Zealand Railways Corporation in connection with a Railways asset or liability, treating––
+
+- (a) 30 December 2012 as the end of an income year; and
+- (b) New Zealand Railways Corporation as a taxpayer with a deduction for the expenditure, if that expenditure is described in [section EA 3(1)](#DLM1514272).
+
+**Future application of section EA 3**
+
+(3) For the 2012–13 income year and later income years, [section EA 3](#DLM1514272) applies to KiwiRail Holdings Limited as if it had been allowed a deduction for expenditure to which subsection (1) applies.
+
+deduction , income year , Railways asset , Railways liability , taxpayer
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 66: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 54](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256335) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5505267"></a>
+
+#### EZ 67 Leased assets
+
+**Allocation of expenditure**
+
+(1) KiwiRail Holdings Limited calculates, for the 2012–13 income year, an expenditure allocation under [section EJ 10](#DLM1515118) (Personal property lease payments) for a personal property lease payment that is connected with a Railways asset or liability as if 31 December were the start of the 2012–13 income year.
+
+**Future application of section EJ 10**
+
+(2) For the 2013–14 income year and later income years, [section EJ 10](#DLM1515118) applies to KiwiRail Holdings Limited as if, for the period up to and including 31 December 2012, New Zealand Railways Corporation and KiwiRail Holdings Limited were the same person.
+
+deduction , income year , personal property lease payment , Railways assets and liabilities
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 67: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 54](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256335) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM5505269"></a>
+
+#### EZ 68 Definitions
+
+In [sections EZ 64 to EZ 67](#DLM5505261),––
+
+**asset**––
+
+- (a) means property of any kind, whether or not situated in New Zealand, whether tangible or intangible, real or personal, corporeal or incorporeal, and whether or not subject to rights; and
+- (b) includes––
+  - (i) land, including legal and equitable rights of occupation of land or buildings:
+  - (ii) buildings, vehicles, plant equipment, machinery, fixtures and fittings, and legal and equitable rights in them:
+  - (iii) choses in action and money:
+  - (iv) legal and equitable rights of any kind, and applications, objections, submissions, and appeals in respect of those rights:
+  - (v) intellectual property and applications pending for intellectual property:
+  - (vi) goodwill, and any business undertaking
+
+**legal and equitable rights** includes all rights, powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, defences, immunities, claims, and equities of any kind, whether arising from, accruing under, created or evidenced by, or the subject of, an instrument or otherwise, and whether liquidated or unliquidated, actual, contingent, or prospective
+
+**liabilities** means liabilities, debts, charges, duties, and obligations of every description, whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere
+
+**Railways assets and liabilities** means assets and liabilities, or parts of assets and liabilities, as the case may be, specified in an Order in Council made under the [New Zealand Railways Corporation Restructuring Act 1990](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630), and **Railways assets** and **Railways liabilities** have corresponding meanings
+
+**Railways vesting** means the vesting of the Railways assets and liabilities in KiwiRail Holdings Limited on 31 December 2012 in accordance with the [New Zealand Railways Corporation Restructuring Act 1990](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630).
+
+asset , land , legal and equitable rights , liabilities , New Zealand , Railways assets and liabilities , Railways vesting
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 68: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 54](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256335) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -42394,24 +44698,15 @@ amount , business , herd scheme , income year , settlement of relationship prope
 
 #### FB 15 Specified livestock valued under herd scheme
 
-**When this section applies**
+If specified livestock is transferred on a settlement of relationship property and the specified livestock is valued under the herd scheme by the transferor, then [sections EC 4B](#DLM5498089) and [EC 4C](#DLM5498096) apply.
 
-(1) This section applies for the purposes of [sections EC 8 to EC 26](#DLM1514359) (which relate to the valuation of specified livestock) when—
+herd scheme , settlement of relationship property , specified livestock
 
-- (a) specified livestock is transferred on a settlement of relationship property and the transferor—
-  - (i) used the livestock in the carrying on of a business; and
-  - (ii) held the livestock at the start of the year of transfer; and
-- (b) the value of the livestock is determined under the herd scheme—
-  - (i) by the transferor at the end of the income year before the year of transfer; and
-  - (ii) by the transferee at the end of the year of transfer.
+<details><summary>Amendment history</summary>
 
-**Transfer at national average market value**
+- Section FB 15: replaced (with effect on 28 March 2012), on 17 July 2013, by [section 55](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256359) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-(2) The transfer is treated as a disposal and acquisition for an amount equal to the national average market value of the livestock for the year of transfer. If the transferor adopted a herd value ratio, the amount is equal to the national average market value of the livestock for the year of transfer multiplied by the herd value ratio applying in the income year before the year of transfer.
-
-amount , business , herd scheme , herd value ratio , income year , market value , national average market value , settlement of relationship property , specified livestock , year of transfer
-
-2004 No 35 s [FF 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
 
 <a id="DLM1516359"></a>
 
@@ -43966,7 +46261,7 @@ equity value − adjustments 1 to 11.
 
 (15) For the purposes of this section, if a component of an item described in adjustments 1 to 10 is a component of 1 or more other adjustment items, the value of the component is counted once only at its highest value.
 
-amount , associated person , business , company , comparative value method , cost method CTR credit, deduction , deemed rate of return method , depreciable property , direct voting interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , film , film right , financial arrangement , financial value , fixed establishment , fixed-rate share , grey list company , group funding debt , income year , interest , loan , loss balance , measurement period , New Zealand , New Zealand banking group , New Zealand net equity , non-resident , non-resident company , notional offshore investment amount , pay , proportional-stapling company , recognised exchange , reporting bank , resident in New Zealand , revenue account property , share , shareholder , stapled , stapled debt security , tax , tax loss
+amount , associated person , business , company , comparative value method , cost method , CTR credit , deduction , deemed rate of return method , depreciable property , direct voting interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , film , film right , financial arrangement , financial value , fixed establishment , fixed-rate share , grey list company , group funding debt , income year , interest , loan , loss balance , measurement period , New Zealand , New Zealand banking group , New Zealand net equity , non-resident , non-resident company , notional offshore investment amount , pay , proportional-stapling company , recognised exchange , reporting bank , resident in New Zealand , revenue account property , share , shareholder , stapled , stapled debt security , tax , tax loss
 
 2004 No 35 s [FG 8G(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -45885,7 +48180,7 @@ amalgamated company , amalgamation , company , consolidated group , FDP account 
 - (d) it is incorporated in New Zealand or carrying on a business in New Zealand through a fixed establishment; and
 - (e) it is not, by the law of another country or territory, liable to income tax in that country or territory through domicile, residence, or place of incorporation; and
 - (f) when subsection (2) or (4) applies, it meets the relevant conditions; and
-- (g) subsections (5) and (6) do not apply to it.
+- (g) subsection (6) does not apply to it.
 
 **Restriction when company of certain type**
 
@@ -45907,7 +48202,7 @@ amalgamated company , amalgamation , company , consolidated group , FDP account 
 
 **LAQCs**
 
-(5) A company is not eligible to be part of a consolidated group if it is an LAQC.
+(5) *\[Repealed\]*
 
 **Anti-avoidance measure**
 
@@ -45916,16 +48211,20 @@ amalgamated company , amalgamation , company , consolidated group , FDP account 
 - (a) are subject to an arrangement, or to a series of related or connected arrangements; or
 - (b) have rights attaching to them extinguished or altered directly or indirectly by any means.
 
-arrangement , business , company , consolidated group , consolidation rules , exempt income , fixed establishment , foreign company , grandparented consolidated company , income , income tax LAQC, mining company , New Zealand , non-standard balance date , qualifying company , resident in New Zealand , share
+arrangement , business , company , consolidated group , consolidation rules , exempt income , fixed establishment , foreign company , grandparented consolidated company , income , income tax , mining company , New Zealand , non-standard balance date , qualifying company , resident in New Zealand , share
 
-2004 No 35 ss [FD 3(b)-(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “eligible company”
+2004 No 35 ss [FD 3(b)–(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “eligible company”
 
 <details><summary>Amendment history</summary>
 
 - Section FM 31(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 232(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178550) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 31(1)(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 67(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324082) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FM 31(1)(g): amended, on 17 July 2013, by [section 56](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256362) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FM 31(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 232(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178550) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 31(5) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FM 31(5): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FM 31 list of defined terms **income tax**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 232(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178550) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 31 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -46244,7 +48543,7 @@ company , further income tax , imputation credit account , imputation group
 - (d) it is required to maintain an imputation credit account under [section OB 1](#DLM1518696) (General rules for companies with imputation credit accounts), or chooses to maintain an account under [section OB 2](#DLM1518700) (Australian companies with imputation credit accounts); and
 - (e) if it is a company that is part of a consolidated group, it meets the criteria set out in subsection (2); and
 - (f) if it is a qualifying company or a mining company, it meets the condition set out in subsection (3); and
-- (g) subsections (4) and (5) do not apply to it.
+- (g) subsection (5) does not apply to it.
 
 **Consolidated group companies**
 
@@ -46262,7 +48561,7 @@ company , further income tax , imputation credit account , imputation group
 
 **LAQCs**
 
-(4) A company is not eligible to be part of an imputation group if it is an LAQC.
+(4) *\[Repealed\]*
 
 **Anti-avoidance measure**
 
@@ -46271,9 +48570,18 @@ company , further income tax , imputation credit account , imputation group
 - (a) are subject to an arrangement or to a series of related or connected arrangements; or
 - (b) have rights attaching to them extinguished or altered, either directly or indirectly, by any means.
 
-arrangement , company , consolidated group , double tax agreement , imputation credit account , imputation group , imputation rules LAQC, mining company , New Zealand , qualifying company , resident in Australia , resident in New Zealand , wholly-owned group
+arrangement , company , consolidated group , double tax agreement , imputation credit account , imputation group , imputation rules , mining company , New Zealand , qualifying company , resident in Australia , resident in New Zealand , wholly-owned group
 
 2004 No 35 s [FDA 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FN 4(1)(g): amended, on 17 July 2013, by [section 57](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256363) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FN 4(4) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FN 4(4): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FN 4 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1516754"></a>
 
@@ -46548,7 +48856,7 @@ amalgamation rules
 - (b) is not treated under, and for the purposes of, a double tax agreement as resident in another country; and
 - (c) is not a company that derives only exempt income, except income exempt under [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148) (which relate to income from equity); and
 - (d) if the amalgamated company is a qualifying company, it meets the condition in subsection (2); and
-- (e) if the amalgamated company is a loss-attributing qualifying company (LAQC), it meets the condition in subsection (3).
+- (e) *\[Repealed\]*
 
 **Qualifying companies**
 
@@ -46556,7 +48864,7 @@ amalgamation rules
 
 **LAQCs**
 
-(3) If the amalgamated company is an LAQC immediately after the amalgamation, each of the amalgamating companies must be an LAQC at the time of the amalgamation.
+(3) *\[Repealed\]*
 
 **Companies deriving exempt income**
 
@@ -46566,13 +48874,17 @@ amalgamation rules
 
 (5) Even if they meet the requirements of subsection (1), the companies may choose that the amalgamation will not be treated as a resident’s restricted amalgamation by notifying the Commissioner in the way set out in [section 75](../1994/166-tax-administration-act-1994.md#DLM352101) of the Tax Administration Act 1994.
 
-amalgamated company , amalgamating company , amalgamation , amalgamation rules , Commissioner , company , council-controlled organisation , double tax agreement , exempt income LAQC, local authority , New Zealand , notify , qualifying company , resident in New Zealand , resident’s restricted amalgamation
+amalgamated company , amalgamating company , amalgamation , amalgamation rules , Commissioner , company , council-controlled organisation , double tax agreement , exempt income , local authority , New Zealand , notify , qualifying company , resident in New Zealand , resident’s restricted amalgamation
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “qualifying amalgamation”
 
 <details><summary>Amendment history</summary>
 
 - Section FO 3(1)(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 68(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324083) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FO 3(1)(e): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FO 3(3) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FO 3(3): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FO 3 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -47512,7 +49824,7 @@ company , continuity provisions , dispose , option , share , trustee
 
 - (a) a share in a company has been subject to an arrangement at a time; and
 - (b) the arrangement allows the company or another company (the **relevant company**) to be a qualifying company at the time; and
-- (c) a purpose of the arrangement is to defeat the intent and application of [subpart HA](#DLM1517126) (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)).
+- (c) a purpose of the arrangement is to defeat the intent and application of [subpart HA](#DLM1517126) (Qualifying companies (QC)).
 
 **Company treated as not qualifying company**
 
@@ -47521,6 +49833,12 @@ company , continuity provisions , dispose , option , share , trustee
 arrangement , company , qualifying company , share
 
 2004 No 35 s [GC 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 6(1)(c): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 ### Arrangements involving controlled foreign companies
 
@@ -48111,11 +50429,17 @@ close company , company , director , dividend , effective look-through interest 
 - (g) in the case of a contract of partnership, each partner has—
   - (i) real control over their share of profits under the contract; and
   - (ii) real liability for their share of losses under the contract; and
-- (h) no part of the income or share of profits derived by the relative, or company of which the relative is a shareholder or director, is a gift for the purposes of the Estate and Gift Duties Act 1968.
+- (h) no part of the income or share of profits derived by the relative, or company of which the relative is a shareholder or director, is either a disposition without fully adequate consideration in money or money's worth passing to the person making the disposition or a disposition that any part of does not have fully adequate consideration in money or money's worth passing to the person making the disposition.
 
 director , income , loss , shareholder , year
 
 2004 No 35 s [GD 3(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 24(2)(h): replaced (with effect on 1 October 2011), on 17 July 2013, by [section 58](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256364) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1516963"></a>
 
@@ -48916,7 +51240,7 @@ arrangement , Commissioner
 (2) For the purposes of subsection (1)(b), the following amounts are disregarded:
 
 - (a) a deduction under [section GB 46](#DLM1517046):
-- (b) a tax loss component of a loss-attributing qualifying company (LAQC) to the extent to which it is attributed to shareholders under [section HA 20](#DLM1517180) (Attribution of tax losses):
+- (b) *\[Repealed\]*
 - (c) an amount of income under [section GB 46](#DLM1517046).
 
 **Some definitions**
@@ -48943,13 +51267,15 @@ arrangement , Commissioner
 
 **relevant balance date** means the balance date, or the latest balance date, of the participant and affected associates that ends the assessment period.
 
-acceptable property , affected associate , arrangement , arrangement property , assessable income , assessment period , deduction , direct voting interest , dispose , employment income , FIF rules , foreign company , income , income year LAQC, limited-recourse amount , limited-recourse loan , relevant balance date , share , shareholder , tax loss component
+acceptable property , affected associate , arrangement , arrangement property , assessable income , assessment period , deduction , direct voting interest , dispose , employment income , FIF rules , foreign company , income , income year , limited-recourse amount , limited-recourse loan , relevant balance date , share , shareholder , tax loss component
 
 2004 No 35 s [GC 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section GB 45(2)(b): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section GB 45(3) **acceptable property**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 241](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400578) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 45 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -48963,9 +51289,9 @@ acceptable property , affected associate , arrangement , arrangement property , 
 
 - (a) an arrangement of the type described in [section GB 45](#DLM1517034) is made; and
 - (b) a person (the **participant**) is a party to the arrangement or affected by it; and
-- (c) the participant is not an LAQC; and
+- (c) *\[Repealed\]*
 - (d) the participant has, for an income year, a total amount of deductions from the arrangement that is more than their total amount of assessable income from the arrangement, having regard to the rules in subsection (6); and
-- (e) the participant considered together with their affected associates, excluding an LAQC that has a tax loss from the arrangement for the income year, has for the income year a total amount of deductions from the arrangement that is more than their total amount of assessable income from the arrangement, having regard to the rules in subsection (6); and
+- (e) the participant considered together with their affected associates has for the income year a total amount of deductions from the arrangement that is more than their total amount of assessable income from the arrangement, having regard to the rules in subsection (6); and
 - (f) on the balance date, or the latest balance date, of the participant and affected associates for the income year, the arrangement involves a limited-recourse loan in relation to which the participant or an affected associate of the participant is a borrower.
 
 **Income for participant**
@@ -48984,7 +51310,7 @@ acceptable property , affected associate , arrangement , arrangement property , 
 - (a) **participant’s excess deductions** is the amount of excess deductions of the participant for the income year described in subsection (1)(d):
 - (b) **total individual excess deductions** is the amount, for the income year, by which the total deductions from the arrangement are more than the total assessable income from the arrangement, having regard to the rules in subsection (6), for the group that consists of—
   - (i) the participant; and
-  - (ii) each affected associate of the participant who is not an LAQC and who has, for the income year, a total amount of deductions from the arrangement that is more than their total assessable income from the arrangement, having regard to the rules in subsection (6):
+  - (ii) each affected associate of the participant who has, for the income year, a total amount of deductions from the arrangement that is more than their total assessable income from the arrangement, having regard to the rules in subsection (6):
 - (c) **total ineligible amount** is the lesser of—
   - (i) the total individual excess deductions for the group and the income year as described in subsection (1)(e); and
   - (ii) the total limited-recourse amount that, on the balance date or the latest balance date of the participant and the affected associates, the participant and the affected associates have an undischarged obligation to repay as part of or for the purposes of the arrangement.
@@ -49008,12 +51334,22 @@ acceptable property , affected associate , arrangement , arrangement property , 
 
 - (a) a deduction of a person includes—
   - (i) a deduction under subsection (4); and
-  - (ii) a deduction under [section HA 20](#DLM1517180) (Attribution of tax losses); and
+  - (ii) *\[Repealed\]*
 - (b) income of a person excludes an amount of income arising under subsection (2).
 
-arrangement , assessable income , associated person , deduction , income year LAQC, limited-recourse amount , limited-recourse loan , tax loss
+arrangement , assessable income , associated person , deduction , income year , limited-recourse amount , limited-recourse loan , tax loss
 
 2004 No 35 s [GC 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 46(1)(c): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GB 46(1)(e): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GB 46(3)(b)(ii): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GB 46(6)(a)(ii): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GB 46 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1517054"></a>
 
@@ -49028,12 +51364,19 @@ arrangement , assessable income , associated person , deduction , income year LA
 (2) The deductions and assessable income from an arrangement for each person in a group of persons, and the cost of property that is held by each person in the group as part of the arrangement, are calculated using the proportionate method in accordance with generally accepted accounting practice for partnerships, if the group is any of—
 
 - (a) persons who are a partnership and the partners in a partnership:
-- (b) a joint venture and the partners in the joint venture:
-- (c) an LAQC and the shareholders in the LAQC.
+- (b) a joint venture and the partners in the joint venture.
+- (c) *\[Repealed\]*
 
-arrangement , assessable income , deduction , generally accepted accounting practice LAQC, shareholder
+arrangement , assessable income , deduction , generally accepted accounting practice , shareholder
 
 2004 No 35 s [GC 29(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 47(2)(c): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GB 47 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1517056"></a>
 
@@ -49043,7 +51386,7 @@ arrangement , assessable income , deduction , generally accepted accounting prac
 
 (1) For an arrangement, a person is an **affected associate** of another person if each person is a party to the arrangement or is affected by the arrangement, and—
 
-- (a) 1 person is an LAQC and the other person is a shareholder in the LAQC; or
+- (a) *\[Repealed\]*
 - (b) the persons are associated persons.
 
 **Limited-recourse amount**
@@ -49065,18 +51408,20 @@ arrangement , assessable income , deduction , generally accepted accounting prac
   - (ii) a person who is neither a New Zealand resident nor carrying on business in New Zealand through a fixed establishment in New Zealand:
 - (e) if the lender is an associated person of the borrower, the lender obtains the money under an arrangement that meets the requirements of paragraphs (a) to (c).
 
-affected associate , arrangement , associated person , excepted financial arrangement , financial arrangement , fixed establishment LAQC, limited-recourse amount , limited-recourse loan , listed company , money , resident in New Zealand
+affected associate , arrangement , associated person , excepted financial arrangement , financial arrangement , fixed establishment , limited-recourse amount , limited-recourse loan , listed company , money , resident in New Zealand
 
 2004 No 35 s [GC 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section GB 48(1)(a): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section GB 48(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 242(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400580) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48(3)(d): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 242(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400580) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48(3)(e): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 242(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400580) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48 list of defined terms **1973 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48 list of defined terms **1990 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -49314,6 +51659,10 @@ attributing interest , comparative value method , cost method , deemed rate of r
 - (c) the lessee uses the property in deriving income; and
 - (d) no rent is payable, or the Commissioner considers that the rent is less than adequate.
 
+**When this section does not apply**
+
+(1B) This section does not apply when the property is an asset to which [subpart DG](#DLM5494500) (Expenditure related to use of certain assets) applies.
+
 **Types of leases**
 
 (2) The following types of leases are subject to this section:
@@ -49349,14 +51698,17 @@ attributing interest , comparative value method , cost method , deemed rate of r
 
 **rent** includes a premium or other consideration for the lease.
 
-Commissioner , company , income , lease , related company , relative , rent
+asset , Commissioner , company , income , lease , related company , relative , rent
 
 2004 No 35 s [GD 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section GC 5(1): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 48(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819633) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section GC 5(1B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 59(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166021) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GC 5(1B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 59(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166021) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section GC 5(5) **related company**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 245(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400584) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 5 list of defined terms **asset**: inserted (with effect on 1 April 2013), on 17 July 2013, by [section 59(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166021) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -49671,7 +52023,13 @@ associated person , trading stock
 
 <a id="DLM1517126"></a>
 
-### Subpart HA Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)
+### Subpart HA Qualifying companies (QC)
+
+<details><summary>Amendment history</summary>
+
+- Subpart HA heading: amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 ### Introductory provisions
 
@@ -49692,7 +52050,7 @@ associated person , trading stock
 
 **Requirements for loss-attributing qualifying companies**
 
-(3) A loss-attributing qualifying company must be a qualifying company, and must meet the shareholding requirements of [section HA 10](#DLM1517149).
+(3) *\[Repealed\]*
 
 **Income year or part-year**
 
@@ -49700,13 +52058,13 @@ associated person , trading stock
 
 **Elections required**
 
-(5) For a company to be a qualifying company or a loss-attributing qualifying company, all the directors of the company, and every shareholder in the company with legal capacity, must sign an election referred to in [section HA 5](#DLM1517139). An exception applies for a minority shareholder in the situation described in [section HA 29](#DLM1517204).
+(5) For a company to be a qualifying company, all the directors of the company, and every shareholder in the company with legal capacity, must sign an election referred to in [section HA 5](#DLM1517139). An exception applies for a minority shareholder in the situation described in [section HA 29](#DLM1517204).
 
 **Shareholder’s personal liability**
 
 (6) A shareholder who makes an election referred to in subsection (5) must agree to take personal liability to the extent described in [section HA 8](#DLM1517145).
 
-company , director , exempt income , income year loss-attributing qualifying company, pay , qualifying company , share , shareholder , tax , tax loss
+company , director , exempt income , income year , pay , qualifying company , share , shareholder , tax , tax loss
 
 2004 No 35 ss [HG 1(c), (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -49714,7 +52072,11 @@ company , director , exempt income , income year loss-attributing qualifying com
 
 - Section HA 1(1)(a): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 57(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955143) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HA 1(1)(b): repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 70(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425563) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HA 1(3) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HA 1(3): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HA 1(5): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section HA 1 list of defined terms **exempt income**: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 57(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955143) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 1 list of defined terms **loss-attributing qualifying company**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -49746,7 +52108,7 @@ company , income year , qualifying company , unit trust
 
 **Becoming and continuing as qualifying company**
 
-(1) The requirements of [sections HA 5 to HA 9](#DLM1517139) are preconditions of, and ongoing conditions for, qualifying companies and LAQCs. For a company to become and to continue as a qualifying company, the requirements of those sections must be met.
+(1) The requirements of [sections HA 5 to HA 9](#DLM1517139) are preconditions of, and ongoing conditions for, qualifying companies. For a company to become and to continue as a qualifying company, the requirements of those sections must be met.
 
 **Losing status**
 
@@ -49756,9 +52118,16 @@ company , income year , qualifying company , unit trust
 
 (3) [Section GB 6](#DLM1516887) (Arrangements involving qualifying companies) may apply to treat a company as not being a qualifying company.
 
-arrangement , company LAQC, qualifying company
+arrangement , company , qualifying company
 
 2004 No 35 ss [HG 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 14(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HA 4(1): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HA 4 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 ### Qualifying company status
 
@@ -49768,7 +52137,7 @@ arrangement , company LAQC, qualifying company
 
 **Making elections**
 
-(1) A company that meets the requirements of [sections HA 6 to HA 9](#DLM1517141) may be a qualifying company or an LAQC only if all the directors of the company and every shareholder in the company with legal capacity, choose, before the start of the grandparenting income year, that the company is to become a qualifying company. Every director and every shareholder with legal capacity must sign a notice of election and give it to the Commissioner.
+(1) A company that meets the requirements of [sections HA 6 to HA 9](#DLM1517141) may be a qualifying company only if all the directors of the company and every shareholder in the company with legal capacity, choose, before the start of the grandparenting income year, that the company is to become a qualifying company. Every director and every shareholder with legal capacity must sign a notice of election and give it to the Commissioner.
 
 **Extension of time in some cases**
 
@@ -49795,18 +52164,20 @@ arrangement , company LAQC, qualifying company
 
 (5) In this section, **grandparenting income year** means the income year before the first income year that starts on or after 1 April 2011.
 
-Commissioner , company , director , grandparenting income year , income year LAQC, notice , qualifying company , shareholder
+Commissioner , company , director , grandparenting income year , income year , notice , qualifying company , shareholder
 
 2004 No 35 ss [HG 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 14(a), (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 3(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section HA 5(1): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section HA 5(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by [section 72(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425565) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HA 5(1B) heading: inserted (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by [section 72(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425565) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HA 5(1B): inserted (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by [section 72(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425565) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HA 5(5) heading: added (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by [section 72(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425565) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HA 5(5): added (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by [section 72(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425565) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HA 5 list of defined terms **grandparenting income year**: inserted (with effect on 1 April 2010), on 21 December 2010, by [section 72(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425565) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HA 5 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -49827,15 +52198,16 @@ Commissioner , company , director , grandparenting income year , income year LAQ
 
 - (a) a company that is not resident in New Zealand; or
 - (b) a company that is resident in New Zealand but is treated under and for the purposes of a double tax agreement, as not resident in New Zealand; or
-- (c) no longer a qualifying company under [section HA 11B(1)](#DLM3238316) because its status as an LAQC has ended.
+- (c) *\[Repealed\]*
 
-company , double tax agreement , flat-owning company , income year LAQC, qualifying company , resident in New Zealand , shareholder
+company , double tax agreement , flat-owning company , income year , qualifying company , resident in New Zealand , shareholder
 
 2004 No 35 ss [HG 1(a), (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “foreign company”, [OB 3(1)(a), (b), (g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section HA 6(2)(c): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 58(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955144) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 6(2)(c): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HA 6 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -50045,7 +52417,7 @@ amount , foreign non-dividend income , gross , income , income year , qualifying
 - (b) the length of time between the date of the change in circumstances and the date when the company knew, or could reasonably be expected to have known, that the requirements were not met:
 - (c) the kinds of transactions that the company made during the periods of time described in paragraphs (a) and (b).
 
-amount , beneficiary income , Commissioner , company , dividend , foreign non-dividend income , income year LAQC, qualifying company , trustee
+amount , beneficiary income , Commissioner , company , dividend , foreign non-dividend income , income year , qualifying company , trustee
 
 2004 No 35 ss [HG 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 3(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -50055,6 +52427,7 @@ amount , beneficiary income , Commissioner , company , dividend , foreign non-di
 - Section HA 11(4) heading: repealed (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), pursuant to [section 59(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955145) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HA 11(4): repealed (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 59(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955145) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HA 11(5): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 254(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 11 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -50062,44 +52435,25 @@ amount , beneficiary income , Commissioner , company , dividend , foreign non-di
 
 #### HA 11B When requirements no longer met: LAQCs
 
-**When status lost**
-
-(1) If a company is an LAQC in an income year, but does not meet the requirements of [sections HA 1(3)](#DLM1517128) and [HA 5 to HA 10](#DLM1517139) for the next income year, its status as a qualifying company is treated as ended from the start of that next income year.
-
-**Regaining status**
-
-(2) The company may become a qualifying company again if it subsequently meets the requirements set out in [sections HA 5 to HA 9](#DLM1517139).
-
-company , income year LAQC, qualifying company
-
 <details><summary>Amendment history</summary>
 
-- Section HA 11B: inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 60(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955146) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HA 11B: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517153"></a>
 
 #### HA 12 Avoidance arrangements
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies in an income year in which a company is an LAQC.
+- Section HA 12: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-**Failure to meet requirements**
+</details>
 
-(2) If a share in the company is or has been part of an arrangement whose purpose is to defeat the intent and application of the rules in this subpart, the company is no longer eligible to be an LAQC.
-
-**Series of arrangements, and 1 among other purposes**
-
-(3) In subsection (2), the arrangement referred to—
-
-- (a) includes a series of related or connected arrangements; and
-- (b) may have more than 1 purpose, and it is sufficient that 1 purpose among those other purposes has the effect described.
-
-arrangement , company , income year LAQC, share
-
-2004 No 35 s [HG 14(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### Treatment of profits, dividends, and tax losses
 
@@ -50575,7 +52929,7 @@ Commissioner , company , effective interest , income year , notice , notify , sh
 
 - (a) the person dies:
 - (b) the person disposes of all of their shares, unless they dispose of them to an existing shareholder in the company for whom an election exists:
-- (c) if [sections HA 28](#DLM1517202) and [HA 29](#DLM1517204) apply, a beneficiary acquires legal capacity:
+- (c) if [section HA 28(b)](#DLM1517202) applies, or [section HA 29](#DLM1517204) applies and the election is made in accordance with section HA 28(b), a beneficiary acquires legal capacity:
 - (d) if [section HA 29](#DLM1517204) applies,—
   - (i) the effective interests of a minority shareholder increase to 50% or more; or
   - (ii) the total effective interests of the majority shareholder or shareholders fall below 50%:
@@ -50592,6 +52946,12 @@ Commissioner , company , effective interest , income year , notice , notify , sh
 Commissioner , company , effective interest , income year , share , shareholder
 
 2004 No 35 s [HG 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HA 33(1)(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 60(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166022) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM3683715"></a>
 
@@ -53847,12 +56207,13 @@ airport operator , deduction , income , net income , partner , partnership , tax
 - (d) imputation credits, to the extent to which [section LE 6](#DLM1518046) (Partners in partnerships) applies:
 - (e) FDP credits, to the extent to which [section LF 4](#DLM1518078) (Partners in partnerships) applies.
 
-arrangement CTR additional dividend, FDP credit , imputation credit , income , partner , partnership , partnership share rebate, supplementary dividend , tax credit
+arrangement , CTR additional dividend , FDP credit , imputation credit , income , partner , partnership , partnership share , supplementary dividend , tax credit
 
 <details><summary>Amendment history</summary>
 
 - Section HG 2: inserted, on 1 April 2008, by [section 19(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185053) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HG 2(4)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 76(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324090) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section HG 2 list of defined terms **rebate**: repealed (with effect on 23 November 2010), on 17 July 2013, by [section 61](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256365) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -53872,12 +56233,20 @@ arrangement CTR additional dividend, FDP credit , imputation credit , income , p
 
 (3) [Section HG 10](#DLM1185089) applies for an entering partner if the entering partner furnishes a return of income that applies the section.
 
+entering partner , exiting partner , partner , partnership , return of income , small partnership
+
 <details><summary>Amendment history</summary>
 
 - Section HG 3: inserted, on 1 April 2008, by [section 19(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185053) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HG 3(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 269(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 3(3) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 269(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 3(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 269(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 3 list of defined terms **entering partner**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 62](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256366) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HG 3 list of defined terms **exiting partner**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 62](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256366) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HG 3 list of defined terms **partner**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 62](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256366) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HG 3 list of defined terms **partnership**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 62](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256366) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HG 3 list of defined terms **return of income**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 62](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256366) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HG 3 list of defined terms **small partnership**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 62](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256366) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -55384,7 +57753,8 @@ excepted financial arrangement , financial arrangement , land
   - (vi) FIF income:
   - (vii) attributed PIE income:
   - (viii) a distribution from a superannuation fund:
-  - (ix) an amount of income under [section CW 4](#DLM1513134) (Annuities under life insurance policies) or [CX 40](#DLM1513427) (Superannuation fund deriving amount from life insurance policy).
+  - (ix) an amount of income under [section CW 4](#DLM1513134) (Annuities under life insurance policies) or [CX 40](#DLM1513427) (Superannuation fund deriving amount from life insurance policy):
+  - (x) a rebate on a management fee.
 
 **Foreign investment zero-rate PIEs**
 
@@ -55405,6 +57775,8 @@ amount , associated person , attributed PIE income , dividend , FIF income , inc
 - Section HM 12(1) heading: inserted, on 29 August 2011, by [section 59(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388829) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(1)(b)(viii): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by [section 59(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388829) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(1)(b)(ix): added (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by [section 59(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388829) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 12(1)(b)(ix): amended (with effect on 1 April 2012), on 17 July 2013, by [section 63](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256367) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 12(1)(b)(x): inserted (with effect on 1 April 2012), on 17 July 2013, by [section 63](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256367) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section HM 12(2) heading: added, on 29 August 2011, by [section 59(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388829) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(2): added, on 29 August 2011, by [section 59(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388829) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(2): amended (with effect on 29 August 2011), on 2 November 2012, by [section 91](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985875) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -55682,7 +58054,7 @@ amount , foreign investment zero-rate PIE , foreign- sourced amount , income , r
 
 **Investment types**
 
-(1) Despite [section HM 11(1)(a) and (d)](#DLM2888727), no investment of a foreign investment variable-rate PIE may include an interest in land in New Zealand or a right or option in relation to land in New Zealand.
+(1) Despite [section HM 11(1)(a) and (b)](#DLM2888727), no investment of a foreign investment variable-rate PIE may include an interest in land in New Zealand or a right or option in relation to land in New Zealand.
 
 **Income sources**
 
@@ -55696,6 +58068,7 @@ amount , foreign investment variable-rate PIE , interest , land , New Zealand
 <details><summary>Amendment history</summary>
 
 - Section HM 19C: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 63(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819650) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 19C(1): amended (with effect on 29 August 2011), on 17 July 2013, by [section 64](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256368) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section HM 19C(1): amended (with effect on 1 April 2012), on 2 November 2012 (applying for the 2012–13 and later income years), by [section 94(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985877) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 19C(2): amended (with effect on 1 April 2012), on 2 November 2012 (applying for the 2012–13 and later income years), by [section 94(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985877) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -56288,7 +58661,7 @@ amount , attribution period , deduction , income , investor interest , multi-rat
 
 (7) For the purposes of [section HM 35(3)(a)](#DLM2888783), the assessable income of the PIE is the total amount of the PIE's assessable income attributed to the class of qualifying investors for the attribution period, including any supplementary dividends to which the qualifying investors are entitled.
 
-amount , assessable income , attributed PIE income , attribution period , foreign investment PIE , income tax liability , investor class , notified foreign investor , prescribed investor rate taxable amount, transitional resident
+amount , assessable income , attributed PIE income , attribution period , foreign investment PIE , income tax liability , investor class , notified foreign investor , prescribed investor rate , taxable amount , transitional resident
 
 <details><summary>Amendment history</summary>
 
@@ -56369,11 +58742,24 @@ amount , attributed PIE income , attributed PIE loss , attribution period , inco
 
 **Sole investor**
 
-(2) The PIE is treated as the sole investor in an investor class having an interest in the income or property.
+(2) The PIE is treated for the purposes of [sections HM 35](#DLM2888783) and [HM 36](#DLM2888787) (which relate to the calculation of amounts attributable to investors) as the sole investor in an investor class having an interest in the income or property.
 
-**Relationship with section CS 1**
+**Exception for foreign investment PIE**
 
-(3) *\[Repealed\]*
+(3) In the application, under subsection (2), of [section HM 36](#DLM2888787) to a foreign investment PIE, the item deductions in the formula in [section HM 35(2)](#DLM2888783) for the investor class consisting of the PIE is treated as being the amount calculated using the formula—
+
+|  |  |
+| --- | --- |
+| other than notified interests | × unadjusted item. |
+| total interests |  |
+
+**Definition of items in formula**
+
+(4) In the formula,—
+
+- (a) **other than notified interests** is the value of investor interests in the PIE held at the end of the attribution period by investors other than notified foreign investors:
+- (b) **total interests** is the total value of investor interests in the PIE at the end of the attribution period:
+- (c) **unadjusted item** is the value of the item deductions that would be calculated for the investor class in the absence of subsection (3).
 
 income , investor , investor class , multi-rate PIE
 
@@ -56382,9 +58768,11 @@ income , investor , investor class , multi-rate PIE
 <details><summary>Amendment history</summary>
 
 - Section HM 37: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 37(3) heading: added, on 1 April 2011, by [section 96(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425618) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section HM 37(3) heading: repealed, on 1 April 2013, pursuant to [section 96(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425618) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section HM 37(3): repealed, on 1 April 2013, by [section 96(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425618) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 37(2): replaced (with effect on 1 April 2012), on 17 July 2013, by [section 65(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256369) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 37(3) heading: inserted (with effect on 1 April 2012), on 17 July 2013, by [section 65(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256369) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 37(3): inserted (with effect on 1 April 2012), on 17 July 2013, by [section 65(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256369) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 37(4) heading: inserted (with effect on 1 April 2012), on 17 July 2013, by [section 65(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256369) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 37(4): inserted (with effect on 1 April 2012), on 17 July 2013, by [section 65(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256369) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section HM 37 list of defined terms **investor interest**: repealed, on 1 April 2011, by [section 68(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186414) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -57551,11 +59939,27 @@ multi-rate PIE , notified investor rate , notify
 
 **Application of rate**
 
-(3) For an investor for an income year, a multi-rate PIE must apply the most recent notified investor rate to every day in the period. However, for the 2010–11 income year, the most recent notified investor rate on or after 1 October 2010 is applied only to every day on or after 1 October 2010. For a day before 1 October 2010, the multi-rate PIE may apply a notified investor rate corresponding to the most recent notified investor rate, ignoring the [Taxation (Budget Measures) Act 2010](../2010/27-taxation-budget-measures-act-2010.md#DLM2981000) (*for example*: a notified investor rate of 12.5% may be applied before 1 October 2010, if the most recent notified investor rate on or after 1 October 2010 is 10.5%).
+(3) For an investor for an income year, a multi-rate PIE must apply the most recent notified investor rate to every day in the calculation period beginning with—
+
+- (a) the later of—
+  - (i) the day after the day on which the multi-rate PIE receives the notice:
+  - (ii) the first day of the calculation period for which the notified investor rate is supplied; or
+- (b) the first day of the calculation period in which the multi-rate PIE receives the notice.
 
 **Exception**
 
-(3B) Subsection (3) does not apply if the PIE has made a voluntary payment of tax under [section HM 45](#DLM2888807) that is intended to satisfy its income tax liability for the period in relation to the investor unless the rate last notified applies to the voluntary payment.
+(3B) Subsection (3) does not apply if the PIE has made a voluntary payment of tax under [section HM 45](#DLM2888807) that is intended to satisfy its income tax liability for a period in relation to the investor unless the rate last notified applies to the voluntary payment.
+
+**Exception for 2010–11 income year**
+
+(3C) For the 2010–11 income year, a multi-rate PIE,—
+
+- (a) for a day before 1 October 2010, may apply a notified investor rate corresponding to the most recent notified investor rate, ignoring the [Taxation (Budget Measures) Act 2010](../2010/27-taxation-budget-measures-act-2010.md#DLM2981000):
+- (b) for a day on or after 1 October 2010, must apply the most recent notified investor rate on or after 1 October 2010.
+
+**Consistent application of rates**
+
+(3D) In applying notified investor rates, a multi-rate PIE must use the same approach under subsections (3) and (3C) for all investors for an income year.
 
 **When chosen rate lower than rate in sections HM 56 to HM 58**
 
@@ -57581,11 +59985,14 @@ Commissioner , excluded income , income , investor , multi-rate PIE , notified f
 - Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(2)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(2)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(3) heading: substituted, on 1 October 2010, by [section 9(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981024) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section HM 60(3): substituted, on 1 October 2010, by [section 9(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981024) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section HM 60(3): amended, on 1 October 2010, by [section 72(1)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955155) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HM 60(3): amended, on 1 October 2010, by [section 72(1)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955155) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 60(3): replaced (with effect on 1 October 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by [section 66(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256372) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section HM 60(3B) heading: inserted, on 1 October 2010, by [section 72(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955155) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HM 60(3B): inserted, on 1 October 2010, by [section 72(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955155) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 60(3B): amended (with effect on 1 October 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by [section 66(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256372) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 60(3C) heading: inserted (with effect on 1 October 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by [section 66(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256372) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 60(3C): inserted (with effect on 1 October 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by [section 66(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256372) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 60(3D) heading: inserted (with effect on 1 October 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by [section 66(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256372) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 60(3D): inserted (with effect on 1 October 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by [section 66(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256372) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section HM 60(4) heading: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(3)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(4): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 72(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955155) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HM 60(4): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(3)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -58052,7 +60459,7 @@ Commissioner , foreign investment PIE , notice , PIE , quarter
 - (b) one half of the balance remaining after a payment under paragraph (a) in the tax year after that in which the entity became a PIE; and
 - (c) the balance owing after the payments under paragraphs (a) and (b) in the second tax year after that in which the entity became a PIE.
 
-amount  , Commissioner , income tax , income year , pay , PIE , provisional tax , tax year
+amount , Commissioner , income tax , income year , pay , PIE , provisional tax , tax year
 
 2007 No 97 s HL 14
 
@@ -58717,7 +61124,7 @@ complying trust , income tax , income tax liability , New Zealand , non-resident
 
 (4) If the application of [sections HG 11](#DLM1185092) and [HG 12](#DLM1185110), as modified by this section, calculates a partner’s basis as less than zero, then the partner’s basis is treated as being zero.
 
-disposal, limited partnership , partner , partner’s interests , partnership
+disposal , limited partnership , partner , partner’s interests , partnership
 
 <details><summary>Amendment history</summary>
 
@@ -59243,7 +61650,7 @@ company , consolidated group , group of companies , tax loss
 
 **Tax losses of LAQCs**
 
-(2) The general rules do not apply in relation to a loss-attributing qualifying company (LAQC) to an amount that would have been a loss balance carried forward under [section IA 3(4)](#DLM1517691) if [section HA 21](#DLM1517182) (Loss balances not carried forward) did not exist. The provisions that deal generally with these losses are [sections HA 24 to HA 27](#DLM1517190). But this subsection does not apply to a pre-LAQC loss balance dealt with under section HA 24(5) to (5C) (Treatment of tax losses other than certain foreign losses).
+(2) *\[Repealed\]*
 
 **Policyholder net losses**
 
@@ -59280,7 +61687,7 @@ company , consolidated group , group of companies , tax loss
 
 (10) The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under [section HM 44](#DLM2888805) (Provisional tax calculation option).
 
-amount , associated person , attributed CFC net loss , FIF net loss LAQC, loss-attributing qualifying company, loss balance , mining company , mining permit area , multi-rate PIE , net loss , new start grant , non-resident mining operator , pay , permit area , petroleum mining company , PIE , provisional tax , ring-fenced tax loss , resident mining operator , tax , tax loss component
+amount , associated person , attributed CFC net loss , FIF net loss , loss balance , mining company , mining permit area , multi-rate PIE , net loss , new start grant , non-resident mining operator , pay , permit area , petroleum mining company , PIE , provisional tax , ring-fenced tax loss , resident mining operator , tax , tax loss component
 
 2004 No 35 ss [DV 5(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [DV 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [EY 42(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 1(2BB), (2C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 7(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 3–IH 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [II 1(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -59288,7 +61695,8 @@ amount , associated person , attributed CFC net loss , FIF net loss LAQC, loss-a
 
 - Section IA 7(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 59(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 59(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226555) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 7(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 81(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955157) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IA 7(2) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section IA 7(2): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7(3) heading: repealed, on 1 July 2010, pursuant to [section 296(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(3): repealed, on 1 July 2010, by [section 296(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 296(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -59296,7 +61704,9 @@ amount , associated person , attributed CFC net loss , FIF net loss LAQC, loss-a
 - Section IA 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 296(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(10) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 296(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(10): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 296(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7 list of defined terms **life insurer**: repealed, on 1 July 2010, by [section 296(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms **loss-attributing qualifying company**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section IA 7 list of defined terms **loss balance**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **PIE**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -60324,7 +62734,7 @@ This subpart applies when, for a country or territory and a tax year, a person h
   - (ii) carried forward from an earlier tax year:
 - (b) an amount of attributed CFC income or FIF income calculated under the branch equivalent method or attributed FIF income method and another person makes available to the person an amount of attributed CFC net loss or FIF net loss.
 
-attributed CFC net income, attributed CFC net loss attributed FIF income method, branch equivalent method , company , FIF income , FIF net loss group, tax year
+attributed CFC net income , attributed CFC net loss , attributed FIF income method , branch equivalent method , company , FIF income , FIF net loss , group , tax year
 
 <details><summary>Amendment history</summary>
 
@@ -60439,7 +62849,7 @@ attributed CFC net loss , FIF net loss , tax loss component , tax year
 
 (3) If the person cannot use all of the maximum amount referred to in subsection (1) because there is insufficient net income, the surplus is no longer available to them as a CFC net loss, but becomes a tax loss component under [section IA 2(4)](#DLM1517687) (Tax losses).
 
-amount , attributed CFC income attributable FIF income, attributed CFC net loss , branch equivalent method , CFC , company , deduction , elective attributing CFC , elective attributing FIF , FIF , FIF income , FIF net loss , income year , net income , tax loss component , tax year
+amount , attributed CFC income , attributable FIF income , attributed CFC net loss , branch equivalent method , CFC , company , deduction , elective attributing CFC , elective attributing FIF , FIF , FIF income , FIF net loss , income year , net income , tax loss component , tax year
 
 2004 No 35 s [IE 3(2), (3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -60613,6 +63023,39 @@ accounting period , attributed CFC income , attributed CFC loss , attributable F
 
 </details>
 
+<a id="DLM5516723"></a>
+
+#### IQ 2C Effect of FIF net loss if attributed FIF income method not available
+
+**When this section applies**
+
+(1) This section applies for a person and a country (the **jurisdiction**) when—
+
+- (a) the person has an amount (the **available BE loss**) of FIF net loss calculated using the branch equivalent method—
+  - (i) relating to a tax year (the **loss year**) before the first tax year for which this section applies to the person; and
+  - (ii) relating to a FIF that is resident in the jurisdiction in the loss year; and
+  - (iii) carried forward to a tax year (the **current year**) in which this section applies to the person; and
+- (b) the person is not able to use the attributable FIF income method in the current year for the person's interest in the FIF; and
+- (c) the person would be able to use the attributable FIF income method in the current year for the person's interest in the FIF if the interest met the requirements of [section EX 46(3)(a)(ii)](#DLM1515559) (Limits on choice of calculation methods); and
+- (d) the person does not have an income interest of 10% or more in a CFC in the jurisdiction in the current year; and
+- (e) the person does not have an attributing interest in a FIF in the jurisdiction in the current year for which the person can use the attributable FIF income method.
+
+**Use of FIF net loss**
+
+(2) The person's available BE loss is available to be subtracted from the person's FIF income, to the extent of the FIF income, in the current year from the FIF, if the FIF is resident in the jurisdiction in the current year.
+
+**Treatment of surplus**
+
+(3) If the person cannot use all of the available BE loss in the current year, the surplus is available to be carried forward for use under subsection (2) in another tax year.
+
+amount , attributable FIF income method , attributing interest , branch equivalent method , CFC , FIF , FIF income , FIF net loss , income interest , tax year
+
+<details><summary>Amendment history</summary>
+
+- Section IQ 2C: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by [section 67(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256373) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1517805"></a>
 
 #### IQ 3 Ring-fencing cap on FIF net losses
@@ -60646,7 +63089,7 @@ amount , assessable income , attributed CFC income , branch equivalent method , 
 - Section IQ 3(3): added (with effect on 1 April 2008), on 6 October 2009, by [section 304(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IQ 3(3): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 96(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819705) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 3 list of defined terms **attributed CFC income**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 304(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section IQ 3 list of defined terms **CFC**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 304(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
+- Section IQ 3 list of defined terms **CFC**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 304(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178619) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IQ 3 list of defined terms **tax loss**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -61570,7 +64013,10 @@ Commissioner , foreign attributed income , foreign income tax , imputation credi
 - (d) [subpart LF](#DLM1518065) (Tax credits for foreign dividend payment (FDP) credits):
 - (db) [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development), although modified by [section LH 2(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) (Tax credits relating to expenditure on research and development):
 - (e) [subpart LO](#DLM1518260) (Tax credits for Maori authority credits):
-- (f) [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs).
+- (f) [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs):
+- (g) [section LS 2](#DLM1518354) (Tax credits for investors in multi-rate PIEs), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
+- (h) [section LS 3](#DLM1518356) (Tax credits for zero-rated investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
+- (i) [section LS 4](#DLM1518358) (Tax credits for certain exiting investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust.
 
 **Use of credits**
 
@@ -61588,9 +64034,7 @@ Commissioner , foreign attributed income , foreign income tax , imputation credi
 
 assessment , Commissioner , income tax liability , PAYE , provisional tax , RWT , tax credit , tax year , time bar
 
-2004 No 35 ss [LD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 6–LD 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 12(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), LH 1(6), [MD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-Compare note: There is no subpart LH in the ITA 04 (SH)
+2004 No 35 ss [LD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 6–LD 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 12(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MD 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
@@ -61598,7 +64042,12 @@ Compare note: There is no subpart LH in the ITA 04 (SH)
 - Section LA 6(1)(db): inserted, on 1 April 2008, by [section 433(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172631) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LA 6(1)(e): amended (with effect on 1 April 2008), on 6 October 2009, by [section 308(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LA 6(1)(f): added (with effect on 1 April 2008), on 6 October 2009, by [section 308(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LA 6(1)(f): amended, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)(f): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 308(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LA 6(1)(g): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)(h): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)(i): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6 compare note: amended (with effect on 1 April 2008), on 17 July 2013, by [section 68(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6 compare note: amended, on 1 April 2008, by [section 433(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172631) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -61850,7 +64299,7 @@ amount , amount of tax , corresponding income year , family scheme income , mini
 
 A person has a tax credit for a tax year equal to the amount of tax withheld and paid in relation to their non-resident passive income for the tax year.
 
-amount of tax , non-resident passive income non-resident-withholding tax, pay , tax credit , tax withheld , tax year
+amount of tax , non-resident passive income , non-resident-withholding tax , pay , tax credit , tax withheld , tax year
 
 2004 No 35 s [LD 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -63470,11 +65919,12 @@ In this subpart,—
 - (b) the entity is performing, or having another person perform, internal software development; and
 - (c) the entity has an associated internal software developer.
 
-associated person , deduction , income year , internal software development , internal software development controller , internal software development group , research and development activities , tax year
+associated person , associated internal software developer , deduction , income year , internal software development , internal software development controller , internal software development group , research and development activities , tax year
 
 <details><summary>Amendment history</summary>
 
 - Section LH 17: inserted, on 1 April 2008, by [section 448](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172665) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 17 list of defined terms **associated internal software developer**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 69](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256377) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LH 17 compare note: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 329](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400871) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -63847,7 +66297,8 @@ amount , associated person , Commissioner , FDP , foreign dividend , foreign div
 - (a) an amount of income tax paid by the CFC from which the income is derived:
 - (b) an amount of tax withheld and paid on behalf of the CFC from which the income is derived:
 - (c) the amount of foreign income tax paid by the CFC from which the income is derived:
-- (d) the amount of foreign income tax paid by the person under legislation of another country or territory that is the equivalent of the international tax rules.
+- (d) the amount of foreign income tax paid by the person in relation to the CFC from which the income is derived:
+- (e) the amount of foreign tax paid, under legislation of another country or territory that is equivalent of the international tax rules, by a foreign company in relation to income derived by the CFC.
 
 **Amount adjusted**
 
@@ -63901,6 +66352,8 @@ accounting period , amount , amount of tax , assessable income , assessment , as
 <details><summary>Amendment history</summary>
 
 - Section LK 1(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 340(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LK 1(1)(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 70(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166023) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LK 1(1)(e): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 70(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166023) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by [section 340(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by [section 340(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 340(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400886) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -64664,6 +67117,8 @@ amount , company , dividend , imputation credit , non-resident , pay , supplemen
 
 (6) *\[Repealed\]*
 
+**Relationship with section OZ 12**
+
 (7) [Section OZ 12](#DLM1632283) (Tax credits for non-resident investors) may apply to modify subsection (2).
 
 amount , associated person , company , consolidated group , corresponding income year , direct voting interest , dividend , imputation credit , non-resident , pay , post-treaty tax rate , resident in New Zealand , supplementary dividend , tax credit , tax year
@@ -64688,6 +67143,7 @@ amount , associated person , company , consolidated group , corresponding income
 - Section LP 2(5): repealed, on 1 April 2011, by [section 78(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(6) heading: repealed, on 1 April 2011, by [section 78(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(6): repealed, on 1 April 2011, by [section 78(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586203) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(7) heading: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 71](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256378) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LP 2(7): added, on 1 April 2008, by [section 450(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172746) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LP 2 list of defined terms **direct voting interest**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2 list of defined terms **post-treaty tax rate**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -64785,6 +67241,8 @@ amount , company , continuity period , corresponding income year , group of pers
 
 (2) The maximum permitted ratio referred to in [section OB 60(5)](#DLM1518852) (Imputation credits attached to dividends) and [sections GB 35](#DLM1516997) and [GB 36](#DLM1517000) apply to a dividend as if the imputation credit attached to the dividend were increased by an amount equal to the related supplementary dividend.
 
+**Relationship with section OZ 12**
+
 (3) [Section OZ 12](#DLM1632283) (Tax credits for non-resident investors) may apply to modify this section.
 
 amount , benchmark dividend , company , imputation credit , maximum permitted ratio , supplementary dividend
@@ -64793,6 +67251,7 @@ amount , benchmark dividend , company , imputation credit , maximum permitted ra
 
 <details><summary>Amendment history</summary>
 
+- Section LP 5(3) heading: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 72](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256379) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LP 5(3): added, on 1 April 2008, by [section 451](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172747) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -65138,82 +67597,49 @@ attributed PIE income , exit period , foreign income tax , income tax liability 
 
 #### LZ 2 Certain development projects
 
-**When this section and sections LZ 3 to LZ 5 apply**
+<details><summary>Amendment history</summary>
 
-(1) This section and [sections LZ 3 to LZ 5](#DLM1518368) apply to a non-resident investment company in relation to the development projects set out in the orders listed in subsection (2).
+- Section LZ 2: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 74(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166024) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-**Development projects**
+</details>
 
-(2) The development projects are specified in the following orders:
-
-- (a) the Income Tax (Non-Resident Investment Companies) Order 1970 (SR 1970/138); or
-- (b) the Income Tax (Non-Resident Investment Companies) Order 1972 (SR 1972/19); or
-- (c) the Income Tax (Non-Resident Investment Companies) Order (No 2) 1972 (SR 1972/248); or
-- (d) the Income Tax (Non-Resident Investment Companies) Order (No 3) 1974 (SR 1974/277).
-
-**Relationship with sections KF 1, NF 1(2)(a)(vi), NG 1(2)(f), and OB 5**
-
-(3) Despite the repeal of sections KF 1, NF 1(2)(a)(vi), NG 1(2)(f), and OB 5 by sections 13, 21, 22, and 26 of the Income Tax Act 1994 Amendment Act (No 3) 1995, a non-resident investment company, in relation to the development projects described in subsection (2), continues to be eligible for the tax credits referred to in [sections LZ 3](#DLM1518368) and [LZ 4](#DLM1518370).
-
-non-resident investment company , tax credit
-
-2004 No 35 s [KZ 3(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518368"></a>
 
 #### LZ 3 Interest derived from development investments
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when—
+- Section LZ 3: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 74(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166024) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-- (a) the only assessable income of a non-resident investment company in a tax year is interest derived from development investments; and
-- (b) the amount of the non-resident investment company’s income tax liability for the interest is more than the amount of income tax payable by the non-resident investment company on the interest if it had been derived from a source in the country or territory in which the investment company is resident.
+</details>
 
-**Tax credit**
-
-(2) The non-resident investment company is entitled to a tax credit equal to the amount of the excess referred to in subsection (1)(b).
-
-**Income tax liability under 15% of gross amount of interest**
-
-(3) Despite subsection (2), if the non-resident investment company and the person by whom the interest is paid are not associated persons, the amount of the non-resident investment company’s income tax liability for that interest must not be more than 15% of the gross amount of the interest.
-
-amount , assessable income , associated person , development investments , gross , income tax , income tax liability , interest , non-resident investment company , pay resident, tax credit , tax year
-
-2004 No 35 s [KZ 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518370"></a>
 
 #### LZ 4 Dividends derived from development investments
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when—
+- Section LZ 4: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 74(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166024) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-- (a) the only assessable income of a non-resident investment company in a tax year consists of dividends derived from development investments; and
-- (b) the amount of the non-resident investment company’s income tax liability for those dividends is more than the amount of income tax payable by the non-resident investment company on those dividends if they had been derived from a source in the country or territory in which the non-resident investment company is resident.
+</details>
 
-**Tax credit**
-
-(2) A non-resident investment company is entitled to a tax credit equal to the amount of the excess referred to in subsection (1)(b).
-
-amount , assessable income , development investments , dividend , income tax , income tax liability , non-resident investment company , pay , resident , tax credit , tax year
-
-2004 No 35 s [KZ 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518372"></a>
 
 #### LZ 5 Some definitions
 
-In [sections LZ 2 to LZ 4](#DLM1518366),—
+<details><summary>Amendment history</summary>
 
-**development investments** has the same meaning as in section OB 1 of the Income Tax Act 1994 immediately before its repeal by section 25(6) of the Income Tax Act 1994 Amendment Act (No 3) 1995
+- Section LZ 5: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 74(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166024) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-**non-resident investment company** has the same meaning as in section OB 5 of the Income Tax Act 1994 immediately before its repeal by section 26 of the Income Tax Act 1994 Amendment Act (No 3) 1995.
+</details>
 
-development investments , non-resident investment company
-
-2004 No 35 s [KZ 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### Credits for interest on home vendor mortgages
 
@@ -65587,7 +68013,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 
 (2) For the purposes of subsection (1), an amount derived by the person in the income year is not treated as exempt income if it is—
 
-- (a) an amount referred to in [section CW 28(1)(e)](#DLM1513229) or [CW 32](#DLM1513238) (which relate to overseas pensions and maintenance payments):
+- (a) an amount referred to in [section CW 28(2)(a)](#DLM1513229) or [CW 32](#DLM1513238) (which relate to overseas pensions and maintenance payments):
 - (b) an amount of salary or wages that is exempt from income tax under an Act, or under a regulation or Order in Council made under an Act, that is listed in [schedule 38](#DLM3683727) (Acts exempting income from tax: income included in family scheme income).
 
 **Deduction**
@@ -65599,7 +68025,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 
 **Tax loss of qualifying company**
 
-(4) For the purposes of subsection (1), an amount of a tax loss of a qualifying company that is attributed to the person as a shareholder of the qualifying company under [sections HA 20](#DLM1517180) and [HA 24](#DLM1517190) (which relate to the treatment of tax losses of LAQCs) is not included in family scheme income.
+(4) *\[Repealed\]*
 
 **Income from portfolio investment entities**
 
@@ -65630,13 +68056,16 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 
 (7) The amounts described in [section MZ 2](#DLM1518624) (Calculation of child tax credit) are not included in the person’s family scheme income.
 
-amount , assessable income , business , Commissioner , deduction , depreciation loss , excluded income , exempt income , family scheme , family scheme income , income , income from employment , income tax , income-tested benefit , income year , LAQC , listed PIE , main income equalisation account , net income , pay , portfolio investment entity , qualifying company , relationship period , retirement savings scheme , retirement scheme contribution , salary or wages , shareholder , superannuation fund , tax credit , tax loss , tax year
+amount , assessable income , business , Commissioner , deduction , depreciation loss , excluded income , exempt income , family scheme , family scheme income , income , income from employment , income tax , income-tested benefit , income year , listed PIE , main income equalisation account , net income , pay , portfolio investment entity , qualifying company , relationship period , retirement savings scheme , retirement scheme contribution , salary or wages , shareholder , superannuation fund , tax credit , tax loss , tax year
 
 2004 No 35 s [KD 1(1)(a), (b), (e)(vii), (i), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section MB 1(2): substituted, on 1 April 2011, by [section 111(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 1(2)(a): amended, on 17 July 2013, by [section 75](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166025) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section MB 1(4) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section MB 1(4): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1(5) heading: substituted, on 1 April 2011, by [section 111(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(5): substituted, on 1 April 2011, by [section 111(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(5B) heading: inserted, on 1 April 2008, by [section 456(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172764) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -65651,6 +68080,7 @@ amount , assessable income , business , Commissioner , deduction , depreciation 
 - Section MB 1 list of defined terms **depreciation loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MB 1 list of defined terms **income tax**: inserted, on 1 April 2011, by [section 111(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms **income statement**: repealed, on 2 November 2012, by [section 121](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985892) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MB 1 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1 list of defined terms **listed PIE**: inserted, on 1 April 2011, by [section 111(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms **main income equalisation account**: inserted, on 1 April 2011, by [section 111(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425628) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms **portfolio investment entity**: inserted, on 1 April 2010, by [section 351(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400904) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -67072,13 +69502,12 @@ assessable income , business , deduction , family scheme income , income , incom
 
 amount , entitlement period , family credit abatement , parental entitlement period , parental tax credit , pay , tax year
 
-2004 No 35 s KD 2B
-
 s KD 2B does not exist in ITA 04 (SH)
 
 <details><summary>Amendment history</summary>
 
 - Section MD 16: added, on 1 April 2008, by [section 478](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172791) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 16 compare note: repealed (with effect on 1 April 2008), on 17 July 2013, by [section 78](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256385) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -67213,7 +69642,7 @@ adjusted income – adjusted liability <br>+ amount received – amount paid.
 (3) In the formula,—
 
 - (a) **adjusted income** is—
-  - (i) the amount of the person's net income under [section MB 1](#DLM1518454) (Adjustments for calculation of family scheme income) for the tax year in which the relationship period falls that is attributable to the number of weeks in which the person is a full-time earner, adjusted to an annualised amount that is found by multiplying the amount by the fraction that is 52 divided by the number of weeks in the relationship period for which the person is a full-time earner; and
+  - (i) the amount of the person's family scheme income for the tax year in which the relationship period falls that is attributable to the number of weeks in which the person is a full-time earner, adjusted to an annualised amount that is found by multiplying the amount by the fraction that is 52 divided by the number of weeks in the relationship period for which the person is a full-time earner; and
   - (ii) calculated without reference to the amounts referred to in [section MB 1(2) and (3)](#DLM1518454):
 - (b) *\[Repealed\]*
 - (c) **adjusted liability** is the amount that would be the person's income tax liability—
@@ -67222,7 +69651,7 @@ adjusted income – adjusted liability <br>+ amount received – amount paid.
 - (d) **amount received** is the amount referred to in [section MB 1(2)](#DLM1518454) for the tax year:
 - (e) **amount paid** is the amount of the deduction referred to in [section MB 1(3)](#DLM1518454) for the tax year.
 
-amount , deduction , full-time earner , income tax liability , net income , pay , relationship period , tax credit , tax year
+amount , deduction , family scheme income , full-time earner , income tax liability , net income , pay , relationship period , tax credit , tax year
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “net specified income”
 
@@ -67231,9 +69660,11 @@ amount , deduction , full-time earner , income tax liability , net income , pay 
 - Section ME 3: added, on 1 April 2008, by [section 482](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172801) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 3(2) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 363(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178667) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ME 3(3)(a)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 363(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178667) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section ME 3(3)(a)(i): amended (with effect on 1 April 2013 and applying for the 2013–14 and later tax years), on 17 July 2013, by [section 79(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166026) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section ME 3(3)(b): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 363(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178667) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ME 3(3)(c)(i): amended (with effect from 1 April 2008), on 29 May 2008, by [section 34(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328075) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section ME 3(3)(c)(ii): repealed (with effect from 1 April 2008), on 29 May 2008, by [section 34(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328075) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section ME 3 list of defined terms **family scheme income**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later tax years), on 17 July 2013, by [section 79(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166026) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -67500,7 +69931,7 @@ amount , child tax credit , Commissioner , family credit abatement , family sche
 
 (13) [Sections ME 2](#DLM1518572) (Meaning of employment for this subpart) and [ME 3](#DLM1686886), with necessary modifications, apply to the calculation of the **minimum family tax credit** in subsection (11).
 
-amount , child , civil union partner , de facto partner , dependent child , entitlement period , family credit abatement , family scheme income , family tax credit , full-time earner ,  minimum family tax credit , net family scheme income , parental tax credit , principal caregiver , protected family tax credit , relationship period , spouse , tax credit , tax year
+amount , child , civil union partner , de facto partner , dependent child , entitlement period , family credit abatement , family scheme income , family tax credit , full-time earner , minimum family tax credit , net family scheme income , parental tax credit , principal caregiver , protected family tax credit , relationship period , spouse , tax credit , tax year
 
 <details><summary>Amendment history</summary>
 
@@ -67605,7 +70036,7 @@ amount , child , civil union partner , de facto partner , dependent child , enti
 
 (13) [Sections ME 2](#DLM1518572) (Meaning of employment for this subpart) and [ME 3](#DLM1686886), with necessary modifications, apply to the calculation of the **minimum family tax credit** in subsection (11).
 
-amount , child , civil union partner , de facto partner , dependent child , entitlement period , family credit abatement , family scheme income , family tax credit , full-time earner ,  minimum family tax credit , net family scheme income , parental tax credit , principal caregiver , protected family tax credit , relationship period , spouse , tax credit , tax year
+amount , child , civil union partner , de facto partner , dependent child , entitlement period , family credit abatement , family scheme income , family tax credit , full-time earner , minimum family tax credit , net family scheme income , parental tax credit , principal caregiver , protected family tax credit , relationship period , spouse , tax credit , tax year
 
 <details><summary>Amendment history</summary>
 
@@ -68954,7 +71385,7 @@ amalgamated company , amalgamating company , consolidated group , imputation cre
 
 (4) [Sections OZ 8](#DLM1632271) and [OZ 9](#DLM1632273) (which relate to the calculation of maximum permitted ratios in certain income years) may apply to modify this section.
 
-amount basic rate, combined imputation and CTR ratio , combined imputation and FDP ratio , dividend , FDP credit , imputation credit , income tax , income year , Maori authority credit ratio , maximum permitted ratio , pay , tax year
+amount , basic rate , combined imputation and CTR ratio , combined imputation and FDP ratio , dividend , FDP credit , imputation credit , income tax , income year , Maori authority credit ratio , maximum permitted ratio , pay , tax year
 
 2004 No 35 ss [ME 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -69330,7 +71761,7 @@ amount , Commissioner , ICA company , imputation credit , return of income , tax
 
 (3) The credit date is the day the amount of tax is withheld.
 
-amount , amount of tax , ICA company , imputation credit , policyholder base income , resident passive income resident withholding tax, RWT
+amount , amount of tax , ICA company , imputation credit , policyholder base income , resident passive income , resident withholding tax , RWT
 
 2004 No 35 s [ME 4(1)(i), (2)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -71274,7 +73705,7 @@ further income tax , imputation rules , income tax
 
 - (a) zero, if the credit balance of its imputation credit account at the time is equal to or more than—
   - (i) the amount in the tax pooling account provided by or for the benefit of company A that is more than its liability to pay income tax or provisional tax at the time; or
-  - (ii) the entitlement company A would have to a refund under [sections RM 2](#DLM1520416), and [RM 4 to RM 6](#DLM1520420) (which relate to refunds of excess tax) as if [sections RM 13 to RM 17](#DLM1520441) (which relate to limits on refunds) did not apply; or
+  - (ii) the entitlement company A would have to a refund under [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422) (which relate to refunds of excess tax) as if [sections RM 13 to RM 17](#DLM1520441) (which relate to limits on refunds) did not apply; or
 - (b) the total of the amounts referred to in paragraph (a)(i) and (ii) if no credit balance exists at the time; or
 - (c) the excess of the total of the amounts referred to in paragraph (a)(i) and (ii) over the credit balance, if paragraph (b) does not apply.
 
@@ -71307,6 +73738,7 @@ amount , Commissioner , company , excess tax payment , imputation additional tax
 - Section OB 71(4) heading: substituted (with effect on 1 April 2008), on 7 September 2010, by [section 100(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 71(4): substituted (with effect on 1 April 2008), on 7 September 2010, by [section 100(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 71(4)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 398(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 72(5)(a)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 80](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166027) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section OB 71(5)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 398(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 71(6): amended (with effect on 1 April 2008), on 7 September 2010, by [section 100(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 71(9): amended (with effect on 1 April 2008), on 6 October 2009, by [section 398(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -71358,7 +73790,7 @@ amount , Commissioner , company , excess tax payment , imputation additional tax
 
 - (a) zero, if the credit balance of the company's imputation credit account at the time is equal to or more than the amount (the **total refundable amount**) that is the total of the following:
   - (i) the amount in the tax pooling account provided by or for the benefit of the company that is more than the company's liability to pay income tax or provisional tax at the time:
-  - (ii) the amount of the refund to which the company is entitled under [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420) (which relate to refunds of excess tax), other than an amount affected by a restriction under [section OB 72B(5)](#DLM3242442); or
+  - (ii) the amount of the refund to which the company is entitled under [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422) (which relate to refunds of excess tax), other than an amount affected by a restriction under [section OB 72B(5)](#DLM3242442); or
 - (b) the total refundable amount, if there is no credit balance in the company's imputation credit account at the time; or
 - (c) the excess of the total refundable amount over the credit balance in the company's imputation credit account at the time, if paragraph (b) does not apply.
 
@@ -71385,6 +73817,7 @@ amount , Commissioner , company , excess tax payment , ICA company , imputation 
 - Section OB 72(5B) heading: inserted (with effect on 1 March 2010), on 7 September 2010, by [section 101(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(5B): inserted (with effect on 1 March 2010), on 7 September 2010, by [section 101(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(6)(a): substituted (with effect on 1 March 2010), on 7 September 2010, by [section 101(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(6)(a)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 81](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166028) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section OB 72(6)(b): substituted (with effect on 1 March 2010), on 7 September 2010, by [section 101(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(6)(c): substituted (with effect on 1 March 2010), on 7 September 2010, by [section 101(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186433) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -71413,7 +73846,7 @@ refund amount – ICA credit balance.
 
 - (a) **refund amount** is the total of the following amounts, determined immediately before the ICA company joins the new group:
   - (i) the amount in the tax pooling account provided by or for the benefit of the ICA company that is more than the company's liability to pay income tax or provisional tax at the time:
-  - (ii) the amount of the refund to which the ICA company is entitled under [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420) (which relate to refunds of excess tax) other than an amount affected by a restriction under subsection (5) for the company and another group:
+  - (ii) the amount of the refund to which the ICA company is entitled under [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422) (which relate to refunds of excess tax) other than an amount affected by a restriction under subsection (5) for the company and another group:
 - (b) **ICA credit balance** is the credit balance of the ICA company's imputation credit account immediately before the company joins the new group.
 
 **Payment to Commissioner**
@@ -71433,7 +73866,7 @@ refund amount – ICA credit balance.
 
 **Restriction additional to other requirements**
 
-(6) The restriction imposed by subsection (5) on the use of a restricted refund amount is in addition to the requirements under other provisions of the Act for a refund or the satisfaction of a tax liability from an amount to which the ICA company is entitled under [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420).
+(6) The restriction imposed by subsection (5) on the use of a restricted refund amount is in addition to the requirements under other provisions of the Act for a refund or the satisfaction of a tax liability from an amount to which the ICA company is entitled under [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422).
 
 **Reducing restricted refund amount**
 
@@ -71456,6 +73889,8 @@ Commissioner , common voting interest , company , dividend , ICA company , imput
 <details><summary>Amendment history</summary>
 
 - Section OB 72B: inserted (with effect on 1 March 2010), on 7 September 2010, by [section 102](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186434) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72B(3)(a)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 82(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166029) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section OB 72B(6): amended (with effect on 1 April 2013), on 17 July 2013, by [section 82(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166029) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -75475,7 +77910,7 @@ company , consolidated imputation group , imputation credit , imputation credit 
 
 **Applying for refunds**
 
-(7) If a company that is part of an imputation group is entitled to a refund under [sections RM 2](#DLM1520416) or [RM 4 to RM 6](#DLM1520420) (which relate to refunds for overpaid income tax), the company must apply for a refund by notifying the Commissioner. [Sections RM 13 to RM 17](#DLM1520441), [RM 32](#DLM1520489), and [RZ 6](#DLM1520562) apply to the entitlement as if—
+(7) If a company that is part of an imputation group is entitled to a refund under [section RM 2](#DLM1520416), [RM 4](#DLM1520420), or [RM 5](#DLM1520422) (which relate to refunds for overpaid income tax), the company must apply for a refund by notifying the Commissioner. [Sections RM 13 to RM 17](#DLM1520441), [RM 32](#DLM1520489), and [RZ 6](#DLM1520562) apply to the entitlement as if—
 
 - (a) the imputation credit account of the group were the imputation credit account of the company:
 - (b) a credit in the imputation credit account for the purposes of those sections were reduced by the amount of a refund to a company that is part of the group.
@@ -75497,6 +77932,7 @@ Commissioner , company , consolidated group , consolidated imputation group , fu
 - Section OP 6(6): added (with effect on 1 April 2008), on 6 October 2009, by [section 446(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 446(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(7): added (with effect on 1 April 2008), on 6 October 2009, by [section 446(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(7): amended (with effect on 1 April 2013), on 17 July 2013, by [section 83](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166030) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section OP 6 list of defined terms **Commissioner**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 446(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6 list of defined terms **consolidated group**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 446(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6 list of defined terms **ICA company**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 446(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -78654,7 +81090,7 @@ amount , co-operative company , imputation credit account , income , Maori autho
 - (a) the credit balance of a life insurer's policyholder credit account is credited as an imputation credit to the life insurer's imputation credit account, and the policyholder credit account is debited accordingly:
 - (b) the credit balance of a consolidated group's policyholder credit account is credited as an imputation credit to the consolidated group's imputation credit account, and the consolidated group's policyholder credit account is debited accordingly.
 
-early life regime application day  consolidated group , imputation credit , imputation credit amount , life insurer , policyholder credit account
+early life regime application day , consolidated group , imputation credit , imputation credit amount , life insurer , policyholder credit account
 
 <details><summary>Amendment history</summary>
 
@@ -79102,7 +81538,7 @@ pay , provisional tax , tax year
 
 amount of tax , assessment , close company , Commissioner , end date , ESCT , FBT , first payment period , income year , non-resident passive income , NRWT , pay , PAYE , quarter , resident passive income , retirement scheme contribution , RSCT , RWT , second payment period , tax year , terminal tax
 
-2004 No 35 ss [NC 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 9(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NE 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NEB 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md),  [NF 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 ss [NC 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 9(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NE 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NEB 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
@@ -83053,7 +85489,7 @@ amount , employee , employer , FBT , fringe benefit , pay , quarter , tax year
 
 (1) This section applies in an income year when an employer that is a close company provides a fringe benefit to a shareholder-employee if, in the preceding income year,—
 
-- (a) the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under [section RA 5(1)(a) and (c)](#DLM1519735) (Tax obligations for employment-related taxes) for the tax year were no more than $500,000; or
+- (a) the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under [section RA 5(1)(a) and (c)](#DLM1519735) (Tax obligations for employment-related taxes) for the tax year, as modified by [section RA 20(2)](#DLM1519776) (Amalgamation of companies), were no more than $500,000; or
 - (b) the only benefit provided by the employer was a fringe benefit—
   - (i) arising under [section CX 6(1)](#DLM1513342) (Private use of motor vehicle); and
   - (ii) limited to making available to shareholder-employees 1 vehicle or 2 vehicles for their private use; or
@@ -83093,6 +85529,7 @@ amount of tax , business , close company , Commissioner , employee , employer , 
 
 - Section RD 60(1): substituted, on 1 April 2009, by [section 18(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825918) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 60(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 517(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 60(1)(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 86(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166031) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RD 60(1)(a): amended (with effect on 1 April 2009), on 6 October 2009, by [section 517(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60(2)(b): amended, on 1 April 2009, by [section 18(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825918) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 60(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 69(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981126) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -85073,7 +87510,7 @@ The rate of NRWT payable on a payment of non-resident passive income in the form
   - (ii) the non-resident does not have a direct voting interest in the company of 10% or more and, in the absence of this section, the post-treaty tax rate for the dividend would be less than 15% if no imputation credits were attached to the payment:
 - (b) to the extent to which the payment is not a fully-imputed dividend, the post-treaty tax rate for the dividend that, in the absence of this section, would apply if no imputation credits were attached to the payment.
 
-company , direct voting interest , dividend fully-imputed dividend, imputation credits , non-resident , non-resident passive income , NRWT , pay , post-treaty tax rate
+company , direct voting interest , dividend , fully-imputed dividend , imputation credits , non-resident , non-resident passive income , NRWT , pay , post-treaty tax rate
 
 <details><summary>Amendment history</summary>
 
@@ -85621,7 +88058,9 @@ amount , company , foreign dividend , group investment fund , ICA company , Maor
 (1) The Commissioner must refund an amount of tax that a person has paid if—
 
 - (a) the amount is more than the tax required to be paid by the person under this Part; and
-- (b) the 4-year period for amendment of an assessment under [section 108](../1994/166-tax-administration-act-1994.md#DLM354691) of the Tax Administration Act 1994 has not ended.
+- (b) the Commissioner is satisfied, or receives notice, that the person is entitled to the refund before the end of—
+  - (i) the 4-year period under [section 108](../1994/166-tax-administration-act-1994.md#DLM354691) of the Tax Administration Act 1994 for amendment of an assessment, if subparagraph (ii) does not apply; or
+  - (ii) the extended period allowed by the Commissioner under [section 78B](../1994/166-tax-administration-act-1994.md#DLM1258167) of that Act, if the Commissioner exercises the discretion under that section.
 
 **Refundable credits**
 
@@ -85629,7 +88068,7 @@ amount , company , foreign dividend , group investment fund , ICA company , Maor
 
 **Refunds arising from mistakes**
 
-(2) [Section RM 6](#DLM1520424) overrides subsection (1).
+(2) *\[Repealed\]*
 
 amount of tax , assessment , Commissioner , pay , refundable tax credit , tax
 
@@ -85637,8 +88076,11 @@ amount of tax , assessment , Commissioner , pay , refundable tax credit , tax
 
 <details><summary>Amendment history</summary>
 
+- Section RM 2(1)(b): replaced (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by [section 87(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 2(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 541(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401105) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 2(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 541(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401105) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RM 2(2) heading: repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, pursuant to [section 87(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 2(2): repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by [section 87(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 2 list of defined terms **refundable tax credit**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 541(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401105) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -85663,15 +88105,25 @@ amount , Commissioner , company , foreign dividend , FDP , pay
 
 - (a) the person paid the amount as a result of an amendment to an assessment increasing the amount of tax payable by the person; and
 - (b) the amount is more than the amount required to be paid by the person under this Part; and
-- (c) the 4-year period under [section 108](../1994/166-tax-administration-act-1994.md#DLM354691) of the Tax Administration Act 1994 beginning at the end of the income year in which the assessment was amended has not ended.
+- (c) the 4-year period under [section 108](../1994/166-tax-administration-act-1994.md#DLM354691) of the Tax Administration Act 1994 beginning from the end of the tax year in which the assessment was amended has not ended.
 
 **Refunds arising from mistakes**
 
-(2) [Section RM 6](#DLM1520424) overrides subsection (1).
+(2) *\[Repealed\]*
 
-amount , amount of tax , assessment , Commissioner , income year , pay
+amount , amount of tax , assessment , Commissioner , pay , tax year
 
 2004 No 35 s [MD 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RM 4(1)(c): amended (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by [section 88(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166033) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 4(2) heading: repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, pursuant to [section 88(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166033) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 4(2): repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by [section 88(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166033) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 4 list of defined terms **income year**: repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by [section 88(3)(a)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166033) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 4 list of defined terms **tax year**: inserted (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by [section 88(3)(b)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166033) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1520422"></a>
 
@@ -85709,36 +88161,13 @@ amount of tax , Commissioner , income statement , refundable tax credit
 
 #### RM 6 Refunds after 4-year period ends
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a person has overpaid either an amount of tax or FDP, and the 4-year period referred to in [sections RM 2(1)(b)](#DLM1520416) and [RM 4(1)(c)](#DLM1520420) has ended.
+- Section RM 6: repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by [section 89(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166034) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-**Refund**
+</details>
 
-(2) The Commissioner may refund the amount or payment if the refund—
-
-- (a) arises as described in subsection (3); and
-- (b) is made in the way described in subsection (4).
-
-**Cause of refund**
-
-(3) The refund must arise from—
-
-- (a) a clear mistake by or simple oversight of the person; or
-- (b) the person’s entitlement to a tax credit under [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families).
-
-**When refund made**
-
-(4) The refund must be made—
-
-- (a) within a period of 4 years that starts at the end of the 4-year period referred to in [sections RM 2(1)(b)](#DLM1520416) and [RM 4(1)(c)](#DLM1520420); and
-- (b) on an application—
-  - (i) made by the person or on their behalf:
-  - (ii) received by the Commissioner within the further period of 4 years described in paragraph (a).
-
-amount of tax , Commissioner , FDP , pay , tax credit
-
-2004 No 35 ss [MD 1(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1520426"></a>
 
@@ -85854,7 +88283,7 @@ amount , Commissioner , employer , FBT , pay
 
 **When this section applies**
 
-(1) This section applies when a person is entitled to a refund of an amount of tax under [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420). An amount of tax under this section includes an amount of a refundable tax credit under [section LA 5(5)](#DLM1517901) (Treatment of remaining credits). [Section LB 4](#DLM1517921) (Tax credits for families) may apply to adjust the amount available.
+(1) This section applies when a person is entitled to a refund of an amount of tax under [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422). An amount of tax under this section includes an amount of a refundable tax credit under [section LA 5(5)](#DLM1517901) (Treatment of remaining credits). [Section LB 4](#DLM1517921) (Tax credits for families) may apply to adjust the amount available.
 
 **Request for particular application**
 
@@ -85875,6 +88304,7 @@ amount , amount of tax , Commissioner , Inland Revenue Acts , refundable tax cre
 <details><summary>Amendment history</summary>
 
 - Section RM 10(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 543(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401107) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RM 10(1): amended (with effect on 1 April 2013), on 17 July 2013, by [section 90](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166035) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 10(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 543(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401107) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 2 November 2012, by [section 153](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505167) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 543(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401107) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -85948,7 +88378,7 @@ amount , Commissioner , instalment date , pay , provisional tax , residual incom
 
 (1) This section applies when an ICA company is entitled to—
 
-- (a) a refund of income tax under [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420); or
+- (a) a refund of income tax under [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422); or
 - (b) transfer an amount under [section RC 32](#DLM1519904) (Wholly-owned groups of companies).
 
 **Amount of refund or transfer limited**
@@ -85966,6 +88396,12 @@ amount , Commissioner , instalment date , pay , provisional tax , residual incom
 amount , annual ICA return , ICA company , imputation credit account , income tax , tax year
 
 2004 No 35 s [MD 2(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RM 13(1)(a): amended (with effect on 1 April 2013), on 17 July 2013, by [section 91](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166036) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1520443"></a>
 
@@ -86033,7 +88469,7 @@ amount , Commissioner , company , income tax , income tax liability , instalment
 
 **When this section applies**
 
-(1) This section applies for the purposes of [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420) when a company pays further income tax under [sections OB 65](#DLM1518870) and [OB 66](#DLM1518872) (which relate to further tax payable by ICA companies).
+(1) This section applies for the purposes of [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422) when a company pays further income tax under [sections OB 65](#DLM1518870) and [OB 66](#DLM1518872) (which relate to further tax payable by ICA companies).
 
 **No refund**
 
@@ -86042,6 +88478,12 @@ amount , Commissioner , company , income tax , income tax liability , instalment
 amount , company , further income tax , pay
 
 2004 No 35 s [MD 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RM 17(1): amended (with effect on 1 April 2013), on 17 July 2013, by [section 92](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166037) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 ### Companies receiving foreign dividends
 
@@ -86180,7 +88622,7 @@ amount , Commissioner , company , corresponding income year , foreign dividend ,
 
 **When this section applies**
 
-(1) This section applies when a Maori authority is entitled to a refund of income tax under [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420).
+(1) This section applies when a Maori authority is entitled to a refund of income tax under [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422).
 
 **Amount of refund limited**
 
@@ -86214,13 +88656,19 @@ amount , income tax , income tax liability , instalment date , Maori authority ,
 
 2004 No 35 s [MD 2B(1), (1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section RM 22(1): amended (with effect on 1 April 2013), on 17 July 2013, by [section 93](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166038) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM1520469"></a>
 
 #### RM 23 Limits on refunds when Maori authority stops being Maori authority
 
 **When this section applies**
 
-(1) This section applies when a Maori authority stops being a Maori authority and is entitled to a refund under [sections RM 2](#DLM1520416) or [RM 4 to RM 6](#DLM1520420) for a tax year in which it maintained a Maori authority credit account.
+(1) This section applies when a Maori authority stops being a Maori authority and is entitled to a refund under [section RM 2](#DLM1520416), [RM 4](#DLM1520420), or [RM 5](#DLM1520422) for a tax year in which it maintained a Maori authority credit account.
 
 **Limit on amount of refund**
 
@@ -86229,6 +88677,12 @@ amount , income tax , income tax liability , instalment date , Maori authority ,
 amount , Maori authority , Maori authority credit account , tax year
 
 2004 No 35 s [MD 2B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RM 23(1): amended (with effect on 1 April 2013), on 17 July 2013, by [section 94](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166039) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1520471"></a>
 
@@ -86269,7 +88723,7 @@ amount , Commissioner , income tax , income tax liability , instalment date , Ma
 
 **When this section applies**
 
-(1) This section applies for the purposes of [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420) when a Maori authority pays further income tax under [section OK 21](#DLM1519396) or [OK 22](#DLM1519398) (which relate to further income tax for closing debit balance or when Maori authority stops being a Maori authority).
+(1) This section applies for the purposes of [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422) when a Maori authority pays further income tax under [section OK 21](#DLM1519396) or [OK 22](#DLM1519398) (which relate to further income tax for closing debit balance or when Maori authority stops being a Maori authority).
 
 **No refund**
 
@@ -86278,6 +88732,12 @@ amount , Commissioner , income tax , income tax liability , instalment date , Ma
 amount , further income tax , Maori authority , pay , tax
 
 2004 No 35 s [MD 2B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RM 26(1): amended (with effect on 1 April 2013), on 17 July 2013, by [section 95](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166040) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1520477"></a>
 
@@ -86297,7 +88757,7 @@ amount , amount of tax , pay
 
 **When this section applies**
 
-(1) This section applies when a PCA person is entitled to a refund of income tax under [sections RM 2](#DLM1520416) and [RM 4 to RM 6](#DLM1520420).
+(1) This section applies when a PCA person is entitled to a refund of income tax under [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422).
 
 **Amount of refund limited**
 
@@ -86310,6 +88770,12 @@ amount , amount of tax , pay
 amount , annual PCA return , income tax , PCA person , policyholder credit account , tax year
 
 2004 No 35 s [MD 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RM 28(1): amended (with effect on 1 April 2013), on 17 July 2013, by [section 96](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166041) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1520482"></a>
 
@@ -86392,7 +88858,7 @@ arrangement , pay , qualifying company , shareholder , tax advantage
 
 (1) This section applies when a public unit trust or group investment fund—
 
-- (a) is entitled to a refund under [sections RM 2](#DLM1520416) or [RM 4 to RM 6](#DLM1520420); and
+- (a) is entitled to a refund under [section RM 2](#DLM1520416), [RM 4](#DLM1520420), or [RM 5](#DLM1520422); and
 - (b) goes into liquidation or chooses to become a portfolio investment entity; and
 - (c) at the time of the liquidation or election, has—
   - (i) a credit balance in its available subscribed capital (ASC) account on liquidation; and
@@ -86414,6 +88880,12 @@ ASC credit balance × maximum imputation ratio.
 amount , ASC account , group investment fund , imputation credit account , liquidation , maximum permitted ratio , portfolio investment entity , public unit trust
 
 2004 No 35 s [MD 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RM 33(1)(a): amended (with effect on 1 April 2013), on 17 July 2013, by [section 97](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166042) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1520497"></a>
 
@@ -87532,7 +90004,7 @@ In this Act, unless the context requires otherwise,—
 
 **accident compensation payment** is defined in [section CF 1(2)](#DLM1512819) (Benefits, pensions, compensation, and government grants) for the purposes of that section
 
-**accident compensation payment for attendant care** is defined in [section LB 6(3)](#DLM1517925) (Tax credits for caregivers) for the purposes of that section
+**accident compensation payment for attendant care**
 
 **accident insurance contract** is defined in [section CW 34(2)](#DLM1513243) (Compensation payments) for the purposes of that section
 
@@ -87749,9 +90221,13 @@ In this Act, unless the context requires otherwise,—
 **asset**—
 
 - (a) is defined in [section CU 11](#DLM1513000) (Meaning of asset for [sections CU 3 to CU 10](#DLM1512982)) for the purposes of sections CU 3 to CU 10 (which relate to income from mining):
-- (b) is defined in [section DU 8](#DLM1514118) (Meaning of asset for [sections DU 1 to DU 7](#DLM1514092)) for the purposes of sections DU 1 to DU 7 (which relate to deductions for mining)
+- (ab) is defined in [section DG 3](#DLM5494506) (Meaning of asset for this subpart) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets) and [sections CC 1(2B)](#DLM1512507) and [CW 8B](#DLM2536615) (which relate to the treatment of certain income):
+- (b) is defined in [section DU 8](#DLM1514118) (Meaning of asset for [sections DU 1 to DU 7](#DLM1514092)) for the purposes of sections DU 1 to DU 7 (which relate to deductions for mining):
+- (c) is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure)
 
 **asset base** means a segregated or identifiable group of assets or proportion of a group of assets attributable to profit participation policies
+
+**asset value** is defined in [section DG 11(8)](#DLM5494531) (Interest expenditure: close companies) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets)
 
 **associated, associated person, person associated**, and other expressions indicating the association of persons with each other are defined in [sections YB 1 to YB 16](#DLM1522999) (which relate to associated persons)
 
@@ -87797,6 +90273,8 @@ In this Act, unless the context requires otherwise,—
 **Australian financial year** is defined in [section CV 8(3)](#DLM1513101) (Regulations: Australian wine producer rebate) for the purposes of that section
 
 **Australian ICA company** means a company referred to in [section OB 2(1)](#DLM1518700) (Australian companies with imputation credit accounts)
+
+**Australian non-attributing shares** is defined in [section EM 8](#DLM5502567) (Some definitions) for the purposes of [subpart EM](#DLM5502523) (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
 
 **Australian regulated superannuation fund** means a regulated superannuation fund as defined in section 19 of the Superannuation Industry (Supervision) Act 1993 (Aust)
 
@@ -87875,10 +90353,10 @@ In this Act, unless the context requires otherwise,—
 - (a) means a horse that is a member of the standardbred or thoroughbred breed of horses; and
 - (b) includes a share or interest in such a horse
 
-**bonus issue**,—
+**bonus issue** means—
 
-- (a) means the issue of shares in a company, or the giving of credit for or forgiveness of an amount unpaid on any share in a company, if the company receives no consideration for the issue, crediting, or forgiveness other than the shareholder choosing not to receive an amount as an alternative to the issue:
-- (b) includes the issue of shares under a profit distribution plan
+- (a) the issue or subdivision of shares in a company, or the giving of credit for or forgiveness of an amount unpaid on any shares in a company, if the company receives no consideration for the issue, subdivision, crediting, or forgiveness other than the shareholder choosing not to receive an amount as an alternative to the issue or subdivision:
+- (b) the issue of shares under a profit distribution plan
 
 **bonus issue in lieu** means a bonus issue made, on or after 1 October 1988, under an arrangement conferring on shareholders of a company an election whether to receive—
 
@@ -87950,10 +90428,17 @@ In this Act, unless the context requires otherwise,—
 - (a) in [sections CG 8](#DLM3019315), [DB 64](#DLM3019326), and [EE 48](#DLM1514660) (which relate to capital contributions), means an amount that—
   - (i) is paid by a person (the **payer**) to a person (the **recipient**) under an agreement between them; and
   - (ii) is paid by the payer other than in their capacity of settlor, partner, or shareholder of the recipient; and
-  - (iii) is not income of the recipient, ignoring [section CG 8](#DLM3019315); and
-  - (iv) is paid, under the express terms and conditions of the agreement, as a contribution for depreciable property owned or to be acquired by the recipient; and
+  - (iii) is not income of the recipient, ignoring [sections CC 1B](#DLM5490808) and [CG 8](#DLM1512522); and
+  - (iv) is paid, under the express terms and conditions of the agreement, as a contribution for capital contribution property; and
   - (v) if the agreement is a contract of insurance, indemnity, or compensation, is paid in relation to an interruption or impairment of business activities:
 - (b) is defined in [section HG 11(12)](#DLM1185092) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
+
+**capital contribution property** means, for a recipient of an amount,––
+
+- (a) depreciable property owned or to be acquired by the recipient:
+- (b) an improvement for which expenditure is or would be deductible for the recipient under [section DO 4](#DLM1513921), [DO 11](#DLM1513965), [DO 12](#DLM1513968), or [DO 13](#DLM1513973) (which relate to farming, horticultural, aquacultural, and forestry improvements):
+- (c) a listed horticultural plant or land for which expenditure is or would be deductible for the recipient under [section DO 5](#DLM1513926) or [DO 6](#DLM1513931) (which relate to horticultural expenditure on land):
+- (d) a listed horticultural plant or land to the extent to which some but not all expenditure for replacement plants is deductible under [section DO 6](#DLM1513931)
 
 **capital limitation** is defined in [section DA 2(1)](#DLM1513558) (General limitations)
 
@@ -88034,6 +90519,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) means a category of livestock listed in [schedule 17](#DLM1523350), column 2 (Types and classes of livestock); and
 - (b) when used of a particular type of livestock, means any of the categories listed for that particular type
+
+**class closing animal balance** is defined in [section EC 8(4)](#DLM1514359) (Restrictions arising from use of herd scheme) for the purposes of that section
 
 **class of policies** means life insurance policies that have substantially the same terms and conditions, and that are priced by the life insurer using substantially the same assumptions
 
@@ -88433,6 +90920,8 @@ In this Act, unless the context requires otherwise,—
 
 **debt security** is defined in [section FA 2B(4)](#DLM2546227) (Stapled debt securities)
 
+**debt value** is defined in [section DG 11(9)](#DLM5494500) (Interest expenditure: close companies) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets)
+
 **deductible foreign equity distribution** means a distribution by a foreign company to a company, in relation to a share in the foreign company,—
 
 - (a) for which a deduction is allowed in the calculation of the income tax imposed by a country or territory other than New Zealand on the income of the foreign company or on the income of a company in the same group as the foreign company:
@@ -88501,6 +90990,10 @@ In this Act, unless the context requires otherwise,—
 
 **derived from New Zealand**
 
+**descendant** is defined in [section EC 4B(7)](#DLM5498089) (Compulsory use of herd scheme method for associated persons) for the purposes of that section
+
+**descended associate** is defined in [section EC 4B(7)](#DLM5498089) (Compulsory use of herd scheme method for associated persons) for the purposes of that section
+
 **designated group investment fund** is defined in [section HR 3(6)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
 
 **designated source investments** is defined in [section HR 3(7)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of section HR 2 (Group investment funds)
@@ -88509,7 +91002,7 @@ In this Act, unless the context requires otherwise,—
 
 **development** is defined in [section DB 35](#DLM1513662) (Some definitions) for the purposes of that section and [section DB 34](#DLM1513660) (Research or development)
 
-**development investments** is defined in [section LZ 5](#DLM1518372) (Some definitions) for the purposes of [sections LZ 2 to LZ 4](#DLM1518366) (which relate to credits for certain development projects)
+**development investments**
 
 **diminished value**, for an income year, means the value established by subtracting from the amount of expenditure described in [sections DO 4](#DLM1513921) and [DO 5](#DLM1513926), [DO 12](#DLM1513968), or [DP 3](#DLM1513980) (which relate to certain businesses on land) the following amounts:
 
@@ -88667,6 +91160,8 @@ In this Act, unless the context requires otherwise,—
 **elective attributing FIF** for an interest holder and an accounting period, means a FIF for which the interest holder uses the attributable FIF income method and has made an election under [section EX 73](#DLM4886000) (Election that CFC not non-attributing active CFC or FIF not non-attributing active FIF) that is effective for the accounting period
 
 **electronic format** means the format and the electronic means by which a return or particulars that are filed electronically are provided
+
+**eligible hedge** is defined in [section EM 8](#DLM5502567) (Some definitions) for the purposes of [subpart EM](#DLM5502523) (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
 
 **emergency call** is defined in [section CX 34](#DLM1513405) (Meaning of emergency call)
 
@@ -88944,6 +91439,8 @@ In this Act, unless the context requires otherwise,—
 
 **extra pay** is defined in [section RD 7](#DLM1519952) (Extra pay)
 
+**fair dividend rate hedge portion** is defined in [section EM 8](#DLM5502567) (Some definitions) for the purposes of [subpart EM](#DLM5502523) (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
+
 **fair dividend rate method** means the method of calculating FIF income or FIF loss under [sections EX 52](#DLM1515590) (Fair dividend rate method: usual method) and [EX 53](#DLM1515604) (Fair dividend rate method for unit-valuing funds and others by choice)
 
 **fair value method** means a method under [section EW 15D](#DLM1629852) (IFRS financial reporting method) of calculating income or expenditure for an income year that takes into account movements in fair value as determined under IFRSs
@@ -89003,8 +91500,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) [section GB 41](#DLM1517017) (FDPA arrangements for carrying amounts forward):
 - (b) [sections LF 1](#DLM1518066), [LF 5](#DLM1518086), and [LF 8 to LF 10](#DLM1518093) (which relate to tax credits for FDP credits):
-- (c) [subpart OC](#DLM1518962) (Foreign dividend payment accounts (FDPA)):
-- (d) [YA 2(5) to (7)](#DLM1520574) (Meaning of income tax varied)
+- (c) [subpart OC](#DLM1518962) (Foreign dividend payment accounts (FDPA))
+- (d) *\[Repealed\]*
 
 **FDPA** means foreign dividend payment account
 
@@ -89488,6 +91985,8 @@ In this Act, unless the context requires otherwise,—
 
 **guardian** is defined in [section HC 36(5)](#DLM1517363) (Trusts and minor beneficiary rule) for the purposes of that section
 
+**hedge** and **hedging** are defined in [section EM 8](#DLM5502567) (Some definitions) for the purposes of [subpart EM](#DLM5502523) (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
+
 **herd livestock** means a type of specified livestock that a person—
 
 - (a) chooses to value under the herd scheme; and
@@ -89737,6 +92236,8 @@ In this Act, unless the context requires otherwise,—
   - (ii) does not include interest to which [section DB 1(1)(e)](#DLM1513572) (Taxes, other than GST, and penalties) applies:
 - (d) for land, has the same meaning as **estate**
 
+**interest expenditure** is defined in [section DG 5](#DLM5494514) (Meaning and treatment of interest expenditure for this subpart) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets)
+
 **interest instalment date** means an instalment date—
 
 - (a) on which an instalment of provisional tax is due and payable under [section RC 9](#DLM1519822) (Provisional tax payable in instalments); and
@@ -89795,7 +92296,10 @@ In this Act, unless the context requires otherwise,—
 
 **investor class**, for a portfolio investment entity, is defined in [section HM 5](#DLM2888712) (What is an investor class?)
 
-**investor interest**, for an investor in a portfolio investment entity, means an interest in the entity that gives the holder an entitlement to a distribution of proceeds from the entity’s investments
+**investor interest**,––
+
+- (a) for an investor in a portfolio investment entity, means an interest in the entity that gives the holder an entitlement to a distribution of proceeds from the entity's investments:
+- (b) is defined in [section EM 8](#DLM5502567) (Some definitions) for the purposes of [subpart EM](#DLM5502523) (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
 
 **in-work payment**
 
@@ -89854,6 +92358,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) [sections CB 7 to CB 11](#DLM1512416) (which relate to certain land transactions), except [CB 8](#DLM1512419) (Disposal: land used for landfill, if notice of election):
 - (b) [section CB 15](#DLM1512439) (Transactions between associated persons):
+- (bb) [section EI 4B](#DLM5502507) (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence):
 - (c) [sections FB 3 to FB 5](#DLM1516333) (which relate to the transfer of land on a settlement of relationship property)
 
 **LAQC**
@@ -89892,6 +92397,8 @@ In this Act, unless the context requires otherwise,—
 
 **leasehold estate** includes any estate, however created, other than a freehold estate
 
+**legal and equitable rights** is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure)
+
 **legal defeasance** means a defeasance in which the release of a party to a financial arrangement or an excepted financial arrangement from the primary obligation of the financial arrangement or the excepted financial arrangement is—
 
 - (a) acknowledged formally by the creditor; or
@@ -89923,6 +92430,8 @@ In this Act, unless the context requires otherwise,—
   - (ii) includes an assignee of the person in relation to the hire purchase agreement
 
 **levy**, for a statutory producer board, means a sum payable by a member of the board under a power of the board to require or request the member to pay an amount of levy
+
+**liabilities** is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure)
 
 **licence-specific assets** is defined in [section DZ 5(6)](#DLM1514215) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section
 
@@ -90192,6 +92701,7 @@ In this Act, unless the context requires otherwise,—
   - (i) conforms with commercially acceptable practice; and
   - (ii) may, in appropriate cases, have regard to the present value at the time of the company’s anticipated income or cash flows and the realisable value at the time of the company’s assets; and
   - (iii) results in a valuation that is fair and reasonable:
+- (bb) is defined in [section DG 3(4)](#DLM5494506) (Meaning of asset for this subpart) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets):
 - (c) in [subpart EB](#DLM1514280) (Valuation of trading stock (including dealer’s livestock)), does not include any GST that would be charged on the disposal by a person of their trading stock if the disposal would be a taxable supply:
 - (d) is defined in [section EX 70](#DLM1515747) (Market value of life policy and superannuation entitlements) for certain purposes of [sections EX 28 to EX 72](#DLM1515503) (which relate to the FIF rules):
 - (e) is defined in [section RD 27(3)](#DLM1520003) (Determining fringe benefit values) for the purposes of that section:
@@ -90225,7 +92735,7 @@ In this Act, unless the context requires otherwise,—
 **market value interest**—
 
 - (a) means, for a person and a company and a time, the percentage market value interest that the person is treated as holding in the company at the time under [sections YC 2 to YC 20](#DLM1523060) (which relate to the measurement of company ownership):
-- (b) is further defined in [section HA 44](#DLM1517247) (Measuring effective interests) for the purposes of [subpart HA](#DLM1517126) (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)) and the definition of **effective interest**
+- (b) is further defined in [section HA 44](#DLM1517247) (Measuring effective interests) for the purposes of [subpart HA](#DLM1517126) (Qualifying companies (QC)) and the definition of **effective interest**
 
 **master fund** means—
 
@@ -90413,6 +92923,8 @@ In this Act, unless the context requires otherwise,—
 - (j) an ecosystem:
 - (k) a right to or interest in an item referred to in any of the preceding paragraphs
 
+**net asset balance** is defined in [section DG 11(7)](#DLM5494531) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets)
+
 **net attributable CFC income**, for a foreign company and for an accounting period, means the amount calculated for the accounting period under [section EX 20C(1)(a)](#DLM2547215) (Net attributable CFC income or loss)
 
 **net attributable CFC loss**, for a foreign company and for an accounting period, means the amount calculated for the accounting period under [section EX 20C(1)(b)](#DLM2547215) (Net attributable CFC income or loss)
@@ -90489,8 +93001,8 @@ In this Act, unless the context requires otherwise,—
 - (a) means New Zealand superannuation payable under [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001; and
 - (b) includes—
   - (i) a living alone payment payable to a New Zealand superannuitant under [section 13](../2001/84-new-zealand-superannuation-act-2001.md#DLM114201) of the New Zealand Superannuation and Retirement Income Act 2001; and
-  - (ii) an amount payable under [section 70(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and
-  - (iii) national superannuation payable, before 1 April 1994, under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990; and
+  - (ii) *\[Repealed\]*
+  - (iii) *\[Repealed\]*
 - (c) does not include—
   - (i) portable New Zealand superannuation; or
   - (ii) a supplement or benefit paid or payable under any of [sections 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
@@ -90500,7 +93012,7 @@ In this Act, unless the context requires otherwise,—
 - (a) means a person who receives New Zealand superannuation in the tax year; and
 - (b) does not include a person who receives New Zealand superannuation at a rate specified in—
   - (i) schedule 1, clause 2 of the New Zealand Superannuation and Retirement Income Act 2001; or
-  - (ii) schedule 1, clause 2 of the Social Welfare (Transitional Provisions) Act 1990
+  - (ii) *\[Repealed\]*
 
 **New Zealand tax** means income tax imposed by this Act or any earlier Act
 
@@ -90574,7 +93086,8 @@ In this Act, unless the context requires otherwise,—
 - (d) *\[Repealed\]*
 - (e) a tax credit under [subpart LR](#DLM1518348) (Tax credits for policyholder income):
 - (f) an amount in a person’s branch equivalent tax account or policyholder credit account that the person chooses, under [Part O](#DLM1518630) (Memorandum accounts), to credit in payment of income tax:
-- (g) a tax credit under [sections LS 3(3) and (4)](#DLM1518356) and [LS 4(3) and (4)](#DLM1518358) (which relate to multi-rate PIEs and certain of their investors) and under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to the extent to which it arises under [section HM 51](#DLM2888823) (Use of foreign tax credits by PIEs)
+- (fb) a tax credit under [sections LS 2](#DLM1518354), [LS 3(2)](#DLM1518356), and [LS 4(2)](#DLM1518358) (which relate to multi-rate PIEs and certain of their investors), if the person having the tax credit is a natural person not having the tax credit as a beneficiary of a trust:
+- (g) a tax credit under [sections LS 3(3) and (4)](#DLM1518356) and [LS 4(3) and (4)](#DLM1518358) and under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to the extent to which it arises under [section HM 51](#DLM2888823) (Use of foreign tax credits by PIEs)
 
 **non-resident** means a person who is not a New Zealand resident
 
@@ -90597,7 +93110,7 @@ In this Act, unless the context requires otherwise,—
 - (b) undertakes a Part F activity
 - (c) *\[Repealed\]*
 
-**non-resident investment company** is defined in [section LZ 5](#DLM1518372) (Some definitions) for the purposes of [sections LZ 2 to LZ 4](#DLM1518366) (which relate to credits for certain development projects)
+**non-resident investment company**
 
 **non-resident mining operator** is defined in [section CU 29](#DLM1513056) (Other definitions)
 
@@ -90750,9 +93263,9 @@ In this Act, unless the context requires otherwise,—
 **own**,—
 
 - (a) for land, means to have an estate or interest in the land, alone or jointly or in common with any other person:
-- (b) for the ownership of depreciable property, is defined in sections [EE 2](#DLM1514496) to EE 5 (which relate to depreciation)
+- (b) for the ownership of depreciable property, is defined in [sections EE 2 to EE 5](#DLM1514496) (which relate to depreciation)
 
-**ownership interest** is defined in [section YC 18(6)](#DLM1523118) (Reverse takeovers) for the purposes of that section, and in [sections YC 18B](#DLM2540607) and YC 19B (which relate to corporate reorganisations)
+**ownership interest** is defined in [section YC 18(6)](#DLM1523118) (Reverse takeovers) for the purposes of that section, and in [sections YC 18B](#DLM2540607), [YC 18C](#DLM5522756) and [YC 19B](#DLM4905009) (which relate to corporate reorganisations)
 
 **owner's associate** is defined in [section HB 11(12)](#DLM3678210) (Limitation on deductions by persons with interests in look-through companies) for the purposes of that section
 
@@ -91180,7 +93693,10 @@ In this Act, unless the context requires otherwise,—
 
 **private or domestic agreement for the sale and purchase of property** is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
 
-**private use** is defined in [section CX 36](#DLM1513413) (Meaning of private use)
+**private use**—
+
+- (a) for a motor vehicle, is defined in [section CX 36](#DLM1513413) (Meaning of private use):
+- (b) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets), is defined in [section DG 4](#DLM5494511) (Meaning of private use for this subpart)
 
 **pro rata cancellation**, for shares of the same class in a company, means the cancellation of—
 
@@ -91345,6 +93861,16 @@ In this Act, unless the context requires otherwise,—
 
 **quarter** means a period of 3 consecutive calendar months that ends with the last day of March, June, September, or December
 
+**quarterly FDR hedging ratio** is defined in [section EM 8](#DLM5502567) (Some definitions) for the purposes of [subpart EM](#DLM5502523) (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
+
+**Railways assets** is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure)
+
+**Railways assets and liabilities** is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure)
+
+**Railways liabilities** is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure)
+
+**Railways vesting** is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections CW 65](#DLM5490880), [EZ 64 to EZ 67](#DLM5505261), and [YC 18C](#DLM5522756) (which relate to New Zealand Railways Corporation restructure)
+
 **ratio instalment date** means an instalment date of a person who uses a GST ratio for a tax year, and is an instalment date for a payment in relation to which no amount of use of money interest or penalties apply other than a late payment penalty or a shortfall penalty
 
 **recognised exchange**, at any time,—
@@ -91380,7 +93906,7 @@ In this Act, unless the context requires otherwise,—
 - (b) a tax credit under [subpart LF](#DLM1518065) (Tax credits for foreign dividend payment (FDP) credits), excluding [section LF 8](#DLM1518093) (Credits for persons who are non-resident or who receive exempt income):
 - (bb) a tax credit under [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development):
 - (c) a tax credit under [subpart LO](#DLM1518260) (Tax credits for Maori authority credits):
-- (d) a tax credit under [sections LS 2](#DLM1518354), [LS 3(2)](#DLM1518356), and [LS 4(2)](#DLM1518358) (which relate to multi-rate PIEs and certain of their investors):
+- (d) a tax credit under [sections LS 2](#DLM1518354), [LS 3(2)](#DLM1518356), and [LS 4(2)](#DLM1518358) (which relate to multi-rate PIEs and certain of their investors), if the person with the tax credit is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 - (e) a tax credit under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to the extent to which it arises under [section HM 53](#DLM2888827) or [HM 55](#DLM2888831) (which relate to the use of tax credits other than foreign tax credits)
 
 **registered as a charitable entity**
@@ -91773,7 +94299,7 @@ In this Act, unless the context requires otherwise,—
   - (i) a holder of a share; and
   - (ii) a member of a company, whether the company’s capital is divided into shares or not:
 - (b) does not include a holder of a withdrawable share in a building society, except in the definitions of **investment society dividend** and **withdrawable share**:
-- (c) in subparts HA (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)) and OE (Branch equivalent tax accounts (BETA)) and OJ (Policyholder credit accounts (PCA)), in the FDP rules and the imputation rules, and in the definition of **shareholder dividend statement**, includes a sharemilker (as defined in [section 2](../1937/37-share-milking-agreements-act-1937.md#DLM222504) of the Sharemilking Agreements Act 1937), to the extent to which the sharemilker derives payment for produce transactions directly from a co-operative dairy or milk company
+- (c) in subparts HA (Qualifying companies (QC)) and OE (Branch equivalent tax accounts (BETA)) and OJ (Policyholder credit accounts (PCA)), in the FDP rules and the imputation rules, and in the definition of **shareholder dividend statement**, includes a sharemilker (as defined in [section 2](../1937/37-share-milking-agreements-act-1937.md#DLM222504) of the Sharemilking Agreements Act 1937), to the extent to which the sharemilker derives payment for produce transactions directly from a co-operative dairy or milk company
 
 **shareholder agreement**, for a company,—
 
@@ -91862,7 +94388,7 @@ In this Act, unless the context requires otherwise,—
   - (iii) the surviving spouses and dependants of those employees or members; and
 - (b) approved by the Commissioner
 
-**significant capital activity**, in [section DO 1(1)(g)](#DLM1513915) (Enhancements to land, except trees) and [schedule 20](#DLM1523373) (Expenditure on farming, horticultural, aquacultural, and forestry improvements) and in relation to a farming or agricultural business on land in New Zealand,—
+**significant capital activity**, in [section DO 1(1)(g)](#DLM1513915) (Enhancements to land) and [schedule 20](#DLM1523373) (Expenditure on farming, horticultural, aquacultural, and forestry improvements) and in relation to a farming or agricultural business on land in New Zealand,—
 
 - (a) means an activity that enables a change in the nature or character of a farming activity from that undertaken on the land immediately before the change; and
 - (b) excludes an activity that enables a change in the intensity of a farming practice employed in a farming activity on the land
@@ -92434,18 +94960,14 @@ In this Act, unless the context requires otherwise,—
 
 **Venture Investment Fund** means the company called New Zealand Venture Investment Fund Limited that is listed in schedules 4, 5, and 6 of the Public Finance Act 1989
 
-**veteran’s pension** means a veteran’s pension, other than a portable veteran’s pension, paid or payable under—
-
-- (a) [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
-- (b) [section 70(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
-- (c) [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990
+**veteran’s pension** means a veteran's pension, other than a portable veteran's pension, paid or payable under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954
 
 **volunteer** is defined in [section CW 62B](#DLM2539630) (Voluntary activities) for the purposes of that section
 
 **voting interest**—
 
 - (a) means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company at the time under [sections YC 2 to YC 20](#DLM1523060) (which relate to the measurement of company ownership):
-- (b) in [subpart HA](#DLM1517126) (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)), and in the definition of **effective interest**, is described in [section HA 44](#DLM1517247) (Measuring effective interests):
+- (b) in [subpart HA](#DLM1517126) (Qualifying companies (QC)), and in the definition of **effective interest**, is described in [section HA 44](#DLM1517247) (Measuring effective interests):
 - (c) in [section YC 13(4) and (5)](#DLM1523097) (Corporate spin-outs), means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company under [section YC 2](#DLM1523060) (Voting interests), as modified by section YC 13(7)
 
 **WFF tax credit** means Working for Families tax credit and is defined in section MA 8 (Some definitions for family scheme)
@@ -92534,6 +95056,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **abating WFF tax credit**: inserted, on 1 April 2008, by [section 550(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ACC**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **accident compensation earnings-related payment** paragraph (d): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **accident compensation payment for attendant care**: repealed, on 17 July 2013, by [section 98(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **accommodation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **accounting profits method**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **actuarial reserves**: amended, on 1 July 2010, by [section 557(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92548,7 +95071,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **amount of tax**: amended, on 1 April 2008, by [section 550(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ancillary tax** paragraph (kb): inserted, on 1 April 2008, by [section 550(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **asset** paragraph (ab): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **asset** paragraph (b): amended (with effect on 31 December 2012), on 17 July 2013, by [section 98(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **asset** paragraph (c): inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **asset base**: inserted, on 1 July 2010, by [section 557(12)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **asset value**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **associated, associated person, person associated**: substituted, on 1 April 2010, by [section 557(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **associated internal software developer**: inserted, on 1 April 2008, by [section 550(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **associated non-attributing active CFC**: replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -92558,6 +95085,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **attributed PIE loss**: inserted, on 1 April 2010, by [section 557(17)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **attribution period**: inserted, on 1 April 2010, by [section 557(18)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **Australian complying superannuation scheme**: inserted, on 1 July 2013, by [section 117(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **Australian non-attributing shares**: inserted, on 17 July 2013, by [section 98(5)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **available tax loss** paragraph (c): added (with effect on 1 April 2008), on 29 August 2011, by [section 130(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **available tax loss** paragraph (d): added (with effect on 1 April 2008), on 29 August 2011, by [section 130(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **balance date**: amended, on 29 August 2011, by [section 130(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -92567,7 +95095,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **benefit fund PIE**: inserted, on 1 April 2010, by [section 557(19)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **best estimate assumptions**: inserted, on 1 July 2010, by [section 557(20)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **BETA company**: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section YA 1 **bonus issue**: replaced (with effect on 1 October 2012), on 2 November 2012, by [section 154(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **bonus issue**: replaced (with effect on 1 October 2012), on 17 July 2013, by [section 98(7)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **boutique investor class**: inserted, on 1 April 2010, by [section 557(21)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **boutique investor class** paragraph (d): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 132(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **branch equivalent company**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -92581,8 +95109,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **cancellation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(25)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **capital contribution**: substituted (with effect on 20 May 2010), on 28 May 2010, by [section 96(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **capital contribution** paragraph (a)(i): amended (with effect on 1 October 2010), on 2 November 2012, by [section 154(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section YA 1 **capital contribution** paragraph (a)(iv): amended (with effect on 1 October 2010), on 2 November 2012, by [section 154(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **capital contribution** paragraph (a)(iii): replaced (with effect on 1 April 2013), on 17 July 2013, by [section 98(8)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **capital contribution** paragraph (a)(iv): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 98(9)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **capital contribution** paragraph (a)(v): inserted (with effect on 1 October 2010), on 2 November 2012, by [section 154(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **capital contribution property**: inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 98(10)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **car**: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section YA 1 **charitable or other public benefit gift**: amended (with effect on 1 April 2008), on 7 September 2010, by [section 117(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **charitable or other public benefit gift**: amended, on 6 January 2010, by [section 557(26)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92592,6 +95122,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **child** paragraph (c): amended, on 1 April 2008, by [section 550(8)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **civil union partner**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **civil union partner**: amended, on 1 April 2009, by [section 36(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764982) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 **class closing animal balance**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(11)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **class of policies**: inserted, on 1 July 2010, by [section 557(27)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **combined imputation and CTR ratio**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(10)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **combined tax and earner-related payment** paragraph (b)(iii): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -92637,6 +95168,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **CTRA**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **current accounting year**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(38)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(39)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **debt value**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(12)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **deductible foreign equity distribution**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(40)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **deductible foreign equity distribution** paragraph (a): replaced (with effect on 27 October 2010), on 2 November 2012, by [section 154(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **deductible output tax**: inserted, on 1 April 2011, by [section 132(9)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -92645,7 +95177,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **dependent child**: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by [section 7(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section YA 1 **derivative instrument**: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(41)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **derived from New Zealand**: repealed, on 21 December 2010, by [section 132(10)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **descendant**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(13)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **descended associate**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(14)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **development**: amended, on 1 April 2008, by [section 550(10)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **development investments**: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 98(15)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **direct income interest**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(42)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dispose** paragraph (g): amended, on 1 April 2008, by [section 23(4)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **dispose** paragraph (h): added, on 1 April 2008, by [section 23(4)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -92662,6 +95197,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **election commencement year**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **elective attributing CFC**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **elective attributing FIF**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **eligible hedge**: inserted, on 17 July 2013, by [section 98(16)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **emergency event**: inserted, on 6 October 2009, by [section 557(47)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(48)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **emissions unit shortfall year**: inserted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 132(13)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -92709,13 +95245,14 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **exit level**: inserted, on 1 April 2010, by [section 557(66)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **exit period**: inserted, on 1 April 2010, by [section 557(66)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **expected life risk proportion**: inserted, on 1 July 2010, by [section 557(67)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **fair dividend rate hedge portion**: inserted, on 17 July 2013, by [section 98(17)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **fair dividend rate method**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(68)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fair value method**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(69)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **family assistance credit**: repealed, on 1 April 2008, by [section 550(16)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **family plus**: repealed, on 1 April 2008, by [section 550(17)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **family support**: repealed, on 1 April 2008, by [section 550(18)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **FDP rules**: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(70)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **FDP rules** paragraph (d): replaced (with effect on 1 April 2008), on 2 November 2012, by [section 154(12)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **FDP rules** paragraph (d): repealed (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 98(18)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **FIF net loss**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(18)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **finance lease** paragraph (b): amended, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **finance lease** paragraph (c): added, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -92775,6 +95312,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **group of companies**: amended, on 1 April 2008, by [section 550(22)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **guarantor**: replaced (with effect on 1 April 2012), on 2 November 2012, by [section 154(20)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **guarantor**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(19)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **hedge** and **hedging**: inserted, on 17 July 2013, by [section 98(19)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **holding company** paragraph (a): substituted, on 1 April 2010, by [section 557(91)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **home**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(5)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **honorarium**: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 557(92)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92804,6 +95342,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **industry research co-operative**: repealed, on 1 October 2009, by [section 20(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2009, by [section 22(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826023) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section YA 1 **institution**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(9)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **interest expenditure**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(20)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **internal software development**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **internal software development controller**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **internal software development group**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -92816,7 +95355,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **investor** paragraph (b): substituted, on 1 April 2010, by [section 557(102)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **investor** paragraph (c): repealed, on 1 April 2008, by [section 550(26)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **investor class**: inserted, on 1 April 2010, by [section 557(103)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **investor interest**: inserted, on 1 April 2010, by [section 557(103)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **investor interest**: replaced, on 17 July 2013, by [section 98(21)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **in-work payment**: repealed, on 1 April 2008, by [section 550(27)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **in-work tax credit**: inserted, on 1 April 2008, by [section 550(27)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **jurisdictional attributed income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(104)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92831,6 +95370,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **land investment company** paragraph (c): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by [section 130(9)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **land loss**: inserted, on 1 April 2010, by [section 557(106)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **land provisions**: inserted, on 1 April 2010, by [section 557(107)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **land provisions** paragraph (bb): inserted (with effect on 1 April 2013), on 17 July 2013, by [section 98(22)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **LAQC**: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(23)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **large budget film grant**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 117(14)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **large budget screen production grant**: repealed, on 1 January 2010, by [section 557(108)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92839,11 +95379,13 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **lease** paragraph (d)(vii): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lease** paragraph (f)(i): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(109)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **lease** paragraph (f)(ii): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(10)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **legal and equitable rights**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(23)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **legal expenses**: inserted, on 1 April 2009, by [section 22(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826023) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section YA 1 **lessee** paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(11)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lessee** paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(11)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lessor** paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(12)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lessor** paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(12)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **liabilities**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(24)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **life financial reinsurance**: inserted, on 1 January 2010, by [section 557(110)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **life fund PIE**: inserted, on 1 April 2010, by [section 557(111)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **life insurance rules**: repealed, on 2 November 2012, by [section 154(21)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -92871,8 +95413,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **loss balance**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(13)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **major shareholder** paragraph (c): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 130(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **major shareholder** paragraph (d): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 130(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YA 1 **market value** paragraph (bb): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(25)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **market value circumstance** paragraph (a)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(118)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **market value interest** paragraph (a): amended, on 2 November 2012, by [section 154(23)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **market value interest** paragraph (b): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **maximum permitted ratio**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(25)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **member** paragraph (b): repealed, on 1 April 2011, by [section 117(16)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **member credit contribution**: inserted, on 1 April 2008, by [section 135(6)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -92889,6 +95433,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **mortality profit formula**: repealed, on 1 July 2010, by [section 557(120)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **multi-rate PIE**: inserted, on 1 April 2010, by [section 557(121)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **multi-rate PIE** paragraph (e): repealed, on 1 July 2010, by [section 557(122)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **net asset balance**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(26)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **net attributable CFC income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(123)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net attributable CFC loss**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(123)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net attributable FIF income**: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(26)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -92905,6 +95450,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **New Zealand banking group**: amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(27)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **New Zealand emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(127)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **New Zealand partnership**: inserted, on 1 April 2008, by [section 23(10)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **New Zealand superannuation** paragraph (b)(ii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **New Zealand superannuation** paragraph (b)(iii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **New Zealand superannuitant** paragraph (b)(ii): repealed, on 17 July 2013, by [section 98(28)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **New Zealand unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(127)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **Niue International Trust Fund**: inserted, on 1 April 2008, by [section 550(32)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **non-attributing active CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(128)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92918,9 +95466,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **non-refundable tax credit** paragraph (a): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(10)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **non-refundable tax credit** paragraph (ab): inserted, on 6 January 2010, by [section 557(132)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-refundable tax credit** paragraph (d): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(28)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **non-refundable tax credit** paragraph (fb): inserted, on 17 July 2013, by [section 98(29)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **non-refundable tax credit** paragraph (g): substituted, on 1 April 2010, by [section 557(133)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **non-refundable tax credit** paragraph (g): amended, on 17 July 2013, by [section 98(30)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **non-resident entertainer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-resident entertainer** paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(134)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **non-resident investment company**: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 98(31)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **non-resident seasonal worker**: repealed (with effect on 6 October 2009), on 21 December 2010, by [section 132(31)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **notified foreign investor**: inserted, on 29 August 2011, by [section 130(11)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **notified investor rate**: inserted, on 1 April 2010, by [section 557(136)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -92954,6 +95505,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **outstanding claims reserve** paragraph (a): amended (with effect on 1 April 2008), on 21 December 2010, by [section 132(32)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **overseas eligible expenditure**: repealed, on 1 October 2009, by [section 20(5)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **overtime**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(142)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **ownership interest**: amended (with effect on 31 December 2012), on 17 July 2013, by [section 98(32)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **ownership interest**: amended (with effect on 1 January 2011), on 2 November 2012, by [section 154(28)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **ownership interest**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(143)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **owner's associate**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(27)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -93050,6 +95602,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **present value (gross)**: inserted, on 1 July 2010, by [section 557(168)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **present value (net)**: inserted, on 1 July 2010, by [section 557(168)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **principal caregiver**: amended, on 1 April 2008, by [section 550(49)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **private use**: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(33)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **profit distribution plan**: inserted (with effect on 1 October 2012), on 2 November 2012, by [section 154(31)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **profit participation policy**: inserted, on 1 July 2010, by [section 557(169)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **profit participation policy** paragraph (b)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by [section 132(35)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -93066,8 +95619,13 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **public authority** paragraph (d): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **public authority** paragraph (e): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **qualifying event**: repealed, on 6 October 2009, by [section 557(173)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **quarterly FDR hedging ratio**: inserted, on 17 July 2013, by [section 98(34)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **QCP transitional process**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(37)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **QCST transitional process**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(38)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **Railways assets**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(35)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **Railways assets and liabilities**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(36)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **Railways liabilities**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(37)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **Railways vesting**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(38)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **recognised seasonal employment scheme**: inserted, on 6 October 2009, by [section 557(174)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **recourse property**: replaced (with effect on 1 April 2012), on 2 November 2012, by [section 154(33)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **recourse property**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(32)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -93075,6 +95633,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **refundable tax credit** paragraph (a): amended, on 1 April 2008, by [section 550(52)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **refundable tax credit** paragraph (bb): inserted, on 1 April 2008, by [section 550(52)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **refundable tax credit** paragraph (d): substituted, on 1 April 2010, by [section 557(177)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **refundable tax credit** paragraph (d): amended, on 17 July 2013, by [section 98(39)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **refundable tax credit** paragraph (e): substituted, on 1 April 2010, by [section 557(177)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **registered as a charitable entity**: repealed, on 1 July 2008, by [section 48(4)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **reinsurance grandparenting start day**: inserted, on 1 July 2010, by [section 557(178)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -93136,6 +95695,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **share purchase agreement**: amended (with effect on 1 October 2012), on 2 November 2012, by [section 154(37)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **share purchase agreement**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(29)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **share reorganisation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(199)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **shareholder** paragraph (c): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **shareholder** paragraph (c): amended, on 1 April 2008, by [section 550(60)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **shareholder agreement**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(200)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **shareholder base**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -93143,6 +95703,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **shareholder base income**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **shareholder-employee** paragraph (b)(ii): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(42)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **shareholder-employee** paragraph (c): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(42)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **significant capital activity**: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 98(40)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **significant financial hardship**: repealed, on 1 April 2011, by [section 117(27)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **small partnership**: inserted, on 1 April 2008, by [section 23(13)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **sound commercial reason**: inserted, on 1 April 2008, by [section 550(61)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -93201,8 +95762,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **unwind**: amended (with effect on 1 June 2010), on 7 September 2010, by [section 117(31)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **valuation premiums**: inserted, on 1 July 2010, by [section 557(218)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **venture investment agreement**: amended, on 1 April 2008, by [section 550(67)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **veteran's pension**: replaced, on 17 July 2013, by [section 98(41)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **volunteer**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(219)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **voting interest** paragraph (a): amended, on 2 November 2012, by [section 154(41)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **voting interest** paragraph (b): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **WFF tax credit**: inserted, on 1 April 2008, by [section 550(68)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **widely-held GIF**: substituted, on 1 April 2010, by [section 557(220)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **widely-held superannuation fund**: substituted, on 1 April 2010, by [section 557(221)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -93351,7 +95914,7 @@ after-income tax earnings , ancillary tax , BETA , double tax agreement , exclud
 
 **Loss-attributing qualifying companies and shareholders**
 
-(5) A special rule provides that a shareholder in a loss-attributing qualifying company and that LAQC are treated as associated persons for the purposes of [section DS 4](#DLM1514033) (Meaning of film reimbursement scheme), *see* section DS 4(5).
+(5) *\[Repealed\]*
 
 **Low-turnover traders**
 
@@ -93365,13 +95928,16 @@ after-income tax earnings , ancillary tax , BETA , double tax agreement , exclud
 
 (8) *\[Repealed\]*
 
-associated person , company loss-attributing qualifying company, low-turnover trader , New Zealand resident , nominee , non-resident , relative , settlor , shareholder , supplementary dividend holding company , trustee
+associated person , company , low-turnover trader , New Zealand resident , nominee , non-resident , relative , settlor , shareholder , supplementary dividend holding company , trustee
 
 <details><summary>Amendment history</summary>
 
 - Section YB 1: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 1(5) heading: repealed, on 17 July 2013, pursuant to [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YB 1(5): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 1(8) heading: repealed, on 1 April 2011, pursuant to [section 119](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586226) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YB 1(8): repealed, on 1 April 2011, by [section 119](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586226) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YB 1 list of defined terms **loss attributing qualifying company**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -93618,13 +96184,28 @@ settlor
 
 #### YB 11 Trustee and person with power of appointment or removal
 
-A trustee of a trust and a person who has a power of appointment or of removal of the trustee are associated persons.
+**Association**
+
+(1) A trustee of a trust and a person who has a power of appointment or of removal of the trustee are associated persons.
+
+**Exclusion**
+
+(2) This section does not apply if the person—
+
+- (a) holds the power as a provider of professional services; and
+- (b) is a member of an approved organisation, as that term is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994, for such providers of professional services; and
+- (c) has not benefited from the trust; and
+- (d) is not eligible to benefit from the trust.
 
 associated person , trustee
 
 <details><summary>Amendment history</summary>
 
 - Section YB 11: substituted, on 1 April 2010, by [section 563(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401499) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 11(1) heading: inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by [section 99(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256406) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YB 11(1): replaced (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by [section 99(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256406) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YB 11(2) heading: inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by [section 99(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256406) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YB 11(2): inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by [section 99(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256406) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -93706,7 +96287,11 @@ associated person , director , effective look-through interest , employee , look
 
 (3) Subsection (1) does not apply in relation to the association of a company and a person, for the purposes of [section LH 1(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667) (Who this subpart applies to).
 
-associated person , company , tax credit
+**Applying test to limited partnership**
+
+(4) For the purpose of applying subsection (1), a limited partnership is treated as being a company.
+
+associated person , company , limited partnership , tax credit
 
 <details><summary>Amendment history</summary>
 
@@ -93715,6 +96300,9 @@ associated person , company , tax credit
 - Section YB 14(1)(a): amended, on 1 April 2010, by [section 120](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517733) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YB 14(1)(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 135(1)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425819) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YB 14(1)(b): amended, on 1 April 2010, by [section 120](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517733) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YB 14(4) heading: inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by [section 100(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256407) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YB 14(4): inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by [section 100(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256407) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YB 14 list of defined terms **limited partnership**: inserted (with effect on 1 April 2010), on 17 July 2013, by [section 100(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256407) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -94616,6 +97204,49 @@ arrangement , company , continuity provision , dividend , excluded preference sh
 - Section YC 18B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 570](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YC 18B(2)(c): amended, on 2 November 2012, by [section 157](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985950) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YC 18B(3): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 134(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324209) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+</details>
+
+<a id="DLM5522756"></a>
+
+#### YC 18C Railways restructure not affecting Crown economic ownership
+
+**When this section applies**
+
+(1) This section applies for New Zealand Railways Corporation, KiwiRail Holdings Limited, and any company that, immediately after the Railways vesting, is in the same wholly-owned group as KiwiRail Holdings Limited for the purposes of the tests of ownership and control in:
+
+- (a) [Parts I](#DLM1517683) and [O](#DLM1518630) (which relate to losses and memorandum accounts):
+- (b) the consolidation rules:
+- (c) the amalgamation rules.
+
+**Loss balance, credit account, and restructuring continuity**
+
+(2) Starting from when New Zealand Railways Corporation is first treated as having a notional single person under [section YC 5](#DLM1523074), KiwiRail Holdings Limited is treated as––
+
+- (a) existing and having the same notional single person under [section YC 5](#DLM1523074) that KiwiRail Holdings Limited has immediately after the Railways vesting:
+- (b) holding the ownership interests in other companies that New Zealand Railways Corporation held before the Railways vesting.
+
+**No notice requirement for joining consolidated group**
+
+(3) KiwiRail Holdings Limited may choose to join an existing consolidated group on and after 31 December 2012, despite [section FM 38](#DLM1516733) (Notice requirements on forming or joining consolidated group).
+
+**Effect of subsection (2)**
+
+(4) Subsection (2) does not prevent a change in shareholders, notional single person, the holdings of ownership interests, or other circumstances occurring after the Railways vesting.
+
+**Definitions**
+
+(5) In this section,––
+
+**ownership interest** has the same meaning as in [section YC 18(6)](#DLM1523118)
+
+**Railways vesting** has the same meaning as in [section EZ 68](#DLM5505269) (Definitions).
+
+amalgamation rules , consolidation rules , consolidated group , ownership interest , Railways vesting , shareholder , wholly-owned group
+
+<details><summary>Amendment history</summary>
+
+- Section YC 18C: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 101](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256408) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -95888,12 +98519,12 @@ The payment rate for a payment of resident passive income that consists of inter
 
 - Schedule 1 part D clause 4: substituted (with effect on 1 April 2010), on 7 September 2010, by [section 120(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955204) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 1 part D table 3: substituted (with effect on 1 April 2010), on 7 September 2010, by [section 120(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955204) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Schedule 1 part D table 3 row 1: substituted, on 1 April 2011, by [section 98](../2010/27-taxation-budget-measures-act-2010.md#DLM2981201) of the Taxation (Budget Measures) Act 2010  (2010 No 27).
-- Schedule 1 part D table 3 row 2: substituted, on 1 April 2011, by [section 98](../2010/27-taxation-budget-measures-act-2010.md#DLM2981201) of the Taxation (Budget Measures) Act 2010  (2010 No 27).
-- Schedule 1 part D table 3 row 3: substituted, on 1 October 2010, by [section 33](../2010/27-taxation-budget-measures-act-2010.md#DLM2981067) of the Taxation (Budget Measures) Act 2010  (2010 No 27).
+- Schedule 1 part D table 3 row 1: substituted, on 1 April 2011, by [section 98](../2010/27-taxation-budget-measures-act-2010.md#DLM2981201) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Schedule 1 part D table 3 row 2: substituted, on 1 April 2011, by [section 98](../2010/27-taxation-budget-measures-act-2010.md#DLM2981201) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Schedule 1 part D table 3 row 3: substituted, on 1 October 2010, by [section 33](../2010/27-taxation-budget-measures-act-2010.md#DLM2981067) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Schedule 1 part D table 3 row 3: amended (with effect on 1 April 2011), on 29 August 2011, by [section 136(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 1 part D table 3 row 3: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 122(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Schedule 1 part D table 3 row 4: substituted, on 1 October 2010, by [section 33](../2010/27-taxation-budget-measures-act-2010.md#DLM2981067) of the Taxation (Budget Measures) Act 2010  (2010 No 27).
+- Schedule 1 part D table 3 row 4: substituted, on 1 October 2010, by [section 33](../2010/27-taxation-budget-measures-act-2010.md#DLM2981067) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Schedule 1 part D table 3 row 4: amended (with effect on 1 April 2011), on 29 August 2011, by [section 136(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388875) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 1 part D table 3 row 4: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 122(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226630) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -96159,7 +98790,13 @@ If an employee has notified their employer that the employee's tax code is “SB
 
 ## Schedule 3 Payment of provisional tax and terminal tax
 
-[ss EF 3](#DLM1514780), [RA 13](#DLM1519757), [RA 14](#DLM1519759), [RC 1](#DLM1519800), [RC 21](#DLM1519862), [RC 25](#DLM1519888), [RM 24](#DLM1520471), [YA 1](#DLM1520575)
+[ss EF 3](#DLM1514780), [RA 13](#DLM1519757), [RA 14](#DLM1519759), [RC 1](#DLM1519800), [RC 9](#DLM1519822), [RC 21](#DLM1519862), [RC 25](#DLM1519888), [RM 24](#DLM1520471), [YA 1](#DLM1520575)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 heading: amended (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years), on 17 July 2013, by [section 102(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166094) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1523250"></a>
 
@@ -97122,16 +99759,23 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 | *Column 1* <br>**Types of livestock** | *Column 2* <br>**Classes of livestock** |
 | --- | --- |
 | Beef cattle | *Beef breeds and beef crosses*<br>Rising 1 year heifers<br>Rising 2 year heifers<br>Mixed-age cows<br>Rising 1 year steers and bulls<br>Rising 2 year steers and bulls<br>Rising 3 year and older steers and bulls<br>Breeding bulls |
-| Dairy cattle | *Friesian and related breeds*<br>Rising 1 year heifers<br>Rising 2 year heifers<br>Mixed-age cows<br>Rising 1 year steers and bulls<br>Rising 2 year steers and bulls<br>Rising 3 year and older steers and bulls<br>Breeding bulls |
-|  | *Jersey and other dairy breeds*<br>Rising 1 year heifers<br>Rising 2 year heifers<br>Mixed-age cows<br>Rising 1 year steers and bulls<br>Rising 2 year and older steers and bulls<br>Breeding bulls |
-| Deer | *Red deer*<br>Rising 1 year hinds<br>Rising 2 year hinds<br>Mixed-age hinds<br>Rising 1 year stags<br>Rising 2 year and older stags (non-breeding)<br>Breeding stags |
-|  | *Wapiti, elk, and related crossbreeds*<br>Rising 1 year hinds<br>Rising 2 year hinds<br>Mixed-age hinds<br>Rising 1 year stags<br>Rising 2 year and older stags (non-breeding)<br>Breeding stags |
+| Dairy cattle | *Friesian and related breeds, Jersey, and other dairy breeds*<br>Rising 1 year heifers<br>Rising 2 year heifers<br>Mixed-age cows<br>Rising 1 year steers and bulls<br>Rising 2 year steers and bulls<br>Rising 3 year and older steers and bulls<br>Breeding bulls |
+| Deer | *Red deer, wapiti, elk, and related crossbreeds*<br>Rising 1 year hinds<br>Rising 2 year hinds<br>Mixed-age hinds<br>Rising 1 year stags<br>Rising 2 year and older stags (non-breeding)<br>Breeding stags |
 |  | *Other breeds*<br>Rising 1 year hinds<br>Rising 2 year hinds<br>Mixed-age hinds<br>Rising 1 year stags<br>Rising 2 year and older stags (non-breeding)<br>Breeding stags |
 | Goats | *Angora and angora crosses (mohair producing)*<br>Rising 1 year does<br>Mixed-age does<br>Rising 1 year bucks (non-breeding)/wethers<br>Bucks (non-breeding)/wethers over 1 year<br>Breeding bucks |
 |  | *Other fibre and meat producing goats (cashmere or cashgora producing)*<br>Rising 1 year does<br>Mixed-age does<br>Rising 1 year bucks (non-breeding)/wethers<br>Bucks (non-breeding)/wethers over 1 year<br>Breeding bucks |
 |  | *Milking (dairy) goats*<br>Rising 1 year does<br>Does over 1 year<br>Breeding bucks<br>Other dairy goats |
 | Pigs | Breeding sows less than 1 year of age<br>Breeding sows over 1 year of age<br>Breeding boars<br>Weaners less than 10 weeks of age (excluding sucklings)<br>Growing pigs 10 to 17 weeks of age (porkers/baconers)<br>Growing pigs over 17 weeks of age (baconers) |
 | Sheep | Ewe hoggets<br>Ram and wether hoggets<br>Two-tooth ewes<br>Mixed-age ewes (rising 3 year and rising 4 year ewes)<br>Rising 5 year and older ewes<br>Mixed-age wethers<br>Breeding rams |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by [section 103(1)(a)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166095) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by [section 103(1)(b)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166095) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by [section 103(1)(c)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166095) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by [section 103(1)(d)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166095) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 <a id="DLM1523352"></a>
 
@@ -97281,65 +99925,68 @@ expenditure related to the acquisition of land
 | **Improvement** |  | **Percentage of diminished value of improvement allowed as deduction** |
 | --- | --- | --- |
 | Part A <br>Farming |  |  |
-| 1 | unless clause 2 applies, preparation of the land for farming or agriculture, including cultivation and grassing | 6 |
+| 1 | unless clause 2 applies, preparation of the land for farming or agriculture, including cultivation and grassing | 5 |
 | 2 | regrassing and fertilising all types of pasture in the course of a significant capital activity that relates to a type of pasture with an estimated useful life of more than 1 year | 45 |
-| 3 | draining of swamp or low-lying lands | 6 |
-| 4 | construction of access roads or tracks to or on the land | 6 |
-| 5 | construction of dams, stopbanks, irrigation or stream diversion channels, or other improvements for the purpose of conserving or conveying water for use on the land or for preventing or combating soil erosion, other than planting or maintaining trees, whether or not on the land, for the purpose of providing shelter to the land | 6 |
-| 6 | construction of earthworks, ponds, settling tanks, or other similar improvements mainly for the purpose of the treatment of waste products in order to prevent or combat pollution of the environment | 6 |
-| 7 | sinking of bores or wells for the purpose of supplying water for use on the land | 6 |
-| 8 | construction of aeroplane landing strips to facilitate aerial topdressing of the land | 6 |
-| 9 | planting of non-listed horticultural plants on the land (see [section 44C](../1994/166-tax-administration-act-1994.md#DLM351394) of the Tax Administration Act 1994) | 12 |
-| 10 | erection on the land of electric power lines or telephone lines | 12 |
-| 11 | construction on the land of feeding platforms, feeding yards, plunge sheep dips, or self-feeding ensilage pits | 12 |
-| 12 | construction on the land of supporting frames for growing crops | 12 |
-| 13 | construction on the land of structures for shelter purposes | 12 |
+| 3 | draining of swamp or low-lying lands | 5 |
+| 4 | construction of access roads or tracks to or on the land | 5 |
+| 5 | construction of dams, stopbanks, irrigation or stream diversion channels, or other improvements for the purpose of conserving or conveying water for use on the land or for preventing or combating soil erosion, other than planting or maintaining trees, whether or not on the land, for the purpose of providing shelter to the land | 5 |
+| 6 | construction of earthworks, ponds, settling tanks, or other similar improvements mainly for the purpose of the treatment of waste products in order to prevent or combat pollution of the environment | 5 |
+| 7 | sinking of bores or wells for the purpose of supplying water for use on the land | 5 |
+| 8 | construction of aeroplane landing strips to facilitate aerial topdressing of the land | 5 |
+| 9 | planting of non-listed horticultural plants on the land (see [section 44C](../1994/166-tax-administration-act-1994.md#DLM351394) of the Tax Administration Act 1994) | 10 |
+| 10 | erection on the land of electric power lines or telephone lines | 10 |
+| 11 | construction on the land of feeding platforms, feeding yards, plunge sheep dips, or self-feeding ensilage pits | 10 |
+| 12 | construction on the land of supporting frames for growing crops | 10 |
+| 13 | construction on the land of structures for shelter purposes | 10 |
 | \_\_\_\_ |  |  |
 | Part B <br>Freshwater fish farming |  |  |
-| 1 | drilling of water bores | 6 |
-| 2 | draining of land or the excavating of sites for ponds, races, or tanks | 6 |
-| 3 | construction of ponds, races, settling ponds, sluices, or tanks of impervious materials to conduct or contain waters | 6 |
-| 4 | supply and installation of pipes for water reticulation | 6 |
-| 5 | construction of access paths, embankments, service paths, walkways, or walls | 6 |
-| 6 | construction of effluent ponds | 6 |
-| 7 | supply and installation of baffles or screens for the containing or excluding of fish | 12 |
-| 8 | construction of fencing on the fish farm | 12 |
+| 1 | drilling of water bores | 5 |
+| 2 | draining of land or the excavating of sites for ponds, races, or tanks | 5 |
+| 3 | construction of ponds, races, settling ponds, sluices, or tanks of impervious materials to conduct or contain waters | 5 |
+| 4 | supply and installation of pipes for water reticulation | 5 |
+| 5 | construction of access paths, embankments, service paths, walkways, or walls | 5 |
+| 6 | construction of effluent ponds | 5 |
+| 7 | supply and installation of baffles or screens for the containing or excluding of fish | 10 |
+| 8 | construction of fencing on the fish farm | 10 |
 | \_\_\_\_ |  |  |
 | Part C <br>Mussel farming |  |  |
-| 1 | acquisition, preparation, and mooring of pontoons or rafts or other floating structures for collecting spat | 24 |
-| 2 | acquisition, mooring, and outfitting of moored floating platforms or longlines from which the collected spat is suspended for subsequent growth | 24 |
-| 3 | collecting and depositing of shell or other suitable material on the sea bed to create spatting surfaces | 24 |
+| 1 | acquisition, preparation, and mooring of pontoons or rafts or other floating structures for collecting spat | 20 |
+| 2 | acquisition, mooring, and outfitting of moored floating platforms or longlines from which the collected spat is suspended for subsequent growth | 20 |
+| 3 | collecting and depositing of shell or other suitable material on the sea bed to create spatting surfaces | 20 |
 | \_\_\_\_ |  |  |
 | Part D <br>Rock oyster farming |  |  |
-| 1 | acquisition and preparation of spatting sticks | 24 |
-| 2 | construction and erection of posts, rails, or other structures for the holding of spatting sticks during spat catching and maturing | 24 |
-| 3 | construction of fences (including breakwater fences) | 24 |
+| 1 | acquisition and preparation of spatting sticks | 20 |
+| 2 | construction and erection of posts, rails, or other structures for the holding of spatting sticks during spat catching and maturing | 20 |
+| 3 | construction of fences (including breakwater fences) | 20 |
 | \_\_\_\_ |  |  |
 | Part E <br>Scallop farming |  |  |
-| 1 | acquisition, preparation, and mooring of floating structures for collecting spat | 24 |
-| 2 | acquisition, mooring, and outfitting of longlines from which the collected spat is suspended for subsequent growth | 24 |
+| 1 | acquisition, preparation, and mooring of floating structures for collecting spat | 20 |
+| 2 | acquisition, mooring, and outfitting of longlines from which the collected spat is suspended for subsequent growth | 20 |
 | \_\_\_\_ |  |  |
 | Part F <br>Sea-cage salmon farming |  |  |
-| 1 | acquisition, preparation, and mooring of pontoons or rafts or other floating structures for securing or protecting cages or other containment vessels | 24 |
-| 2 | acquisition, preparation, and placing of equipment or structures, including cages, nets, tanks, or other vessels, for the containment of live salmon | 24 |
-| 3 | acquisition and placing of buoys and ropes used in the breeding or maturing of salmon | 24 |
+| 1 | acquisition, preparation, and mooring of pontoons or rafts or other floating structures for securing or protecting cages or other containment vessels | 20 |
+| 2 | acquisition, preparation, and placing of equipment or structures, including cages, nets, tanks, or other vessels, for the containment of live salmon | 20 |
+| 3 | acquisition and placing of buoys and ropes used in the breeding or maturing of salmon | 20 |
 | \_\_\_\_ |  |  |
 | Part G <br>Forestry |  |  |
-| 1 | felling, clearing, destruction, or removal of timber, stumps, scrub, or undergrowth on the land in the preparation of the land for the planting of trees on the land | 6 |
-| 2 | eradication or extermination, to enable the planting of trees on the land, of animal or vegetable pests on the land | 6 |
-| 3 | destruction, to enable the planting of trees on the land, of weeds or plants detrimental to the land | 6 |
-| 4 | draining of swamp or low-lying lands in the preparation of the land for the planting of trees on the land | 6 |
-| 5 | construction of roads to or on the land (including any culverts or bridges necessary for the construction), when the roads are formed and wholly or mainly metalled or sealed | 6 |
-| 6 | construction of roads to or on the land (including any culverts or bridges necessary for the construction), when the roads—<br>- (a) are not access tracks to which section DP 1(1)(h) applies; and<br>- (b) are 1 of the following:<br>- (i) roads that are formed and partially metalled or sealed; or<br>- (ii) roads that are not metalled or sealed | 24 |
-| 7 | construction of dams, stopbanks, irrigation or stream diversion channels, or other improvements for the purpose of conserving or conveying water for use on the land or for preventing or combating soil erosion | 6 |
-| 8 | repair of flood or erosion damage | 6 |
-| 9 | sinking of bores or wells for the purpose of supplying water for use on the land | 6 |
-| 10 | construction of aeroplane landing strips to facilitate aerial topdressing or disease control work or firefighting on the land | 6 |
-| 11 | construction on the land of fences, including the purchase of wire or wire netting for the purpose of making new or existing fences rabbit-proof | 12 |
-| 12 | erection on the land of electric power lines or telephone lines | 12 |
+| 1 | felling, clearing, destruction, or removal of timber, stumps, scrub, or undergrowth on the land in the preparation of the land for the planting of trees on the land | 5 |
+| 2 | eradication or extermination, to enable the planting of trees on the land, of animal or vegetable pests on the land | 5 |
+| 3 | destruction, to enable the planting of trees on the land, of weeds or plants detrimental to the land | 5 |
+| 4 | draining of swamp or low-lying lands in the preparation of the land for the planting of trees on the land | 5 |
+| 5 | construction of roads to or on the land (including any culverts or bridges necessary for the construction), when the roads are formed and wholly or mainly metalled or sealed | 5 |
+| 6 | construction of roads to or on the land (including any culverts or bridges necessary for the construction), when the roads—<br>- (a) are not access tracks to which section DP 1(1)(h) applies; and<br>- (b) are 1 of the following:<br>- (i) roads that are formed and partially metalled or sealed; or<br>- (ii) roads that are not metalled or sealed | 20 |
+| 7 | construction of dams, stopbanks, irrigation or stream diversion channels, or other improvements for the purpose of conserving or conveying water for use on the land or for preventing or combating soil erosion | 5 |
+| 8 | repair of flood or erosion damage | 5 |
+| 9 | sinking of bores or wells for the purpose of supplying water for use on the land | 5 |
+| 10 | construction of aeroplane landing strips to facilitate aerial topdressing or disease control work or firefighting on the land | 5 |
+| 11 | construction on the land of fences, including the purchase of wire or wire netting for the purpose of making new or existing fences rabbit-proof | 10 |
+| 12 | erection on the land of electric power lines or telephone lines | 10 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 104(1)(a)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166096) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 104(1)(b)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166096) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 104(1)(c)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166096) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Schedule 20 part G clause 6(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 20: amended (with effect on 1 April 2008), on 6 October 2009, by [section 582(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178927) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 20: amended (with effect on 1 April 2008), on 6 October 2009, by [section 582(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178927) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -97600,7 +100247,7 @@ expenditure related to the acquisition of land
 
 [ss MF 3](#DLM1518582),[MF 7](#DLM1518597)
 
-| *Column 1*<br>**Annual amount, calculated in accordance with**  <br>**[section MF 3(2)(a)](#DLM1518582)** | *Column 2*<br>**Annualised equivalent amount for section MF 3(2)(b)**<br>$ |
+| *Column 1*<br>**Annual amount, calculated in accordance with** <br>**[section MF 3(2)(a)](#DLM1518582)** | *Column 2*<br>**Annualised equivalent amount for section MF 3(2)(b)**<br>$ |
 | --- | --- |
 | Amount does not exceed $36,350 | $36,350 |
 | Amount exceeds $36,350 but does not exceed $38,000 | 38,000 |
@@ -97685,9 +100332,9 @@ Akha Rescue Ministry Charitable Trust
 
 Alhay Buhay Foundation Trust
 
-Aotearoa Development Cooperative
-
 Amnesty International
+
+Aotearoa Development Cooperative
 
 Bangladesh Flood Appeal Trust
 
@@ -97726,6 +100373,8 @@ DIPS’N Charitable Trust (International)
 Educational Aid for International Development Trust Board
 
 Four Sherpa Trust
+
+Fund for Timor
 
 Global Hope
 
@@ -97774,6 +100423,8 @@ New Zealand Sports Foundation (Incorporated)
 NZ-Iraqi Relief Charitable Trust
 
 New Zealand Viet Nam Health Trust
+
+OneSight New Zealand
 
 Open Home Foundation International Trust
 
@@ -97835,6 +100486,8 @@ The Food Bank of New Zealand
 
 The Hillary Himalayan Foundation
 
+The Hunger Project New Zealand
+
 The Leprosy Mission New Zealand Incorporated
 
 The Mutima Charitable Trust
@@ -97892,6 +100545,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **Cure Kids**: inserted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 124(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546376) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 32 **Deepavali Charitable Trust**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **Education Aid for International Development Trust Board**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 32 **Fund for Timor**: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 105(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166097) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Schedule 32 **Global Hope**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **Hamlin Charitable Fistula Hospitals Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Hope Foundation Development Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -97904,6 +100558,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **New Zealand Disaster Assistance Response Team Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **New Zealand Good Samaritan Heart Mission to Samoa Trust**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **NZ-Iraqi Relief Charitable Trust**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Schedule 32 **OneSight New Zealand**: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 105(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166097) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Schedule 32 **Operation Restore Hope Charitable Trust**: inserted, on 1 April 2008, by [section 559](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173065) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 32 **Orphans of Nepal**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 168(1)(c)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985961) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 32 **Partners Relief and Development NZ**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -97918,6 +100573,7 @@ Zonta International District 16 (New Zealand) Charitable Trust
 - Schedule 32 **The Branch Foundation**: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by [section 139(1)(c)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123556) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 32 **The Cambodia Charitable Trust**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(f)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Schedule 32 **The Destitute Children's Home, Pokhara, Charitable Trust**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 32 **The Hunger Project New Zealand**: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 105(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166097) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Schedule 32 **The Mutima Charitable Trust**: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by [section 139(1)(d)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123556) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 32 **The Palestine Children's Relief Fund Charitable Trust**: inserted, on 6 October 2009, by [section 589(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401557) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 32 **The Unions Aotearoa International Development Trust**: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by [section 138(1)(g)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388877) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -97998,7 +100654,7 @@ Works and Development Services Corporation (NZ)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 36 Part A: amended, on 8 March 2013, by [section 10(3)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the State-Owned Enterprises Amendment Act 2012  (2012 No 44).
+- Schedule 36 Part A: amended, on 8 March 2013, by [section 10(3)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 36 Part A: amended, on 31 December 2012, by [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 
 </details>
@@ -98019,7 +100675,7 @@ Mighty River Power Limited
 
 <details><summary>Amendment history</summary>
 
-- Schedule 36 Part B: amended, on 8 March 2013, by [section 11(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328) of the State-Owned Enterprises Amendment Act 2012  (2012 No 44).
+- Schedule 36 Part B: amended, on 8 March 2013, by [section 11(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326328) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 </details>
 
@@ -98105,7 +100761,7 @@ Tannery buildings affected by acid
 
 ## Schedule 48 Enactments repealed
 
-s ZA 1
+[s ZA 1](#DLM1523174)
 
 <a id="DLM4323200"></a>
 
@@ -102819,7 +105475,7 @@ Section 140B(1): “section ME 9C” is replaced by “section OB 72”.
 
 Section 140C, heading and subsection: “dividend withholding payment penalty tax” is replaced by “FDP penalty tax” in each place where it appears.
 
-Section 140C(1) and (2): “further dividend withholding payment” is replaced by “ further FDP” in each place where it appears.
+Section 140C(1) and (2): “further dividend withholding payment” is replaced by “further FDP” in each place where it appears.
 
 Section 140C(1): “section MG 9(1) of the Income Tax Act 2004” is replaced by “section OC 30 of the Income Tax Act 2007”.
 
@@ -116755,7 +119411,7 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 ### 1 General
 
-This is a reprint of the Income Tax Act 2007. The reprint incorporates all the amendments to the Act as at 15 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Income Tax Act 2007. The reprint incorporates all the amendments to the Act as at 17 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -116795,6 +119451,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [Part 1](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165806), [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435)
 
 Education Amendment Act 2013 (2013 No 34): [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
