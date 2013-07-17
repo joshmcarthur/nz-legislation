@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 17 July 2013
 
 **Assent:** 20 December 1994
 
@@ -56,12 +56,11 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 
 (3) A reference in this Act to the time of commencement of a provision shall be construed as a reference to the time of commencement of the corresponding provision in the Income Tax Act 1976 or the Inland Revenue Department Act 1974.
 
-(4) Except as otherwise expressly provided, the provisions of this Act that are not in [Part 6](#DLM354188) (which relates to assessments) and that correspond to provisions of the Income Tax Act 1976 do not apply to any of the Inland Revenue Acts other than the Income Tax Act 2007, the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the Income Tax Act 1994, and the [Taxation Review Authorities Act 1994](165-taxation-review-authorities-act-1994.md#DLM347443).
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 2(4): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 2(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(4): repealed, on 17 July 2013, by [section 107](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166101) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -3897,6 +3896,24 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 </details>
 
+<a id="DLM5476902"></a>
+
+#### 30D Statements to shareholders when certain assets held by companies
+
+(1) This section applies for an income year to a company to which 1 or more of [sections DG 11 to DG 19](../2007/97-income-tax-act-2007.md#DLM5494531) of the Income Tax Act 2007 applies.
+
+(2) The company must provide the following information, as applicable, to every shareholder of the company for the income year to enable the shareholder to calculate the amount of a deduction that may be allowed for the income year in relation to an asset to which [subpart DG](../2007/97-income-tax-act-2007.md#DLM5494500) of that Act applies:
+
+- (a) their share of a net asset balance for the income year:
+- (b) their share of an outstanding profit balance for the income year:
+- (c) other necessary information for the income year.
+
+<details><summary>Amendment history</summary>
+
+- Section 30D: inserted (with effect on 1 April 2013), on 17 July 2013, by [section 110](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166104) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
 <a id="DLM350791"></a>
 
 #### 31 Maori authority to give notice of amounts distributed
@@ -3989,6 +4006,11 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 (8) If the PIE receives no response to its request under subsection (7), they may continue to treat the investor as a notified foreign investor, if that is their existing treatment.
 
+(9) A notice required by this section may be given electronically to—
+
+- (a) the investor, if the investor agrees to have the notice given in that way:
+- (b) a person authorised to act on behalf of the investor, if the person and the investor agree to have the notice given in that way.
+
 <details><summary>Amendment history</summary>
 
 - Section 31C: inserted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 613(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401613) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -3999,6 +4021,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Section 31C(5): amended, on 29 August 2011, by [section 159(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31C(7): added, on 29 August 2011, by [section 159(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31C(8): added, on 29 August 2011, by [section 159(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 31C(9): inserted, on 17 July 2013, by [section 111](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256415) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -11179,8 +11202,8 @@ In this Part—
   - (iv) [section 91AAD or 91AAE](#DLM353636) in relation to livestock; or
   - (v) any of [sections 91AAF to 91AAM](#DLM353642) in relation to depreciation; or
   - (vi) [section EA 3(8)](../2007/97-income-tax-act-2007.md#DLM1514272) of the Income Tax Act 2007 in relation to accrual expenditure; or
-- (f) any Order in Council or regulation made under [section 225](#DLM359308) of this Act or under any of the Acts listed in paragraphs (a) to (eb) of this subsection, except—
-  - (i) any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e) or (eb); or
+- (f) any Order in Council or regulation made under [section 225](#DLM359308) of this Act or under any of the Acts listed in paragraphs (a) to (ec) of this subsection, except—
+  - (i) any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e), (eb), or (ec); or
   - (ii) [section RD 24](../2007/97-income-tax-act-2007.md#DLM1519993) of the Income Tax Act 2007.
 
 (1A) The Commissioner may make a binding ruling under [section 91GB](#DLM354162).
@@ -11213,7 +11236,9 @@ In this Part—
 - Section 91C(1)(eb): amended (with effect on 1 April 2008), on 8 December 2009, by [section 139(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226659) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)(eb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)(ec): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 91C(1)(f): amended (with effect on 1 April 2008), on 17 July 2013, by [section 113(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 91C(1)(f): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by [section 230(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91C(1)(f)(i): amended (with effect on 1 April 2008), on 17 July 2013, by [section 113(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 91C(1)(f)(i): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by [section 230(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)(f)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 76(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -14429,7 +14454,7 @@ Except so far as may be expressly provided to the contrary in this Act or the [I
 - (j) any matter which by any provision in—
   - (i) the PAYE rules; or
   - (ii) the provisional tax rules; or
-  - (iii) any of [sections CD 15](../2007/97-income-tax-act-2007.md#DLM1512572), [CD 19](../2007/97-income-tax-act-2007.md#DLM1512588), [HD 2](../2007/97-income-tax-act-2007.md#DLM1517382), [HD 3(2)](../2007/97-income-tax-act-2007.md#DLM1517384), [HD 5(4)](../2007/97-income-tax-act-2007.md#DLM1517388), [HD 15](../2007/97-income-tax-act-2007.md#DLM1517413), [HD 24](../2007/97-income-tax-act-2007.md#DLM1517442), [HD 26 to HD 29](../2007/97-income-tax-act-2007.md#DLM1517447), [LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [LJ 1 to LJ 7](../2007/97-income-tax-act-2007.md#DLM1518100), [RD 3](../2007/97-income-tax-act-2007.md#DLM1519941), [RM 2 to RM 4](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 6](../2007/97-income-tax-act-2007.md#DLM1520424), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 and [sections 33](#DLM351027), [89](#DLM353134), [92A](#DLM354426) and [184](#DLM358785) of this Act:
+  - (iii) any of [sections CD 15](../2007/97-income-tax-act-2007.md#DLM1512572), [CD 19](../2007/97-income-tax-act-2007.md#DLM1512588), [HD 2](../2007/97-income-tax-act-2007.md#DLM1517382), [HD 3(2)](../2007/97-income-tax-act-2007.md#DLM1517384), [HD 5(4)](../2007/97-income-tax-act-2007.md#DLM1517388), [HD 15](../2007/97-income-tax-act-2007.md#DLM1517413), [HD 24](../2007/97-income-tax-act-2007.md#DLM1517442), [HD 26 to HD 29](../2007/97-income-tax-act-2007.md#DLM1517447), [LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [LJ 1 to LJ 7](../2007/97-income-tax-act-2007.md#DLM1518100), [RD 3](../2007/97-income-tax-act-2007.md#DLM1519941), [RM 2 to RM 4](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 and [sections 33](#DLM351027), [89](#DLM353134), [92A](#DLM354426) and [184](#DLM358785) of this Act:
   - (iv) any of [sections 21 to 23](#DLM350437), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [88](#DLM353130), [89C](#DLM353145), [89K](#DLM353191), [89M](#DLM353308), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108](#DLM354691), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113 to 116](#DLM354948), [118](#DLM354965), [120A to 120U](#DLM354989), [131](#DLM355691), [138N](#DLM355994), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM358330), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), and [183F](#DLM358771), [225B](#DLM1265215) of this Act,—
 
   is left to the discretion, judgment, opinion, approval, consent, or determination of the Commissioner; or
@@ -14455,6 +14480,7 @@ Except so far as may be expressly provided to the contrary in this Act or the [I
 - Section 125(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(j)(i): amended, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 113(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186753) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 125(j)(iii): substituted (with effect on 1 April 1995), on 2 September 1996, by [section 42(b)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407424) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 125(j)(iii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 115](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166109) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 125(j)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(j)(iii): amended, on 17 October 2002 (applying on and after 17 October 2002), by [section 86(1)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149707) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 125(j)(iv): substituted, on 1 October 1996, by [section 38(a)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392991) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -15009,7 +15035,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
 - (e) a matter which by a provision in—
   - (i) the PAYE rules; or
   - (ii) the provisional tax rules; or
-  - (iii) any of [sections CD 15](../2007/97-income-tax-act-2007.md#DLM1512572), [CD 19](../2007/97-income-tax-act-2007.md#DLM1512588), [HD 2](../2007/97-income-tax-act-2007.md#DLM1517382), [HD 3(2)](../2007/97-income-tax-act-2007.md#DLM1517384), [HD 5(4)](../2007/97-income-tax-act-2007.md#DLM1517388), [HD 15](../2007/97-income-tax-act-2007.md#DLM1517413), [HD 24](../2007/97-income-tax-act-2007.md#DLM1517442), [HD 26 to HD 29](../2007/97-income-tax-act-2007.md#DLM1517447), [LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [LJ 1 to LJ 7](../2007/97-income-tax-act-2007.md#DLM1518100), [RD 3](../2007/97-income-tax-act-2007.md#DLM1519941), [RM 2 to RM 4](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 6](../2007/97-income-tax-act-2007.md#DLM1520424), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 and [sections 33](#DLM351027), [89](#DLM353134), [92A](#DLM354426), [139](#DLM356112) (insofar as it applies to unpaid tax for periods before 1 April 1997) and [184](#DLM358785) of the Tax Administration Act 1994; or
+  - (iii) any of [sections CD 15](../2007/97-income-tax-act-2007.md#DLM1512572), [CD 19](../2007/97-income-tax-act-2007.md#DLM1512588), [HD 2](../2007/97-income-tax-act-2007.md#DLM1517382), [HD 3(2)](../2007/97-income-tax-act-2007.md#DLM1517384), [HD 5(4)](../2007/97-income-tax-act-2007.md#DLM1517388), [HD 15](../2007/97-income-tax-act-2007.md#DLM1517413), [HD 24](../2007/97-income-tax-act-2007.md#DLM1517442), [HD 26 to HD 29](../2007/97-income-tax-act-2007.md#DLM1517447), [LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [LJ 1 to LJ 7](../2007/97-income-tax-act-2007.md#DLM1518100), [RD 3](../2007/97-income-tax-act-2007.md#DLM1519941), [RM 2 to RM 4](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 and [sections 33](#DLM351027), [89](#DLM353134), [92A](#DLM354426), [139](#DLM356112) (insofar as it applies to unpaid tax for periods before 1 April 1997) and [184](#DLM358785) of the Tax Administration Act 1994; or
   - (iv) any of [sections 21 to 23](#DLM350437), [34B](#DLM1189134), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [88](#DLM353130), [89C](#DLM353145), [89K](#DLM353191), [89L](#DLM353304), [89M](#DLM353308), [89N(1)(c)(viii)](#DLM353314) and (3), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113](#DLM354948), [114](#DLM354955), [120A to 120U](#DLM354989), [138I(2B)](#DLM355965),  [138N](#DLM355994), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM358330), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), [183F](#DLM358771), and [225B](#DLM1265215) of this Act; or
   - (ivb) any of [Parts 1 to 3](../2006/40-kiwisaver-act-2006.md#DLM378377) of the KiwiSaver Act 2006; or
   - (v) any of [Parts 4](../1985/141-goods-and-services-tax-act-1985.md#DLM84330), [6](../1985/141-goods-and-services-tax-act-1985.md#DLM84516), [7](../1985/141-goods-and-services-tax-act-1985.md#DLM84559) and [11](../1985/141-goods-and-services-tax-act-1985.md#DLM85280) (other than [section 76](../1985/141-goods-and-services-tax-act-1985.md#DLM85289)) of the Goods and Services Tax Act 1985—
@@ -15029,6 +15055,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
 - Section 138E(1)(d): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 138E(1)(e)(i): amended, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 116(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186756) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 138E(1)(e)(iii): substituted, on 23 September 1997, by [section 87(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412919) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 138E(1)(e)(iii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 116](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166110) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 138E(1)(e)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 138E(1)(e)(iii): amended, on 17 October 2002 (applying on and after 17 October 2002), by [section 87(1)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149709) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 138E(1)(e)(iv): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 225(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116816) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -15762,27 +15789,13 @@ For the purposes of determining a person’s liability to pay a late payment pen
 
 #### 140C Transitional imputation penalty tax payable in some circumstances
 
-(1) This section applies when a company has an end of year debit balance under [section OA 3(3) and (4)](../2007/97-income-tax-act-2007.md#DLM1518637) of the Income Tax Act 2007 for its imputation credit account as at 31 March 2013, if the company is treated, for the purposes of this section, as having only the balances and adjustments referred to in subsections (2) and (3).
-
-(2) For the purposes of subsection (1), for the transitional period, the following adjustments must be made to the company's ICA balance at the end of the company's 2010–11 income year for transactions occurring after the end of that income year:
-
-- (a) first, the company must subtract any overpayment of income tax for the 2010–11 or earlier income year in which the company was an ICA company:
-- (b) secondly, the company must subtract—
-  - (i) any payment for an income year after the 2010–11 income year:
-  - (ii) any amount that is or would be refundable for an income year after the 2010–11 income year:
-- (c) thirdly, the company must add any income tax paid for the 2010–11 or earlier income year in which the company was an ICA company.
-
-(3) For the purposes of subsection (1), the company must include in its ICA balance the ICA credits and debits for transactions occurring after the end of the company's 2010–11 income year to the extent to which those credits and debits relate to memorandum account debits, credits, and balances dealt with, arising, or calculated using an old company tax rate, but excluding any amount taken into account under subsection (2).
-
-(4) The company is liable for a special tax known as imputation penalty tax.
-
-(5) The amount of imputation penalty tax is 10% of the positive difference between zero and the end of year debit balance described in subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 140C: substituted, on 1 October 2010, by [section 43](../2010/27-taxation-budget-measures-act-2010.md#DLM2981081) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 140C: repealed (with effect on 1 October 2010), on 17 July 2013, by [section 117](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256418) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1191227"></a>
 
@@ -19620,11 +19633,12 @@ A taxpayer seeking the remission of an amount or of a liability to pay an amount
 
 #### 184 Refund of tax paid on income subsequently exempted by Order in Council
 
-If a double tax agreement exempts from tax any income derived before the date of the Order in Council that gives effect to the double tax agreement, and the Commissioner is satisfied tax has been paid in relation to that income, and written application is made by or on behalf of the taxpayer at any time within 4 years after the date of the Order in Council, then notwithstanding anything in [sections LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4 to RM 6](../2007/97-income-tax-act-2007.md#DLM1520420), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 the Commissioner may refund the tax paid.
+If a double tax agreement exempts from tax any income derived before the date of the Order in Council that gives effect to the double tax agreement, and the Commissioner is satisfied tax has been paid in relation to that income, and written application is made by or on behalf of the taxpayer at any time within 4 years after the date of the Order in Council, then notwithstanding anything in [sections LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), [RM 5](../2007/97-income-tax-act-2007.md#DLM1520422), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 the Commissioner may refund the tax paid.
 
 <details><summary>Amendment history</summary>
 
 - Section 184: substituted, on 23 September 1997, by [section 107](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412948) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 184: amended (with effect on 1 April 2013), on 17 July 2013, by [section 118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166112) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 184: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -21561,6 +21575,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 107](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166101), [110](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166104), [111](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256415), [113](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417), [115–118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166109)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 52](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029)
 
