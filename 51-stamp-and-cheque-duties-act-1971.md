@@ -9,9 +9,9 @@ assent: "1971-11-19"
 
 # Stamp and Cheque Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2012-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2013-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2012
+**Version as at:** 17 July 2013
 
 **Assent:** 19 November 1971
 
@@ -1538,7 +1538,7 @@ the Commissioner shall, within 20 working days after receipt of the application 
 
 #### 86I Application of approved issuer levy and zero-rating
 
-For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and [section 86J](#DLM400878) of this Act, and notwithstanding any provision of the NRWT rules of the Income Tax Act 2007, a payment of interest shall be treated as being paid by an approved issuer in respect of a registered security only where,—
+For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), an exemption under a double tax agreement, and [section 86J](#DLM400878) of this Act, and notwithstanding any provision of the NRWT rules of the Income Tax Act 2007, a payment of interest shall be treated as being paid by an approved issuer in respect of a registered security only where,—
 
 - (a) and to the extent that, payment is made by or on behalf of the approved issuer of approved issuer levy on the leviable value of the registered security at the time of the payment of interest—
   - (i) at the rate specified in [section 86J](#DLM400878); and
@@ -1550,6 +1550,7 @@ For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-incom
 <details><summary>Amendment history</summary>
 
 - Section 86I: replaced, on 7 May 2012, by [section 149](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324226) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 86I: amended (with effect on 7 May 2012), on 17 July 2013, by [section 149](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166156) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
 
@@ -1661,7 +1662,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 
 #### 86L Refund of levy paid in error or in excess
 
-(1) Where, at any time within 8 years after the date of payment, or if application for the refund is made in writing within that period, the Commissioner is satisfied that any amount of approved issuer levy has been paid in error or excess, the Commissioner may refund the amount paid in error or the excess to the person entitled.
+(1) Where, at any time within 4 years after the date of payment, or if application for the refund is made in writing within that period, the Commissioner is satisfied that any amount of approved issuer levy has been paid in error or excess, the Commissioner may refund the amount paid in error or the excess to the person entitled.
 
 (1A) A refund under subsection (1) must be made in accordance with the requirements of [section 184A](../1994/166-tax-administration-act-1994.md#DLM358789) of the Tax Administration Act 1994.
 
@@ -1672,6 +1673,7 @@ Approved issuer levy shall be computed in respect of any registered security at 
 <details><summary>Amendment history</summary>
 
 - Section 86L: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86L(1): amended, on 17 July 2013 (applying to refunds of levies paid on or after this date), by [section 150](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256432) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 86L(1A): inserted, on 7 October 1998 (applying to levies paid in error or in excess on and after 1 April 2000), by [section 83(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433078) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 86L(2): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 183](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123600) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
@@ -2467,7 +2469,7 @@ Section 13.
 
 ### 1 General
 
-This is a reprint of the Stamp and Cheque Duties Act 1971. The reprint incorporates all the amendments to the Act as at 7 May 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Stamp and Cheque Duties Act 1971. The reprint incorporates all the amendments to the Act as at 17 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2479,7 +2481,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2507,6 +2509,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 149](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166156), [150](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256432)
 
 Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [section 149](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324226)
 
