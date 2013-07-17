@@ -10,9 +10,9 @@ gazetted: "1970-07-09"
 
 # Income Tax (Non-Resident Investment Companies) Order 1970
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1970/138-income-tax-non-resident-investment-companies-order-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1970/138-income-tax-non-resident-investment-companies-order-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1970/138-income-tax-non-resident-investment-companies-order-1970.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1970/138/en/2005-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1970/138-income-tax-non-resident-investment-companies-order-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1970/138-income-tax-non-resident-investment-companies-order-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1970/138-income-tax-non-resident-investment-companies-order-1970.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1970/138/en/2013-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2005
+**Version as at:** 17 July 2013
 
 Richard Wild, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This order is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Income Tax (Non-Resident Investment Companies) Order 1970: revoked (with effect on 1 April 2013), on 17 July 2013, by [section 162(1)](../../../act/public/2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166177) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
 
 Pursuant to the Land and Income Tax Act 1954, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
@@ -88,7 +94,7 @@ Date of notification in *Gazette*: 9 July 1970.
 
 ### 1 General
 
-This is a reprint of the Income Tax (Non-Resident Investment Companies) Order 1970. The reprint incorporates all the amendments to the order as at 1 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Income Tax (Non-Resident Investment Companies) Order 1970. The reprint incorporates all the amendments to the order as at 17 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -128,6 +134,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [section 162(1)](../../../act/public/2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166177)
 
 Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
