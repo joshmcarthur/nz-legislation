@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2013-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 17 July 2013
 
 **Assent:** 29 August 2011
 
@@ -4322,7 +4322,7 @@ The Commissioner must, as soon as practicable,—
 
 #### 202 Provisions of Tax Administration Act 1994 and Income Tax Act 2007 to apply to this Act
 
-[Sections 21](../1994/166-tax-administration-act-1994.md#DLM350437), [24B](../1994/166-tax-administration-act-1994.md#DLM1252632), [24F](../1994/166-tax-administration-act-1994.md#DLM1253917), [24H](../1994/166-tax-administration-act-1994.md#DLM1252607), [33](../1994/166-tax-administration-act-1994.md#DLM351027), [34](../1994/166-tax-administration-act-1994.md#DLM351124), [35](../1994/166-tax-administration-act-1994.md#DLM351125), [36 to 39](../1994/166-tax-administration-act-1994.md#DLM351127), [42 to 44](../1994/166-tax-administration-act-1994.md#DLM351328), [79](../1994/166-tax-administration-act-1994.md#DLM352122), [80](../1994/166-tax-administration-act-1994.md#DLM352124), [92](../1994/166-tax-administration-act-1994.md#DLM354189), [92A](../1994/166-tax-administration-act-1994.md#DLM354426), [106 to 108](../1994/166-tax-administration-act-1994.md#DLM354673), [108B to 111](../1994/166-tax-administration-act-1994.md#DLM354915), [113](../1994/166-tax-administration-act-1994.md#DLM354948), and [114](../1994/166-tax-administration-act-1994.md#DLM354955) of the Tax Administration Act 1994 and [sections LC 10](../2007/97-income-tax-act-2007.md#DLM1517998), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), and [RM 6](../2007/97-income-tax-act-2007.md#DLM1520424), and paragraph (b) of the definition of basic tax rate in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 apply, as far as applicable and with all necessary modifications, for the purposes of this Act as if—
+[Sections 21](../1994/166-tax-administration-act-1994.md#DLM350437), [24B](../1994/166-tax-administration-act-1994.md#DLM1252632), [24F](../1994/166-tax-administration-act-1994.md#DLM1253917), [24H](../1994/166-tax-administration-act-1994.md#DLM1252607), [33](../1994/166-tax-administration-act-1994.md#DLM351027), [34](../1994/166-tax-administration-act-1994.md#DLM351124), [35](../1994/166-tax-administration-act-1994.md#DLM351125), [36 to 39](../1994/166-tax-administration-act-1994.md#DLM351127), [42 to 44](../1994/166-tax-administration-act-1994.md#DLM351328), [79](../1994/166-tax-administration-act-1994.md#DLM352122), [80](../1994/166-tax-administration-act-1994.md#DLM352124), [92](../1994/166-tax-administration-act-1994.md#DLM354189), [92A](../1994/166-tax-administration-act-1994.md#DLM354426), [106 to 108](../1994/166-tax-administration-act-1994.md#DLM354673), [108B to 111](../1994/166-tax-administration-act-1994.md#DLM354915), [113](../1994/166-tax-administration-act-1994.md#DLM354948), and [114](../1994/166-tax-administration-act-1994.md#DLM354955) of the Tax Administration Act 1994 and [sections LC 10](../2007/97-income-tax-act-2007.md#DLM1517998), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), and [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), and paragraph (b) of the definition of basic tax rate in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 apply, as far as applicable and with all necessary modifications, for the purposes of this Act as if—
 
 - (a) every reference to a taxpayer or a person were a reference to a borrower; and
 - (b) every reference to the assessment and levy of income tax or tax were a reference to the assessment and levy of a repayment obligation; and
@@ -4333,6 +4333,7 @@ The Commissioner must, as soon as practicable,—
 
 <details><summary>Amendment history</summary>
 
+- Section 202: amended (with effect on 1 April 2013), on 17 July 2013, by [section 148](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166154) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 202(d): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
@@ -5861,7 +5862,7 @@ Paragraph (c)(v) of the definition of **spousal or partner's income** in [regula
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme Act 2011. The reprint incorporates all the amendments to the Act as at 17 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5901,6 +5902,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [section 148](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166154)
 
 [Student Loan Scheme Amendment Act 2013](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682901) (2013 No 10)
 
