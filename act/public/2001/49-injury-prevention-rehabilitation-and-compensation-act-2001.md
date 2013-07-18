@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2013
+**Version as at:** 18 July 2013
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -170,7 +170,7 @@ This Act binds the Crown.
 
 **cover** has the meaning set out in [section 8](#DLM100605)
 
-**Crown entity subsidiary** has, subject to [section 266](#DLM103149), the same meaning as in [section 8(2)](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004
+**Crown entity subsidiary** has, subject to [section 266](#DLM103149), the same meaning as in the second column of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
 
 **Crown funding agreement** has the same meaning as in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
@@ -540,6 +540,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **clinical dental technician**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **close company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 6(1) **dental technician**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **dentist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **Earners' Account Residual levy**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -5673,7 +5674,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 (2) Levies are payable by such persons or classes of persons or organisations as may be specified for the purpose by regulations made under this Act, and those levies are payable at a rate or rates prescribed by the regulations.
 
-(3) If levies are so payable, the levies must be calculated so that the cost of all claims (of the type covered by the levy) under the Treatment Injury Account is to be fully funded, unless the Minister otherwise directs under [section 270](#DLM103163).
+(3) If levies are so payable, the levies must be calculated so that the cost of all claims (of the type covered by the levy) under the Treatment Injury Account is to be fully funded, unless the Minister otherwise directs under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004.
 
 (4) Claims referred to in subsection (3) do not include treatment injury suffered before the prescribed date from which premiums become payable under this section.
 
@@ -5684,6 +5685,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 <details><summary>Amendment history</summary>
 
 - Section 229(1)(a): substituted, on 1 July 2005, by [section 41(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347229) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 229(3): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 229(3): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 229(4): amended, on 1 July 2005, by [section 41(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347229) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
@@ -7936,7 +7938,7 @@ The Minister may not make any recommendation in respect of regulations made unde
 (3) The Corporation must, before recommending to the Minister the making of regulations under this Act prescribing the rates of levies,—
 
 - (a) develop a policy on fully funding the outstanding claims liability for the relevant Account; and
-- (b) have regard to that policy, in particular the funding requirements for the relevant Account, and any relevant policy direction given under [section 270](#DLM103163).
+- (b) have regard to that policy, in particular the funding requirements for the relevant Account, and any relevant policy direction given under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004.
 
 (4) The Corporation must, after recommending to the Minister the making of regulations under this Act prescribing the rates of levies, publish in the *Gazette*, and in a daily newspaper circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin, a notice—
 
@@ -7952,6 +7954,7 @@ The Minister may not make any recommendation in respect of regulations made unde
 <details><summary>Amendment history</summary>
 
 - Section 331(2)(a)(ii): repealed, on 11 May 2005, by [section 57](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347249) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 331(3)(b): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -8140,11 +8143,17 @@ The purpose of this Part is to ensure that, despite the repeal of the 1998 Act a
 
 (1) The Minister may direct the Corporation to assume the Regulator's role in relation to the Non-Compliers Fund.
 
-(2) A direction under subsection (1) is a policy direction for the purposes of [section 270](#DLM103163).
+(2) A direction under subsection (1) is a policy direction for the purposes of [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004.
 
 (3) The effect of a direction under subsection (1) is that the Corporation assumes the role of the Regulator in all respects in relation to the Non-Compliers Fund and the Regulator has no further responsibilities in relation to the Fund.
 
 (4) The Corporation and the Regulator must then enter into an agreement to achieve the effect of the direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 345(2): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM104137"></a>
 
@@ -12742,7 +12751,7 @@ To avoid doubt, clause 49 of Schedule 1 of the principal Act (as amended by this
 
 ### 1 General
 
-This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 15 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Accident Compensation Act 2001. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12783,9 +12792,11 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
+Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
 Education Amendment Act 2013 (2013 No 34): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
+
+Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 45](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683018)
 
