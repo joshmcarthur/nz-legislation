@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # New Zealand Railways Corporation Restructuring Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/105/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/105-new-zealand-railways-corporation-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/105/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 18 July 2013
 
 **Assent:** 28 August 1990
 
@@ -368,29 +368,13 @@ Where the rights and liabilities arising under a contract of service between a w
 
 #### 18 Application of Public Finance Act 1989
 
-(1) Every transferee company in which the Crown holds 50% or more of the issued ordinary shares is, for the purposes of [subpart 2](../1989/44-public-finance-act-1989.md#DLM162719) of Part 5 of the Public Finance Act 1989, an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of that Act.
-
-(2) Notwithstanding sections 163 to 165 of the Companies Act 1955 or [sections 196 to 203](../1993/105-companies-act-1993.md#DLM320877) of the Companies Act 1993, as the case may be, the Auditor-General shall be the auditor of every transferee company to which subsection (1) relates, and of every subsidiary of any such transferee company, and, for the purposes of the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, shall have and may exercise the functions, duties, and powers of an auditor appointed under the Companies Act 1955 or the Companies Act 1993 and all such powers as it has under the Public Finance Act 1977 in respect of public money and public stores.
-
-(3) Without limiting the provisions of subsection (2), the board of a transferee company may, after consultation with the Auditor-General and if the Ministers so approve, appoint a person or firm that is qualified for appointment as an auditor of a company to be an additional auditor of the transferee company or any subsidiary thereof.
-
-(4) On the date specified in any Order in Council made under [section 19(2)](#DLM223103),—
-
-- (a) the Auditor-General shall cease to be the auditor of the transferee company and every subsidiary of the transferee company:
-- (b) any person or firm holding office as an additional auditor of the transferee company or any subsidiary of the transferee company under subsection (3) shall cease to hold that office:
-- (c) the directors of the transferee company and of every subsidiary of the transferee company shall appoint an auditor or auditors of the transferee company and every subsidiary of the transferee company, and every such appointment shall be deemed to have been made by the directors to fill a casual vacancy in the office of auditor under section 163(5) of the Companies Act 1955 or [section 196(4)](../1993/105-companies-act-1993.md#DLM320877) of the Companies Act 1993, as the case may be.
-
 <details><summary>Amendment history</summary>
 
-- Section 18: substituted, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
-- Section 18(1): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 18(2): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 18(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
-- Section 18(3): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
-- Section 18(4)(a): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
-- Section 18(4)(c): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 18: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM223101"></a>
 
@@ -413,14 +397,13 @@ Where the rights and liabilities arising under a contract of service between a w
 (1) Every transferee company in which the Crown holds 50% or more of the ordinary shares shall be deemed to be—
 
 - (a) a person named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975; and
-- (b) a person named in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) of the Official Information Act 1982; and
+- (b) a person named in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) of the Official Information Act 1982.
 - (c) *\[Repealed\]*
 
 (2) For the purposes of this section, a date specified by the Governor-General, by Order in Council, as the date on which the Crown ceased to hold 50% or more of the ordinary shares in a transferee company shall be taken to be the date on which the Crown ceased to hold those shares.
 
 <details><summary>Amendment history</summary>
 
-- Section 19(1)(b): amended, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
 - Section 19(1)(c): repealed, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 19(2): 1 October 1993 specified as the date on which the Crown ceased to hold 50% or more of the ordinary shares in New Zealand Rail Limited, on 20 October 1993, by the [New Zealand Railways Corporation Restructuring Order 1993](../../../secondary-legislation/pco-drafted/1993/350-new-zealand-railways-corporation-restructuring-order-1993.md#DLM183819) (SR 1993/350).
 
@@ -545,7 +528,7 @@ the transferee company or the railway operator may sell or otherwise dispose of 
 
 #### 25A Subdivision
 
-(1) Subject to the provisions of this section, [section 11](#DLM222681) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 shall not apply to any subdivision undertaken by the Corporation, transferee company, or a railway operator to give effect to a transfer or disposal of land pursuant to [section 23](#DLM223118) or [section 24](#DLM223119) or [section 26](#DLM223131), if that transfer or disposal (of all or part of an allotment) is to an owner of adjoining land.
+(1) Subject to the provisions of this section, [section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 shall not apply to any subdivision undertaken by the Corporation, transferee company, or a railway operator to give effect to a transfer or disposal of land pursuant to [section 23](#DLM223118) or [section 24](#DLM223119) or [section 26](#DLM223131), if that transfer or disposal (of all or part of an allotment) is to an owner of adjoining land.
 
 (2) Every transfer or other disposition to which subsection (1) applies, shall be deemed to be subject to a condition that—
 
@@ -721,7 +704,7 @@ The enactments specified in [Schedule 4](#DLM223180) are hereby repealed.
 
 #### 39 Resumption of land on recommendation of Waitangi Tribunal
 
-(1) Where the Waitangi Tribunal has, under [section 8A(2)(a)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975 (as applied by [section 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435827) of that Act), recommended the return to Maori ownership of any land or interest in land that, immediately before being vested in a Crown transferee company pursuant to [section 6](#DLM222671) of this Act, was, land owned by the Crown or an interest owned by the Crown in land, as the case may be, that land or interest in land shall, if the recommendation has been confirmed with or without modifications under [section 8B](../1975/114-treaty-of-waitangi-act-1975.md#DLM435560) of that Act (as so applied) be resumed by the Crown in accordance with [section 40](#DLM223147) of this Act and returned to Maori ownership.
+(1) Where the Waitangi Tribunal has, under [section 8A(2)(a)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975 (as applied by [section 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435827) of that Act), recommended the return to Maori ownership of any land or interest in land that, immediately before being vested in a Crown transferee company pursuant to [section 6](#DLM222671) of this Act, was land owned by the Crown or an interest owned by the Crown in land, as the case may be, that land or interest in land shall, if the recommendation has been confirmed with or without modifications under [section 8B](../1975/114-treaty-of-waitangi-act-1975.md#DLM435560) of that Act (as so applied) be resumed by the Crown in accordance with [section 40](#DLM223147) of this Act and returned to Maori ownership.
 
 (2) This section shall not apply in relation to any piece of land that, at the date of its vesting in a Crown transferee company under [section 6](#DLM222671), was subject to—
 
@@ -781,7 +764,7 @@ This Part shall be read together with and deemed part of the [Treaty of Waitangi
 
 #### 1
 
-[Sections 115](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58265), and [116](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58267) of the New Zealand Railways Corporation Act 1981 shall apply to a railway operator and to every railway or service operated by a railway operator in the same way as they apply in relation to the Corporation and to the Corporation railway. Notwithstanding the foregoing provisions of this clause, nothing in paragraphs (f) to (l) of subsection (1) of [section 115](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58265) of the New Zealand Railways Corporation Act 1981 shall apply in relation to a railway operator that is not a Crown transferee company.
+[Sections 115](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58265) and [116](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58267) of the New Zealand Railways Corporation Act 1981 shall apply to a railway operator and to every railway or service operated by a railway operator in the same way as they apply in relation to the Corporation and to the Corporation railway. Notwithstanding the foregoing provisions of this clause, nothing in paragraphs (f) to (l) of subsection (1) of [section 115](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58265) of the New Zealand Railways Corporation Act 1981 shall apply in relation to a railway operator that is not a Crown transferee company.
 
 <details><summary>Amendment history</summary>
 
@@ -961,7 +944,7 @@ The Corporation and officers of the Corporation shall have the same responsibili
 
 ### 1 General
 
-This is a reprint of the New Zealand Railways Corporation Restructuring Act 1990. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Railways Corporation Restructuring Act 1990. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1001,6 +984,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
 
