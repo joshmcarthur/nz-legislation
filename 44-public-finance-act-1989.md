@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 26 July 1989
 
@@ -68,8 +68,8 @@ Title
   - (ii) the Government's management of its assets and liabilities; and
 - (b) establishes lines of responsibility for effective and efficient management of public financial resources; and
 - (c) specifies the principles for responsible fiscal management in the conduct of fiscal policy and requires regular reporting on the extent to which the Government's fiscal policy is consistent with those principles; and
-- (d) specifies the minimum financial and non-financial reporting obligations of Ministers, departments, Offices of Parliament, and organisations named or described in [Schedule 4](#DLM163544); and
-- (e) provides for the application of financial management incentives and for the accountability of organisations named or described in [Schedule 4](#DLM163544); and
+- (d) specifies the minimum financial and non-financial reporting obligations of Ministers, departments, departmental agencies, Offices of Parliament, Schedule 4 organisations, and Schedule 4A companies; and
+- (e) provides for the application of financial management incentives and for the accountability of Schedule 4 organisations and Schedule 4A companies; and
 - (ea) places limits on the ownership of the companies named in [Schedule 5](#DLM161261); and
 - (f) safeguards public assets by providing statutory authority and control for the—
   - (i) borrowing of money; and
@@ -82,6 +82,9 @@ Title
 <details><summary>Amendment history</summary>
 
 - Section 1A: inserted, on 25 January 2005, by [section 4](../2004/113-public-finance-amendment-act-2004.md#DLM327276) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 1A(2)(d): amended, on 18 July 2013, by [section 4(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326012) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 1A(2)(d): amended, on 18 July 2013, by [section 4(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326012) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 1A(2)(e): amended, on 18 July 2013, by [section 4(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326012) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 1A(2)(ea): inserted, on 30 June 2012, by [section 4](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538213) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 </details>
@@ -93,6 +96,17 @@ Title
 (1) In this Act, unless the context otherwise requires,—
 
 **annual financial statements of the Government** means the annual consolidated financial statements for the Government reporting entity prepared under [section 27](#DLM162017)
+
+**appropriation administrator**,—
+
+- (a) in relation to an appropriation made to the Crown, means the department that administers the appropriation on behalf of the appropriation Minister; and
+- (b) in relation to an appropriation made to an Office of Parliament, means that Office of Parliament
+
+**appropriation Minister**,—
+
+- (a) in relation to an appropriation made to an Office of Parliament, means the Speaker; and
+- (b) in relation to an appropriation administered by the Office of the Clerk of the House of Representatives or the Parliamentary Service, means the Speaker; and
+- (c) in relation to any other appropriation, means the Minister responsible for that appropriation
 
 **asset** means an asset that is defined, recognised, and measured in accordance with generally accepted accounting practice
 
@@ -118,9 +132,15 @@ Title
 
 **carrying amount** has the meaning given to it under generally accepted accounting practice
 
+**category**,—
+
+- (a) in relation to expenses, means a grouping of similar or related expenses; and
+- (b) in relation to capital expenditure, means a grouping of similar or related items of capital expenditure
+
 **chief executive** means,—
 
 - (a) in the case of a department, the head of the department and includes a chief executive appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md):
+- (aa) in the case of a departmental agency, the person holding office under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 as the chief executive of the departmental agency:
 - (b) in the case of a Crown entity, the chief executive officer of the Crown entity:
 - (c) in the case of an Office of Parliament, the head of the Office concerned
 
@@ -137,7 +157,10 @@ Title
 - (c) does not include—
   - (i) an Office of Parliament; or
   - (ii) a Crown entity; or
-  - (iii) a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986
+  - (iii) a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986; or
+  - (iv) a Schedule 4 organisation; or
+  - (v) a Schedule 4A company; or
+  - (vi) a mixed ownership model company
 
 **Crown Bank Account** means any of the bank accounts opened and maintained under [section 65R](#DLM162942)
 
@@ -146,12 +169,23 @@ Title
 **department**—
 
 - (a) means—
-  - (i) a department or instrument of the Government or any branch or division of the Government; or
-  - (ii) the Office of the Clerk of the House of Representatives; or
-  - (iii) the Parliamentary Service; but
+  - (i) a department (as defined in [section 27A(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988); or
+  - (ii) the New Zealand Defence Force; or
+  - (iii) the New Zealand Police; or
+  - (iv) the New Zealand Security Intelligence Service; or
+  - (v) the Parliamentary Counsel Office; or
+  - (vi) the Office of the Clerk of the House of Representatives; or
+  - (vii) the Parliamentary Service; but
 - (b) does not include—
   - (i) a body corporate or other legal entity that has the power to contract; or
   - (ii) an Office of Parliament
+
+**departmental**,—
+
+- (a) in relation to expenses, means expenses incurred by a department or an Office of Parliament; and
+- (b) in relation to capital expenditure, means capital expenditure incurred by a department or an Office of Parliament
+
+**departmental agency** has the meaning given in [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (*see also* [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act)
 
 **Departmental Bank Account** means any of the bank accounts opened, maintained, and operated under [section 65S](#DLM162945)
 
@@ -195,12 +229,22 @@ Title
 - (a) the Sovereign in right of New Zealand; and
 - (b) the legislative, executive, and judicial branches of the Government of New Zealand
 
+**host department**, in relation to a departmental agency, has the meaning given in [section 27A(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+
 **impact** means the contribution made to an outcome by a specified set of outputs, or actions, or both
 
 **intelligence and security department** means—
 
 - (a) the New Zealand Security Intelligence Service; or
 - (b) the Government Communications Security Bureau
+
+**lend money**—
+
+- (a) includes—
+  - (i) deferring payment for any goods or services supplied or works constructed for any person, organisation, or government; and
+  - (ii) entering into hire purchase agreements or agreements that are of the same or a substantially similar nature; and
+  - (iii) entering into finance lease arrangements or arrangements that are of the same or a substantially similar nature; but
+- (b) does not include selling or supplying goods or services on credit for a period of 90 days or less from the date the credit is supplied
 
 **liability** means a liability that is defined, recognised, and measured in accordance with generally accepted accounting practice
 
@@ -211,6 +255,11 @@ Title
 **mixed ownership model company** has the meaning set out in [section 45P](#DLM4576341)
 
 **multi-class output expense appropriation** has the meaning given to it by [section 7(3)(b)](#DLM161267)
+
+**non-departmental**,—
+
+- (a) in relation to expenses, means expenses incurred on behalf of the Crown, other than by a department or an Office of Parliament; and
+- (b) in relation to capital expenditure, means capital expenditure incurred on behalf of the Crown, other than by a department or an Office of Parliament
 
 **Office of Parliament** means the Parliamentary Commissioner for the Environment (and that Commissioner's office), the Office of Ombudsmen, and the Auditor-General
 
@@ -237,9 +286,14 @@ Title
 - (a) means goods or services that are supplied by a department, Crown entity, Office of Parliament, or other person or body; and
 - (b) includes goods or services that a department, Crown entity, Office of Parliament, or other person or body has agreed or contracted to supply on a contingent basis, but that have not been supplied
 
+**permanent legislative authority**,—
+
+- (a) in relation to incurring expenses or capital expenditure, means an express authority given by or under an Act other than an Appropriation Act to incur expenses or capital expenditure without further appropriation (*see*, for example, [section 65H(2)](#DLM162916), which relates to certain finance expenses, and [section 9](../1975/9-ombudsmen-act-1975.md#DLM431112) of the Ombudsmen Act 1975, which relates to salaries and allowances of Ombudsmen); and
+- (b) in relation to spending public money, means an express authority given by or under an Act to spend public money without further authority (*see*, for example, [section 6](#DLM161265))
+
 **principles of responsible fiscal management** has the meaning given to it by [section 26G(1)](#DLM161668)
 
-**public money** means all money received by the Crown, including the proceeds of all loans raised on behalf of the Crown, and any other money that the Minister or the Secretary directs to be paid into a Crown Bank Account or Departmental Bank Account and any money held by an Office of Parliament; but does not include money held in trust as trust money or money received and held by Crown entities
+**public money** means all money received by or on behalf of the Crown, including the proceeds of all loans raised on behalf of the Crown, and any other money that the Minister or the Secretary directs to be paid into a Crown Bank Account or Departmental Bank Account and any money held by an Office of Parliament; but does not include money held in trust as trust money
 
 **public security** means any security issued under [section 63](#DLM162787) or any provision of any other Act; and includes any loan or credit agreement, guarantee, indemnity, bond, note, debenture, bill of exchange, Treasury bill, Government stock, and any other security representing part of the public debt of New Zealand
 
@@ -254,10 +308,14 @@ Title
 
 **responsible Minister** means,—
 
-- (a) in relation to a department, the Minister or Ministers for the time being responsible for the financial performance of the department:
-- (b) in relation to an organisation named or described in [Schedule 4](#DLM163544), the Minister or Ministers for the time being responsible for the financial performance of that organisation:
-- (c) in relation to an Office of Parliament, to the Office of the Clerk of the House of Representatives, or to the Parliamentary Service, the Speaker
-- (d) *\[Repealed\]*
+- (a) in relation to an Office of Parliament, to the Office of the Clerk of the House of Representatives, or to the Parliamentary Service, the Speaker:
+- (b) in relation to any other department, the Minister for the time being responsible for the financial performance of the department:
+- (c) in relation to a Schedule 4 organisation, the Minister for the time being responsible for the financial performance of the organisation:
+- (d) in relation to a Schedule 4A company, the Minister and the other shareholding Minister or Ministers
+
+**Schedule 4 organisation** means an organisation named or described in [Schedule 4](#DLM163544)
+
+**Schedule 4A company** means a company named in [Schedule 4A](#DLM5466801)
 
 **Secretary** means the Secretary to the Treasury, being the chief executive of the Treasury
 
@@ -310,6 +368,8 @@ Title
 - Section 2: substituted, on 1 July 1994, by section 3(1) of the Public Finance Amendment Act 1994 (1994 No 18).
 - Section 2(1) **annual financial statements of the Crown**: repealed, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **annual financial statements of the Government**: inserted, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **appropriation administrator**: inserted, on 18 July 2013, by [section 5(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **appropriation Minister**: inserted, on 18 July 2013, by [section 5(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **asset**: inserted, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Audit Office**: repealed, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Auditor-General**: inserted, on 25 January 2005, by [section 5(1)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -319,15 +379,24 @@ Title
 - Section 2(1) **capital contribution**: repealed, on 25 January 2005, by [section 5(4)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **capital expenditure**: inserted, on 25 January 2005, by [section 5(4)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **carrying amount**: inserted, on 25 January 2005, by [section 5(4)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **category**: inserted, on 18 July 2013, by [section 5(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **chief executive** paragraph (aa): inserted, on 18 July 2013, by [section 5(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **contingent liability**: repealed, on 25 January 2005, by [section 5(5)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **cost**: repealed, on 25 January 2005, by [section 5(5)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 2(1) **Crown Bank Account**: substituted, on 25 January 2005, by [section 5(7)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 2(1) **Crown entity**: substituted, on 25 January 2005, by [section 5(8)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 2(1) **Crown entity group**: repealed, on 25 January 2005, by [section 5(8)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Crown** or **Her Majesty**: repealed, on 25 January 2005, by [section 5(6)(a)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Crown** or **the Sovereign**: inserted, on 25 January 2005, by [section 5(6)(a)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Crown** or **the Sovereign** paragraph (a): amended, on 25 January 2005, by [section 5(6)(b)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **Crown** or **the Sovereign** paragraph (c)(iii): amended, on 18 July 2013, by [section 5(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **Crown** or **the Sovereign** paragraph (c)(iv): inserted, on 18 July 2013, by [section 5(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **Crown** or **the Sovereign** paragraph (c)(v): inserted, on 18 July 2013, by [section 5(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **Crown** or **the Sovereign** paragraph (c)(vi): inserted, on 18 July 2013, by [section 5(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **Crown Bank Account**: substituted, on 25 January 2005, by [section 5(7)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **Crown entity**: substituted, on 25 January 2005, by [section 5(8)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **Crown entity group**: repealed, on 25 January 2005, by [section 5(8)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **department**: substituted, on 25 January 2005, by [section 5(9)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **department** paragraph (a): replaced, on 18 July 2013, by [section 5(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **departmental**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **departmental agency**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Departmental Bank Account**: substituted, on 25 January 2005, by [section 5(10)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **derivative transaction**: inserted, on 25 January 2005, by [section 5(11)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Estimates**: substituted, on 25 January 2005, by [section 5(12)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -335,8 +404,10 @@ Title
 - Section 2(1) **generally accepted accounting practice** paragraph (a): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2(1) **generally accepted accounting practice** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2(1) **Government reporting entity**: inserted, on 25 January 2005, by [section 5(14)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **host department**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **impact**: inserted, on 25 January 2005, by [section 5(14)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **intelligence and security department**: inserted, on 25 January 2005, by [section 5(14)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **lend money**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **liability**: substituted, on 25 January 2005, by [section 5(15)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **Minister**: substituted, on 25 June 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) of the Treasurer (Statutory References) Act 1997 (1997 No 20).
@@ -344,20 +415,24 @@ Title
 - Section 2(1) **Mode B**: repealed, on 25 January 2005, by [section 5(16)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Mode C**: repealed, on 25 January 2005, by [section 5(16)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **multi-class output expense appropriation**: inserted, on 25 January 2005, by [section 5(17)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **non-departmental**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Office of Parliament**: amended, on 25 January 2005, by [section 5(18)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Office of Parliament**: amended, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 - Section 2(1) **other expenses**: substituted, on 25 January 2005, by [section 5(19)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **outcome**: substituted, on 25 January 2005, by [section 5(20)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **output expenses**: inserted, on 25 January 2005, by [section 5(20)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **outputs**: substituted, on 25 January 2005, by [section 5(20)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **permanent legislative authority**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **principles of responsible fiscal management**: inserted, on 25 January 2005, by [section 5(20)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **public money**: amended, on 18 July 2013, by [section 5(7)(a)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **public money**: amended, on 18 July 2013, by [section 5(7)(b)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **public security**: amended, on 25 January 2005, by [section 5(21)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **purchased**: repealed, on 25 January 2005, by [section 5(22)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **raising a loan**: repealed, on 25 January 2005, by [section 5(22)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **remeasurements**: inserted, on 25 January 2005, by [section 5(23)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 2(1) **responsible Minister** paragraph (b): substituted, on 25 January 2005, by [section 5(24)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 2(1) **responsible Minister** paragraph (c): substituted, on 25 January 2005, by [section 5(24)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 2(1) **responsible Minister** paragraph (d): repealed, on 25 January 2005, by [section 5(24)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **responsible Minister**: replaced, on 18 July 2013, by [section 5(8)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **Schedule 4 organisation**: inserted, on 18 July 2013, by [section 5(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **Schedule 4A company**: inserted, on 18 July 2013, by [section 5(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Supplementary Estimates**: substituted, on 25 January 2005, by [section 5(25)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **trading revenue**: repealed, on 25 January 2005, by [section 5(26)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **type**: inserted, on 25 January 2005, by [section 5(27)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -366,6 +441,18 @@ Title
 - Section 2(2): repealed, on 25 January 2005, by [section 5(30)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(3): repealed, on 25 January 2005, by [section 5(30)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(4): repealed, on 25 January 2005, by [section 5(30)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+<a id="DLM5467767"></a>
+
+#### 2A Provisions affecting application of amendments to this Act
+
+[Schedule 1](#DLM163182) contains application, savings, and transitional provisions relating to amendments made to this Act after 1 January 2013 (*see* [section 88](#DLM163177)).
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 18 July 2013, by [section 6](../2013/50-public-finance-amendment-act-2013.md#DLM5326048) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -393,29 +480,53 @@ This Act shall bind the Crown.
 
 #### 3A Power to amend Schedule 4
 
-(1) The Governor-General may, by Order in Council, amend [Schedule 4](#DLM163544)—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [Schedule 4](#DLM163544)—
 
-- (a) to add to column 1 any of the following:
-  - (i) the name of any body established by or under an Act:
-  - (ii) the name of any statutory office (except an Office of Parliament) or statutory officer established by or under an Act:
-  - (iii) the name of any trust that is created by the Crown by deed of trust or in respect of which the Crown has appointed, or has power to appoint, a majority of the trustees:
-  - (iv) subject to subsection (2), the name of any company:
-- (b) to apply to an organisation that is in column 1 any provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (other than [section 165](../2004/115-crown-entities-act-2004.md#DLM330571)) that is listed in column 2:
-- (c) to omit from column 1 any of the following (and to omit from column 2 any provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that applies to it):
-  - (i) the name of any body, officer, trust, or company in recognition of its dissolution or removal from the register under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
-  - (ii) the name of any company subject to subsection (3):
-  - (iii) the name of any trust in respect of which the Crown ceases to have the power to appoint a majority of the trustees:
-  - (iv) the name of any body, officer, trust, or company that becomes a Crown entity under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) or a State enterprise under the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376):
-- (d) to substitute, in column 1, the name of any body, officer, trust, or company in recognition of a change in its name:
-- (e) to omit from column 2 the application of any provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) to any 1 or more organisations named in column 1.
+- (a) to add the name or description of—
+  - (i) any body, office (except an Office of Parliament), or officer established by or under an Act; or
+  - (ii) any trust that is created by the Crown by deed of trust or in respect of which the Crown has appointed, or has the power to appoint, a majority of the trustees:
+- (b) to apply to an organisation any provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears in [Schedule 4](#DLM163544) (other than [section 165](../2004/115-crown-entities-act-2004.md#DLM330571) of that Act):
+- (c) to disapply to an organisation any provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears in [Schedule 4](#DLM163544):
+- (d) to substitute the name of an organisation in recognition of a change in its name:
+- (e) to remove the name or description of an organisation.
 
-(2) An Order in Council may be made under subsection (1)(a)(iv) only if the Governor-General in Council is satisfied, at the time of the making of the Order in Council, that more than 50% of the issued ordinary shares in the capital of the company to which the order relates are held by Ministers of the Crown on behalf of the Crown.
+(2) The Minister must recommend that an Order in Council be made to remove the name or description of an organisation from [Schedule 4](#DLM163544) if, and only if, the Minister is satisfied that—
 
-(3) An Order in Council may be made under subsection (1)(c)(ii) only if the Governor-General in Council is satisfied, at the time of the making of the Order in Council, that at least 50% of the issued ordinary shares in the capital of the company to which the order relates are no longer held by Ministers of the Crown on behalf of the Crown.
+- (a) the organisation has become a company or a Crown entity; or
+- (b) in the case of a body, office, or officer established by or under an Act, the body, office, or officer has been disestablished; or
+- (c) in the case of a trust,—
+  - (i) the trust has been wound up; or
+  - (ii) the Crown no longer has the power to appoint a majority of the trustees.
 
 <details><summary>Amendment history</summary>
 
-- Section 3A: substituted, on 25 January 2005, by [section 6](../2004/113-public-finance-amendment-act-2004.md#DLM328137) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 3A: replaced, on 18 July 2013, by [section 7](../2013/50-public-finance-amendment-act-2013.md#DLM5326050) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM5467781"></a>
+
+#### 3AB Power to amend Schedule 4A
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [Schedule 4A](#DLM5466801)—
+
+- (a) to add the name of a company that meets the following criteria:
+  - (i) Ministers of the Crown hold, on behalf of the Crown, more than 50% of the issued ordinary shares in the capital of the company; and
+  - (ii) shares in the company are not listed on a registered market (within the meaning of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)); and
+  - (iii) the company is not a Crown entity or a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986:
+- (b) to apply to a company any provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears in [Schedule 4A](#DLM5466801) (other than [section 165](../2004/115-crown-entities-act-2004.md#DLM330571) of that Act):
+- (c) to disapply to a company any provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears in [Schedule 4A](#DLM5466801):
+- (d) to substitute the name of a company in recognition of a change in its name:
+- (e) to remove the name of a company.
+
+(2) The Minister must recommend that an Order in Council be made to remove the name of a company from [Schedule 4A](#DLM5466801) if the Minister is satisfied that—
+
+- (a) the company has been removed from the register of companies kept under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
+- (b) the company no longer meets the criteria set out in subsection (1)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 3AB: inserted, on 18 July 2013, by [section 7](../2013/50-public-finance-amendment-act-2013.md#DLM5326050) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -479,7 +590,8 @@ The Governor-General may, by Order in Council, amend [Schedule 5](#DLM163652) to
 - (a) a remeasurement of an asset or a liability; or
 - (b) an operating loss incurred by—
   - (i) a Crown entity named or described in the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); or
-  - (ii) an organisation named or described in [Schedule 4](#DLM163544); or
+  - (ia) a Schedule 4 organisation; or
+  - (ii) a Schedule 4A company; or
   - (iia) a mixed ownership model company listed in [Schedule 5](#DLM163652); or
   - (iii) a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986; or
   - (iv) the Reserve Bank of New Zealand; or
@@ -488,7 +600,23 @@ The Governor-General may, by Order in Council, amend [Schedule 5](#DLM163652) to
 <details><summary>Amendment history</summary>
 
 - Section 4: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 4(2)(b)(ia): inserted, on 18 July 2013, by [section 8](../2013/50-public-finance-amendment-act-2013.md#DLM5326053) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 4(2)(b)(ii): replaced, on 18 July 2013, by [section 8](../2013/50-public-finance-amendment-act-2013.md#DLM5326053) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 4(2)(b)(iia): inserted, on 30 June 2012, by [section 7](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538220) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+</details>
+
+<a id="DLM5467798"></a>
+
+#### 4A Authority to incur expenses or capital expenditure under Imprest Supply Act
+
+(1) The authority given by an Imprest Supply Act to incur expenses or capital expenditure in a financial year in advance of appropriation is an authority under an Act for the purposes of [sections 4(1)](#DLM161256) and [26C(1)](#DLM161656).
+
+(2) However, subsection (1) does not apply unless an appropriation for the expenses or capital expenditure is made before the end of the financial year.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 18 July 2013, by [section 9](../2013/50-public-finance-amendment-act-2013.md#DLM5326054) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -553,6 +681,33 @@ Public money may be spent, without further authority than this section, for the 
 <details><summary>Amendment history</summary>
 
 - Section 7: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+<a id="DLM5467903"></a>
+
+#### 7C Responsibility for, and administration and use of, appropriations
+
+(1) An appropriation is made to the Crown or an Office of Parliament.
+
+(2) In the case of an appropriation made to the Crown,—
+
+- (a) a Minister (the **appropriation Minister**) is responsible for the appropriation; and
+- (b) the appropriation must be administered by 1 department (the **appropriation administrator**) on behalf of the appropriation Minister; and
+- (c) if the appropriation is an appropriation for departmental expenses or a multi-category appropriation, any other department may incur expenses against the appropriation—
+  - (i) at the direction of the appropriation Minister; or
+  - (ii) with the agreement of the appropriation administrator.
+
+(3) Despite subsection (2)(a), the Speaker is responsible for any appropriation administered by the Office of the Clerk of the House of Representatives or the Parliamentary Service.
+
+(4) In the case of an appropriation made to an Office of Parliament,—
+
+- (a) the Speaker is responsible for the appropriation; and
+- (b) the appropriation must be administered by that Office of Parliament.
+
+<details><summary>Amendment history</summary>
+
+- Section 7C: inserted, on 18 July 2013, by [section 10](../2013/50-public-finance-amendment-act-2013.md#DLM5326056) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -640,11 +795,12 @@ The authority to incur expenses or capital expenditure provided by an appropriat
 
 (1) If an Act (other than an Appropriation Act) expressly provides for payments to be appropriated by or under that Act, any expense or capital expenditure incurred that gives rise to the need for those payments may be incurred without further appropriation than this section.
 
-(2) Each expense or capital expenditure incurred in accordance with an appropriation by or under an Act (other than an Appropriation Act) must be managed and accounted for in the same manner as expenses or capital expenditure incurred in accordance with an Appropriation Act.
+(2) Each expense or capital expenditure incurred in accordance with an appropriation, or other authority, by or under an Act (other than an Appropriation Act) must be managed and accounted for in the same manner as expenses or capital expenditure incurred in accordance with an Appropriation Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 11: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 11(2): amended, on 18 July 2013, by [section 11](../2013/50-public-finance-amendment-act-2013.md#DLM5326060) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -800,7 +956,7 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 #### 19 Power of Secretary to obtain information
 
-(1) The Secretary may request a department or an entity referred to in [section 27(3)(a) to (f)](#DLM162017), or an entity that manages an asset or liability of the Crown, to supply to the Secretary any information that is necessary to enable the preparation of—
+(1) The Secretary may request a department, a departmental agency, or an entity referred to in [section 27(3)(a) to (f)](#DLM162017), or an entity that manages an asset or liability of the Crown, to supply to the Secretary any information that is necessary to enable the preparation of—
 
 - (a) the Estimates; and
 - (b) the other supporting information referred to in [section 15](#DLM161617); and
@@ -816,11 +972,13 @@ The Minister must present to the House of Representatives the Supplementary Esti
 - (a) the Estimates or other supporting information referred to in [section 15](#DLM161617); and
 - (b) the Supplementary Estimates.
 
-(4) A department or entity to whom the request is made must comply with the request.
+(4) A department, departmental agency, or entity to whom the request is made must comply with the request.
 
 <details><summary>Amendment history</summary>
 
 - Section 19: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 19(1): amended, on 18 July 2013, by [section 12(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326061) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19(4): amended, on 18 July 2013, by [section 12(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326061) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -836,17 +994,13 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 #### 20 Departments may incur output expenses for, or on behalf of, other departments
 
-(1) This section applies if an output is supplied by a department (**A**) for, or on behalf of, another department (**B**) in accordance with an agreement between A and B.
-
-(2) Output expenses may be incurred by A, without further appropriation than this section, up to the amount of revenue earned from B.
-
-(3) However, A must return to B any revenue earned by the supply of the output that is not utilised toward the costs of the output.
-
 <details><summary>Amendment history</summary>
 
-- Section 20: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 20: repealed, on 18 July 2013, by [section 13](../2013/50-public-finance-amendment-act-2013.md#DLM5326062) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM161636"></a>
 
@@ -938,7 +1092,7 @@ The Minister must present to the House of Representatives the Supplementary Esti
 
 (2) The Minister may approve expenses or capital expenditure to be incurred to meet the emergency or disaster and, whether or not there is an appropriation by Parliament available for the purpose and despite [sections 4](#DLM161256), [8](#DLM161271), and [9](#DLM161275), the expenses or capital expenditure may be incurred accordingly.
 
-(3) If expenses or capital expenditure that have not been appropriated are incurred under subsection (2), the Minister must publish a notice in the *Gazette*, stating that the expenses or capital expenditure have been so incurred.
+(3) *\[Repealed\]*
 
 (4) Public money may be spent, without further authority than this section, for the purpose of meeting expenses or capital expenditure incurred in accordance with subsection (2) that have not been appropriated.
 
@@ -952,6 +1106,7 @@ The Minister must present to the House of Representatives the Supplementary Esti
 <details><summary>Amendment history</summary>
 
 - Section 25: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 25(3): repealed, on 18 July 2013, by [section 14](../2013/50-public-finance-amendment-act-2013.md#DLM5326063) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1641,7 +1796,7 @@ The Minister may arrange for the following to be published in advance of their b
 
 #### 26Z Power of Secretary to obtain information
 
-(1) The Secretary may request any department or any entity referred to in [section 27(3)(a) to (f)](#DLM162017), or any entity that manages an asset or liability of the Government, to supply to the Secretary any information that is necessary to enable the preparation of any fiscal forecasts and projections referred to in [sections 26L](#DLM161679), [26N](#DLM161685), [26O](#DLM161688), [26Q](#DLM161692), [26S](#DLM161696), and [26T](#DLM161698).
+(1) The Secretary may request any department, any departmental agency, or any entity referred to in [section 27(3)(a) to (f)](#DLM162017), or any entity that manages an asset or liability of the Government, to supply to the Secretary any information that is necessary to enable the preparation of any fiscal forecasts and projections referred to in [sections 26L](#DLM161679), [26N](#DLM161685), [26O](#DLM161688), [26Q](#DLM161692), [26S](#DLM161696), and [26T](#DLM161698).
 
 (2) A request under subsection (1)—
 
@@ -1650,11 +1805,13 @@ The Minister may arrange for the following to be published in advance of their b
 
 (3) If a date is stated under subsection (2)(b), that date must be reasonable having regard to the time limits prescribed by this Act for presenting to the House of Representatives, or for publishing, the report or update for which the information is being requested.
 
-(4) A department or entity to whom the request is made must comply with the request.
+(4) A department, departmental agency, or entity to whom the request is made must comply with the request.
 
 <details><summary>Amendment history</summary>
 
 - Section 26Z: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26Z(1): amended, on 18 July 2013, by [section 15(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326064) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 26Z(4): amended, on 18 July 2013, by [section 15(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326064) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1688,7 +1845,8 @@ The Minister may arrange for the following to be published in advance of their b
 (3) The annual financial statements of the Government must include the Government reporting entity's interests in—
 
 - (a) all Crown entities named or described in the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630):
-- (b) all organisations named or described in [Schedule 4](#DLM163544):
+- (ab) all Schedule 4 organisations:
+- (b) all Schedule 4A companies:
 - (ba) all mixed ownership model companies listed in [Schedule 5](#DLM163652):
 - (c) all State enterprises named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986:
 - (d) all Offices of Parliament:
@@ -1700,6 +1858,8 @@ The Minister may arrange for the following to be published in advance of their b
 <details><summary>Amendment history</summary>
 
 - Section 27: substituted, on 25 January 2005, by [section 9](../2004/113-public-finance-amendment-act-2004.md#DLM328407) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 27(3)(ab): inserted, on 18 July 2013, by [section 16](../2013/50-public-finance-amendment-act-2013.md#DLM5326065) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 27(3)(b): replaced, on 18 July 2013, by [section 16](../2013/50-public-finance-amendment-act-2013.md#DLM5326065) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 27(3)(ba): inserted, on 30 June 2012, by [section 8](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538221) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 </details>
@@ -1745,7 +1905,7 @@ The Minister may arrange for the following to be published in advance of their b
 
 #### 29A Power of Secretary to obtain information
 
-(1) The Secretary may request any department or any entity referred to in [section 27(3)(a) to (f)](#DLM162017), or any entity that manages an asset or liability of the Government reporting entity that is included in the annual financial statements referred to in section 27, to supply to the Secretary any information that is necessary to enable—
+(1) The Secretary may request any department, any departmental agency, or any entity referred to in [section 27(3)(a) to (f)](#DLM162017), or any entity that manages an asset or liability of the Government reporting entity that is included in the annual financial statements referred to in section 27, to supply to the Secretary any information that is necessary to enable—
 
 - (a) the preparation of those financial statements and the monthly financial statements referred to in [section 31A](#DLM162058); or
 - (b) the Minister or the Secretary to meet their obligations under [section 29](#DLM162030).
@@ -1757,11 +1917,13 @@ The Minister may arrange for the following to be published in advance of their b
 
 (3) If a date is stated under subsection (2)(b), that date must be reasonable having regard to the time limits prescribed by this Act for presenting to the House of Representatives, or for publishing, the annual or monthly financial statements of the Government.
 
-(4) A department or entity to whom the request is made must comply with the request.
+(4) A department, departmental agency, or entity to whom the request is made must comply with the request.
 
 <details><summary>Amendment history</summary>
 
 - Section 29A: substituted, on 25 January 2005, by [section 11](../2004/113-public-finance-amendment-act-2004.md#DLM328410) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 29A(1): amended, on 18 July 2013, by [section 17(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326066) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 29A(4): amended, on 18 July 2013, by [section 17(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326066) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1769,12 +1931,13 @@ The Minister may arrange for the following to be published in advance of their b
 
 #### 29B Auditor-General to be auditor of Government reporting entity
 
-For the purposes of this Act the Government reporting entity is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+For the purposes of this Act, the Government reporting entity is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 <details><summary>Amendment history</summary>
 
 - Section 29B: inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 - Section 29B heading: amended, on 25 January 2005, by [section 12(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328412) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 29B: amended, on 18 July 2013, by [section 18](../2013/50-public-finance-amendment-act-2013.md#DLM5326067) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 29B: amended, on 25 January 2005, by [section 12(2)](../2004/113-public-finance-amendment-act-2004.md#DLM328412) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -1798,7 +1961,7 @@ For the purposes of this Act the Government reporting entity is a public entity 
 
 <a id="DLM162053"></a>
 
-#### 31 Annual financial statements must be presented to House of Representatives
+#### 31 Annual financial statements must be presented to House of Representatives and published
 
 (1) The Treasury must forward the annual financial statements of the Government and the audit report to the Minister.
 
@@ -1807,14 +1970,19 @@ For the purposes of this Act the Government reporting entity is a public entity 
 - (a) not later than 10 working days after the Treasury receives the audit report; or
 - (b) if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
 
-(3) The Minister must arrange for the annual financial statements, the audit report, and the statement of responsibility to be published—
+(3) The Minister must arrange for the annual financial statements, the audit report, and the statement of responsibility to be published, on an Internet site maintained by or on behalf of the Treasury,—
 
 - (a) as soon as practicable after they have been presented to the House of Representatives; but
 - (b) in any case, not later than 15 working days after the audit report is provided to the Treasury.
 
+(4) The Secretary must ensure that the annual financial statements, the audit report, and the statement of responsibility remain available on that Internet site for inspection by members of the public for at least 5 financial years after the financial year to which the annual financial statements relate.
+
 <details><summary>Amendment history</summary>
 
 - Section 31: substituted, on 25 January 2005, by [section 13](../2004/113-public-finance-amendment-act-2004.md#DLM328413) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 31 heading: amended, on 18 July 2013, by [section 19(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326068) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 31(3): amended, on 18 July 2013, by [section 19(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326068) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 31(4): inserted, on 18 July 2013, by [section 19(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326068) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1836,17 +2004,21 @@ For the purposes of this Act the Government reporting entity is a public entity 
 
 (3) The monthly financial statements prepared under subsection (1) must be for the same Government reporting entity as the annual financial statements prepared under [section 27](#DLM162017) for the financial year to which the monthly financial statements relate.
 
-(4) The Minister must arrange for the monthly financial statements to be published not later than,—
+(4) The Minister must arrange for the monthly financial statements to be published, on an Internet site maintained by or on behalf of the Treasury, not later than,—
 
 - (a) in the case of the financial statements to the end of November, the last day of January in the following year; and
 - (b) in the case of the financial statements to the end of December, the last day of February in the following year; and
 - (c) in any other case, 6 weeks after the end of the period to which they relate.
+
+(5) The Secretary must ensure that the monthly financial statements remain available on that Internet site for inspection by members of the public for at least 5 financial years after the financial year to which the monthly financial statements relate.
 
 1989 No 44 [ss 30–31A](#DLM162049)
 
 <details><summary>Amendment history</summary>
 
 - Section 31A: substituted, on 25 January 2005, by [section 13](../2004/113-public-finance-amendment-act-2004.md#DLM328413) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 31A(4): amended, on 18 July 2013, by [section 20(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326069) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 31A(5): inserted, on 18 July 2013, by [section 20(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326069) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1854,28 +2026,13 @@ For the purposes of this Act the Government reporting entity is a public entity 
 
 #### 31B Publication, inspection, and purchase of financial statements of Government reporting entity
 
-(1) The Minister shall, in respect of the annual and monthly consolidated financial statements for the Government reporting entity required by [sections 27](#DLM162017) and [31A](#DLM162058), arrange for publication in the *Gazette* of a notice—
-
-- (a) indicating, where the financial statements are published in advance of or without being laid before the House of Representatives, that the financial statements have been published; and
-- (b) showing where copies of the financial statements are available for inspection free of charge; and
-- (c) showing where copies of the financial statements are available for purchase.
-
-(2) The Secretary shall, for at least 6 months after the date of the publication of the notice required by subsection (1), cause copies of the financial statements of the Government reporting entity referred to in that notice to be available—
-
-- (a) for inspection by members of the public free of charge; and
-- (b) for purchase by members of the public.
-
 <details><summary>Amendment history</summary>
 
-- Section 31B: inserted, on 1 July 1994, by section 26 of the Public Finance Amendment Act 1994 (1994 No 18).
-- Section 31B heading: amended, on 25 January 2005, by [section 14(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328417) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 31B(1): amended, on 25 January 2005, by [section 14(2)(a)](../2004/113-public-finance-amendment-act-2004.md#DLM328417) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 31B(1): amended, on 12 December 2000, by [section 9(a)](../2000/78-public-finance-amendment-act-2000.md#DLM78338) of the Public Finance Amendment Act 2000 (2000 No 78).
-- Section 31B(1)(b): amended, on 25 January 2005, by [section 14(2)(c)](../2004/113-public-finance-amendment-act-2004.md#DLM328417) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 31B(1)(c): amended, on 25 January 2005, by [section 14(2)(c)](../2004/113-public-finance-amendment-act-2004.md#DLM328417) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 31B(2): amended, on 25 January 2005, by [section 14(2)(b)](../2004/113-public-finance-amendment-act-2004.md#DLM328417) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 31B: repealed, on 18 July 2013, by [section 21](../2013/50-public-finance-amendment-act-2013.md#DLM5326070) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM162071"></a>
 
@@ -1921,23 +2078,27 @@ For the purposes of this Act the Government reporting entity is a public entity 
 
 <a id="DLM162077"></a>
 
-## Part 4 Reporting by departments
+## Part 4 Reporting by departments and departmental agencies
 
 <details><summary>Amendment history</summary>
 
 - Part 4: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Part 4 heading: amended, on 18 July 2013, by [section 22](../2013/50-public-finance-amendment-act-2013.md#DLM5326071) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162079"></a>
 
-#### 33 Interpretation
+#### 33 Extended meaning of department for purpose of Part 4
 
-In this Part, any activities, bodies, or statutory offices that are funded by way of appropriation and that are not natural persons or separate legal entities must be taken to be part of a department.
+In this Part, the following activities, bodies, and statutory offices must be taken to be part of a department:
+
+- (a) any activities, other than activities performed by a natural person or separate legal entity, that are funded by way of appropriation administered by the department:
+- (b) any bodies or statutory offices, other than natural persons or separate legal entities, that are funded by way of appropriation administered by the department.
 
 <details><summary>Amendment history</summary>
 
-- Section 33: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 33: replaced, on 18 July 2013, by [section 23](../2013/50-public-finance-amendment-act-2013.md#DLM5326072) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -1945,58 +2106,60 @@ In this Part, any activities, bodies, or statutory offices that are funded by wa
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Heading: replaced, on 18 July 2013, by [section 23](../2013/50-public-finance-amendment-act-2013.md#DLM5326072) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162083"></a>
 
-#### 34 Responsibilities of departmental chief executives: financial management
+#### 34 Responsibilities of chief executives: financial management of departmental matters
 
-The chief executive of a department—
+(1) The chief executive of a department—
 
-- (a) is responsible to the responsible Minister for the financial management and financial performance of the department; and
+- (a) is responsible to the responsible Minister for the financial management, financial performance, and financial sustainability of the department; and
 - (b) must comply with any lawful financial actions required by the Minister or the responsible Minister.
 
-<details><summary>Amendment history</summary>
+(2) The chief executive of a department that administers an appropriation—
 
-- Section 34: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- (a) is responsible to the appropriation Minister for what is achieved with departmental expenses and departmental capital expenditure under that appropriation; and
+- (b) is responsible for advising the appropriation Minister on the efficiency and effectiveness of any departmental expenses or departmental capital expenditure under that appropriation.
 
-</details>
-
-<a id="DLM162086"></a>
-
-#### 34A Forecast financial statements of departments
+(3) However, if a department other than the appropriation administrator, or any departmental agency, incurs departmental expenses or departmental capital expenditure against the appropriation at the direction of the appropriation Minister (under [section 7C(2)(c)(i)](#DLM5467903)), then the chief executive of that department or departmental agency, rather than the chief executive of the appropriation administrator, has the responsibility specified in subsection (2)(a) in respect of that expenditure.
 
 <details><summary>Amendment history</summary>
 
-- Section 34A: repealed, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 34: replaced, on 18 July 2013, by [section 23](../2013/50-public-finance-amendment-act-2013.md#DLM5326072) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM162089"></a>
 
-#### 35 Responsibilities of departmental chief executives: reporting
+#### 35 Responsibilities of chief executives: financial management of non-departmental matters
 
-The chief executive of a department is responsible to the responsible Minister for ensuring that the department complies with the reporting requirements imposed on the department by or under this or any other Act.
+The chief executive of a department is responsible for—
+
+- (a) the financial management of, and financial reporting on, appropriations for non-departmental expenses and non-departmental capital expenditure administered by the department; and
+- (b) advising the appropriation Minister on the efficiency and effectiveness of expenditure under those appropriations; and
+- (c) the financial management of, and financial reporting on, assets, liabilities, and revenue managed by the department on behalf of the Crown; and
+- (d) advising the Minister responsible for those assets, liabilities, and revenue on their performance.
 
 <details><summary>Amendment history</summary>
 
-- Section 35: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 35: replaced, on 18 July 2013, by [section 23](../2013/50-public-finance-amendment-act-2013.md#DLM5326072) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162098"></a>
 
-#### 36 Departmental chief executives not responsible for financial performance of other entities
+#### 36 Responsibilities of chief executives: reporting
 
-The chief executive of a department is not responsible for the outputs or financial performance of a Crown entity named or described in the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), an organisation named or described in [Schedule 4](#DLM163544), or a State enterprise named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986, even though the Crown entity, organisation, or State enterprise is wholly or partly funded through a Vote administered by the department.
+(1) The chief executive of a department is responsible to the responsible Minister for ensuring that the department complies with the reporting requirements imposed on the department by or under this or any other Act.
+
+(2) The chief executive of a departmental agency is responsible, to the Minister for the time being responsible for the performance of the departmental agency, for ensuring that the departmental agency complies with the reporting requirements imposed on the departmental agency by or under this or any other Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 36: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 36: replaced, on 18 July 2013, by [section 23](../2013/50-public-finance-amendment-act-2013.md#DLM5326072) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2010,16 +2173,16 @@ The chief executive of a department is not responsible for the outputs or financ
 
 <a id="DLM162402"></a>
 
-#### 37 Power of departmental chief executives to obtain information
+#### 37 Power of chief executives to obtain information
 
-(1) The chief executive of a department may request any specified person to supply to the chief executive any information that is necessary to enable the chief executive to carry out his or her responsibilities in relation to the department under [sections 34](#DLM162083) and [35](#DLM162089).
+(1) The chief executive of a department or departmental agency may request any specified person to supply to the chief executive any information that is necessary to enable the chief executive to carry out his or her responsibilities in relation to the department or departmental agency (as applicable) under [sections 34 to 36](#DLM162083).
 
 (2) A request under subsection (1)—
 
 - (a) must be in writing; and
 - (b) may state the date by which, and the manner in which, the information requested must be provided.
 
-(3) If a date is stated under subsection (2)(b), that date must be reasonable, having regard to the time limits prescribed by this Act or any other Act for the department to discharge its reporting obligations.
+(3) If a date is stated under subsection (2)(b), that date must be reasonable, having regard to the time limits prescribed by this Act or any other Act for the department or departmental agency to discharge its reporting obligations.
 
 (4) A specified person to whom the request is made must comply with the request.
 
@@ -2030,6 +2193,9 @@ The chief executive of a department is not responsible for the outputs or financ
 <details><summary>Amendment history</summary>
 
 - Section 37: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 37 heading: amended, on 18 July 2013, by [section 24(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326078) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 37(1): replaced, on 18 July 2013, by [section 24(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326078) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 37(3): amended, on 18 July 2013, by [section 24(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326078) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2279,90 +2445,79 @@ The information required under [section 38](#DLM162408) must set out and explain
 
 #### 43 Departments must prepare annual reports
 
-(1) As soon as practicable after the end of each financial year, a department must—
+(1) As soon as practicable after the end of each financial year, each department must prepare a report on the operations of the department for that financial year, excluding operations on which any departmental agency hosted by the department is required to report under [section 43A](#DLM5467966).
 
-- (a) prepare a report on the operations of the department for that financial year; and
-- (b) provide the report to its responsible Minister.
+(2) Not later than 15 working days after receiving an audit report under [section 45D](#DLM162497), the department must provide the annual report and the audit report to its responsible Minister.
 
-(2) Subsection (1) does not derogate from any provision in any other Act that requires the chief executive of a department to present an annual report, but it is not necessary for the chief executive to provide a separate report under each enactment.
+(3) This section does not limit any provision in any other Act that requires the chief executive of a department to provide an annual report, but the chief executive need not provide a separate report under each enactment.
 
 <details><summary>Amendment history</summary>
 
-- Section 43: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 43: replaced, on 18 July 2013, by [section 25](../2013/50-public-finance-amendment-act-2013.md#DLM5326080) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM5467966"></a>
+
+#### 43A Departmental agencies must prepare annual reports
+
+(1) As soon as practicable after the end of each financial year, each departmental agency must prepare a report on the operations of the departmental agency for that financial year.
+
+(2) As soon as practicable after the end of the financial year, but not later than 15 working days after the audit date (as defined in [section 44(6)](#DLM162468)), the departmental agency must provide the annual report and any applicable audit report to—
+
+- (a) the Minister for the time being responsible for the performance of the departmental agency; and
+- (b) the responsible Minister for the departmental agency's host department.
+
+(3) This section does not limit any provision in any other Act that requires the chief executive of a departmental agency to provide an annual report, but the chief executive need not provide a separate report under each enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 43A: inserted, on 18 July 2013, by [section 25](../2013/50-public-finance-amendment-act-2013.md#DLM5326080) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162468"></a>
 
-#### 44 Obligation to present and publish departmental annual reports
+#### 44 Obligation to present and publish annual reports
 
-(1) A responsible Minister must present a department's annual report to the House of Representatives—
+(1) A responsible Minister must present to the House of Representatives—
 
-- (a) not later than 15 working days after the audit report is provided under [section 45D](#DLM162497); or
+- (a) the annual report of a department for which he or she is the responsible Minister and any applicable audit report; and
+- (b) the annual report of any departmental agency hosted by a department for which he or she is the responsible Minister and any applicable audit report.
+
+(2) The responsible Minister (or the Minister referred to in subsection (3)(b), if applicable) must comply with subsection (1)—
+
+- (a) not later than 15 working days after the audit date; or
 - (b) if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
 
-(2) A department must publish its annual report—
+(3) A Minister other than the responsible Minister may present an annual report and audit report (if any) to the House of Representatives if—
 
-- (a) as soon as practicable after it has been presented to the House of Representatives, but in any case not later than 15 working days after the audit report is provided under [section 45D](#DLM162497); and
+- (a) those reports are presented in a document that includes another report or other information (*see* subsection (5)); and
+- (b) that other Minister is responsible for presenting that other report or information.
+
+(4) A department or departmental agency must publish its annual report and any applicable audit report—
+
+- (a) as soon as practicable after the annual report has been presented to the House of Representatives, but, if subsection (2)(b) applies, not later than 15 working days after the audit date; and
 - (b) in accordance with the manner (if any)—
   - (i) prescribed by regulations made under this Act; or
-  - (ii) specified in instructions issued under this Act.
+  - (ii) specified in instructions issued by the Minister under [section 80A](#DLM163153).
 
-(3) If a department's annual report is published in advance of it being presented to the House of Representatives, the responsible Minister must arrange for the publication in the *Gazette* of a notice indicating that the annual report has been published.
+(5) The annual report of a department or departmental agency may be presented or published in a document that includes any other report or information, whether or not that other report or information relates to the department or departmental agency, but only if each report or set of information is separately identifiable within that document.
 
-<details><summary>Amendment history</summary>
+(6) In this section,—
 
-- Section 44: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+**audit date** means,—
 
-</details>
+- (a) in the case of a department, the date on which the department receives an audit report; and
+- (b) in the case of a departmental agency, the date on which the departmental agency's host department receives an audit report
 
-<a id="DLM162472"></a>
-
-#### 44A Laying before House of Representatives of financial statements of Crown entities (other than school Boards of Trustees and Reserves Boards)
-
-<details><summary>Amendment history</summary>
-
-- Section 44A: repealed, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM162476"></a>
-
-#### 44B Annual report in relation to schools' sector
+**audit report** means an audit report under [section 45D](#DLM162497).
 
 <details><summary>Amendment history</summary>
 
-- Section 44B: repealed, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 44: replaced, on 18 July 2013, by [section 25](../2013/50-public-finance-amendment-act-2013.md#DLM5326080) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
-
-*\[Repealed\]*
-
-<a id="DLM162480"></a>
-
-#### 44C Annual financial statements of school Boards of Trustees
-
-<details><summary>Amendment history</summary>
-
-- Section 44C: repealed, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM162483"></a>
-
-#### 44D Annual financial statements of Reserves Boards
-
-<details><summary>Amendment history</summary>
-
-- Section 44D: repealed, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
-
-</details>
-
-*\[Repealed\]*
 
 <a id="DLM162486"></a>
 
@@ -2379,11 +2534,35 @@ The information required under [section 38](#DLM162408) must set out and explain
 
 (2) The annual report must provide the information that is necessary to enable an informed assessment to be made of the department's performance during the financial year (including an assessment against the intentions, measures, and standards set out at the start of the financial year in the information on the department's future operating intentions in accordance with [sections 40](#DLM162418) and [41](#DLM162420)).
 
+(2A) However, a department's annual report need not include information that any departmental agency hosted by the department is required to include in its annual report under [section 45AA](#DLM5467980).
+
 (3) The annual report must be dated and signed on behalf of the department by its chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Section 45: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45(2A): inserted, on 18 July 2013, by [section 26](../2013/50-public-finance-amendment-act-2013.md#DLM5326088) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM5467980"></a>
+
+#### 45AA Contents of departmental agency annual report
+
+(1) The annual report of a departmental agency must contain the following information in respect of the financial year to which it relates:
+
+- (a) an assessment of the departmental agency's operations; and
+- (b) an assessment of the departmental agency's progress in relation to any of the host department's future operating intentions that are relevant to the departmental agency; and
+- (c) information about the departmental agency's management of its organisational health and capability; and
+- (d) any other matters that relate to or affect the departmental agency's operations that the departmental agency is required, has undertaken, or wishes to report on in its annual report.
+
+(2) The annual report of a departmental agency must identify the departmental agency's host department.
+
+(3) The annual report must be dated and signed on behalf of the departmental agency by its chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 45AA: inserted, on 18 July 2013, by [section 27](../2013/50-public-finance-amendment-act-2013.md#DLM5326089) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2568,12 +2747,13 @@ A department's statement of service performance must—
 
 #### 45H Application of subpart
 
-(1) This subpart applies to—
+(1) This subpart applies to the following entities:
 
-- (a) an entity that must provide an annual report that includes audited annual financial statements for presentation to the House of Representatives; and
-- (b) an entity that must provide audited annual financial statements (rather than an annual report) for presentation to the House of Representatives.
+- (a) a department and any other entity that must provide an annual report that includes audited annual financial statements for presentation to the House of Representatives; and
+- (b) a departmental agency; and
+- (c) an entity that must provide audited annual financial statements (rather than an annual report) for presentation to the House of Representatives.
 
-(2) For the purposes of subsection (1)(b), this subpart must be read as if, with all necessary modifications, every reference to an annual report were a reference to audited financial statements.
+(2) For the purposes of subsection (1)(c), this subpart must be read as if, with all necessary modifications, every reference to an annual report were a reference to audited financial statements.
 
 (3) In this section and [sections 45I to 45K](#DLM162711), **provide**, in relation to a report or set of statements, means to comply with the requirements of an Act (including this Act) for the report or, as the case may be, the set of statements to be—
 
@@ -2584,6 +2764,8 @@ A department's statement of service performance must—
 <details><summary>Amendment history</summary>
 
 - Section 45H: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45H(1): replaced, on 18 July 2013, by [section 28(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326091) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45H(2): amended, on 18 July 2013, by [section 28(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326091) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2591,22 +2773,22 @@ A department's statement of service performance must—
 
 #### 45I First annual report for newly established entities
 
-(1) The Minister may (at the Minister's discretion) exempt an entity that is established within 4 months before the end of a financial year from the obligation to provide an annual report for that financial year.
+(1) The Minister may (at the Minister's discretion) exempt an entity that is established during the last 4 months of a financial year from the obligation to provide an annual report for that financial year.
 
-(2) Despite subsection (1), an entity that administers an appropriation must, as soon as practicable after the end of that financial year, provide—
+(2) Despite subsection (1), an entity that administers an appropriation must, after the end of that financial year, provide the following statements and report as if they were an annual report:
 
-- (a) the statements required by [section 45B(2)(c) and (d)](#DLM162492) (which comprise the statement of actual expenses and capital expenditure against appropriations and the statement of unappropriated expenses and capital expenditure); and
+- (a) the statements of expenses and capital expenditure required by [section 45B(2)(c) and (d)](#DLM162492); and
 - (b) an audit report on those statements.
 
-(3) An entity that is exempted under subsection (1) must, as soon as practicable after the end of the next financial year, provide an annual report that covers the period from the date on which it is established until the end of that next financial year.
+(3) An entity that is exempted under subsection (1) must, after the end of the entity's first full financial year, provide an annual report that covers the period from the date on which the entity is established until the end of the entity's first full financial year.
 
-(4) To avoid doubt, the annual report referred to in subsection (3) must contain the information required to be included in the entity's annual report (except that the information must be in respect of the period referred to in that subsection).
+(4) To avoid doubt, the annual report referred to in subsection (3) must contain the information required to be included in the entity's annual report, except that the information must be in respect of the period referred to in that subsection.
 
-(5) Subsections (1) to (4) also apply to an entity that, within 4 months before the end of a financial year, becomes subject to the requirement to provide an annual report for presentation to the House of Representatives.
+(5) Subsections (1) to (4) also apply to an entity that, during the last 4 months of a financial year, becomes subject to the requirement to provide an annual report for presentation to the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
-- Section 45I: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45I: replaced, on 18 July 2013, by [section 29](../2013/50-public-finance-amendment-act-2013.md#DLM5326092) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2614,37 +2796,51 @@ A department's statement of service performance must—
 
 #### 45J Final annual report for disestablished entities
 
-(1) An entity that is disestablished before the end of a financial year must, as soon as practicable after the date on which it is disestablished, provide a final report (as if the final report were an annual report) for the period up until that date.
+(1) An entity that is disestablished must provide a final report for the period—
 
-(2) If the Minister is satisfied that it is necessary or expedient to transfer some or all of the responsibility for completing a final report to another party,—
+- (a) commencing at the start of the financial year in which the entity is disestablished; and
+- (b) ending on the date on which the entity is disestablished (the **disestablishment date**).
+
+(2) The final report must be—
+
+- (a) prepared as if it were an annual report; and
+- (b) provided not later than 3 months after the disestablishment date.
+
+(3) If the Minister is satisfied that it is necessary or expedient to transfer some or all of the responsibility for providing a final report to another party,—
 
 - (a) the Minister may approve the transfer of that responsibility; and
-- (b) if the Minister does so, the party to whom that responsibility is transferred must sign the statement of responsibility.
-
-(3) Subsections (1) and (2) also apply to an entity that, before the end of the financial year, ceases to be subject to the requirement to provide an annual report for presentation to the House of Representatives.
+- (b) if the Minister does so, each party with responsibility for providing the final report must sign the statement of responsibility for the report in respect of the matters in the report for which the party is responsible.
 
 <details><summary>Amendment history</summary>
 
-- Section 45J: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45J: replaced, on 18 July 2013, by [section 29](../2013/50-public-finance-amendment-act-2013.md#DLM5326092) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162715"></a>
 
-#### 45K Timing of special annual reports, etc
+#### 45K Final annual report for entities that cease to be subject to requirement to provide annual report
 
-(1) An entity that reports under [section 45I](#DLM162711) must provide the statements and reports required under that section within the period specified in legislation for the entity to provide its annual report.
+(1) An entity that ceases to be subject to the requirement to provide an annual report for presentation to the House of Representatives must provide a final report for the period—
 
-(2) An entity that reports under [section 45J](#DLM162713) must provide the final report within 20 working days after the end of the period specified in legislation for the entity to provide its annual report (except that the period so specified must start on the date on which the entity is disestablished, rather than at the end of the financial year).
+- (a) commencing at the start of the financial year in which the entity ceases to be subject to the requirement to provide an annual report; and
+- (b) ending on the date on which the entity ceases to be subject to the requirement to provide an annual report (the **specified date**).
 
-(3) Despite subsection (2) and [section 45J(1)](#DLM162713), the Minister may allow an entity that ceases to be subject to the requirement to provide an annual report before the end of a financial year, but that is not disestablished, to provide the final report as soon as practicable after the end of the financial year on—
+(2) The final report must be—
 
-- (a) the condition that the entity's final report contains the information that the entity is required to include in its annual report for at least the period up until the date on which it ceases to be so subject; and
-- (b) any other conditions that the Minister thinks fit.
+- (a) prepared as if it were an annual report; and
+- (b) provided not later than 3 months after the specified date.
+
+(3) Despite subsection (2)(b), the Minister may allow the entity to provide the final report later than 3 months after the specified date on any conditions that the Minister thinks fit.
+
+(4) If the Minister is satisfied that it is necessary or expedient to transfer some or all of the responsibility for providing a final report to another party,—
+
+- (a) the Minister may approve the transfer of that responsibility; and
+- (b) if the Minister does so, each party with responsibility for providing the final report must sign the statement of responsibility for the report in respect of the matters in the report for which the party is responsible.
 
 <details><summary>Amendment history</summary>
 
-- Section 45K: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45K: replaced, on 18 July 2013, by [section 29](../2013/50-public-finance-amendment-act-2013.md#DLM5326092) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2678,54 +2874,52 @@ A department's statement of service performance must—
 
 <a id="DLM162719"></a>
 
-### Subpart 2 Application of provisions of Crown Entities Act 2004 to organisations named or described in Schedule 4
+### Subpart 2 Application of Crown Entities Act 2004 to Schedule 4 organisations
 
 <details><summary>Amendment history</summary>
 
 - Subpart 2: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Subpart 2 heading: replaced, on 18 July 2013, by [section 30](../2013/50-public-finance-amendment-act-2013.md#DLM5326098) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162721"></a>
 
-#### 45M Provisions of Crown Entities Act 2004 that apply to all Schedule 4 organisations
+#### 45M Application of Crown Entities Act 2004 to Schedule 4 organisations
 
-(1) The following provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply to an organisation named or described in [Schedule 4](#DLM163544), as if the organisation were a Crown entity under the Crown Entities Act 2004:
+(1) The following sections of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), and any regulations that apply to the matters referred to in those sections, apply to a Schedule 4 organisation as if the organisation were a Crown entity under that Act:
 
 - (a) [sections 133](../2004/115-crown-entities-act-2004.md#DLM330501) and [134](../2004/115-crown-entities-act-2004.md#DLM330502) (which relate to supply of information):
-- (b) [sections 154 to 156](../2004/115-crown-entities-act-2004.md#DLM330556) and any regulations that apply to the matters referred to in those sections:
-- (c) [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) (which relates to bank accounts).
+- (b) [sections 154 to 156](../2004/115-crown-entities-act-2004.md#DLM330556) (which relate to annual financial statements, statements of responsibility, and audit reports):
+- (c) [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) (which relates to bank accounts):
+- (d) if there is a tick in a column of the table in [Schedule 4](#DLM163544) of this Act alongside the name or description of the organisation, the section indicated in the heading of that column:
+- (e) if [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004 (which is the obligation to prepare a statement of intent) applies to the organisation under paragraph (d), [sections 138](../2004/115-crown-entities-act-2004.md#DLM330539) and [141 to 149](../2004/115-crown-entities-act-2004.md#DLM330542) of that Act (which also relate to statements of intent):
+- (f) if [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 (which is the obligation to prepare, present, and publish an annual report) applies to the organisation under paragraph (d), [sections 151](../2004/115-crown-entities-act-2004.md#DLM330553) (other than subsection (1)(b)), [152](../2004/115-crown-entities-act-2004.md#DLM330554), and [154 to 157](../2004/115-crown-entities-act-2004.md#DLM330556) of that Act (which also relate to annual reports).
 
-(2) [Section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 applies to an organisation that is named or described in [Schedule 4](#DLM163544) and that is not required to produce an annual report as if the annual financial statements required under subsection (1)(b) were an annual report.
+(2) The responsible Minister for a Schedule 4 organisation that is required, under subsection (1)(d), to produce a statement of service performance under [section 153](../2004/115-crown-entities-act-2004.md#DLM330555) of the Crown Entities Act 2004 must present that statement to the House of Representatives with the annual financial statements required under subsection (1)(b).
 
-(3) An organisation named or described in [Schedule 4](#DLM163544) that is required to produce a statement of service performance must present that statement to the House of Representatives with the annual financial statements required under subsection (1)(b).
-
-(4) The provisions applied by this section apply to the organisation subject to any negation or modification of the provision in the entity's Act.
-
-(5) A provision that applies to a parent organisation, and any negation or modification of the provision in the entity's Act, applies also to the subsidiaries of the organisation, except to the extent that the entity's Act provides otherwise.
+(3) If a Schedule 4 organisation is established or regulated under an Act, the provisions applied by this section apply to the organisation subject to any express negation or modification of the provision in that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 45M: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45M: replaced, on 18 July 2013, by [section 30](../2013/50-public-finance-amendment-act-2013.md#DLM5326098) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM162723"></a>
 
-#### 45N Some provisions of Crown Entities Act 2004 applied to some Schedule 4 organisations
+#### 45N Exemptions from certain sections of Crown Entities Act 2004 for Schedule 4 organisations
 
-(1) A provision of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that is listed in column 2 of [Schedule 4](#DLM163544) as applying to an organisation named or described in that schedule applies to that organisation as if the organisation were a Crown entity under the Crown Entities Act 2004.
+(1) The Minister may exempt a Schedule 4 organisation, for 1 or more financial years or until further notice, from any of the requirements in [sections 141](../2004/115-crown-entities-act-2004.md#DLM330542), [151](../2004/115-crown-entities-act-2004.md#DLM330553), and [152](../2004/115-crown-entities-act-2004.md#DLM330554) of the Crown Entities Act 2004, other than the requirements in section 151(1)(c) to (e).
 
-(2) However, the Minister may exempt an organisation named or described in [Schedule 4](#DLM163544) from any of the requirements in [sections 141](../2004/115-crown-entities-act-2004.md#DLM330542), [142](../2004/115-crown-entities-act-2004.md#DLM330543), [151](../2004/115-crown-entities-act-2004.md#DLM330553), and [152](../2004/115-crown-entities-act-2004.md#DLM330554) of the Crown Entities Act 2004.
+(2) If the Minister considers that it is necessary or desirable to grant an exemption under this section, the Minister may grant the exemption—
 
-(3) The exemption may be granted—
-
-- (a) if the Minister considers that it is necessary or expedient to grant the exemption; and
-- (b) by notice in writing to the organisation, on any conditions that the Minister thinks fit.
+- (a) by notice in writing to the organisation; and
+- (b) on any conditions that the Minister thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 45N: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 45N: replaced, on 18 July 2013, by [section 30](../2013/50-public-finance-amendment-act-2013.md#DLM5326098) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -2744,6 +2938,55 @@ A department's statement of service performance must—
 <details><summary>Amendment history</summary>
 
 - Section 45O: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+<a id="DLM5471100"></a>
+
+## Part 5AAA Non-listed companies in which the Crown is majority or sole shareholder
+
+<details><summary>Amendment history</summary>
+
+- Part 5AAA: inserted, on 18 July 2013, by [section 31](../2013/50-public-finance-amendment-act-2013.md#DLM5326302) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="DLM5471101"></a>
+
+#### 45OA Application of Crown Entities Act 2004 to non-listed companies in which the Crown is majority or sole shareholder
+
+(1) The following provisions of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply to a Schedule 4A company as if the company were a Crown entity company under the Crown Entities Act 2004:
+
+- (a) [section 79](../2004/115-crown-entities-act-2004.md#DLM330317) (which relates to formation and acquisition of shares):
+- (b) [sections 81](../2004/115-crown-entities-act-2004.md#DLM330319) and [82](../2004/115-crown-entities-act-2004.md#DLM330320) (which require a constitution to be presented to the House of Representatives), except that section 81 must be read as if it required the constitution to contain a statement to the effect that the company is a company named in [Schedule 4A](#DLM5466801) of the Public Finance Act 1989:
+- (c) [sections 83](../2004/115-crown-entities-act-2004.md#DLM330321) and [84](../2004/115-crown-entities-act-2004.md#DLM330322) (which relate to the shareholding Minister), except that, if the company is not 100% Crown-owned, the references in section 84 to a shareholding Minister must be read as if they were references to the shareholders:
+- (d) [section 85](../2004/115-crown-entities-act-2004.md#DLM330323) (which relates to the interface between the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) and the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and other Acts in respect of Crown entity companies):
+- (e) if the company is 100% Crown-owned,—
+  - (i) [section 88](../2004/115-crown-entities-act-2004.md#DLM330328) (which sets out the shareholding Ministers' role):
+  - (ii) [section 88A](../2004/115-crown-entities-act-2004.md#DLM5466937) (which sets out the monitor's role):
+- (f) [sections 89 to 92](../2004/115-crown-entities-act-2004.md#DLM330330), [94](../2004/115-crown-entities-act-2004.md#DLM330336), and [95](../2004/115-crown-entities-act-2004.md#DLM330338) (which relate to appointment, removal, and duties of board members), except that, if the company is not 100% Crown-owned, the reference in section 94(1) to duties owed to the shareholding Ministers must be read as a reference to duties owed to shareholders:
+- (g) [sections 96](../2004/115-crown-entities-act-2004.md#DLM330341), [97](../2004/115-crown-entities-act-2004.md#DLM330342), and [99](../2004/115-crown-entities-act-2004.md#DLM330344) (which relate to subsidiaries):
+- (h) [section 100](../2004/115-crown-entities-act-2004.md#DLM330345) (which relates to the acquisition of shares or interests in companies, trusts, and partnerships, etc):
+- (i) [section 102](../2004/115-crown-entities-act-2004.md#DLM330347) (which relates to the interface between the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) and the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and other Acts in respect of Crown entity subsidiaries):
+- (j) [sections 107 to 111](../2004/115-crown-entities-act-2004.md#DLM330355) and [113](../2004/115-crown-entities-act-2004.md#DLM330361) (which relate to directions under section 107 of the Crown Entities Act 2004):
+- (k) [section 114](../2004/115-crown-entities-act-2004.md#DLM330363) (which relates to government directions):
+- (l) [section 118](../2004/115-crown-entities-act-2004.md#DLM330368) (which is the obligation to be a good employer):
+- (m) [sections 132 to 135](../2004/115-crown-entities-act-2004.md#DLM330500) (miscellaneous provisions):
+- (n) [sections 136 to 157](../2004/115-crown-entities-act-2004.md#DLM330506) (which relate to reporting obligations):
+- (o) [section 158](../2004/115-crown-entities-act-2004.md#DLM330562) (which relates to bank accounts):
+- (p) if there is a tick in a column of the table in [Schedule 4A](#DLM5466801) of this Act alongside the name of the company, the section indicated in the heading of that column.
+
+(2) In the case of a Schedule 4A company that is not 100% Crown-owned, subsection (1)(n) does not prevent the shareholders from agreeing on a process for minority shareholders to be involved in the process of preparing, reviewing, or amending the statement of intent or statement of performance expectations referred to in [sections 136 to 157](../2004/115-crown-entities-act-2004.md#DLM330506) of the Crown Entities Act 2004, but only if the agreed process is not inconsistent with those sections.
+
+(3) For the purposes of subsections (1) and (2), a Schedule 4A company is **100% Crown-owned** if Ministers of the Crown, on behalf of the Crown, hold 100% of the issued ordinary shares in the capital of the company.
+
+(4) For the purposes of [section 107(2)(a)](../2004/115-crown-entities-act-2004.md#DLM330355) of the Crown Entities Act 2004, Schedule 4A companies may be treated as a category of Crown entities.
+
+(5) If a Schedule 4A company is established or regulated under an Act, the provisions applied by this section apply to the company subject to any express negation or modification of the provision in that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 45OA: inserted, on 18 July 2013, by [section 31](../2013/50-public-finance-amendment-act-2013.md#DLM5326302) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -3069,8 +3312,8 @@ Despite anything in the [State Sector Act 1988](https://github.com/joshmcarthur/
 
 (1) The Crown is not liable to contribute towards the payment of any debts or liabilities of—
 
-- (a) a Crown entity or an organisation named or described in [Schedule 4](#DLM163544); or
-- (b) a subsidiary of a Crown entity or of an organisation named or described in [Schedule 4](#DLM163544); or
+- (a) a Crown entity, a Schedule 4 organisation, or a Schedule 4A company; or
+- (b) a subsidiary of a Crown entity, a Schedule 4 organisation, or a Schedule 4A company; or
 - (c) any entity in which a Crown entity has an interest; or
 - (d) any other agency or body corporate that is controlled or wholly owned by the Crown.
 
@@ -3084,6 +3327,8 @@ Despite anything in the [State Sector Act 1988](https://github.com/joshmcarthur/
 <details><summary>Amendment history</summary>
 
 - Section 49: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 49(1)(a): amended, on 18 July 2013, by [section 32(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326306) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 49(1)(b): amended, on 18 July 2013, by [section 32(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326306) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 49(2)(b): amended, on 13 September 2009, by [section 10(2)](../2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md#DLM2335747) of the Crown Retail Deposit Guarantee Scheme Act 2009 (2009 No 30).
 
 </details>
@@ -3669,7 +3914,7 @@ Except as expressly authorised by any Act, the Crown must not enter (either dire
 - (a) invest the money for any period and on any terms and conditions that it thinks fit; and
 - (b) sell, or convert into money, any of the securities.
 
-(3) The following must be paid into a Crown Bank Account:
+(3) The following must be paid into a Crown Bank Account or, if the Minister directs, a Departmental Bank Account:
 
 - (a) all interest received from the investment; and
 - (b) all money received from—
@@ -3679,6 +3924,7 @@ Except as expressly authorised by any Act, the Crown must not enter (either dire
 <details><summary>Amendment history</summary>
 
 - Section 65I: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65I(3): amended, on 18 July 2013, by [section 33](../2013/50-public-finance-amendment-act-2013.md#DLM5326307) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -3718,16 +3964,11 @@ Except as expressly authorised by any Act, the Crown must not enter (either dire
 
 #### 65K The Crown must not lend money except under statute
 
-The Crown must not lend money to a person or organisation, except—
-
-- (a) as expressly authorised by any Act; or
-- (b) if lending the money is necessary for the Crown to—
-  - (i) meet a legal obligation; or
-  - (ii) properly perform a function.
+Except as expressly authorised by any Act, the Crown must not lend money to a person or an organisation.
 
 <details><summary>Amendment history</summary>
 
-- Section 65K: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65K: replaced, on 18 July 2013, by [section 34](../2013/50-public-finance-amendment-act-2013.md#DLM5326308) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -3766,11 +4007,9 @@ The Crown must not lend money to a person or organisation, except—
 
 #### 65N Authority to lend money includes authority to defer payments
 
-For the purposes of [sections 65L](#DLM162928) and [65M](#DLM162930), the authority to lend money includes the authority to defer payment, on terms and conditions that the Minister thinks fit, for any goods or services supplied or works constructed for any person, organisation, or government.
-
 <details><summary>Amendment history</summary>
 
-- Section 65N: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65N: repealed, on 18 July 2013, by [section 35](../2013/50-public-finance-amendment-act-2013.md#DLM5326310) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -4012,8 +4251,8 @@ A bank at which public money is kept must send to the Treasury or the Auditor-Ge
 
 (1) The Auditor-General may direct a Minister to report to the House of Representatives if the Auditor-General has reason to believe that expenses or capital expenditure for which that Minister is responsible have been incurred for a purpose that—
 
-- (a) is not lawful; or
-- (b) is not within the scope, amount, or period of any appropriation, or other authority, by or under an Act.
+- (a) is not within the scope, amount, or period of any appropriation, or other authority, by or under an Act; or
+- (b) is, for any other reason, unlawful.
 
 (2) The report must set out the following details:
 
@@ -4041,6 +4280,8 @@ A bank at which public money is kept must send to the Treasury or the Auditor-Ge
 <details><summary>Amendment history</summary>
 
 - Section 65Z: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65Z(1)(a): replaced, on 18 July 2013, by [section 36](../2013/50-public-finance-amendment-act-2013.md#DLM5326311) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 65Z(1)(b): replaced, on 18 July 2013, by [section 36](../2013/50-public-finance-amendment-act-2013.md#DLM5326311) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -4050,14 +4291,16 @@ A bank at which public money is kept must send to the Treasury or the Auditor-Ge
 
 (1) This section applies if the Auditor-General has reason to believe that any money to be paid out of a Crown Bank Account or a Departmental Bank Account may be applied for a purpose that—
 
-- (a) is not lawful; or
-- (b) is not within the scope, amount, or period of any appropriation, or other authority, by or under an Act.
+- (a) is not within the scope, amount, or period of any appropriation, or other authority, by or under an Act; or
+- (b) is, for any other reason, unlawful.
 
 (2) If this section applies, the Auditor-General may direct the Minister, the Treasury or, as the case may be, the department concerned to stop payments out of that Crown Bank Account or Departmental Bank Account.
 
 <details><summary>Amendment history</summary>
 
 - Section 65ZA: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65ZA(1)(a): replaced, on 18 July 2013, by [section 37](../2013/50-public-finance-amendment-act-2013.md#DLM5326312) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 65ZA(1)(b): replaced, on 18 July 2013, by [section 37](../2013/50-public-finance-amendment-act-2013.md#DLM5326312) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -4121,18 +4364,17 @@ Except as expressly authorised by any Act, it is not lawful for any person to gi
 (2) The Minister may—
 
 - (a) give the guarantee or indemnity on any terms and conditions that the Minister thinks fit; and
-- (b) in the case of a guarantee, give the guarantee in respect of the performance or non-performance of any duties or obligations by the person, organisation, or government.
+- (b) in the case of a guarantee, give the guarantee in respect of the performance or non-performance of any duties or obligations by a person, organisation, or government.
 
-(3) If the contingent liability of the Crown under a guarantee or indemnity given under this section exceeds $10,000,000, the Minister must, as soon as practicable after the guarantee or indemnity is given,—
-
-- (a) publish in the *Gazette* a statement that the guarantee or indemnity has been given; and
-- (b) present the statement to the House of Representatives.
+(3) If the contingent liability of the Crown under a guarantee or an indemnity given by the Minister under subsection (1) exceeds $10 million, the Minister must, as soon as practicable after giving the guarantee or indemnity, present a statement to the House of Representatives that the guarantee or indemnity has been given.
 
 (4) The statement may contain any details about the guarantee or indemnity that the Minister considers appropriate.
 
 <details><summary>Amendment history</summary>
 
 - Section 65ZD: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65ZD(2)(b): amended, on 18 July 2013, by [section 38(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328627) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 65ZD(3): replaced, on 18 July 2013, by [section 38(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328627) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -4144,10 +4386,7 @@ Except as expressly authorised by any Act, it is not lawful for any person to gi
 
 (2) A department must give the guarantee or indemnity on the prescribed terms and conditions (if any).
 
-(3) If the contingent liability of the Crown under a guarantee or indemnity given by a department under subsection (1) exceeds $10,000,000, the responsible Minister must, as soon as practicable after the guarantee or indemnity is given,—
-
-- (a) publish in the *Gazette* a statement that the guarantee or indemnity has been given; and
-- (b) present the statement to the House of Representatives.
+(3) If the contingent liability of the Crown under a guarantee or an indemnity given by a department under subsection (1) exceeds $10 million, the responsible Minister must, as soon as practicable after the guarantee or indemnity is given, present to the House of Representatives a statement that the guarantee or indemnity has been given.
 
 (4) The statement may contain any details about the guarantee or indemnity that the responsible Minister considers appropriate.
 
@@ -4156,6 +4395,7 @@ Except as expressly authorised by any Act, it is not lawful for any person to gi
 <details><summary>Amendment history</summary>
 
 - Section 65ZE: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65ZE(3): replaced, on 18 July 2013, by [section 39](../2013/50-public-finance-amendment-act-2013.md#DLM5326314) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -4239,9 +4479,15 @@ Any money paid by the Crown under a guarantee or indemnity given under [section 
 
 (1) There shall be established at any bank or banks approved by the Minister a bank account or accounts to be known as Trust Bank Accounts, to be operated and maintained by the Treasury or by a department or any agent appointed by the Treasury.
 
-(2) All trust money shall be lodged in a Trust Bank Account.
+(2) All trust money must, as soon as practicable after being identified as trust money, be lodged in a Trust Bank Account.
 
 (3) The Minister or the Treasury may give directions as to any terms and conditions under which a Trust Bank Account may be operated.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2): replaced, on 18 July 2013, by [section 40](../2013/50-public-finance-amendment-act-2013.md#DLM5326315) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
 
 <a id="DLM162984"></a>
 
@@ -4464,7 +4710,7 @@ and may from time to time sell or convert into money any such securities.
 (1) The Secretary may delegate to the chief executive of a department (whether or not the department is listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) any power—
 
 - (a) conferred on the Secretary by this Act; or
-- (b) delegated to the Secretary by the Minister under this Act.
+- (b) conferred on the Minister by this Act and delegated to the Secretary by the Minister.
 
 (2) Without limiting subsection (1), the Secretary may delegate to the persons referred to in subsection (3) any power conferred on the Secretary by [Part 6](#DLM162727).
 
@@ -4481,6 +4727,7 @@ and may from time to time sell or convert into money any such securities.
 <details><summary>Amendment history</summary>
 
 - Section 71AA: inserted, on 25 January 2005, by [section 20](../2004/113-public-finance-amendment-act-2004.md#DLM328843) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 71AA(1)(b): replaced, on 18 July 2013, by [section 41](../2013/50-public-finance-amendment-act-2013.md#DLM5326316) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -4510,7 +4757,7 @@ and may from time to time sell or convert into money any such securities.
 
 #### 73 Payment of fines to local authorities and other organisations that conduct prosecutions
 
-(1) Subject to subsection (2) and any other provision of any Act, where a local authority, or other organisation (other than a department, an Office of Parliament, a Crown entity, or an organisation named or described in [Schedule 4](#DLM163544)) that is specifically empowered to do so by any Act, or any person on behalf thereof, prosecutes a person in a court of law in respect of an offence and the prosecution results in the imposition of a fine, the amount of the fine recovered shall be paid to the local authority or other organisation.
+(1) Subject to subsection (2) and any other provision of any Act, where a local authority, or other organisation (other than a department, an Office of Parliament, a Crown entity, a Schedule 4 organisation, or a Schedule 4A company) that is specifically empowered to do so by any Act, or any person on behalf thereof, prosecutes a person in a court of law in respect of an offence and the prosecution results in the imposition of a fine, the amount of the fine recovered shall be paid to the local authority or other organisation.
 
 (2) There shall be deducted from every amount payable to a local authority or other organisation under subsection (1) a sum equal to 10% thereof, and this sum shall be credited to the Crown Bank Account or a Departmental Bank Account:
 
@@ -4520,6 +4767,7 @@ provided that, where any money awarded by a court in respect of any loss or dama
 
 <details><summary>Amendment history</summary>
 
+- Section 73(1): amended, on 18 July 2013, by [section 42](../2013/50-public-finance-amendment-act-2013.md#DLM5326317) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 73(1): amended, on 25 January 2005, by [section 21](../2004/113-public-finance-amendment-act-2004.md#DLM328845) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 73(2): amended, on 21 December 1992, by [section 37(2)](../1992/142-public-finance-amendment-act-1992.md#DLM289843) of the Public Finance Amendment Act 1992 (1992 No 142).
 
@@ -4529,11 +4777,11 @@ provided that, where any money awarded by a court in respect of any loss or dama
 
 #### 74 Unclaimed money
 
-(1) Unless otherwise provided in any Act, at the end of each financial year any money in any bank account of a department, Office of Parliament, Crown entity, or organisation named or described in [Schedule 4](#DLM163544) that has remained unclaimed for a period of 6 years from the date it was payable to the person entitled thereto, shall be deposited with the Treasury.
+(1) Unless otherwise provided in any Act, at the end of each financial year any money in any bank account of a department, Office of Parliament, Crown entity, Schedule 4 organisation, or Schedule 4A company that has remained unclaimed for a period of 6 years from the date it was payable to the person entitled thereto, shall be deposited with the Treasury.
 
 (2) Notwithstanding [section 66](#DLM162982), all money deposited with the Treasury under subsection (1) shall be public money and be paid into the Crown Bank Account.
 
-(3) When money is deposited with the Treasury under subsection (1), the department, Office of Parliament, or Crown entity concerned shall supply the Treasury with such particulars concerning the money as the Treasury requires.
+(3) When money is deposited with the Treasury under subsection (1), the department, Office of Parliament, Crown entity, organisation, or company concerned shall supply the Treasury with such particulars concerning the money as the Treasury requires.
 
 (4) No person shall have any right of action against the Treasury or the Crown in respect of any investment or non-investment of any money to which this section relates.
 
@@ -4545,8 +4793,9 @@ provided that, where any money awarded by a court in respect of any loss or dama
 
 <details><summary>Amendment history</summary>
 
+- Section 74(1): amended, on 18 July 2013, by [section 43(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326318) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 74(1): amended, on 25 January 2005, by [section 22](../2004/113-public-finance-amendment-act-2004.md#DLM328846) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 74(3): amended, on 21 December 1992, by [section 38](../1992/142-public-finance-amendment-act-1992.md#DLM289844) of the Public Finance Amendment Act 1992 (1992 No 142).
+- Section 74(3): amended, on 18 July 2013, by [section 43(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326318) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -4556,15 +4805,26 @@ provided that, where any money awarded by a court in respect of any loss or dama
 
 (1) Where any property or right belongs to the Sovereign as *bona vacantia*, the Minister may from time to time on behalf of the Sovereign, exercise any power, function, and right (including any power of disposal) and undertake and perform any obligation, in respect of or in connection with the property or right that could be exercised, undertaken, or performed by the Sovereign.
 
-(2) Where the Minister or any department, on the application of any persons, performs any act under subsection (1) the Minister or department shall be entitled to charge such person with all reasonable fees and costs incurred.
+(2) If the Minister or any department or departmental agency, on the application of any person, performs an act under subsection (1), the Minister, department, or departmental agency is entitled to charge the person all reasonable fees and costs incurred.
 
-(3) Nothing in this section shall derogate from any other enactment or rule of law.
+(3) Nothing in subsection (1) or (2) limits any other enactment or rule of law.
+
+(4) If the Minister, a department, or a departmental agency performs an act under subsection (1) that involves the transfer or disposal of property or a right, that transfer or disposal may be made without further authority than this section.
+
+(5) If the Minister, a department, or a departmental agency performs an act under subsection (1) that involves the spending of public money, that money may be paid out of a Crown Bank Account without further authority than this section.
+
+(6) Subsections (4) and (5) do not affect the validity of anything done before those subsections come into force.
 
 1977 No 65 s 108; 1980 No 7 s 7
 
 <details><summary>Amendment history</summary>
 
 - Section 75(1): amended, on 25 January 2005, by [section 23](../2004/113-public-finance-amendment-act-2004.md#DLM328847) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 75(2): replaced, on 18 July 2013, by [section 44(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326319) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 75(3): amended, on 18 July 2013, by [section 44(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326319) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 75(4): inserted, on 18 July 2013, by [section 44(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326319) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 75(5): inserted, on 18 July 2013, by [section 44(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326319) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 75(6): inserted, on 18 July 2013, by [section 44(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326319) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -4577,7 +4837,7 @@ provided that, where any money awarded by a court in respect of any loss or dama
 - (a) refuses or fails to produce any information that is in that person's possession or under that person's control in relation to the financial management, financial performance, or banking activities of a department or in relation to the management or control of any Crown asset or liability when required to do so pursuant to this Act; or
 - (b) resists or obstructs any person acting in the discharge of that person's functions or duties or in the exercise of that person's powers under this Act.
 
-(2) Every person commits an offence against this Act who—
+(2) Every person commits an offence against this Act who,—
 
 - (a) without reasonable excuse, refuses or neglects to pay any public money into a Crown Bank Account or a Departmental Bank Account; or
 - (b) without reasonable excuse, refuses or neglects to pay any trust money into a Trust Bank Account; or
@@ -4587,6 +4847,12 @@ provided that, where any money awarded by a court in respect of any loss or dama
   - (ii) the improper use of any public financial resource.
 
 1977 No 65 s 109
+
+<details><summary>Amendment history</summary>
+
+- Section 76(2): amended, on 18 July 2013, by [section 45](../2013/50-public-finance-amendment-act-2013.md#DLM5326320) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
 
 <a id="DLM163147"></a>
 
@@ -4648,9 +4914,12 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 80 Treasury instructions
 
-(1) Subject to the provisions of this Act and of any regulations made under this Act, the Treasury may issue instructions to departments for all or any of the purposes specified in [section 81(1)(a), (ab), (b), (bc), (bd), or (c) to (e)](#DLM163155).
+(1) Subject to the provisions of this Act and of any regulations made under this Act, the Treasury may—
 
-(2) A chief executive of a department must comply with any instructions issued under this section to the extent that the instructions apply to that department.
+- (a) issue instructions to departments or departmental agencies for the purpose specified in [section 81(1)(a)](#DLM163155); and
+- (b) issue instructions to departments for all or any of the purposes specified in [section 81(1)(ab), (b), (bc), (bd), and (c) to (e)](#DLM163155).
+
+(2) A chief executive of a department or departmental agency must comply with any instructions issued under this section to the extent that the instructions apply to that department or departmental agency.
 
 (3) Despite subsections (1) and (2), the Treasury may issue instructions under this section to an intelligence and security department—
 
@@ -4662,6 +4931,8 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 80: substituted, on 25 January 2005, by [section 25](../2004/113-public-finance-amendment-act-2004.md#DLM328849) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 80(1): replaced, on 18 July 2013, by [section 46(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326321) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 80(2): amended, on 18 July 2013, by [section 46(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326321) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -4681,11 +4952,13 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 - (a) for all or any of the purposes specified in [section 81(1)(ac) or (ba)](#DLM163155), to—
   - (i) a department; or
+  - (ia) a departmental agency; or
   - (ii) an Office of Parliament; or
-  - (iii) an organisation named or described in [Schedule 4](#DLM163544); and
+  - (iii) a Schedule 4 organisation; or
+  - (iv) a Schedule 4A company; and
 - (b) for all or any of the purposes specified in [section 81(1)(a), (b), or (c)](#DLM163155), to an entity referred to in [section 27(3)(a) to (f)](#DLM162017).
 
-(4) A chief executive of a department, an Office of Parliament, an organisation named or described in [Schedule 4](#DLM163544), or an entity referred to in [section 27(3)(a) to (f)](#DLM162017) must comply with any instructions issued under this section to the extent that the instructions apply to that department, Office, organisation, or entity.
+(4) A chief executive of a department, a departmental agency, an Office of Parliament, a Schedule 4 organisation, a Schedule 4A company, or any other entity referred to in [section 27(3)](#DLM162017) must comply with any instructions issued under this section to the extent that the instructions apply to that department, departmental agency, Office, organisation, company, or entity.
 
 (5) Any instructions issued under this section for the purposes of [section 81(1)(ba)](#DLM163155) must be consistent, in the opinion of the Minister, with generally accepted accounting practice and any reporting standard imposed by or under any other Act, to the extent that those matters are relevant to those instructions.
 
@@ -4699,6 +4972,10 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 80A: inserted, on 25 January 2005, by [section 25](../2004/113-public-finance-amendment-act-2004.md#DLM328849) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 80A(3)(a)(ia): inserted, on 18 July 2013, by [section 47(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 80A(3)(a)(iii): replaced, on 18 July 2013, by [section 47(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 80A(3)(a)(iv): inserted, on 18 July 2013, by [section 47(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 80A(4): replaced, on 18 July 2013, by [section 47(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -4708,11 +4985,11 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 (1) The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
-- (a) requiring information to be supplied to the Treasury by departments and any entities referred to in [section 27(3)(a) to (f)](#DLM162017) to enable the Treasury to properly fulfil the functions imposed on it by the Government or any Act:
+- (a) requiring information to be supplied to the Treasury by departments, departmental agencies, and any entities referred to in [section 27(3)(a) to (f)](#DLM162017) to enable the Treasury to properly fulfil the functions imposed on it by the Government or any Act:
 - (ab) prescribing the processes and data standards to be used when supplying the information required under paragraph (a):
-- (ac) prescribing minimum requirements concerning the publication of information that departments, Offices of Parliament, and organisations named or described in [Schedule 4](#DLM163544) must publish under this Act:
-- (b) prescribing particular accounting policies and financial statement representations that Ministers, departments, Offices of Parliament, Crown entities, or organisations named or described in [Schedule 4](#DLM163544) must apply in their financial reporting:
-- (ba) prescribing the non-financial reporting standards that Ministers, departments, Offices of Parliament, or organisations named or described in [Schedule 4](#DLM163544) must apply and the form in which they must provide the information they are required to present to the House of Representatives under this Act:
+- (ac) prescribing minimum requirements concerning the publication of information that departments, departmental agencies, Offices of Parliament, Schedule 4 organisations, and Schedule 4A companies must publish under this Act:
+- (b) prescribing particular accounting policies and financial statement representations that Ministers, departments, Offices of Parliament, Crown entities, Schedule 4 organisations, or Schedule 4A companies must apply in their financial reporting:
+- (ba) prescribing the non-financial reporting standards that Ministers, departments, departmental agencies, Offices of Parliament, Schedule 4 organisations, or Schedule 4A companies must apply and the form in which they must provide the information they are required to present to the House of Representatives under this Act:
 - (bb) specifying the types of guarantees or indemnities that may be given by departments on behalf of or in the name of the Crown under [section 65ZE](#DLM162973):
 - (bc) prescribing the terms and conditions that must apply to those guarantees or indemnities referred to in paragraph (bb):
 - (bd) prescribing any other matters relating to those guarantees or indemnities referred to in paragraph (bb):
@@ -4736,11 +5013,13 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 81(1): amended, on 25 January 2005, by [section 26(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 81(1)(a): amended, on 18 July 2013, by [section 48(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326323) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 81(1)(a): amended, on 25 January 2005, by [section 26(2)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(ab): inserted, on 25 January 2005, by [section 26(3)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 81(1)(ac): inserted, on 25 January 2005, by [section 26(3)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 81(1)(ac): replaced, on 18 July 2013, by [section 48(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326323) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 81(1)(b): substituted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 81(1)(ba): inserted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 81(1)(b): amended, on 18 July 2013, by [section 48(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326323) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 81(1)(ba): replaced, on 18 July 2013, by [section 48(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5326323) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 81(1)(bb): inserted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(bc): inserted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(bd): inserted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -4754,7 +5033,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 (1) This section applies to—
 
-- (a) any regulations that are proposed to be made under [section 81(1)(ba)](#DLM163155) or any instructions that are proposed to be issued by the Minister to departments or organisations named or described in [Schedule 4](#DLM163544), under [section 80A](#DLM163153), for the purposes of section 81(1)(ba); and
+- (a) any regulations that are proposed to be made under [section 81(1)(ba)](#DLM163155) or any instructions that are proposed to be issued by the Minister to departments, departmental agencies, Schedule 4 organisations, or Schedule 4A companies, under [section 80A](#DLM163153), for the purposes of section 81(1)(ba); and
 - (b) any regulations that are proposed to be made under [section 81(1)(ac) or (ba)](#DLM163155) in relation to Offices of Parliament or any instructions that are proposed to be issued by the Minister to Offices of Parliament, under [section 80A](#DLM163153), for the purposes of section 81(1)(ac) or (ba).
 
 (2) The Minister must prepare and submit to the Speaker a draft of any regulations or instructions to which this section applies.
@@ -4772,6 +5051,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 82: substituted, on 25 January 2005, by [section 27](../2004/113-public-finance-amendment-act-2004.md#DLM328853) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 82(1)(a): amended, on 18 July 2013, by [section 49](../2013/50-public-finance-amendment-act-2013.md#DLM5326324) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -4779,34 +5059,13 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 83 Abolition of certain accounts
 
-(1) The following accounts are hereby abolished:
-
-- (a) the Public Account:
-- (b) the Consolidated Account:
-- (c) the Loans Account:
-- (d) the Reserve Account:
-- (e) the Loans Redemption Account:
-- (f) the Trust Account:
-- (g) the Energy Account.
-
-(2) All bank accounts forming part of any of the accounts specified in subsection (1) on 1 July 1989 shall be deemed to form part of the Crown Bank Account.
-
-(3) Notwithstanding subsection (2), all money held in an imprest account operated by a department on 1 July 1989 shall be transferred to and deemed part of a Departmental Bank Account opened and operated by that department.
-
-(4) Notwithstanding subsection (2) all money held in the Public Account to the credit of the Trust Account which is trust money pursuant to [section 66](#DLM162982) at 1 July 1989 shall be transferred to a Trust Bank Account and dealt with in accordance with [Part 7](#DLM162980). Where money is held in the Trust Account on 30 June 1989 but it is uncertain whether such money is public money or trust money under this Act, then notwithstanding section 66, such money shall, at the discretion of the Minister, be deemed to be trust money until no later than 1 January 1990.
-
-(5) Any investment of money relating to subsection (4) shall be deemed to be an investment of trust money under [Part 7](#DLM162980).
-
-(6) Subject to subsections (3) and (4), all money that, if this section had not been passed, would be payable into or out of any of the accounts specified in subsection (1), shall be paid into or out of a Crown Bank Account.
-
-(7) Every reference to any of the accounts specified in subsection (1) in any Act, regulation, order, agreement, deed, instruction, application, notice, or other document whatever shall, unless the context otherwise requires, be read as a reference to a Crown Bank Account.
-
 <details><summary>Amendment history</summary>
 
-- Section 83(6): amended, on 25 January 2005, by [section 28](../2004/113-public-finance-amendment-act-2004.md#DLM328855) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 83(7): amended, on 25 January 2005, by [section 28](../2004/113-public-finance-amendment-act-2004.md#DLM328855) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 83: repealed, on 18 July 2013, by [section 50](../2013/50-public-finance-amendment-act-2013.md#DLM5326325) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM163169"></a>
 
@@ -4836,766 +5095,170 @@ those provisions shall continue to apply to—
 
 #### 85 Government stock in United Kingdom
 
-(1) Notwithstanding section 163 or any other provision of the Public Finance Act 1977 or any other provision of this Act, sections 2, 41 to 47, and 49 of the New Zealand Loans Act 1953 shall continue to have effect in respect of all New Zealand Government securities (as defined in that Act) that—
-
-- (a) have been registered with the Bank of England in the United Kingdom before the day this Act comes into force; and
-- (b) have not been transferred to the register kept in New Zealand pursuant to section 44 of that Act—
-
-as if the Public Finance Act 1977 and this Act had not been passed and as if references in sections 41 and 47 of the New Zealand Loans Act 1953 to the New Zealand Public Account in London were references to the Crown Bank Account and the reference in section 43 of the New Zealand Loans Act 1953 (as amended by section 4(4) of the Public Revenues Amendment Act 1963) to the Consolidated Revenue Account was a reference to the Crown Bank Account.
-
-(2) Any New Zealand Government securities transferred to the register kept in New Zealand pursuant to section 44 of the New Zealand Loans Act 1953 shall be deemed to be Government stock issued pursuant to [section 63](#DLM162787) of this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 85(2): amended, on 25 January 2005, by [section 29](../2004/113-public-finance-amendment-act-2004.md#DLM328856) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 85: repealed, on 18 July 2013, by [section 51](../2013/50-public-finance-amendment-act-2013.md#DLM5326326) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM163175"></a>
 
 #### 86 Consequential amendments
 
-(1) The enactments specified in [Schedule 1](#DLM163182) are hereby amended in the manner indicated in that schedule.
+<details><summary>Amendment history</summary>
 
-(2) The amendments to [sections 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), [5](../1985/141-goods-and-services-tax-act-1985.md#DLM81877), [9](../1985/141-goods-and-services-tax-act-1985.md#DLM82419), and [10](../1985/141-goods-and-services-tax-act-1985.md#DLM82442) of the Goods and Services Tax Act 1985 specified in [Schedule 1](#DLM163182) are to apply to supplies made on or after 1 July 1989.
+- Section 86: repealed, on 18 July 2013, by [section 51](../2013/50-public-finance-amendment-act-2013.md#DLM5326326) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM163176"></a>
 
 #### 87 Repeals
 
-The enactments specified in [Schedule 2](#DLM163540) are hereby repealed.
+<details><summary>Amendment history</summary>
+
+- Section 87: repealed, on 18 July 2013, by [section 51](../2013/50-public-finance-amendment-act-2013.md#DLM5326326) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM163177"></a>
 
-#### 88 Transitional provisions
+#### 88 Application, savings, and transitional provisions relating to amendments to Act
 
-(1) Notwithstanding [section 87](#DLM163176), the provisions of section 52A of the Public Finance Act 1977 and Schedule 5 of that Act shall remain in force until the coming into force of the first Appropriation Act after 1 July 1989 or, in the case of the revolving funds operated by the Department of Internal Affairs, and the Department of Maori Affairs, after 1 July 1990:
-
-provided that each revolving fund specified in Schedule 5 shall become a Departmental Bank Account operated by the department specified as the operating department in that schedule.
-
-(2) Notwithstanding [Part 3](#DLM162015), until 1 July 1991 the financial statements of the Crown prepared pursuant to [sections 27](#DLM162017) and [28](#DLM162026) need not include the statements described in section 27(2)(a) and (b) and the statement of cash flows prepared in accordance with section 27(2)(c) shall be a receipts and payments statement.
-
-(3) Notwithstanding anything in this Act, until the close of 30 June 1993 the Housing Corporation of New Zealand is deemed to be a department for the purposes of [sections 7](#DLM161267) and [9](#DLM161275):
-
-provided that nothing in this subsection shall deem the money of Housing New Zealand Corporation to be public money.
-
-(4) *\[Repealed\]*
-
-(5) Notwithstanding any provision in any Act requiring receipts of any kind to be paid into a Departmental Bank Account, where a department is administering a Vote for which public money is appropriated pursuant to Mode A, the Treasury may direct that such receipts are to be paid into the Crown Bank Account.
-
-(6) All money held on behalf of the Crown in an account outside the Public Account (as that term is defined in the Public Finance Act 1977)—
-
-- (a) which is public money pursuant to this Act at 1 July 1989 shall be transferred to and deemed part of the Crown Bank Account or a Departmental Bank Account in accordance with [section 20](#DLM161634);
-- (b) which is trust money pursuant to [section 66](#DLM162982) at 1 July 1989 shall be transferred to a Trust Bank Account and dealt with in accordance with [Part 7](#DLM162980).
-
-(7) Where money is held on behalf of the Crown in an account outside the Public Account on 30 June 1989 but it is uncertain whether such money is public money or trust money under this Act, then notwithstanding [section 66](#DLM162982), such money shall, at the discretion of the Minister, be deemed to be trust money until no later than 1 January 1990.
-
-(8) Any investment of money relating to paragraph (a) of subsection (6) shall be deemed to be an investment of public money under [Part 2](#DLM161663), and any investment of money relating to paragraph (b) of subsection (6) or subsection (7) shall be deemed to be an investment of trust money under [Part 7](#DLM162980).
+The application, savings, and transitional provisions set out in [Schedule 1](#DLM163182), which relate to amendments made to this Act after 1 January 2013, have effect for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 88(1): amended, on 30 June 1990, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 (1989 No 142).
-- Section 88(3): amended (with effect on 1 July 1992), on 18 August 1992, by section 16(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
-- Section 88(3) proviso: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 88(4): repealed (with effect on 1 July 1991), on 12 August 1991, by section 3 of the Public Finance Amendment Act (No 2) 1991 (1991 No 99).
+- Section 88: replaced, on 18 July 2013, by [section 52](../2013/50-public-finance-amendment-act-2013.md#DLM5326327) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
 <a id="DLM163182"></a>
 
-## Schedule 1 Enactments consequentially amended
+## Schedule 1 Application, savings, and transitional provisions relating to amendments made to Act after 1 January 2013
 
-[s 86](#DLM163175)
+[ss 2A](#DLM5467767), [88](#DLM163177)
 
-<a id="DLM3756024"></a>
+<details><summary>Amendment history</summary>
 
-#### Accident Compensation Act 1982 (1982 No 181)
+- Schedule 1: replaced, on 18 July 2013, by [section 53](../2013/50-public-finance-amendment-act-2013.md#DLM5326329) of the Public Finance Amendment Act 2013 (2013 No 50).
 
-*Amendment(s) incorporated in the Act(s)*.
+</details>
 
-<a id="DLM2886182"></a>
+<a id="DLM5472738"></a>
 
-#### Administration Act 1969 (1969 No 52) (RS Vol 19, p 1)
+#### 1 Interpretation
 
-*Amendment(s) incorporated in the [Act(s)](../1969/52-administration-act-1969.md#DLM393014).*
+In this schedule,—
 
-<a id="DLM3756025"></a>
+**2013/14 financial year** means the financial year ending with 30 June 2014
 
-#### Area Health Boards Act 1983 (1983 No 134)
+**2014/15 financial year** means the financial year ending with 30 June 2015
 
-*Amendment(s) incorporated in the Act(s)*.
+**amendment Act** means the [Public Finance Amendment Act 2013](../2013/50-public-finance-amendment-act-2013.md#DLM5326004)
 
-<a id="DLM2886183"></a>
+**commencement date** means the date on which the amendment Act comes into force
 
-#### Armed Forces Discipline Act 1971 (1971 No 53) (RS Vol 23, p 33)
+**new provision** means a provision of this Act as amended or inserted by the amendment Act, and **new section** has a corresponding meaning
 
-*Amendment(s) incorporated in the [Act(s)](../1971/53-armed-forces-discipline-act-1971.md#DLM404099).*
+**old provision** means a provision of this Act as in force immediately before its amendment or repeal by the amendment Act, and **old section** has a corresponding meaning.
 
-<a id="DLM2886184"></a>
+### General application of provisions relating to financial year
 
-#### Auckland Agricultural, Pastoral and Industrial Shows Board Act 1972 (1972 No 4 (P))
+<a id="DLM5472754"></a>
 
-*Amendment(s) incorporated in the [Act(s)](../../private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md#DLM107516).*
+#### 2 Amendments made on 1 July 2014 apply to 2014/15 financial year and subsequent financial years
 
-<a id="DLM2886185"></a>
+(1) This clause applies to any provision of this Act that—
 
-#### Bank of New Zealand Act 1988 (1988 No 172)
+- (a) relates to a financial year; and
+- (b) is amended on 1 July 2014 by [Part 2](../2013/50-public-finance-amendment-act-2013.md#DLM5328668) of the amendment Act.
 
-*Amendment(s) incorporated in the [Act(s)](../1988/172-bank-of-new-zealand-act-1988.md#DLM139215).*
+(2) The provision must,—
 
-<a id="DLM2886186"></a>
+- (a) to the extent that it relates to the 2014/15 financial year and subsequent financial years, be treated as if it were amended on the commencement date rather than 1 July 2014; and
+- (b) to the extent that it relates to previous financial years, be treated as if it were not amended on 1 July 2014.
 
-#### Chateau Companies Act 1977 (1977 No 4)
+(3) This clause is subject to [clause 3](#DLM5472755).
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/4-chateau-companies-act-1977.md).*
+<a id="DLM5472755"></a>
 
-<a id="DLM2886187"></a>
+#### 3 Multi-category appropriations may be used in 2013/14 financial year
 
-#### Civil Defence Act 1983 (1983 No 46)
+Despite [clause 2](#DLM5472754), in the 2013/14 financial year,—
 
-*Amendment(s) incorporated in the Act(s).*
+- (a) old section 7(1) must be read as if it included, as a type of appropriation, a multi-category appropriation described in new section 7A(1)(g) (as inserted by [section 59](../2013/50-public-finance-amendment-act-2013.md#DLM5328562) of the amendment Act); and
+- (b) any new provision that relates to a multi-category appropriation must, for the purposes of the multi-category appropriation and any expenses or capital expenditure incurred under it, be treated as if it were amended on the commencement date.
 
-<a id="DLM2886188"></a>
+<a id="DLM5472756"></a>
 
-#### Civil List Act 1979 (1979 No 33)
+#### 4 Annual report for 2013/14 financial year must include forecast financial statements for 2014/15 financial year
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md).*
+Despite [clause 2](#DLM5472754), old section 45 must be read as if it included a requirement for a department's annual report for the 2013/14 financial year to include forecast financial statements for the 2014/15 financial year that comply with new section 45BA (as inserted by [section 86](../2013/50-public-finance-amendment-act-2013.md#DLM5328640) of the amendment Act).
 
-<a id="DLM3756026"></a>
+<a id="DLM5472757"></a>
 
-#### Coal Mines Act 1979 (1979 No 21)
+#### 5 First information on strategic intentions under new section 38 must relate to 2014/15 financial year and subsequent financial years
 
-*Amendment(s) incorporated in the Act(s)*.
+(1) A department must provide to its responsible Minister, under new section 38 (as inserted by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the amendment Act), information on its strategic intentions for the 2014/15 financial year and at least the following 3 financial years.
 
-<a id="DLM2886190"></a>
+(2) A department must comply with subclause (1) not later than the day on which it provides, to its responsible Minister, its annual report for the 2013/14 financial year.
 
-#### Commerce Act 1986 (1986 No 5)
+### Additional transitional provisions applicable to Schedule 4 organisations and Schedule 4A companies
 
-*Amendment(s) incorporated in the [Act(s)](../1986/5-commerce-act-1986.md#DLM88253).*
+<a id="DLM5472759"></a>
 
-<a id="DLM2886191"></a>
+#### 6 Additional transitional provisions applicable to Schedule 4 organisations and Schedule 4A companies
 
-#### Conservation Act 1987 (1987 No 65)
+(1) [Clauses 1 to 3](../2004/115-crown-entities-act-2004.md#DLM5466472) of Schedule 1AAA of the Crown Entities Act 2004 (the **CEA transitional schedule**) apply to Schedule 4 organisations and Schedule 4A companies, except that references in clause 1 of the CEA transitional schedule to a Crown entity must be read as if they were references to a Schedule 4 organisation or a Schedule 4A company (as applicable).
 
-*Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM106628).*
+(2) If new [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004 applies to a Schedule 4 organisation or a Schedule 4A company, then [clause 4](../2004/115-crown-entities-act-2004.md#DLM5466489) of the CEA transitional schedule also applies to the organisation or company, except that references in that clause to a Crown entity must be read as if they were references to a Schedule 4 organisation or a Schedule 4A company (as applicable).
 
-<a id="DLM2886189"></a>
+<a id="DLM5472761"></a>
 
-#### Contraception, Sterilisation and Abortion Act 1977 (1977 No 112)
+#### 7 Exception to section 45OA(1)(g) for Crown Fibre Holdings Limited in respect of certain subsidiaries
 
-*Amendment(s) incorporated in the [Act(s)](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM18532).*
+(1) Despite [section 45OA(1)(g)](#DLM5471101), [section 97](../2004/115-crown-entities-act-2004.md#DLM330342) of the Crown Entities Act 2004 (which sets out rules that apply to a parent Crown entity in respect of its subsidiaries) does not apply to Crown Fibre Holdings Limited in respect of a specified subsidiary.
 
-<a id="DLM2886192"></a>
+(2) For the purposes of subclause (1), **specified subsidiary** means a subsidiary that, on the commencement date, is a company with no shareholders other than—
 
-#### Customs Act 1966 (1966 No 19) (RS Vol 2, p 57)
+- (a) Crown Fibre Holdings Limited; and
+- (b) the Crown; and
+- (c) 1 of the following:
+  - (i) Chorus Limited:
+  - (ii) Enable Services Limited:
+  - (iii) Northpower Limited:
+  - (iv) Waikato Networks Limited:
+  - (v) a wholly owned subsidiary of Chorus Limited, Enable Services Limited, Northpower Limited, or Waikato Networks Limited.
 
-*Amendment(s) incorporated in the Act(s).*
+(3) This clause is repealed on the close of 30 June 2021.
 
-<a id="DLM2886193"></a>
+2021-07-01
 
-#### Decimal Currency Act 1964 (1964 No 27) (RS Vol 2, p 277)
+[Public Finance Act 1989](#DLM160808)
 
-*Amendment(s) incorporated in the [Act(s)](../1964/27-decimal-currency-act-1964.md#DLM351272).*
+see (3) above
 
-<a id="DLM3756027"></a>
+<a id="DLM5472763"></a>
 
-#### Defence Act 1971 (1971 No 52) (RS Vol 23, p 297)
+#### 8 Application of Crown Entities Act 2004 to Tāmaki Redevelopment Company Limited's statement of intent for 2013/14 financial year
 
-*Amendment(s) incorporated in the Act(s)*.
+(1) Despite new [section 45OA(1)(n)](#DLM5471101),—
 
-<a id="DLM2886194"></a>
+- (a) [sections 138 to 144](../2004/115-crown-entities-act-2004.md#DLM330539), [145(a)](../2004/115-crown-entities-act-2004.md#DLM330546) and (b), and [146](../2004/115-crown-entities-act-2004.md#DLM330547) of the Crown Entities Act 2004 do not apply to TRCL's first statement of intent; and
+- (b) [sections 145(c)](../2004/115-crown-entities-act-2004.md#DLM330546) and [149](../2004/115-crown-entities-act-2004.md#DLM330550)—
+  - (i) do not apply to TRCL's first statement of intent; but
+  - (ii) apply to an amendment to TRCL's first statement of intent.
 
-#### Designs Act 1953 (1953 No 65) (RS Vol 6, p 111)
+(2) If TRCL's first statement of intent includes information described in [section 141(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330542), (c), (d), (f), (g), or (h) or [section 142(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330543) (a **specified provision**) of the Crown Entities Act 2004, [section 147](../2004/115-crown-entities-act-2004.md#DLM330548) of that Act applies as if the information were included in TRCL's first statement of intent under the specified provision.
 
-*Amendment(s) incorporated in the [Act(s)](../1953/65-designs-act-1953.md#DLM281070).*
-
-<a id="DLM2886195"></a>
-
-#### Development Finance Corporation of New Zealand Act 1986 (1986 No 129)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/129-development-finance-corporation-of-new-zealand-act-1986.md).*
-
-<a id="DLM2886196"></a>
-
-#### Diplomatic Privileges and Immunities Act 1968 (1968 No 36) (RS Vol 17, p 171)
-
-*Amendment(s) incorporated in the [Act(s)](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM388104).*
-
-<a id="DLM2886197"></a>
-
-#### District Courts Act 1947 (1947 No 16) (RS Vol 5, p 1)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).*
-
-<a id="DLM3756028"></a>
-
-#### Dog Control and Hydatids Act 1982 (1982 No 42)
-
-*Amendment(s) incorporated in the Act(s)*.
-
-<a id="DLM3756029"></a>
-
-#### Earthquake and War Damage Act 1944 (1944 No 15) (RS Vol 6, p 207)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2886198"></a>
-
-#### Eastwoodhill Trust Act 1975 (1975 No 1 (P))
-
-*Amendment(s) incorporated in the [Act(s)](../../private/1975/1-eastwoodhill-trust-act-1975.md#DLM109001).*
-
-<a id="DLM3756030"></a>
-
-#### Education Act 1964 (1964 No 135) (Reprinted 1975, Vol 3, p 1699)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756031"></a>
-
-#### Electoral Act 1956 (1956 No 107) (RS Vol 19, p 159)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756032"></a>
-
-#### Electric Linemen Act 1959 (1959 No 46) (Reprinted 1976, Vol 4, p 3445)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756033"></a>
-
-#### Electrical Registration Act 1979 (1979 No 139)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756034"></a>
-
-#### Electricity Act 1968 (1968 No 125) (RS Vol 6, p 271)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2886199"></a>
-
-#### Energy Resources Levy Act 1976 (1976 No 71)
-
-*Amendment(s) incorporated in the [Act(s)](../1976/71-energy-resources-levy-act-1976.md#DLM439694).*
-
-<a id="DLM2888300"></a>
-
-#### Environment Act 1986 (1986 No 127)
-
-*Amendment(s) incorporated in the [Act(s)](../1986/127-environment-act-1986.md#DLM99732).*
-
-<a id="DLM2888301"></a>
-
-#### Export Guarantee Act 1964 (1964 No 50) (RS Vol 16, p 129)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/50-export-guarantee-act-1964.md).*
-
-<a id="DLM2888307"></a>
-
-#### External Relations Act 1988 (1988 No 159)
-
-*Amendment(s) incorporated in the [Act(s)](../1988/159-external-relations-act-1988.md#DLM138736).*
-
-<a id="DLM2888302"></a>
-
-#### Family Proceedings Act 1980 (1980 No 94)
-
-*Amendment(s) incorporated in the [Act(s)](../1980/94-family-proceedings-act-1980.md#DLM39722).*
-
-<a id="DLM2888303"></a>
-
-#### Finance Act 1971 (1971 No 55) (RS Vol 2, p 537)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/55-finance-act-1971.md).*
-
-<a id="DLM2888304"></a>
-
-#### Finance Act 1988 (1988 No 107)
-
-*Amendment(s) incorporated in the [Act(s)](../1988/107-finance-act-1988.md#DLM133235).*
-
-<a id="DLM2888305"></a>
-
-#### Fisheries Act 1983 (1983 No 14)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md).*
-
-<a id="DLM2888306"></a>
-
-#### Fishing Industry Board Act 1963 (1963 No 70) (Reprinted 1976, Vol 5, p 3847)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888308"></a>
-
-#### Gaming and Lotteries Act 1977 (1977 No 84)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756035"></a>
-
-#### Gas Act 1982 (1982 No 27)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756036"></a>
-
-#### Geothermal Energy Act 1953 (1953 No 102) (Reprinted 1975, Vol 3, p 2019)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888309"></a>
-
-#### Goods and Services Tax Act 1985 (1985 No 141) (RS Vol 19, p 369)
-
-*Amendment(s) incorporated in the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM82419).*
-
-<a id="DLM3756037"></a>
-
-#### Government Life Insurance Corporation Act 1987 (1987 No 70)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888310"></a>
-
-#### Government Superannuation Fund Act 1956 (1956 No 47) (RS Vol 21, p 209)
-
-*Amendment(s) incorporated in the [Act(s)](../1956/47-superannuation-act-1956.md#DLM446000).*
-
-<a id="DLM2888311"></a>
-
-#### Guardianship Act 1968 (1968 No 63) (RS Vol 9, p 147)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888312"></a>
-
-#### Housing Act 1955 (1955 No 51) (RS Vol 7, p 297)
-
-*Amendment(s) incorporated in the [Act(s)](../1955/51-housing-act-1955.md#DLM291039).*
-
-<a id="DLM3756038"></a>
-
-#### Human Rights Commission Act 1977 (1977 No 49) (RS Vol 18, p 227)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888313"></a>
-
-#### Hunter Gift for the Settlement of Discharged Soldiers Act 1921 (1921 No 12) (RS Vol 7, p 331)
-
-*Amendment(s) incorporated in the [Act(s)](../1921/12-hunter-gift-for-the-settlement-of-discharged-soldiers-act-1921.md#DLM193447).*
-
-<a id="DLM3756039"></a>
-
-#### Industrial Training Levies Act 1978 (1978 No 82)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888314"></a>
-
-#### International Finance Agreements Act 1961 (1961 No 3) (RS Vol 16, p 207)
-
-*Amendment(s) incorporated in the [Act(s)](../1961/3-international-finance-agreements-act-1961.md#DLM325998).*
-
-<a id="DLM3756040"></a>
-
-#### Iron and Steel Industry Act 1959 (1959 No 100) (RS Vol 9, p 187)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888315"></a>
-
-#### Judicature Act 1908 (1908 No 89) (RS Vol 22, p 107)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).*
-
-<a id="DLM3756041"></a>
-
-#### Labour Relations Act 1987 (1987 No 77)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888316"></a>
-
-#### Land Act 1948 (1948 No 14) (RS Vol 23, p 559)
-
-*Amendment(s) incorporated in the [Act(s)](../1948/64-land-act-1948.md#DLM250585).*
-
-<a id="DLM2888317"></a>
-
-#### Law Commission Act 1985 (1985 No 151)
-
-*Amendment(s) incorporated in the [Act(s)](../1985/151-law-commission-act-1985.md#DLM87367).*
-
-<a id="DLM2888318"></a>
-
-#### Local Authorities Loans Act 1956 (1956 No 63) (Reprinted 1974, Vol 3, p 2301)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888319"></a>
-
-#### Local Government Act 1974 (1974 No 66) (RS Vol 20, p 1)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756042"></a>
-
-#### Maori Affairs Act 1953 (1953 No 94) (RS Vol 8, p 1)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888320"></a>
-
-#### Maori Housing Act 1935 (1935 No 34) (RS Vol 8, p 413)
-
-*Amendment(s) incorporated in the [Act(s)](../1935/34-native-housing-act-1935.md#DLM219094).*
-
-<a id="DLM2888321"></a>
-
-#### Maori Language Act 1987 (1987 No 176)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md).*
-
-<a id="DLM2888322"></a>
-
-#### Maori Trust Boards Act 1955 (1955 No 37) (RS Vol 8, p 683)
-
-*Amendment(s) incorporated in the [Act(s)](../1955/37-maori-trust-boards-act-1955.md#DLM289314).*
-
-<a id="DLM2888323"></a>
-
-#### Maori Trustee Act 1953 (1953 No 53) (RS Vol 3, p 393)
-
-*Amendment(s) incorporated in the [Act(s)](../1953/95-maori-trustee-act-1953.md#DLM282037).*
-
-<a id="DLM3756043"></a>
-
-#### Marine Pollution Act 1974 (1974 No 14)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888324"></a>
-
-#### Marketing Act 1936 (1936 No 5) (RS Vol 10, p 1)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888325"></a>
-
-#### Marketing Amendment Act 1937 (1937 No 21) (RS Vol 10, p 14)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888326"></a>
-
-#### Marketing Amendment Act 1939 (1939 No 40) (RS Vol 10, p 20)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888327"></a>
-
-#### Meat Export Control Act 1921–22 (1921–22 No 73) (RS Vol 3, p 601)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756044"></a>
-
-#### Mining Act 1971 (1971 No 25) (RS Vol 17, p 355)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756045"></a>
-
-#### Ministry of Energy Act 1977 (1977 No 33) (RS Vol 21, p 517)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756046"></a>
-
-#### National Art Gallery, Museum, and War Memorial Act 1972 (1972 No 11) (RS Vol 23, p 739)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888328"></a>
-
-#### National Parks Act 1980 (1980 No 66)
-
-*Amendment(s) incorporated in the [Act(s)](../1980/66-national-parks-act-1980.md#DLM36962).*
-
-<a id="DLM3756047"></a>
-
-#### National Provident Fund Act 1950 (1950 No 55) (RS Vol 3, p 723)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756048"></a>
-
-#### New Zealand 1990 Commission Act 1988 (1988 No 168)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756049"></a>
-
-#### New Zealand Export-Import Corporation Act 1974 (1974 No 2)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756050"></a>
-
-#### New Zealand Film Commission Act 1978 (1978 No 61)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888329"></a>
-
-#### New Zealand Horticulture Export Authority Act 1987 (1987 No 93)
-
-*Amendment(s) incorporated in the [Act(s)](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118160).*
-
-<a id="DLM3756051"></a>
-
-#### New Zealand Planning Act 1982 (1982 No 17)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756052"></a>
-
-#### New Zealand Railways Corporation Act 1981 (1981 No 119)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756053"></a>
-
-#### New Zealand Symphony Orchestra Act 1988 (1988 No 163)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756054"></a>
-
-#### New Zealand Walkways Act 1975 (1975 No 31)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756055"></a>
-
-#### Noise Control Act 1982 (1982 No 140)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888330"></a>
-
-#### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
-
-*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431112).*
-
-<a id="DLM2888331"></a>
-
-#### Palmerston North Showgrounds Act 1974 (1974 No 3 (P))
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1974/3-palmerston-north-showgrounds-act-1974.md).*
-
-<a id="DLM2888332"></a>
-
-#### Patents Act 1953 (1953 No 64) (RS Vol 10, p 563)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md).*
-
-<a id="DLM3756056"></a>
-
-#### Petroleum Act 1937 (1937 No 27) (RS Vol 7, p 647)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888333"></a>
-
-#### Pharmacy Act 1970 (1970 No 143) (RS Vol 21, p 691)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756057"></a>
-
-#### Pork Industry Board Act 1982 (1982 No 138)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888334"></a>
-
-#### Post Office Bank Act 1987 (1987 No 114)
-
-*Amendment(s) incorporated in the [Act(s)](../1987/114-post-office-bank-act-1987.md#DLM118758).*
-
-<a id="DLM3756058"></a>
-
-#### Poultry Board Act 1980 (1980 No 50)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756059"></a>
-
-#### Primary Products Marketing Act 1953 (1953 No 10) (RS Vol 4, p 201)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888335"></a>
-
-#### Private Investigators and Security Guards Act 1974 (1974 No 48)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md).*
-
-<a id="DLM2888336"></a>
-
-#### Property Law Act 1952 (1952 No 51) (RS Vol 22, p 773)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md).*
-
-<a id="DLM2888337"></a>
-
-#### Protection of Personal and Property Rights Act 1988 (1988 No 4)
-
-*Amendment(s) incorporated in the [Act(s)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).*
-
-<a id="DLM2888338"></a>
-
-#### Public Finance Act 1977 (1977 No 65)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888339"></a>
-
-#### Public Trust Office Act 1957 (1957 No 36) (Reprinted 1976, Vol 5, p 4361)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888340"></a>
-
-#### Public Works Act 1981 (1981 No 35)
-
-*Amendment(s) incorporated in the [Act(s)](../1981/35-public-works-act-1981.md#DLM45426).*
-
-<a id="DLM3756060"></a>
-
-#### Quarries and Tunnels Act 1982 (1982 No 18)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756061"></a>
-
-#### Queen Elizabeth the Second Arts Council of New Zealand Act 1974 (1974 No 67)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756062"></a>
-
-#### Reserve Bank of New Zealand Act 1964 (1964 No 134) (RS Vol 16, p 455)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888341"></a>
-
-#### Reserves Act 1977 (1977 No 66)
-
-*Amendment(s) incorporated in the [Act(s)](../1977/66-reserves-act-1977.md#DLM444920).*
-
-<a id="DLM3756063"></a>
-
-#### Rural Banking and Finance Corporation Act 1974 (1974 No 3)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756064"></a>
-
-#### Scientific and Industrial Research Act 1974 (1974 No 6)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888342"></a>
-
-#### Securities Act 1978 (1978 No 103) (RS Vol 15, p 533)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).*
-
-<a id="DLM2888343"></a>
-
-#### Southland Electric Power Supply Act 1936 (1936 No 25) (RS Vol 11, p 381)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756065"></a>
-
-#### State Insurance Act 1963 (1963 No 38) (RS Vol 13, p 611)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888344"></a>
-
-#### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
-
-*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314087).*
-
-<a id="DLM3756066"></a>
-
-#### Superannuation Schemes Act 1976 (1976 No 3) (RS Vol 13, p 639)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888345"></a>
-
-#### Tourist Hotel Corporation Act 1974 (1974 No 59) (RS Vol 23, p 869)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888346"></a>
-
-#### Trade Marks Act 1953 (1953 No 66) (RS Vol 11, p 563)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888347"></a>
-
-#### Transport Act 1962 (1962 No 135) (RS Vol 16, p 659)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md).*
-
-<a id="DLM3756067"></a>
-
-#### Trustee Banks Restructuring Act 1988 (1988 No 90)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888348"></a>
-
-#### Trustee Companies Management Act 1975 (1975 No 25)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md).*
-
-<a id="DLM3756068"></a>
-
-#### Urban Transport Act 1980 (1980 No 156) (RS Vol 18, p 554)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2888349"></a>
-
-#### Valuation of Land Act 1951 (1951 No 19) (RS Vol 21, p 851)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756069"></a>
-
-#### Water and Soil Conservation Act 1967 (1967 No 135) (RS Vol 17, p 783)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3756070"></a>
-
-#### Wheat Research Levy Act 1974 (1974 No 5) (RS Vol 23, p 891)
-
-*Amendment(s) incorporated in the Act(s).*
+(3) In this clause, **TRCL's first statement of intent** means Tāmaki Redevelopment Company Limited's statement of intent for the 2013/14 financial year.
 
 <a id="DLM163540"></a>
 
@@ -5603,81 +5266,11 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 
 [s 87](#DLM163176)
 
-<a id="DLM2020400"></a>
+<details><summary>Amendment history</summary>
 
-#### Area Health Boards Act 1983 (1983 No 134)
+- Schedule 2: repealed, on 18 July 2013, by [section 54](../2013/50-public-finance-amendment-act-2013.md#DLM5326330) of the Public Finance Amendment Act 2013 (2013 No 50).
 
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2020401"></a>
-
-#### Constitution Act 1986 (1986 No 114)
-
-*Amendment(s) incorporated in the [Act(s)](../1986/114-constitution-act-1986.md#DLM94264).*
-
-<a id="DLM2020402"></a>
-
-#### Finance Act (No 4) 1940 (1940 No 30) (RS Vol 2, p 488)
-
-<a id="DLM2020403"></a>
-
-#### Finance Act 1987 (1987 No 200)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md).*
-
-<a id="DLM2020404"></a>
-
-#### Local Authorities Loans Act 1956 (1956 No 63) (Reprinted 1974, Vol 3, p 2301)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2020405"></a>
-
-#### Public Finance Act 1977 (1977 No 65)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2020406"></a>
-
-#### Public Finance Amendment Act 1980 (1980 No 7)
-
-<a id="DLM2020407"></a>
-
-#### Public Finance Amendment Act 1986 (1986 No 67)
-
-<a id="DLM2020408"></a>
-
-#### Public Finance Amendment Act 1987 (1987 No 49)
-
-<a id="DLM2020409"></a>
-
-#### Public Works Amendment Act (No 2) 1987 (1987 No 67)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2020410"></a>
-
-#### Reserve Bank of New Zealand Act 1964 (1964 No 134) (RS Vol 16, p 455)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2020411"></a>
-
-#### Reserve Bank of New Zealand Amendment Act 1977 (1977 No 68) (RS Vol 16, p 514)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM2020412"></a>
-
-#### State-Owned Enterprises Act 1986 (1986 No 124)
-
-*Amendment(s) incorporated in the [Act(s)](../1986/124-state-owned-enterprises-act-1986.md#DLM98662).*
-
-<a id="DLM2020413"></a>
-
-#### State Sector Act 1988 (1988 No 20)
-
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).*
+</details>
 
 <a id="DLM163541"></a>
 
@@ -5709,33 +5302,24 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
 | Asia New Zealand Foundation |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| Crown Asset Management Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| Crown Fibre Holdings Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |  |
-| Dispute Resolution Services Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| Health Benefits Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Leadership Development Centre Trust |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| Learning State Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | the Māori Trustee |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | National Pacific Radio Trust | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| The Network for Learning Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | New Zealand Fish and Game Council and Fish and Game Councils |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| New Zealand Game Bird Habitat Trust Board |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| New Zealand Game Bird Habitat Trust Board |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Government Property Corporation |  |  |  |  |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
 | New Zealand Lottery Grants Board |  |  |  |  |  |  |  |  |
 | Ngai Tahu Ancillary Claims Trust |  |  |  |  |  |  |  |  |
 | Pacific Co-operation Foundation |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | Pacific Island Business Development Trust |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| Research and Education Advanced Network New Zealand Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| Reserves Boards as defined in section 2 of the Reserves Act 1977 |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| Reserves Boards as defined in section 2 of the Reserves Act 1977 |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Road Safety Trust |  |  |  |  |  |  |  |  |
 | Sentencing Council |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
-| Southern Response Earthquake Services Limited | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| Tāmaki Redevelopment Company Limited |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Te Ariki trust |  |  |  |  |  |  |  |  |
-| Transferee companies under the New Zealand Railways Corporation Restructuring Act 1990 in which the Crown holds 50% or more of the issued ordinary shares | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 18 July 2013, by [section 55](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 4: amended, on 27 September 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md#DLM4674103) of the Public Finance (The Network for Learning Limited) Order 2012 (SR 2012/222).
 - Schedule 4: amended, on 31 August 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md#DLM4679005) of the Public Finance (Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/250).
 - Schedule 4: amended, on 18 April 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md#DLM4414006) of the Public Finance (Southern Response Earthquake Services Limited) Order 2012 (SR 2012/70).
@@ -5753,6 +5337,32 @@ provided that nothing in this subsection shall deem the money of Housing New Zea
 - Schedule 4: amended, on 11 May 2006, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) of the Public Finance (Research and Education Advanced Network New Zealand Limited) Order 2006 (SR 2006/96).
 
 </details>
+
+<a id="DLM5466801"></a>
+
+## Schedule 4A Non-listed companies in which Crown is majority or sole shareholder
+
+[ss 3AB](#DLM5467781), [45OA](#DLM5471101)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A: inserted, on 18 July 2013, by [section 56](../2013/50-public-finance-amendment-act-2013.md#DLM5326332) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+**Note**: A tick alongside the name of a company means that the section of the Crown Entities Act 2004 that appears above the tick applies to that company.
+
+| Company | Sections of Crown Entities Act 2004 (relating to financial powers) |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 161 | 162 | 163 | 164 | 165 |
+| Crown Asset Management Limited |  | ✓ | ✓ | ✓ |  |
+| Crown Fibre Holdings Limited |  |  |  |  |  |
+| Dispute Resolution Services Limited | ✓ | ✓ | ✓ | ✓ |  |
+| Health Benefits Limited | ✓ | ✓ | ✓ | ✓ |  |
+| The Network for Learning Limited |  |  |  |  |  |
+| Research and Education Advanced Network New Zealand Limited | ✓ | ✓ | ✓ | ✓ |  |
+| Southern Response Earthquake Services Limited | ✓ | ✓ |  | ✓ |  |
+| Tāmaki Redevelopment Company Limited | ✓ | ✓ | ✓ | ✓ |  |
 
 <a id="DLM163652"></a>
 
@@ -5873,7 +5483,7 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 ### 1 General
 
-This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Finance Act 1989. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5913,6 +5523,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance Amendment Act 2013 (2013 No 50): [Part 1](../2013/50-public-finance-amendment-act-2013.md#DLM5328666)
 
 State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 8](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325)
 
