@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 26 June 1975
 
@@ -1098,15 +1098,11 @@ Commerce Commission
 
 Community arts providers designated under the [Arts Council of New Zealand Toi Aotearoa Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md)
 
-Crown Asset Management Limited
+Companies named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989
 
 Crown entities within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority)
 
-Crown Fibre Holdings Limited
-
 Crown Research Institutes
-
-Dispute Resolution Services Limited
 
 District health boards
 
@@ -1150,8 +1146,6 @@ Guardians of New Zealand Superannuation and any subsidiary of the Guardians of N
 
 Health and Disability Commissioner
 
-Health Benefits Limited
-
 Health Promotion Agency
 
 Health Quality and Safety Commission
@@ -1175,8 +1169,6 @@ Landcorp Farming Limited
 Law Commission
 
 Learning Media Limited
-
-Learning State Limited
 
 Management agencies under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), if they are corporate bodies, in their role under pest management plans or pathway management plans
 
@@ -1282,6 +1274,10 @@ Privacy Commissioner
 
 Private Security Personnel Licensing Authority
 
+Psychoactive Substances Appeals Committee
+
+Psychoactive Substances Expert Advisory Committee
+
 Public Trust
 
 Quotable Value Limited
@@ -1296,8 +1292,6 @@ Related companies of State enterprises (within the meaning of [section 2(2)](#DL
 
 Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency)
 
-Research and Education Advanced Network New Zealand Limited
-
 Retirement Commissioner
 
 Social Workers Registration Board
@@ -1305,8 +1299,6 @@ Social Workers Registration Board
 Solid Energy New Zealand Limited
 
 South Pacific Arts Committee
-
-Southern Response Earthquake Services Limited
 
 sponsors (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function
 
@@ -1390,17 +1382,18 @@ Te Waka Toi
 - Schedule 1 Part 2 Commerce Commission: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Commissioner for Children: repealed, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
 - Schedule 1 Part 2 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994: inserted, on 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Schedule 1 Part 2 Companies named in Schedule 4A of the Public Finance Act 1989: inserted, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Contact Energy Limited: repealed, on 18 June 1999, by [section 3(7)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912) of the State-Owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99).
-- Schedule 1 Part 2 Crown Asset Management Limited: inserted, on 29 February 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/14-ombudsmen-act-schedule-1crown-asset-management-limited-order-2012.md#DLM4295111) of the Ombudsmen Act (Schedule 1––Crown Asset Management Limited) Order 2012 (SR 2012/14).
+- Schedule 1 Part 2 Crown Asset Management Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Crown entities within the meaning of section 7 of the Crown Entities Act 2004: inserted, on 25 January 2005, by [section 131(2)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Crown entities within the meaning of section 7 of the Crown Entities Act 2004: amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Schedule 1 Part 2 Crown Fibre Holdings Limited: inserted, on 14 January 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/399-ombudsmen-act-schedule-1-order-no-2-2009.md#DLM2616212) of the Ombudsmen Act (Schedule 1) Order (No 2) 2009 (SR 2009/399).
+- Schedule 1 Part 2 Crown Fibre Holdings Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Crown Forestry Management Limited: repealed, on 1 January 2003, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Part 2 Crown health enterprises: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Schedule 1 Part 2 Crown Health Financing Agency: repealed, on 1 July 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 2 Crown Research Institutes: inserted, on 15 June 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Schedule 1 Part 2 Decimal Currency Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
-- Schedule 1 Part 2 Dispute Resolution Services Limited: inserted, on 1 July 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/229-ombudsmen-act-schedule-1dispute-resolution-services-limited-order-2011.md#DLM3823306) of the Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011 (SR 2011/229).
+- Schedule 1 Part 2 Dispute Resolution Services Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 District health boards: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Schedule 1 Part 2 District Health Boards New Zealand Incorporated: inserted, on 3 September 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/191-ombudsmen-act-schedule-1-order-no-2-2007.md#DLM442446) of the Ombudsmen Act (Schedule 1) Order (No 2) 2007 (SR 2007/191).
 - Schedule 1 Part 2 District Legal Services Committees: repealed, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
@@ -1440,7 +1433,7 @@ Te Waka Toi
 - Schedule 1 Part 2 Government Supply Brokerage Corporation (NZ) Limited: repealed, on 17 March 1992, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Part 2 Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation: inserted, on 12 October 2001, by [section 74](../2001/84-new-zealand-superannuation-act-2001.md#DLM114864) of the New Zealand Superannuation Act 2001 (2001 No 84).
 - Schedule 1 Part 2 Hazards Control Commission: repealed, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Schedule 1 Part 2 Health Benefits Limited: inserted, on 30 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/211-ombudsmen-act-schedule-1health-benefits-limited-order-2010.md#DLM3109812) of the Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010 (SR 2010/211).
+- Schedule 1 Part 2 Health Benefits Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Health and Disability Commissioner: inserted, on 21 October 1994, by [section 76(3)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334174) of the Health and Disability Commissioner Act 1994 (1994 No 88).
 - Schedule 1 Part 2 Health Funding Authority: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Schedule 1 Part 2 Health Promotion Agency: inserted, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
@@ -1467,7 +1460,7 @@ Te Waka Toi
 - Schedule 1 Part 2 Landcorp Farming Limited: inserted, on 12 April 2001, by [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Schedule 1 Part 2 Law Commission: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Learning Media Limited: inserted, on 25 June 1993, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Schedule 1 Part 2 Learning State Limited: inserted, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/132-ombudsmen-act-schedule-1learning-state-limited-order-2010.md#DLM2967011) of the Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010 (SR 2010/132).
+- Schedule 1 Part 2 Learning State Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Schedule 1 Part 2 Legal Services Board: repealed, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 - Schedule 1 Part 2 Management agencies under the Biosecurity Act 1993: inserted, on 18 September 2012, by [section 89](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388546) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -1558,6 +1551,8 @@ Te Waka Toi
 - Schedule 1 Part 2 Power Company Limited: repealed, on 20 March 1998, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) of the Southland Electricity Act 1993 (1993 No 147).
 - Schedule 1 Part 2 Privacy Commissioner: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Private Security Personnel Licensing Authority: inserted, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
+- Schedule 1 Part 2 Psychoactive Substances Appeals Committee: inserted, on 18 July 2013, pursuant to [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Schedule 1 Part 2 Psychoactive Substances Expert Advisory Committee: inserted, on 18 July 2013, pursuant to [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Schedule 1 Part 2 Public Health Commission: repealed, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 - Schedule 1 Part 2 Public Trust: inserted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Schedule 1 Part 2 Queen Elizabeth the Second Arts Council of New Zealand: repealed, on 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
@@ -1573,6 +1568,7 @@ Te Waka Toi
 - Schedule 1 Part 2 Related companies of district health boards (within the meaning of section 2(4)): inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Schedule 1 Part 2 Related companies of hospital and health services (within the meaning of section 2(4)): repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Schedule 1 Part 2 Related companies of State enterprises (within the meaning of section 2(2)): inserted, on 10 April 1992, by section 3 of the Ombudsmen Amendment Act 1992 (1992 No 25).
+- Schedule 1 Part 2 Research and Education Advanced Network New Zealand Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Te Reo Whakapuaki Irirangi: inserted, on 1 July 1993, by [section 23](../1993/69-broadcasting-amendment-act-1993.md#DLM304208) of the Broadcasting Amendment Act 1993 (1993 No 69).
 - Schedule 1 Part 2 Te Reo Whakapuaki Iriangi: amended, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Research and Education Advanced Network New Zealand Limited: inserted, on 11 May 2006, by [clause 3](../../../secondary-legislation/pco-drafted/2006/95-ombudsmen-act-schedule-1-order-2006.md#DLM378022) of the Ombudsmen Act (Schedule 1) Order 2006 (SR 2006/95).
@@ -1588,7 +1584,7 @@ Te Waka Toi
 - Schedule 1 Part 2 Soil Conservation and Rivers Control Council: repealed, on 1 April 1984, by section 2(3) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 - Schedule 1 Part 2 Solid Energy New Zealand Limited: inserted, on 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 - Schedule 1 Part 2 South Pacific Arts Committee: inserted, on 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
-- Schedule 1 Part 2 Southern Response Earthquake Services Limited: inserted, on 18 April 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/69-ombudsmen-act-schedule-1southern-response-earthquake-services-limited-order-2012.md#DLM4413706) of the Ombudsmen Act (Schedule 1—Southern Response Earthquake Services Limited) Order 2012 (SR 2012/69).
+- Schedule 1 Part 2 Southern Response Earthquake Services Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Special Education Service Board: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Schedule 1 Part 2 Specialist Education Services Board: repealed, on 25 October 2001, by [section 94(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Schedule 1 Part 2 sponsors: inserted, on 13 June 2013, by [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
@@ -1918,7 +1914,7 @@ Wellington Regional Water Board
 
 ### 1 General
 
-This is a reprint of the Ombudsmen Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ombudsmen Act 1975. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1958,6 +1954,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Psychoactive Substances Act 2013 (2013 No 53): [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
+
+Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
 Education Amendment Act 2013 (2013 No 34): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
