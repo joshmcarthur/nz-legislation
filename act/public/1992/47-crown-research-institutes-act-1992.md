@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Crown Research Institutes Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2011-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2011
+**Version as at:** 18 July 2013
 
 **Assent:** 15 June 1992
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This Act is administered by the Ministry of Science and Innovation.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to provide for the formation of Crown-owned companies to undertake scientific research and other related activities, and to provide for matters incidental thereto
 
@@ -43,13 +43,13 @@ In this Act, unless the context otherwise requires,—
 
 **constitution**, in relation to a Crown Research Institute, means the constitution of the Crown Research Institute under [section 29](../1993/105-companies-act-1993.md#DLM320134) of the Companies Act 1993
 
-**Crown entity subsidiary** has the same meaning as in [section 8(2)](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004
+**Crown entity subsidiary** has the same meaning as in the second column of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
 
 **Crown Research Institute** means a company established as a Crown Research Institute under [section 11](#DLM265167)
 
 **multi-parent subsidiary** has the same meaning as in [section 10](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004
 
-**parent Crown Research Institute** has the same meaning as in [section 8(1)](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004, with any necessary modifications
+**parent Crown Research Institute** has the same meaning as in [section 8](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004, with any necessary modifications
 
 **research** means scientific research; and includes scientific development and related services
 
@@ -69,9 +69,11 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **board**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **constitution**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 **Crown Research Institute**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **multi-parent subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **parent Crown Research Institute**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 **parent Crown Research Institute**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 **responsible Minister**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **rules**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **shareholding Ministers**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -1210,7 +1212,7 @@ A failure by a Crown Research Institute to comply with any provision contained i
 
 ### 1 General
 
-This is a reprint of the Crown Research Institutes Act 1992. The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Research Institutes Act 1992. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1250,6 +1252,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
 Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046)
 
