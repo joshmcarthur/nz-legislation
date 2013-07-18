@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/112/en/2001-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/112/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2001
+**Version as at:** 18 July 2013
 
 Silvia Cartwright, Governor-General
 
@@ -96,7 +96,13 @@ In these regulations, unless the context otherwise requires,—
 
 (1) A substance is not hazardous for the purposes of the Act unless it meets the minimum degrees of hazard for at least 1 of the intrinsic hazardous substance properties specified in [regulation 7](#DLM33344).
 
-(2) This regulation is subject to [regulations 5](#DLM33334) and [6](#DLM33339).
+(2) This regulation is subject to [regulations 5](#DLM33334), [6](#DLM33339), and [6A](#DLM5496102).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2): replaced, on 18 July 2013, by [section 110(1)](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
 
 <a id="DLM33334"></a>
 
@@ -133,6 +139,30 @@ In these regulations, unless the context otherwise requires,—
 **food** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981, except that it does not include a food additive if that food additive has not been mixed with or added to any other food or drink
 
 **food additive** has the same meaning as in section 2(1) of the Food Regulations 1984 (SR 1984/262).
+
+<a id="DLM5496102"></a>
+
+#### 6A Psychoactive substances
+
+(1) A psychoactive substance is not hazardous for the purposes of the Act if—
+
+- (a) the substance is an approved product; or
+- (b) the substance—
+  - (i) meets the minimum degree of hazard specified in [clause 2(1)(s)](#DLM33393) of Schedule 4; and
+  - (ii) only meets the minimum degree of hazard specified in [clause 2(1)(s)](#DLM33393) of Schedule 4 because of its psychoactive properties; and
+  - (iii) does not meet any other minimum degree of hazard of the intrinsic hazardous substance properties specified in [regulation 7](#DLM33344).
+
+(2) In this regulation,—
+
+**approved product** has the same meaning as in [section 8](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5042935) of the Psychoactive Substances Act 2013
+
+**psychoactive substance** has the same meaning as in [section 9](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 18 July 2013, by [section 110(1)](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
 
 <a id="DLM33344"></a>
 
@@ -536,14 +566,6 @@ In this schedule, unless the context otherwise requires,—
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM33831"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 2 July 2001, prescribe, for each intrinsic hazardous substance property, the minimum degrees of hazard that must be met before a substance is considered hazardous for the purposes of the Hazardous Substances and New Organisms Act 1996.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 31 May 2001.
@@ -552,9 +574,9 @@ Date of notification in *Gazette*: 31 May 2001.
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 June 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 Status of reprints
 
@@ -564,7 +586,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -592,3 +614,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5043149)
