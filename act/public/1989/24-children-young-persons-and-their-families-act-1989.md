@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 27 May 1989
 
@@ -6331,13 +6331,14 @@ The chief executive may, from time to time, make such grants or provide such fin
 
 - (a) murder; or
 - (b) manslaughter; or
+- (ba) an infringement offence against the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900); or
 - (c) a traffic offence not punishable by imprisonment—
 
 shall be brought before a Youth Court to be dealt with in accordance with the provisions of this Act.
 
 (4) If a young person is charged with murder or manslaughter, [section 275](#DLM153422) applies.
 
-(5) Notwithstanding subsection (3)(c), where a young person is charged with a traffic offence not punishable by imprisonment, a Youth Court shall hear and determine that charge if—
+(5) Notwithstanding subsection (3)(ba) or (c), where a young person is charged with an infringement offence referred to in subsection (3)(ba) or a traffic offence not punishable by imprisonment, a Youth Court shall hear and determine that charge if—
 
 - (a) the young person is charged with any other offence, being an offence in respect of which the young person is required to be brought before a Youth Court to be dealt with; and
 - (b) both offences arise out of the same event or series of events; and
@@ -6359,7 +6360,9 @@ shall be brought before a Youth Court to be dealt with in accordance with the pr
 - Section 272(2A): inserted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 272(2A): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272(3)(ba): inserted, on 18 July 2013, by [section 109(2)](../2013/53-psychoactive-substances-act-2013.md#DLM5043147) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 272(4): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272(5): amended, on 18 July 2013, by [section 109(3)](../2013/53-psychoactive-substances-act-2013.md#DLM5043147) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 272(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -11682,7 +11685,7 @@ The amendments made by section 4 apply in relation to a proceeding being dealt w
 
 ### 1 General
 
-This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11722,6 +11725,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Psychoactive Substances Act 2013 (2013 No 53): [section 109](../2013/53-psychoactive-substances-act-2013.md#DLM5043147)
 
 [Children, Young Persons, and Their Families Amendment Act 2012](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989452) (2012 No 99)
 
