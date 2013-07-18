@@ -9,9 +9,9 @@ assent: "2000-06-27"
 
 # Parliamentary Service Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 18 July 2013
 
 **Assent:** 27 June 2000
 
@@ -1057,12 +1057,20 @@ The Parliamentary Service Commission is a public entity as defined in [section 4
 
 (1) The State Services Commissioner may from time to time, at the request of the Speaker, exercise in respect of the Parliamentary Service any of the functions conferred on the State Services Commissioner by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
+(1A) The State Services Commissioner must exercise functions requested by the Speaker in accordance with subsection (1) consistently with the role of the Parliamentary Service and its separation from the executive government.
+
 (2) For the purposes of this clause, [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies, with all necessary modifications, as if—
 
 - (a) the Service were a department; and
 - (b) the General Manager of the Service were the chief executive of that department.
 
 1988 No 126 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15(1A): inserted, on 18 July 2013, by [section 64(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
 
 ### Assets of Parliamentary Corporation notionally owned by Parliamentary Service
 
@@ -1405,7 +1413,7 @@ The Corporation must keep a record of all decisions made by the Corporation, but
 
 ### 1 General
 
-This is a reprint of the Parliamentary Service Act 2000. The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parliamentary Service Act 2000. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1445,6 +1453,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+State Sector Amendment Act 2013 (2013 No 49): [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
 
 [Parliamentary Service Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) (2010 No 138)
 
