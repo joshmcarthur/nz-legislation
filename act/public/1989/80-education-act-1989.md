@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 29 September 1989
 
@@ -4756,7 +4756,7 @@ The purpose of this Part is to provide for a range of interventions that may be 
 
 (1) A trustee is not entitled to any compensation or other payment or benefit relating to his or her ceasing for any reason to hold office as a trustee.
 
-(2) A board must ensure, to the extent of its powers, that each of its Crown entity subsidiaries does not pay directors of the subsidiary any compensation or other payment or benefit, on any basis, for ceasing for any reason to hold office.
+(2) A board must ensure, to the extent that it is reasonably able to do so, that each of its Crown entity subsidiaries does not pay directors of the subsidiary any compensation or other payment or benefit, on any basis, for ceasing for any reason to hold office.
 
 (3) However, subsections (4) and (5) apply to a person who is entitled, at the commencement of this section under any contract or arrangement, to any compensation or other payment or benefit relating to his or her ceasing for any reason to hold office.
 
@@ -4767,6 +4767,7 @@ The purpose of this Part is to provide for a range of interventions that may be 
 <details><summary>Amendment history</summary>
 
 - Section 78NA: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 78NA(2): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -21755,7 +21756,7 @@ Waimokoia School, Auckland
 | [Section 10](../2004/115-crown-entities-act-2004.md#DLM329649) | Interpretation |
 | [Section 99](../2004/115-crown-entities-act-2004.md#DLM330344) | Application to multi-parent subsidiaries |
 | [Section 102](../2004/115-crown-entities-act-2004.md#DLM330347) | Interface with Companies Act 1993 and other Acts |
-| [Section 107](../2004/115-crown-entities-act-2004.md#DLM330355) | Whole of government directions |
+| [Section 107](../2004/115-crown-entities-act-2004.md#DLM330355) | Directions under section 107 |
 | [Section 113](../2004/115-crown-entities-act-2004.md#DLM330361) | Safeguarding independence of Crown entities |
 | [Section 114](../2004/115-crown-entities-act-2004.md#DLM330363) | Crown entity must comply with directions given under statutory power of direction |
 | [Section 115](../2004/115-crown-entities-act-2004.md#DLM330364) | Procedure for all Ministerial directions |
@@ -21782,6 +21783,7 @@ Waimokoia School, Auckland
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5A: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Schedule 5A: amended, on 20 May 2010, by [section 71(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -21951,25 +21953,27 @@ In [clauses 1B to 1E](#DLM187907), unless the context otherwise requires,—
 
 <a id="DLM2170243"></a>
 
-##### Whole of government directions
+##### Directions under section 107 of Crown Entities Act 2004
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Heading: replaced, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
 <a id="DLM187924"></a>
 
-#### 1G Whole of government directions
+#### 1G Directions under section 107 of Crown Entities Act 2004
 
-(1) A board must comply with any whole of government direction given under [section 107](../2004/115-crown-entities-act-2004.md#DLM330355) of the Crown Entities Act 2004.
+(1) A board must comply with any direction given under [section 107](../2004/115-crown-entities-act-2004.md#DLM330355) of the Crown Entities Act 2004.
 
 (2) The board may be dissolved under [section 78I(1)(e)](#DLM180104) if it does not.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 clause 1G: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 6 clause 1G heading: replaced, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Schedule 6 clause 1G(1): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -23549,8 +23553,6 @@ In sections 49 to 57, unless the context otherwise requires,—
 
 ### Transfer of employees to Commission
 
-<a id="DLM3506602"></a>
-
 #### 53 Transfer of employees of Skill New Zealand
 
 (1) Every person who is employed by Skill New Zealand immediately before the commencement of this Act transfers to the Commission on that date of commencement.
@@ -23558,8 +23560,6 @@ In sections 49 to 57, unless the context otherwise requires,—
 (2) The transfer of an employee by this section is subject to any relevant transfer provisions in the employment agreement or contract applying to that employee.
 
 (3) Subsection (2) is subject to section 57.
-
-<a id="DLM3506603"></a>
 
 #### 54 Transfer of employees of Ministry
 
@@ -23790,13 +23790,9 @@ This Act is the Education Amendment Act 2010.
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
-<a id="DLM3503333"></a>
-
 ## Part 2 Transitional provision, validations, and consequential amendments
 
 ### Transitional provision in relation to Police vetting
-
-<a id="DLM5292919"></a>
 
 #### 75 Transitional provision in relation to Police vetting
 
@@ -23809,8 +23805,6 @@ Despite sections 78C, 78CA, 319D, and 319E of the Education Act 1989 (as substit
 
 ### Validations
 
-<a id="DLM5292921"></a>
-
 #### 76 Validation in respect of Part 20
 
 The validity of any action of the Authority must be determined as if at all material times—
@@ -23819,8 +23813,6 @@ The validity of any action of the Authority must be determined as if at all mate
   - (i) contained the definition of **relevant school** inserted by section 52 of this Act; and
   - (ii) did not contain the definition of **secondary school**, as repealed by section 52 of this Act; and
 - (b) every other reference in Part 20 of the Education Act 1989 to a **secondary school** were a reference to a **relevant school**, within the meaning of that term as inserted in section 246 of that Act by section 52 of this Act.
-
-<a id="DLM5292922"></a>
 
 #### 77 Validation in respect of change of proprietor of integrated school
 
@@ -23940,19 +23932,13 @@ On the commencement of this Act,—
 
 see section 2
 
-<a id="DLM4234703"></a>
-
 #### 1 Title
 
 This Act is the [Education (Freedom of Association) Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md).
 
-<a id="DLM4234704"></a>
-
 #### 2 Commencement
 
 This Act comes into force on 1 January 2012.
-
-<a id="DLM4234705"></a>
 
 #### 9 Transitional provision
 
@@ -23981,6 +23967,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
 [Education Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) (2013 No 34)
 
