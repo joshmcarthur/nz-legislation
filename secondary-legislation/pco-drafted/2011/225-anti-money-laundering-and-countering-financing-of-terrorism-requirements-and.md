@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2013
+**Version as at:** 18 July 2013
 
 Anand Satyanand, Governor-General
 
@@ -69,7 +69,8 @@ For the purposes of [section 14(d)](../../../act/public/2009/35-anti-money-laund
 - (a) a person who holds a licence, under the [Securities Trustees and Statutory Supervisors Act 2011](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100), to be a trustee or a statutory supervisor, when the person acts for itself:
 - (b) a trustee corporation, within the meaning of [section 2(1)](../../../act/public/1969/52-administration-act-1969.md#DLM392635) of the Administration Act 1969, when it acts for itself:
 - (c) a Crown entity:
-- (d) an organisation named in [Schedule 4](../../../act/public/1969/52-administration-act-1969.md#DLM393358) of the Public Finance Act 1989:
+- (d) an organisation named in [Schedule 4](../../../act/public/1989/44-public-finance-act-1989.md#DLM163544) of the Public Finance Act 1989:
+- (da) a company named in [Schedule 4A](../../../act/public/1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989:
 - (e) a government body that—
   - (i) corresponds to a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
   - (ii) is located in an overseas jurisdiction with sufficient anti-money laundering and countering financing of terrorism systems and measures in place:
@@ -82,6 +83,7 @@ For the purposes of [section 14(d)](../../../act/public/2009/35-anti-money-laund
 <details><summary>Amendment history</summary>
 
 - Regulation 5(1)(a): replaced, on 30 June 2013, by [regulation 4(1)](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211025) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013 (SR 2013/232).
+- Regulation 5(1)(da): inserted, on 18 July 2013, by [section 57](../../../act/public/2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Regulation 5(1)(f): inserted, on 30 June 2013, by [regulation 4(2)](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211025) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013 (SR 2013/232).
 - Regulation 5(1)(g): inserted, on 30 June 2013, by [regulation 4(2)](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211025) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013 (SR 2013/232).
 - Regulation 5(1)(h): inserted, on 30 June 2013, by [regulation 4(2)](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211025) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013 (SR 2013/232).
@@ -810,7 +812,7 @@ Date of notification in *Gazette*: 30 June 2011.
 
 ### 1 General
 
-This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013. The reprint incorporates all the amendments to the regulations as at 30 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013. The reprint incorporates all the amendments to the regulations as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -850,5 +852,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance Amendment Act 2013 (2013 No 50): [section 57](../../../act/public/2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2013](../2013/232-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5211034) (SR 2013/232)
