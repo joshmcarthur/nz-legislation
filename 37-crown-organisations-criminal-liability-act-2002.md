@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Crown Organisations (Criminal Liability) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 17 October 2002
 
@@ -66,7 +66,7 @@ In this Act, unless the context otherwise requires,—
 **Crown entity**—
 
 - (a) has the same meaning as in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
-- (b) includes an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of the Public Finance Act 1989
+- (b) includes an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544), or a company named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5467798), of the Public Finance Act 1989
 
 **Crown organisation** means a Crown entity, government department, or government-related organisation
 
@@ -89,6 +89,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **Crown entity**: substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 4 **Crown entity** paragraph (b): amended, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the  Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
 
@@ -354,7 +355,7 @@ No person is immune from prosecution for an offence referred to in [section 6](#
 
 ### 1 General
 
-This is a reprint of the Crown Organisations (Criminal Liability) Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Organisations (Criminal Liability) Act 2002. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -394,6 +395,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): [section 172](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956361)
 
