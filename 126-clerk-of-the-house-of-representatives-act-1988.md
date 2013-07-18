@@ -9,9 +9,9 @@ assent: "1988-07-29"
 
 # Clerk of the House of Representatives Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/126/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/126/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 January 2005
+**Version as at:** 18 July 2013
 
 **Assent:** 29 July 1988
 
@@ -206,9 +206,11 @@ The Clerk of the House of Representatives shall be responsible to the Speaker of
 
 <a id="DLM135683"></a>
 
-#### 17 Functions of State Services Commission in relation to Office
+#### 17 Functions of State Services Commissioner in relation to Office
 
-(1) The State Services Commission may from time to time, at the request of the Speaker of the House of Representatives, exercise in respect of the Office of the Clerk of the House of Representatives any of the functions conferred on the State Services Commission by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(1) The State Services Commissioner may from time to time, at the request of the Speaker of the House of Representatives, exercise in respect of the Office of the Clerk of the House of Representatives any of the functions conferred on the State Services Commissioner by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
+(1A) The State Services Commissioner must exercise functions requested by the Speaker in accordance with subsection (1) consistently with the role of the Office of the Clerk of the House of Representatives and its separation from the executive government.
 
 (2) For the purposes of this section, [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 shall apply with all necessary modifications and as if the Office of the Clerk of the House of Representatives were a department within the meaning of that Act and as if the Clerk of the House of Representatives were the chief executive of that department.
 
@@ -218,6 +220,9 @@ The Clerk of the House of Representatives shall be responsible to the Speaker of
 
 <details><summary>Amendment history</summary>
 
+- Section 17 heading: amended, on 18 July 2013, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 17(1): amended, on 18 July 2013, by [section 63(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 17(1A): inserted, on 18 July 2013, by [section 63(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 17(3): added, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 17(4): added, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
@@ -449,7 +454,7 @@ The Office of the Clerk of the House of Representatives is a public entity as de
 
 ### 1 General
 
-This is a reprint of the Clerk of the House of Representatives Act 1988. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Clerk of the House of Representatives Act 1988. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -489,6 +494,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+State Sector Amendment Act 2013 (2013 No 49): [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
 
 State Sector Amendment Act (No 2) 2004 (2004 No 114): [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md)
 
