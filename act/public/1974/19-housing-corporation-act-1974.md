@@ -9,9 +9,9 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 29 June 1974
 
@@ -73,7 +73,7 @@ In this Act, unless the context otherwise requires,—
 
 **Corporation** means Housing New Zealand Corporation established (as the Housing Corporation of New Zealand) by [section 3(1)](#DLM412001)
 
-**Crown entity subsidiary** has the same meaning as in [section 8(2)](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004
+**Crown entity subsidiary** has the same meaning as in the second column of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
 
 **existing company**—
 
@@ -113,6 +113,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **committee**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **Corporation**: replaced, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 **Director-General**: repealed, on 1 May 1993, by section 2(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
 - Section 2 **existing company**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2  **HNZ**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
@@ -222,7 +223,7 @@ The Corporation's objectives are—
 
 #### 3C Communication of the Crown's social objectives
 
-(1) To enable the Corporation to achieve the objective stated in [section 3B(a)](#DLM412017) and to prepare its statements of intent, the Minister must, at least 2 months before the commencement of each financial year of the Corporation, give it written notice of the Crown's social objectives for the provision of housing and services related to housing by the Corporation.
+(1) To enable the Corporation to achieve the objective stated in [section 3B(a)](#DLM412017) and to prepare or review its statements of intent, the Minister must, at least 3 months before the commencement of each financial year of the Corporation, give it written notice of the Crown's social objectives for the provision of housing and services related to housing by the Corporation.
 
 (2) Each of the Corporation's statements of intent must state—
 
@@ -234,6 +235,7 @@ The Corporation's objectives are—
 <details><summary>Amendment history</summary>
 
 - Section 3C: inserted, on 1 July 2001, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 3C(1): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 3C(2)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 3C(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -2588,7 +2590,7 @@ see section 1
 
 ### 1 General
 
-This is a reprint of the Housing Corporation Act 1974. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Housing Corporation Act 1974. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2628,6 +2630,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
