@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 20 December 1994
 
@@ -1308,19 +1308,25 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 #### 7 Delegation of powers by Commissioner
 
-(1) The Commissioner may from time to time, either generally or particularly, by writing under the Commissioner's hand, delegate to such officer or officers of the department as the Commissioner thinks fit all or any of the powers of the Commissioner, except this power of delegation.
+(1) The Commissioner may delegate in accordance with [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 any of the Commissioner's functions or powers under this Act or any other Act (including functions or powers delegated to the Commissioner under this Act or any other Act), except that—
 
-(2) Subject to any general or special directions given or conditions imposed from time to time by the Commissioner, the officer to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on the officer directly by this section and not by delegation.
+- (a) the delegation of functions or powers delegated to the Commissioner by a Minister requires the prior written approval of that Minister; and
+- (b) the delegation of functions or powers delegated to the Commissioner by the State Services Commissioner requires the prior written approval of the State Services Commissioner.
 
-(3) Every officer purporting to act under any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+(2) However, the Commissioner may not delegate to a person outside the Public Service (as described in [section 41(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) any of the following functions or powers:
 
-(4) Any delegation under this section may be made to any specified officer, or to officers of a specified class, or to the holder or holders for the time being of a specified office or class of offices.
+- (a) the Commissioner’s functions or powers in relation to obtaining information from and about taxpayers ([sections 16 to 21](#DLM350182) of this Act); and
+- (b) the Commissioner’s functions or powers in relation to imposing civil and criminal penalties on taxpayers in various circumstances ([Part 9](#DLM356110) of this Act, [subpart 3](../2011/62-student-loan-scheme-act-2011.md#DLM3180329) of Part 4 of the Student Loan Scheme Act 2011, and [Part 12](../1991/142-child-support-act-1991.md#DLM257074) of the Child Support Act 1991); and
+- (c) the Commissioner’s functions or powers in relation to deducting amounts from payments due ([section 157](#DLM356984) of this Act, [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of the Student Loan Scheme Act 2011 but in respect only of the powers in section 157 of this Act, and [section 154](../1991/142-child-support-act-1991.md#DLM256562) of the Child Support Act 1991); and
+- (d) the Commissioner’s functions or powers in relation to tax recovery agreements negotiated between the government of a territory outside New Zealand and the Government of New Zealand ([Part 10A](#DLM357923) of this Act).
 
-(5) Unless and until any delegation under this section is revoked, it shall continue in force according to its tenor. In the event of the Commissioner by whom any such delegation is made ceasing to hold office that delegation shall, subject to subsection (6), continue in force according to its tenor.
+(3) [Sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply to delegations under this section as if those delegations were made under section 41(1) of that Act.
 
-(6) Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Commissioner.
+<details><summary>Amendment history</summary>
 
-1974 No 133 s 11
+- Section 7: replaced, on 18 July 2013, by [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
 
 <a id="DLM350142"></a>
 
@@ -20684,8 +20690,6 @@ Tax Administration Act 1994
 
 This Act may be cited as the [Tax Administration Amendment Act (No 2) 1996](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392948), and shall be read together with and deemed part of the Tax Administration Act 1994 (in this Act referred to as the “principal Act”).
 
-<a id="DLM3517016"></a>
-
 #### 2 Application date for provisions in this Act
 
 (1) Except as otherwise provided in this Act, the provisions of this Act apply with respect to tax obligations, liabilities, and rights that are to be performed under or arise in respect of—
@@ -20710,8 +20714,6 @@ This Act may be cited as the [Tax Administration Amendment Act (No 2) 1996](../1
 - (c) the other provision is amended, inserted, or repealed by this Act with effect on and after an application date that is not the same as the general application date for the relevant provision,—
 
 the provision of this Act that amends, inserts, or repeals the relevant provision has, for all purposes in regard to the other provision, the same application date as the other provision.
-
-<a id="DLM3517033"></a>
 
 #### 36 New Part 7 substituted
 
@@ -20743,8 +20745,6 @@ the provision of this Act that amends, inserts, or repeals the relevant provisio
 
 23 September 1997
 
-<a id="DLM3518539"></a>
-
 #### 1 Short Title
 
 This Act may be cited as the [Taxation (Remedial Provisions) Act 1997](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412336).
@@ -20754,8 +20754,6 @@ This Act may be cited as the [Taxation (Remedial Provisions) Act 1997](../1997/7
 #### 65 Tax Administration Act 1994
 
 The Tax Administration Act 1994 is amended by this Part.
-
-<a id="DLM3518500"></a>
 
 #### 66 Application
 
@@ -20772,8 +20770,6 @@ The Tax Administration Act 1994 is amended by this Part.
 (3) Sections 68(3), 68(6), 80, 83, 98 and 102 apply to the 1998–99 and subsequent income years.
 
 (4) Section 87 is deemed to have applied on and after 1 April 1995.
-
-<a id="DLM3518541"></a>
 
 #### 103 Relief from additional tax incurred due to default in payment of tax
 
@@ -20948,7 +20944,7 @@ The enactments specified in Schedules 21 (Enactments amended) and 22 (Amendments
 - (a) a new law specified in Schedule 22A (identified policy changes); or
 - (b) a new law that is amended after the commencement of this Act, with effect from the date on which the amendment comes into force.
 
-Defined in this Act: commencement of this Act, taxation law,
+Defined in this Act: commencement of this Act, taxation law
 
 1994 No 164 s YB 5(4), (5)
 
@@ -20976,7 +20972,7 @@ Defined in this Act: commencement of this Act, taxation law,
 - (a) the new law applies to the arrangement or to the person and the arrangement; or
 - (b) this subsection applies to the arrangement or to the person and the arrangement.
 
-arrangement, binding ruling, commencement of this Act, Commissioner, taxation law,
+arrangement, binding ruling, commencement of this Act, Commissioner, taxation law
 
 #### YA 5 Saving of accrual determinations
 
@@ -21002,7 +20998,7 @@ arrangement, binding ruling, commencement of this Act, Commissioner, taxation la
 
 (3) To the extent to which a determination continued by subsection (2) applies, the Commissioner must not make a determination on how the new law applies.
 
-commencement of this Act, taxation law,
+commencement of this Act, taxation law
 
 **Income Tax Act 2007**
 
@@ -21182,13 +21178,9 @@ This Act comes into force on 1 April 2008.
 
 see section 2
 
-<a id="DLM2457316"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100).
-
-<a id="DLM2457318"></a>
 
 #### 2 Commencement
 
@@ -21261,8 +21253,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 ## Part 2 Amendments to Tax Administration Act 1994
 
-<a id="DLM2459300"></a>
-
 #### 596 Interpretation
 
 (1) This section amends section 3(1).
@@ -21282,8 +21272,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (9) Subsection (5) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2486400"></a>
-
 #### 600 No requirement to disclose tax advice document
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -21294,8 +21282,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (b) commenced before the date on which this Act receives the Royal assent if,—
   - (i) at that date, a court or Taxation Review Authority has not held a case management conference or directions hearing or other hearing for the challenge and has not directed that there be no case management conference or directions hearing for the challenge; and
   - (ii) the issues raised by the challenge are not substantially similar to issues being considered by a court or Taxation Review Authority in another challenge for which, at that date, a case management conference or directions hearing or other hearing has been held or a direction has been given that there be no case management conference or directions hearing.
-
-<a id="DLM2459344"></a>
 
 #### 601 Treatment of book or document
 
@@ -21308,8 +21294,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
   - (i) at that date, a court or Taxation Review Authority has not held a case management conference or directions hearing or other hearing for the challenge and has not directed that there be no case management conference or directions hearing for the challenge; and
   - (ii) the issues raised by the challenge are not substantially similar to issues being considered by a court or Taxation Review Authority in another challenge for which, at that date, a case management conference or directions hearing or other hearing has been held or a direction has been given that there be no case management conference or directions hearing.
 
-<a id="DLM2459348"></a>
-
 #### 602 Claim that book or document is tax advice document
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -21320,8 +21304,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (b) commenced before the date on which this Act receives the Royal assent if,—
   - (i) at that date, a court or Taxation Review Authority has not held a case management conference or directions hearing or other hearing for the challenge and has not directed that there be no case management conference or directions hearing for the challenge; and
   - (ii) the issues raised by the challenge are not substantially similar to issues being considered by a court or Taxation Review Authority in another challenge for which, at that date, a case management conference or directions hearing or other hearing has been held or a direction has been given that there be no case management conference or directions hearing.
-
-<a id="DLM1401600"></a>
 
 #### 603 Person must disclose tax contextual information from tax advice document
 
@@ -21334,8 +21316,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
   - (i) at that date, a court or Taxation Review Authority has not held a case management conference or directions hearing or other hearing for the challenge and has not directed that there be no case management conference or directions hearing for the challenge; and
   - (ii) the issues raised by the challenge are not substantially similar to issues being considered by a court or Taxation Review Authority in another challenge for which, at that date, a case management conference or directions hearing or other hearing has been held or a direction has been given that there be no case management conference or directions hearing.
 
-<a id="DLM2459353"></a>
-
 #### 604 Challenge to claim that book or document is tax advice document
 
 (1)–(4) *Amendment(s) incorporated in the Act(s).*
@@ -21347,8 +21327,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
   - (i) at that date, a court or Taxation Review Authority has not held a case management conference or directions hearing or other hearing for the challenge and has not directed that there be no case management conference or directions hearing for the challenge; and
   - (ii) the issues raised by the challenge are not substantially similar to issues being considered by a court or Taxation Review Authority in another challenge for which, at that date, a case management conference or directions hearing or other hearing has been held or a direction has been given that there be no case management conference or directions hearing.
 
-<a id="DLM3072601"></a>
-
 #### 629 Section 66 repealed
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -21357,8 +21335,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3072603"></a>
 
 #### 663 Section 120EA repealed
 
@@ -21375,13 +21351,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 see section 2
 
-<a id="DLM3997083"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388802).
-
-<a id="DLM3997084"></a>
 
 #### 2 Commencement
 
@@ -21431,8 +21403,6 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 ## Part 2 Amendments to Tax Administration Act 1994
 
-<a id="DLM3999129"></a>
-
 #### 189 New section 184AA
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -21448,13 +21418,9 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 see section 2
 
-<a id="DLM4879903"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802).
-
-<a id="DLM4879904"></a>
 
 #### 2 Commencement
 
@@ -21536,17 +21502,11 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 (39) Section 168(2) and (4) come into force on 1 April 2014.
 
-<a id="DLM4880128"></a>
-
 ## Part 3 Amendments to Tax Administration Act 1994
-
-<a id="DLM4880129"></a>
 
 #### 169 Tax Administration Act 1994
 
 This Part amends the Tax Administration Act 1994.
-
-<a id="DLM4880130"></a>
 
 #### 170 Interpretation
 
@@ -21577,6 +21537,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 107](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166101), [110](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166104), [111](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256415), [113](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417), [115–118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166109)
+
+State Sector Amendment Act 2013 (2013 No 49): [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 52](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029)
 
