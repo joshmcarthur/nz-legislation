@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Former title:** Superannuation Act 1956
 
@@ -105,7 +105,7 @@ An Act to consolidate and amend the law relating to superannuation
 
 **department** means any branch of the Government service that is administered separately
 
-**education service** has the meaning given to it by [section 2](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426046) of the State Sector Act 1988
+**education service** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
 
 **endowed college or school** means any educational institution which is not established under the Education Act 1914, but is maintained wholly or partly by grants from public moneys or by the proceeds of public endowments granted by the Crown, and is for the time being approved by the Minister of Education for the purposes of this Act
 
@@ -8501,7 +8501,7 @@ Notwithstanding anything to the contrary in [Part 2](#DLM446395) or [Part 3](#DL
 
 (1A) The annual report must also include (in addition to any other requirements)—
 
-- (a) a statement of responsibility for the financial statements of the Fund, signed by the chairperson of the board and the chief executive of the Authority (if any), and comprising the same statements that are required by [section 42(2)](../1989/44-public-finance-act-1989.md#DLM162459) of the Public Finance Act 1989 as if the Fund were a Crown entity; and
+- (a) a statement of responsibility for the financial statements of the Fund, signed by the chairperson of the board and the chief executive of the Authority (if any); and
 - (b) an analysis and explanation of the performance of the Fund over that financial year, including a comparison with the Authority's expectations about the performance of the Fund that were set out in the statement of intent relating to that financial year; and
 - (c) a statement of the investment policies, standards, and procedures for the Fund established by the Authority under [section 15L](#DLM446328); and
 - (d) a statement, signed by the chairperson of the board and the chief executive of the Authority (if any), certifying whether or not the investment policies, standards, and procedures for the Fund have been complied with throughout that financial year; and
@@ -8522,6 +8522,7 @@ Notwithstanding anything to the contrary in [Part 2](#DLM446395) or [Part 3](#DL
 - Section 93B(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 93B(1)(b): repealed, on 2 October 2001, by [section 17(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98873) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 93B(1A): inserted, on 2 October 2001, by [section 17(2)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98873) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 93B(1A)(a): amended, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 93B(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 93B(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -11937,7 +11938,7 @@ This Act comes into force on 26 April 2005.
 
 ### 1 General
 
-This is a reprint of the Government Superannuation Fund Act 1956. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Government Superannuation Fund Act 1956. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -11977,6 +11978,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
