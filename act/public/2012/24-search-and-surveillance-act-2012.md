@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2013-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 5 April 2012
 
@@ -870,12 +870,23 @@ Nothing in this Part affects the common law defence of necessity as it applies t
 (1) Nothing in this subpart authorises any enforcement officer to undertake trespass surveillance (other than by means of a tracking device) except in order to obtain evidential material in relation to an offence—
 
 - (a) that is punishable by a term of imprisonment of 7 years or more; or
-- (b) against [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983.
+- (b) against [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; or
+- (c) against [section 25](../2013/53-psychoactive-substances-act-2013.md#DLM5043034), [26](../2013/53-psychoactive-substances-act-2013.md#DLM5043035), or [70](../2013/53-psychoactive-substances-act-2013.md#DLM5043096) of the Psychoactive Substances Act 2013.
 
 (2) Nothing in this subpart authorises any enforcement officer to use an interception device except in order to obtain evidential material in relation to an offence—
 
 - (a) that is punishable by a term of imprisonment of 7 years or more; or
-- (b) against [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983.
+- (b) against [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; or
+- (c) against [section 25](../2013/53-psychoactive-substances-act-2013.md#DLM5043034), [26](../2013/53-psychoactive-substances-act-2013.md#DLM5043035), or [70](../2013/53-psychoactive-substances-act-2013.md#DLM5043096) of the Psychoactive Substances Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(1)(b): amended, on 18 July 2013, by [section 108(2)](../2013/53-psychoactive-substances-act-2013.md#DLM5043145) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 45(1)(c): inserted, on 18 July 2013, by [section 108(3)](../2013/53-psychoactive-substances-act-2013.md#DLM5043145) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 45(2)(b): amended, on 18 July 2013, by [section 108(4)](../2013/53-psychoactive-substances-act-2013.md#DLM5043145) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 45(2)(c): inserted, on 18 July 2013, by [section 108(5)](../2013/53-psychoactive-substances-act-2013.md#DLM5043145) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
 
 ### Surveillance device warrants
 
@@ -6741,7 +6752,9 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [45(1)](../1997/106-pork-industry-board-act-1997.md#DLM422432) | Authorised person may obtain and execute warrant to enter and inspect place that is not place of business if issuing officer is satisfied that offence against [section 49(1) or (2)](../1997/106-pork-industry-board-act-1997.md#DLM422437) of Pork Industry Board Act 1997 has been committed and that there are or are likely to be at the place certain documents relating to levy money or slaughter of pigs, or pork products subject to that levy, that are evidence of commission of offence | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [45(2)](../1997/106-pork-industry-board-act-1997.md#DLM422432) | Authorised person may obtain and execute warrant to enter and inspect place that is not place of business if issuing officer is satisfied that, as consequence of inspection of place of business under [section 44](../1997/106-pork-industry-board-act-1997.md#DLM422430) of Pork Industry Board Act 1997, there are reasonable grounds to believe that there are certain documents relating to levy money or slaughter of pigs, or pork products from pigs subject to that levy, at that place | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) | [30(1)](../2003/28-prostitution-reform-act-2003.md#DLM197885) | Constable may obtain warrant to enter and search place if issuing officer is satisfied that there is good cause to suspect offence against section [23](../2003/28-prostitution-reform-act-2003.md#DLM197876) or [34](../2003/28-prostitution-reform-act-2003.md#DLM197890) of Prostitution Reform Act 2003 has been or is likely to be committed at that place, or that it is necessary for constable to enter place to prevent or investigate such offence | All |
-| [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) | 24(2) | Authorised officer of Ministry of Health who is refused entry to building believed to have radioactive material or irradiating apparatus or who believes that offence has been committed against [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) may obtain and execute search warrant | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
+| [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900) | [77](../2013/53-psychoactive-substances-act-2013.md#DLM5278446) | Constable may enter and search a place (except private premises), vehicle, or other thing without a warrant to search for evidence of offences against [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900) | All (except [subpart 3](#DLM2136781)) |
+|  | [79](../2013/53-psychoactive-substances-act-2013.md#DLM5043112) | Enforcement officer or constable may obtain and execute search warrant to search for evidence of offences against [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
+| [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) | [24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) | Authorised officer of Ministry of Health who is refused entry to building believed to have radioactive material or irradiating apparatus or who believes that offence has been committed against [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) may obtain and execute search warrant | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) | [120](../1989/148-radiocommunications-act-1989.md#DLM197358) | Authorised Ministry of Economic Development employee or constable may obtain warrant to enter and inspect and remove certain documents if issuing officer is satisfied that a person has committed or is committing offence against [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) or any regulations made under [section 134(1)(g)](../1989/148-radiocommunications-act-1989.md#DLM197395) of that Act | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) | [66I](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200313) | Suitably qualified person appointed by Reserve Bank may obtain and execute search warrant if issuing officer is satisfied that certain information supplied to Reserve Bank is false or misleading, or that a person has failed to comply with certain statutory requirements under [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [106(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200786) | Suitably qualified person appointed by Reserve Bank may obtain and execute search warrant if issuing officer is satisfied that there are reasonable grounds for believing that there has been non-compliance with any of certain provisions in [Part 5](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200324) of Reserve Bank of New Zealand Act 1989 | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
@@ -6774,6 +6787,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Schedule: amended, on 28 June 2013, by [section 177](72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670824) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Schedule: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
@@ -6783,7 +6797,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 ### 1 General
 
-This is a reprint of the Search and Surveillance Act 2012. The reprint incorporates all the amendments to the Act as at 30 June 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Search and Surveillance Act 2012. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6823,6 +6837,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Psychoactive Substances Act 2013 (2013 No 53): [sections 108](../2013/53-psychoactive-substances-act-2013.md#DLM5043145), [110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
