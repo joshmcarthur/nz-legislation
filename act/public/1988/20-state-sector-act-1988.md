@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 30 March 1988
 
@@ -23,22 +23,11 @@ A general outline of these changes is set out in the notes at the end of this re
 
 This Act is administered by the State Services Commission.
 
-An Act—
-
-- (a) to ensure that employees in the State services are imbued with the spirit of service to the community; and
-- (b) to promote efficiency in the State services and other agencies; and
-- (c) to ensure the responsible management of the State services; and
-- (d) to maintain appropriate standards of integrity and conduct among employees in the State services and other agencies; and
-- (e) to ensure that every employer in the State services is a good employer; and
-- (f) to promote equal employment opportunities in the State services; and
-- (g) to provide for the negotiation of conditions of employment in the State services and assistance to other agencies on conditions of employment; and
-- (h) to repeal the State Services Act 1962, the State Services Conditions of Employment Act 1977, and the Health Service Personnel Act 1983
+Title
 
 <details><summary>Amendment history</summary>
 
-- Title paragraph (b): amended, on 25 January 2005, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Title paragraph (d): amended, on 25 January 2005, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Title paragraph (g): amended, on 25 January 2005, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Title: repealed, on 18 July 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -50,6 +39,27 @@ An Act—
 
 (2) This Act shall come into force on 1 April 1988.
 
+<a id="DLM5485226"></a>
+
+#### 1A Purpose
+
+The purpose of this Act is to promote and uphold a State sector system that—
+
+- (a) is imbued with the spirit of service to the community; and
+- (b) operates in the collective interests of government; and
+- (c) maintains appropriate standards of integrity and conduct; and
+- (d) maintains political neutrality; and
+- (e) is supported by effective workforce and personnel arrangements; and
+- (f) meets good-employer obligations; and
+- (g) is driven by a culture of excellence and efficiency; and
+- (h) fosters a culture of stewardship.
+
+<details><summary>Amendment history</summary>
+
+- Section 1A: inserted, on 18 July 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
 <a id="DLM129117"></a>
 
 #### 2 Interpretation
@@ -60,14 +70,15 @@ In this Act, unless the context otherwise requires,—
 
 **applicable collective agreement** means the collective agreement that is binding on the relevant union and employer, at the relevant point of time in relation to an employee of the employer who is a member of the union
 
-**appropriate Minister**, in relation to a department, means—
+**appropriate Minister**, in relation to a department or departmental agency, means—
 
-- (a) the Minister responsible for the department; or
-- (b) where 2 or more Ministers are responsible for different functions of a department, the Minister responsible for the relevant function of the department
+- (a) the Minister responsible for the department or departmental agency; or
+- (b) where 2 or more Ministers are responsible for different functions of a department or departmental agency, the Minister responsible for the relevant function of the department or departmental agency
 
 **chief executive**,—
 
 - (a) in relation to a department, means, subject to [section 44](#DLM129574), the person holding office under [section 31](#DLM129547), as the chief executive of the department:
+- (aa) in relation to a departmental agency, means the person holding office under [section 31](#DLM129547) as the chief executive of the departmental agency:
 - (b) in relation to a tertiary education institution, means the person appointed as the chief executive of the institution
 
 **collective agreement** means an employment agreement that is binding on 1 or more employers and 2 or more employees
@@ -83,14 +94,13 @@ In this Act, unless the context otherwise requires,—
   - (i) allowances payable to employees serving outside New Zealand; or
   - (ii) other conditions of service of employees serving outside New Zealand
 
-**Crown entity**—
-
-- (a) means a Crown entity within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; but
-- (b) does not include a tertiary education institution or a Crown Research Institute or any of their subsidiaries
+**Crown entity** has the meaning given to it by [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
 
 **Crown Research Institute** means a Crown Research Institute formed under the [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291), or a Crown entity subsidiary of a Crown Research Institute (within the meaning of [Part 1](../2004/115-crown-entities-act-2004.md#DLM329636) of the Crown Entities Act 2004)
 
-**department** means any department specified in [Schedule 1](#DLM130706)
+**department** has the meaning given to it by [section 27A](#DLM5485261)
+
+**departmental agency** has the meaning given to it by [section 27A](#DLM5485261)
 
 **Deputy Commissioner** means the Deputy State Services Commissioner appointed under [section 12](#DLM129469)
 
@@ -107,8 +117,8 @@ In this Act, unless the context otherwise requires,—
 **employee**, in relation to the State services,—
 
 - (a) means an employee in any part of the State services, whether paid by salary, wages, or otherwise; but
-- (b) does not include—
-  - (i) any chief executive; or
+- (b) does not include any chief executive
+  - (i) *\[Repealed\]*
   - (ii) *\[Repealed\]*
 
 **employer**,—
@@ -125,13 +135,35 @@ In this Act, unless the context otherwise requires,—
 
 **employment agreement** means a contract of service
 
+**host department** has the meaning given to it by [section 27A](#DLM5485261)
+
 **individual employment agreement** means an employment agreement that is binding on only 1 employer and 1 employee who is not bound by a collective agreement that binds the employer
+
+**key position** has the meaning given to it in [section 50(2)](#DLM129598)
 
 **lockout** has the meaning given to it by [section 82](../2000/24-employment-relations-act-2000.md#DLM59970) of the Employment Relations Act 2000
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister** means the Minister of State Services
+
+**ministerial staff** means employees (including acting, temporary, or casual employees) who are employed on events-based employment agreements—
+
+- (a) by the department that is responsible for the employment of ministerial staff across all Ministers' offices; and
+- (b) to work directly for a Minister in a Minister's office rather than in a department
+
+**Example**
+
+**Example**
+
+The Hon Honour Able's ministerial staff includes 1 Senior Private Secretary, 1 Ministerial Secretary, 1 Ministerial Adviser, 1 Press Secretary, and 1 Private Secretary.
+
+An event that could terminate the staff's events-based agreement is Minister Able no longer holding her Ministerial portfolio.
+
+**outcome**—
+
+- (a) means a state or condition of society, the economy, or the environment; and
+- (b) includes a change in that state or condition
 
 **Public Service** means the Public Service as defined in [section 27](#DLM129505)
 
@@ -144,6 +176,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means all instruments of the Crown in respect of the Government of New Zealand, whether departments, corporations, agencies, or other instruments; and
 - (ab) includes a Crown entity; and
+- (aba) organisations named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544), and companies named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801), of the Public Finance Act 1989; and
 - (ac) includes a Crown Research Institute; and
 - (b) includes the education service; but
 - (c) does not include—
@@ -154,6 +187,8 @@ In this Act, unless the context otherwise requires,—
   - (v) any corporation listed in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986; or
   - (vi) any tertiary education institution
 
+**stewardship** means active planning and management of medium- and long-term interests, along with associated advice
+
 **strike** has the meaning given to it by [section 81](../2000/24-employment-relations-act-2000.md#DLM59966) of the Employment Relations Act 2000
 
 **tertiary education institution** means an institution within the meaning of [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
@@ -163,19 +198,27 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 2: substituted, on 15 May 1991, by section 2(1) of the State Sector Amendment Act 1991 (1991 No 31).
-- Section 2 **agency**: inserted, on 25 January 2005, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 **agency**: inserted, on 25 January 2005, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 **applicable collective agreement**: inserted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 **applicable collective employment contract**: repealed, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 **appropriate Minister**: amended, on 18 July 2013, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 2 **appropriate Minister** paragraph (a): amended, on 18 July 2013, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 2 **appropriate Minister** paragraph (b): amended, on 18 July 2013, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 2 **chief executive** paragraph (aa): inserted, on 18 July 2013, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **chief executive** paragraph (b): amended, on 25 January 2005, pursuant to [section 17(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 **collective agreement**: inserted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 **collective employment contract**: repealed, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 **college of education**: repealed, on 25 January 2005, by [section 17(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 **Crown entity**: inserted, on 25 January 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 **Crown entity**: replaced, on 18 July 2013, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **Crown Research Institute**: inserted, on 25 January 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 **department**: replaced, on 18 July 2013, by [section 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 2 **departmental agency**: inserted, on 18 July 2013, by [section 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **education service**: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 **education service** paragraph (a)(iii): amended, on 25 January 2005, pursuant to [section 17(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 **education service** paragraph (b): amended, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 2 **education service** paragraph (c): added, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 2 **employee** paragraph (b): amended, on 18 July 2013, by [section 6(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 2 **employee** paragraph (b)(i): repealed, on 18 July 2013, by [section 6(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **employee** paragraph (b)(ii): repealed, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 **employer** paragraph (a)(ii): amended, on 22 October 2003, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/98-state-sector-amendment-act-no-2-2003.md) of the State Sector Amendment Act (No 2) 2003 (2003 No 98).
 - Section 2 **employer** paragraph (b): substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
@@ -185,20 +228,40 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **employment agreement**: inserted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 **employment contract**: repealed, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 **health service**: repealed, on 1 January 2001, by [section 108(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 **host department**: inserted, on 18 July 2013, by [section 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **individual employment agreement**: inserted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 **individual employment contract**: repealed, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 **key position**: inserted, on 18 July 2013, by [section 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **lockout**: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2 **ministerial staff**: inserted, on 18 July 2013, by [section 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 2 **outcome**: inserted, on 18 July 2013, by [section 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **polytechnic**: repealed, on 25 January 2005, by [section 17(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 **senior executive service**: repealed, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 **State services** paragraph (ab): inserted, on 25 January 2005, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 **State services** paragraph (aba): inserted, on 18 July 2013, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **State services** paragraph (ac): inserted, on 25 January 2005, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 **State services** paragraph (b): amended, on 1 January 2001, by [section 108(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 **State services** paragraph (c)(vi): substituted, on 25 January 2005, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 **stewardship**: inserted, on 18 July 2013, by [section 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **strike**: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 **tertiary education institution**: inserted, on 25 January 2005, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 **union**: inserted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 **university**: repealed, on 25 January 2005, by [section 17(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+
+</details>
+
+<a id="DLM5485243"></a>
+
+#### 2A Status of examples
+
+(1) An example used in this Act is only illustrative of the provisions to which it relates. It does not limit those provisions.
+
+(2) If an example and a provision to which it relates are inconsistent, the provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 18 July 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -224,11 +287,12 @@ There shall be an officer to be called the State Services Commissioner, who shal
 
 </details>
 
-### Duties, functions, and powers of Commissioner
+### Role, functions, duties, and powers of Commissioner
 
 <details><summary>Amendment history</summary>
 
 - Heading: substituted, on 19 December 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Heading: amended, on 18 July 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -244,15 +308,38 @@ The Commissioner shall be the chief executive of the department of State known a
 
 </details>
 
+<a id="DLM5485246"></a>
+
+#### 4A Role of Commissioner
+
+The Commissioner's role is to provide leadership and oversight of the State services so as to ensure the purpose of this Act is carried out, including by—
+
+- (a) promoting the spirit of service to the community; and
+- (b) promoting the spirit of collaboration among agencies; and
+- (c) identifying and developing high-calibre leaders; and
+- (d) working with State services leaders to ensure that the State services maintain high standards of integrity and conduct and are led well and are trusted; and
+- (e) overseeing workforce and personnel matters in the State services; and
+- (f) advising on the design and capability of the State services; and
+- (g) evaluating the performance of Public Service leaders, including the extent to which they carry out the purpose of this Act; and
+- (h) supporting the efficient, effective, and economical achievement of good outcomes by the State services; and
+- (i) promoting a culture of stewardship in the State services.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 18 July 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
 <a id="DLM129444"></a>
 
 #### 5 Duty of Commissioner to act independently
 
-Except as provided in [sections 35](#DLM129551), [36](#DLM129554), [38](#DLM129558), and [39](#DLM129560), in matters relating to decisions on individual employees, the Commissioner shall not be responsible to the Minister but shall act independently.
+Except as provided in [sections 35](#DLM129551), [36](#DLM129554), [38](#DLM129558), and [39](#DLM129560), in matters relating to decisions on individual Public Service chief executives, the Commissioner shall not be responsible to the Minister but shall act independently.
 
 <details><summary>Amendment history</summary>
 
 - Section 5: substituted, on 19 December 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 5: amended, on 18 July 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -260,32 +347,27 @@ Except as provided in [sections 35](#DLM129551), [36](#DLM129554), [38](#DLM1295
 
 #### 6 Functions of Commissioner
 
-The principal functions of the Commissioner are—
+For the purpose of carrying out the Commissioner's role, the principal functions of the Commissioner are to—
 
-- (a) to review the machinery of government across all areas of government, including—
-  - (i) the allocation of functions to and between departments and other agencies; and
-  - (ii) the desirability of, or need for, the creation of new departments and other agencies and the amalgamation or abolition of existing departments and other agencies; and
-  - (iii) the co-ordination of the activities of departments and other agencies:
-- (b) to review the performance of each department, including the discharge by the chief executive of his or her functions:
-- (c) to appoint chief executives of departments and to negotiate their conditions of employment:
-- (d) to promote and develop senior leadership and management capability for the Public Service:
-- (e) to negotiate conditions of employment of employees in the Public Service:
-- (f) to promote and develop personnel policies and standards of personnel administration for the Public Service:
-- (g) to promote, develop, and monitor equal employment opportunities policies and programmes for the Public Service:
-- (h) to provide advice on the training and career development of staff in the Public Service:
-- (ha) to provide advice and guidance to employees within the State services (except Crown Research Institutes) on matters, or at times, that affect the integrity and conduct of employees within the State services:
-- (i) to provide advice on management systems, structures, and organisations in the Public Service and Crown entities:
-- (j) to exercise such other functions with respect to the administration and management of the Public Service as the Prime Minister from time to time directs (not being functions conferred by this Act or any other Act on a chief executive other than the Commissioner).
+- (a) review the State sector system in order to advise on possible improvements to agency, sector, and system-wide performance; and
+- (b) review governance and structures across all areas of government, in order to advise on—
+  - (i) the allocation and transfer of functions and powers; and
+  - (ii) the cohesive delivery of services; and
+  - (iii) the establishment, amalgamation, and disestablishment of agencies; and
+- (c) review the performance of each department and each departmental agency; and
+- (d) appoint leaders of the Public Service, which includes—
+  - (i) acting as the employer of chief executives of departments and chief executives of departmental agencies; and
+  - (ii) reviewing the performance of chief executives of departments and chief executives of departmental agencies; and
+- (e) promote leadership capability in departments and other agencies; and
+- (f) promote strategies and practices concerning government workforce capacity and capability; and
+- (g) promote good-employer obligations in the Public Service; and
+- (h) promote and reinforce standards of integrity and conduct in the State services; and
+- (i) promote transparent accountability in the State services; and
+- (j) exercise such other functions with respect to the administration and management of the Public Service as the Prime Minister from time to time directs (not being functions conferred by this Act or any other Act on a chief executive other than the Commissioner).
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 19 December 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 6 heading: amended, on 25 January 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 6(a): substituted, on 25 January 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 6(d): substituted, on 25 January 2005, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 6(h): substituted, on 25 January 2005, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 6(ha): inserted, on 25 January 2005, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 6(i): substituted, on 25 January 2005, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6: replaced, on 18 July 2013, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -305,16 +387,14 @@ The Commissioner shall have all such powers as are reasonably necessary or exped
 
 #### 8 Power of Commissioner to conduct inspections and investigations
 
-(1) This section applies when the Commissioner is—
-
-- (a) carrying out his or her functions in respect of the Public Service:
-- (b) carrying out his or her functions under [section 6(ha)](#DLM129446) in relation to any other part of the State services.
+(1) This section applies when the Commissioner is carrying out his or her functions in respect of the Public Service.
 
 (2) The Commissioner may conduct any inspections and investigations, and make and receive any reports, that the Commissioner considers necessary or the Minister directs.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 25 January 2005, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 8(1): replaced, on 18 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -322,15 +402,19 @@ The Commissioner shall have all such powers as are reasonably necessary or exped
 
 #### 9 Power to obtain information
 
-(1) The Commissioner may require, by written notice, a department, or any agency in respect of which the Commissioner is carrying out his or her functions under [section 6(a), (ha), or (i)](#DLM129446), to supply to the Commissioner information concerning the department's or agency's activities.
+(1) The Commissioner may require, by written notice, any agency in respect of which the Commissioner is carrying out his or her functions, to supply to the Commissioner information concerning the agency's activities.
 
-(2) The department or agency to which the notice is given must comply with the notice, and must keep all records that are necessary to enable it to comply with the notice.
+(2) The agency to which the notice is given must comply with the notice, and must keep all records that are necessary to enable it to comply with the notice.
 
 (3) This section does not limit any Act that imposes a prohibition or restriction on the availability of any information.
 
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 25 January 2005, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 9(1): amended, on 18 July 2013, by [section 13(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 9(1): amended, on 18 July 2013, by [section 13(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 9(1): amended, on 18 July 2013, by [section 13(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 9(2): amended, on 18 July 2013, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -453,15 +537,20 @@ to be continuous service in that part of the State services in which that person
 
 #### 14 Acting Commissioner or acting Deputy Commissioner
 
-(1) In the event of the incapacity of the Commissioner by reason of illness or absence or any other cause, the Governor-General in Council, on the recommendation of the Prime Minister, may appoint an acting Commissioner to act for the Commissioner during that incapacity.
+(1) The Governor-General in Council, on the recommendation of the Prime Minister, may appoint an acting Commissioner or acting Deputy Commissioner to act for the Commissioner or Deputy Commissioner (as applicable) in the event of—
 
-(2) In the event of the incapacity of the Deputy Commissioner by reason of illness or absence or any other cause or where the Deputy Commissioner is, pursuant to [section 12(3)](#DLM129469), exercising the functions, duties, and powers of the Commissioner, the Governor-General in Council, on the recommendation of the Prime Minister, may appoint an acting Deputy Commissioner to act for the Deputy Commissioner during that incapacity or while the Deputy Commissioner is exercising those functions, duties, and powers.
+- (a) the incapacity of the Commissioner or Deputy Commissioner by reason of illness or absence; or
+- (b) any reasonable cause that requires the Commissioner or Deputy Commissioner to stand down (whether temporarily or in respect of a particular matter).
+
+(2) Subsection (1) also applies where the Deputy Commissioner is performing or exercising the functions, duties, and powers of the Commissioner under [section 12(3)](#DLM129469).
 
 (3) No appointment of an acting Commissioner or acting Deputy Commissioner, and no act done by an acting Commissioner or acting Deputy Commissioner, as such, shall in any proceedings be questioned on the ground that the occasion for his or her appointment had not arisen or had ceased.
 
 <details><summary>Amendment history</summary>
 
 - Section 14: substituted, on 19 December 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 14(1): replaced, on 18 July 2013, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 14(2): replaced, on 18 July 2013, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -519,11 +608,13 @@ to be continuous service in that part of the State services in which that person
 - (c) that person absents himself or herself from duty except with the authority of the Governor-General:
 - (d) that person resigns in writing under his or her hand addressed to the Governor-General.
 
-(2) Notwithstanding anything in this section, the Commissioner or the Deputy Commissioner may act temporarily in any position in any department or organisation of the State services that is for the time being vacant (including the position of chief executive of a department).
+(2) Notwithstanding anything in this section, the Commissioner or the Deputy Commissioner may act temporarily in any position in the State services that is for the time being vacant (including the position of chief executive).
 
 <details><summary>Amendment history</summary>
 
 - Section 17: substituted, on 19 December 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 17(2): amended, on 18 July 2013, by [section 15(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 17(2): amended, on 18 July 2013, by [section 15(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 17(2): amended, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
 </details>
@@ -617,7 +708,7 @@ The Commissioner may incorporate in his or her report under [section 19](#DLM129
 
 - (a) the power to delegate under this section; or
 - (b) the Commissioner's powers under [sections 35](#DLM129551) and [36](#DLM129554) (which relate to the appointment and reappointment of chief executives); or
-- (c) the Commissioner's powers under [section 39](#DLM129560) (which relates to the removal from office of a chief executive); or
+- (c) the Commissioner's powers under [section 39](#DLM129560) (which relates to the removal from office of a chief executive).
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
 
@@ -634,6 +725,7 @@ The Commissioner may incorporate in his or her report under [section 19](#DLM129
 <details><summary>Amendment history</summary>
 
 - Section 23: substituted, on 19 December 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 23(3)(c): amended, on 18 July 2013, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 23(3)(d): repealed, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 23(3)(e): repealed, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
@@ -687,13 +779,46 @@ Notwithstanding anything in the [Commissions of Inquiry Act 1908](../1908/25-com
 
 #### 27 Public Service defined
 
-(1) The Public Service shall comprise the departments specified in [Schedule 1](#DLM130706).
-
-(2) *\[Repealed\]*
+The Public Service comprises departments (and any departmental agencies that are part of those departments).
 
 <details><summary>Amendment history</summary>
 
-- Section 27(2): repealed, on 2 August 2003, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 27: replaced, on 18 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5485261"></a>
+
+#### 27A Meaning of department, host department, and departmental agency
+
+(1) In this Act,—
+
+**department** means a department specified in [Schedule 1](#DLM130706)
+
+**departmental agency** means a departmental agency specified in the first column of Schedule 1A, which is part of its host department
+
+**host department** means the department identified as the host department of a departmental agency in the second column of Schedule 1A.
+
+(2) Unless the context otherwise requires, every reference in this or any other enactment to a department includes any departmental agency that is part of the department.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 18 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5485263"></a>
+
+#### 27B Relationship between departments and departmental agencies
+
+Except as provided in this or any other enactment,—
+
+- (a) the functions, duties, and powers of a departmental agency may be determined by the appropriate Minister of the departmental agency in conjunction with the appropriate Minister of the host department; and
+- (b) the working arrangements between a departmental agency and its host department must be agreed by their respective chief executives and approved by their appropriate Ministers.
+
+<details><summary>Amendment history</summary>
+
+- Section 27B: inserted, on 18 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -701,7 +826,7 @@ Notwithstanding anything in the [Commissions of Inquiry Act 1908](../1908/25-com
 
 #### 28 Delegation of functions or powers of appropriate Minister
 
-(1) The appropriate Minister in relation to a department may from time to time, either generally or particularly, delegate to the chief executive of that department all or any of the Minister's functions and powers under this Act or any other Act, including functions or powers delegated to the Minister under this Act or any other Act.
+(1) The appropriate Minister in relation to a department or departmental agency may from time to time, either generally or particularly, delegate to the chief executive of that department or departmental agency all or any of the Minister's functions and powers under this Act or any other Act, including functions or powers delegated to the Minister under this Act or any other Act.
 
 (2) Every delegation under this section shall be in writing.
 
@@ -717,6 +842,12 @@ Notwithstanding anything in the [Commissions of Inquiry Act 1908](../1908/25-com
 (6) Where the chief executive purports to act pursuant to any delegation under this section, the chief executive shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
 (7) No such delegation shall affect or prevent the exercise of any function or power by the appropriate Minister, nor shall any such delegation affect the responsibility of the appropriate Minister for the actions of any person acting under the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): amended, on 18 July 2013, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
 
 <a id="DLM129508"></a>
 
@@ -747,15 +878,22 @@ Notwithstanding anything in the [Commissions of Inquiry Act 1908](../1908/25-com
 
 <a id="DLM129513"></a>
 
-#### 30A Amendment of Schedule 1 to reflect reorganisations within Public Service
+#### 30A Amendment of Schedule 1 and Schedule 1A to reflect reorganisations within Public Service
 
-(1) The Governor-General may, by Order in Council, amend [Schedule 1](#DLM130706) if a department is abolished or its name is changed or a new department is established.
+(1) The Governor-General may, by Order in Council, amend [Schedule 1](#DLM130706) if a department is disestablished or its name is changed or a new department is established.
 
-(2) To avoid doubt, this section does not limit the need for a department that has been established by an Act of Parliament to be abolished or have its name changed by an Act of Parliament.
+(1A) The Governor-General may, by Order in Council, amend Schedule 1A if a departmental agency is disestablished, if its name, its host department's name, or its host department is changed, or if a new departmental agency is established.
+
+(2) To avoid doubt, this section does not limit the need for a department or departmental agency that has been established by an Act of Parliament to be disestablished or have its name changed by an Act of Parliament.
 
 <details><summary>Amendment history</summary>
 
 - Section 30A: inserted, on 2 August 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30A heading: amended, on 18 July 2013, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30A(1): amended, on 18 July 2013, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30A(1A): inserted, on 18 July 2013, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30A(2): amended, on 18 July 2013, by [section 19(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30A(2): amended, on 18 July 2013, by [section 19(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -775,116 +913,100 @@ A transfer of functions from one department (**Department A**) to another depart
 
 #### 30C Application of employee provisions to reorganisations between departments
 
-Each of [sections 30E to 30G](#DLM129523) applies to a transfer of functions from Department A to Department B only if the Governor-General, by Order in Council, declares that that section applies to that transfer of functions.
-
 <details><summary>Amendment history</summary>
 
-- Section 30C: inserted, on 2 August 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30C: repealed, on 18 July 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM129521"></a>
 
 #### 30D Application of employee provisions to transfers from Crown entities to departments
 
-(1) The Governor-General may, by Order in Council, declare that all or any of the following provisions apply to a transfer of functions from a Crown entity (within the meaning of [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) to a department:
-
-- (a) [sections 30E](#DLM129523) and [30F](#DLM129527):
-- (b) [sections 30G to 30I](#DLM129529) in so far as—
-  - (i) those sections relate to a collective employment agreement that binds the chief executive of the Crown entity before the transfer of the functions; and
-  - (ii) that collective employment agreement applies to an employee whose position in the Crown entity ceases to exist as a result of the transfer of functions.
-
-(2) On the commencement of an Order in Council under subsection (1), the sections declared to apply in respect of the Crown entity named in the order apply—
-
-- (a) as if a reference to Department A in that section were a reference to that Crown entity; and
-- (b) with all other necessary modifications.
-
 <details><summary>Amendment history</summary>
 
-- Section 30D: inserted, on 2 August 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30D: repealed, on 18 July 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM129523"></a>
 
 #### 30E Restriction of compensation for technical redundancy arising from reorganisations
 
-(1) An employee is not entitled to receive any payment or other benefit on the ground that his or her position in Department A has ceased to exist if—
-
-- (a) the position ceases to exist as a result of a transfer of functions from Department A to Department B; and
-- (b) in connection with that transfer of functions,—
-  - (i) the employee is offered equivalent employment in Department B (whether or not the employee accepts the offer); or
-  - (ii) the employee is offered, and accepts, other employment in Department B.
-
-(2) **Equivalent employment** to the employee's employment in Department A is employment in Department B—
-
-- (a) in substantially the same position; and
-- (b) in the same general locality; and
-- (c) on terms and conditions of employment that are no less favourable than those that apply to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions); and
-- (d) on terms that treat the period of service with Department A (and any other period of service recognised by Department A as continuous service) as if it were continuous service with Department B.
-
-(3) This section overrides [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000.
-
 <details><summary>Amendment history</summary>
 
-- Section 30E: inserted, on 2 August 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 30E(3): added, on 1 December 2004, by [section 72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 30E: repealed, on 18 July 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM129527"></a>
 
 #### 30F Reappointment of employees following reorganisations
 
-[Sections 60 to 61B](#DLM129739) and [65](#DLM129755) do not apply to the appointment of an employee of Department A to a position in Department B if the employee's position in Department A ceases to exist as a result of a transfer of functions from Department A to Department B.
-
 <details><summary>Amendment history</summary>
 
-- Section 30F: inserted, on 2 August 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30F: repealed, on 18 July 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM129529"></a>
 
 #### 30G Application of collective agreements to employees following reorganisations
 
-(1) This section limits which employees may be bound by a collective agreement that—
-
-- (a) binds the chief executive of Department A before a transfer of functions from Department A to Department B and that, as a consequence of [sections 30H](#DLM129533) and [30I](#DLM129536), binds the chief executive of Department B after that transfer of functions (**collective agreement A**); or
-- (b) binds the chief executive of Department B before that transfer of functions (**collective agreement B**).
-
-(2) After that transfer of functions,—
-
-- (a) the only employees of Department B who are entitled to be bound by or enforce collective agreement A are those employees who are appointed to a position in Department B that has been established (whether or not previously existing in Department A) to enable Department B to perform the transferred functions; and
-- (b) the only employees of Department B who are entitled to be bound by or enforce collective agreement B are those employees who hold, or are appointed to, a position other than a position referred to in paragraph (a).
-
-(3) Subsection (2) does not bind an employee to a collective agreement, or entitle an employee to be bound by or enforce a collective agreement, if the employee would not otherwise be bound by, or be entitled to be bound by or enforce, that agreement.
-
-(4) This section limits which employees may be bound by collective agreements (including collective employment contracts), and the coverage of those agreements, under [Part 6](#DLM129760) of this Act and [sections 56(1)](../2000/24-employment-relations-act-2000.md#DLM59118), [57](../2000/24-employment-relations-act-2000.md#DLM59124), [62(3)](../2000/24-employment-relations-act-2000.md#DLM59143), [63(3)](../2000/24-employment-relations-act-2000.md#DLM59147), and [243](../2000/24-employment-relations-act-2000.md#DLM61491) of the Employment Relations Act 2000.
-
-(5) This section does not apply to a collective agreement to the extent that the parties agree otherwise.
-
 <details><summary>Amendment history</summary>
 
-- Section 30G: inserted, on 2 August 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30G: repealed, on 18 July 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM129533"></a>
 
-#### 30H Consequential changes to references to departments following reorganisations
+#### 30H Consequential changes to references to departments or departmental agencies or employees of departments following reorganisations
 
-(1) If an enactment or other thing refers to a particular department and that reference is no longer appropriate because the department's name has changed, the reference must be read as a reference to the department under its new name.
+(1) If an enactment or other thing refers to a particular department or departmental agency and that reference is no longer appropriate because the department's or departmental agency's name has changed, the reference must be read as a reference to the department or departmental agency under its new name.
 
-(2) If an enactment or other thing refers to a particular department and that reference is no longer appropriate because the department has been abolished, the reference must be read as a reference to the new responsible department.
+(2) If an enactment or other thing refers to a particular department or departmental agency and that reference is no longer appropriate because the department or departmental agency has been disestablished, the reference must be read as a reference to the new responsible department or new responsible departmental agency.
 
-(3) If an enactment or other thing refers to a particular department and that reference is no longer appropriate because functions have been transferred between departments, the reference must be read as a reference to the new responsible department.
+(3) If an enactment or other thing refers to a particular department or departmental agency and that reference is no longer appropriate because functions have been transferred elsewhere in the Public Service, the reference must be read as a reference to the new responsible department or new responsible departmental agency.
 
-(4) In this section, the **new responsible department** is the department to which responsibility for the matter to which the reference relates has been transferred.
+(3A) If an enactment or other thing refers to employees of a particular department and that reference is no longer appropriate because the department's name has changed, the reference must be read as a reference to the employees of the department under its new name.
+
+(3B) If an enactment or other thing refers to employees of a particular department and that reference is no longer appropriate because the department has been disestablished, the reference must be read as a reference to the employees of the new responsible department.
+
+(3C) If an enactment or other thing refers to employees of a particular department and that reference is no longer appropriate because functions have been transferred elsewhere in the Public Service, the reference must be read as a reference to the employees who perform the relevant functions.
+
+(4) In this section, the **new responsible department or new responsible departmental agency** is the department or departmental agency to which responsibility for the matter to which the reference relates has been transferred.
 
 <details><summary>Amendment history</summary>
 
 - Section 30H: inserted, on 2 August 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30H heading: amended, on 18 July 2013, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H heading: amended, on 18 July 2013, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(1): amended, on 18 July 2013, by [section 21(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(1): amended, on 18 July 2013, by [section 21(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(1): amended, on 18 July 2013, by [section 21(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(2): amended, on 18 July 2013, by [section 21(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(2): amended, on 18 July 2013, by [section 21(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(2): amended, on 18 July 2013, by [section 21(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(2): amended, on 18 July 2013, by [section 21(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(3): amended, on 18 July 2013, by [section 21(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(3): amended, on 18 July 2013, by [section 21(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(3): amended, on 18 July 2013, by [section 21(5)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(3A): inserted, on 18 July 2013, by [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(3B): inserted, on 18 July 2013, by [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(3C): inserted, on 18 July 2013, by [section 21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(4): amended, on 18 July 2013, by [section 21(7)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(4): amended, on 18 July 2013, by [section 21(7)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -892,17 +1014,26 @@ Each of [sections 30E to 30G](#DLM129523) applies to a transfer of functions fro
 
 #### 30I Consequential changes to references to chief executives following reorganisations
 
-(1) If an enactment or other thing refers to a particular designation of a chief executive or a chief executive of a particular department and that reference is no longer appropriate because the designation or name of the department has changed, the reference must be read as a reference to the chief executive under the new designation or the department's new name (as applicable).
+(1) If an enactment or other thing refers to a particular designation of a chief executive or a chief executive of a particular department or departmental agency and that reference is no longer appropriate because the designation or name of the department or departmental agency has changed, the reference must be read as a reference to the chief executive under the new designation or the department's or departmental agency's new name (as applicable).
 
-(2) If an enactment or other thing refers to a chief executive of a particular department and that reference is no longer appropriate because the department has been abolished, the reference must be read as a reference to the new responsible chief executive.
+(2) If an enactment or other thing refers to a chief executive of a particular department or departmental agency and that reference is no longer appropriate because the department or departmental agency has been disestablished, the reference must be read as a reference to the new responsible chief executive.
 
-(3) If an enactment or other thing refers to a chief executive of a particular department and that reference is no longer appropriate because functions have been transferred between departments or between chief executives, the reference must be read as a reference to the new responsible chief executive.
+(3) If an enactment or other thing refers to a chief executive of a particular department or departmental agency and that reference is no longer appropriate because functions have been transferred elsewhere in the Public Service or between chief executives, the reference must be read as a reference to the new responsible chief executive.
 
-(4) In this section, the **new responsible chief executive** is the chief executive to whom, or to whose department, responsibility for the matter to which the reference relates has been transferred.
+(4) In this section, the **new responsible chief executive** is the chief executive to whom, or to whose department or departmental agency, responsibility for the matter to which the reference relates has been transferred.
 
 <details><summary>Amendment history</summary>
 
 - Section 30I: inserted, on 2 August 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30I(1): amended, on 18 July 2013, by [section 22(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(1): amended, on 18 July 2013, by [section 22(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(1): amended, on 18 July 2013, by [section 22(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(2): amended, on 18 July 2013, by [section 22(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(2): amended, on 18 July 2013, by [section 22(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(2): amended, on 18 July 2013, by [section 22(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(3): amended, on 18 July 2013, by [section 22(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(3): amended, on 18 July 2013, by [section 22(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(4): amended, on 18 July 2013, by [section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -912,14 +1043,14 @@ Each of [sections 30E to 30G](#DLM129523) applies to a transfer of functions fro
 
 (1) [Sections 30H](#DLM129533) and [30I](#DLM129536)—
 
-- (a) apply to things that are in force or existing at the time of the name change, abolition, or transfer of functions (whether coming into force, entered into, or created before or after the commencement of this section); and
+- (a) apply to things that are in force or existing at the time of the name change, disestablishment, or transfer of functions (whether coming into force, entered into, or created before or after the commencement of this section); and
 - (b) apply to references in anything, including (without limitation) deeds, agreements, proceedings, instruments, documents, and notices.
 
-(2) Regulations made under [section 30K](#DLM129541) may apply [sections 30H](#DLM129533) and [30I](#DLM129536) to things also coming into force, entered into, or created during a transitional period after the relevant name change, abolition, or transfer of functions that is specified in those regulations.
+(2) Regulations made under [section 30K](#DLM129541) may apply [sections 30H](#DLM129533) and [30I](#DLM129536) to things also coming into force, entered into, or created during a transitional period after the relevant name change, disestablishment, or transfer of functions that is specified in those regulations.
 
-(3) To avoid doubt, [sections 30H](#DLM129533) and [30I](#DLM129536) do not limit the need for a department that has been established by an Act of Parliament to have its name changed, be abolished, or have statutory functions transferred by an Act of Parliament, and [sections 30H](#DLM129533) and [30I](#DLM129536) apply in respect of that name change, abolition, or transfer only on and after that Act has given effect to it.
+(3) To avoid doubt, [sections 30H](#DLM129533) and [30I](#DLM129536) do not limit the need for a department that has been established by an Act of Parliament to have its name changed, be disestablished, or have statutory functions transferred by an Act of Parliament, and [sections 30H](#DLM129533) and [30I](#DLM129536) apply in respect of that name change, disestablishment, or transfer only on and after that Act has given effect to it.
 
-(4) [Sections 30H(1) and (2)](#DLM129533) and [30I(1) and (2)](#DLM129536) apply only on and after [Schedule 1](#DLM130706) is amended in respect of the relevant name change or abolition.
+(4) [Sections 30H(1) and (2)](#DLM129533) and [30I(1) and (2)](#DLM129536) apply only on and after [Schedule 1](#DLM130706) is amended in respect of the relevant name change or disestablishment.
 
 (5) [Sections 30H](#DLM129533) and [30I](#DLM129536)—
 
@@ -929,6 +1060,11 @@ Each of [sections 30E to 30G](#DLM129523) applies to a transfer of functions fro
 <details><summary>Amendment history</summary>
 
 - Section 30J: inserted, on 2 August 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30J(1)(a): amended, on 18 July 2013, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30J(2): amended, on 18 July 2013, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30J(3): amended, on 18 July 2013, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30J(3): amended, on 18 July 2013, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30J(4): amended, on 18 July 2013, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -936,11 +1072,12 @@ Each of [sections 30E to 30G](#DLM129523) applies to a transfer of functions fro
 
 #### 30K Other saving and transitional matters arising from reorganisations within Public Service
 
-The Governor-General may, by Order in Council, provide for savings and transitional matters connected with the abolition or change of name of a department, the transfer of functions between departments, or the establishment of a new department.
+The Governor-General may, by Order in Council, provide for savings and transitional matters connected with the disestablishment  or change of name of a department, the transfer of functions between departments, or the establishment of a new department.
 
 <details><summary>Amendment history</summary>
 
 - Section 30K: inserted, on 2 August 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30K: amended, on 18 July 2013, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -948,7 +1085,7 @@ The Governor-General may, by Order in Council, provide for savings and transitio
 
 #### 30L Effect of reorganisations within Public Service
 
-(1) The abolition or change of name of a department, the transfer of functions between departments, or the establishment of a new department does not affect—
+(1) The disestablishment or change of name of a department, the transfer of functions between departments, or the establishment of a new department does not affect—
 
 - (a) property, rights, or obligations of the Crown (whether or not in the name of the Crown or of a particular department, chief executive, or other person in a department); or
 - (b) the commencement or continuation of proceedings by or against the Crown (whether or not in the name of the Crown or of a particular department, chief executive, or other person in a department).
@@ -962,6 +1099,7 @@ The Governor-General may, by Order in Council, provide for savings and transitio
 <details><summary>Amendment history</summary>
 
 - Section 30L: inserted, on 2 August 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30L(1): amended, on 18 July 2013, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -973,33 +1111,64 @@ The Governor-General may, by Order in Council, provide for savings and transitio
 
 #### 31 Chief executives
 
-(1) Each department shall have, as its administrative head, a chief executive.
+(1) Each department and each departmental agency must have, as its administrative head, a chief executive.
 
 (2) Each chief executive shall be known—
 
 - (a) by the designation fixed by Act of Parliament in respect of that chief executive; or
 - (b) where the designation of a chief executive is not fixed by Act of Parliament, by the designation given to that chief executive from time to time by the Prime Minister.
 
+<details><summary>Amendment history</summary>
+
+- Section 31(1): replaced, on 18 July 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
 <a id="DLM129548"></a>
 
 #### 32 Principal responsibilities
 
-The chief executive of a department shall be responsible to the appropriate Minister for—
+(1) The chief executive of a department or departmental agency is responsible to the appropriate Minister for—
 
-- (a) the carrying out of the functions and duties of the department (including those imposed by Act or by the policies of the Government); and
-- (b) the tendering of advice to the appropriate Minister and other Ministers of the Crown; and
-- (c) the general conduct of the department; and
-- (d) the efficient, effective, and economical management of the activities of the department.
+- (a) the department's or departmental agency's carrying out the purpose of this Act; and
+- (b) the department's or departmental agency's responsiveness on matters relating to the collective interests of government; and
+- (c) the stewardship of the department or departmental agency, including of its medium- and long-term sustainability, organisational health, capability, and capacity to offer free and frank advice to successive governments; and
+- (d) the stewardship of—
+  - (i) assets and liabilities on behalf of the Crown that are used by or relate to (as applicable) the department or departmental agency; and
+  - (ii) the legislation administered by the department or departmental agency; and
+- (e) the performance of the functions and duties and the exercise of the powers of the chief executive or of the department or departmental agency (whether imposed by any enactment or by the policies of the Government); and
+- (f) the tendering of free and frank advice to Ministers; and
+- (g) the integrity and conduct of the employees for whom the chief executive is responsible; and
+- (h) the efficient and economical delivery of the goods or services provided by the department or departmental agency and how effectively those goods or services contribute to the intended outcomes.
+
+(2) Except as provided in any other enactment,—
+
+- (a) the chief executive of a department is not responsible for the performance of functions or duties or the exercise of powers by that part of the department that comprises any departmental agency hosted by the department; and
+- (b) the chief executive of a departmental agency is responsible only for the performance of functions or duties or the exercise of powers by that part of the department that comprises the departmental agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 32: replaced, on 18 July 2013, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
 
 <a id="DLM129549"></a>
 
 #### 33 Duty to act independently
 
-Notwithstanding anything in [section 32](#DLM129548), in matters relating to decisions on individual employees (whether matters relating to the appointment, promotion, demotion, transfer, disciplining, or the cessation of the employment of any employee, or other matters), the chief executive of a department shall not be responsible to the appropriate Minister but shall act independently.
+(1) Despite [section 32](#DLM129548), in matters relating to decisions on individual employees (whether matters relating to the appointment, promotion, demotion, transfer, discipline, or the cessation of the employment of any employee, or other matters),—
+
+- (a) the chief executive of a department is responsible for acting independently (and is not responsible to the appropriate Minister); and
+- (b) the chief executive of a departmental agency is responsible for acting independently (and is not responsible to the appropriate Minister or to the chief executive of the host department).
+
+(2) The independence provided in subsection (1) is subject to—
+
+- (a) the requirement in [section 50(4)](#DLM129598) that a chief executive may only appoint an employee to a key position with the Commissioner's agreement; and
+- (b) the requirement in [section 59(5)](#DLM5478467) that a chief executive have regard to the wishes of the relevant Minister in relation to decisions on ministerial staff.
 
 <details><summary>Amendment history</summary>
 
-- Section 33: amended, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/82-state-sector-amendment-act-2007.md) of the State Sector Amendment Act 2007 (2007 No 82).
+- Section 33: replaced, on 18 July 2013, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -1007,17 +1176,25 @@ Notwithstanding anything in [section 32](#DLM129548), in matters relating to dec
 
 #### 34 Functions, responsibilities, duties, and powers
 
-(1) The functions, responsibilities, duties, and powers imposed on or given to the chief executive of a department by this Act are in addition to those imposed on or given to that chief executive by or under any other Act.
+(1) The functions, responsibilities, duties, and powers imposed on or given to the chief executive of a department or departmental agency by this Act are in addition to those imposed on or given to that chief executive by or under any other Act.
 
-(2) The chief executive of a department shall have the powers necessary to carry out the functions, responsibilities, and duties imposed on that chief executive by or under this Act, as well as the powers necessary to carry out the functions, responsibilities, and duties imposed on that chief executive or that department by or under any other Act.
+(2) The chief executive of a department or departmental agency shall have the powers necessary to carry out the functions, responsibilities, and duties imposed on that chief executive by or under this Act, as well as the powers necessary to carry out the functions, responsibilities, and duties imposed on that chief executive or that department or departmental agency by or under any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 18 July 2013, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 34(2): amended, on 18 July 2013, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 34(2): amended, on 18 July 2013, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
 
 <a id="DLM129551"></a>
 
 #### 35 Appointment of chief executives
 
-(1) Subject to [sections 36](#DLM129554), [37](#DLM129556), [44](#DLM129574), and [91](#DLM130380), each chief executive shall be appointed by the Commissioner in accordance with the provisions of this section.
+(1) Subject to [sections 36](#DLM129554), [37](#DLM129556), and [44](#DLM129574), each chief executive shall be appointed by the Commissioner in accordance with the provisions of this section.
 
-(2) Where there is a vacancy or an impending vacancy in the position of chief executive of a department, the Commissioner shall—
+(2) Where there is a vacancy or an impending vacancy in the position of chief executive of a department or departmental agency, the Commissioner shall—
 
 - (a) inform the Minister of that vacancy or impending vacancy; and
 - (b) invite the Minister to inform the Commissioner of any matters that the Minister wishes the Commissioner to take into account in making an appointment to the position.
@@ -1026,69 +1203,75 @@ Notwithstanding anything in [section 32](#DLM129548), in matters relating to dec
 
 (4) A panel comprising—
 
-- (a) the Commissioner as chairperson; and
-- (b) the Deputy Commissioner; and
+- (a) the Commissioner or Deputy Commissioner as chairperson; and
+- (b) the Deputy Commissioner or an employee of the Commissioner; and
 - (c) 1 or more persons to be appointed by the Commissioner after consultation with the appropriate Minister or appropriate Ministers,—
 
 shall be established in respect of each vacancy.
 
-(4A) The panel as constituted under subsection (4) may—
+(4AA) In relation to a vacancy or an impending vacancy in the position of chief executive of a departmental agency, the panel established under subsection (4) must also include the chief executive of the host department.
+
+(4A) The panel may—
 
 - (a) examine applicants for the position; and
 - (b) seek advice from such other sources as the panel considers relevant; and
 - (c) deliberate on the person to be recommended for appointment.
 
-(4B) Following the deliberations of the panel, the Commissioner shall decide upon the person to be recommended to the Minister for appointment.
+(4B) Following the deliberations of the panel, the chairperson shall decide upon the person to be recommended to the Minister for appointment.
 
-(5) The Commissioner may invite such other persons as the Commissioner thinks fit to assist in deciding upon the person to be recommended for appointment, and any person so invited may take part in the examination of applicants or in the panel's deliberations on the matter or in both.
+(5) The chairperson may invite such other persons as the chairperson thinks fit to assist in deciding upon the person to be recommended for appointment, and any person so invited may take part in the examination of applicants or in the panel's deliberations on the matter or in both.
 
-(6) The Commissioner shall forward to the Minister the name of the person decided upon under subsection (4B) as the person recommended for appointment to the position, together with full particulars of that person's qualifications.
+(6) The chairperson shall forward to the Minister the name of the person decided upon under subsection (4B) as the person recommended for appointment to the position, together with full particulars of that person's qualifications.
 
-(7) The Minister shall refer the Commissioner's recommendations to the Governor-General in Council.
+(7) The Minister shall refer the chairperson's recommendations to the Governor-General in Council.
 
-(8) The Governor-General in Council shall decide whether the Commissioner's recommendation is to be accepted or declined.
+(8) The Governor-General in Council shall decide whether the chairperson's recommendation is to be accepted or declined.
 
-(9) The Minister shall inform the Commissioner whether the Commissioner's recommendation has been accepted or declined by the Governor-General in Council.
+(9) The Minister shall inform the chairperson whether the chairperson's recommendation has been accepted or declined by the Governor-General in Council.
 
-(10) Where the Commissioner's recommendation is accepted, the Commissioner shall—
+(10) Where the chairperson's recommendation is accepted, the chairperson shall—
 
 - (a) appoint the person recommended; and
 - (b) announce publicly that the appointment has been made.
 
-(11) Where the Commissioner's recommendation is declined, the following provisions shall apply:
+(11) Where the chairperson's recommendation is declined, the following provisions shall apply:
 
-- (a) the Governor-General in Council may direct the Commissioner to appoint a named person to the position:
+- (a) the Governor-General in Council may direct the chairperson to appoint a named person to the position:
 - (b) the Governor-General in Council shall not be required to comply with the preceding subsections of this section:
 - (c) notice of the making of an appointment pursuant to a direction under paragraph (a) shall be published in the *Gazette* as soon as practicable.
 
-(12) In deciding upon the person to be appointed as chief executive of a department, the Commissioner or the Governor-General in Council, as the case may be, shall have regard to the need to appoint a person who—
-
-- (a) can discharge the specific responsibilities placed on that chief executive; and
-- (b) will imbue the employees of the department with a spirit of service to the community; and
-- (c) will promote efficiency in the department; and
-- (d) will be a responsible manager of the department; and
-- (e) will maintain appropriate standards of integrity and conduct among the employees of the department; and
-- (f) will ensure that the department is a good employer; and
-- (g) will promote equal employment opportunities.
+(12) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 35(1): amended, on 18 July 2013, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(1): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 35(2): amended, on 18 July 2013, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(2): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 35(2)(b): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 35(3): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 35(4): substituted, on 19 December 1989, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 35(4)(a): amended, on 18 July 2013, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(4)(b): amended, on 18 July 2013, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(4AA): inserted, on 18 July 2013, by [section 30(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(4A): inserted, on 19 December 1989, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 35(4A): amended, on 18 July 2013, by [section 30(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(4B): inserted, on 19 December 1989, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 35(4B): amended, on 18 July 2013, by [section 30(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(5): substituted, on 19 December 1989, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 35(5): amended, on 18 July 2013, by [section 30(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(5): amended, on 18 July 2013, by [section 30(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(6): substituted, on 19 December 1989, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 35(7): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 35(8): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 35(9): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 35(10): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 35(11): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 35(11)(a): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 35(12): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 35(6): amended, on 18 July 2013, by [section 30(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(7): amended, on 18 July 2013, by [section 30(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(8): amended, on 18 July 2013, by [section 30(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(9): amended, on 18 July 2013, by [section 30(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(9): amended, on 18 July 2013, by [section 30(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(10): amended, on 18 July 2013, by [section 30(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(10): amended, on 18 July 2013, by [section 30(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(11): amended, on 18 July 2013, by [section 30(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(11)(a): amended, on 18 July 2013, by [section 30(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(12): repealed, on 18 July 2013, by [section 30(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -1096,13 +1279,17 @@ shall be established in respect of each vacancy.
 
 #### 36 Reappointment of chief executives
 
-(1) The Commissioner may recommend under [section 35(6)](#DLM129551) that the existing chief executive of a department be reappointed for a further term.
+(1) The Commissioner may recommend to the Minister that the existing chief executive of a department or departmental agency be reappointed for a further term.
+
+(1A) [Section 35(7) to (10)](#DLM129551) apply (with any necessary modifications) to the recommendation under subsection (1) as if it were a recommendation under section 35(6).
 
 (2) The Commissioner may make a recommendation under subsection (1) without first notifying the impending vacancy or examining other applicants or establishing a panel under [section 35(4)](#DLM129551).
 
 <details><summary>Amendment history</summary>
 
 - Section 36: substituted, on 19 December 1989, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 36(1): replaced, on 18 July 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 36(1A): inserted, on 18 July 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -1110,9 +1297,9 @@ shall be established in respect of each vacancy.
 
 #### 37 Appointment and reappointment of Government Statistician
 
-(1) Subject to [section 91](#DLM130380), the Government Statistician shall be appointed by the Commissioner in accordance with the provisions of this section.
+(1) The Government Statistician shall be appointed by the Commissioner in accordance with the provisions of this section.
 
-(2) Subject to subsection (5), the Commissioner shall appoint the Government Statistician after complying with subsections (2) to (5) and (12) of [section 35](#DLM129551).
+(2) Subject to subsection (5), the Commissioner shall appoint the Government Statistician after subsections (2) to (5) of [section 35](#DLM129551) have been complied with, and must announce publicly that the appointment has been made.
 
 (3) Nothing in subsections (6) to (11) of [section 35](#DLM129551) or in [section 36](#DLM129554) shall apply in respect of the appointment or reappointment of the Government Statistician.
 
@@ -1122,10 +1309,41 @@ shall be established in respect of each vacancy.
 
 <details><summary>Amendment history</summary>
 
+- Section 37(1): amended, on 18 July 2013, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 37(1): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 37(2): amended, on 18 July 2013, by [section 32(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 37(2): amended, on 18 July 2013, by [section 32(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 37(2): amended, on 18 July 2013, by [section 32(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 37(2): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 37(4): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 37(5): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+
+</details>
+
+<a id="DLM5485740"></a>
+
+#### 37A Transfer of chief executives
+
+(1) The Commissioner may recommend to the Minister that a chief executive of a department or departmental agency be transferred into a vacancy or an impending vacancy in the position of chief executive in—
+
+- (a) that department or departmental agency (as applicable); or
+- (b) another department or departmental agency.
+
+(2) [Section 35(7) to (10)](#DLM129551) apply (with any necessary modifications) to a recommendation under subsection (1) as if it were a recommendation under [section 35(6)](#DLM129551).
+
+(3) [Section 35(6) to (11)](#DLM129551) do not apply to a recommendation under subsection (1) if it relates to a transfer of a chief executive of a department or departmental agency into a vacancy or an impending vacancy in the position of Government Statistician.
+
+(4) Before making a recommendation under subsection (1), the Commissioner must—
+
+- (a) believe on reasonable grounds that the transfer would be in the public interest; and
+- (b) obtain the chief executive's agreement to the transfer; and
+- (c) consult the appropriate Ministers.
+
+(5) The Commissioner may make a recommendation under subsection (1) without notifying the vacancy or impending vacancy or examining other applicants or establishing a panel under [section 35(4)](#DLM129551).
+
+<details><summary>Amendment history</summary>
+
+- Section 37A: inserted, on 18 July 2013, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -1133,16 +1351,21 @@ shall be established in respect of each vacancy.
 
 #### 38 Conditions of employment of chief executives
 
+(1AA) The Commissioner has, except as expressly provided to the contrary in this Act, the rights, powers, and duties of an employer in relation to chief executives.
+
 (1) Every chief executive shall be appointed for a term of not more than 5 years.
 
 (2) Every chief executive shall be eligible for reappointment from time to time.
 
-(3) Except where specific conditions of employment for a chief executive are provided in this Act, the conditions of employment of a chief executive shall be determined in each case by agreement between the Commissioner and the chief executive, but the Commissioner shall obtain the agreement of the Prime Minister and the Minister of State Services to the conditions of employment before finalising those conditions of employment with the chief executive.
+(3) Except where specific conditions of employment for a chief executive are provided in this Act, the conditions of employment of a chief executive shall be determined in each case by agreement between the Commissioner and the chief executive, but the Commissioner must consult the Prime Minister and the Minister of State Services about the conditions of employment before finalising those conditions of employment with the chief executive.
 
 (4) In the case of the Government Statistician, the Commissioner shall not be required to obtain the agreement of the Prime Minister and the Minister of State Services before finalising the conditions of employment of the Government Statistician.
 
 <details><summary>Amendment history</summary>
 
+- Section 38(1AA): inserted, on 18 July 2013, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 38(3): amended, on 18 July 2013, by [section 34(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 38(3): amended, on 18 July 2013, by [section 34(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 38(3): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 38(4): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
@@ -1152,11 +1375,15 @@ shall be established in respect of each vacancy.
 
 #### 39 Removal from office
 
-The Commissioner may, with the agreement of the Governor-General in Council, for just cause or excuse, remove the chief executive of a department from office.
+(1) The Commissioner may, with the agreement of the Governor-General in Council, for just cause or excuse, remove the chief executive of a department or departmental agency from office.
+
+(2) The Commissioner must consult the chief executive of the host department before removing a chief executive of a departmental agency under subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 39: amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 39(1): amended, on 18 July 2013, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 39(1): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 39(2): inserted, on 18 July 2013, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -1169,22 +1396,38 @@ The Commissioner may, with the agreement of the Governor-General in Council, for
 - (a) there is a vacancy in the position of a chief executive; or
 - (b) a chief executive is absent from duty (from whatever cause arising) and that chief executive is unable to delegate his or her responsibilities under this Act to any other person under [section 41](#DLM129566),—
 
-all or any of the functions, powers, and duties of the chief executive or pertaining to the position may be exercised and performed by—
+all or any of the functions, duties, and powers of the chief executive or pertaining to the position may be exercised and performed by—
 
-- (c) a chief executive of another department; or
+- (c) a chief executive of another department or departmental agency; or
 - (d) *\[Repealed\]*
-- (e) an employee,—
+- (e) any person,—
 
-for the time being directed by the Commissioner to exercise and perform them, whether the direction has been given before the absence or vacancy occurs or while it continues.
+for the time being appointed by the Commissioner to exercise and perform them, whether the appointment has been made before the absence or vacancy occurs or while it continues.
 
-(2) No such direction and no acts done by any person acting pursuant to any such direction shall in any proceedings be questioned on the ground that the occasion for the direction had not arisen or had ceased, or on the ground that the person had not been appointed to the position of chief executive.
+(1A) Where a new department or departmental agency is to be established on a certain date, the Commissioner may appoint as an acting chief executive any person the Commissioner considers suitable to exercise and perform all or any of the functions, duties, and powers of the chief executive of that new department or departmental agency.
 
-(3) The Commissioner shall determine the conditions of employment that are to apply to any person directed under subsection (1) to exercise and perform any of the functions, powers, and duties of a chief executive.
+(1B) The position of an acting chief executive appointed under subsection (1A) ceases to exist on the date a chief executive of the new department or departmental agency takes office after being appointed under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md).
+
+(2) No such appointment and no acts done by any person acting pursuant to any such appointment shall in any proceedings be questioned on the ground that the occasion for the appointment had not arisen or had ceased, or on the ground that the person had not been appointed to the position of chief executive.
+
+(3) The Commissioner shall determine the conditions of employment that are to apply to any person appointed under subsection (1) or (1A) to exercise and perform any of the functions, duties, and powers of a chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Section 40(1): substituted, on 19 December 1989, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 40(1): amended, on 18 July 2013, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(1): amended, on 18 July 2013, by [section 36(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(1): amended, on 18 July 2013, by [section 36(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(1): amended, on 18 July 2013, by [section 36(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(1)(c): amended, on 18 July 2013, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 40(1)(d): repealed, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 40(1)(e): replaced, on 18 July 2013, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(1A): inserted, on 18 July 2013, by [section 36(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(1B): inserted, on 18 July 2013, by [section 36(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(2): amended, on 18 July 2013, by [section 36(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(3): amended, on 18 July 2013, by [section 36(7)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(3): amended, on 18 July 2013, by [section 36(7)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(3): amended, on 18 July 2013, by [section 36(7)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 40(3): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
@@ -1193,18 +1436,56 @@ for the time being directed by the Commissioner to exercise and perform them, wh
 
 #### 41 Delegation of functions or powers
 
-(1) The chief executive of a department may from time to time, either generally or particularly, delegate to any other person (being a chief executive or an employee) any of the functions or powers of the chief executive under this Act or any other Act, including functions or powers delegated to the chief executive under this Act or any other Act:
+(1) A Public Service chief executive may, either generally or particularly, delegate in writing to a person described in subsection (1A) or (2A) any of the functions or powers of the chief executive under this Act or any other Act (including functions or powers delegated to the chief executive under this Act or any other Act), except that—
 
-provided that the chief executive shall not delegate any functions or powers delegated to the chief executive by a Minister without the written consent of that Minister, or any functions or powers delegated to the chief executive by the Commissioner without the written consent of the Commissioner.
+- (a) the delegation of functions or powers delegated to the chief executive by a Minister requires the prior written approval of that Minister; and
+- (b) the delegation of functions or powers delegated to the chief executive by the Commissioner requires the prior written approval of the Commissioner.
 
-(2) In any case where the chief executive has, pursuant to subsection (1), delegated any functions or powers to any person, that person may, with the prior approval in writing of the chief executive, delegate such of those functions or powers as the chief executive approves to any other person (being an employee) or to the holder for the time being of any specified office in that department.
+(1A) The following persons may be a delegate under subsection (1) or a subdelegate under subsection (2):
 
-(3) Subject to any general or special directions given or conditions imposed by the chief executive, the person to whom any functions or powers are delegated under this section may exercise those functions or powers in the same manner and with the same effect as if they had been conferred on that person directly by this Act and not by delegation.
+- (a) another Public Service chief executive:
+- (b) a Public Service employee:
+- (c) an individual working in the Public Service as a contractor or as a secondee from elsewhere in the State services in relation to a function or power of the Public Service:
+- (d) the holder for the time being of any specified office in the Public Service.
+
+(2) A person to whom a function or power has been delegated under subsection (1) by a chief executive may, with the prior written approval of that chief executive, subdelegate the function or power to any other person described in subsection (1A).
+
+(2A) A Public Service chief executive may delegate under subsection (1) a clearly identified function or power to a person outside the Public Service (whether or not the person is within the State services), but only after—
+
+- (a) obtaining the appropriate Minister's prior written approval; and
+- (b) satisfying himself or herself that any potential conflicts of interest will be avoided or managed.
+
+(2B) However, a delegate described in subsection (2A) may not subdelegate the delegated power or function under subsection (2).
+
+(2C) A delegation described in subsection (2A) must be noted, with a description of how effectively the delegated function or power was performed or exercised,—
+
+- (a) in the case of a delegation made by the chief executive of a department, in the annual report of that department; or
+- (b) in the case of a delegation made by the chief executive of a departmental agency, in the annual report of that departmental agency.
+
+(2D) A delegate described in subsection (2A) must comply with the following obligations in relation to the performance of a delegated function or the exercise of a delegated power (in the same way as a delegate described in subsection (1A) must comply with them):
+
+- (a) all relevant statutory obligations; and
+- (b) all relevant obligations in a code of conduct set by the Commissioner under [section 57(2)](#DLM5478454).
+
+(2E) Any information held by a delegate described in subsection (2A) in relation to the performance of a delegated function or the exercise of a delegated power is, for the purposes of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (*see* [section 2(5)](../1982/156-official-information-act-1982.md#DLM64790) of that Act), deemed to be held by,—
+
+- (a) in the case of a delegation made by the chief executive of a department, that department; or
+- (b) in the case of a delegation made by the chief executive of a departmental agency, the host department of that departmental agency.
+
+(2F) In relation to the performance of a delegated function or the exercise of a delegated power, the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) and the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) apply to a delegate described in subsection (2A) as if the delegate were an organisation named in [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975.
+
+(3) Subject to any general or special directions given or conditions imposed by the chief executive, the person to whom any functions or powers are delegated under this section may exercise those functions or powers in the same manner, subject to the same restrictions, and with the same effect as if they had been conferred on that person directly by this Act and not by delegation.
 
 (4) The power of the chief executive to delegate under this section—
 
 - (a) is subject to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the chief executive's functions or powers; but
 - (b) shall not limit any power of delegation conferred on the chief executive by any other Act.
+
+(4A) Where a chief executive or a delegate of the chief executive uses a written document to inform any other person of an action taken by a delegate of the chief executive, the document must—
+
+- (a) state that the action was taken by a delegate of the chief executive; and
+- (b) give the delegate's name and office; and
+- (c) inform the other person that a copy of the instrument of delegation may be inspected at the chief executive's office.
 
 (5) Every person purporting to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
@@ -1214,10 +1495,17 @@ provided that the chief executive shall not delegate any functions or powers del
 
 <details><summary>Amendment history</summary>
 
-- Section 41(1): amended, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 41(1): amended, on 19 December 1989, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 41(1) proviso: amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 41(2): amended, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 41(1): replaced, on 18 July 2013, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 41(1A): inserted, on 18 July 2013, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 41(2): replaced, on 18 July 2013, by [section 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 41(2A): inserted, on 18 July 2013, by [section 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 41(2B): inserted, on 18 July 2013, by [section 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 41(2C): inserted, on 18 July 2013, by [section 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 41(2D): inserted, on 18 July 2013, by [section 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 41(2E): inserted, on 18 July 2013, by [section 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 41(2F): inserted, on 18 July 2013, by [section 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 41(3): amended, on 18 July 2013, by [section 37(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 41(4A): inserted, on 18 July 2013, by [section 37(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -1235,11 +1523,14 @@ provided that the chief executive shall not delegate any functions or powers del
 
 (1) The Commissioner shall be responsible to the appropriate Minister or appropriate Ministers for reviewing, either generally or in respect of any particular matter, the performance of each chief executive.
 
+(1A) When reviewing the performance of a chief executive of a departmental agency, the Commissioner must consult the chief executive of the host department.
+
 (2) In carrying out its functions under subsection (1), the Commissioner shall report to the appropriate Minister or appropriate Ministers on the manner and extent to which the chief executive is fulfilling all of the requirements imposed upon that chief executive, whether under this Act or otherwise.
 
 <details><summary>Amendment history</summary>
 
 - Section 43(1): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 43(1A): inserted, on 18 July 2013, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 43(2): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
@@ -1248,30 +1539,41 @@ provided that the chief executive shall not delegate any functions or powers del
 
 #### 44 Special provisions in relation to certain chief executives
 
-(1) Nothing in [sections 35](#DLM129551), [36](#DLM129554), [38](#DLM129558), [39](#DLM129560), [43](#DLM129572), and [91](#DLM130380) apply in respect of—
+(1) Nothing in [sections 35](#DLM129551), [36](#DLM129554), [38](#DLM129558), [39](#DLM129560), and [43](#DLM129572) applies in respect of—
 
-- (a) the Solicitor-General; or
-- (b) the Controller and Auditor-General; or
-- (c) the Commissioner of Police; or
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) the Director of the Government Communications Security Bureau; or
 - (e) the State Services Commissioner.
+
+(1A) Nothing in [sections 35](#DLM129551), [36](#DLM129554), [38](#DLM129558), and [39](#DLM129560) applies in respect of the Solicitor-General, and a review of the Solicitor-General's performance under [section 43](#DLM129572)—
+
+- (a) must only pertain to the Solicitor-General's responsibilities as the chief executive of a department; and
+- (b) must not pertain to the performance of the independent and constitutional functions of the Solicitor-General or the performance of persons assisting the Solicitor-General in the performance of those functions.
 
 (2) For the purposes of this Act, but subject to subsection (1),—
 
 - (a) the Solicitor-General shall be the chief executive of the Crown Law Office:
 - (b) *\[Repealed\]*
 - (c) the State Services Commissioner shall be the chief executive in respect of the State Services Commission:
-- (d) the Commissioner of Police is the chief executive of the New Zealand Police:
+- (d) *\[Repealed\]*
 - (e) the Director of the Government Communications Security Bureau is the chief executive of the Government Communications Security Bureau.
 
 <details><summary>Amendment history</summary>
 
+- Section 44(1): amended, on 18 July 2013, by [section 39(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 44(1): amended, on 18 July 2013, by [section 39(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 44(1)(a): repealed, on 18 July 2013, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 44(1)(b): repealed, on 18 July 2013, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 44(1)(c): repealed, on 18 July 2013, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 44(1)(d): substituted, on 2 April 2003, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 - Section 44(1)(e): added, on 2 April 2003, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 44(1A): inserted, on 18 July 2013, by [section 39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 44(2)(b): repealed, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 - Section 44(2)(c): amended, on 19 December 1989, pursuant to [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 44(2)(c): amended, on 19 December 1989, pursuant to [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 44(2)(d): substituted, on 1 October 2008, by [section 125](../2008/72-policing-act-2008.md#DLM1102365) of the Policing Act 2008 (2008 No 72).
+- Section 44(2)(d): repealed, on 18 July 2013, by [section 39(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 44(2)(e): added, on 2 April 2003, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 
 </details>
@@ -1302,11 +1604,11 @@ provided that the chief executive shall not delegate any functions or powers del
 
 #### 46 Object
 
-The object of this Part is to establish the shared responsibility of the Commissioner and the chief executives of departments of the Public Service for the development of senior leadership and management capability in the Public Service, so that there will be sufficient senior employees who are able to fill chief executive and other leadership and senior management positions in the Public Service.
+The object of this Part is to specify the Commissioner's responsibilities for developing senior leadership and management capability in the Public Service.
 
 <details><summary>Amendment history</summary>
 
-- Section 46: substituted, on 25 January 2005, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 46: replaced, on 18 July 2013, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -1314,41 +1616,28 @@ The object of this Part is to establish the shared responsibility of the Commiss
 
 #### 47 Responsibilities of Commissioner
 
-(1) The Commissioner is responsible for—
+(1) The Commissioner is responsible for developing and implementing a strategy for the development of senior leadership and management capability in the Public Service, which could include, for example, the flexible deployment of individuals to developmental roles in the Public Service (with the agreement of the individuals and the relevant chief executives).
 
-- (a) developing and promoting a strategy for the development of senior leaders and managers in the Public Service; and
-- (b) at the Commissioner's discretion, issuing guidance to chief executives of departments of the Public Service to assist them in developing senior leaders and managers in their departments; and
-- (c) establishing an executive leadership programme for selected employees in the Public Service that will provide training and development for those employees, so that those employees gain the ability to fill chief executive and other leadership and senior management positions in the Public Service.
-
-(2) In relation to the executive leadership programme, the Commissioner is responsible, in consultation with chief executives of departments of the Public Service, for—
-
-- (a) setting standards for the selection of employees in the Public Service to participate in the executive leadership programme; and
-- (b) approving the entry of employees in the Public Service to the executive leadership programme; and
-- (c) approving the development programme for each employee participating in the executive leadership programme, in consultation with the employee concerned.
-
-(3) Despite [section 33](#DLM129549), the Commissioner may request the chief executive of a department of the Public Service who is the employer of an employee selected for the executive leadership programme to make that employee available for the training and development necessary to give effect to the employee's development programme.
+(2) The Commissioner may promote the strategy to other agencies in the State services, and may invite employees in the State services to participate in initiatives under the strategy (with the agreement of the relevant chief executives).
 
 <details><summary>Amendment history</summary>
 
-- Section 47: substituted, on 25 January 2005, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 47: replaced, on 18 July 2013, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
 <a id="DLM129592"></a>
 
-#### 48 Responsibilities of Public Service chief executives
+#### 48 Responsibilities of chief executives
 
-(1) Each chief executive of a department of the Public Service is responsible for developing senior leadership and management capability in his or her department and in doing so must have regard to any guidance by the Commissioner under [section 47(1)(b)](#DLM129589).
+Each chief executive of a department or departmental agency is responsible for—
 
-(2) Each chief executive of a department of the Public Service must, in relation to the executive leadership programme,—
-
-- (a) co-operate with the Commissioner in making employees available for selection for the executive leadership programme; and
-- (b) comply with any reasonable request by the Commissioner under [section 47(3)](#DLM129589); and
-- (c) co-operate with the Commissioner, to the extent reasonable, to give effect to any secondment that the Commissioner proposes under [section 49](#DLM129595).
+- (a) developing senior leadership and management capability in the department or departmental agency; and
+- (b) assisting the Commissioner to fulfil the Commissioner's responsibilities under [section 47](#DLM129589).
 
 <details><summary>Amendment history</summary>
 
-- Section 48: substituted, on 25 January 2005, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 48: replaced, on 18 July 2013, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -1356,29 +1645,35 @@ The object of this Part is to establish the shared responsibility of the Commiss
 
 #### 49 Secondments
 
-(1) The Commissioner may arrange for the secondment of any employee selected for the executive leadership programme to a department of the Public Service or another organisation in the State services, subject to the agreement of the employee and the chief executives concerned, for the purpose of giving effect to any part of the development programme for that employee referred to in [section 47(2)(c)](#DLM129589).
+(1) The Commissioner may arrange for a State services employee to be seconded elsewhere in the State services (with the agreement of the employee and the relevant chief executives) for the purpose of developing senior leadership and management capability in the State services.
 
 (2) [Sections 60](#DLM129739), [61](#DLM129740), and [65](#DLM129755) do not apply to the secondment.
 
 <details><summary>Amendment history</summary>
 
 - Section 49: substituted, on 25 January 2005, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 49(1): replaced, on 18 July 2013, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
 <a id="DLM129598"></a>
 
-#### 50 Other organisations in State services
+#### 50 Key positions in Public Service
 
-(1) The Commissioner may promote the strategy for the development of senior leaders and managers developed for the Public Service under [section 47(1)(a)](#DLM129589) to organisations in the State services that are not part of the Public Service.
+(1) After consulting the chief executive of a department or departmental agency, the Commissioner may designate a position in the department or departmental agency that meets the criteria in subsection (2) as a key position.
 
-(2) The Commissioner may issue to organisations in the State services that are not part of the Public Service any guidance he or she has issued to chief executives of departments of the Public Service under [section 47(1)(b)](#DLM129589).
+(2) For the purposes of this section and [section 33(2)(a)](#DLM129549), **key position** means a position in a department or departmental agency that, in the opinion of the Commissioner, is key—
 
-(3) The Commissioner may, in consultation with the employee's chief executive, invite any employee in an organisation in the State services that is not part of the Public Service to participate in training and development activities provided for employees of Public Service departments.
+- (a) because of its potential to develop senior leaders; or
+- (b) because it is critical to the Public Service.
+
+(3) The Commissioner must publish a list of key positions on an Internet site maintained by or on behalf of the Commissioner.
+
+(4) A chief executive may only appoint an employee to a key position with the Commissioner's agreement.
 
 <details><summary>Amendment history</summary>
 
-- Section 50: substituted, on 25 January 2005, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 50: replaced, on 18 July 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -1444,9 +1739,119 @@ The object of this Part is to establish the shared responsibility of the Commiss
 
 <a id="DLM129718"></a>
 
-## Part 5 Personnel provisions
+## Part 5 Government workforce policy and personnel provisions
 
-<a id="DLM129719"></a>
+<details><summary>Amendment history</summary>
+
+- Part 5 heading: replaced, on 18 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5485783"></a>
+
+### Subpart 1 Government workforce policy
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 18 July 2013, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5485785"></a>
+
+#### 55A Commissioner's functions in relation to this subpart
+
+The Commissioner has the following functions in relation to this subpart:
+
+- (a) to provide advice and guidance to the State services (except Crown Research Institutes and their subsidiaries) on workforce matters; and
+- (b) to consider whether to draft and submit draft government workforce policy for ministerial approval as a Government Workforce Policy Statement; and
+- (c) to advise affected agencies on the operation of any Government Workforce Policy Statement; and
+- (d) to facilitate the operation of any Government Workforce Policy Statement in conjunction with affected agencies.
+
+<details><summary>Amendment history</summary>
+
+- Section 55A: inserted, on 18 July 2013, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5478489"></a>
+
+#### 55B Government workforce policy
+
+(1) The Commissioner may draft government workforce policy and, after consulting the affected agencies and any other parties that the Commissioner considers appropriate, submit it to the Minister for his or her consideration.
+
+(2) Government workforce policy must relate to workforce (including employment and workplace) matters for the purpose of fostering a consistent, efficient, and effective approach to such matters across the State sector.
+
+(3) Workforce matters may, without limitation, address (in relation to the affected agency or agencies)—
+
+- (a) the Government's expectations about the negotiation of collective agreements and individual employment agreements in the State services (being expectations that do not determine pay or conditions); and
+- (b) the development of workforce strategy.
+
+(4) Government workforce policy must specify the agency or agencies to which it applies, which may be any or all of the following:
+
+- (a) a department or departments:
+- (b) a Crown agent or Crown agents:
+- (c) an autonomous Crown entity or autonomous Crown entities.
+
+(5) The Minister may approve government workforce policy as a Government Workforce Policy Statement.
+
+(6) A Government Workforce Policy Statement is not a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) or the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 55B: inserted, on 18 July 2013, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5485789"></a>
+
+#### 55C Government Workforce Policy Statement: process
+
+(1) As soon as practicable after the Minister's approval under [section 55B(5)](#DLM5478489), the Commissioner must—
+
+- (a) send the Government Workforce Policy Statement to the affected agencies; and
+- (b) publish the Government Workforce Policy Statement on an Internet site maintained by, or on behalf of, the Commissioner.
+
+(2) A Government Workforce Policy Statement may be amended, revoked, or replaced in the same way as it may be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 55C: inserted, on 18 July 2013, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5485791"></a>
+
+#### 55D Government Workforce Policy Statement: implementation
+
+(1) A department must give effect to a Government Workforce Policy Statement.
+
+(2) A Crown agent must give effect to a Government Workforce Policy Statement.
+
+(3) An autonomous Crown entity must have regard to a Government Workforce Policy Statement.
+
+(4) Despite subsections (1) to (3), a Government Workforce Policy Statement may not—
+
+- (a) create, alter, or remove employment or other legal rights or obligations; or
+- (b) determine or alter the content of the law applying to employees or chief executives or the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 55D: inserted, on 18 July 2013, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5485793"></a>
+
+### Subpart 2 Personnel provisions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, on 18 July 2013, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5478449"></a>
 
 #### 56 General principles
 
@@ -1460,7 +1865,7 @@ The object of this Part is to establish the shared responsibility of the Commiss
 
 - (a) good and safe working conditions; and
 - (b) an equal employment opportunities programme; and
-- (c) the impartial selection of suitably qualified persons for appointment; and
+- (c) the impartial selection of suitably qualified persons for appointment (except in the case of ministerial staff); and
 - (d) recognition of—
   - (i) the aims and aspirations of the Maori people; and
   - (ii) the employment requirements of the Maori people; and
@@ -1477,37 +1882,48 @@ The object of this Part is to establish the shared responsibility of the Commiss
 <details><summary>Amendment history</summary>
 
 - Section 56(1): substituted, on 25 January 2005, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 56(2)(c): amended, on 18 July 2013, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 56(2)(f): substituted, on 25 January 2005, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 56(4): repealed, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
 </details>
 
-<a id="DLM129724"></a>
+<a id="DLM5478454"></a>
 
 #### 57 Commissioner may set minimum standards of integrity and conduct
 
 (1) The Commissioner may set minimum standards of integrity and conduct that are to apply in—
 
 - (a) the Public Service:
-- (b) all or any Crown entities:
+- (b) all or any Crown entities (except for tertiary education institutions and Crown Research Institutes and any of their subsidiaries):
+- (ba) companies named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5467798) of the Public Finance Act 1989:
 - (c) the Parliamentary Counsel Office:
 - (d) the Parliamentary Service.
 
 (2) The Commissioner may set those minimum standards by issuing a code of conduct and applying it to any agency referred to in subsection (1), by written notice to the agency.
 
-(3) A code may be applied to an agency referred to in subsection (1)(b) to (d) with any variations that the Commissioner thinks appropriate, taking into consideration the legal or commercial context of the agency.
+(3) The Commissioner may apply a code to any agency or agencies referred to in subsection (1), or to any particular persons or groups of persons undertaking particular functions in such an agency or agencies, with any variations that the Commissioner thinks appropriate in light of the legal, commercial, or operational context of the agency or agencies or of the persons or groups of persons.
+
+(4) The Commissioner's functions include providing advice and guidance to the State services (except Crown Research Institutes and their subsidiaries) on matters, or at times, that affect the integrity and conduct of those within the State services (including, for example, on the interpretation of relevant standards and on the application of a code of conduct in specific cases).
+
+1988 No 20 [ss 6(ha)](#DLM129446), [57C(2)](#DLM5478460)
 
 <details><summary>Amendment history</summary>
 
 - Section 57: substituted, on 25 January 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 57(1)(b): amended, on 18 July 2013, by [section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 57(1)(ba): inserted, on 18 July 2013, by [section 46(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 57(3): replaced, on 18 July 2013, by [section 46(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 57(4): inserted, on 18 July 2013, by [section 46(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 57 compare note: inserted, on 18 July 2013, by [section 46(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
-<a id="DLM129727"></a>
+<a id="DLM5478456"></a>
 
 #### 57A Agencies must comply with minimum standards except in particular circumstances
 
-(1) An agency (including its employees) must comply with any standards that apply to it under [section 57](#DLM129724).
+(1) An agency (including its employees and individuals working as contractors or secondees in relation to a function, duty, or power of the agency) must comply with any standards that apply to it under [section 57](#DLM129724).
 
 (2) However, an agency referred to in [section 57(1)(b) to (d)](#DLM129724) may derogate from a particular standard if the agency has—
 
@@ -1519,10 +1935,11 @@ The object of this Part is to establish the shared responsibility of the Commiss
 <details><summary>Amendment history</summary>
 
 - Section 57A: inserted, on 25 January 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 57A(1): amended, on 18 July 2013, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
-<a id="DLM129729"></a>
+<a id="DLM5478458"></a>
 
 #### 57B Breaches of minimum standards
 
@@ -1534,115 +1951,163 @@ The Commissioner may advise the responsible Minister if, in the opinion of the C
 
 </details>
 
-<a id="DLM129731"></a>
+<a id="DLM5478460"></a>
 
 #### 57C Commissioner's powers when setting and enforcing minimum standards
 
 (1) The Commissioner may, when acting under [sections 57 to 57B](#DLM129724) in respect of any agency referred to in [section 57(1)(b) to (d)](#DLM129724), exercise the powers in [sections 7 to 9](#DLM129454) that the Commissioner may exercise in respect of departments, including the powers in [section 25](#DLM129500).
 
-(2) The Commissioner's powers include providing advice and guidance on matters like the interpretation of the standards and the application of a code of conduct in specific cases.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 57C: inserted, on 25 January 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 57C(2): repealed, on 18 July 2013, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
-<a id="DLM129733"></a>
+<a id="DLM5478462"></a>
 
 #### 58 Equal employment opportunities
 
-(1) *\[Repealed\]*
+(1) The Commissioner's functions include promoting, developing, and monitoring equal employment opportunities programmes and policies for the Public Service.
 
 (2) *\[Repealed\]*
 
-(3) For the purposes of [section 56](#DLM129719), an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect to the employment of any persons or group of persons.
+(3) For the purposes of this section and [section 56](#DLM129719), an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect to the employment of any persons or group of persons.
+
+1988 No 20 [s 6(g)](#DLM129446)
 
 <details><summary>Amendment history</summary>
 
-- Section 58(1): repealed, on 25 January 2005, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 58(1): replaced, on 18 July 2013, by [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 58(2): repealed, on 25 January 2005, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 58(3): amended, on 18 July 2013, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 58(3): amended, on 25 January 2005, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 58 compare note: inserted, on 18 July 2013, by [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
-<a id="DLM129736"></a>
+<a id="DLM5478467"></a>
 
 #### 59 Employees of departments
 
-(1) The chief executive of a department—
+(1) In relation to the functions, duties, and powers of a department, the chief executive of the department—
 
-- (a) may from time to time appoint such employees (including acting or temporary or casual employees) as the chief executive thinks necessary for the efficient exercise of the functions, duties, and powers of the department; and
-- (b) may, subject to any conditions of employment included in the employment agreement applying to the employee, at any time remove any employee from that employee's office or employment.
+- (a) may appoint such employees of the department (including acting, temporary, or casual employees) as the chief executive thinks necessary; and
+- (b) may, subject to any conditions of employment included in the employment agreement applying to an employee, at any time remove that employee from his or her office or employment; and
+- (c) has, except as expressly provided to the contrary in this Act, the rights, powers, and duties of an employer in respect of the employees of the department.
 
-(2) Unless expressly provided to the contrary in this Act, the chief executive shall have all the rights, duties, and powers of an employer in respect of the persons employed in the department for which the chief executive is responsible.
+(2) In relation to employees of a host department who perform the functions or duties or exercise the powers of a departmental agency, the chief executive of the host department is deemed by this subsection—
+
+- (a) to have delegated to the chief executive of the departmental agency the following rights, duties, and powers:
+  - (i) those described in subsection (1)(a), (b), and (c) and [section 69(a) and (c)](#DLM129770); and
+  - (ii) those described in [sections 60 to 64](#DLM5478469); and
+  - (iii) those described in [sections 82](#DLM130330) and [83](#DLM130332); and
+- (b) not to have those rights, duties, and powers in relation to those employees.
+
+(3) The chief executive of a departmental agency may exercise the rights, duties, and powers deemed to have been delegated to him or her under subsection (2) in the same manner, subject to the same restrictions, and with the same effect as if they had been conferred on him or her directly by this Act and not by delegation.
+
+(4) Appointments under subsection (1)(a) or (2)(a)(i) (except of ministerial staff) are provisional pending the outcome of any review under [section 65](#DLM5478483).
+
+(5) The chief executive of the department that is responsible for the employment of ministerial staff across all Ministers' offices must have regard to the wishes of the relevant Minister in relation to ministerial staff.
 
 <details><summary>Amendment history</summary>
 
-- Section 59(1)(b): substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 59: replaced, on 18 July 2013, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
-<a id="DLM129739"></a>
+<a id="DLM5478469"></a>
 
 #### 60 Appointments on merit
 
 A chief executive, in making an appointment under this Act, shall give preference to the person who is best suited to the position.
 
-<a id="DLM129740"></a>
+<a id="DLM5478470"></a>
 
 #### 61 Obligation to notify vacancies
 
 Where a chief executive of a department intends to fill a position that is vacant or is to become vacant in the department, the chief executive shall, wherever practicable, notify the vacancy or prospective vacancy in a manner sufficient to enable suitably qualified persons to apply for the position.
 
-<a id="DLM129741"></a>
+<a id="DLM5478471"></a>
 
-#### 61A Power to transfer employees
+#### 61A Restriction of redundancy payments in certain situations
 
-(1) Where the chief executive of a department at any time finds in respect of any duties being carried out by the department—
+(1) A Public Service employee who has received a notice of redundancy is not entitled to a redundancy payment if, before the employee's employment has ended, the employee either—
 
-- (a) that those duties are no longer to be carried out by the department; or
-- (b) that a greater number of persons is employed on those duties than is considered by the chief executive to be necessary for the efficient carrying out of those duties,—
+- (a) is offered and accepts another position in the State services (either in the employee's current department or elsewhere in the State services) that—
+  - (i) begins before, on, or immediately after the date on which the employee's current employment ends; and
+  - (ii) is on terms and conditions of employment (including redundancy and superannuation conditions) that are no less favourable; and
+  - (iii) is on terms that treat service within the State services as if it were continuous service; or
+- (b) is offered an **alternative position** in the State services (either in the employee's current department or elsewhere in the State services) that—
+  - (i) begins before, on, or immediately after the date on which the employee's current employment ends; and
+  - (ii) is a position with comparable duties and responsibilities to those of the employee's current position; and
+  - (iii) is in substantially the same general locality or a locality within reasonable commuting distance; and
+  - (iv) is on terms and conditions of employment (including redundancy and superannuation conditions) that are no less favourable; and
+  - (v) is on terms that treat service within the State services as if it were continuous service.
 
-all or any of the persons who are carrying out those duties may, subject to the relevant employment agreement, either—
+(2) [Sections 60](#DLM5478469), [61](#DLM5478470), and [65](#DLM5478483) do not apply in relation to the offer of an alternative position.
 
-- (c) be appointed by the chief executive to other positions in the same department; or
-- (d) be appointed by the chief executive of any other department to positions in that other department.
+(3) This section overrides [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000.
 
-(2) Nothing in [sections 60](#DLM129739), [61](#DLM129740), and [65](#DLM129755) shall apply in relation to any appointment made under this section.
-
-(3) Before making an appointment under this section, the chief executive responsible for the appointment shall consult with the employee about the proposed appointment.
-
-<details><summary>Amendment history</summary>
-
-- Section 61A: inserted, on 19 December 1989, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 61A(1): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-
-</details>
-
-<a id="DLM129745"></a>
-
-#### 61B Protection of conditions of employment upon transfer of duties
-
-(1) Where, as a result of the transfer of all or any of the duties of one department to another department, any employees of the department that was performing those duties before the transfer are to be transferred to another department to continue to perform substantially the same duties as they were performing before the transfer, the conditions of employment of such employees shall be no less favourable than those that the transferred employees were entitled to receive under the employment agreements applying to such employees at the date of the transfer.
-
-(2) Subsection (1) shall continue to apply to the conditions of employment of each transferred employee until such time as any of the conditions of employment that apply under the employment agreement applying to that employee at the date of the transfer are varied. The conditions of employment of each transferred employee shall, from the date of any such variation, be determined in accordance with the employment agreement applying to that employee in the department in which the transferred employee is then employed.
-
-(3) Nothing in subsection (1) shall continue to apply to any transferred employee who receives any subsequent appointment, whether within the department to which that employee was transferred or any other department.
+1988 No 20 [ss 30E](#DLM129523), [30F](#DLM129527), [61A](#DLM5478471), [61B(1)](#DLM5478474)
 
 <details><summary>Amendment history</summary>
 
-- Section 61B: substituted, on 15 May 1991, by section 6 of the State Sector Amendment Act 1991 (1991 No 31).
-- Section 61B(1): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 61B(2): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 61A: replaced, on 18 July 2013, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
-<a id="DLM129750"></a>
+<a id="DLM5485807"></a>
+
+#### 61AB Transitional provision relating to restriction of redundancy payments
+
+(1) The new redundancy-related sections do not apply until the expiry of 3 years after the commencement of this section.
+
+(2) The old redundancy-related sections continue to apply until immediately before the expiry of 3 years after the commencement of this section.
+
+(3) For the purposes of this section,—
+
+**new redundancy-related sections** means [sections 61A](#DLM5478471) and [61B](#DLM5478474) after their amendment by the [State Sector Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
+
+**old redundancy-related sections** means [sections 30C](#DLM129519), [30D](#DLM129521), [30E](#DLM129523), [30F](#DLM129527), [61A](#DLM5478471), and [61B](#DLM5478474) as they were in force immediately before their repeal by the [State Sector Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 61AB: inserted, on 18 July 2013, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5478474"></a>
+
+#### 61B Application of employee provisions to transfers of functions between Crown entities and departments
+
+(1) The following provisions apply both to a transfer of functions from a Crown entity to a department and to a transfer of functions from a department to a Crown entity:
+
+- (a) [sections 61A](#DLM5478471) and [61C](#DLM5478478):
+- (b) [sections 30H](#DLM129533), [30I](#DLM129536), and [61D](#DLM5485811) in so far as—
+  - (i) those sections relate to a collective employment agreement that binds the chief executive of the Crown entity or department before the transfer of the functions; and
+  - (ii) that collective employment agreement applies to an employee whose position in the Crown entity or department ceases to exist as a result of the transfer of functions.
+
+(2) The sections referred to in subsection (1) apply in respect of the Crown entity or department that functions are transferred from—
+
+- (a) as if any reference to Department A in those sections were a reference to that Crown entity or department; and
+- (b) with all other necessary modifications.
+
+1988 No 20 [s 30D](#DLM129521)
+
+<details><summary>Amendment history</summary>
+
+- Section 61B: replaced, on 18 July 2013, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5478478"></a>
 
 #### 61C Union coverage where department ceases to be part of Public Service
 
-When any department or part of any department ceases (other than as a result of its abolition) to be part of the Public Service, the union coverage arrangements that prevailed immediately before the date on which the department or the part of the department ceased to be part of the Public Service shall continue to apply to the employees of the department, or that part of it, for a period (not exceeding 12 months) to be agreed between—
+When any department or part of any department ceases (other than as a result of its disestablishment) to be part of the Public Service, the union coverage arrangements that prevailed immediately before the date on which the department or the part of the department ceased to be part of the Public Service shall continue to apply to the employees of the department, or that part of it, for a period (not exceeding 12 months) to be agreed between—
 
 - (a) the union or unions that had coverage of the employees while that department was part of the Public Service; and
 - (b) the Minister of State Services.
@@ -1650,10 +2115,39 @@ When any department or part of any department ceases (other than as a result of 
 <details><summary>Amendment history</summary>
 
 - Section 61C: inserted, on 19 December 1989, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 61C: amended, on 18 July 2013, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
-<a id="DLM129752"></a>
+<a id="DLM5485811"></a>
+
+#### 61D Application of collective agreements to employees following reorganisations
+
+(1) This section limits which employees may be bound by a collective agreement that—
+
+- (a) binds the chief executive of Department A before a transfer of functions from Department A to Department B and that, as a consequence of [sections 30H](#DLM129533) and [30I](#DLM129536), binds the chief executive of Department B after that transfer of functions (**collective agreement A**); or
+- (b) binds the chief executive of Department B before that transfer of functions (**collective agreement B**).
+
+(2) After that transfer of functions,—
+
+- (a) the only employees of Department B who are entitled to be bound by or enforce collective agreement A are those employees who are appointed to a position in Department B that has been established (whether or not previously existing in Department A) to enable Department B to perform the transferred functions; and
+- (b) the only employees of Department B who are entitled to be bound by or enforce collective agreement B are those employees who hold, or are appointed to, a position other than a position referred to in paragraph (a).
+
+(3) Subsection (2) does not bind an employee to a collective agreement, or entitle an employee to be bound by or enforce a collective agreement, if the employee would not otherwise be bound by, or be entitled to be bound by or enforce, that agreement.
+
+(4) This section limits which employees may be bound by collective agreements (including collective employment contracts), and the coverage of those agreements, under [Part 6](#DLM129760) of this Act and [sections 56(1)](../2000/24-employment-relations-act-2000.md#DLM59118), [57](../2000/24-employment-relations-act-2000.md#DLM59124), [62(3)](../2000/24-employment-relations-act-2000.md#DLM59143), [63(3)](../2000/24-employment-relations-act-2000.md#DLM59147), and [243](../2000/24-employment-relations-act-2000.md#DLM61491) of the Employment Relations Act 2000.
+
+(5) This section does not apply to a collective agreement to the extent that the parties agree otherwise.
+
+1988 No 20 [s 30G](#DLM129529)
+
+<details><summary>Amendment history</summary>
+
+- Section 61D: inserted, on 18 July 2013, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+
+</details>
+
+<a id="DLM5478480"></a>
 
 #### 62 Acting appointments
 
@@ -1663,7 +2157,7 @@ When any department or part of any department ceases (other than as a result of 
 
 1962 No 132 s 33
 
-<a id="DLM129753"></a>
+<a id="DLM5478481"></a>
 
 #### 63 Evidence of appointments
 
@@ -1673,13 +2167,13 @@ When any department or part of any department ceases (other than as a result of 
 
 1962 No 132 s 34
 
-<a id="DLM129754"></a>
+<a id="DLM5478482"></a>
 
 #### 64 Obligation to notify appointments
 
 The chief executive of a department shall notify to the employees within the department every appointment (other than that of an acting, temporary, or casual employee) made by the chief executive to an office or position in the department.
 
-<a id="DLM129755"></a>
+<a id="DLM5478483"></a>
 
 #### 65 Review of appointments
 
@@ -1696,17 +2190,17 @@ The chief executive of a department shall notify to the employees within the dep
 
 </details>
 
-<a id="DLM129758"></a>
+<a id="DLM5478486"></a>
 
-#### 66 Redundancy
+#### 66 Certain sections do not apply in relation to ministerial staff
+
+[Sections 60](#DLM5478469), [61](#DLM5478470), [64](#DLM5478482), and [65](#DLM5478483) do not apply in relation to ministerial staff.
 
 <details><summary>Amendment history</summary>
 
-- Section 66: repealed, on 19 December 1989, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 66: replaced, on 18 July 2013, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM129760"></a>
 
@@ -2117,13 +2611,13 @@ for negotiating under the [Employment Relations Act 2000](../2000/24-employment-
 
 <a id="DLM130128"></a>
 
-#### 77 Protection from liability
+#### 77 Immunity for education service chief executives and employees
 
-No chief executive and no other employee shall be personally liable for any liability of any institution in the education service or for any act done or omitted by the institution or by the chief executive or any other employee of the institution in good faith in pursuance or intended pursuance of the functions or powers of the institution or of the chief executive.
+Education service chief executives and employees are immune from liability in civil proceedings for good-faith actions or omissions in pursuance or intended pursuance of their duties, functions, or powers.
 
 <details><summary>Amendment history</summary>
 
-- Section 77: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 77: replaced, on 18 July 2013, by [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -2229,7 +2723,7 @@ No chief executive and no other employee shall be personally liable for any liab
 
 #### 77C Performance of teachers
 
-(1) The chief executive of the Ministry of Education may from time to time, with the agreement of the State Services Commissioner, prescribe matters that are to be taken into account by employers in assessing the performance of teachers.
+(1) The chief executive of the Ministry of Education may from time to time prescribe matters that are to be taken into account by employers in assessing the performance of teachers.
 
 (2) Before the chief executive of the Ministry of Education prescribes any matters under subsection (1), the chief executive of the Ministry shall consult with—
 
@@ -2245,7 +2739,7 @@ No chief executive and no other employee shall be personally liable for any liab
 <details><summary>Amendment history</summary>
 
 - Section 77C: inserted, on 1 October 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) of the State Sector Amendment Act 1989 (1989 No 67).
-- Section 77C(1): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment (No 2) Act 1989 (1989 No 136).
+- Section 77C(1): amended, on 18 July 2013, by [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 77C(2)(a): amended, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 77C(4): added, on 19 December 1989, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 77C(4): amended, on 17 May 2006, by [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
@@ -2755,7 +3249,7 @@ An employer in the State services may contribute to a superannuation scheme for 
 
 #### 85 Offence to attempt to influence Commissioner or chief executive
 
-(1) Every person commits an offence against this section who directly or indirectly solicits or endeavours to influence the Commissioner or any Commissioner or any chief executive or any other person or persons to whom the Commissioner or the chief executive has delegated powers under [section 23](#DLM129495) or [section 41](#DLM129566) with respect to decisions on the matters described in [section 5](#DLM129444) or [section 33](#DLM129549).
+(1) Every person commits an offence against this section who directly or indirectly solicits or endeavours to influence the Commissioner or any chief executive or any other person or persons to whom the Commissioner or the chief executive has delegated powers under [section 23](#DLM129495) or [section 41](#DLM129566) with respect to decisions on the matters described in [section 5](#DLM129444) or [section 33](#DLM129549).
 
 (2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $2,000.
 
@@ -2770,7 +3264,7 @@ An employer in the State services may contribute to a superannuation scheme for 
 <details><summary>Amendment history</summary>
 
 - Section 85 heading: amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 85(1): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 85(1): amended, on 18 July 2013, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 85(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 85(3): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 85(4): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
@@ -2780,13 +3274,15 @@ An employer in the State services may contribute to a superannuation scheme for 
 
 <a id="DLM130371"></a>
 
-#### 86 Protection from liability
+#### 86 Immunity for Public Service chief executives and employees
 
-No chief executive, or employee, shall be personally liable for any liability of the department, or for any act done or omitted by the department or by the chief executive or any employee of the department or of the chief executive in good faith in pursuance or intended pursuance of the functions or powers of the department or of the chief executive.
+(1) Public Service chief executives and employees are immune from liability in civil proceedings for good-faith actions or omissions in pursuance or intended pursuance of their duties, functions, or powers.
+
+(2) *See also* [section 6](../1950/54-crown-proceedings-act-1950.md#DLM261924) of the Crown Proceedings Act 1950.
 
 <details><summary>Amendment history</summary>
 
-- Section 86: amended, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 86: replaced, on 18 July 2013, by [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
 </details>
 
@@ -2834,18 +3330,13 @@ Unless in any case the context otherwise requires, and subject to the provisions
 
 #### 91 Transitional provisions for permanent heads
 
-(1) Except as provided in subsection (2), any person holding the position of a permanent head of a department of the Public Service under the State Services Act 1962 (not being an acting appointment) at the commencement of this Act shall be offered employment as the chief executive of that department for a period of not less than 2 years from the date of the commencement of this Act on terms and conditions of employment (other than tenure of office) no less favourable than the terms and conditions of employment applying immediately before the commencement of this Act in the position as a permanent head of a department.
+<details><summary>Amendment history</summary>
 
-(2) No person shall be entitled to be, but may be, appointed as a chief executive under subsection (1) for any period that would take that person's employment beyond their compulsory date of retirement as determined under the State Services Act 1962 immediately before the commencement of this Act.
+- Section 91: repealed, on 18 July 2013, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
-(3) Subsections (1) and (2) shall apply in relation to—
+</details>
 
-- (a) the person holding office immediately before the commencement of this Act (other than in an acting capacity) as Director of the Prime Minister's Office; and
-- (b) the person holding office immediately before the commencement of this Act (other than in an acting capacity) as the Secretary of the Cabinet,—
-
-as if they were each a permanent head of a department of the Public Service under the State Services Act 1962.
-
-(4) Nothing in [section 35](#DLM129551) shall apply to an appointment made under subsection (1).
+*\[Repealed\]*
 
 <a id="DLM130381"></a>
 
@@ -3703,19 +4194,13 @@ Pursuant to sections 30A and 30K of the State Sector Act 1988, His Excellency th
 
 **Order**
 
-<a id="DLM4440402"></a>
-
 #### 1 Title
 
 This order is the [State Sector (Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362109).
 
-<a id="DLM4440403"></a>
-
 #### 2 Commencement
 
 This order comes into force on 30 April 2012.
-
-<a id="DLM4440404"></a>
 
 #### 4 Application of consequential changes to references provisions
 
@@ -3739,13 +4224,9 @@ Pursuant to sections 30A, 30C, and 30K of the State Sector Act 1988, His Excelle
 
 **Order**
 
-<a id="DLM4584210"></a>
-
 #### 1 Title
 
 This order is the [State Sector (Ministry of Business, Innovation, and Employment) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md).
-
-<a id="DLM4584211"></a>
 
 #### 2 Commencement
 
@@ -3753,19 +4234,13 @@ This order is the [State Sector (Ministry of Business, Innovation, and Employmen
 
 (2) The rest of this order comes into force on 1 July 2012.
 
-<a id="DLM4584215"></a>
-
 #### 5 Application of employee provisions
 
 Sections 30E to 30G of the State Sector Act 1988 apply to the transfer of the functions of the former departments and ministries to the Ministry of Business, Innovation, and Employment.
 
-<a id="DLM4584216"></a>
-
 #### 6 Application of consequential changes to references provisions
 
 Sections 30H and 30I of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period of 24 months, beginning on 1 July 2012 and ending on 30 June 2014, after the transfer of the functions of the former departments and ministries to the Ministry of Business, Innovation, and Employment.
-
-<a id="DLM4584217"></a>
 
 #### 7 Transitional provision relating to 2012 Budget documents
 
@@ -3780,8 +4255,6 @@ Sections 30H and 30I of the State Sector Act 1988 apply to things coming into fo
 - (b) *Information Supporting the Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2013* (B.5A).
 
 (3) The statements of intent for 2012–2015 for the former departments and ministries must be taken to be the Statement of Intent for 2012–2015 for the Ministry of Business, Innovation, and Employment.
-
-<a id="DLM4584218"></a>
 
 #### 8 Transitional provision relating to Ministry of Consumer Affairs
 
@@ -3805,7 +4278,7 @@ Date of notification in *Gazette*: 17 May 2012.
 
 ### 1 General
 
-This is a reprint of the State Sector Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the State Sector Act 1988. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3846,6 +4319,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[State Sector Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) (2013 No 49)
+
 [State Sector (Ministry of Business, Innovation, and Employment) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) (SR 2012/91)
 
 [State Sector (Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362109) (SR 2012/54)
@@ -3864,10 +4339,6 @@ Research, Science, and Technology Act 2010 (2010 No 131): [section 18](../2010/1
 
 [State Sector (New Zealand Food Safety Authority) Order 2010](../../../secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md#DLM2894849) (SR 2010/93)
 
-Policing Act 2008 (2008 No 72): [section 125](../2008/72-policing-act-2008.md#DLM1102365)
-
-[State Sector Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/82-state-sector-amendment-act-2007.md) (2007 No 82)
-
 [State Sector (Department of Child, Youth and Family Services) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/128-state-sector-department-of-child-youth-and-family-services-order-2006.md) (SR 2006/128)
 
 Education Amendment Act 2006 (2006 No 19): [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
@@ -3877,8 +4348,6 @@ Public Records Act 2005 (2005 No 40): [section 67(1)](../2005/40-public-records-
 [State Sector Amendment Act (No 2) 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) (2004 No 114)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
-
-Employment Relations Amendment Act (No 2) 2004 (2004 No 86): [section 72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477)
 
 [State Sector (Department of Building and Housing) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/324-state-sector-department-of-building-and-housing-order-2004.md) (SR 2004/324)
 
