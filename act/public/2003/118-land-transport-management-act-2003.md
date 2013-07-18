@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2013-07-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 12 November 2003
 
@@ -244,6 +244,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (b) a department of State:
 - (c) a Crown entity (as defined in [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004):
 - (ca) an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of the Public Finance Act 1989:
+- (cb) a company named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989:
 - (d) a State enterprise (as defined in [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986):
 - (e) a local authority:
 - (f) a council-controlled organisation
@@ -429,6 +430,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **Police**: amended, on 1 October 2008, pursuant to [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 5(1) **public organisation** paragraph (c): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **public organisation** paragraph (ca): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) **public organisation** paragraph (cb): inserted, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 5(1) **public road controlling authority**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **public transport service**: replaced, on 13 June 2013, by [section 6(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **rail vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -5534,7 +5536,7 @@ If a matter or thing is continued with a specified effect by this Act, the matte
 
 ### 1 General
 
-This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 12 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management Act 2003. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -5574,6 +5576,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
 [Land Transport Management Amendment Act 2013](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662906) (2013 No 35)
 
