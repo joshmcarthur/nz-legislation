@@ -9,9 +9,9 @@ assent: "1995-09-25"
 
 # Radio New Zealand Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/52-radio-new-zealand-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/52/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/52-radio-new-zealand-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/52/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 25 September 1995
 
@@ -49,7 +49,7 @@ In this Act, unless the context otherwise requires,—
 
 **constitution** means the articles of association and the memorandum of association of the public radio company while the public radio company is registered under the Companies Act 1955, and the constitution of the public radio company when the public radio company is registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
-**Crown entity subsidiary** has the same meaning as in [section 8(2)](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004
+**Crown entity subsidiary** has the same meaning as in the second column of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
 
 **existing company** means the company that, at the commencement of this Act, is the State enterprise known as Radio New Zealand Limited
 
@@ -66,6 +66,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 2 **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 **shareholding Ministers**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **subsidiary**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -471,7 +472,7 @@ Every reference in any Act other than this Act to Radio New Zealand Limited shal
 
 ### 1 General
 
-This is a reprint of the Radio New Zealand Act 1995. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Radio New Zealand Act 1995. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -511,6 +512,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
