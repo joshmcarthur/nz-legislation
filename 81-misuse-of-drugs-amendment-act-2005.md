@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Misuse of Drugs Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/81/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/81-misuse-of-drugs-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/81/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 21 June 2005
 
@@ -519,157 +519,93 @@ If a person is detained under section [13A](../1978/65-misuse-of-drugs-amendment
 
 ## Part 3 Restricted substances
 
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356285"></a>
 
 #### 31 Interpretation
 
-In this Part, unless the context otherwise requires,—
-
-**advertising**—
-
-- (a) means any words, whether written, printed, or spoken, and any pictorial representation or design, used or appearing to be used to promote the sale of a substance (including, without limitation, any sign, publication, or leaflet); and
-- (b) includes any matter referred to in paragraph (a) that is represented in an electronic or digital medium
-
-**code of manufacturing practice** means a code of practice for the manufacturing of restricted substances issued or approved under section [63](#DLM356855)
-
-**distributor** means a person engaged in the business of selling restricted substances, otherwise than at retail only
-
-**enforcement officer** means an officer appointed under section [55](#DLM356843)
-
-**manufacturer** includes any company with which a manufacturer is associated within the meaning of [subpart YB](../2007/97-income-tax-act-2007.md#DLM1522997) of the Income Tax Act 2007
-
-**restricted substance** means a substance specified or described in Schedule [4](#DLM356877) that is not in a preparation, concentration, form, or use exempted from being a restricted substance by regulations made under this Part
-
-**retailer** means a person engaged in any business that includes the sale of restricted substances, at retail
-
-**sale**, in relation to a restricted substance, includes every method of disposition for valuable consideration, including, without limitation,—
-
-- (a) bartering; and
-- (b) offering or attempting to sell or having in possession for sale, or exposing, sending, or delivering for sale, or causing or allowing to be sold, offered, or exposed for sale; and
-- (c) retailing; and
-- (d) wholesaling
-
-**substance**—
-
-- (a) means any mixture, preparation, or article that is manufactured for the primary purpose of being administered, ingested, inhaled, or injected in order to induce a psychoactive response; but
-- (b) does not include any—
-  - (i) agricultural compound or veterinary medicine (as defined in section [2(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414583) of the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576)):
-  - (ii) controlled drug, controlled drug analogue, or precursor substance (as defined in section [2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the principal Act):
-  - (iii) dietary supplement (as defined in regulation [2(1)](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102114) of the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) (SR 1985/208)):
-  - (iv) food (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)):
-  - (v) *\[Repealed\]*
-  - (vi) herbal remedy (as defined in section [2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789)), medicine (as defined in section [3](../1981/118-medicines-act-1981.md#DLM54687) of that Act), or related product (as defined in section [94](../1981/118-medicines-act-1981.md#DLM56098) of that Act):
-  - (vii) liquor (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)):
-  - (viii) *\[Repealed\]*
-
-**supply** means distribute or give, but does not include sell.
-
 <details><summary>Amendment history</summary>
 
-- Section 31 **manufacturer**: amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 31 **manufacturer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 31 **substance** paragraph (b)(v): repealed, on 9 August 2011, by [section 15](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924308) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Section 31 **substance** paragraph (b)(viii): repealed, on 9 August 2011, by [section 15](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924308) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 31: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Functions of Expert Advisory Committee on Drugs under this Part
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356805"></a>
 
 #### 32 Functions of Expert Advisory Committee on Drugs under this Part
 
-The functions of the Expert Advisory Committee on Drugs (as established under section [5AA](../1975/116-misuse-of-drugs-act-1975.md#DLM436213) of the principal Act) in relation to this Part are—
+<details><summary>Amendment history</summary>
 
-- (a) to carry out evaluations of substances to assess whether they should be restricted substances; and
-- (b) to make recommendations to the Minister, in accordance with section [35(2)](#DLM356809), about—
-  - (i) whether a substance should or should not be restricted; and
-  - (ii) if in its view a substance should be a restricted substance, the kind of prescribed restrictions or requirements (if any) that it may be appropriate to attach to the substance; and
-- (c) to increase public awareness of the Committee's work in relation to restricted substances, by (for instance) the timely release of papers, reports, and recommendations.
+- Section 32: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-1975 No 116 s [5AA(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436213)
+</details>
 
 ### Scheduling restricted substances
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
 
 <a id="DLM356807"></a>
 
 #### 33 Amendment to Schedule 4
 
-(1) The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, amend Schedule [4](#DLM356877) by—
+<details><summary>Amendment history</summary>
 
-- (a) adding the name or description of any substance to Schedule [4](#DLM356877), in order that it become a restricted substance; or
-- (b) removing the name or description of any substance from Schedule [4](#DLM356877), in order that it no longer be a restricted substance.
+- Section 33: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-(2) An Order in Council made under subsection [(1)](#DLM356807) may not come into force except in accordance with a commencement order made under section [34](#DLM356808).
-
-(3) Sections [5 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 do not apply to an Order in Council made under subsection [(1)](#DLM356807).
-
-(4) The Governor-General may, by Order in Council,—
-
-- (a) amend the name or description of any restricted substance named or described in Schedule [4](#DLM356877), if the amendment is necessary for the purpose of making that name or description consistent with international scientific usage:
-- (b) update Schedule [4](#DLM356877), if the update is necessary for the purpose of clarifying content or correcting drafting errors.
-
-1975 No 116 s [4](../1975/116-misuse-of-drugs-act-1975.md#DLM436192)
+</details>
 
 <a id="DLM356808"></a>
 
 #### 34 Procedure for bringing Order in Council into force
 
-(1) Subject to subsection [(2)](#DLM356808), the Governor-General may, by Order in Council, make a commencement order bringing any Order in Council made under section [33(1)](#DLM356807) into force.
+<details><summary>Amendment history</summary>
 
-(2) The commencement order may be made only after the Order in Council made under section [33(1)](#DLM356807) has been approved by resolution of the House of Representatives.
+- Section 34: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-(3) A resolution of the House of Representatives approving an Order in Council made under section [33(1)](#DLM356807) may be made at any time after—
-
-- (a) the date that is 28 days after the date on which notice that the Order in Council has been made is given in the *Gazette* ; or
-- (b) if the *Gazette* notice is given during the period commencing on 24 December in one year and ending on 15 January in the following year, 15 February of that following year.
-
-(4) An Order in Council made under section [33(1)](#DLM356807) lapses if—
-
-- (a) a motion to approve the Order in Council is defeated; or
-- (b) no motion to approve the Order in Council is agreed to within 1 year of its date of making.
-
-1975 No 116 s [4A](../1975/116-misuse-of-drugs-act-1975.md#DLM436201)
+</details>
 
 <a id="DLM356809"></a>
 
 #### 35 Matters to which Minister must have regard before recommending Order in Council under section 33(1)
 
-(1) Before recommending to the Governor-General that an Order in Council be made under section [33(1)](#DLM356807), the Minister must, in respect of each substance referred to in the proposed Order in Council,—
+<details><summary>Amendment history</summary>
 
-- (a) consult with, and consider any recommendations made by, the Expert Advisory Committee on Drugs, about the substance; and
-- (b) have regard to the matters set out in subsection [(2)](#DLM356809).
+- Section 35: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-(2) The matters that the Minister must have regard to, and on which the Expert Advisory Committee on Drugs must make recommendations, are—
-
-- (a) the matters set out in section [4B(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436206) of the principal Act; and
-- (b) the following matters:
-  - (i) the purposes for which the substance is currently manufactured, advertised, imported, or sold (including, without limitation, whether it is being manufactured, advertised, imported, or sold as a psychoactive substance):
-  - (ii) the practicalities of imposing restrictions or requirements on the substance and the ability to enforce those restrictions and requirements:
-  - (iii) the extent to which the substance is subject to regulation or control under any other enactment:
-  - (iv) the risk of increasing the abuse of the substance due to increased awareness or knowledge of the substance's abuse potential if it is made a restricted substance:
-  - (v) the risk of encouraging persons to use more dangerous substitutes in place of the substance:
-  - (vi) whether alternatives to restrictions or requirements imposed on the substance are available and are likely to be effective in reducing the risks or harm resulting from abuse of the substance.
-
-(3) For the purposes of subsection [(2)](#DLM356809), section [4B(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436206) of the principal Act applies as if every reference to “drug” were a reference to a “substance” (as defined in this Part).
-
-1975 No 116 s [4B](../1975/116-misuse-of-drugs-act-1975.md#DLM436206)
+</details>
 
 ### Sale and supply restrictions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
 
 <a id="DLM356811"></a>
 
 #### 36 Restriction on selling restricted substances to persons under 18 years
 
-(1) No person may sell a restricted substance to a person who is under the age of 18 years.
-
-(2) Every person who contravenes subsection [(1)](#DLM356811) commits an offence and is liable on conviction to a fine not exceeding $2,000.
-
-1990 No 108 s [30(1)](../1990/108-smoke-free-environments-act-1990.md#DLM224315)
-
 <details><summary>Amendment history</summary>
 
-- Section 36(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
@@ -677,38 +613,19 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 37 Defence to charge of selling restricted substance to person under 18 years
 
-(1) It is a defence to a charge in respect of a contravention of section [36(1)](#DLM356811) if the person charged proves—
+<details><summary>Amendment history</summary>
 
-- (a) that the contravention occurred without his or her knowledge; and
-- (b) that he or she took reasonable precautions and exercised due diligence in order to prevent the contravention of that section.
+- Section 37: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-(2) A person has the defence in subsection [(1)](#DLM356812) if he or she proves that he or she—
-
-- (a) sighted an evidence of age document (within the meaning of section [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)) for the person to whom the restricted substance was sold, indicating that the person was of or over the age of 18 years; and
-- (b) reasonably believed that the evidence of age document—
-  - (i) was valid; and
-  - (ii) related to the person to whom the restricted substance was sold.
-
-(3) Subsection [(2)](#DLM356812) does not affect the generality of subsection [(1)](#DLM356812).
-
-(4) It is not a defence to a charge in respect of a contravention of section [36(1)](#DLM356811)
-
-- (a) that the person to whom the restricted substance was sold was buying it for or on behalf of, or as agent for, a person of or over the age of 18 years; or
-- (b) that the person charged believed on reasonable grounds that the person to whom the restricted substance concerned was sold was buying it for or on behalf of, or as agent for, a person of or over the age of 18 years.
-
-1990 No 108 s [30(2)](../1990/108-smoke-free-environments-act-1990.md#DLM224315)--(3)
+</details>
 
 <a id="DLM356813"></a>
 
 #### 38 Restriction on persons under 18 years selling restricted substances
 
-(1) No person may sell a restricted substance unless that person is of or over the age of 18 years.
-
-(2) Every person who contravenes subsection [(1)](#DLM356813) commits an offence and is liable on conviction to a fine not exceeding $2,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 38(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 38: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
@@ -716,22 +633,9 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 39 Restriction on supplying restricted substances to persons under 18 years
 
-(1) No person may supply a restricted substance to a person—
-
-- (a) who is under the age of 18 years; or
-- (b) with the intention that it be supplied (directly or indirectly) to a person who is under the age of 18 years.
-
-(2) Every person who contravenes subsection [(1)](#DLM356814) commits an offence and is liable on conviction to a fine not exceeding $2,000.
-
-(3) Nothing in subsections [(1)](#DLM356814) or [(2)](#DLM356814) applies to a person who is acting in pursuance of a duty, function, or power under this Part or any other enactment.
-
-(4) Subsection [(1)](#DLM356814) applies irrespective of any liability that may attach to a person who has sold the restricted substance concerned to any other person.
-
-1990 No 108 s [30AA(1)](../1990/108-smoke-free-environments-act-1990.md#DLM224318), [(5)](../1990/108-smoke-free-environments-act-1990.md#DLM224318)
-
 <details><summary>Amendment history</summary>
 
-- Section 39(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 39: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
@@ -739,35 +643,19 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 40 Defence to charge of supplying restricted substance to person under 18 years
 
-(1) It is a defence to a charge in respect of a contravention of section [39(1)](#DLM356814) if the person charged proves that he or she had no reasonable grounds to suspect that the person to whom he or she supplied the restricted substance was under. the age of 18 years.
+<details><summary>Amendment history</summary>
 
-(2) A person has the defence in subsection [(1)](#DLM356815) if he or she proves that he or she—
+- Section 40: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-- (a) sighted an evidence of age document (within the meaning of section [2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)) for the person to whom the restricted substance was supplied, indicating that the person was of or over the age of 18 years; and
-- (b) reasonably believed that the evidence of age document—
-  - (i) was valid; and
-  - (ii) related to the person to whom the restricted substance was supplied.
-
-(3) Subsection [(2)](#DLM356815) does not affect the generality of subsection [(1)](#DLM356815).
-
-(4) It is not a defence to a charge in respect of a contravention of section [39(1)](#DLM356814)—
-
-- (a) that the person being supplied was acquiring the restricted substance concerned for or on behalf of, or as agent for, a person of or over the age of 18 years; or
-- (b) that the person charged believed on reasonable grounds that the person being supplied was acquiring the restricted substance concerned for or on behalf of, or as agent for, a person of or over the age of 18 years.
-
-1990 No 108 s [30AA(2)](../1990/108-smoke-free-environments-act-1990.md#DLM224318)--(4)
+</details>
 
 <a id="DLM356816"></a>
 
 #### 41 Restriction on place of sale or supply of restricted substances
 
-(1) No person may sell or supply a restricted substance to which a prescribed restriction relating to place of sale or supply applies from a place or premises that do not comply with that restriction.
-
-(2) Every person who contravenes subsection [(1)](#DLM356816) commits an offence and is liable on conviction to a fine not exceeding $2,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 41(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 41: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
@@ -775,203 +663,153 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 42 Restriction on free of charge distribution and rewards of restricted substances
 
-(1) No manufacturer, distributor, importer, or retailer of any restricted substance may—
-
-- (a) distribute a restricted substance free of charge; or
-- (b) supply a restricted substance to a person free of charge for subsequent distribution; or
-- (c) in the case of a retailer, supply a restricted substance to a person free of charge for the purpose of that retailer's business.
-
-(2) No manufacturer, distributer, importer, or retailer of any restricted substance may—
-
-- (a) offer any gift or cash rebate, or the right to participate in any contest, lottery, or game, to the purchaser of a restricted substance in consideration for the purchase of that restricted substance, or to any person in consideration for the provision of evidence of a purchase of that kind; or
-- (b) offer, to any retailer, a gift or cash rebate, or the right to participate in any contest, lottery, or game, as an inducement or reward in relation to—
-  - (i) the purchase or sale of restricted substances by that retailer; or
-  - (ii) the advertising of restricted substances inside that retailer's place of business; or
-  - (iii) the display of restricted substances in a particular part of that retailer's place of business.
-
-(3) Nothing in subsection [(2)](#DLM356817) applies in respect of any payment or reward to any person who purchases or attempts to purchase a restricted substance—
-
-- (a) with the authority of the Director-General of Health, the Commissioner of Police, or some other person authorised for the purpose by the Director-General or the Commissioner; and
-- (b) for the purpose of monitoring compliance with the provisions of this Part.
-
-(4) Every person who contravenes subsection [(1)](#DLM356817) or [(2)](#DLM356817) commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $5,000; and
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
-
-1990 No 108 s [28](../1990/108-smoke-free-environments-act-1990.md#DLM224305)
-
 <details><summary>Amendment history</summary>
 
-- Section 42(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 42: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Advertising restrictions and requirements
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356819"></a>
 
 #### 43 Restrictions and requirements relating to advertising restricted substances
 
-(1) No person may advertise a restricted substance—
-
-- (a) on television; or
-- (b) on radio; or
-- (c) in any newspaper or other periodical publication printed and published in New Zealand; or
-- (d) on or in any other medium prescribed in regulations made under this Part.
-
-(2) No person may advertise a restricted substance to which a prescribed restriction relating to advertising applies in a way that does not comply with that restriction.
-
-(3) Every person who advertises a restricted substance to which a prescribed requirement relating to advertising applies must advertise the restricted substance in a way that complies with that requirement.
-
-(4) Every person who contravenes subsection [(1)](#DLM356819), [(2)](#DLM356819), or [(3)](#DLM356819) commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $5,000; and
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 43(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Labelling restrictions and requirements
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356821"></a>
 
 #### 44 Restrictions and requirements relating to labelling restricted substances
 
-(1) No person may sell or supply a restricted substance to which a prescribed restriction relating to labelling applies with a label that does not comply with that restriction.
-
-(2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to labelling applies must sell or supply the restricted substance with a label that complies with that requirement.
-
-(3) Every person who contravenes subsection [(1)](#DLM356821) or [(2)](#DLM356821) commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $5,000; and
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
-
-1990 No 108 s [32(1)](../1990/108-smoke-free-environments-act-1990.md#DLM224335)
-
 <details><summary>Amendment history</summary>
 
-- Section 44(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 44: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Packaging restrictions and requirements
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356823"></a>
 
 #### 45 Restrictions and requirements relating to packaging restricted substances
 
-(1) No person may sell or supply a restricted substance to which a prescribed restriction relating to packaging applies in a package that does not comply with that restriction.
-
-(2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to packaging applies must sell or supply the restricted substance in a package that complies with that requirement.
-
-(3) Every person who contravenes subsection [(1)](#DLM356823) or [(2)](#DLM356823) commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $5,000; and
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 45(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 45: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Health warning requirements
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356825"></a>
 
 #### 46 Requirement relating to health warning
 
-(1) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to a health warning applies must sell or supply the restricted substance with the necessary health warning required to comply with that requirement.
-
-(2) Every person who contravenes subsection [(1)](#DLM356825) commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $5,000; and
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 46(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 46: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Signage requirements
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356827"></a>
 
 #### 47 Requirement to display signage
 
-(1) Every person who sells a restricted substance to which a prescribed requirement relating to signage applies must display the signage required to comply with that requirement.
-
-(2) Every person who contravenes subsection [(1)](#DLM356827) commits an offence and is liable on conviction to a fine not exceeding $2,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 47(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 47: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Quantity, dosage, form, and serving restrictions and requirements
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356829"></a>
 
 #### 48 Restrictions and requirements relating to quantity, dosage, form, or serving of restricted substances
 
-(1) No person may sell or supply a restricted substance to which a prescribed restriction relating to quantity, dosage, form, or serving applies in a quantity, dose, form, or serving that does not comply with that restriction.
-
-(2) Every person who sells or supplies a restricted substance in relation to which a prescribed requirement relating to quantity, dosage, form, or serving applies must sell or supply the restricted substance in a quantity, dose, form, or serving that complies with that requirement.
-
-(3) Every person who contravenes subsection [(1)](#DLM356829) or [(2)](#DLM356829) commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $5,000; and
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 48(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 48: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Storage and display restrictions and requirements
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356831"></a>
 
 #### 49 Restrictions and requirements relating to storage and display of restricted substances
 
-(1) No person who sells or supplies a restricted substance to which a prescribed restriction relating to storage or display applies may store or display the restricted substance in a way that does not comply with that restriction.
-
-(2) Every person who sells or supplies a restricted substance to which a prescribed requirement relating to storage or display applies must store or display the restricted substance in a way that complies with that requirement.
-
-(3) Every person who contravenes subsection [(1)](#DLM356831) or [(2)](#DLM356831) commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $5,000; and
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 49(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 49: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Manufacturing requirement
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356833"></a>
 
 #### 50 Requirement to manufacture restricted substances in accordance with code of practice
 
-(1) Every person who manufactures a restricted substance to which a code of manufacturing practice applies must manufacture the restricted substance in accordance with that code.
-
-(2) Every person who contravenes subsection [(1)](#DLM356833) commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $5,000; and
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 50(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 50: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
@@ -979,199 +817,99 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 51 Restriction on import of restricted substances
 
-(1) No person may import into New Zealand a restricted substance to which a code of manufacturing practice applies unless the restricted substance meets or exceeds the minimum standards established by the code.
-
-(2) Every person who contravenes subsection [(1)](#DLM356834) commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $5,000; and
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 51(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 51: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Recall
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356836"></a>
 
 #### 52 Recall of restricted substances in certain circumstances
 
-(1) The Minister may, for the purpose of protecting the public, issue an order of the kind referred to in subsection [(2)](#DLM356836) (a **recall order**) to any manufacturer, importer, or seller of any restricted substance.
-
-(2) The recall order is an order directing the recall of any restricted substance or requiring the destruction of any restricted substance because the restricted substance is—
-
-- (a) unsound or unfit for human consumption; or
-- (b) damaged, deteriorated, or perished; or
-- (c) contaminated with any poisonous, deleterious, or injurious substance.
-
-(3) A manufacturer, importer, or seller must,—
-
-- (a) on receipt of a recall order, advise the Minister of the details of the manner in which that person proposes to comply with the order; and
-- (b) when the recall order has been complied with, give written notice of that fact to the Minister.
-
-(4) Every person who fails to comply, in any respect, with any of the provisions of this section or any order issued under this section commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $5,000; or
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
-
-1981 No 45 s [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 52(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 52: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Record-keeping requirement
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356839"></a>
 
 #### 53 Requirement to keep records relating to restricted substances
 
-(1) Every person who, in the course of any business, imports, prepares, processes, manufactures, packs, stores, carries, delivers, or sells any restricted substance, must—
-
-- (a) keep, in some place of security at that person's place of business, any records required to be kept by that person by any regulations made under this Part; and
-- (b) retain those records for the period of time prescribed in the regulations.
-
-(2) Every person who fails to comply with subsection [(1)](#DLM356839) commits an offence and is liable on conviction,—
-
-- (a) in the case of an individual, to a fine not exceeding $5,000; or
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
-
-1981 No 45 s [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 53(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 53: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Certain persons prohibited from selling or manufacturing restricted substances
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356841"></a>
 
 #### 54 Certain persons prohibited from selling or manufacturing restricted substances
 
-(1) This section applies if a person has been convicted of any offence under this Part and, within 2 years of being sentenced for that offence, he or she is convicted of another offence or offences under this Part.
-
-(2) If this section applies, the court imposing the sentence for the second or subsequent offence may (in addition to any sentence it might impose and any other order in the nature of a penalty it might make) make an order—
-
-- (a) prohibiting any or all of the following:
-  - (i) the sale of any restricted substances by or on behalf of the person:
-  - (ii) the sale of any restricted substances at the place or premises at which the second or subsequent offence occurred:
-  - (iii) the manufacture of any restricted substances by or on behalf of the person:
-  - (iv) the manufacture of any restricted substances at the place or premises at which the second or subsequent offence occurred; or
-- (b) prohibiting any or all of the following:
-  - (i) the sale of restricted substances of a stated kind by or on behalf of the person:
-  - (ii) the sale of restricted substances of a stated kind in the premises or at the place in which the second or subsequent offence occurred:
-  - (iii) the manufacture of restricted substances of a stated kind by or on behalf of the person:
-  - (iv) the manufacture of restricted substances of a stated kind in the premises or at the place in which the second or subsequent offence occurred; or
-- (c) imposing any conditions or restrictions (or both) it thinks fit on any or all of the following:
-  - (i) the sale of restricted substances by or on behalf of the person:
-  - (ii) the sale of restricted substances at the premises or place at which the second or subsequent offence occurred:
-  - (iii) the manufacture of restricted substances by or on behalf of the person:
-  - (iv) the manufacture of restricted substances at the premises or place at which the second or subsequent offence occurred.
-
-(3) The order must state—
-
-- (a) the date it takes effect (which may be the date on which it is made or a later date); and
-- (b) the date it expires (which must be a date at least 4 weeks and no more than 3 months after the date it takes effect).
-
-(4) Every person who contravenes an order made under subsection [(2)](#DLM356841) commits an offence.
-
-(5) Every person who commits an offence under subsection [(4)](#DLM356841) is liable on conviction to a fine not exceeding $2,000.
-
-1990 No 108 s [30AB](../1990/108-smoke-free-environments-act-1990.md#DLM224320)
-
 <details><summary>Amendment history</summary>
 
-- Section 54(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Enforcement officers
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356843"></a>
 
 #### 55 Enforcement officers
 
-(1) The Director-General of Health may appoint enforcement officers to enforce this Part.
+<details><summary>Amendment history</summary>
 
-(2) A person appointed as an enforcement officer may be a person appointed by name or may be the holder for the time being of a particular position.
+- Section 55: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-(3) A person appointed under subsection [(1)](#DLM356843) is not by virtue of that appointment alone—
-
-- (a) an officer or employee of the Public Service; or
-- (b) a person to whom the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies.
-
-(4) The Director-General of Health must not appoint a person under subsection [(1)](#DLM356843) unless the Director-General is satisfied that he or she is suitably qualified and trained and is a fit and proper person for appointment as an enforcement officer.
-
-(5) The Director-General of Health may do any or all of the following:
-
-- (a) appoint persons to enforce only some of the provisions of this Part:
-- (b) appoint persons to exercise only some of the powers given to enforcement officers by this Part:
-- (c) appoint persons subject to limitations or restrictions on their exercise of enforcement powers.
-
-(6) Every enforcement officer must have an instrument of appointment identifying the holder as an enforcement officer appointed under this section.
-
-(7) An enforcement officer's instrument of appointment must state—
-
-- (a) that he or she is appointed to enforce—
-  - (i) all the provisions of this Part; or
-  - (ii) only stated provisions of this Part; or
-  - (iii) all the provisions of this Part other than certain stated provisions; and
-- (b) that he or she is appointed to exercise—
-  - (i) all enforcement powers; or
-  - (ii) only stated enforcement powers; or
-  - (iii) all enforcement powers other than certain stated powers; and
-- (c) all limitations and restrictions (if any) imposed under subsection [(5)(c)](#DLM356843) on his or her exercise of enforcement powers.
-
-1990 No 108 s [14](../1990/108-smoke-free-environments-act-1990.md#DLM223954)
+</details>
 
 ### Enforcement powers
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
 
 <a id="DLM356845"></a>
 
 #### 56 Entry and inspection for purposes of ensuring compliance with this Part
 
-(1) An enforcement officer or a constable may enter a place, if he or she believes there is a restricted substance in that place, to—
-
-- (a) find out whether this Part is being complied with in relation to that restricted substance:
-- (b) find out the extent to which this Part is not being complied with in relation to that restricted substance:
-- (c) exercise the powers given by section [58](#DLM356847).
-
-(2) Subsection [(1)](#DLM356845) does not apply to a dwellinghouse or other residential accommodation.
-
-(3) An enforcement officer or a constable who enters a place under subsection [(1)](#DLM356845) may do any or all of the following things:
-
-- (a) inspect the place:
-- (b) take photographs or videos of the place:
-- (c) copy any documents or records (of any kind) relating to a restricted substance:
-- (d) exercise the powers given by section [58](#DLM356847):
-- (e) inspect any article or material (for example, advertising material and display signage) in relation to which a restriction or requirement is imposed by or under this Part.
-
-(4) Nothing in subsection [(2)](#DLM356845) prevents an enforcement officer or a constable from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection [(3)](#DLM356845)—
-
-- (a) under authority given by or under an enactment (including another section of this Part); or
-- (b) with the occupier's consent.
-
-(5) An enforcement officer or a constable who is exercising powers under this section in respect of or in a place, must,—
-
-- (a) if a person in charge of the place is present on initial entry, identify himself or herself to the person in charge as an enforcement officer or a constable; and
-- (b) in the case of an enforcement officer who is asked by a person in charge to do so, produce to the person evidence of identity, his or her instrument of appointment as an enforcement officer, or both; and
-- (c) explain to that person that the authority to enter is under this section.
-
-1990 No 108 s [41A](../1990/108-smoke-free-environments-act-1990.md#DLM224718)
-
 <details><summary>Amendment history</summary>
 
-- Section 56(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 56(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 56(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 56(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 56(5)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 56: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
@@ -1179,47 +917,9 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 57 Powers of entry and inspection if reasonable grounds to believe offence committed under this Part
 
-(1) An enforcement officer or a constable may enter a place if he or she has reasonable grounds to believe that—
-
-- (a) there is a restricted substance in that place; and
-- (b) an offence has been, is being, or will be committed under this Part in relation to that restricted substance in that place.
-
-(2) Subsection [(1)](#DLM356846) does not apply to a dwellinghouse or other residential accommodation.
-
-(3) An enforcement officer or a constable who enters a place under subsection [(1)](#DLM356846) may do any or all of the following things:
-
-- (a) inspect the place:
-- (b) take photographs or videos of the place:
-- (c) seize any restricted substance, document or record (of any kind), or other article relating to a restricted substance (for example, any advertising or labelling material):
-- (d) copy any documents or records (of any kind) relating to the restricted substance:
-- (e) exercise the powers given by section [58](#DLM356847).
-
-(4) Nothing in subsection [(2)](#DLM356846) prevents a constable from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection [(3)](#DLM356846)—
-
-- (a) with the consent of an occupier; or
-- (b) under authority given by or under an enactment (including another section of this Part, for example, pursuant to a warrant issued under subsection [(5)](#DLM356846)).
-
-(5) A District Court Judge may issue to a constable a warrant to enter any part of a dwellinghouse or other residential accommodation, if satisfied that there are reasonable grounds for believing that—
-
-- (a) there is a restricted substance in the dwellinghouse or residential accommodation; and
-- (b) an offence has been, is being, or will be committed under this Part in relation to that restricted substance in that dwellinghouse or residential accommodation.
-
-(6) A warrant issued under subsection [(5)](#DLM356846) must state a period during which the warrant may be executed, which must not exceed 14 days from the date of its issue.
-
-(7) An enforcement officer or a constable exercising powers under this section in respect of or in a place must,—
-
-- (a) if a person in charge of the place is present on initial entry, identify himself or herself to the person in charge as an enforcement officer or a constable; and
-- (b) in the case of an enforcement officer who is asked by a person in charge to do so, produce to the person evidence of identity, his or her instrument of appointment as an enforcement officer, or both; and
-- (c) explain to that person that the authority to enter is under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 57(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 57(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 57(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 57(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 57(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 57(7)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 57: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
@@ -1227,33 +927,9 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 58 Requirement to give identifying information
 
-(1) Subsection [(2)](#DLM356847) applies to an enforcement officer or a constable who at any time believes on reasonable grounds that within the previous 14 days a restricted substance was sold to a person under the age of 18 years in a place.
-
-(2) An enforcement officer or a constable to whom this subsection applies may,—
-
-- (a) if he or she believes on reasonable grounds that the person who sold the restricted substance is in the place, require that person to give the enforcement officer or a constable his or her name and address; and
-- (b) if the person who sold the restricted substance is not present, require any other person in the place who appears to be in charge of it or any part of it, to give the enforcement officer or a constable the name and address of (or, if the address is not within the person's knowledge, the name and any other identifying information within the person's knowledge relating to) the person the enforcement officer or a constable believes on reasonable grounds sold the restricted substance.
-
-(3) An enforcement officer or a constable who suspects that a person is under the age of 17 years must not under subsection [(2)(a)](#DLM356847) require the person to give the enforcement officer or constable his or her name and address unless—
-
-- (a) there is no other person in the place concerned who appears to be in charge of it; or
-- (b) there is another person in the place who appears to be in charge of it, but the enforcement officer suspects that that person is also under the age of 17 years.
-
-(4) An enforcement officer or a constable who suspects that a person is under the age of 17 years must not under subsection [(2)(b)](#DLM356847) require the person to give the enforcement officer or a constable the name and address of (or name and other identifying information relating to) any other person if the other person is in the place concerned and appears to be of or over the age of 17 years.
-
-(5) The powers given by this section must be used only for, and only to the extent necessary for, finding out the name and address of (or, if the address is not within the knowledge of the person asked, the name and any other identifying information within the person's knowledge relating to) a person the enforcement officer or constable concerned believes to have sold a restricted substance to a person under the age of 18 years.
-
-1990 No 108 s [41B](../1990/108-smoke-free-environments-act-1990.md#DLM224720) and [41C(2)](../1990/108-smoke-free-environments-act-1990.md#DLM224722)
-
 <details><summary>Amendment history</summary>
 
-- Section 58(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 58(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 58(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 58(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 58(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 58(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 58(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 58: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
@@ -1261,29 +937,27 @@ The functions of the Expert Advisory Committee on Drugs (as established under se
 
 #### 59 Time for filing charging document under this Part
 
-Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Part ends on the date that is 12 months after the date on which the offence was committed.
-
 <details><summary>Amendment history</summary>
 
-- Section 59: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 59: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Offences relating to enforcement
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356850"></a>
 
 #### 60 Offence to obstruct enforcement officer or constable under this Part
 
-(1) A person who obstructs an enforcement officer or a constable in the execution of any power or duty under this Part commits an offence.
-
-(2) Every person who commits an offence under subsection [(1)](#DLM356850) is liable on conviction to a fine not exceeding $1,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 60 heading: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 60(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 60(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 60: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
@@ -1291,170 +965,95 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 61 Offence to make false statement to enforcement officer or constable under this Part
 
-(1) A person commits an offence if—
-
-- (a) he or she makes a declaration or statement to an enforcement officer or a constable executing any power or fulfilling any duty under this Part; and
-- (b) he or she knows that the declaration or statement is false.
-
-(2) Every person who commits an offence under subsection [(1)](#DLM356851) is liable on conviction to a fine not exceeding $1,000.
-
-1975 No 116 s [15](../1975/116-misuse-of-drugs-act-1975.md#DLM436423)
-
 <details><summary>Amendment history</summary>
 
-- Section 61 heading: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 61(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 61(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 61: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
 ### Regulations
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
+
 <a id="DLM356853"></a>
 
 #### 62 Regulations
 
-(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+<details><summary>Amendment history</summary>
 
-**Exemptions—**
+- Section 62: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-- (a) exempting any specified preparation, concentration, form, or use of a restricted substance from being a restricted substance:
-
-**Place of sale or supply restrictions**
-
-- (b) prescribing restrictions on the places and premises from which restricted substances may be sold or supplied, or both, including, without limitation, restrictions of the following kinds:
-  - (i) a restriction completely prohibiting the sale or supply, or both, of restricted substances from premises of a specified kind (for example, from non-fixed premises, such as a vehicle):
-  - (ii) a restriction prohibiting the sale of restricted substances from certain types of retail premises (for example, premises where liquor is sold):
-  - (iii) a restriction prohibiting the sale or supply, or both, of restricted substances from places where children or minors gather (for example, schools or recreational facilities):
-
-**Advertising restrictions and requirements**
-
-- (c) prescribing restrictions on the location, manner, way, medium, or form in which advertising for restricted substances may appear, including, without limitation, restrictions of the following kinds:
-  - (i) a restriction completely prohibiting sponsorship activities relating to restricted substances:
-  - (ii) a restriction on advertising restricted substances in certain places (for example, near schools):
-  - (iii) a restriction on using certain forms or themes of advertising for restricted substances (for example, advertising that appeals to children):
-- (d) prescribing requirements relating to the location, manner, way, medium, and form in which advertising for restricted substances, if undertaken, is to appear, including, without limitation, a requirement that advertising for restricted substances include certain information (for example, the ingredients contained in the restricted substance):
-
-**Labelling restrictions and requirements**
-
-- (e) prescribing restrictions on the manner, way, medium, or form in which the labelling of restricted substances is to appear for the purposes of sale or supply, or both, including, without limitation, prohibiting certain kinds of labelling (for example, labelling designed to appeal to children or that associates restricted substances with youth culture):
-- (f) prescribing requirements relating to the manner, way, medium, or form in which the labelling of restricted substances is to appear for the purposes of sale or supply, or both (for example, requiring that the inner and outer packages for restricted substances both carry labels specifying certain prescribed matters):
-
-**Packaging restrictions and requirements**
-
-- (g) prescribing restrictions on the size and type of packaging for restricted substances for the purposes of sale or supply, or both:
-- (h) prescribing requirements as to the size and type of packaging for restricted substances for the purposes of sale or supply, or both (for example, that packaging is to be tamper-proof or child-proof):
-- (i) prescribing restrictions on the type of material and the medium or form of the material that may be inserted in packages that hold restricted substances for the purposes of sale or supply, or both, including, without limitation, a restriction prohibiting the inclusion of written material of a certain kind (for example, material that associates restricted substances with youth culture):
-- (j) prescribing requirements as to the content of any material required to be inserted in packages that hold restricted substances for the purposes of sale, supply, or both, including, without limitation, a requirement that certain material be inserted in the package (for example, informational leaflets relating to contraindications for use of the restricted substance):
-- (k) prescribing requirements relating to the material, and the medium or form of the material that is to be inserted in packages that hold restricted substances for the purposes of sale, supply, or both, including, without limitation, a requirement that material be presented in a certain way (for example, printed in a certain size or manner):
-
-**Health warning requirements**
-
-- (l) prescribing requirements that health warnings accompany restricted substances for the purposes of sale or supply, or both, including, without limitation, the following kinds of requirements:
-  - (i) a requirement that a health warning accompany a restricted substance that specifies that the restricted substance should not be taken with certain other things (for example, liquor, drugs, other restricted substances, or medicines):
-  - (ii) a requirement that a health warning accompany a restricted substance that specifies that the restricted substance should not be taken when a person is in a specified condition or situation (for example, the person is pregnant, breast-feeding, driving, or operating heavy machinery):
-  - (iii) a requirement that a health warning accompany the restricted substance that states where to obtain help should adverse effects occur as a result of taking the restricted substance:
-- (m) prescribing requirements as to the manner, way, medium, or form in which health warnings are, if required, to appear (for example, that the health warning is to be on the label or advertising of a package containing restricted substances):
-
-**Signage requirements**
-
-- (n) prescribing requirements relating to signage that is to be displayed when restricted substances are sold:
-- (o) prescribing requirements as to the manner, way, medium, and form in which signage, if required, is to be displayed when restricted substances are sold (for example, a requirement that a person selling a restricted substance display a sign of a particular size stating that the restricted substance may not be sold to a person under the age of 18 years or stating a recommended maximum dosage):
-
-**Quantity, dosage, form, and serving requirements**
-
-- (p) prescribing restrictions on the quantity or form of restricted substances that may be sold or supplied together at any one time:
-- (q) prescribing requirements relating to the quantity or form of restricted substances that may be sold or supplied together at any one time:
-- (r) prescribing restrictions on the maximum dosage or serving of restricted substances that may be sold or supplied at any one time:
-- (s) prescribing requirements relating to the maximum dosage or serving of restricted substances that may be sold or supplied at any one time:
-
-**Storage and display restrictions**
-
-- (t) prescribing restrictions on the storage or display of restricted substances for the purposes of sale or supply, or both, including, without limitation, a restriction on the maximum amount of any restricted substance that may be stored in any premises at any one time:
-- (u) prescribing restrictions on the manner of storage and display of restricted substances for the purposes of sale or supply, or both, including, without limitation, a restriction that a restricted substance must not be displayed in a particular place (for example, a position in a shop where it is visible from the street):
-- (v) prescribing requirements relating to the storage or display, or both, of restricted substances for the purposes of sale or supply, or both (for example, a requirement that sellers of a restricted substance must store it at or below a certain temperature):
-
-**Record-keeping requirements**
-
-- (w) prescribing requirements for specified persons to keep records under this Part and the period of time for which those records must be retained:
-
-**General**
-
-- (x) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Part and for its due administration.
-
-(2) Any regulations made under subsection [(1)](#DLM356853) may apply to all restricted substances, any class or description of restricted substances, or any particular restricted substance.
+</details>
 
 ### Code of manufacturing practice
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
 
 <a id="DLM356855"></a>
 
 #### 63 Code of manufacturing practice
 
-(1) The Director-General of Health may from time to time issue, approve, amend, or revoke a code of practice for the manufacturing of restricted substances.
+<details><summary>Amendment history</summary>
 
-(2) Before issuing, approving, amending, or revoking a code of practice under subsection [(1)](#DLM356855), the Director-General of Health must consult with the organisations for the time being recognised by the Director-General as representing the interests of those persons involved in the manufacture or importation of restricted substances who will or may be affected by the code of practice.
+- Section 63: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-(3) A failure to comply with subsection [(2)](#DLM356855) does not affect the validity of a code of practice issued or amended under this section, or the validity of a revocation of a code of practice under this section.
-
-(4) Any code of practice issued or approved by the Director-General of Health under subsection [(1)](#DLM356855) may apply to all restricted substances, any class or description of restricted substances, or any particular restricted substance.
-
-(5) The Director-General of Health, when issuing, approving, amending, or revoking a code of practice, must—
-
-- (a) notify the issue, approval, amendment, or revocation of the code in the *Gazette* ; and
-- (b) show in the notice the date of the issue, approval, amendment, or revocation of the code; and
-- (c) specify in the notice the place or places at which copies of the code or the amendment are available for inspection or purchase.
-
-(6) The Director-General of Health must ensure that copies of the codes of practice and any amendments to those codes issued or approved under this section are available for inspection at the place or places specified in the notice given under subsection [(5)](#DLM356855).
-
-(7) A code of practice, or an amendment or revocation of a code of practice, does not have any force or effect under this Part until notified in the *Gazette*.
-
-1997 No 87 s [28](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415097)
+</details>
 
 ### Relationship of this Part to other specified enactments
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
 
 <a id="DLM356857"></a>
 
 #### 64 Relationship of this Part to specified enactments
 
-(1) Nothing in this Part affects or derogates from an Act specified in subsection [(3)](#DLM356857).
+<details><summary>Amendment history</summary>
 
-(2) In the event of any inconsistency between the provisions of an Act specified in subsection [(3)](#DLM356857), or between the provisions of any regulations made under that Act and the provisions of any regulations made under this Part, the provisions of that Act and any regulations made under that Act prevail.
+- Section 64: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
-(3) The Acts are the—
-
-- (a) [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
-- (b) [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
-- (c) [Imports and Exports (Restrictions) Act 1988](../1988/157-import-control-act-1988.md#DLM137587):
-- (d) [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468).
+</details>
 
 <a id="DLM356858"></a>
 
 #### 65 Sections of principal Act that do not apply to restricted substances
 
-The following enactments in the principal Act do not apply to restricted substances:
+<details><summary>Amendment history</summary>
 
-- (a) the definition of **supply** in section [2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106):
-- (b) section [12](../1975/116-misuse-of-drugs-act-1975.md#DLM436276):
-- (c) section [13(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436407):
-- (d) sections [14 to 16](../1975/116-misuse-of-drugs-act-1975.md#DLM436422):
-- (e) section [18](../1975/116-misuse-of-drugs-act-1975.md#DLM436426):
-- (f) sections [27](../1975/116-misuse-of-drugs-act-1975.md#DLM436491) and [28](../1975/116-misuse-of-drugs-act-1975.md#DLM436492):
-- (g) sections [32](../1975/116-misuse-of-drugs-act-1975.md#DLM436521) and [33](../1975/116-misuse-of-drugs-act-1975.md#DLM436528).
+- Section 65: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
 
 <a id="DLM356859"></a>
 
 #### 66 Application of section 31 of principal Act to this Part
 
-For the purposes of this Part, section [31(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436508) of the principal Act applies as if there were inserted,—
+<details><summary>Amendment history</summary>
 
-- (a) after the words “officer of Customs”, the words “or enforcement officer” ; and
-- (b) after the words “precursor substance”, the words “or restricted substance”.
+- Section 66: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
 
 <a id="DLM356860"></a>
 
 #### 67 Administration of this Part
 
-This Part is administered in the Ministry of Health.
+<details><summary>Amendment history</summary>
+
+- Section 67: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+
+</details>
 
 <a id="DLM356861"></a>
 
@@ -1559,7 +1158,7 @@ s [31](#DLM356285), s [33(1)](#DLM356807)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 BZP: repealed, on 1 April 2008, by [section 8](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152235) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+- Schedule 4: repealed, on 18 July 2013, by [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 
 </details>
 
@@ -1567,7 +1166,7 @@ s [31](#DLM356285), s [33(1)](#DLM356807)
 
 ### 1 General
 
-This is an eprint of the Misuse of Drugs Amendment Act 2005. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is an eprint of the Misuse of Drugs Amendment Act 2005. The eprint incorporates all the amendments to the Act as at 18 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -1577,14 +1176,4 @@ This eprint has not been officialised. For more information about eprints and of
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): [section 15](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM3924308)
-
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902)
-
-Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
-
-Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5): [section 8](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152235)
-
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Psychoactive Substances Act 2013 (2013 No 53): [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
