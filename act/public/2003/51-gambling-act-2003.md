@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 18 September 2003
 
@@ -4991,7 +4991,7 @@ The functions of the Lotteries Commission are—
 
 (1) *\[Repealed\]*
 
-(2) Written directions given by the Minister under subsection (1) may require the Lotteries Commission to vary or revoke any rule made under [section 243](#DLM209744) or under previous gaming Acts, or to make a new rule under that section.
+(2) Written directions given by the Minister may require the Lotteries Commission to vary or revoke any rule made under [section 243](#DLM209744) or under previous gaming Acts, or to make a new rule under that section.
 
 (3) The Minister must consult with the Lotteries Commission before giving a direction to it.
 
@@ -5009,6 +5009,7 @@ The functions of the Lotteries Commission are—
 <details><summary>Amendment history</summary>
 
 - Section 242(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 242(2): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 242(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -8746,7 +8747,7 @@ Insert in [section 87(5)(a)(i)](../1994/166-tax-administration-act-1994.md#DLM35
 
 ### 1 General
 
-This is a reprint of the Gambling Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gambling Act 2003. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -8786,6 +8787,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 254](../2012/24-search-and-surveillance-act-2012.md#DLM2136991)
 
