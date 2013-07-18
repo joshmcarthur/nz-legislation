@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 21 December 2004
 
@@ -106,7 +106,7 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 
   | **What are they?** | **Definition** |
   | --- | --- |
-  | These are companies incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that are controlled by Crown entities | A company that, under [sections 5 to 8](#DLM329639) (except [section 5(3)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993),—<br>- (a) is a subsidiary of another Crown entity; or<br>- (b) would be a subsidiary of other Crown entities if those Crown entities were treated as 1 entity (with their rights, entitlements, and interests in relation to the company taken together) for the purposes of those sections |
+  | These are companies incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that are controlled by Crown entities | A company that is—<br>- (a) a subsidiary of another Crown entity under [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; or<br>- (b) a multi-parent subsidiary of 2 or more Crown entities |
 
 - (d) school boards of trustees:
 
@@ -120,18 +120,54 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
   | --- | --- |
   | These are tertiary institutions (for example, colleges of education, polytechnics, specialist colleges, universities, or wananga) that are bodies corporate established under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | An institution established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 |
 
+(1A) Despite [section 5(3)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, a Crown entity subsidiary must be a company incorporated under that Act.
+
 (2) The words in brackets in subsection (1) about the effect of the different types of statutory entities are intended only as a guide.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1)(c): amended, on 18 July 2013, by [section 4(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326910) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 7(1A): inserted, on 18 July 2013, by [section 4(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326910) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM5461423"></a>
+
+#### 7A Meaning of multi-parent subsidiary
+
+(1) A company is a **multi-parent subsidiary** if, under [sections 5 to 8](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993,—
+
+- (a) the company is not a subsidiary of any one Crown entity; but
+- (b) if 2 or more Crown entities were treated as 1 entity (a **combined entity**), with their rights, entitlements, and interests in relation to the company taken together, the company would be a subsidiary of the combined entity.
+
+(2) Despite [section 5(3)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, a multi-parent subsidiary must be a company incorporated under that Act.
+
+**Example**
+
+**Example**
+
+Crown entities A, B, and C each own 20% of the issued shares of Company Limited. The remaining issued shares of Company Limited are not owned by Crown entities. Because Crown entities A, B, and C collectively own more than half of the issued shares of Company Limited (*see* section 5(1)(a)(iii) of the Companies Act 1993), Company Limited is a multi-parent subsidiary.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 18 July 2013, by [section 5](../2013/51-crown-entities-amendment-act-2013.md#DLM5326911) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM329647"></a>
 
-#### 8 Meaning of parent Crown entity and Crown entity subsidiary
+#### 8 Meaning of parent Crown entity
 
-(1) A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Crown entity (**B**) if—
+A Crown entity (**A**) is a **parent Crown entity** or **parent** of another Crown entity (**B**) if—
 
 - (a) A is a statutory entity or Crown entity company or school board of trustees or tertiary education institution; and
-- (b) B is a subsidiary of A under the definition of Crown entity subsidiaries in column 2 of [section 7(1)(c)](#DLM329641).
+- (b) B is a subsidiary of A, or a multi-parent subsidiary of A and 1 or more other Crown entities, under the definition of Crown entity subsidiaries in the second column of [section 7(1)(c)](#DLM329641).
 
-(2) A Crown entity (**B**) is a **Crown entity subsidiary** of another Crown entity (**A**) if B is a subsidiary of A under the definition of Crown entity subsidiaries in column 2 of [section 7(1)(c)](#DLM329641).
+<details><summary>Amendment history</summary>
+
+- Section 8: replaced, on 18 July 2013, by [section 6](../2013/51-crown-entities-amendment-act-2013.md#DLM5326915) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM329648"></a>
 
@@ -188,7 +224,7 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 
 **Crown entity group** has the meaning set out in [section 136](#DLM330506)
 
-**Crown entity subsidiary** has the meaning set out in [section 8(2)](#DLM329647)
+**Crown entity subsidiary** has the meaning given in the second column of [section 7(1)(c)](#DLM329641)
 
 **direction** means a direction given by a Minister under this Act or the entity's Act to an entity or to a member or employee or office holder of an entity (for example, a direction on government policy, a direction to perform an additional function, or a direction relating to the entity's statement of intent)
 
@@ -241,7 +277,12 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 
 **Minister** means a Minister of the Crown
 
-**multi-parent subsidiary** means a Crown entity that is a Crown entity subsidiary only because 2 or more Crown entities are treated as 1 entity under paragraph (b) of the definition of the term Crown entity subsidiaries in column 2 of [section 7(1)(c)](#DLM329641)
+**monitor** means, in relation to a monitored Crown entity, 1 or more of the following that performs the role described in [section 27A](#DLM5466923) or [88A](#DLM5466937):
+
+- (a) a department (within the meaning of that term in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)):
+- (b) another Crown entity
+
+**multi-parent subsidiary** has the meaning given in [section 7A](#DLM5461423)
 
 **natural person act** has the meaning set out in [section 24](#DLM329939)
 
@@ -249,7 +290,7 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 
 **outputs** has the meaning set out in [section 136](#DLM330506)
 
-**parent Crown entity** or **parent** has the meaning set out in [section 8(1)](#DLM329647)
+**parent Crown entity** or **parent** has the meaning set out in [section 8](#DLM329647)
 
 **responsible Minister** means,—
 
@@ -273,6 +314,41 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 **tertiary education institution** has the meaning set out in [section 7(1)(e)](#DLM329641).
 
 (2) In this Act, unless the context otherwise requires, references to a person performing functions and exercising powers, or carrying out responsibilities, includes carrying out duties.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1) **Crown entity subsidiary**: replaced, on 18 July 2013, by [section 7(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326921) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(1) **monitor**: inserted, on 18 July 2013, by [section 7(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326921) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(1) **multi-parent subsidiary**: replaced, on 18 July 2013, by [section 7(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326921) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(1) **parent Crown entity** or **parent**: amended, on 18 July 2013, by [section 7(4)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326921) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM5466468"></a>
+
+#### 10A Provisions affecting application of amendments to this Act
+
+[Schedule 1AAA](#DLM5466904) contains application, savings, and transitional provisions relating to amendments made to this Act after 1 January 2013 (*see* [section 199A](#DLM5466470)).
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 18 July 2013, by [section 8](../2013/51-crown-entities-amendment-act-2013.md#DLM5326932) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM5466917"></a>
+
+#### 10B Status of examples
+
+(1) An example used in this Act is only illustrative of the provisions to which it relates. It does not limit those provisions.
+
+(2) If an example and a provision to which it relates are inconsistent, the provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 10B: inserted, on 18 July 2013, by [section 8](../2013/51-crown-entities-amendment-act-2013.md#DLM5326932) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM329922"></a>
 
@@ -485,7 +561,7 @@ In [sections 15 to 23](#DLM329929), unless the context otherwise requires,—
 
 #### 27 Responsible Minister's role
 
-(1) The role of the responsible Minister is to oversee and manage the Crown's interests in, and relationship with, a statutory entity and to exercise any statutory responsibilities given to the Minister, including functions, and powers—
+(1) The role of the responsible Minister is to oversee and manage the Crown's interests in, and relationship with, a statutory entity and to exercise any statutory responsibilities given to the Minister, including functions and powers—
 
 - (a) in relation to the appointment and removal of members under this subpart:
 - (b) to determine the remuneration of some members under this Part:
@@ -496,6 +572,45 @@ In [sections 15 to 23](#DLM329929), unless the context otherwise requires,—
 - (g) in relation to other matters in this Act or another Act.
 
 (2) This section does not limit another Minister's relationship with the statutory entity under any other authority.
+
+(3) Despite [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the responsible Minister may not delegate any power under this Act except as provided in subsection (4).
+
+(4) The responsible Minister may delegate the power in [section 133](#DLM330501) to request information to the chief executive of a monitor (who may subdelegate this delegation to an employee of the monitor or to an individual working for the monitor as a contractor in relation to a function, duty, or power of the monitor).
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 18 July 2013, by [section 9(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326936) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 27(3): inserted, on 18 July 2013, by [section 9(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326936) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 27(4): inserted, on 18 July 2013, by [section 9(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326936) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+### Monitor's role
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 July 2013, by [section 10](../2013/51-crown-entities-amendment-act-2013.md#DLM5326937) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM5466923"></a>
+
+#### 27A Monitor's role
+
+The role of the monitor is, in relation to the monitored statutory entity,—
+
+- (a) to assist the responsible Minister to carry out his or her role (which is described in [section 27](#DLM329952)); and
+- (b) to perform or exercise any or all of the following functions, duties, or powers:
+  - (i) administering appropriations:
+  - (ii) administering legislation:
+  - (iii) tendering advice to Ministers:
+  - (iv) any other functions, duties, or powers in this Act or another Act that may, or must, be performed or exercised by the monitor.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 18 July 2013, by [section 10](../2013/51-crown-entities-amendment-act-2013.md#DLM5326937) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 ### Appointment, removal, and conditions of members
 
@@ -784,9 +899,19 @@ The board of a statutory entity must ensure that the entity acts in a manner con
 
 <a id="DLM329979"></a>
 
-#### 50 Functions must be performed efficiently, effectively, and consistently with spirit of service to public
+#### 50 Manner in which functions must be performed
 
-The board of a statutory entity must ensure that the statutory entity performs its functions efficiently and effectively and in a manner consistent with the spirit of service to the public.
+The board of a statutory entity must ensure that the statutory entity performs its functions—
+
+- (a) efficiently and effectively; and
+- (b) in a manner consistent with the spirit of service to the public; and
+- (c) in collaboration with other public entities (within the meaning of that term in the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540)) where practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 50: replaced, on 18 July 2013, by [section 11](../2013/51-crown-entities-amendment-act-2013.md#DLM5326940) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM329980"></a>
 
@@ -963,14 +1088,17 @@ A member of a statutory entity must, when acting as a member, exercise the care,
 
 (3) However, a person is not interested in a matter—
 
-- (a) only because he or she is a member or an officer of a wholly-owned subsidiary of the entity or of a subsidiary that is owned by the entity together with another parent Crown entity or entities; or
+- (a) only because he or she is a member or an officer of a wholly-owned subsidiary of the entity or of a multi-parent subsidiary of the entity and 1 or more other Crown entities; or
 - (b) because he or she receives an indemnity, insurance cover, remuneration, or other benefits authorised under this Act or another Act; or
 - (c) if his or her interest is so remote or insignificant that it cannot reasonably be regarded as likely to influence him or her in carrying out his or her responsibilities under this Act or another Act; or
+- (ca) only because he or she has past or current involvement in the relevant sector, industry, or practice; or
 - (d) if an entity's Act provides that he or she is not interested, despite this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 62(2)(b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 62(3)(a): amended, on 18 July 2013, by [section 12(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326942) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 62(3)(ca): inserted, on 18 July 2013, by [section 12(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326942) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
 
@@ -990,8 +1118,15 @@ A member of a statutory entity must, when acting as a member, exercise the care,
 
 The member must disclose details of the interest in an interests register kept by the statutory entity and to—
 
-- (a) the chairperson or, if there is no chairperson or if the chairperson is unavailable or interested, the deputy or temporary chairperson; or
-- (b) the responsible Minister, if there is neither a chairperson nor a deputy or temporary chairperson, or if both the chairperson and the deputy or temporary chairperson are unavailable or interested.
+- (a) the chairperson or, if there is no chairperson or if the chairperson is unavailable or interested, the deputy or temporary deputy chairperson; or
+- (b) the responsible Minister, if there is neither a chairperson nor a deputy or temporary deputy chairperson, or if both the chairperson and the deputy or temporary deputy chairperson are unavailable or interested.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(a): amended, on 18 July 2013, by [section 13](../2013/51-crown-entities-amendment-act-2013.md#DLM5326943) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 64(b): amended, on 18 July 2013, by [section 13](../2013/51-crown-entities-amendment-act-2013.md#DLM5326943) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM329999"></a>
 
@@ -1030,13 +1165,20 @@ A member who is interested in a matter relating to a statutory entity—
 
 (2) The permission may state conditions that the member must comply with.
 
-(3) The deputy or temporary chairperson may give the permission if there is no chairperson, or if the chairperson is unavailable or interested.
+(3) The deputy or temporary deputy chairperson may give the permission if there is no chairperson, or if the chairperson is unavailable or interested.
 
-(4) The responsible Minister may give the permission if there is neither a chairperson nor a deputy or temporary chairperson, or if both the chairperson and the deputy or temporary chairperson are unavailable or interested.
+(4) The responsible Minister may give the permission if there is neither a chairperson nor a deputy or temporary deputy chairperson, or if both the chairperson and the deputy or temporary deputy chairperson are unavailable or interested.
 
 (5) The permission may be amended or revoked in the same way as it may be given.
 
 (6) The board must disclose an interest to which a permission relates in its annual report, together with a statement of who gave the permission and any conditions or amendments to, or revocation of, the permission.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(3): amended, on 18 July 2013, by [section 14](../2013/51-crown-entities-amendment-act-2013.md#DLM5326944) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 68(4): amended, on 18 July 2013, by [section 14](../2013/51-crown-entities-amendment-act-2013.md#DLM5326944) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330303"></a>
 
@@ -1159,9 +1301,16 @@ The powers and functions of a statutory entity are not affected by any vacancy i
 
 <a id="DLM330314"></a>
 
-#### 78 Board procedure
+#### 78 Appointment of chairperson, etc, and board procedure
 
-The provisions set out in [Schedule 5](#DLM331131) govern the proceedings of the board of a statutory entity (other than a corporation sole).
+The provisions set out in [Schedule 5](#DLM331131) govern the appointment of a chairperson and deputy chairperson (including a temporary deputy chairperson) and the proceedings of the board of a statutory entity (other than a corporation sole).
+
+<details><summary>Amendment history</summary>
+
+- Section 78 heading: amended, on 18 July 2013, by [section 15(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326945) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 78: amended, on 18 July 2013, by [section 15(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326945) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330315"></a>
 
@@ -1290,6 +1439,44 @@ A shareholding Minister of a Crown entity company must present the constitution 
 
 (3) This section does not limit another Minister's relationship with the Crown entity company under any other authority.
 
+(4) Despite [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the shareholding Ministers may not delegate any power under this Act except as provided in subsection (5).
+
+(5) The shareholding Ministers may delegate the power in [section 133](#DLM330501) to request information to the chief executive of a monitor (who may subdelegate this delegation to an employee of the monitor or to an individual working for the monitor as a contractor in relation to a function, duty, or power of the monitor).
+
+<details><summary>Amendment history</summary>
+
+- Section 88(4): inserted, on 18 July 2013, by [section 16](../2013/51-crown-entities-amendment-act-2013.md#DLM5326946) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 88(5): inserted, on 18 July 2013, by [section 16](../2013/51-crown-entities-amendment-act-2013.md#DLM5326946) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+### Monitor's role
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 July 2013, by [section 17](../2013/51-crown-entities-amendment-act-2013.md#DLM5326947) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM5466937"></a>
+
+#### 88A Monitor's role
+
+The role of the monitor is, in relation to a monitored Crown entity company,—
+
+- (a) to assist the shareholding Ministers to carry out their role (which is described in [section 88](#DLM330328)); and
+- (b) to perform or exercise any or all of the following functions, duties, or powers:
+  - (i) administering appropriations:
+  - (ii) administering legislation:
+  - (iii) tendering advice to Ministers:
+  - (iv) any other functions, duties, or powers in this Act or another Act that may, or must, be performed or exercised by the monitor.
+
+<details><summary>Amendment history</summary>
+
+- Section 88A: inserted, on 18 July 2013, by [section 17](../2013/51-crown-entities-amendment-act-2013.md#DLM5326947) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
 ### Appointment and removal of members
 
 <a id="DLM330330"></a>
@@ -1394,7 +1581,7 @@ A Crown entity must ensure that the entity acquires or forms a Crown entity subs
 
 #### 97 Subsidiaries: rules applying to all Crown entities
 
-A Crown entity (the **parent**) must ensure, to the extent of its powers, that each of its Crown entity subsidiaries—
+A Crown entity (the **parent**) must ensure, to the extent that it is reasonably able to do so, that each of its Crown entity subsidiaries—
 
 - (a) does not do anything that the parent itself does not have the power to do; and
 - (b) acts consistently with the parent's objectives and current statement of intent (to the extent they relate to the subsidiary); and
@@ -1407,17 +1594,33 @@ A Crown entity (the **parent**) must ensure, to the extent of its powers, that e
 - (i) complies with the statutory requirements as to employees that apply to the parent; and
 - (j) does not have a member of Parliament as a member.
 
+<details><summary>Amendment history</summary>
+
+- Section 97: amended, on 18 July 2013, by [section 18](../2013/51-crown-entities-amendment-act-2013.md#DLM5326950) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
 <a id="DLM330343"></a>
 
 #### 98 Subsidiaries: rules applying only to statutory entities
 
-(1) A statutory entity (the **parent**) must ensure, to the extent of its powers, that each of its Crown entity subsidiaries—
+(1) A statutory entity (the **parent**) must ensure, to the extent that it is reasonably able to do so, that each of its Crown entity subsidiaries—
 
-- (a) performs its functions efficiently and effectively and in a manner consistent with the spirit of service to the public; and
+- (a) performs its functions—
+  - (i) efficiently and effectively; and
+  - (ii) in a manner consistent with the spirit of service to the public; and
+  - (iii) in collaboration with other public entities (within the meaning of that term in the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540)) where practicable; and
 - (b) pays remuneration to members of the subsidiary only at a rate and of a kind determined by the parent in accordance with the fees framework or after consulting with the responsible Minister; and
 - (c) complies with the requirements as to chief executives set out in [section 117](#DLM330367) in the same way as the parent must do (but for this purpose, references to the responsible Minister in [section 117](#DLM330367) must be read as references to the parent).
 
 (2) The requirements of this section are additional to those in [section 97](#DLM330342).
+
+<details><summary>Amendment history</summary>
+
+- Section 98(1): amended, on 18 July 2013, by [section 19(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326951) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 98(1)(a): replaced, on 18 July 2013, by [section 19(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326951) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330344"></a>
 
@@ -1474,7 +1677,13 @@ other than—
 
 ### Subpart 1 Provisions applying generally to Crown entities
 
-### Directions on government policy to statutory entities and Crown entity companies
+### Directions to statutory entities and Crown entity companies
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 18 July 2013, by [section 20](../2013/51-crown-entities-amendment-act-2013.md#DLM5326952) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330351"></a>
 
@@ -1514,29 +1723,47 @@ A responsible Minister of an independent Crown entity or a Crown entity company 
 
 <a id="DLM330355"></a>
 
-#### 107 Whole of government directions
+#### 107 Directions to support whole of government approach
 
-(1) The Minister of State Services and the Minister of Finance may jointly direct Crown entities to comply with specified requirements for the purpose of both—
+(1) The Minister of State Services and the Minister of Finance may jointly direct Crown entities to support a whole of government approach by complying with specified requirements for any of the following purposes:
 
-- (a) supporting a whole of government approach; and
-- (b) either directly or indirectly, improving public services.
+- (a) to improve (directly or indirectly) public services:
+- (b) to secure economies or efficiencies:
+- (c) to develop expertise and capability:
+- (d) to ensure business continuity:
+- (e) to manage risks to the Government's financial position.
 
 **Example**
 
-**Example:**
+**Example**
 
 A direction may be given requiring that all Crown entities comply with e-government requirements to improve public services.
 
 (2) The direction may be given only—
 
 - (a) to 1 or more categories of Crown entities (for example, to all statutory entities, all Crown entity companies, or all school boards of trustees); or
-- (b) to 1 or more types of statutory entity (for example, to all Crown agents).
+- (b) to 1 or more types of statutory entity (for example, to all Crown agents); or
+- (c) to a group of Crown entities (whether made up of categories or types) if—
+  - (i) the group is made up of at least 3 Crown entities; and
+  - (ii) the entities in the group have in common at least 1 significant characteristic that relates to the direction (for example, the characteristic could relate to the Crown entities' asset holdings or presence in a region).
+
+(2A) For the purposes of subsection (2)(a), companies named in Schedule 4A of the Public Finance Act 1989 may be treated as a category of Crown entities.
 
 (3) No direction may be given under this section to Crown entity subsidiaries.
 
+<details><summary>Amendment history</summary>
+
+- Section 107 heading: replaced, on 18 July 2013, by [section 21(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 107(1): replaced, on 18 July 2013, by [section 21(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 107(2)(b): amended, on 18 July 2013, by [section 21(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 107(2)(c): inserted, on 18 July 2013, by [section 21(4)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 107(2A): inserted, on 18 July 2013, by [section 21(5)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
 <a id="DLM330356"></a>
 
-#### 108 Process for giving whole of government directions
+#### 108 Process for giving directions under section 107
 
 (1) The Ministers must, before giving a direction under [section 107](#DLM330355), to the extent that the Ministers consider necessary in the circumstances,—
 
@@ -1550,25 +1777,50 @@ A direction may be given requiring that all Crown entities comply with e-governm
 
 (3) This section is subject to [section 113](#DLM330361).
 
+<details><summary>Amendment history</summary>
+
+- Section 108 heading: amended, on 18 July 2013, by [section 22](../2013/51-crown-entities-amendment-act-2013.md#DLM5326954) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
 <a id="DLM330357"></a>
 
-#### 109 House of Representatives may resolve to disapply whole of government direction
+#### 109 House of Representatives may resolve to disapply direction under section 107
 
-A whole of government direction given under [section 107](#DLM330355) comes into force 15 sitting days after it is presented to the House of Representatives unless the House of Representatives resolves, in that period, to disapply the direction.
+A direction under [section 107](#DLM330355) comes into force 15 sitting days after it is presented to the House of Representatives unless the House of Representatives resolves, in that period, to disapply the direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 109 heading: amended, on 18 July 2013, by [section 23(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326955) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 109: amended, on 18 July 2013, by [section 23(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326955) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330358"></a>
 
 #### 110 Obligation to give effect to direction
 
-Every Crown entity within the category or type of Crown entities to which the direction is given must give effect to the direction as soon as it comes into force under [section 109](#DLM330357).
+Every Crown entity within the category or type or group of Crown entities to which the direction is given must give effect to the direction as soon as it comes into force under [section 109](#DLM330357).
+
+<details><summary>Amendment history</summary>
+
+- Section 110: amended, on 18 July 2013, by [section 24](../2013/51-crown-entities-amendment-act-2013.md#DLM5326956) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330359"></a>
 
-#### 111 Publication of whole of government direction
+#### 111 Publication of direction under section 107
 
 (1) As soon as practicable after a direction comes into force under [section 109](#DLM330357), the Ministers who gave it must ensure that it is published in the *Gazette* and on the Internet.
 
 (2) If a direction does not come into force, the Ministers who gave it must, as soon as practicable, notify the entities to which the direction would have applied that the direction has been disapplied and will not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 111 heading: amended, on 18 July 2013, by [section 25](../2013/51-crown-entities-amendment-act-2013.md#DLM5326957) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330360"></a>
 
@@ -1592,9 +1844,21 @@ Every Crown entity within the category or type of Crown entities to which the di
 - (a) statutorily independent functions in an entity's Act; or
 - (b) functions that are carried out by a person acting judicially in relation to a particular matter in accordance with an entity's Act.
 
-(3) This section applies to all Ministerial directions given under this Act, including whole of government directions.
+(3) This section applies to all Ministerial directions given under this Act, including directions under [section 107](#DLM330355).
+
+<details><summary>Amendment history</summary>
+
+- Section 113(3): amended, on 18 July 2013, by [section 26](../2013/51-crown-entities-amendment-act-2013.md#DLM5326958) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 ### Government directions to Crown entities
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 July 2013, by [section 27](../2013/51-crown-entities-amendment-act-2013.md#DLM5326959) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330363"></a>
 
@@ -1603,7 +1867,7 @@ Every Crown entity within the category or type of Crown entities to which the di
 (1) A Crown entity must, in performing its functions, comply with—
 
 - (a) any direction given to it under a power of direction in this Act or another Act; and
-- (b) any whole of government direction given to it under [section 107](#DLM330355).
+- (b) any direction under [section 107](#DLM330355).
 
 (2) **Comply**, in this section, means to give effect to the direction or to have regard to the direction, as the context requires.
 
@@ -1612,9 +1876,15 @@ Every Crown entity within the category or type of Crown entities to which the di
 - (a) except as provided in [section 113](#DLM330361); and
 - (b) to a direction given by a Minister, only if it is in writing and signed by a Minister entitled to give the direction.
 
+<details><summary>Amendment history</summary>
+
+- Section 114(1)(b): amended, on 18 July 2013, by [section 28](../2013/51-crown-entities-amendment-act-2013.md#DLM5326960) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
 <a id="DLM330364"></a>
 
-#### 115 Procedure for all Ministerial directions
+#### 115 Procedure for ministerial directions on government policy
 
 (1) A Minister who proposes to give a direction to a Crown entity under this Act, the entity's Act, or another Act must consult with the Crown entity before giving the direction to the entity.
 
@@ -1623,11 +1893,51 @@ Every Crown entity within the category or type of Crown entities to which the di
 - (a) publish it in the *Gazette*; and
 - (b) present a copy of it to the House of Representatives.
 
-(3) The direction may be amended, revoked, or replaced in the same way as it may be given.
+(3) The direction may be amended or replaced in the same way as it may be given.
 
-(4) This section does not apply to whole of government directions given under [section 107](#DLM330355).
+(3A) A Minister who is entitled to give a direction to a Crown entity is also entitled to revoke it by notice in writing to the entity, and, as soon as practicable after doing so, the Minister must publish that notice in the *Gazette*.
+
+(4) This section does not apply to directions under [section 107](#DLM330355).
 
 (5) This section does not apply, in the case of directions given under another Act, if the other Act contains a procedure for giving directions.
+
+<details><summary>Amendment history</summary>
+
+- Section 115 heading: replaced, on 18 July 2013, by [section 29(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326961) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 115(3): amended, on 18 July 2013, by [section 29(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326961) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 115(3A): inserted, on 18 July 2013, by [section 29(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326961) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 115(4): amended, on 18 July 2013, by [section 29(4)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326961) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM5466960"></a>
+
+#### 115A Review and expiry of all directions
+
+(1) A ministerial direction under this Act or another Act may specify its expiry date.
+
+(2) A direction that does not specify its expiry date must be reviewed by the Minister or Ministers after the later of the following:
+
+- (a) 5 years after the direction was given:
+- (b) 5 years after the commencement of this section.
+
+(3) A Minister or Ministers reviewing a direction must, to the extent that they consider it necessary in the circumstances,—
+
+- (a) consult the Crown entity or entities to which the direction applies; and
+- (b) consult any persons that they consider are representative of the interests of persons likely to be substantially affected by the direction.
+
+(4) As soon as practicable after completing the review, the Minister or Ministers must notify the outcome of the review to—
+
+- (a) the Crown entity or entities to which the direction applies; and
+- (b) persons that were consulted under subsection (3)(b).
+
+(5) This section does not apply, in the case of directions given under another Act, if the other Act contains a procedure for reviewing directions.
+
+<details><summary>Amendment history</summary>
+
+- Section 115A: inserted, on 18 July 2013, by [section 30](../2013/51-crown-entities-amendment-act-2013.md#DLM5326962) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 ### Employees
 
@@ -1729,14 +2039,13 @@ A member, office holder, or employee of a statutory entity is not liable for any
 
 #### 122 Indemnities in relation to excluded act or omission
 
-(1) A statutory entity may only indemnify a member, office holder, or employee in respect of an excluded act or omission.
+A statutory entity may only indemnify a member, an office holder, or an employee in respect of an excluded act or omission (including costs incurred in defending or settling any claim or proceeding relating to that excluded act or omission).
 
-(2) An indemnity under subsection (1) is limited to—
+<details><summary>Amendment history</summary>
 
-- (a) liability for conduct; and
-- (b) costs incurred in defending or settling any claim or proceeding relating to that liability.
+- Section 122: replaced, on 18 July 2013, by [section 31](../2013/51-crown-entities-amendment-act-2013.md#DLM5326964) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
-1993 No 105 [s 162](../1993/105-companies-act-1993.md#DLM320806)
+</details>
 
 <a id="DLM330375"></a>
 
@@ -1792,7 +2101,7 @@ In [sections 120 to 125](#DLM330372),—
 (2) An obligation that, if entered into by an individual, is required to be by deed may be entered into on behalf of a statutory entity in writing, signed under the name of the entity,—
 
 - (a) by 2 or more of its members or, if the entity is a corporation sole, by the sole member; or
-- (b) by 1 or more attorneys appointed by the entity in accordance with this Part.
+- (b) by 1 or more attorneys appointed by the entity under [section 129(1)](#DLM330396).
 
 (3) An obligation that, if entered into by an individual, is required to be in writing may be entered into on behalf of a statutory entity in writing by a person acting under the entity's express or implied authority.
 
@@ -1802,6 +2111,12 @@ In [sections 120 to 125](#DLM330372),—
 
 - (a) whether or not that obligation was entered into in New Zealand; and
 - (b) whether or not the law governing that obligation is the law of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 127(2)(b): amended, on 18 July 2013, by [section 32](../2013/51-crown-entities-amendment-act-2013.md#DLM5326966) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330395"></a>
 
@@ -1858,9 +2173,28 @@ The address for service in respect of a statutory entity is the address of the h
 
 (2) The board of a Crown entity must supply to the Minister of Finance any information requested by the Minister in connection with the exercise of his or her powers under [Part 4](#DLM330504).
 
+(2A) The board of a Crown entity must supply to the Minister of State Services any information requested by the Minister in accordance with subsection (2B).
+
+(2B) The Minister of State Services—
+
+- (a) may request a Crown entity to supply information only for the purpose of assessing the capability and performance of the State services; and
+- (b) must make the request to a group of Crown entities that—
+  - (i) is made up of at least 3 Crown entities; and
+  - (ii) has in common at least 1 significant characteristic that relates to the information requested (for example, the characteristic could relate to the Crown entities' asset holdings or presence in a region).
+
+(2C) Information supplied under subsection (2A) must not be used for the purpose of assessing the operations and performance of the Crown entity or the Crown entity group.
+
 (3) This section is subject to [section 134](#DLM330502).
 
 1989 No 44 [s 45B(1)](../1989/44-public-finance-act-1989.md#DLM162492)
+
+<details><summary>Amendment history</summary>
+
+- Section 133(2A): inserted, on 18 July 2013, by [section 33](../2013/51-crown-entities-amendment-act-2013.md#DLM5326967) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 133(2B): inserted, on 18 July 2013, by [section 33](../2013/51-crown-entities-amendment-act-2013.md#DLM5326967) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 133(2C): inserted, on 18 July 2013, by [section 33](../2013/51-crown-entities-amendment-act-2013.md#DLM5326967) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330502"></a>
 
@@ -1892,11 +2226,25 @@ The address for service in respect of a statutory entity is the address of the h
   - (iv) a Crown entity subsidiary that is wholly owned by 1 or more Crown entities referred to in subparagraphs (i) to (iii):
 - (b) office holders and employees of—
   - (i) a tertiary education institution:
-  - (ii) a Crown entity subsidiary that is wholly owned by 1 or more tertiary education institutions or by 1 or more tertiary education institutions and 1 or more Crown entities referred to in paragraph (a)(i) to (iii)
+  - (ii) a Crown entity subsidiary that is wholly owned by 1 or more tertiary education institutions or by 1 or more tertiary education institutions and 1 or more Crown entities referred to in paragraph (a)(i) to (iii).
+
+(1A) In this section, individuals working for the Crown entity as contractors or secondees in relation to a function, duty, or power of the Crown entity are to be treated as if they are employees.
+
+(1B) This section also applies to a person who was formerly a person described in subsection (1)(a) or (b) or (1A) in respect of any acts or omissions or decisions made—
+
+- (a) while that person was a person described in subsection (1)(a) or (b) or (1A); and
+- (b) after the commencement of this subsection.
 
 (2) A person to whom this section applies is an official for the purposes of [sections 105](../1961/43-crimes-act-1961.md#DLM328753) and [105A](../1961/43-crimes-act-1961.md#DLM328755) of the Crimes Act 1961.
 
 (3) This section does not limit the meaning of official in [section 99](../1961/43-crimes-act-1961.md#DLM328730) of the Crimes Act 1961.
+
+<details><summary>Amendment history</summary>
+
+- Section 135(1A): inserted, on 18 July 2013, by [section 34](../2013/51-crown-entities-amendment-act-2013.md#DLM5326968) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 135(1B): inserted, on 18 July 2013, by [section 34](../2013/51-crown-entities-amendment-act-2013.md#DLM5326968) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330504"></a>
 
@@ -2158,7 +2506,7 @@ Ministers may participate in determining the content of statements of intent as 
 
 - (a) the information contained in the statement of intent is false or misleading in a material particular; or
 - (b) the intentions and undertakings in the statement of intent are significantly altered or affected by—
-  - (i) a direction given to the Crown entity by a Minister or by a whole of government direction; or
+  - (i) a direction given to the Crown entity by a Minister or by a direction under [section 107](#DLM330355); or
   - (ii) any change in the law; or
   - (iii) any other change in the entity's operating environment.
 
@@ -2170,6 +2518,12 @@ Ministers may participate in determining the content of statements of intent as 
 - (b) the responsible Minister must provide to the entity any comments that he or she may have no later than 14 days after receiving the draft; and
 - (c) the entity must consider the comments (if any) and must provide the final amendment to its responsible Minister as soon as practicable; and
 - (d) the final amendment to the statement of intent is in force from the date on which the final amendment is provided to the responsible Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 148(2)(b)(i): amended, on 18 July 2013, by [section 35](../2013/51-crown-entities-amendment-act-2013.md#DLM5326969) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330550"></a>
 
@@ -2199,11 +2553,26 @@ Ministers may participate in determining the content of statements of intent as 
 - (a) the parent Crown entity must prepare an annual report on the affairs of the Crown entity group; and
 - (b) no other member of the Crown entity group needs to prepare an annual report.
 
-(3) A responsible Minister of a Crown entity must present the entity's annual report to the House of Representatives within 5 working days after receiving the annual report or, if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
+(3) A responsible Minister of a Crown entity (or another Minister, if subsection (6) applies) must present the entity's annual report to the House of Representatives within 5 working days after the responsible Minister receives the annual report or, if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
 
 (4) A Crown entity must publish its annual report as soon as practicable after it has been presented to the House of Representatives, but in any case not later than 10 working days after the annual report is received by the Minister, in a manner consistent with any instructions given under [section 174](#DLM330581).
 
+(5) An entity's annual report may be presented or published in a document that includes any other report or information, whether or not that other report or information relates to the entity, but only if each report or set of information is separately identifiable within that document.
+
+(6) A Minister other than the responsible Minister may present an entity's annual report to the House of Representatives if—
+
+- (a) the report is presented in a document that includes another report or other information; and
+- (b) that other Minister is responsible for presenting that other report or information.
+
 1989 No 44 [s 41I](../1989/44-public-finance-act-1989.md#DLM162455)
+
+<details><summary>Amendment history</summary>
+
+- Section 150(3): replaced, on 18 July 2013, by [section 36(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326970) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 150(5): inserted, on 18 July 2013, by [section 36(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326970) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 150(6): inserted, on 18 July 2013, by [section 36(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326970) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330553"></a>
 
@@ -2216,7 +2585,7 @@ Ministers may participate in determining the content of statements of intent as 
 - (c) the annual financial statements for the entity and, if the entity is the parent of a Crown entity group, the consolidated financial statements for the group in accordance with [section 154](#DLM330556); and
 - (d) a statement of responsibility in accordance with [section 155](#DLM330557); and
 - (e) the audit report in accordance with [section 156](#DLM330558); and
-- (f) any direction given to the entity by a Minister in writing under any enactment during that financial year; and
+- (f) any new direction given to the entity by a Minister in writing under any enactment during that financial year, as well as other such directions that remain current; and
 - (g) information on compliance with its obligation to be a good employer (including its equal employment opportunities programme); and
 - (h) information required by [section 152](#DLM330554) (which relates to payments in respect of members, committee members, and employees during that financial year); and
 - (i) information required by [section 20(3)](#DLM329935) (which relates to the enforcement of certain natural person transactions); and
@@ -2226,6 +2595,12 @@ Ministers may participate in determining the content of statements of intent as 
 (2) The annual report must provide the information that is necessary to enable an informed assessment to be made of the entity's operations and performance for that financial year, including an assessment against the intentions, measures, and standards set out in the statement of intent prepared at the beginning of the financial year.
 
 (3) An annual report must be in writing, be dated, and be signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member.
+
+<details><summary>Amendment history</summary>
+
+- Section 151(1)(f): replaced, on 18 July 2013, by [section 37](../2013/51-crown-entities-amendment-act-2013.md#DLM5326971) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM330554"></a>
 
@@ -2818,6 +3193,18 @@ There is a period of grace of 6 months after [section 158](#DLM330562) comes int
 
 (3) Any transitional or savings provisions prescribed in regulations made under subsection (1) may be in addition to or in place of any of the provisions of [sections 137](#DLM330537), [159](#DLM330564), [195](#DLM331105), [196](#DLM331106), [197](#DLM331107), and [198](#DLM331108).
 
+<a id="DLM5466470"></a>
+
+#### 199A Application, savings, and transitional provisions relating to amendments to Act
+
+The application, savings, and transitional provisions set out in [Schedule 1AAA](#DLM5466904), which relate to amendments made to this Act on or after 1 January 2013, have effect for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 199A: inserted, on 18 July 2013, by [section 38](../2013/51-crown-entities-amendment-act-2013.md#DLM5326972) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
 ### Amendments to other enactments
 
 <a id="DLM331111"></a>
@@ -2833,6 +3220,67 @@ The enactments specified in [Schedule 6](#DLM331149) are amended in the manner s
 (1) *Amendment(s) incorporated in the [Act(s)](../1992/124-gas-act-1992.md#DLM286506)*.
 
 (2) For the avoidance of doubt, the [Gas Amendment Act 2004](83-gas-amendment-act-2004.md#DLM315518), assented to by Her Excellency the Governor-General on 17 October 2004, is deemed to be, and always to have been, a valid Act of Parliament.
+
+<a id="DLM5466904"></a>
+
+## Schedule 1AAA Application, savings, and transitional provisions relating to amendments made to Act after 1 January 2013
+
+[ss 10A](#DLM5466468), [199A](#DLM5466470)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AAA: inserted, on 18 July 2013, by [section 39](../2013/51-crown-entities-amendment-act-2013.md#DLM5326974) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
+
+<a id="DLM5466472"></a>
+
+#### 1 Interpretation
+
+In this schedule,—
+
+**2013/14 financial year**, in relation to a Crown entity, means the entity's financial year that includes 30 June 2014
+
+**2014/15 financial year**, in relation to a Crown entity, means the entity's financial year that includes 30 June 2015
+
+**amendment Act** means the [Crown Entities Amendment Act 2013](../2013/51-crown-entities-amendment-act-2013.md#DLM5326902)
+
+**commencement date** means the date on which the amendment Act comes into force
+
+**new provision** means a provision of this Act as amended or inserted by the amendment Act, and **new section** has a corresponding meaning
+
+**old provision** means a provision of this Act as in force immediately before its amendment or repeal by the amendment Act, and **old section** has a corresponding meaning.
+
+<a id="DLM5466487"></a>
+
+#### 2 Application of new sections 150 and 151 (annual reports)
+
+New [sections 150(3), (5), and (6)](#DLM330552) and [151(1)(f)](#DLM330553), as inserted on the commencement date by [section 36](../2013/51-crown-entities-amendment-act-2013.md#DLM5326970) of the amendment Act,—
+
+- (a) apply to an annual report for the 2013/14 financial year and subsequent financial years; but
+- (b) do not apply to an annual report for any prior financial year.
+
+<a id="DLM5466488"></a>
+
+#### 3 Amendments made on 1 July 2014 apply to 2014/15 financial year and subsequent financial years
+
+(1) This clause applies to any provision of this Act that—
+
+- (a) relates to a financial year; and
+- (b) is amended on 1 July 2014 by [Part 2](../2013/51-crown-entities-amendment-act-2013.md#DLM5331001) of the amendment Act.
+
+(2) The provision must,—
+
+- (a) to the extent that it relates to the 2014/15 financial year and subsequent financial years, be treated as if it were amended on the commencement date rather than on 1 July 2014; and
+- (b) to the extent that it relates to previous financial years, be treated as if it were not amended on 1 July 2014.
+
+<a id="DLM5466489"></a>
+
+#### 4 First statement of intent under new section 139(1) must relate to 2014/15 financial year and subsequent financial years
+
+(1) A Crown entity must provide to its responsible Minister, under new [section 139(1)](#DLM330540) (as inserted by [section 49](../2013/51-crown-entities-amendment-act-2013.md#DLM5326992) of the amendment Act), information on its strategic intentions for the 2014/15 financial year and at least the following 3 financial years.
+
+(2) A Crown entity must comply with subsection (1) not later than the day on which it provides, to its responsible Minister, its annual report for the 2013/14 financial year.
 
 <a id="DLM331113"></a>
 
@@ -3003,7 +3451,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | [Section 10](#DLM329649) | Interpretation |
 | [Section 99](#DLM330344) | Application to multi-parent subsidiaries |
 | [Section 102](#DLM330347) | Interface with [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and other Acts |
-| [Section 107](#DLM330355) | Whole of government directions |
+| [Section 107](#DLM330355) | Directions to support a whole of government approach |
 | [Section 113](#DLM330361) | Safeguarding independence of Crown entities |
 | [Section 114](#DLM330363) | Crown entity must comply with directions given under statutory power of direction |
 | [Section 115](#DLM330364) | Procedure for all Ministerial directions |
@@ -3027,6 +3475,12 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | [Section 179](#DLM330588) | [Public Bodies Contracts Act 1959](../1959/98-public-bodies-contracts-act-1959.md#DLM324218) does not apply |
 | [Section 180](#DLM330589) | [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002) does not apply |
 | [Sections 181](#DLM330590), [188](#DLM330598), [191](#DLM331101), [193](#DLM331103), [194](#DLM331104), [195](#DLM331105), [196](#DLM331106), [197](#DLM331107), [198](#DLM331108), [199](#DLM331109), [200](#DLM331111) | Transitional and savings provisions and associated consequential amendments |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 18 July 2013, by [section 40](../2013/51-crown-entities-amendment-act-2013.md#DLM5326975) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM331129"></a>
 
@@ -3058,9 +3512,15 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <a id="DLM1992925"></a>
 
-## Schedule 5 Board procedure for statutory entities (other than corporations sole)
+## Schedule 5 Appointment of chairperson, etc, and board procedure for statutory entities (other than corporations sole)
 
 [s 78](#DLM330314)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 heading: amended, on 18 July 2013, by [section 41(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326976) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 ### Chairperson and deputy chairperson of board
 
@@ -3083,7 +3543,13 @@ The chairperson and the deputy chairperson each hold that office until—
 - (a) he or she resigns from that office; or
 - (b) he or she is removed from it by the responsible Minister or the Governor-General, as the case may be; or
 - (c) he or she ceases to hold office as a member; or
-- (d) the term of office that may have been specified on appointment expires, unless the member is reappointed for a further term.
+- (d) the term of office that may have been specified on appointment expires, unless the member continues to hold office as a member in accordance with [section 32(3)](#DLM329959) or is reappointed for a further term.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 2(d): amended, on 18 July 2013, by [section 41(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326976) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM331135"></a>
 
@@ -3140,12 +3606,18 @@ Except as otherwise provided under this or another Act, the members may regulate
 
 - (a) must be written, and state the time and place of the meeting; and
 - (b) may be given by post, delivery, or electronic communication; and
-- (c) must be sent to the member's last known address in New Zealand.
+- (c) must be given or sent to each member's current postal or electronic address.
 
 (5) An irregularity in a notice of a meeting is waived if all members entitled to receive the notice either—
 
 - (a) attend the meeting without protesting about the irregularity; or
 - (b) do not attend the meeting, but agree before the meeting is held to the waiver of the irregularity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 7(4)(c): replaced, on 18 July 2013, by [section 41(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326976) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM331141"></a>
 
@@ -3214,9 +3686,15 @@ A meeting of the board may be held—
 
 #### 13 Unanimous written resolutions
 
-(1) A resolution signed or assented to in writing (whether sent by post, delivery, or electronic communication) by all members is as valid and effectual as if it had been passed at a meeting of the board duly called and constituted.
+(1) A resolution signed or assented to in writing (whether sent by post, delivery, or electronic communication) by all members who are entitled to vote on the matter is as valid and effectual as if it had been passed at a meeting of the board duly called and constituted.
 
 (2) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 13(1): amended, on 18 July 2013, by [section 41(4)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326976) of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+</details>
 
 <a id="DLM331147"></a>
 
@@ -3685,7 +4163,7 @@ A meeting of the board may be held—
 
 ### 1 General
 
-This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Entities Act 2004. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -3725,6 +4203,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Entities Amendment Act 2013](../2013/51-crown-entities-amendment-act-2013.md#DLM5326902) (2013 No 51)
 
 Callaghan Innovation Act 2012 (2012 No 94): [section 21](../2012/94-callaghan-innovation-act-2012.md#DLM4732765)
 
