@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2013
+**Version as at:** 18 July 2013
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -951,13 +951,14 @@ The Fund consists of—
 
 (3) The Guardians must ensure that the accounts are not overdrawn at any time.
 
-(4) The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (except [sections 65I](../1989/44-public-finance-act-1989.md#DLM162921), [65J](../1989/44-public-finance-act-1989.md#DLM162923), [79](../1989/44-public-finance-act-1989.md#DLM163149), and [80](../1989/44-public-finance-act-1989.md#DLM163151)) applies to the accounts with necessary modifications.
+(4) The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (except [sections 65I](../1989/44-public-finance-act-1989.md#DLM162921), 65ZH(1)(g) and (h), [79](../1989/44-public-finance-act-1989.md#DLM163149), and [80](../1989/44-public-finance-act-1989.md#DLM163151)) applies to the accounts with necessary modifications.
 
 (5) Money in the accounts is public money for the purpose of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808). Other Fund money is not public money for that purpose.
 
 <details><summary>Amendment history</summary>
 
 - Section 39(2A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 39(4): amended, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 39(4): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -1249,11 +1250,12 @@ The expenses of the Guardians must be met out of money appropriated by Parliamen
 - (b) the Fund controls the entity within the meaning of any relevant financial reporting standard (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); or
 - (c) the Fund can control directly or indirectly the composition of the board of the entity within the meaning of [sections 7](../1993/105-companies-act-1993.md#DLM320102) and [8](../1993/105-companies-act-1993.md#DLM320104) of the Companies Act 1993 (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
-(4) This section does not prevent the board establishing a Crown entity subsidiary of the Guardians (within the meaning of [section 8](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004).
+(4) This section does not prevent the board establishing a Crown entity subsidiary of the Guardians (within the meaning of the second column of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004).
 
 <details><summary>Amendment history</summary>
 
 - Section 59(3)(b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 59(4): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 59(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -1330,9 +1332,12 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 (1) The Minister may, after consultation with the Guardians, give directions to the Guardians regarding the Government’s expectations as to the Fund’s performance, including the Government’s expectations as to risk and return.
 
-(2) The Minister must not give a direction that is inconsistent with the Guardians’ duty to invest the Fund on a prudent, commercial basis, in accordance with [section 58](#DLM114833).
+(2) Despite anything to the contrary in the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the Minister—
 
-(3) Despite [section 104](../2004/115-crown-entities-act-2004.md#DLM330352) of the Crown Entities Act 2004 the Minister may not give a direction to the Guardians in respect of the Fund except in accordance with this section.
+- (a) must not give a direction that is inconsistent with the Guardians’ duty to invest the Fund on a prudent, commercial basis, in accordance with [section 58](#DLM114833); and
+- (b) must not give a direction to the Guardians in respect of the Fund except in accordance with this section.
+
+(3) *\[Repealed\]*
 
 (4) *\[Repealed\]*
 
@@ -1344,7 +1349,8 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 <details><summary>Amendment history</summary>
 
-- Section 64(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 64(2): replaced, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 64(3): repealed, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 64(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 64(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -2838,7 +2844,7 @@ Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Cr
 
 ### 1 General
 
-This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 15 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -2878,6 +2884,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
+
+Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
