@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 July 2013
 
 **Assent:** 3 June 2004
 
@@ -825,7 +825,7 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 - (a) [section 18](../1975/116-misuse-of-drugs-act-1975.md#DLM436426) of the Misuse of Drugs Act 1975 (which confers powers of search and seizure):
 - (b) [section 13A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23471) of the Misuse of Drugs Amendment Act 1978 (which confers powers in relation to internal concealment):
-- (c) [sections 56 to 58](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356845) of the Misuse of Drugs Amendment Act 2005 (which confer enforcement powers in relation to restricted substances):
+- (c) *\[Repealed\]*
 - (d) [section 23](../2012/24-search-and-surveillance-act-2012.md#DLM2136658) of the Search and Surveillance Act 2012 (which confers powers in relation to internal searches):
 - (e) [sections 48](../2012/24-search-and-surveillance-act-2012.md#DLM2136701) and [49](../2012/24-search-and-surveillance-act-2012.md#DLM2136703) of the Search and Surveillance Act 2012 (which confer powers in relation to surveillance devices).
 
@@ -839,6 +839,7 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 - Section 23(3): substituted, on 3 April 2009, by [section 5](../2009/3-corrections-amendment-act-2009.md#DLM1098322) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 23(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 23(3)(a): replaced, on 1 October 2012, by [section 324(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137118) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 23(3)(c): repealed, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 23(3)(d): replaced, on 1 October 2012, by [section 324(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137118) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 23(3)(e): inserted, on 1 October 2012, by [section 324(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137118) of the Search and Surveillance Act 2012 (2012 No 24).
 
@@ -6925,7 +6926,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -6965,6 +6966,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
 [Corrections Amendment Act 2013](../2013/5-corrections-amendment-act-2013.md#DLM4035902) (2013 No 5)
 
