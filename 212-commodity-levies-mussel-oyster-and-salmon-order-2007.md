@@ -10,9 +10,9 @@ gazetted: "2007-08-02"
 
 # Commodity Levies (Mussel, Oyster, and Salmon) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/212/en/2011-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/212/en/2013-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2011
+**Version as at:** 30 July 2013
 
 Dame Sian Elias, Administrator of the Government
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This order is administered by the Ministry of Fisheries.
+This order is administered by the Ministry of Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Mussel, Oyster, and Salmon) Order 2007: expired, on 30 July 2013, by [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
+
+</details>
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990 (as applied by [section 305](../../../act/public/1996/88-fisheries-act-1996.md#DLM399938) of the Fisheries Act 1996), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -491,7 +497,7 @@ Date of notification in *Gazette*: 2 August 2007.
 
 ### 1 General
 
-This is a reprint of the Commodity Levies (Mussel, Oyster, and Salmon) Order 2007. The reprint incorporates all the amendments to the order as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commodity Levies (Mussel, Oyster, and Salmon) Order 2007. The reprint incorporates all the amendments to the order as at 30 July 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -531,5 +537,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Commodity Levies Act 1990 (1990 No 127): [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
