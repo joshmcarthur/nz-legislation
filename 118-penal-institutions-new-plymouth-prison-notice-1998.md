@@ -10,15 +10,21 @@ gazetted: "1998-06-04"
 
 # Penal Institutions (New Plymouth Prison) Notice 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/118-penal-institutions-new-plymouth-prison-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/118-penal-institutions-new-plymouth-prison-notice-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/118-penal-institutions-new-plymouth-prison-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/118/en/1998-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/118-penal-institutions-new-plymouth-prison-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/118-penal-institutions-new-plymouth-prison-notice-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/118-penal-institutions-new-plymouth-prison-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/118/en/2013-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 June 1998
+**Version as at:** 1 August 2013
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This notice is administered by the Department of Corrections.
+
+<details><summary>Amendment history</summary>
+
+- Penal Institutions (New Plymouth Prison) Notice 1998: revoked, on 1 August 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/289-penal-institutions-new-plymouth-prison-revocation-notice-2013.md) of the Penal Institutions (New Plymouth Prison) Revocation Notice 2013 (SR 2013/289).
+
+</details>
 
 Pursuant to section 4 of the Penal Institutions Act 1954, the Minister of Corrections gives the following notice.
 
@@ -74,7 +80,7 @@ Date of notification in *Gazette*: 4 June 1998.
 
 ### 1 General
 
-This is a reprint of the Penal Institutions (New Plymouth Prison) Notice 1998. The reprint incorporates all the amendments to the notice as at 5 June 1998, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Penal Institutions (New Plymouth Prison) Notice 1998. The reprint incorporates all the amendments to the notice as at 1 August 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -114,3 +120,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Penal Institutions (New Plymouth Prison) Revocation Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/289-penal-institutions-new-plymouth-prison-revocation-notice-2013.md) (SR 2013/289)
