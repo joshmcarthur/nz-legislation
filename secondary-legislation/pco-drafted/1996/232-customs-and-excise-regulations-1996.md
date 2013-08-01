@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 August 2013
 
 Michael Hardie Boys, Governor General
 
@@ -385,7 +385,7 @@ For the purposes of [section 21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 (2) The inward cargo transaction fee is,—
 
 - (a) if the advance notice or document described in subclause (1) relates to cargo or goods carried on a ship or boat, $359.82; or
-- (b) if the advance notice or document described in subclause (1) relates to cargo or goods carried on an air-craft, $30.
+- (b) if the advance notice or document described in subclause (1) relates to cargo or goods carried on an air-craft, $30.66.
 
 (3) The inward cargo transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
 
@@ -409,6 +409,7 @@ For the purposes of [section 21(1)(a)](https://github.com/joshmcarthur/nz-legisl
 - Regulation 13A: inserted, on 1 December 2004, by [regulation 3](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294605) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 13A(1)(b)(ii): amended, on 1 October 2010, by [regulation 4](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167617) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
 - Regulation 13A(2)(a): amended, on 22 February 2013, by [regulation 5(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992403) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 13A(2)(b): amended, on 1 August 2013, by [regulation 5(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992403) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 
 </details>
 
@@ -605,7 +606,7 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 
 #### 24A Import entry transaction fee
 
-(1) An import entry transaction fee of $24.75 must be paid by every person who—
+(1) An import entry transaction fee of $29.26 must be paid by every person who—
 
 - (a) makes (whether voluntarily or in compliance with the Act) an import entry under [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
 - (b) lodges a document under [regulation 25(i)(iii)](#DLM220503) in relation to goods on which the total duty payable is $60 or more:
@@ -644,6 +645,7 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 
 - Regulation 24A: substituted, on 1 December 2004, by [regulation 4](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294608) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 24A(1): substituted, on 1 July 2010, by [regulation 4(1)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
+- Regulation 24A(1): amended, on 1 August 2013, by [regulation 6](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992405) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 - Regulation 24A(1)(b): amended, on 1 October 2010, by [regulation 5](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167618) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
 - Regulation 24A(4): substituted, on 1 July 2010, by [regulation 4(2)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
 - Regulation 24A(5)(a): amended, on 1 July 2010, by [regulation 4(3)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
@@ -732,8 +734,8 @@ The deadline before which an entry of goods to which [section 49(1)](https://git
 
 (1) Every person who makes an export entry under [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must,—
 
-- (a) if the entry relates to goods being entered for export under a Customs-approved secure exports scheme, pay an export entry transaction fee of $10; or
-- (b) in any other case, pay an export entry transaction fee of $14.25.
+- (a) if the entry relates to goods being entered for export under a Customs-approved secure exports scheme, pay an export entry transaction fee of $12.01; or
+- (b) in any other case, pay an export entry transaction fee of $17.94.
 
 (2) The export entry transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the exportation of goods:
 
@@ -755,8 +757,8 @@ The deadline before which an entry of goods to which [section 49(1)](https://git
 <details><summary>Amendment history</summary>
 
 - Regulation 28A: inserted, on 1 December 2004, by [regulation 5](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294610) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
-- Regulation 28A(1)(a): amended, on 1 July 2008, by [regulation 5(1)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057208) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
-- Regulation 28A(1)(b): amended, on 1 July 2008, by [regulation 5(2)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057208) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
+- Regulation 28A(1)(a): amended, on 1 August 2013, by [regulation 7(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992407) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 28A(1)(b): amended, on 1 August 2013, by [regulation 7(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992407) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 
 </details>
 
@@ -827,8 +829,8 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 (3) The outward cargo transaction fee is,—
 
-- (a) if a document described in subclause (2) relates to cargo carried on a ship or boat, $22.50; or
-- (b) if a document described in subclause (2) relates to cargo carried on an aircraft, $7.50.
+- (a) if a document described in subclause (2) relates to cargo carried on a ship or boat, $28.83; or
+- (b) if a document described in subclause (2) relates to cargo carried on an aircraft, $11.51.
 
 (4) The outward cargo transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the exportation of goods:
 
@@ -850,8 +852,8 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 <details><summary>Amendment history</summary>
 
 - Regulation 29A: inserted, on 1 December 2004, by [regulation 6](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294613) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
-- Regulation 29A(3)(a): amended, on 1 July 2008, by [regulation 6(1)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057209) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
-- Regulation 29A(3)(b): amended, on 1 July 2008, by [regulation 6(2)](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057209) of the Customs and Excise Amendment Regulations 2008 (SR 2008/118).
+- Regulation 29A(3)(a): amended, on 1 August 2013, by [regulation 8(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992409) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 29A(3)(b): amended, on 1 August 2013, by [regulation 8(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992409) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 
 </details>
 
@@ -12625,7 +12627,7 @@ Date of notification in *Gazette*: 21 June 2012.
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 August 2013, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -12711,8 +12713,6 @@ Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-
 [Customs and Excise (Rules of Origin for Chinese Goods) Amendment Regulations 2008](../2008/224-customs-and-excise-rules-of-origin-for-chinese-goods-amendment-regulations-2008.md#DLM1459800) (SR 2008/224)
 
 [Customs and Excise (Fees) Amendment Regulations 2008](../2008/140-customs-and-excise-fees-amendment-regulations-2008.md#DLM1341400) (SR 2008/140)
-
-[Customs and Excise Amendment Regulations 2008](../2008/118-customs-and-excise-amendment-regulations-2008.md#DLM1057200) (SR 2008/118)
 
 [Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034928) (SR 2007/346)
 
