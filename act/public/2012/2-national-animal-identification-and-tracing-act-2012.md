@@ -9,17 +9,17 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2013-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 20 February 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -1011,7 +1011,7 @@ Core data is held in the NAIT information system for the following purposes:
 - (a) the biosecurity database; and
 - (b) any database established by the Crown for the purposes of the Animal Products Act 1999.
 
-(3) Interaction as described in subsection (2) may take place only for a purpose in[section 40](#DLM3430376).
+(3) Interaction as described in subsection (2) may take place only for a purpose in [section 40](#DLM3430376).
 
 (4) The NAIT information system must hold core data only for as long as reasonably necessary to achieve the purposes in [section 40](#DLM3430376).
 
@@ -1147,7 +1147,7 @@ Core data is held in the NAIT information system for the following purposes:
 
 (17) The administrator or the panel must grant the application, wholly or partly, if satisfied that—
 
-- (a) the entity is currently accredited under section 20; and
+- (a) the entity is currently accredited under [section 20](#DLM3732700); and
 - (b) the linking and access do not compromise the operation of the NAIT information system.
 
 (18) An industry body may make an application for access to enable it to link into and access core data.
@@ -1486,8 +1486,8 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 - (a) are made on or after 1 January and before 1 July in the same year; and
 - (b) are not revoked with effect before or on 1 July in the next year; and
-- (c) are not stopped from having effect before or on 1 July in the next year by the application of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989; and
-- (d) will not be stopped from having effect before or on 1 July in the next year by the application of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989.
+- (c) are not stopped from having effect before or on 1 July in the next year by the application of [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (d) will not be stopped from having effect before or on 1 July in the next year by the application of [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 (2) The regulations are deemed to have been revoked at the close of 30 June in the next year unless they have been confirmed by an Act of Parliament passed before or on that day.
 
@@ -1495,10 +1495,19 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 - (a) are made on or after 1 July and before or on 31 December in the same year; and
 - (b) are not revoked with effect before or on 1 January in the year after the next year; and
-- (c) are not stopped from having effect before or on 1 January in the year after the next year by the application of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989; and
-- (d) will not be stopped from having effect before or on 1 January in the year after the next year by the application of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989.
+- (c) are not stopped from having effect before or on 1 January in the year after the next year by the application of [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (d) will not be stopped from having effect before or on 1 January in the year after the next year by the application of [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 (4) The regulations are deemed to have been revoked at the close of 31 December in the year after the year in which they were made unless they have been confirmed by an Act of Parliament passed before or on that day.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(1)(c): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 64(1)(d): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 64(3)(c): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 64(1)(d): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM3430559"></a>
 
@@ -1608,8 +1617,8 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 - (a) is made on or after 1 January and before 1 July in the same year; and
 - (b) is not revoked with effect before or on 1 July in the next year; and
-- (c) is not stopped from having effect before or on 1 July in the next year by the application of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989; and
-- (d) will not be stopped from having effect before or on 1 July in the next year by the application of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989.
+- (c) is not stopped from having effect before or on 1 July in the next year by the application of [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (d) will not be stopped from having effect before or on 1 July in the next year by the application of [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 (3) The order is deemed to have been revoked at the close of 30 June in the next year unless it has been confirmed by an Act of Parliament passed before or on that day.
 
@@ -1617,10 +1626,19 @@ In making decisions under [section 57](#DLM3331500), the Minister must have rega
 
 - (a) is made on or after 1 July and before or on 31 December in the same year; and
 - (b) is not revoked with effect before or on 1 January in the year after the next year; and
-- (c) is not stopped from having effect before or on 1 January in the year after the next year by the application of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989; and
-- (d) will not be stopped from having effect before or on 1 January in the year after the next year by the application of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989.
+- (c) is not stopped from having effect before or on 1 January in the year after the next year by the application of [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (d) will not be stopped from having effect before or on 1 January in the year after the next year by the application of [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 (5) The order is deemed to have been revoked at the close of 31 December in the year after the year in which it was made unless it has been confirmed by an Act of Parliament passed before or on that day.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(2)(c): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 68(2)(d): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 68(4)(c): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 68(4)(d): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM3430563"></a>
 
@@ -1742,7 +1760,7 @@ The enactments specified in [Schedule 4](#DLM3430575) are amended in the manner 
 
 ## Schedule 2 Compliance and enforcement
 
-s 55
+[s 55](#DLM3752708)
 
 <a id="DLM3748403"></a>
 
@@ -2023,7 +2041,7 @@ If a person to whom a seized or produced thing is released or who is given acces
 
 (1) This clause applies to a NAIT officer who is entitled to apply for a search warrant to obtain documents.
 
-(2) The NAIT officer may apply to an issuing officer for a production order against a person in respect of those documents if the NAIT officer is satisfied that the conditions specified in clause 15 for making the order against the person are met.
+(2) The NAIT officer may apply to an issuing officer for a production order against a person in respect of those documents if the NAIT officer is satisfied that the conditions specified in [clause 15](#DLM3748460) for making the order against the person are met.
 
 (3) An application must be in writing and must set out the following particulars:
 
@@ -2162,7 +2180,7 @@ Before conducting a search by consent, the NAIT officer who proposes to conduct 
 
 A search by consent is unlawful if—
 
-- (a) it is not for a purpose set out in clause 24; or
+- (a) it is not for a purpose set out in [clause 24](#DLM3748473); or
 - (b) the NAIT officer fails to comply with [clause 25(a), (b), or (c)](#DLM3748474); or
 - (c) the search is undertaken in reliance on a consent given by a person who does not have authority to give that consent.
 
@@ -2277,7 +2295,7 @@ An application for a search warrant must contain or be accompanied by a statemen
 - (a) in a case where a search warrant is issued, the completion of any proceedings where the validity of the warrant may be in issue; or
 - (b) in any other case, the expiry of 2 years after the records were first retained under the control of the Registrar of the District Court.
 
-(3) An applicant to whom a search warrant is issued must retain the warrant (whether in electronic form or otherwise), a copy of the application (if made in written form), copies of all documents tendered by the applicant in support of the application, and a copy of any search warrant report referred to in clause 36 required to be prepared,—
+(3) An applicant to whom a search warrant is issued must retain the warrant (whether in electronic form or otherwise), a copy of the application (if made in written form), copies of all documents tendered by the applicant in support of the application, and a copy of any search warrant report referred to in [clause 36](#DLM3748487) required to be prepared,—
 
 - (a) in the case of a warrant that is executed, until the completion of any proceedings where the validity of the warrant may be in issue; or
 - (b) in any other case, until the destruction or transfer of the warrant and other documents is required by or under the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) or any other enactment or rule of law.
@@ -2639,7 +2657,7 @@ If a NAIT officer or a NAIT authorised person exercises a power to stop a vehicl
 - (a) is at the premises or the place or in the vehicle or other thing concerned; and
 - (b) contains or may contain information tending to incriminate the specified person.
 
-(6) Subclauses (2), (4), and (5) are subject to Part 5 of this schedule (which relates to privilege and confidentiality).
+(6) Subclauses (2), (4), and (5) are subject to [Part 5](#DLM3752714) of this schedule (which relates to privilege and confidentiality).
 
 ### Identification and notice requirements
 
@@ -2689,7 +2707,7 @@ If a NAIT officer or a NAIT authorised person exercises a power to stop a vehicl
   - (ii) any person who the person executing the warrant has reasonable grounds to believe is not the occupier of the place or person in charge of the vehicle or other thing:
 - (b) every reference to a copy of the authority referred to in subclause (1)(b)(i) means, in a case where a search is undertaken without a search warrant, written advice about the enactment that authorises the search.
 
-(7) Subclauses (4) and (5) are subject to clauses 60 and 61.
+(7) Subclauses (4) and (5) are subject to [clauses 60](#DLM3748521) and [61](#DLM3748522).
 
 (8) This section does not apply to a remote access search.
 
@@ -3168,7 +3186,7 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 (3) If an infringement notice is served,—
 
 - (a) proceedings for an offence may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
-- (b) section 21 of that Act applies with the necessary modifications.
+- (b) [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act applies with the necessary modifications.
 
 (4) In this clause and [clauses 87 to 89](#DLM3748557),—
 
@@ -3404,17 +3422,29 @@ If a body corporate is convicted of an offence against this Act, a director or m
 
 <a id="DLM4274913"></a>
 
-#### 6 Acts and Regulations Publication Act 1989 not applicable to material incorporated by reference
+#### 6 Application of Legislation Act 2012 to material incorporated by reference
 
-The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to material incorporated by reference in regulations.
+(1) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 does not apply to material incorporated by reference in regulations.
+
+(2) Nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in regulations or standards made under this Act to be presented to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 6: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM4274914"></a>
 
 #### 7 Application of Regulations (Disallowance) Act 1989
 
-(1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in regulations or standards made under this Act to be presented to the House of Representatives.
+<details><summary>Amendment history</summary>
 
-(2) The Regulations (Disallowance) Act 1989, apart from the modification to the application of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Act made by subclause (1), applies to regulations.
+- Schedule 3 clause 7: repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3430575"></a>
 
@@ -3460,50 +3490,23 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 [Section 12B(4)](../1977/111-wild-animal-control-act-1977.md#DLM17235): omit “registered under section 3 of the Animal Identification Act 1993” and substitute “approved under the National Animal Identification and Tracing Act 2012”.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the National Animal Identification and Tracing Act 2012. The reprint incorporates all the amendments to the Act as at 1 March 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the National Animal Identification and Tracing Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [National Animal Identification and Tracing Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/113-national-animal-identification-and-tracing-act-commencement-order-2012.md#DLM4499919) (SR 2012/113)
 
