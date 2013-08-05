@@ -9,15 +9,13 @@ assent: "1908-08-04"
 
 # Commissions of Inquiry Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/25/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/25/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 4 August 1908
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered in the Department of Internal Affairs.
 
@@ -62,7 +60,7 @@ In this Act, unless the context otherwise requires, **document** means a documen
 
 #### 2 Appointment of Commissions of Inquiry
 
-The Governor-General may, by Order in Council, appoint any person or persons to be a Commission to inquire into and report upon any question arising out of or concerning—
+The Governor-General may, by Order in Council published in the *Gazette*, appoint any person or persons to be a Commission to inquire into and report upon any question arising out of or concerning—
 
 - (a) the administration of the Government; or
 - (b) the working of any existing law; or
@@ -74,6 +72,7 @@ The Governor-General may, by Order in Council, appoint any person or persons to 
 <details><summary>Amendment history</summary>
 
 - Section 2: replaced, on 2 October 1958, by section 2(1) of the Commissions of Inquiry Amendment Act 1958 (1958 No 58).
+- Section 2: amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(f): inserted, on 27 November 1970, by section 2 of the Commissions of Inquiry Amendment Act 1970 (1970 No 53).
 
 </details>
@@ -469,18 +468,18 @@ This Act shall extend and apply to all inquiries held by Commissioners appointed
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Commissions of Inquiry Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Commissions of Inquiry Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
