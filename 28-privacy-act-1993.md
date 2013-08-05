@@ -9,17 +9,17 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 17 May 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -92,7 +92,7 @@ An Act to promote and protect individual privacy in general accordance with the 
 **enactment** means any provision of—
 
 - (a) any Act of Parliament; or
-- (b) any regulations within the meaning of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) made by Order in Council
+- (b) any legislative instrument within the meaning of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) made by Order in Council
 
 **Human Rights Review Tribunal** or **Tribunal** means the Human Rights Review Tribunal continued by [section 93](82-human-rights-act-1993.md#DLM304983) of the Human Rights Act 1993
 
@@ -203,6 +203,7 @@ but, for the avoidance of doubt, does not include an individual's name used to i
 - Section 2(1) **Commissioner**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **Complaints Review Tribunal** or **Tribunal**: repealed, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **Director of Human Rights Proceedings**: inserted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 2(1) **enactment** paragraph (b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) **Human Rights Review Tribunal** or **Tribunal**: inserted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **news medium**: amended, on 5 July 1996, by [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 - Section 2(1) **permanent resident of New Zealand**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
@@ -432,7 +433,7 @@ The information privacy principles are as follows:
 
 (3) Nothing in [principle 6 or principle 11](#DLM297038) derogates from any provision—
 
-- (a) that is contained in any regulations within the meaning of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) made by Order in Council and in force—
+- (a) that is contained in any legislative instrument within the meaning of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) made by Order in Council and in force—
   - (i) in so far as those principles apply to a department, a Minister, an organisation, or a public sector agency (as defined in paragraph (b) of the definition of that term in [section 2(1)](#DLM296645)) that is established for the purposes of assisting or advising, or performing functions connected with, a department, a Minister, or an organisation, immediately before 1 July 1983; and
   - (ii) in so far as those principles apply to a local authority or a public sector agency (as so defined) that is established for the purposes of assisting or advising, or performing functions connected with, a local authority, immediately before 1 March 1988; and
   - (iii) in so far as those principles apply to any other agency, immediately before 1 July 1993; and
@@ -445,6 +446,12 @@ The information privacy principles are as follows:
 (5) Nothing in [principle 7](#DLM297038) applies in respect of any information held by the Department of Statistics, where that information was obtained pursuant to the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
 (6) Subject to the provisions of [Part 7](#DLM297423), nothing in any of the information privacy principles shall apply in respect of a public register.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3)(a): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM297047"></a>
 
@@ -1237,9 +1244,15 @@ Where an information privacy request is made pursuant to subclause (1)(b) of [pr
 
 <a id="DLM297414"></a>
 
-#### 50 Codes deemed to be regulations for purposes of disallowance
+#### 50 Application of Legislation Act 2012 to codes
 
-All codes of practice issued under [section 46](#DLM297408) shall be deemed to be regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but shall not be regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+All codes of practice issued under [section 46](#DLM297408) are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 50: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM297415"></a>
 
@@ -2528,16 +2541,17 @@ An Order in Council must—
 
 <a id="DLM5060453"></a>
 
-#### 96M Application of Acts and Regulations Publication Act 1989 and Regulations (Disallowance) Act 1989
+#### 96M Application of Legislation Act 2012
 
-An Order in Council is a regulation for the purposes of—
+An Order in Council—
 
-- (a) the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md); and
-- (b) the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+- (a) is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (b) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (c) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 96M: inserted, on 27 February 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 96M: replaced, on 5 August 2013, by [section 129B](#DLM5057488).
 
 </details>
 
@@ -3812,7 +3826,7 @@ The Governor-General may, by Order in Council,—
 
 #### 129A Amendment relating to Legislation Act 2012
 
-[Section 129B](#DLM5057488) takes effect on the repeal of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+Section 129B takes effect on the repeal of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 <details><summary>Amendment history</summary>
 
@@ -3824,21 +3838,7 @@ The Governor-General may, by Order in Council,—
 
 #### 129B New section 96M substituted
 
-[Section 96M](#DLM5060453) is repealed and the following section substituted:
-
-> #### 96M Application of Legislation Act 2012
->
-> An Order in Council—
->
-> - (a) is a legislative instrument for the purposes of the Legislation Act 2012; and
-> - (b) is a disallowable instrument for the purposes of the Legislation Act 2012; and
-> - (c) must be presented to the House of Representatives under section 41 of that Act.
-
-<details><summary>Amendment history</summary>
-
-- Section 129B: inserted, on 27 February 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
-
-</details>
+*Amendment incorporated in this [Act](#DLM5060453)*.
 
 ### Transitional provisions and savings
 
@@ -4692,50 +4692,21 @@ A data controller should be accountable for complying with measures which give e
 
 #### Wanganui Computer Centre Order 1992 (SR 1992/104)
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Privacy Act 1993. The reprint incorporates all the amendments to the Act as at 15 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Privacy Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
@@ -4746,6 +4717,8 @@ Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 50](../2013/10-stu
 [Privacy Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) (2013 No 1)
 
 Electronic Identity Verification Act 2012 (2012 No 123): [section 76](../2012/123-electronic-identity-verification-act-2012.md#DLM1777925)
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Wine Amendment Act 2012 (2012 No 70): [section 17](../2012/70-wine-amendment-act-2012.md#DLM4445000)
 
@@ -4972,5 +4945,7 @@ Privacy Amendment Act 1994 (1994 No 70)
 Human Rights Act 1993 (1993 No 82): [section 145](82-human-rights-act-1993.md#DLM305710)
 
 Privacy Amendment Act 1993 (1993 No 59)
+
+Privacy Act 1993 (1993 No 28): [section 129B](#DLM5057488)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
