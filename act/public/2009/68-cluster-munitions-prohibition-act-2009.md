@@ -9,17 +9,17 @@ assent: "2009-12-17"
 
 # Cluster Munitions Prohibition Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/68/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/68/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 17 December 2009
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Foreign Affairs and Trade.
 
@@ -299,7 +299,13 @@ The provisions of the Customs and Excise Act 1996 that apply to prohibited impor
 
 (3) The Minister must from time to time specify, by notice in the *Gazette*, the number of cluster munitions determined by the Minister to be the number that for the time being is the minimum number that is absolutely necessary for the purposes referred to in subsection (1).
 
-(4) A notice made under subsection (1) or (3) is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) or the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(4) A notice under subsection (1) or (3) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 15(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM2171677"></a>
 
@@ -365,7 +371,7 @@ The purpose of this subpart is to ensure—
 
 (2) The Governor-General may from time to time, by Order in Council,—
 
-- (a) amend the [Schedule](#DLM2171685) by making any amendments to the text of the Convention set out in the [Schedule](#DLM2171685) as are required to bring it up to date:
+- (a) amend the [Schedule](#DLM2171685) by making any amendments to the text of the Convention set out in the Schedule as are required to bring it up to date:
 - (b) revoke the [Schedule](#DLM2171685) and substitute a new schedule setting out in an up-to-date form the text of the Convention.
 
 (3) An order made under subsection (2) is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
@@ -512,8 +518,8 @@ For the purposes of this Convention:
   - (e) The quantity and type of cluster munitions and explosive submunitions destroyed during the period referred to in paragraph 2 of this Article; and
   - (f) The quantity and type of cluster munitions and explosive submunitions remaining to be destroyed during the proposed extension and the annual destruction rate expected to be achieved.
 - (5.) The Meeting of States Parties or the Review Conference shall, taking into consideration the factors referred to in paragraph 4 of this Article, assess the request and decide by a majority of votes of States Parties present and voting whether to grant the request for an extension. The States Parties may decide to grant a shorter extension than that requested and may propose benchmarks for the extension, as appropriate. A request for an extension shall be submitted a minimum of nine months prior to the Meeting of States Parties or the Review Conference at which it is to be considered.
-- (6.) Notwithstanding the provisions of [Article 1](#DLM2171688) of this Convention, the retention or acquisition of a limited number of cluster munitions and explosive submunitions for the development of and training in cluster munition and explosive submunition detection, clearance or destruction techniques, or for the development of cluster munition counter-measures, is permitted. The amount of explosive submunitions retained or acquired shall not exceed the minimum number absolutely necessary for these purposes.
-- (7.) Notwithstanding the provisions of [Article 1](#DLM2171688) of this Convention, the transfer of cluster munitions to another State Party for the purpose of destruction, as well as for the purposes described in paragraph 6 of this Article, is permitted.
+- (6.) Notwithstanding the provisions of Article 1 of this Convention, the retention or acquisition of a limited number of cluster munitions and explosive submunitions for the development of and training in cluster munition and explosive submunition detection, clearance or destruction techniques, or for the development of cluster munition counter-measures, is permitted. The amount of explosive submunitions retained or acquired shall not exceed the minimum number absolutely necessary for these purposes.
+- (7.) Notwithstanding the provisions of Article 1 of this Convention, the transfer of cluster munitions to another State Party for the purpose of destruction, as well as for the purposes described in paragraph 6 of this Article, is permitted.
 - (8.) States Parties retaining, acquiring or transferring cluster munitions or explosive submunitions for the purposes described in paragraphs 6 and 7 of this Article shall submit a detailed report on the planned and actual use of these cluster munitions and explosive submunitions and their type, quantity and lot numbers. If cluster munitions or explosive submunitions are transferred to another State Party for these purposes, the report shall include reference to the receiving party. Such a report shall be prepared for each year during which a State Party retained, acquired or transferred cluster munitions or explosive submunitions and shall be submitted to the Secretary-General of the United Nations no later than 30 April of the following year.
 
 <a id="DLM2171691"></a>
@@ -524,7 +530,7 @@ For the purposes of this Convention:
   - (a) Where cluster munition remnants are located in areas under its jurisdiction or control at the date of entry into force of this Convention for that State Party, such clearance and destruction shall be completed as soon as possible but not later than ten years from that date;
   - (b) Where, after entry into force of this Convention for that State Party, cluster munitions have become cluster munition remnants located in areas under its jurisdiction or control, such clearance and destruction must be completed as soon as possible but not later than ten years after the end of the active hostilities during which such cluster munitions became cluster munition remnants; and
   - (c) Upon fulfilling either of its obligations set out in subparagraphs (a) and (b) of this paragraph, that State Party shall make a declaration of compliance to the next Meeting of States Parties.
-- (2.) In fulfilling its obligations under paragraph 1 of this Article, each State Party shall take the following measures as soon as possible, taking into consideration the provisions of [Article 6](#DLM2171693) of this Convention regarding international cooperation and assistance:
+- (2.) In fulfilling its obligations under paragraph 1 of this Article, each State Party shall take the following measures as soon as possible, taking into consideration the provisions of Article 6 of this Convention regarding international cooperation and assistance:
   - (a) Survey, assess and record the threat posed by cluster munition remnants, making every effort to identify all cluster munition contaminated areas under its jurisdiction or control;
   - (b) Assess and prioritize needs in terms of marking, protection of civilians, clearance and destruction, and take steps to mobilize resources and develop a national plan to carry out these activities, building, where appropriate, upon existing structures, experiences and methodologies;
   - (c) Take all feasible steps to ensure that all cluster munition contaminated areas under its jurisdiction or control are perimeter-marked, monitored and protected by fencing or other means to ensure the effective exclusion of civilians. Warning signs based on methods of marking readily recognizable by the affected community should be utilized in the marking of suspected hazardous areas. Signs and other hazardous area boundary markers should, as far as possible, be visible, legible, durable and resistant to environmental effects and should clearly identify which side of the marked boundary is considered to be within the cluster munition contaminated areas and which side is considered to be safe;
@@ -591,20 +597,20 @@ For the purposes of this Convention:
 ### Article 7 Transparency measures
 
 - (1.) Each State Party shall report to the Secretary-General of the United Nations as soon as practicable, and in any event not later than 180 days after the entry into force of this Convention for that State Party, on:
-  - (a) The national implementation measures referred to in [Article 9](#DLM2171696) of this Convention;
-  - (b) The total of all cluster munitions, including explosive submunitions, referred to in paragraph 1 of [Article 3](#DLM2171690) of this Convention, to include a breakdown of their type, quantity and, if possible, lot numbers of each type;
+  - (a) The national implementation measures referred to in Article 9 of this Convention;
+  - (b) The total of all cluster munitions, including explosive submunitions, referred to in paragraph 1 of Article 3 of this Convention, to include a breakdown of their type, quantity and, if possible, lot numbers of each type;
   - (c) The technical characteristics of each type of cluster munition produced by that State Party prior to entry into force of this Convention for it, to the extent known, and those currently owned or possessed by it, giving, where reasonably possible, such categories of information as may facilitate identification and clearance of cluster munitions; at a minimum, this information shall include the dimensions, fusing, explosive content, metallic content, colour photographs and other information that may facilitate the clearance of cluster munition remnants;
   - (d) The status and progress of programmes for the conversion or decommissioning of production facilities for cluster munitions;
-  - (e) The status and progress of programmes for the destruction, in accordance with [Article 3](#DLM2171690) of this Convention, of cluster munitions, including explosive submunitions, with details of the methods that will be used in destruction, the location of all destruction sites and the applicable safety and environmental standards to be observed;
-  - (f) The types and quantities of cluster munitions, including explosive submunitions, destroyed in accordance with [Article 3](#DLM2171690) of this Convention, including details of the methods of destruction used, the location of the destruction sites and the applicable safety and environmental standards observed;
-  - (g) Stockpiles of cluster munitions, including explosive submunitions, discovered after reported completion of the programme referred to in subparagraph (e) of this paragraph, and plans for their destruction in accordance with [Article 3](#DLM2171690) of this Convention;
+  - (e) The status and progress of programmes for the destruction, in accordance with Article 3 of this Convention, of cluster munitions, including explosive submunitions, with details of the methods that will be used in destruction, the location of all destruction sites and the applicable safety and environmental standards to be observed;
+  - (f) The types and quantities of cluster munitions, including explosive submunitions, destroyed in accordance with Article 3 of this Convention, including details of the methods of destruction used, the location of the destruction sites and the applicable safety and environmental standards observed;
+  - (g) Stockpiles of cluster munitions, including explosive submunitions, discovered after reported completion of the programme referred to in subparagraph (e) of this paragraph, and plans for their destruction in accordance with Article 3 of this Convention;
   - (h) To the extent possible, the size and location of all cluster munition contaminated areas under its jurisdiction or control, to include as much detail as possible regarding the type and quantity of each type of cluster munition remnant in each such area and when they were used;
-  - (i) The status and progress of programmes for the clearance and destruction of all types and quantities of cluster munition remnants cleared and destroyed in accordance with [Article 4](#DLM2171691) of this Convention, to include the size and location of the cluster munition contaminated area cleared and a breakdown of the quantity of each type of cluster munition remnant cleared and destroyed;
+  - (i) The status and progress of programmes for the clearance and destruction of all types and quantities of cluster munition remnants cleared and destroyed in accordance with Article 4 of this Convention, to include the size and location of the cluster munition contaminated area cleared and a breakdown of the quantity of each type of cluster munition remnant cleared and destroyed;
   - (j) The measures taken to provide risk reduction education and, in particular, an immediate and effective warning to civilians living in cluster munition contaminated areas under its jurisdiction or control;
-  - (k) The status and progress of implementation of its obligations under [Article 5](#DLM2171692) of this Convention to adequately provide age- and gender-sensitive assistance, including medical care, rehabilitation and psychological support, as well as provide for social and economic inclusion of cluster munition victims and to collect reliable relevant data with respect to cluster munition victims;
+  - (k) The status and progress of implementation of its obligations under Article 5 of this Convention to adequately provide age- and gender-sensitive assistance, including medical care, rehabilitation and psychological support, as well as provide for social and economic inclusion of cluster munition victims and to collect reliable relevant data with respect to cluster munition victims;
   - (l) The name and contact details of the institutions mandated to provide information and to carry out the measures described in this paragraph;
-  - (m) The amount of national resources, including financial, material or in kind, allocated to the implementation of [Articles 3](#DLM2171690), [4](#DLM2171691) and [5](#DLM2171692) of this Convention; and
-  - (n) The amounts, types and destinations of international cooperation and assistance provided under [Article 6](#DLM2171693) of this Convention.
+  - (m) The amount of national resources, including financial, material or in kind, allocated to the implementation of Articles 3, 4 and 5 of this Convention; and
+  - (n) The amounts, types and destinations of international cooperation and assistance provided under Article 6 of this Convention.
 - (2.) The information provided in accordance with paragraph 1 of this Article shall be updated by the States Parties annually, covering the previous calendar year, and reported to the Secretary-General of the United Nations not later than 30 April of each year.
 - (3.) The Secretary-General of the United Nations shall transmit all such reports received to the States Parties.
 
@@ -616,7 +622,7 @@ For the purposes of this Convention:
 - (2.) If one or more States Parties wish to clarify and seek to resolve questions relating to a matter of compliance with the provisions of this Convention by another State Party, it may submit, through the Secretary-General of the United Nations, a Request for Clarification of that matter to that State Party. Such a request shall be accompanied by all appropriate information. Each State Party shall refrain from unfounded Requests for Clarification, care being taken to avoid abuse. A State Party that receives a Request for Clarification shall provide, through the Secretary-General of the United Nations, within 28 days to the requesting State Party all information that would assist in clarifying the matter.
 - (3.) If the requesting State Party does not receive a response through the Secretary-General of the United Nations within that time period, or deems the response to the Request for Clarification to be unsatisfactory, it may submit the matter through the Secretary-General of the United Nations to the next Meeting of States Parties. The Secretary-General of the United Nations shall transmit the submission, accompanied by all appropriate information pertaining to the Request for Clarification, to all States Parties. All such information shall be presented to the requested State Party which shall have the right to respond.
 - (4.) Pending the convening of any Meeting of States Parties, any of the States Parties concerned may request the Secretary-General of the United Nations to exercise his or her good offices to facilitate the clarification requested.
-- (5.) Where a matter has been submitted to it pursuant to paragraph 3 of this Article, the Meeting of States Parties shall first determine whether to consider that matter further, taking into account all information submitted by the States Parties concerned. If it does so determine, the Meeting of States Parties may suggest to the States Parties concerned ways and means further to clarify or resolve the matter under consideration, including the initiation of appropriate procedures in conformity with international law. In circumstances where the issue at hand is determined to be due to circumstances beyond the control of the requested State Party, the Meeting of States Parties may recommend appropriate measures, including the use of cooperative measures referred to in [Article 6](#DLM2171693) of this Convention.
+- (5.) Where a matter has been submitted to it pursuant to paragraph 3 of this Article, the Meeting of States Parties shall first determine whether to consider that matter further, taking into account all information submitted by the States Parties concerned. If it does so determine, the Meeting of States Parties may suggest to the States Parties concerned ways and means further to clarify or resolve the matter under consideration, including the initiation of appropriate procedures in conformity with international law. In circumstances where the issue at hand is determined to be due to circumstances beyond the control of the requested State Party, the Meeting of States Parties may recommend appropriate measures, including the use of cooperative measures referred to in Article 6 of this Convention.
 - (6.) In addition to the procedures provided for in paragraphs 2 to 5 of this Article, the Meeting of States Parties may decide to adopt such other general procedures or specific mechanisms for clarification of compliance, including facts, and resolution of instances of non-compliance with the provisions of this Convention as it deems appropriate.
 
 <a id="DLM2171696"></a>
@@ -639,10 +645,10 @@ Each State Party shall take all appropriate legal, administrative and other meas
 - (1.) The States Parties shall meet regularly in order to consider and, where necessary, take decisions in respect of any matter with regard to the application or implementation of this Convention, including:
   - (a) The operation and status of this Convention;
   - (b) Matters arising from the reports submitted under the provisions of this Convention;
-  - (c) International cooperation and assistance in accordance with [Article 6](#DLM2171693) of this Convention;
+  - (c) International cooperation and assistance in accordance with Article 6 of this Convention;
   - (d) The development of technologies to clear cluster munition remnants;
-  - (e) Submissions of States Parties under [Articles 8](#DLM2171695) and [10](#DLM2171697) of this Convention; and
-  - (f) Submissions of States Parties as provided for in [Articles 3](#DLM2171690) and [4](#DLM2171691) of this Convention.
+  - (e) Submissions of States Parties under Articles 8 and 10 of this Convention; and
+  - (f) Submissions of States Parties as provided for in Articles 3 and 4 of this Convention.
 - (2.) The first Meeting of States Parties shall be convened by the Secretary-General of the United Nations within one year of entry into force of this Convention. The subsequent meetings shall be convened by the Secretary-General of the United Nations annually until the first Review Conference.
 - (3.) States not party to this Convention, as well as the United Nations, other relevant international organizations or institutions, regional organizations, the International Committee of the Red Cross, the International Federation of Red Cross and Red Crescent Societies and relevant non-governmental organizations may be invited to attend these meetings as observers in accordance with the agreed rules of procedure.
 
@@ -653,8 +659,8 @@ Each State Party shall take all appropriate legal, administrative and other meas
 - (1.) A Review Conference shall be convened by the Secretary-General of the United Nations five years after the entry into force of this Convention. Further Review Conferences shall be convened by the Secretary-General of the United Nations if so requested by one or more States Parties, provided that the interval between Review Conferences shall in no case be less than five years. All States Parties to this Convention shall be invited to each Review Conference.
 - (2.) The purpose of the Review Conference shall be:
   - (a) To review the operation and status of this Convention;
-  - (b) To consider the need for and the interval between further Meetings of States Parties referred to in paragraph 2 of [Article 11](#DLM2171698) of this Convention; and
-  - (c) To take decisions on submissions of States Parties as provided for in [Articles 3](#DLM2171690) and [4](#DLM2171691) of this Convention.
+  - (b) To consider the need for and the interval between further Meetings of States Parties referred to in paragraph 2 of Article 11 of this Convention; and
+  - (c) To take decisions on submissions of States Parties as provided for in Articles 3 and 4 of this Convention.
 - (3.) States not party to this Convention, as well as the United Nations, other relevant international organizations or institutions, regional organizations, the International Committee of the Red Cross, the International Federation of Red Cross and Red Crescent Societies and relevant non-governmental organizations may be invited to attend each Review Conference as observers in accordance with the agreed rules of procedure.
 
 <a id="DLM2172400"></a>
@@ -672,7 +678,7 @@ Each State Party shall take all appropriate legal, administrative and other meas
 ### Article 14 Costs and administrative tasks
 
 - (1.) The costs of the Meetings of States Parties, the Review Conferences and the Amendment Conferences shall be borne by the States Parties and States not party to this Convention participating therein, in accordance with the United Nations scale of assessment adjusted appropriately.
-- (2.) The costs incurred by the Secretary-General of the United Nations under [Articles 7](#DLM2171694) and [8](#DLM2171695) of this Convention shall be borne by the States Parties in accordance with the United Nations scale of assessment adjusted appropriately.
+- (2.) The costs incurred by the Secretary-General of the United Nations under Articles 7 and 8 of this Convention shall be borne by the States Parties in accordance with the United Nations scale of assessment adjusted appropriately.
 - (3.) The performance by the Secretary-General of the United Nations of administrative tasks assigned to him or her under this Convention is subject to an appropriate United Nations mandate.
 
 <a id="DLM2172402"></a>
@@ -700,7 +706,7 @@ This Convention, done at Dublin on 30 May 2008, shall be open for signature at O
 
 ### Article 18 Provisional application
 
-Any State may, at the time of its ratification, acceptance, approval or accession, declare that it will apply provisionally [Article 1](#DLM2171688) of this Convention pending its entry into force for that State.
+Any State may, at the time of its ratification, acceptance, approval or accession, declare that it will apply provisionally Article 1 of this Convention pending its entry into force for that State.
 
 <a id="DLM2172406"></a>
 
@@ -722,7 +728,7 @@ The Articles of this Convention shall not be subject to reservations.
 
 - (1.) Each State Party shall encourage States not party to this Convention to ratify, accept, approve or accede to this Convention, with the goal of attracting the adherence of all States to this Convention.
 - (2.) Each State Party shall notify the governments of all States not party to this Convention, referred to in paragraph 3 of this Article, of its obligations under this Convention, shall promote the norms it establishes and shall make its best efforts to discourage States not party to this Convention from using cluster munitions.
-- (3.) Notwithstanding the provisions of [Article 1](#DLM2171688) of this Convention and in accordance with international law, States Parties, their military personnel or nationals, may engage in military cooperation and operations with States not party to this Convention that might engage in activities prohibited to a State Party.
+- (3.) Notwithstanding the provisions of Article 1 of this Convention and in accordance with international law, States Parties, their military personnel or nationals, may engage in military cooperation and operations with States not party to this Convention that might engage in activities prohibited to a State Party.
 - (4.) Nothing in paragraph 3 of this Article shall authorize a State Party:
   - (a) To develop, produce or otherwise acquire cluster munitions;
   - (b) To itself stockpile or transfer cluster munitions;
@@ -741,50 +747,23 @@ The Secretary-General of the United Nations is hereby designated as the Deposita
 
 The Arabic, Chinese, English, French, Russian and Spanish texts of this Convention shall be equally authentic.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Cluster Munitions Prohibition Act 2009. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Cluster Munitions Prohibition Act 2009 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
