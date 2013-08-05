@@ -9,19 +9,19 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 20 April 2005
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Social Development and the Department of Internal Affairs.
+This Act is administered by the Department of Internal Affairs.
 
 <a id="DLM344371"></a>
 
@@ -1143,7 +1143,7 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 (4) The chief executive may, by written notice to an entity, revoke an exemption granted under this section.
 
-(5) An exemption under this section is not a regulation within the meaning of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(5) An exemption under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -1152,6 +1152,7 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 - Section 43(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 43(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 43(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 43(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -1764,7 +1765,7 @@ OIC Income 2008-07-01
 
 OIC Income 2008-07-01
 
-Section OB 1  of the Income Tax Act 2004
+Section OB 1 of the Income Tax Act 2004
 
 <a id="DLM345508"></a>
 
@@ -2229,7 +2230,7 @@ A member must, when acting as a member, exercise the care, diligence, and skill 
 
 (1) A member is not liable, in respect of an excluded act or omission,—
 
-- (a) to the Minister, unless it is also a breach of an individual duty under any of clauses 16 to 21:
+- (a) to the Minister, unless it is also a breach of an individual duty under any of [clauses 16 to 21](#DLM4572465):
 - (b) to any other person.
 
 (2) Nothing in this section affects—
@@ -2289,7 +2290,7 @@ see section A 2
 
 This Act is the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
-2004 No 35 [s A 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 s A 1
 
 #### A 2 Commencement
 
@@ -2301,9 +2302,9 @@ This Act is the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM15123
 
 (2) However, except when the context requires otherwise, this Act applies only with respect to the tax on income derived in the 2008–09 income year and later income years.
 
-[income year](../2007/97-income-tax-act-2007.md#DLM1520575), [tax](../2007/97-income-tax-act-2007.md#DLM1520575)
+income year, tax
 
-2004 No 35 [s A 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 s A 2
 
 **Charities Amendment Act 2012**
 
@@ -2318,8 +2319,6 @@ This Act is the [Charities Amendment Act 2012](../2012/4-charities-amendment-act
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="DLM4320470"></a>
 
 #### 16 Transitional provision for officers
 
@@ -2349,8 +2348,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 </details>
 
-<a id="DLM4320471"></a>
-
 #### 17 Transitional provision for information or documentation received
 
 (1) This section applies if, before the commencement of this Act, the Commission received any information or documentation that complied with the principal Act's requirements when it was received.
@@ -2362,8 +2359,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 - Section 17(2): amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
-
-<a id="DLM4320472"></a>
 
 #### 18 Transitional provision for Commission prescribing form or requirement
 
@@ -2381,19 +2376,13 @@ The Commission or the chief executive, as the case may be, may satisfy the requi
 
 see section 2
 
-<a id="DLM4577314"></a>
-
 #### 1 Title
 
 This Act is the [Charities Amendment Act (No 2) 2012](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484613).
 
-<a id="DLM4577315"></a>
-
 #### 2 Commencement
 
 This Act comes into force on 1 July 2012.
-
-<a id="DLM4577316"></a>
 
 #### 3 Principal Act amended
 
@@ -2401,19 +2390,13 @@ This Act amends the Charities Act 2005.
 
 ### Provisions relating to disestablishment of Charities Commission
 
-<a id="DLM4577321"></a>
-
 #### 9 Disestablishment of Charities Commission
 
 The Charities Commission is disestablished.
 
-<a id="DLM4577322"></a>
-
 #### 10 Compensation
 
 No member of the Charities Commission is entitled to compensation for loss of office resulting from the disestablishment of the Commission.
-
-<a id="DLM4577323"></a>
 
 #### 11 Transfer of property and liabilities of Commission
 
@@ -2422,8 +2405,6 @@ On the commencement of this section,—
 - (a) all real and personal property of the Charities Commission and all rights and liabilities of the Commission vest in the Crown; and
 - (b) all proceedings pending by or against the Commission may be continued, completed, or enforced by or against the Crown; and
 - (c) the Commission's work in progress may be carried on and completed by the chief executive or the Board.
-
-<a id="DLM4577324"></a>
 
 #### 12 Restriction of compensation for technical redundancy
 
@@ -2443,8 +2424,6 @@ On the commencement of this section,—
 
 (3) This section overrides Part 6A of the Employment Relations Act 2000.
 
-<a id="DLM4577326"></a>
-
 #### 13 Application of collective agreements to employees
 
 (1) This section limits which employees may be bound by a collective agreement that binds the chief executive of the Charities Commission before a transfer of functions from the Commission to the chief executive of the department and that, as a consequence of section 11, binds the chief executive of the department after that transfer of functions.
@@ -2457,8 +2436,6 @@ On the commencement of this section,—
 
 (5) This section does not apply to a collective agreement to the extent that the parties agree otherwise.
 
-<a id="DLM4577327"></a>
-
 #### 14 Superannuation
 
 (1) Any employee of the Charities Commission who, immediately before becoming an employee of the department, is a contributor to the Government Superannuation Fund under Part 2 or 2A of the Government Superannuation Fund Act 1956 is deemed, for the purpose of that Act, to be employed in the Government service so long as he or she continues to be an employee of the department.
@@ -2467,56 +2444,27 @@ On the commencement of this section,—
 
 (3) For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of the department is the controlling authority.
 
-<a id="DLM4577328"></a>
-
 #### 15 Other savings and transitional matters
 
 The Governor-General may, by Order in Council, provide for savings and transitional matters connected with the disestablishment of the Charities Commission, including the transfer of functions formerly carried out by the Commission.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Charities Act 2005. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Charities Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Charities Amendment Act (No 2) 2012](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484613) (2012 No 43)
 
