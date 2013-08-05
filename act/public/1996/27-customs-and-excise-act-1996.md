@@ -9,17 +9,17 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 4 June 1996
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the New Zealand Customs Service.
 
@@ -2455,6 +2455,18 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 This order deemed expired on close of 31 December 2013 unless confirmed prior to that date. Once confirmed, change the above date to the extended date of expiring on the close of 7 November 2015
 
+2015-01-01
+
+[Customs Import Prohibition (Southern Bluefin Tuna) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/337-customs-import-prohibition-southern-bluefin-tuna-order-2013.md)
+
+This order deemed expired on close of 31 December 2014 unless confirmed prior to that date.
+
+2015-01-01
+
+[Customs Export Prohibition (Livestock for Slaughter) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/457-customs-export-prohibition-livestock-for-slaughter-order-2013.md)
+
+This order deemed expired on close of 31 December 2014 unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 54(1)(aa): substituted, on 22 February 2005, by [section 40](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333749) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
@@ -3166,7 +3178,7 @@ In this section and in [sections 76B to 76G](#DLM2642628), unless the context ot
 (1) The chief executive must—
 
 - (a) ensure that copies of the documents referred to in subsection (2) are published on an Internet site that is, so far as practicable, publicly available free of charge; and
-- (b) ensure that copies of the documents referred to in subsection (2) are available for purchase at a reasonable price at the places designated under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989.
+- (b) ensure that copies of the documents referred to in subsection (2) are available for purchase at a reasonable price at the places designated under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 (2) The documents are—
 
@@ -3184,23 +3196,23 @@ In this section and in [sections 76B to 76G](#DLM2642628), unless the context ot
 <details><summary>Amendment history</summary>
 
 - Section 76C: inserted, on 1 January 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 76C(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 76C(2)(c): amended, on 29 April 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
 
 </details>
 
 <a id="DLM2676025"></a>
 
-#### 76D Regulations (Disallowance) Act 1989 and Acts and Regulations Publication Act 1989
+#### 76D Application of Legislation Act 2012
 
-Orders in Council amending or modifying the Excise and Excise-equivalent Duties Table and made under [section 77](#DLM378628), [78](#DLM378629), [79](#DLM378630), [79AA(2)](#DLM2939401), or [79A](#DLM378643) on or after 1 January 2010—
+Orders in Council amending or modifying the Excise and Excise-equivalent Duties Table and made under [section 77](#DLM378628), [78](#DLM378629), [79](#DLM378630), or [79A](#DLM378643) on or after the date on which [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 comes into force—
 
-- (a) are regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and must be presented to the House of Representatives not later than 16 sitting days after the day on which they are made; but
-- (b) are not regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+- (a) are disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives not later than 16 sitting days after the day on which they are made; but
+- (b) are not legislative instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and do not have to be published under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 76D: inserted, on 1 January 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 76D: amended, on 29 April 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
+- Section 76D: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -3247,13 +3259,14 @@ Every copy of the documents referred to in [section 76C(2)](#DLM2676024) purport
 
 (4) Nothing in this Act limits or affects the application of—
 
-- (a) the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) to an Act amending, revoking, or revoking and replacing the Excise and Excise-equivalent Duties Table, this Act (either alone or with other enactments), or both; or
+- (a) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 and the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) to an Act amending, revoking, or revoking and replacing the Excise and Excise-equivalent Duties Table, this Act (either alone or with other enactments), or both; or
 - (b) the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) to an Order in Council made under [section 77](#DLM378628), [78](#DLM378629), [79](#DLM378630), [79AA(2)](#DLM2939401), or [79A](#DLM378643).
 
 <details><summary>Amendment history</summary>
 
 - Section 76G: inserted, on 1 January 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 76G(2): amended, on 29 April 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
+- Section 76G(4)(a): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 76G(4)(b): amended, on 29 April 2010, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
 
 </details>
@@ -9702,13 +9715,14 @@ Without limiting any other obligation imposed on the chief executive to give not
 
 #### 286B Regulations made under section 286A to be confirmed
 
-(1) Any regulations made under [section 286A](#DLM4421696) and laid before the House of Representatives in accordance with the Regulations (Disallowance) Act 1989 expire on the close of 31 December in the calendar year following the calendar year during which they were laid, except to the extent that they are expressly validated and confirmed by an Act of Parliament passed before that date.
+(1) Any regulations made under [section 286A](#DLM4421696) and laid before the House of Representatives in accordance with the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) expire on the close of 31 December in the calendar year following the calendar year during which they were laid, except to the extent that they are expressly validated and confirmed by an Act of Parliament passed before that date.
 
 (2) The validity of any regulations made under [section 286A](#DLM4421696) is not affected merely because of the repeal of an Act of Parliament validating and confirming them.
 
 <details><summary>Amendment history</summary>
 
 - Section 286B: inserted, on 6 April 2012, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 286B(1): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -9811,13 +9825,17 @@ An amendment to, or replacement of, provisions incorporated under [section 287A]
 
 <a id="DLM2643239"></a>
 
-#### 287E Acts and Regulations Publication Act 1989 not applicable to provisions incorporated by reference
+#### 287E Application of Legislation Act 2012 to provisions incorporated by reference
 
-The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to provisions incorporated under [section 287A](#DLM2643235) or to an amendment to, or replacement of, those provisions.
+(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to provisions incorporated under [section 287A](#DLM2643235) or to an amendment to, or replacement of, those provisions.
+
+(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to regulations that incorporate provisions under [section 287A](#DLM2643235).
+
+(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires provisions incorporated under [section 287A](#DLM2643235) to be presented to the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
-- Section 287E: inserted, on 8 December 2009, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 287E: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -9825,15 +9843,13 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 #### 287F Application of Regulations (Disallowance) Act 1989 to provisions incorporated by reference
 
-(1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires provisions incorporated under [section 287A](#DLM2643235) to be laid before the House of Representatives.
-
-(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subsection (1) of this section, applies to regulations that incorporate provisions under [section 287A](#DLM2643235).
-
 <details><summary>Amendment history</summary>
 
-- Section 287F: inserted, on 8 December 2009, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 287F: repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM380176"></a>
 
@@ -9876,7 +9892,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 (10) Every rule made under this section shall come into force on the 28th day after the date of its publication or notification, as the case may be, in the *Gazette* in accordance with the provisions of this section, or on such later date as may be specified in the rule.
 
-(11) Every rule made under subsection (1) is hereby deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but shall not be a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(11) Every rule made under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (12) The chief executive may, from time to time, amend or revoke any rules made under subsection (1), and the provisions of this section, with all necessary modifications, shall apply in respect of any such amendment or revocation.
 
@@ -9888,6 +9904,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 - Section 288(1)(i): added, on 9 October 2002, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 288(1)(i): amended, on 2 July 2004, by [section 45(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 288(5): amended, on 6 March 2007, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 288(11): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -11763,54 +11780,27 @@ Until the close of 30 June 2009, section 68A(2)(d) of the principal Act, as inse
 
 Sections 231 to 235 of the principal Act, as in force before the commencement of section 16 of this Act, continue to apply in respect of goods seized, under section 226 of the principal Act, before the commencement of section 16 of this Act.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 [Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) (2013 No 24)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [sections 47–49](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683020)
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) (2012 No 77)
 
