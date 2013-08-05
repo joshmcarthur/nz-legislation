@@ -9,11 +9,19 @@ assent: "2012-04-05"
 
 # Ngāti Manawa Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2012-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 August 2013
 
 **Assent:** 5 April 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Office of Treaty Settlements.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1042,7 +1050,16 @@ On and from the settlement date, the chief executive of the Ministry of Justice 
   - (i) offences for breaches of the regulations or prohibitions; and
   - (ii) fines for committing the offences of up to $1,000 for each offence.
 
-(2) Bylaws made under this section are regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(2) Bylaws made under this section—
+
+- (a) are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM3276982"></a>
 
@@ -2629,12 +2646,20 @@ To give effect to Part 7 of the deed of settlement, the Crown (acting by and thr
 | Kani Rangi Park site | *South Auckland Land District - Whakatane District*<br>7.7570 hectares, more or less, being Lots 1, 2, 3, and 4 DP 408130. Part computer freehold register SA39C/765. | Subject to the protective covenant certificate B239929.2 (affects Lot 2 DP 408130).<br>Subject to the right of way in gross over Lots 1 and 2 DP 408130 and shown A and B on DP 408130 in favour of KT1 CO, KT2 CO and NZSF Timber Investments (NO4) Limited to be created.<br>Together with the right of way created by easement instrument 8212199.1 and held in computer interest register 482467 (affects Lot 2 DP 408130).<br>Together with the right of way easement created by easement instrument 8241609.1. |
 | Hināmoki Pā | *South Auckland Land District - Whakatane District*<br>1.0882 hectares, more or less, being Section 1 SO 428393. Part *Gazette* 1984 page 643. |  |
 
-**Legislative history**
+**Reprints notes**
 
-2012-03-08 Divided from Ngāti Manawa and Ngāti Whare Claims Settlement Bill (Bill 225–2) by committee of the whole House as Bill 225–3A
+### 1 General
 
-2012-03-28 Third reading
+This is a reprint of the Ngāti Manawa Claims Settlement Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-04-05 Royal assent
+### 2 Legal status
 
-This Act is administered by the Office of Treaty Settlements.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
