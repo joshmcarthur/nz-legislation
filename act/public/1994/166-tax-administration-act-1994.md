@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 20 December 1994
 
@@ -4816,6 +4816,7 @@ shall in all courts and in all proceedings (including proceedings before a Taxat
   - (i) a hard-copy transcript:
   - (ii) an electronic form meeting the requirements of [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002; and
 - (b) if no electronic form under paragraph (a)(ii) of a return is retained, and the return is not an employer monthly schedule or annual reconciliation statement under [section 57B](#DLM351593), the hard-copy transcript must be signed under [section 40](#DLM351184) and held by the taxpayer or registered person on behalf of the Commissioner; and
+- (ba) *\[Repealed\]*
 - (c) the information transmitted to the Commissioner shall be treated for the purposes of this Act and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) as if it were a return furnished under such provisions of this Act or the Goods and Services Tax Act 1985 as relate to the kind of return in question.
 
 (4) In this section, **registered person** has the same meaning as in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985.
@@ -13102,7 +13103,7 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 
 <details><summary>Amendment history</summary>
 
-- Section 108B: substituted, on 20 May 1999 (applying on and after 1 October 1996), by [section 101(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28995) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 108B: substituted, on 20 May 1999 (applying on and after 1 October 1996, but does not apply to a waiver made under this section if the waiver was signed and delivered to the Commissioner before 17 November 1998), by [section 101(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28995) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 108B(1): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by [section 116(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326400) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(1B): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by [section 116(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326400) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(2): amended, on 18 December 2006, by [section 194(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401617) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -16117,7 +16118,7 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 
 #### 141C Gross carelessness
 
-(1) A taxpayer is liable to pay a shortfall penalty if the taxpayer is grossly careless in taking a taxpayer's tax position (referred to as gross carelessness).
+(1) A taxpayer is liable to pay a shortfall penalty if the taxpayer is grossly careless in taking a taxpayer's tax position (referred to as **gross carelessness**).
 
 (2) The penalty payable for gross carelessness is 40% of the resulting tax shortfall.
 
@@ -18674,8 +18675,8 @@ provisional tax paid − refunds − provisional tax liability
 where—
 
 - (provisional tax paid) is the provisional tax paid for a tax year on or before date A, including:
-- (a) voluntary payments made under [section RC 12](../2007/97-income-tax-act-2007.md#DLM1519837) of the Income Tax Act 2007; and
-- (b) tax transferred to the taxpayer:
+  - (a) voluntary payments made under [section RC 12](../2007/97-income-tax-act-2007.md#DLM1519837) of the Income Tax Act 2007; and
+  - (b) tax transferred to the taxpayer:
 - (refunds) are the refunds of the provisional tax that are paid to the taxpayer on or before date A, including transfers by the taxpayer or offsets by the Commissioner against unpaid tax
 - (provisional tax liability) is the provisional tax payable by date A.
 
@@ -18966,7 +18967,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 - (a) a shareholder who owns, or 2 shareholders who jointly own, 50% or more of the shares in a company in serious hardship; or
 - (b) a shareholder-employee of a close company in serious hardship.
 
-(3) For the purpose of subsection (2), **close company** means a company that satisfies paragraphs (a) and (c) of the definition of **close company** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
+(3) For the purpose of subsection (2), **close company** means a company that satisfies paragraphs (a) and (c) of the definition of close company in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
@@ -19736,7 +19737,7 @@ shall be paid out of a Crown Bank Account without further appropriation than thi
 
 <details><summary>Amendment history</summary>
 
-- Section 185(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989(1989 No 44).
+- Section 185(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 185(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 185(1)(a): amended, on 21 December 2004, by [section 140](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326435) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 185(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -20406,7 +20407,7 @@ An account called the Listed PAYE Intermediary Bank Account is established by th
   - (iii) the amount of the WFF tax credit to which the person may be entitled, as determined by the chief executive of that department:
   - (iv) any amount used or calculated by the chief executive of that department in determining the amount of the WFF tax credit to which a person may be entitled.
 
-(3) Every Order in Council made under subsection (1) is treated as being a regulation for the purpose of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(3) An Order in Council made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -20420,6 +20421,7 @@ An account called the Listed PAYE Intermediary Bank Account is established by th
 - Section 225A(2)(b)(iii): amended, on 1 April 2008, by [section 267(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 225A(2)(b)(iv): amended (with effect on 1 April 2008), on 6 October 2009, by [section 702(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401695) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 225A(2)(b)(iv): amended, on 1 April 2008, by [section 267(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 225A(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -20776,26 +20778,6 @@ The Tax Administration Act 1994 is amended by this Part.
 (1) *Amendment(s) incorporated in the Act(s)*.
 
 (2) Notwithstanding subsection (1), a remission may be made under section 182 if the Commissioner considers that the request for the remission is received before the date on which this Act receives the Royal assent.
-
-**Taxation (Accrual Rules and Other Remedial Matters) Act 1999**
-
-1999-05-20
-
-20 May 1999
-
-#### 1 Short Title
-
-This Act may be cited as the [Taxation (Accrual Rules and Other Remedial Matters) Act 1999](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28287).
-
-## Part 2 Amendments to Tax Administration Act 1994
-
-#### 101 Extension of time bars
-
-(1) *Amendment(s) incorporated in the Act(s)*.
-
-(2) Subsection (1) applies on and after 1 October 1996.
-
-(3) Despite subsection (2), subsection (1) does not apply to a waiver made under section 108B if the waiver was signed and delivered to the Commissioner before 17 November 1998.
 
 **Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001**
 
@@ -21535,6 +21517,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 107](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166101), [110](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166104), [111](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256415), [113](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417), [115–118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166109)
 
