@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 25 October 1956
 
@@ -2490,11 +2490,12 @@ In this Part, unless the context otherwise requires,—
 
 (4) Despite [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister may not delegate any of the powers conferred by subsection (1).
 
-(5) Standards issued or adopted under subsection (1) are regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but are not regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(5) Standards issued or adopted under subsection (1) are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 69O: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69O(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -3039,11 +3040,12 @@ Every drinking-water supplier who becomes aware that the drinking water supplied
 
 (2) The functions referred to in subsection (1)(e) and (f) do not apply in relation to any recognised laboratory.
 
-(3) A notice under subsection (1)(j)(ii) is not a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(3) A notice under subsection (1)(j)(ii) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZL: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZL(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -6408,13 +6410,17 @@ Standards incorporated by reference in regulations that expire or that are revok
 
 <a id="DLM307977"></a>
 
-#### 112ZM Acts and Regulations Publication Act 1989 not applicable to standards incorporated by reference
+#### 112ZM Application of Legislation Act 2012 to standards incorporated by reference
 
-The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to standards incorporated by reference in regulations or to an amendment to, or replacement of, those standards.
+(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to standards incorporated by reference in regulations or to an amendment to, or replacement of, those standards.
+
+(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to regulations that incorporate standards by reference.
+
+(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires standards incorporated by reference in regulations to be presented to the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
-- Section 112ZM: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZM: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -6422,15 +6428,13 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 #### 112ZN Application of Regulations (Disallowance) Act 1989 to standards incorporated by reference
 
-(1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires standards that are incorporated by reference in regulations to be laid before the House of Representatives.
-
-(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subsection (1) of this section, applies to regulations that incorporate standards by reference.
-
 <details><summary>Amendment history</summary>
 
-- Section 112ZN: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZN: repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307981"></a>
 
@@ -7367,13 +7371,15 @@ Material incorporated by reference in this Act or an instrument that expires or 
 
 <a id="DLM1412385"></a>
 
-#### 137G Acts and Regulations Publication Act 1989 not applicable to material incorporated by reference
+#### 137G Application of Legislation Act 2012 to material incorporated by reference
 
-The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to material incorporated by reference in this Act or in an instrument or to an amendment to, or replacement of, that material.
+(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in this Act or in an instrument or to an amendment to, or replacement of, that material.
+
+(2) Nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in this Act or in an instrument made or issued under this Act to be presented to the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
-- Section 137G: inserted, on 1 July 2008, by [section 10](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970031) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 137G: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -7381,13 +7387,13 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 #### 137H Application of Regulations (Disallowance) Act 1989 to material incorporated by reference
 
-Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in this Act or in an instrument made or issued under this Act to be laid before the House of Representatives.
-
 <details><summary>Amendment history</summary>
 
-- Section 137H: inserted, on 1 July 2008, by [section 10](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970031) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 137H: repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM308724"></a>
 
@@ -8233,6 +8239,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education Amendment Act 2013 (2013 No 34): [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Infectious and Notifiable Diseases Order 2012](../../../secondary-legislation/pco-drafted/2012/339-infectious-and-notifiable-diseases-order-2012.md#DLM4865546) (SR 2012/339)
 
