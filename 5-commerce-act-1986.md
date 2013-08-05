@@ -9,17 +9,17 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 28 April 1986
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -1830,11 +1830,12 @@ In this Part, unless the context otherwise requires,—
 
 (5) The order must include an expiry date, which must be a date not later than 20 years after its date of commencement.
 
-(6) The order is a regulation within the meaning of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(6) The order is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 52N: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 52N(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -1899,9 +1900,12 @@ In this Part, unless the context otherwise requires,—
 
 (8) Each supplier to whom the determination relates must comply with the requirements imposed by the determination.
 
+(9) A determination under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act).
+
 <details><summary>Amendment history</summary>
 
 - Section 52P: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 52P(9): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -2061,9 +2065,12 @@ Every relevant input methodology relating to the supply of particular goods or s
 
 (3) The Commission must make every input methodology, and every amended input methodology, publicly available as soon as the input methodology or amendment is published.
 
+(4) A published input methodology is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act).
+
 <details><summary>Amendment history</summary>
 
 - Section 52W: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 52W(4): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -2932,11 +2939,12 @@ For the purpose of carrying out its functions and exercising its powers under th
 
 (5) The Commission must keep a list of all current exemptions made by it under this section available for public inspection free of charge during normal office hours of the Commission at the offices of the Commission.
 
-(6) An exemption under this section is not a regulation within the meaning of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) or the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(6) An exemption under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 53ZG: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 53ZG(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -3324,7 +3332,7 @@ All electricity lines services are subject to information disclosure regulation 
 (3) Before the expiry of the administrative settlement, the Commission must recommend to the Minister that an Order in Council be made under [section 52N](#DLM1685451) declaring that either—
 
 - (a) Transpower is subject to default/customised price-quality regulation under [subpart 6](#DLM1685614); or
-- (b) Transpower is subject to individual price-quality  regulation under [subpart 7](#DLM1685637).
+- (b) Transpower is subject to individual price-quality regulation under [subpart 7](#DLM1685637).
 
 (4) [Subpart 2](#DLM1685439), except the provisions relating to inquiries, applies to the process for imposing that regulation and making the [section 52P](#DLM1685455) determination.
 
@@ -5134,7 +5142,7 @@ Trade Practices Act 1974 s 91(4) (Aust)
 
 (1) A person who proposes to acquire assets of a business or shares may give the Commission a notice seeking clearance for the acquisition.
 
-(2) Subsections (1), (2)(a) and (b), (4), and (5) of [section 60](#DLM89044)  shall apply in respect of every notice given under subsection (1) as if the notice was an application under [section 58](#DLM89031).
+(2) Subsections (1), (2)(a) and (b), (4), and (5) of [section 60](#DLM89044) shall apply in respect of every notice given under subsection (1) as if the notice was an application under [section 58](#DLM89031).
 
 (3) Within 10 working days after the date of registration of the notice, or such longer period as the Commission and the person who gave the notice agree, the Commission shall either—
 
@@ -5233,7 +5241,7 @@ Nothing in [section 27](#DLM88263) or [section 47](#DLM88421) applies to the acq
 
 <details><summary>Amendment history</summary>
 
-- Section 69A:  inserted, on 1 January 1991, by [section 23](../1990/41-commerce-amendment-act-1990.md#DLM210477) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 69A: inserted, on 1 January 1991, by [section 23](../1990/41-commerce-amendment-act-1990.md#DLM210477) of the Commerce Amendment Act 1990 (1990 No 41).
 
 </details>
 
@@ -7820,15 +7828,29 @@ Material incorporated by reference in a [Part 4](#DLM88433) determination that e
 
 <a id="DLM1690609"></a>
 
-#### 8 Acts and Regulations Publication Act 1989 not applicable
+#### 8 Application of Legislation Act 2012 to material incorporated by reference
 
-The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to material incorporated by reference in a [Part 4](#DLM88433) determination, or to any amendment to, or replacement of, the material.
+(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in a [Part 4](#DLM88433) determination or to any amendment to, or replacement of, that material.
+
+(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 does not apply to material incorporated by reference in a [Part 4](#DLM88433) determination or to any amendment to, or replacement of, that material.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 8: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM1690610"></a>
 
 #### 9 Regulations (Disallowance) Act 1989 not applicable
 
-The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) does not apply to material incorporated by reference in a [Part 4](#DLM88433) determination, or to any amendment to, or replacement of, the material.
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 9: repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1690611"></a>
 
@@ -7901,7 +7923,7 @@ see section 2
 
 #### 1 Title
 
-(1) This Act is the Commerce (Clearance Validation) Amendment Act 2001.
+(1) This Act is the [Commerce (Clearance Validation) Amendment Act 2001](../2001/89-commerce-clearance-validation-amendment-act-2001.md#DLM119292).
 
 (2) In this Act, the Commerce Act 1986 is called “the principal Act”.
 
@@ -7930,7 +7952,7 @@ see section 2
 
 #### 1 Title
 
-(1) This Act is the Commerce Amendment Act 2004.
+(1) This Act is the [Commerce Amendment Act 2004](../2004/23-commerce-amendment-act-2004.md#DLM244109).
 
 (2) In this Act, the Commerce Act 1986 is called “the principal Act”.
 
@@ -7944,52 +7966,25 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) For the avoidance of doubt, any appointment made before the commencement of this Act under section 11 of the principal Act is valid and effective whether or not it relates to a matter or class of matters under an Act other than the principal Act.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Commerce Act 1986. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Commerce Act 1986 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 [Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2013](../../../secondary-legislation/pco-drafted/2013/145-commerce-part-4-regulationgas-pipeline-services-order-2013.md#DLM5141105) (SR 2013/145)
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Commerce (International Co-operation, and Fees) Amendment Act 2012](../2012/84-commerce-international-co-operation-and-fees-amendment-act-2012.md#DLM1576300) (2012 No 84)
 
