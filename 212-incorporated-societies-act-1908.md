@@ -9,17 +9,15 @@ assent: "1908-09-15"
 
 # Incorporated Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 15 September 1908
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
-
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation and Employment.
 
 An Act to make provision for the incorporation of societies which are not established for the purpose of pecuniary gain
 
@@ -49,9 +47,13 @@ In this Act, except where a contrary intention appears,—
 
 **Registrar** means the Registrar of Incorporated Societies under this Act
 
-**regulations** means regulations made by the Governor-General under the authority of this Act by Order in Council gazetted
-
 **Society** means a society incorporated under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **regulations**: repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM175790"></a>
 
@@ -571,9 +573,15 @@ every corporate body that is a subscriber or member shall be taken as the equiva
 
 #### 32 Registrar
 
-(1) The Governor-General may from time to time appoint some person to be the Registrar of Incorporated Societies, and may make regulations, consistent with this Act, prescribing the duties and powers of the Registrar.
+(1) The Governor-General may from time to time appoint some person to be the Registrar of Incorporated Societies, and may, by Order in Council, make regulations, consistent with this Act, prescribing the duties and powers of the Registrar.
 
 (2) The Registrar so appointed may hold his office in conjunction with any other office which the Governor-General deems not incompatible therewith.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM176165"></a>
 
@@ -722,7 +730,13 @@ Provided that, to the extent that an appeal or application in respect of any suc
 
 #### 36 Regulations
 
-The Governor-General may, by Order in Council gazetted, make such regulations as he deems necessary for carrying into full effect the provisions of this Act.
+The Governor-General may, by Order in Council, make such regulations as he deems necessary for carrying into full effect the provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 36: amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM176186"></a>
 
@@ -752,19 +766,19 @@ Dated this day of  \_\_\_\_ , 19 \_\_\_\_  .
 
 </details>
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Incorporated Societies Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Incorporated Societies Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
