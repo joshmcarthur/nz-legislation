@@ -9,17 +9,17 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 28 September 1993
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -269,7 +269,7 @@ The object of this Act is to—
 (2) However, the Panel or chairperson must not determine that a separate division of the Panel may exercise—
 
 - (a) any power in connection with the performance of its functions under [section 8(1)(a)](#DLM325810):
-- (b) the power of the Panel to grant an exemption under [section 45(1)(b)](#DLM326754).
+- (b) the power of the Panel to grant an exemption under [section 45(1)(c)](#DLM326754).
 
 (3) The Panel or chairperson may revoke or amend a determination made under subsection (1).
 
@@ -282,6 +282,7 @@ The object of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 7A: substituted, on 1 December 2002, by [section 8](../2002/45-takeovers-amendment-act-2002.md#DLM162679) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 7A(2)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 7A(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 7A(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -2675,44 +2676,52 @@ A person cannot be ordered to pay a pecuniary penalty and be liable for a fine u
 
 #### 45 Panel may grant exemptions
 
-(1) The Panel may, in its discretion and on such terms and conditions (if any) as it thinks fit,—
+(1) The Panel may, in its discretion and subject to such terms and conditions (if any) as it thinks fit, exempt from compliance with any provision of the takeovers code—
 
-- (a) exempt any person from compliance with any provision of the takeovers code; and
-- (b) exempt, from compliance with any provision of the takeovers code,—
-  - (i) any class of persons:
-  - (ii) any class of transactions:
-  - (iii) any class of offers.
+- (a) any person, transaction, or offer:
+- (b) any class of persons, transactions, or offers associated with or involving a particular code company or entity:
+- (c) any class of persons, transactions, or offers that is not associated with or does not involve a particular code company or entity.
 
-(2) An exemption under subsection (1)(a) may be granted in respect of past or proposed acts or omissions.
+(2) An exemption may be granted in respect of past acts or omissions only under subsection (1)(a).
 
-(2A) An exemption under subsection (1)(b) may be granted in respect of proposed acts or omissions.
+(3) An exemption under this section is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(3) An exemption shall have effect according to its tenor.
+(4) An exemption under subsection (1)(a) or (b) must, as soon as practicable after being granted, be—
 
-(4) An exemption, and the Panel's reasons for granting it, shall be notified in the *Gazette* as soon as practicable after being granted.
+- (a) published on an Internet site maintained by or on behalf of the Panel; and
+- (b) notified (without incorporating the exemption) in the *Gazette*; and
+- (c) made available in printed form for purchase on request by members of the public.
 
-(4A) The Panel's reasons for granting an exemption under subsection (1) must include—
+(5) An exemption under subsection (1)(c) is of general application and must be published under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+(6) The Panel’s reasons for granting an exemption under this section must be published together with the exemption, and the reasons must include—
 
 - (a) why it is appropriate that the exemption is granted; and
 - (b) how the exemption is consistent with the objectives of the takeovers code.
 
-(5) The Panel may defer notifying an exemption in the *Gazette* if the Panel is satisfied that it is proper to do so on the ground of commercial confidentiality.
-
-(6) The Panel may defer notifying, or omit to notify, the reasons for granting an exemption in the *Gazette* if the Panel is satisfied that it is proper to do so on the ground of commercial confidentiality.
-
-(7) The Panel may vary any exemption granted under this section, and the provisions of this section shall apply, with necessary modifications, in all respects to the variation.
-
-(8) The Panel may revoke any exemption granted under this section, and shall notify the revocation in the *Gazette* as soon as practicable.
+(7) Subsections (4) and (6) are subject to [section 45A](#DLM5539106).
 
 <details><summary>Amendment history</summary>
 
-- Section 45(1): substituted, on 1 June 2001, by [section 10(1)](../2001/30-takeovers-amendment-act-2001.md#DLM91745) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 45(1)(a): amended, on 1 December 2002, by [section 37](../2002/45-takeovers-amendment-act-2002.md#DLM163048) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 45(1)(b): amended, on 1 December 2002, by [section 37](../2002/45-takeovers-amendment-act-2002.md#DLM163048) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 45(2): amended, on 1 June 2001, by [section 10(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91745) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 45(2A): inserted, on 1 June 2001, by [section 10(3)](../2001/30-takeovers-amendment-act-2001.md#DLM91745) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 45(4A): inserted, on 1 June 2001, by [section 10(4)](../2001/30-takeovers-amendment-act-2001.md#DLM91745) of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 45(4A)(b): amended, on 1 December 2002, by [section 37](../2002/45-takeovers-amendment-act-2002.md#DLM163048) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 45: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
+
+<a id="DLM5539106"></a>
+
+#### 45A Deferral of obligations, and variation or revocation of exemptions
+
+(1) The Panel may defer complying with [section 45(4)](#DLM326754) if the Panel is satisfied on reasonable grounds that it is proper to do so on the ground of commercial confidentiality.
+
+(2) The Panel may defer publishing, and need not publish, under [section 45](#DLM326754) the reasons for granting an exemption if the Panel is satisfied on reasonable grounds that it is proper to do so on the ground of commercial confidentiality.
+
+(3) The Panel may vary or revoke an exemption granted under [section 45](#DLM326754).
+
+(4) [Section 45(1) to (5)](#DLM326754) and this section apply, with necessary modifications, in all respects to a variation or revocation under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -3006,50 +3015,23 @@ No amendment made by this Act requires a person to comply with the principal Act
 
 (2) In this section, **existing offence or contravention** means an offence under, or contravention of, the principal Act or the code that was committed or done before the commencement of this Act.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Takeovers Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Takeovers Amendment Act 2012](../2012/68-takeovers-amendment-act-2012.md#DLM4444800) (2012 No 68)
 
