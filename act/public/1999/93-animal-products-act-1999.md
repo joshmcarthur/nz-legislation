@@ -9,17 +9,17 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 8 September 1999
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -413,7 +413,7 @@ and **recreational catch product** has a corresponding meaning
 
 (3) The categorisation of any person as a primary producer, a primary processor, a secondary processor, an exporter, or a homekill or recreational catch service provider relates to the identification of the person in that capacity only, and does not prevent the person from being identified also, and accordingly treated as being, a person in any of the other categories.
 
-(4) Any notice in the *Gazette* made for the purposes of paragraph (d) of the definition of primary processor is to be treated as a regulation for the purposes of both the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(4) A notice in the *Gazette* made for the purposes of paragraph (d) of the definition of **primary processor** in subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (5) Unless the context otherwise requires, parts of speech and grammatical forms of terms defined in this section have corresponding meanings in this Act.
 
@@ -451,6 +451,7 @@ and **recreational catch product** has a corresponding meaning
 - Section 4(1) **verification**: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **verification**: amended, on 26 September 2002, by [section 5(9)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **verification** paragraph (a): amended, on 7 July 2010, by [section 4](../2010/47-animal-products-amendment-act-2010.md#DLM3039705) of the Animal Products Amendment Act 2010 (2010 No 47).
+- Section 4(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -1408,7 +1409,13 @@ The object of this Part is to provide for regulated control schemes which are sp
 
 (9) Despite anything in [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
-(10) An order made under this section is to be treated for the purposes of the [Regulations Disallowance Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) (but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)) as if it were a regulation within the meaning of that Act.
+(10) An order made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(10): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM34396"></a>
 
@@ -1524,7 +1531,13 @@ Standards and specifications set under this Part may apply in respect of any cla
 
 (9) Despite anything in [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
-(10) Any order made under this section is to be treated for the purposes of the [Regulations Disallowance Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) (but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)) as if it were a regulation within the meaning of that Act.
+(10) An order made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(10): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM34802"></a>
 
@@ -4174,16 +4187,23 @@ The obligation of a person to pay any fee, levy, or charge under this Act (inclu
 (1) Where in any year any regulations imposing a levy have been made under this Part on or after 1 January in any year and before 1 July in that year, and—
 
 - (a) have not been revoked with effect on or before 1 July in the next year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 July in the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
+- (b) have not ceased, and will not cease, to have effect on or before 1 July in the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
 
 they are to be treated as having been revoked with the close of 30 June in that next year unless confirmed by an Act of Parliament passed on or before that day.
 
 (2) Where in any year any regulations imposing a levy have been made under this Part after 30 June in any year and on or before 31 December in that year, and—
 
 - (a) have not been revoked with effect on or before 1 January in the year after the next year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
+- (b) have not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
 
 they are to be treated as having been revoked with the close of 31 December in the year after the year in which they were made, unless confirmed by an Act of Parliament passed on or before that day.
+
+<details><summary>Amendment history</summary>
+
+- Section 125(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 125(2)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM35733"></a>
 
@@ -5205,10 +5225,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 (2) Any notice under subsection (1) must be notified in accordance with [section 164](#DLM36119).
 
-(3) A notice under subsection (1)(ma)—
-
-- (a) is to be treated as a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); but
-- (b) is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(3) A notice made under subsection (1)(ma) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -5227,7 +5244,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - Section 167(1)(ma): inserted, on 26 September 2002, by [section 48(4)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 167(1)(p): repealed, on 31 August 2012, by [section 17(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 167(1)(q): repealed, on 31 August 2012, by [section 17(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443801) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(3): added, on 26 September 2002, by [section 48(5)](../2002/29-animal-products-amendment-act-2002.md#DLM148082) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 167(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -5315,50 +5332,23 @@ This Act amends the Animal Products Act 1999.
 
 An agency or a person that, immediately before the commencement of this Act, was recognised to carry out specified functions under Part 8 of the principal Act is deemed to have been recognised to carry out those specified functions under Part 8 of the principal Act, as amended by this Act, and anything evidencing the recognition is valid as a notice of recognition under Part 8 of the principal Act, as amended, until it expires or is suspended or revoked.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Animal Products Act 1999. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
