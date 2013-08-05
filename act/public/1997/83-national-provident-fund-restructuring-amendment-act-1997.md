@@ -9,17 +9,15 @@ assent: "1997-10-28"
 
 # National Provident Fund Restructuring Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/83/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/83/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 5 August 2013
 
 **Assent:** 28 October 1997
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
-
-This Act is administered by Treasury.
+This Act is administered by the Treasury.
 
 An Act to—
 
@@ -336,7 +334,13 @@ The provisions set out in Schedule [1](#DLM413689) apply to a new pension scheme
 - (a) Identify the draft amalgamation proposal approved, but need not incorporate it in the notice; and
 - (b) State the appointed day for that proposal.
 
-(4) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) applies to the notice as if it were a regulation within the meaning of that Act.
+(4) The notice is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM413674"></a>
 
@@ -353,7 +357,13 @@ The provisions set out in Schedule [1](#DLM413689) apply to a new pension scheme
 - (a) Identify the amendment approved, but need not incorporate it in the notice; and
 - (b) State the day on and from which the amendment has effect, which may be the appointed day or any later day.
 
-(5) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) applies to the notice as if it were a regulation within the meaning of that Act.
+(5) The notice is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM413675"></a>
 
@@ -634,16 +644,18 @@ The vesting in accordance with an amalgamation proposal of property or liabiliti
 
 Nothing in clause [8](#DLM413908) or clause [9](#DLM413910) limits the generality of clause [7](#DLM413907).
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the National Provident Fund Restructuring Amendment Act 1997. It incorporates all the amendments to the National Provident Fund Restructuring Amendment Act 1997 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the National Provident Fund Restructuring Amendment Act 1997 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
