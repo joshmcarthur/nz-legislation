@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 29 September 1989
 
@@ -1534,11 +1534,12 @@ If a student has been suspended, the student, the student's parents, and their r
 
 (3) If there is any conflict between rules made under this section and the provisions of [clause 8](#DLM187936) of Schedule 6, the rules override clause 8.
 
-(4) Rules made under this section are regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(4) Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 18AA: inserted, on 19 December 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 18AA(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -7978,11 +7979,12 @@ The functions of the Teachers Council are as follows:
 - (c) the notice must give the date on which the rules come into force, which must be a date on or after the date of the *Gazette* notice; and
 - (d) the Teachers Council must take all reasonable steps to ensure that those affected by the rules hear of them and are able to obtain copies of them.
 
-(5) Rules made under this section are regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(5) Rules made under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 139AJ: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AJ(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -8881,8 +8883,8 @@ The purpose of [sections 144C to 144E](#DLM182056) is to help ensure the safety 
 
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) adopting minimum standards that apply to hostel premises and facilities, whether the regulations set out the standards themselves or adopt standards contained in other documents:
-- (b) adopting codes of practice relating to the management of hostels, whether the regulations set out the codes themselves or adopt codes contained in other documents:
+- (a) adopting minimum standards that apply to hostel premises and facilities:
+- (b) adopting codes of practice relating to the management of hostels:
 - (c) prescribing offences for failing to comply with minimum standards or codes of practice adopted by regulations, and providing for a penalty on conviction for any such offence to be a fine not exceeding $10,000:
 - (d) providing for exemptions from the application of minimum standards or codes of practice:
 - (e) prescribing a system of licensing for hostels, which may include provisions—
@@ -8904,6 +8906,8 @@ The purpose of [sections 144C to 144E](#DLM182056) is to help ensure the safety 
 <details><summary>Amendment history</summary>
 
 - Section 144C: inserted, on 25 October 2001, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 144C(1)(a): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 144C(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 144C(1)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 144C(1)(e)(vii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -16062,11 +16066,12 @@ Every private training establishment must—
 - (b) sector and industry representative organisations:
 - (c) any other relevant bodies.
 
-(3) A notice under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(3) A notice under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 235B: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 235B(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -20390,12 +20395,13 @@ A service provider for a home-based education and care service or a hospital-bas
 - (b) different kinds of licences; and
 - (c) different minimum standards.
 
-(5) Criteria prescribed by the Minister for use in assessing compliance with minimum standards imposed by regulations made under this section are deemed to be regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(5) Criteria prescribed by the Minister for use in assessing compliance with minimum standards imposed by regulations made under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 317: substituted, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 317(2)(j): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 317(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -20436,11 +20442,26 @@ A service provider who operates a playgroup may, but need not, apply for a certi
 - (a) different kinds of certificates; and
 - (b) different standards.
 
-(3) Criteria prescribed by the Minister for use in assessing compliance with minimum standards imposed by regulations made under this section are deemed to be regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(3) Criteria prescribed by the Minister for use in assessing compliance with minimum standards imposed by regulations made under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 319: substituted, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 319(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
+
+<a id="DLM5522925"></a>
+
+#### 319AA Application of Legislation Act 2012 to certain material incorporated by reference
+
+(1) This section applies if [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 is relied on to incorporate material by reference in criteria prescribed under [section 317(2)(b)](#DLM187327) or [319(1)(b)](#DLM187338) of this Act.
+
+(2) When this section applies, [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 (other than [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 319AA: inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -23973,6 +23994,8 @@ Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-en
 [Education Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) (2013 No 34)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Education (Student Allowances Indexation—Budget Measures) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/79-education-student-allowances-indexationbudget-measures-amendment-act-2012.md) (2012 No 79)
 
