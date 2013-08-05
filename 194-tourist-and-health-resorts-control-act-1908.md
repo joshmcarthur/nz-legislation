@@ -9,15 +9,15 @@ assent: "1908-08-04"
 
 # Tourist and Health Resorts Control Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/194/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/194/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 4 August 1908
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate certain enactments of the General Assembly relating to the administration and control of tourist and health resorts and reserves
 
@@ -77,15 +77,21 @@ The expenses incident to the administration of this Act shall be defrayed out of
 
 #### 5 Reserves in Schedule 2 to be administered under Act
 
-The control of any of the reserves generally described in [Schedule 2](#DLM175096) hereto, or of any reserve brought under this Act, may from time to time, by Order in Council gazetted, be vested in the Minister, and shall be administered under this Act.
+The control of any of the reserves generally described in [Schedule 2](#DLM175096) hereto, or of any reserve brought under this Act, may from time to time, by Order in Council published in the *Gazette*, be vested in the Minister, and shall be administered under this Act.
 
 1906 No 55 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 5: amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM175081"></a>
 
 #### 6 Reserves may be brought under Act
 
-The Governor-General may from time to time, by Order in Council gazetted, bring under this Act any reserve now or at any time hereafter made or administered under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the Thermal Springs Districts Act 1908, the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), or the [Queenstown Reserves Act 1905](../1905/48-queenstown-reserves-act-1905.md#DLM135802), notwithstanding anything to the contrary in those Acts, and such reserve shall thereafter be administered under this Act:
+The Governor-General may from time to time, by Order in Council published in the *Gazette*, bring under this Act any reserve now or at any time hereafter made or administered under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the Thermal Springs Districts Act 1908, the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), or the [Queenstown Reserves Act 1905](../1905/48-queenstown-reserves-act-1905.md#DLM135802), notwithstanding anything to the contrary in those Acts, and such reserve shall thereafter be administered under this Act:
 
 Provided that no such Order in Council shall affect any reserve vested in any local authority, Harbour Board, or Domain Board without its consent.
 
@@ -93,6 +99,7 @@ Provided that no such Order in Council shall affect any reserve vested in any lo
 
 <details><summary>Amendment history</summary>
 
+- Section 6: amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 6: amended, on 1 April 1978, pursuant to section 125(1) of the Reserves Act 1977 (1977 No 66).
 - Section 6: amended, on 1 January 1950, pursuant to section 73(1) of the Forests Act 1949 (1949 No 19).
 - Section 6: amended, on 1 April 1949, pursuant to section 185(1) of the Land Act 1948 (1948 No 64).
@@ -209,19 +216,19 @@ All fines under this Act shall be paid into the Public Account and form part of 
 
 </details>
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Tourist and Health Resorts Control Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Tourist and Health Resorts Control Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
