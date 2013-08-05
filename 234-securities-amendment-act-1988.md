@@ -9,9 +9,9 @@ assent: "1988-12-21"
 
 # Securities Markets Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/234-securities-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/234-securities-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/234/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Former title:** Securities Amendment Act 1988
 
@@ -19,9 +19,9 @@ assent: "1988-12-21"
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -2532,7 +2532,7 @@ No public issuer is liable for any false or misleading information published und
 
 #### 36E Power to exempt securities markets and futures markets from Part 2 and this Part
 
-(1) The Minister may, by notice in the *Gazette*, exempt a securities market, class of securities markets, futures market, or class of futures markets from any provision or provisions of [Part 2](#DLM140470) and this Part.
+(1) The Minister may exempt a securities market, class of securities markets, futures market, or class of futures markets from any provision or provisions of [Part 2](#DLM140470) and this Part.
 
 (2) The exemption may be on any terms or conditions that the Minister thinks fit.
 
@@ -2550,7 +2550,22 @@ No public issuer is liable for any false or misleading information published und
 
 (5) The Minister may vary an exemption in the same way as the exemption may be granted under this section.
 
-(6) The Minister may, by notice in the *Gazette*, revoke an exemption granted under this section.
+(6) The Minister may revoke an exemption granted under this section.
+
+(7) An exemption under this section is a disallowable instrument under the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(8) A class exemption under this section must be published under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 and, for this purpose, **class exemption**—
+
+- (a) means an exemption of general application that applies to a class of securities markets or class of futures markets; but
+- (b) does not include an exemption granted in relation to a particular securities market or futures market.
+
+(9) An exemption that is not a class exemption under subsection (8) must, as soon as practicable after being granted, be—
+
+- (a) published on an Internet site maintained by or on behalf of the FMA; and
+- (b) notified in the *Gazette*; and
+- (c) made available in printed form for purchase on request by members of the public.
+
+(10) A notification in the *Gazette* for the purpose of subsection (9)(b) does not have to incorporate the exemption.
 
 <details><summary>Amendment history</summary>
 
@@ -2558,9 +2573,15 @@ No public issuer is liable for any false or misleading information published und
 - Section 36E heading: amended, on 1 May 2011, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 36E heading: amended, on 24 November 2009, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 36E(1): substituted, on 24 November 2009, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 36E(1): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 36E(1): amended, on 1 May 2011, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 36E(2A): inserted, on 1 May 2011, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 36E(4): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 36E(6): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 36E(7): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 36E(8): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 36E(9): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 36E(10): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -2609,7 +2630,8 @@ No public issuer is liable for any false or misleading information published und
 
 - (a) must identify the market registered and the person that holds the market registration under that section (the **registered exchange**); and
 - (b) must identify the proposed market rules approved for the market (if any), and must identify the existing market rules that apply to the market (if any), but need not incorporate them; and
-- (c) is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) (but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)); and
+- (c) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (ca) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
 - (d) must, as soon as practicable after it is given, be—
   - (i) published on an Internet site maintained by or on behalf of the FMA; and
   - (ii) notified in the *Gazette*.
@@ -2619,6 +2641,8 @@ No public issuer is liable for any false or misleading information published und
 <details><summary>Amendment history</summary>
 
 - Section 36FA: inserted, on 1 May 2011, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36FA(1)(c): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 36FA(1)(ca): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -2802,7 +2826,8 @@ A market rule, or part of a market rule, for a registered market has no effect, 
 (4) A notice under this section—
 
 - (a) must identify the market rules, change, or changes to which it relates, but need not incorporate them; and
-- (b) is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) (but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)); and
+- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (ba) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
 - (c) must, as soon as practicable after it is given, be—
   - (i) published on an Internet site maintained by or on behalf of the FMA; and
   - (ii) notified in the *Gazette*.
@@ -2814,6 +2839,8 @@ A market rule, or part of a market rule, for a registered market has no effect, 
 <details><summary>Amendment history</summary>
 
 - Section 36K: substituted, on 1 May 2011, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36K(4)(b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 36K(4)(ba): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -2906,13 +2933,16 @@ A market rule, or part of a market rule, for a registered market has no effect, 
 
 #### 36O Application of Acts relating to regulations to contractual market rules
 
-To avoid doubt, market rules are not regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) or for any other purpose.
+To avoid doubt, market rules are not—
+
+- (a) regulations for any purpose; or
+- (b) legislative instruments or disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 1988 No 234 [s 36R](#DLM141370)
 
 <details><summary>Amendment history</summary>
 
-- Section 36O: substituted, on 1 May 2011, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36O: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -4027,6 +4057,8 @@ and **disposes** and **disposition** have corresponding meanings
 
 (10) The FMA may, by notice in the *Gazette*, vary or revoke any declaration made under this section.
 
+(11) Declarations to which subsection (7)(b) applies (but no other declarations made under this section) are legislative instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and all declarations made under this section are disallowable instruments for the purposes of that Act and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
 <details><summary>Amendment history</summary>
 
 - Section 37(1) **authorised dealer in foreign exchange**: repealed, on 3 June 1998, by [section 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) of the Securities Amendment Act 1998 (1998 No 59).
@@ -4061,6 +4093,7 @@ and **disposes** and **disposition** have corresponding meanings
 - Section 37(9): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 37(10): added, on 3 June 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/59-securities-amendment-act-1998.md) of the Securities Amendment Act 1998 (1998 No 59).
 - Section 37(10): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 37(11): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -6274,10 +6307,10 @@ A person that considers that a decision of the FMA under any of the following pr
 
 (1) An exemption granted under [section 48](#DLM142009)—
 
-- (a) is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); and
-- (b) must be presented to the House of Representatives under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act.
+- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(2) A class exemption (but not any other exemption granted under [section 48](#DLM142009)) is a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+(2) A class exemption (but not any other exemption granted under [section 48](#DLM142009)) is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 (3) An exemption granted under [section 48](#DLM142009) that is not a class exemption must, as soon as practicable after it is granted, be—
 
@@ -6299,6 +6332,8 @@ A person that considers that a decision of the FMA under any of the following pr
 <details><summary>Amendment history</summary>
 
 - Section 48A: substituted, on 1 May 2011, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/7-securities-markets-amendment-act-2011.md) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 48A(1): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 48A(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -6854,50 +6889,23 @@ This Act amends the Securities Markets Act 1988.
 - (a) continues in force as if it were granted under section 48 of the principal Act (as substituted by this Act); and
 - (b) may be amended or revoked as if granted under that section.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Securities Markets Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Markets Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
