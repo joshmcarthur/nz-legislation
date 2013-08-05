@@ -9,15 +9,13 @@ assent: "1918-12-10"
 
 # Military Decorations and Distinctive Badges Act 1918
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Official version](https://www.legislation.govt.nz/act/public/1918/3/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Official version](https://www.legislation.govt.nz/act/public/1918/3/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 10 December 1918
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered in the Ministry of Defence.
 
@@ -57,9 +55,15 @@ This Act may be cited as the Military Decorations and Distinctive Badges Act 191
 
 #### 4 Governor-General may define and assign distinctive badges
 
-(1) The Governor-General may, by Order in Council gazetted, define a badge or badges and assign the same to be worn as a distinctive mark or marks only by the members of a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of which the membership (other than honorary membership) is limited to persons or classes of persons who have served in His Majesty's Forces during a period when His Majesty is or was at war, or who have rendered public service, whether civil or military, during such a period.
+(1) The Governor-General may, by Order in Council published in the *Gazette*, define a badge or badges and assign the same to be worn as a distinctive mark or marks only by the members of a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of which the membership (other than honorary membership) is limited to persons or classes of persons who have served in His Majesty's Forces during a period when His Majesty is or was at war, or who have rendered public service, whether civil or military, during such a period.
 
 (2) It shall not be lawful for any person other than a member of the incorporated society to which a badge is assigned under the foregoing provisions of this section to wear such badge or any colourable imitation thereof, or to pretend in any manner to be entitled to wear such badge.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM190411"></a>
 
@@ -111,18 +115,18 @@ Every person who commits an offence against [section 4](#DLM190409) is liable on
 
 </details>
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Military Decorations and Distinctive Badges Act 1918. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Military Decorations and Distinctive Badges Act 1918 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
