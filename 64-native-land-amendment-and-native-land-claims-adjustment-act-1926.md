@@ -9,15 +9,13 @@ assent: "1926-09-11"
 
 # Maori Land Amendment and Maori Land Claims Adjustment Act 1926
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/64/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/64/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 11 September 1926
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered in Te Puni Kōkiri.
 
@@ -241,7 +239,7 @@ provided that no fence or building shall be erected upon any place let or laid o
 - (b) fix the scope and effect of fishing licences or any specified class of fishing licences:
 - (c) fix the fees payable for any fishing licence.
 
-(12) Any notice made under subsection (11) shall be deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(12) A notice made under subsection (11) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -261,7 +259,7 @@ provided that no fence or building shall be erected upon any place let or laid o
 - Section 14(9)(d): amended, on 15 October 1950, pursuant to section 269(1) of the Harbours Act 1950 (1950 No 34).
 - Section 14(10): amended, on 1 September 1978, pursuant to [section 16(2)](../1975/135-maori-purposes-act-1975.md#DLM437772) of the Maori Purposes Act 1975 (1975 No 135).
 - Section 14(11): inserted, on 2 September 1996, by section 2 of the Maori Land Amendment and Maori Land Claims Adjustment Amendment Act 1996 (1996 No 152).
-- Section 14(12): inserted, on 2 September 1996, by section 2 of the Maori Land Amendment and Maori Land Claims Adjustment Amendment Act 1996 (1996 No 152).
+- Section 14(12): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -541,18 +539,18 @@ provided that no fence or building shall be erected upon any place let or laid o
 
 *\[Repealed\]*
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
