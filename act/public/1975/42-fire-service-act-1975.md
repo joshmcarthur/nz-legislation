@@ -9,17 +9,17 @@ assent: "1975-09-19"
 
 # Fire Service Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/42-fire-service-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/42-fire-service-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/42/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 19 September 1975
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -2507,7 +2507,7 @@ The Rural Fire Fighting Fund shall be funded at such a level as will enable an e
 
 provided that where the period of the contract is in respect of any period other than a complete year, the levy shall be calculated as a pro rata proportion of the levy for a complete year.
 
-(2A) Every Order in Council made under subsection (2) shall be deemed to be a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(2A) An Order in Council made under subsection (2) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (3) The rate of the levy shall be reviewed annually by the Minister.
 
@@ -2568,7 +2568,7 @@ provided that in default of any such regulations and so far as such regulations 
 
 - Section 48: substituted, on 1 July 1986, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/18-fire-service-amendment-act-1986.md) of the Fire Service Amendment Act 1986 (1986 No 18).
 - Section 48(2): substituted, on 1 January 1994, by section 3(1) of the Fire Service Amendment Act 1993 (1993 No 85).
-- Section 48(2A): inserted, on 1 January 1991, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 48(2A): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 48(4)(b)(ii): substituted, on 1 July 1998, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/13-fire-service-amendment-act-1998.md) of the Fire Service Amendment Act 1998 (1998 No 13).
 - Section 48(5): amended, on 1 July 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/13-fire-service-amendment-act-1998.md) of the Fire Service Amendment Act 1998 (1998 No 13).
 - Section 48(6): substituted, on 1 January 1994, by section 3(2) of the Fire Services Amendment Act 1993 (1993 No 85).
@@ -3785,8 +3785,8 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 - (l) prohibiting or restricting the sale for domestic use of any apparatus or equipment that may cause injury to persons by burning, or the ignition of clothing or fabrics, by contact with heating elements or flames:
 - (m) controlling the sale and use of fire extinguishers:
 - (n) prescribing standards of fire safety:
-- (na) prescribing the design, siting, installation, dimensions, markings, and recommended distance from buildings of fire hydrants, whether by reference to a New Zealand Standard or otherwise:
-- (nb) prescribing the design, installation, dimensions, and markings of riser mains, whether by reference to a New Zealand Standard or otherwise:
+- (na) prescribing the design, siting, installation, dimensions, markings, and recommended distance from buildings of fire hydrants:
+- (nb) prescribing the design, installation, dimensions, and markings of riser mains:
 - (nc) prescribing, for the purposes of [section 21A](#DLM433216), the minimum amounts of hazardous substances stored or processed in a relevant building:
 - (nd) prescribing, for the purposes of [section 21B](#DLM433225), the matters to be included in an evacuation scheme:
 - (ne) prescribing, for the purposes of [section 21B](#DLM433225), the minimum standards required for automatic sprinkler systems:
@@ -3821,7 +3821,9 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 - Section 92(2)(j): repealed, on 1 January 1991, by [section 34(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 92(2)(k): repealed, on 1 January 1991, by [section 34(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 92(2)(na): inserted, on 1 January 1991, by [section 63(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(na): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 92(2)(nb): inserted, on 1 January 1991, by [section 63(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/136-fire-service-amendment-act-1990.md) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 92(2)(nb): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section (2)(nc): inserted, on 1 October 2006, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) of the Fire Service Amendment Act 2005 (2005 No 52).
 - Section (2)(nd): inserted, on 1 October 2006, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) of the Fire Service Amendment Act 2005 (2005 No 52).
 - Section (2)(ne): inserted, on 1 October 2006, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/52-fire-service-amendment-act-2005.md) of the Fire Service Amendment Act 2005 (2005 No 52).
@@ -3949,50 +3951,23 @@ provided that where an appeal is commenced under subsection (3), the appellant s
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Fire Service Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fire Service Act 1975 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint)
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
