@@ -9,17 +9,17 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 8 August 1990
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Transport.
 
@@ -2165,7 +2165,7 @@ Any medical certificate issued under the rules before the commencement of this P
 
 (6) No breach of any ordinary rule shall constitute an offence against this Act unless that offence is prescribed in regulations made under this Act.
 
-(7) Every ordinary rule is hereby deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but shall not be a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(7) An ordinary rule is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (8) So far as the bylaws of any local authority are inconsistent with or repugnant to any ordinary rule made under this Act in force in the same locality, the bylaws shall be construed subject to the rules.
 
@@ -2182,6 +2182,7 @@ Any medical certificate issued under the rules before the commencement of this P
 - Section 28(1)(ce): inserted, on 1 December 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 28(5): substituted, on 1 August 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 28(5A): inserted, on 1 August 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 28(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -2307,7 +2308,13 @@ Without limiting the power conferred by [section 28](#DLM216335), the Minister m
 
 (3) The Minister may revoke any emergency rule made under subsection (1), and the revocation shall be notified as if it were an emergency rule.
 
-(4) Every emergency rule is hereby deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but shall not be a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(4) An emergency rule is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 <a id="DLM216355"></a>
 
@@ -2410,14 +2417,12 @@ Without limiting the power conferred by [section 28](#DLM216335), the Minister m
 
 (5) The Minister may amend or revoke an ordinary rule or an amendment to an ordinary rule made by Order in Council under subsection (1) as if the Minister had made the ordinary rule or the amendment to the ordinary rule under this Part.
 
-(6) An Order in Council made under subsection (1)—
-
-- (a) is a regulation or an instrument for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); but
-- (b) is not a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(6) An Order in Council made under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 1 August 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 34A(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -2486,15 +2491,17 @@ Without limiting the power conferred by [section 28](#DLM216335), the Minister m
 
 (6) All material incorporated by reference under subsection (1) or (2) must be made available at the Civil Aviation Registry for inspection by the public free of charge.
 
-(7) The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+(7) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
 
-(8) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
+(8) Nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
 
 (9) Subsections (1) to (8) do not affect the application of [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
 
 <details><summary>Amendment history</summary>
 
 - Section 36: substituted, on 1 August 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 36(7): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 36(8): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -4734,9 +4741,9 @@ The Minister shall ensure that aviation security services are provided at all se
 - (a) the direction expires 28 days after that date unless the notice is published in the *Gazette* within 28 days of that date; and
 - (b) if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Minister, after complying with subsection (3)(b) and (c), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
 
-(5) If a direction takes effect on a date on or after the notice is published in the *Gazette*, the notice is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(5) A direction that takes effect on a date on or after the notice is published in the *Gazette* is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(5A) A direction is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(5A) No direction made under subsection (1) is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 (6) The Minister may rescind a direction made under subsection (1).
 
@@ -4752,7 +4759,8 @@ The Minister shall ensure that aviation security services are provided at all se
 - Section 77A(1A): inserted, on 18 January 2008, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 77A(2): amended, on 18 January 2008, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 77A(2)(b): amended, on 18 January 2008, by [section 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77A(5A): inserted, on 1 June 2004, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 77A(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 77A(5A): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -4802,9 +4810,9 @@ The Minister shall ensure that aviation security services are provided at all se
 - (a) the direction expires 28 days after that date unless the notice is published in the *Gazette* within 28 days of that date; and
 - (b) if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Director, after complying with subsection (3)(b), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
 
-(5) If a direction takes effect on a date on or after the notice is published in the *Gazette*, the notice is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(5) A direction that takes effect on a date on or after the notice is published in the *Gazette* is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(5A) A direction is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(5A) No direction made under subsection (1) is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 (6) The Director may rescind a direction made under subsection (1).
 
@@ -4817,7 +4825,8 @@ The Minister shall ensure that aviation security services are provided at all se
 - Section 77B(1): substituted, on 18 January 2008, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 77B(1A): inserted, on 18 January 2008, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 77B(2): amended, on 18 January 2008, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77B(5A): inserted, on 1 June 2004, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 77B(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 77B(5A): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -6721,7 +6730,7 @@ This Part does not apply so as to affect rights or liabilities arising out of an
 - (c) amend [Schedule 6](#DLM219632) by making such amendments to the text of the Montreal Convention set out in that schedule as are required to bring that text up to date:
 - (d) revoke [Schedule 6](#DLM219632), and substitute a new schedule setting out, in an up-to-date form, the text of the Montreal Convention.
 
-(2) Any order made under subsection (1) is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(2) An order made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (3) The Governor-General may from time to time, by Order in Council, make regulations providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Part and for its due administration.
 
@@ -6732,6 +6741,7 @@ This Part does not apply so as to affect rights or liabilities arising out of an
 - Section 91T(1)(b): substituted, on 4 November 2003, by [section 36](../2002/15-civil-aviation-amendment-act-2002.md#DLM143197) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91T(1)(c): substituted, on 4 November 2003, by [section 36](../2002/15-civil-aviation-amendment-act-2002.md#DLM143197) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91T(1)(d): substituted, on 4 November 2003, by [section 36](../2002/15-civil-aviation-amendment-act-2002.md#DLM143197) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91T(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -7699,11 +7709,12 @@ The provisions of the Cape Town Convention and the Aircraft Protocol, subject to
 - (a) New Zealand made the relevant declaration; and
 - (b) the declaration takes or took effect.
 
-(3) An Order in Council made, or a declaration issued, under subsection (1) is a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md), but is not a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(3) An Order in Council made, or a declaration issued, under subsection (1) is a legislative instrument, but not a disallowable instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 107: added, on 1 November 2010, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 107(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -12673,13 +12684,9 @@ Please acknowledge your agreement to this request and its terms by appropriate n
 
 see section 2
 
-<a id="DLM3385200"></a>
-
 #### 1 Title
 
 This Act is the [Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md).
-
-<a id="DLM3385201"></a>
 
 #### 2 Commencement
 
@@ -12693,64 +12700,33 @@ This Act is the [Civil Aviation (Cape Town Convention and Other Matters) Amendme
 
 </details>
 
-<a id="DLM3385203"></a>
-
 #### 3 Principal Act amended
 
 This Act amends the Civil Aviation Act 1990.
 
 ## Part 2 Miscellaneous provisions
 
-<a id="DLM3385210"></a>
-
 #### 15 Savings and transitional provisions
 
 Despite section 9 of this Act, which substitutes a new incorporation by reference provision, section 36 of the Civil Aviation Act 1990, as in force immediately before the commencement of this section, continues to apply to any material incorporated by reference under that section.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Civil Aviation Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 210](../2012/24-search-and-surveillance-act-2012.md#DLM2136940)
 
