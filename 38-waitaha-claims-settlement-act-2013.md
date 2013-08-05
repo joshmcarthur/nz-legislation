@@ -9,11 +9,19 @@ assent: "2013-06-12"
 
 # Waitaha Claims Settlement Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/38/en/2013-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/38/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 August 2013
 
 **Assent:** 12 June 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM4732310"></a>
 
@@ -1116,7 +1124,16 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (i) for an offence referred to in paragraph (c), a fine not exceeding $1,000; and
   - (ii) for a continuing offence, an additional amount not exceeding $50 for every day during which the offence continues.
 
-(2) Bylaws made under this section are regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+(2) Bylaws made under this section—
+
+- (a) are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(2): replaced, on 5 August 2013, by [section 55](#DLM5072308).
+
+</details>
 
 <a id="DLM5072308"></a>
 
@@ -1124,12 +1141,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (1) This section amends this Act and takes effect on the repeal by the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
-(2) Replace [section 54(2)](#DLM4732553) with:
-
-> (2) Bylaws made under this section—
->
-> - (a) are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012; and
-> - (b) must be presented to the House of Representatives under section 41 of that Act.
+(2) *Amendment(s) incorporated in the [Act(s)](#DLM4732553)*.
 
 2013-08-05
 
@@ -1975,18 +1987,20 @@ The registered proprietors of a reserve site must not mortgage, or give a securi
 | Ōtanewainuku | 35.5 hectares, approximately, being Part Section 3 Block XVI Ōtanewainuku Survey District. Part *Gazette* 1947 page 481. Subject to survey.<br>52.5 hectares, approximately, being Part Section 4 Block XVI Ōtanewainuku Survey District. Part *Gazette* 1920 page 2119. Subject to survey.<br>27.0 hectares, approximately, being Part Te Puke Block. Part *Gazette* 1879 page 781. Subject to survey.<br>5.0 hectares, approximately, being Part Waitaha 1. Part *Gazette* 1884 page 238.<br>As shown on deed plan OTS-075-21. | Scenic reserve subject to<br>section 19(1)(a)<br>of the Reserves Act 1977.<br>Subject to an unregistered guiding permit with concession number PAC 04-06-40 to Golden Fern Trust (dated 22/9/10).<br>Subject to an unregistered guiding permit with concession number PAC 10-06-229 to Black Sheep Touring Company Ltd (dated 19/10/07).<br>Subject to an easement in gross in favour of the Minister of Conservation referred to in[section 74](#DLM5072324).<br>Subject to a memorandum of understanding with the Kokako Trust with number DOCDM 382280 (dated 21/5/09). |
 | Pūwhenua | 52.0 hectares, approximately, being Part Lot 4 DPS 85782. Part Computer Freehold Register SA68A/371. Subject to survey.<br>15.5 hectares, approximately, being Part Section 5 Block XIV Ōtanewainuku Survey District. Part *Gazette* 1940 page 1059. Subject to survey.<br>As shown on deed plan OTS-075-22. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977. |
 
-**Legislative history**
+**Reprints notes**
 
-2012-09-10 Introduction (Bill 65–1)
+### 1 General
 
-2012-09-19 First reading and referral to Māori Affairs Committee
+This is a reprint of the Waitaha Claims Settlement Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-03-13 Reported from Māori Affairs Committee (Bill 65–2)
+### 2 Legal status
 
-2013-04-17 Second reading, committee of the whole House (Bill 65–3)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2013-06-05 Third reading
+### 3 Editorial and format changes
 
-2013-06-12 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Justice.
+### 4 Amendments incorporated in this reprint
+
+Waitaha Claims Settlement Act 2013 (2013 No 38): [section 55](#DLM5072308)
