@@ -9,17 +9,17 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 10 October 1975
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Health.
 
@@ -35,7 +35,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Misuse of Drugs Act 1975 brought into force, on 1 June 1977, by the [Misuse of Drugs Act Commencement Order 1977](../../../secondary-legislation/pco-drafted/1977/36-misuse-of-drugs-act-commencement-order-1977.md#DLM54832) (SR 1977/36).
+- Section 1(2): this Act brought into force, on 1 June 1977, by the [Misuse of Drugs Act Commencement Order 1977](../../../secondary-legislation/pco-drafted/1977/36-misuse-of-drugs-act-commencement-order-1977.md#DLM54832) (SR 1977/36).
 
 </details>
 
@@ -123,18 +123,18 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **Class A controlled drug**: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Section 2(1) **Class B controlled drug**: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Section 2(1) **Class C controlled drug**: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
-- Section 2(1) **controlled drug**: substituted, on 2 September 1996, by section 2(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Section 2(1) **controlled drug**: replaced, on 2 September 1996, by section 2(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Section 2(1) **controlled drug analogue**: inserted, on 13 January 1988, by section 2(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 2(1) **controlled drug analogue** paragraph (b): amended, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) **controlled drug analogue** paragraph (c): inserted, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
-- Section 2(1) **dentist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **dentist**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **designated prescriber**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 2(1) **medical practitioner**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **medical practitioner**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) **pharmacist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **pharmacist**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **precursor substance**: inserted, on 12 May 1998, by [section 2](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425317) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 2(1) **precursor substance**: amended, on 22 June 2005, by [section 3(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356230) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 2(1) **prohibited plant** paragraph (e): substituted, on 13 January 1988, by section 2(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 2(1) **prohibited plant** paragraph (e): replaced, on 13 January 1988, by section 2(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 2(1) **registered health professional**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **registered midwife**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **standing order**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
@@ -142,9 +142,9 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **temporary class drug notice**: repealed, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) **veterinarian**: inserted, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) **veterinary surgeon**: repealed, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
-- Section 2(1) **Vienna Convention**: added, on 12 May 1998, by [section 2](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425317) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 2(1) **Vienna Convention**: inserted, on 12 May 1998, by [section 2](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425317) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 2(1A): inserted, on 22 June 2005, by [section 3(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356230) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 2(5): added, on 13 January 1988, by section 2(3) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 2(5): inserted, on 13 January 1988, by section 2(3) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
 </details>
 
@@ -203,7 +203,7 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 (2) An Order in Council made under subsection (1) or subsection (1B) may not come into force except in accordance with a commencement order made under [section 4A](#DLM436201).
 
-(3) [Sections 5 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 do not apply to any Order in Council made under subsection (1) or subsection (1B).
+(3) An Order in Council made under subsection (1) or (1B) is a legislative instrument, but not a disallowable instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (4) The Governor-General may, by Order in Council,—
 
@@ -215,14 +215,14 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 <details><summary>Amendment history</summary>
 
-- Section 4: substituted, on 15 November 2000, by [section 4](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73864) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 4: replaced, on 15 November 2000, by [section 4](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73864) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 - Section 4 heading: amended, on 22 June 2005, by [section 4(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(1A): inserted, on 22 June 2005, by [section 4(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(1B): inserted, on 22 June 2005, by [section 4(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(1C): inserted, on 22 June 2005, by [section 4(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(1D): inserted, on 22 June 2005, by [section 4(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(2): amended, on 22 June 2005, by [section 4(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 4(3): amended, on 22 June 2005, by [section 4(4)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 4(4)(a): amended, on 22 June 2005, by [section 4(5)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(4)(b): amended, on 22 June 2005, by [section 4(5)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
@@ -248,7 +248,7 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 <details><summary>Amendment history</summary>
 
-- Section 4A: substituted, on 15 November 2000, by [section 4](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73864) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 4A: replaced, on 15 November 2000, by [section 4](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73864) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 - Section 4A heading: amended, on 22 June 2005, by [section 5(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356232) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4A(1): amended, on 22 June 2005, by [section 5(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356232) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4A(2): amended, on 22 June 2005, by [section 5(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356232) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
@@ -293,8 +293,8 @@ The classification of a drug under this Act is based on the risk of harm the dru
 - Section 4B: inserted, on 15 November 2000, by [section 4](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73864) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 - Section 4B heading: amended, on 22 June 2005, by [section 6(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356233) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4B(2): amended, on 22 June 2005, by [section 6(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356233) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 4B(3): added, on 22 June 2005, by [section 6(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356233) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 4B(4): added, on 22 June 2005, by [section 6(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356233) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4B(3): inserted, on 22 June 2005, by [section 6(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356233) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4B(4): inserted, on 22 June 2005, by [section 6(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356233) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
 
@@ -382,8 +382,8 @@ The classification of a drug under this Act is based on the risk of harm the dru
 <details><summary>Amendment history</summary>
 
 - Section 5AA: inserted, on 15 November 2000, by [section 5](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73869) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
-- Section 5AA(2)(b)(ii): substituted, on 22 June 2005, by [section 7(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356234) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 5AA(2)(b)(iii): added, on 22 June 2005, by [section 7(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356234) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 5AA(2)(b)(ii): replaced, on 22 June 2005, by [section 7(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356234) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 5AA(2)(b)(iii): inserted, on 22 June 2005, by [section 7(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356234) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 5AA(3)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 5AA(3)(ca): inserted, on 22 June 2005, by [section 7(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356234) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
@@ -397,12 +397,15 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 (2) Any approval by the Minister of a laboratory as an approved laboratory for the purposes of this Act may be given on such terms and conditions as the Minister thinks fit and as are specified in the notice approving that laboratory.
 
-(3) Any notice given by the Minister in the *Gazette* for the purposes of subsection (1) shall be deemed to be a regulation for purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+(3) A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
+
+- (a) a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
+- (b) a regulation for the purposes of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
 
 <details><summary>Amendment history</summary>
 
 - Section 5A: inserted, on 1 July 1992, by [section 3](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266209) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
-- Section 5A(3): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
+- Section 5A(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -464,18 +467,18 @@ the Judge or court shall impose a sentence of imprisonment (within the meaning o
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1)(a): substituted, on 6 November 1986, by section 2 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
-- Section 6(2): substituted, on 16 October 1978, by [section 3(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23077) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
+- Section 6(1)(a): replaced, on 6 November 1986, by section 2 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
+- Section 6(2): replaced, on 16 October 1978, by [section 3(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23077) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 6(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(2A): inserted, on 16 October 1978, by [section 4(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23079) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 6(2A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 6(4): substituted, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 6(4): replaced, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
 - Section 6(4): amended on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 6(4A): substituted, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 6(4A): replaced, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
 - Section 6(4A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(4A): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 6(6): substituted, on 22 June 2005, by [section 8](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356235) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 6(6): replaced, on 22 June 2005, by [section 8](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356235) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 6(7): repealed, on 22 June 2005, by [section 8](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356235) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
@@ -536,7 +539,7 @@ provided that, where any person is convicted of an offence against subsection (1
 - (h) any carrier may possess a controlled drug in the course of carriage to such extent as is necessary or incidental to his business:
 - (i) any person who is permitted by or under this Act to import, export, supply, or administer a controlled drug may procure that drug from a person lawfully entitled to supply it and may possess that drug in the manner and for the purposes expressed or implied in that authority:
 - (j) any person who is licensed or otherwise permitted under this Act to cultivate a prohibited plant may possess any controlled drug derived from that plant in the manner and for the purposes expressed or implied in that authority:
-- (k) any person who is permitted by or under this Act to possess a controlled drug may procure that drug from a person lawfully entitled to supply it, and may supply or use that drug in the manner and for the purposes expressed or implied in that authority.
+- (k) any person who is permitted by or under this Act to possess a controlled drug may procure that drug from a person lawfully entitled to supply it, and may supply or use that drug in the manner and for the purposes expressed or implied in that authority:
 - (l) a person may, while entering or leaving New Zealand, possess a controlled drug required for treating the medical condition of the person or any other person in his or her care or control, if the quantity of drug is no greater than that required for treating the medical condition for 1 month, and the drug was—
   - (i) lawfully supplied to the person by a medical practitioner, designated prescriber (as defined in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981), or dentist in New Zealand; or
   - (ii) prescribed by a medical practitioner, designated prescriber (as defined in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981), or dentist, and lawfully supplied to the person in New Zealand; or
@@ -569,17 +572,17 @@ provided that, where any person is convicted of an offence against subsection (1
 - Section 8(2)(a): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 8(2)(aa): inserted, on 28 August 1990, by section 14(2) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 8(2)(aa): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(2)(b): substituted, on 22 October 2003, by [section 3(2)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218101) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 8(2)(b): replaced, on 22 October 2003, by [section 3(2)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218101) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 8(2)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(2)(ba): inserted, on 28 August 1990, by section 14(3) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 8(2)(ba): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(2)(da): inserted, on 28 August 1990, by section 14(4) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 8(2)(da): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(2)(e): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
-- Section 8(2)(f): substituted, on 1 July 1983, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 8(2)(f): replaced, on 1 July 1983, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transfers) Act 1993 (1993 No 23).
 - Section 8(2)(f): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 8(2)(g): substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Section 8(2)(l): added, on 15 November 2000, by [section 8](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73874) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 8(2)(g): replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transfers) Act 1993 (1993 No 23).
+- Section 8(2)(l): inserted, on 15 November 2000, by [section 8](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73874) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 - Section 8(2A): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 8(2A)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(2B): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
@@ -662,14 +665,13 @@ provided that, where any person is convicted of an offence against subsection (1
 <details><summary>Amendment history</summary>
 
 - Section 11(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 11(1)(c): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 11(1)(c): replaced, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 11(1)(c): amended, on 1 July 2013, by [section 4(1)(a)](../2013/31-misuse-of-drugs-amendment-act-2013.md#DLM5189113) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
 - Section 11(1)(c): amended, on 1 July 2013, by [section 4(1)(b)](../2013/31-misuse-of-drugs-amendment-act-2013.md#DLM5189113) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
 - Section 11(2): amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 11(3): amended, on 1 July 2013, by [section 4(2)(a)](../2013/31-misuse-of-drugs-amendment-act-2013.md#DLM5189113) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
 - Section 11(3): amended, on 1 July 2013, by [section 4(2)(b)](../2013/31-misuse-of-drugs-amendment-act-2013.md#DLM5189113) of the Misuse of Drugs Amendment Act 2013 (2013 No 31).
 - Section 11(3): amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 11(3): amended, on 1 September 1995, by section 4(3) of the Crimes Amendment Act 1995 (1995 No 49).
 
 </details>
 
@@ -868,9 +870,9 @@ for the purpose of—
 - Section 12B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(1) **serious offence**: amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(1) **specified drug offence** paragraph (a): amended, on 22 June 2005, by [section 11](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356240) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 12B(2): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(2): replaced, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 12B(3): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 12B(3): replaced, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 12B(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12B(5)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -940,7 +942,7 @@ A person charged with an offence against [section 12B](#DLM436285) or [section 2
   - (iv) other than a needle or syringe that the acquirer obtained on his or her behalf in accordance with any regulations made under [section 37](#DLM436563) that regulate the sale, exchange, or supply of needles or syringes; or
 - (b) except as may be provided by regulations made under this Act, has in his possession the seed or fruit (not in either case being a controlled drug) of any prohibited plant which he is not authorised under this Act to cultivate.
 
-(2) Subsection (4) of [section 9](#DLM436264) shall apply in relation to a charge under paragraph (b) of subsection (1) as if, in the said subsection (4), a reference to the seed or fruit of a prohibited plant were substituted for the reference to the prohibited plant.
+(2) Subsection (4) of [section 9](#DLM436264) shall apply in relation to a charge under paragraph (b) of subsection (1) of this section as if, in the said subsection (4), a reference to the seed or fruit of a prohibited plant were substituted for the reference to the prohibited plant.
 
 (2A) No pharmacist, pharmacy employee, approved medical practitioner, or authorised representative commits an offence by selling or supplying any needle or syringe in accordance with any regulations made under [section 37](#DLM436563) that regulate the sale, exchange, or supply of needles or syringes.
 
@@ -960,11 +962,11 @@ A person charged with an offence against [section 12B](#DLM436285) or [section 2
 
 <details><summary>Amendment history</summary>
 
-- Section 13(1)(a): substituted, on 13 January 1988, by section 3 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
-- Section 13(1)(aa): substituted, on 22 June 2005, by [section 13(1)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 13(1)(a): replaced, on 13 January 1988, by section 3 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 13(1)(aa): replaced, on 22 June 2005, by [section 13(1)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 13(2A): inserted, on 22 June 2005, by [section 13(2)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 13(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 13(4): added, on 22 June 2005, by [section 13(3)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 13(4): inserted, on 22 June 2005, by [section 13(3)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
 
@@ -1114,10 +1116,10 @@ Every person commits an offence against this Act who wilfully obstructs, hinders
 
 <details><summary>Amendment history</summary>
 
-- Section 20(3)(a): substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 20(3)(aa): repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Section 20(3)(b): substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Section 20(3)(c): substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 20(3)(a): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 20(3)(aa): repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transfers) Act 1993 (1993 No 23).
+- Section 20(3)(b): replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 20(3)(c): replaced, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 20(3)(fa): inserted, on 28 August 1990, by section 15 of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 20(3)(fa): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 20(3)(fb): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
@@ -1174,7 +1176,7 @@ contravenes or fails to comply with that notice.
 
 that person is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or to both.
 
-(6) Every notice issued under subsection (1A) is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(6) A notice issued under subsection (1A) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 1960 No 97 s 28
 
@@ -1184,13 +1186,13 @@ that person is liable on conviction to imprisonment for a term not exceeding 3 m
 - Section 22(1A): inserted, on 13 January 1988, by section 4(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 22(1A): amended, on 9 August 2011, by [section 6(1)(a)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827712) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(1A): amended, on 9 August 2011, by [section 6(1)(b)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827712) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Section 22(2): substituted, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
-- Section 22(3): substituted, on 9 August 2011, by [section 6(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827712) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Section 22(4): added, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(2): replaced, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(3): replaced, on 9 August 2011, by [section 6(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827712) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 22(4): inserted, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 22(5): added, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(5): inserted, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 22(6): added, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -1241,15 +1243,15 @@ SR 1966/82 rr 13(2), 21, 35
 - Section 23(2)(ca): inserted, on 28 August 1990, by section 16(2) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 23(2)(ca): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(2)(d): amended, on 22 June 2005, by [section 15](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356254) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 23(2)(e): added, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 23(2)(e): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(4): amended, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 23(5): substituted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 23(5): replaced, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(5A): inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 23(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23(6): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 23(6): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(6): amended, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 23(7): added, on 28 August 1990, by section 16(3) of the Nurses Amendment Act 1990 (1990 No 107).
+- Section 23(7): inserted, on 28 August 1990, by section 16(3) of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 23(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23(7): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
@@ -1310,7 +1312,7 @@ SR 1966/82 rr 13(2), 21, 35
 
 <details><summary>Amendment history</summary>
 
-- Section 24: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 24: replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 24(1A): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 24(1A): amended, on 22 October 2003, by [section 4(1)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218102) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 24(7)(a): amended, on 22 October 2003, by [section 4(2)](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218102) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
@@ -1511,24 +1513,26 @@ In any proceedings against any person in respect of any offence against this Act
 
 **served** means served as if the certificate were a document required to be served in accordance with rules made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
-(6) Any notice given by the Minister in the *Gazette* for the purposes of subsection (1) shall be deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+(6) A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
+
+- (a) a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
+- (b) a regulation for the purposes of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 31(1): substituted, on 1 July 1992, by [section 5(1)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
-- Section 31(2): substituted, on 13 January 1988, by section 6(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 31(1): replaced, on 1 July 1992, by [section 5(1)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
+- Section 31(2): replaced, on 13 January 1988, by section 6(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 31(2): amended, on 7 July 2010, by [section 4(1)](../2010/72-misuse-of-drugs-amendment-act-2010.md#DLM3042905) of the Misuse of Drugs Amendment Act 2010 (2010 No 72).
 - Section 31(2): amended, on 12 May 1998, by [section 8](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425324) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 31(2): amended, on 1 July 1992, by [section 5(2)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
-- Section 31(2A): substituted, on 1 July 1992, by [section 5(3)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
+- Section 31(2A): replaced, on 1 July 1992, by [section 5(3)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Section 31(2A): amended, on 7 July 2010, by [section 4(2)](../2010/72-misuse-of-drugs-amendment-act-2010.md#DLM3042905) of the Misuse of Drugs Amendment Act 2010 (2010 No 72).
-- Section 31(5): added, on 7 January 1981, by section 3(2) of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
-- Section 31(5) **member of the Police**: substituted, on 22 October 2003, by [section 5](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218103) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
-- Section 31(5) **member of the Police** paragraph (c): substituted, on 27 March 2008, by [section 4](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209307) of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
-- Section 31(5) **member of the Police** paragraph (d): substituted, on 27 March 2008, by [section 4](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209307) of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
+- Section 31(5): inserted, on 7 January 1981, by section 3(2) of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
+- Section 31(5) **member of the Police**: replaced, on 22 October 2003, by [section 5](../2003/86-misuse-of-drugs-amendment-act-2003.md#DLM218103) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 31(5) **member of the Police** paragraph (c): replaced, on 27 March 2008, by [section 4](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209307) of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
+- Section 31(5) **member of the Police** paragraph (d): replaced, on 27 March 2008, by [section 4](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209307) of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
 - Section 31(5) **served**: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 31(6): added, on 1 July 1992, by [section 5(4)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
-- Section 31(6): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
+- Section 31(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -1559,7 +1563,7 @@ In any proceedings against any person in respect of any offence against this Act
 <details><summary>Amendment history</summary>
 
 - Section 32(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 32(4): added, on 7 January 1981, by section 4 of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
+- Section 32(4): inserted, on 7 January 1981, by section 4 of the Misuse of Drugs Amendment Act 1980 (1980 No 64).
 - Section 32(5): replaced, on 1 August 2012, by [section 4](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557307) of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
 - Section 32(6): inserted, on 1 August 2012, by [section 4](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557307) of the Misuse of Drugs Amendment Act 2011 (2011 No 40).
 
@@ -1633,7 +1637,7 @@ if not already described in the treaty, is deemed to be an offence described in 
 
 <details><summary>Amendment history</summary>
 
-- Section 35: substituted, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
+- Section 35: replaced, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
 
 </details>
 
@@ -1655,7 +1659,7 @@ if not already described in the treaty, is deemed to be an offence described in 
 - Section 35A(1): amended, on 22 June 2005, by [section 17](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356256) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 35A(1): amended, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
 - Section 35A(2): amended, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
-- Section 35A(3): substituted, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
+- Section 35A(3): replaced, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
 
 </details>
 
@@ -1681,7 +1685,7 @@ if not already described in the treaty, is deemed to be an offence described in 
 
 <details><summary>Amendment history</summary>
 
-- Section 35C: substituted, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
+- Section 35C: replaced, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
 - Section 35C(1): amended, on 22 June 2005, by [section 18](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356257) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
@@ -1719,8 +1723,8 @@ is sufficient evidence of that fact.
 
 <details><summary>Amendment history</summary>
 
-- Section 36: substituted, on 22 June 2005, by [section 19](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356258) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 36: amended, on 1 October 2012, by [section 333](../2012/24-search-and-surveillance-act-2012.md#DLM2137135) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 36: replaced, on 22 June 2005, by [section 19](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356258) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 36(1): amended, on 1 October 2012, by [section 333](../2012/24-search-and-surveillance-act-2012.md#DLM2137135) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -1908,7 +1912,7 @@ The following Orders in Council are hereby revoked, namely:
 - Schedule 1 clause 1 **Methamphetamine**: inserted, on 30 May 2003, by [clause 4](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186324) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 - Schedule 1 clause 1 **4-methoxyamphetamine**: repealed, on 2 September 1996, by section 6(1)(c) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 1 clause 1 **2-methoxy-4,5-methylenedioxyamphetamine**: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
-- Schedule 1 clause 1 **3-methoxy-4,5-methylenedioxyamphetamine**: substituted, on 2 September 1996, by section 6(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Schedule 1 clause 1 **3-methoxy-4,5-methylenedioxyamphetamine**: replaced, on 2 September 1996, by section 6(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 1 clause 1 **MPTP**: inserted, on 13 January 1988, by section 8 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Schedule 1 clause 1 **PCE**: inserted, on 21 May 1981, by [clause 2](../../../secondary-legislation/pco-drafted/1981/114-misuse-of-drugs-order-1981.md#DLM75226) of the Misuse of Drugs Order 1981 (SR 1981/114).
 - Schedule 1 clause 1 **PCPY**: inserted, on 21 May 1981, by [clause 2](../../../secondary-legislation/pco-drafted/1981/114-misuse-of-drugs-order-1981.md#DLM75226) of the Misuse of Drugs Order 1981 (SR 1981/114).
@@ -1978,11 +1982,11 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 1 clause 1 **Amphetamine**: inserted, on 9 September 2005, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
-- Schedule 2 Part 1 clause 1 **Cannabis**: substituted, on 13 January 1983, by section 7 of the Misuse of Drugs Amendment Act 1982 (1982 No 151).
+- Schedule 2 Part 1 clause 1 **Cannabis**: replaced, on 13 January 1983, by section 7 of the Misuse of Drugs Amendment Act 1982 (1982 No 151).
 - Schedule 2 Part 1 clause 1 **Cocaine**: repealed, on 13 January 1988, by section 9(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Schedule 2 Part 1 clause 1 **MDMA**: inserted, on 9 September 2005, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 - Schedule 2 Part 1 clause 1 **Methcathinone**: inserted, on 30 May 2003, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186325) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
-- Schedule 2 Part 1 clause 1 **Tetrahydrocannabinols**: added, on 2 September 1996, by section 7(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Schedule 2 Part 1 clause 1 **Tetrahydrocannabinols**: inserted, on 2 September 1996, by section 7(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 </details>
 
@@ -2045,7 +2049,7 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 1 clause 6: added, on 31 May 2002, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2001/383-misuse-of-drugs-classification-of-fantasy-order-2001.md#DLM98539) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
+- Schedule 2 Part 1 clause 6: inserted, on 31 May 2002, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2001/383-misuse-of-drugs-classification-of-fantasy-order-2001.md#DLM98539) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
 </details>
 
@@ -2097,7 +2101,7 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 2 clause 1: substituted, on 13 January 1988, by section 9(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Schedule 2 Part 2 clause 1: replaced, on 13 January 1988, by section 9(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Schedule 2 Part 2 clause 1 **Amphetamine**: repealed, on 9 September 2005, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 - Schedule 2 Part 2 clause 1 **Ephedrine**: inserted, on 8 September 2011, by [section 8](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827714) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 2 Part 2 clause 1 **N-ethyl MDA**: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
@@ -2106,7 +2110,7 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 - Schedule 2 Part 2 clause 1 **Methamphetamine**: repealed, on 30 May 2003, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186325) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 - Schedule 2 Part 2 clause 1 **4-methylaminorex**: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 2 Part 2 clause 1 **4-methylthioamphetamine**: inserted, on 30 May 2003, by [clause 5(3)](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186325) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
-- Schedule 2 Part 2 clause 1 **Norpseudoephedrine**: substituted, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Schedule 2 Part 2 clause 1 **Norpseudoephedrine**: replaced, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 2 Part 2 clause 1 **Pseudoephedrine**: inserted, on 8 September 2011, by [section 8](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827714) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 </details>
@@ -2313,7 +2317,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Phendimetrazine** (3,4-dimethyl-2-phenylmorpholine)
 
-**1-phenethyl-4-phenyl-4-piperidinol**.
+**1-phenethyl-4-phenyl-4-piperidinol**
 
 **Phenmetrazine** (3-methyl-2-phenylmorpholine)
 
@@ -2451,7 +2455,7 @@ The following substances:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 clause 2: added, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+- Schedule 3 Part 1 clause 2: inserted, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 </details>
 
@@ -2463,7 +2467,7 @@ The isomers of the substances mentioned in [clause 2](#DLM1269110) whenever the 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 clause 3: added, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+- Schedule 3 Part 1 clause 3: inserted, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 </details>
 
@@ -2475,7 +2479,7 @@ The esters and ethers of the substances mentioned in [clause 2](#DLM1269110) and
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 clause 4: added, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+- Schedule 3 Part 1 clause 4: inserted, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 </details>
 
@@ -2487,7 +2491,7 @@ The salts of the substances mentioned in [clause 2](#DLM1269110) and the salts o
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 clause 5: added, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+- Schedule 3 Part 1 clause 5: inserted, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 </details>
 
@@ -2499,7 +2503,7 @@ Substances containing any proportion of a substance mentioned in [clause 2](#DLM
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 clause 6: added, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+- Schedule 3 Part 1 clause 6: inserted, on 1 April 2008, by [section 4](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152229) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
 </details>
 
@@ -2517,7 +2521,7 @@ Substances containing any proportion of a substance mentioned in [clause 2](#DLM
 
 - Schedule 3 Part 2 **Dihydrocodeine**: inserted, on 2 September 1996, by section 8(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 3 Part 2 **Dihydrocodeine** amended, on 15 November 2000, by [section 10](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73876) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
-- Schedule 3 Part 2 **Propoxyphene**: substituted, on 20 December 1984, by [clause 2(1)](../../../secondary-legislation/pco-drafted/1984/315-misuse-of-drugs-order-no-2-1984.md#DLM100009) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
+- Schedule 3 Part 2 **Propoxyphene**: replaced, on 20 December 1984, by [clause 2(1)](../../../secondary-legislation/pco-drafted/1984/315-misuse-of-drugs-order-no-2-1984.md#DLM100009) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
 
 </details>
 
@@ -2535,7 +2539,7 @@ Substances containing any proportion of a substance mentioned in [clause 2](#DLM
 
 **Nicocodine** (6-nicotinylcodeine)
 
-**Nicodicodine** (6-nicotinyldihydrocodeine or nicotinic acid ester of dihydrocodeine
+**Nicodicodine** (6-nicotinyldihydrocodeine or nicotinic acid ester of dihydrocodeine)
 
 **Norcodeine** (*N*-demethylcodeine)
 
@@ -2622,11 +2626,11 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Part 4 clause 1 **Allobarbital**: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
-- Schedule 3 Part 4 clause 1 **Buprenorphine**: substituted, on 26 April 1984, by [clause 2](../../../secondary-legislation/pco-drafted/1984/101-misuse-of-drugs-order-1984.md#DLM95633) of the Misuse of Drugs Order 1984 (SR 1984/101).
+- Schedule 3 Part 4 clause 1 **Buprenorphine**: replaced, on 26 April 1984, by [clause 2](../../../secondary-legislation/pco-drafted/1984/101-misuse-of-drugs-order-1984.md#DLM95633) of the Misuse of Drugs Order 1984 (SR 1984/101).
 - Schedule 3 Part 4 clause 1 **Butalbital**: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
-- Schedule 3 Part 4 clause 1 **Ketamine**: inserted, on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md#DLM2270016) of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256)
+- Schedule 3 Part 4 clause 1 **Ketamine**: inserted, on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/255-misuse-of-drugs-classification-of-ketamine-order-2009.md#DLM2267873) of the Misuse of Drugs (Classification of Ketamine) Order 2009 (SR 2009/255).
 - Schedule 3 Part 4 clause 1 **Secbutabarbital**: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
-- Schedule 3 Part 4 clause 1 **Vinylbital**: added, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Schedule 3 Part 4 clause 1 **Vinylbital**: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 </details>
 
@@ -2793,7 +2797,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 - Schedule 3 Part 5 clause 1 **Loprazolam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Lorazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Lormetazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
-- Schedule 3 Part 5 clause 1 **Mazindol**: substituted, on 20 December 1984, by [clause 2(2)](../../../secondary-legislation/pco-drafted/1984/315-misuse-of-drugs-order-no-2-1984.md#DLM100009) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
+- Schedule 3 Part 5 clause 1 **Mazindol**: replaced, on 20 December 1984, by [clause 2(2)](../../../secondary-legislation/pco-drafted/1984/315-misuse-of-drugs-order-no-2-1984.md#DLM100009) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
 - Schedule 3 Part 5 clause 1 **Medazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Midazolam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
 - Schedule 3 Part 5 clause 1 **Nimetazepam**: inserted, on 1 January 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264820) of the Misuse of Drugs Order 1998 (SR 1998/351).
@@ -2838,7 +2842,7 @@ Mixtures of a derivative of barbituric acid named or described in [Part 4](#DLM4
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 5 clause 5: substituted, on 25 May 1978, by [clause 2(2)](../../../secondary-legislation/pco-drafted/1978/143-misuse-of-drugs-order-1978.md#DLM63134) of the Misuse of Drugs Order 1978 (SR 1978/143).
+- Schedule 3 Part 5 clause 5: replaced, on 25 May 1978, by [clause 2(2)](../../../secondary-legislation/pco-drafted/1978/143-misuse-of-drugs-order-1978.md#DLM63134) of the Misuse of Drugs Order 1978 (SR 1978/143).
 
 </details>
 
@@ -2850,7 +2854,7 @@ Preparations of propoxyphene, its isomers, esters, and ethers, if any, its salts
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 5 clause 5A: substituted, on 20 December 1984, by [clause 2(3)](../../../secondary-legislation/pco-drafted/1984/315-misuse-of-drugs-order-no-2-1984.md#DLM100009) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
+- Schedule 3 Part 5 clause 5A: replaced, on 20 December 1984, by [clause 2(3)](../../../secondary-legislation/pco-drafted/1984/315-misuse-of-drugs-order-no-2-1984.md#DLM100009) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
 
 </details>
 
@@ -2862,7 +2866,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 5 clause 6: added, on 25 May 1978, by [clause 2(2)](../../../secondary-legislation/pco-drafted/1978/143-misuse-of-drugs-order-1978.md#DLM63134) of the Misuse of Drugs Order 1978 (SR 1978/143).
+- Schedule 3 Part 5 clause 6: inserted, on 25 May 1978, by [clause 2(2)](../../../secondary-legislation/pco-drafted/1978/143-misuse-of-drugs-order-1978.md#DLM63134) of the Misuse of Drugs Order 1978 (SR 1978/143).
 - Schedule 3 Part 5 clause 6: amended, on 16 December 1982, by [clause 2(4)](../../../secondary-legislation/pco-drafted/1982/259-misuse-of-drugs-order-1982.md#DLM83706) of the Misuse of Drugs Order 1982 (SR 1982/259).
 
 </details>
@@ -2899,7 +2903,7 @@ The following preparations and mixtures, namely:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 7: added, on 13 January 1988, by section 10 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Schedule 3 Part 7: inserted, on 13 January 1988, by section 10 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
 </details>
 
@@ -2956,7 +2960,7 @@ The following preparations and mixtures, namely:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: added, on 12 May 1998, by [section 12](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425329) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Schedule 4: inserted, on 12 May 1998, by [section 12](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425329) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 
 </details>
 
@@ -2993,7 +2997,7 @@ The following preparations and mixtures, namely:
 <details><summary>Amendment history</summary>
 
 - Schedule 4 Part 1 clause 1 **Acetic anhydride**: inserted, on 22 June 2005, by [section 21(a)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356261) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Schedule 4 Part 1 clause 1 **ephedrine**: repealed, on 8 September 2011, by [section 10](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827720) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Schedule 4 Part 1 clause 1 **Ephedrine**: repealed, on 8 September 2011, by [section 10](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827720) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 4 Part 1 clause 1 **Potassium permanganate**: inserted, on 22 June 2005, by [section 21(a)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356261) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Schedule 4 Part 1 clause 1 **Pseudoephedrine**: repealed, on 8 September 2011, by [section 10](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827720) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
@@ -3050,7 +3054,7 @@ The salts of the substances listed in [clause 1](#DLM436777) (other than the sal
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 Part 3: added, on 22 June 2005, by [section 20](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356260) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Schedule 4 Part 3: inserted, on 22 June 2005, by [section 20](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356260) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
 
@@ -3076,16 +3080,19 @@ The salts of the substances listed in [clause 1](#DLM436782) whenever the existe
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: added, on 22 June 2005, by [section 22](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356262) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Schedule 5: inserted, on 22 June 2005, by [section 22](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356262) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
 
 <a id="DLM1269151"></a>
 
-#### 1 The controlled drugs listed in the first column are presumed to be for supply at and over the amount, level, or quantity listed in the second column.
+#### 1
+
+The controlled drugs listed in the first column are presumed to be for supply at and over the amount, level, or quantity listed in the second column.
 
 |  |  |
 | --- | --- |
+|  |  |
 | Amphetamine | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | Morphine | 5 grams, whether or not contained in a substance, preparation, or mixture |
 | Cocaine | half a gram, whether or not contained in a substance, preparation, or mixture |
@@ -3111,16 +3118,16 @@ The salts of the substances listed in [clause 1](#DLM436782) whenever the existe
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 1 Ephedrine: added, on 8 September 2011, by [section 11](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827721) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Schedule 5 clause 1 Pseudoephedrine: added, on 8 September 2011, by [section 11](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827721) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 5 clause 1 Amphetamine: inserted, on 9 September 2005, by [clause 4](../../../secondary-legislation/pco-drafted/2005/174-misuse-of-drugs-presumption-of-supplyamphetamine-order-2005.md#DLM335109) of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
+- Schedule 5 clause 1 Ketamine: inserted, on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md#DLM2270016) of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256).
 - Schedule 5 clause 1 BZP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
-- Schedule 5 clause 1 Ketamine: inserted, on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md#DLM2270016) of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256)
 - Schedule 5 clause 1 TFMPP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 - Schedule 5 clause 1 pFPP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 - Schedule 5 clause 1 MeOPP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 - Schedule 5 clause 1 mCPP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 - Schedule 5 clause 1 MBZP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+- Schedule 5 clause 1 Ephedrine: inserted, on 8 September 2011, by [section 11](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827721) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Schedule 5 clause 1 Pseudoephedrine: inserted, on 8 September 2011, by [section 11](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827721) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 </details>
 
@@ -3203,19 +3210,19 @@ in relation to a Class A controlled drug or a Class B controlled drug
 <details><summary>Amendment history</summary>
 
 - Section 10(1) **dealing in cannabis on a substantial scale**: inserted, on 1 February 1998, by [section 3(2)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418044) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 10(1) **drug dealing offence**: substituted, on 12 May 1998, by [section 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 10(1) **drug dealing offence**: replaced, on 12 May 1998, by [section 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 10(1) **emergency permit**: amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 10(1) **facility**: inserted, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 10(1) **intercept**: substituted, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 10(1) **intercept**: replaced, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 10(1) **interception device**: inserted, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 10(1) **interception warrant**: amended, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 10(1) **interception warrant**: amended, on 1 February 1998, by [section 3(1)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418044) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
 - Section 10(1) **listening device**: repealed, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 10(1) **organised criminal enterprise**: inserted, on 1 February 1998, by [section 3(2)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418044) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
 - Section 10(1) **prescribed cannabis offence**: inserted, on 1 February 1998, by [section 3(2)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418044) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
-- Section 10(1) **private communication**: substituted, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 10(1) **private communication**: replaced, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 10(1) **proper officer of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 10(3): substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 10(3): replaced, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 10(3): amended, on 31 October 2003, by [section 3(2)](../2003/107-misuse-of-drugs-amendment-act-no-2-2003.md#DLM219987) of the Misuse of Drugs Amendment Act (No 2) 2003 (2003 No 107).
 - Section 10(3) **postal article**: repealed, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
 
@@ -3250,7 +3257,7 @@ as the case may require.
 
 <details><summary>Amendment history</summary>
 
-- Section 12: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 12: replaced, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 12 heading: amended, on 22 June 2005, by [section 24(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356265) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 12(1): amended, on 22 June 2005, by [section 24(2)(a)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356265) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 12(1): amended, on 22 June 2005, by [section 24(2)(b)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356265) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
@@ -3259,9 +3266,9 @@ as the case may require.
 - Section 12(1)(b): amended, on 1 October 2012, by [section 334(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(1)(ba): inserted, on 1 October 2012, by [section 334(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(1)(bb): inserted, on 1 October 2012, by [section 334(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 12(1)(c): substituted, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
+- Section 12(1)(c): replaced, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
 - Section 12(1)(c): amended, on 1 October 2012, by [section 334(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 12(2): substituted, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
+- Section 12(2): replaced, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
 - Section 12(2): amended, on 1 October 2012, by [section 334(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137137) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 12(2): amended, on 22 June 2005, by [section 24(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356265) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
@@ -3730,18 +3737,18 @@ The Commissioner of Police shall include in every annual report prepared by the 
 - (b) the number of applications for renewals of detention warrants made under section 13I by any constable or (as the case may require) any officer of Customs:
 - (c) the number of such applications referred to in each of the preceding paragraphs of this section that were granted and the number that were refused:
 - (d) the average duration of the detention warrants (including renewals) granted on applications by constables or (as the case may require) officers of Customs:
-- (e) the number of prosecutions that have been instituted in which has been adduced evidence obtained directly during the detention of any persons pursuant to detention warrants granted on applications by constables or (as the case may require) officers of Customs, and the results of those prosecutions.
+- (e) the number of prosecutions that have been instituted in which has been adduced evidence obtained directly during the detention of any persons pursuant to detention warrants granted on applications by constables or (as the case may require) officers of Customs, and the results of those prosecutions:
 - (f) the number of rub-down searches and strip searches undertaken by constables or Customs officers under section 13EA.
 
 <details><summary>Amendment history</summary>
 
-- Section 13M: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 13M: replaced, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 13M: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 13M(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 13M(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 13M(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 13M(e): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 13M(f): added, on 22 June 2005, by [section 28](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356281) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 13M(f): inserted, on 22 June 2005, by [section 28](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356281) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 13M(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3842,7 +3849,7 @@ This Part shall be administered by the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: added, on 1 October 1985, by section 4 of the Misuse of Drugs Amendment Act 1985 (1985 No 130).
+- Schedule 2: inserted, on 1 October 1985, by section 4 of the Misuse of Drugs Amendment Act 1985 (1985 No 130).
 
 </details>
 
@@ -3928,7 +3935,7 @@ see section 1(2)
 (1) Notwithstanding the amendment, by section 5, of subsections (1), (2), and (2A) of section 31 of the principal Act,—
 
 - (a) section 31(2) of the principal Act shall, after the commencement of this section, continue to apply, in respect of any certificate that is referred to in section 31(2) of the principal Act and that was given before the commencement of this section, as if section 5 had not been passed:
-- (b) Subsection (2A) of section 31 of the principal Act (as that subsection existed immediately before the commencement of this section) shall, after the commencement of this section, continue to apply, in respect of the receipt of any substance, preparation, mixture, or article before the commencement of this section, as if section 5 had not been passed.
+- (b) subsection (2A) of section 31 of the principal Act (as that subsection existed immediately before the commencement of this section) shall, after the commencement of this section, continue to apply, in respect of the receipt of any substance, preparation, mixture, or article before the commencement of this section, as if section 5 had not been passed.
 
 (2) Notwithstanding anything in section 31 of the principal Act, where,—
 
@@ -3959,54 +3966,27 @@ the following provisions shall apply:
 
 section 31 of the principal Act shall apply in all respects as if that substance, preparation, mixture, or article had been delivered to that analyst in a package properly addressed to that analyst.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs Act 1975 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
 [Misuse of Drugs Amendment Act 2013](../2013/31-misuse-of-drugs-amendment-act-2013.md#DLM5189106) (2013 No 31)
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 332](../2012/24-search-and-surveillance-act-2012.md#DLM2137133), [333](../2012/24-search-and-surveillance-act-2012.md#DLM2137135)
 
@@ -4034,10 +4014,6 @@ Policing Act 2008 (2008 No 72): [sections 116(a)(i), (ii), (iv), (b)](../2008/72
 
 [Misuse of Drugs (Classification of BZP) Amendment Act 2008](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152215) (2008 No 5)
 
-Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
-
-[Misuse of Drugs Amendment Act 2006](../2006/10-misuse-of-drugs-amendment-act-2006.md#DLM372206) (2006 No 10)
-
 Veterinarians Act 2005 (2005 No 126): [section 105](../2005/126-veterinarians-act-2005.md#DLM364675)
 
 [Misuse of Drugs (Changes to Controlled Drugs) Order 2005](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335113) (SR 2005/175)
@@ -4046,11 +4022,7 @@ Veterinarians Act 2005 (2005 No 126): [section 105](../2005/126-veterinarians-ac
 
 [Misuse of Drugs Amendment Act 2005](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356223) (2005 No 81)
 
-Sentencing Amendment Act 2004 (2004 No 68): [section 19](../2004/68-sentencing-amendment-act-2004.md#DLM304802)
-
 Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
-
-[Misuse of Drugs (Classification of Ephedrine and Pseudoephedrine) Order 2003](../../../secondary-legislation/pco-drafted/2003/354-misuse-of-drugs-classification-of-ephedrine-and-pseudoephedrine-order-2003.md#DLM227971) (SR 2003/354)
 
 [Misuse of Drugs Amendment Act (No 2) 2003](../2003/107-misuse-of-drugs-amendment-act-no-2-2003.md#DLM219981) (2003 No 107)
 
@@ -4074,11 +4046,7 @@ New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)]
 
 Medicines Amendment Act 1999 (1999 No 117): [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992)
 
-Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
-
 Extradition Act 1999 (1999 No 55): [section 111](../1999/55-extradition-act-1999.md#DLM27330)
-
-Health and Disability Services Amendment Act 1998 (1998 No 74): section 5
 
 [Misuse of Drugs Order 1998](../../../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md#DLM264815) (SR 1998/351)
 
@@ -4088,8 +4056,6 @@ Postal Services Act 1998 (1998 No 2): [section 62(1)](../1998/2-postal-services-
 
 [Misuse of Drugs Amendment Act (No 2) 1997](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418036) (1997 No 96)
 
-Crimes Amendment Act (No 2) 1997 (1997 No 93): [section 25](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418033)
-
 [Misuse of Drugs Amendment Act 1997](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410750) (1997 No 57)
 
 Misuse of Drugs Amendment Act 1996 (1996 No 133)
@@ -4098,23 +4064,15 @@ Hazardous Substances and New Organisms Act 1996 (1996 No 30): [section 149](../1
 
 Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-[Misuse of Drugs Amendment Act 1995](../1995/67-misuse-of-drugs-amendment-act-1995.md#DLM371218) (1995 No 67)
-
-Crimes Amendment Act 1995 (1995 No 49): section 4(3)
-
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
-Health Amendment Act 1993 (1993 No 24): [section 38(3)](../1993/24-health-amendment-act-1993.md#DLM296637)
-
-Health Reforms (Transitional Provisions) Act 1993 (1993 No 23): [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182)
+Health Reforms (Transfers) Act 1993 (1993 No 23): [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182)
 
 [Misuse of Drugs Amendment Act 1992](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266202) (1992 No 49)
 
 Nurses Amendment Act 1990 (1990 No 107): sections 14–18
 
 Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193)
-
-Misuse of Drugs Amendment Act 1987 (1987 No 170)
 
 Official Information Amendment Act 1987 (1987 No 8): [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353)
 
@@ -4136,13 +4094,9 @@ Misuse of Drugs Amendment Act 1982 (1982 No 151)
 
 Misuse of Drugs Amendment Act 1980 (1980 No 64)
 
-Misuse of Drugs Amendment Act (No 2) 1979 (1979 No 132)
-
 District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
-
-Misuse of Drugs Amendment Act 1979 (1979 No 2)
 
 [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069) (1978 No 65)
 
