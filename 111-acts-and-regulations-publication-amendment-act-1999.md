@@ -9,9 +9,21 @@ assent: "1999-09-09"
 
 # Acts and Regulations Publication Amendment Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/111-acts-and-regulations-publication-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/111-acts-and-regulations-publication-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/111-acts-and-regulations-publication-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/111/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/111-acts-and-regulations-publication-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/111-acts-and-regulations-publication-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/111-acts-and-regulations-publication-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/111/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 August 2013
 
 **Assent:** 9 September 1999
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Parliamentary Counsel Office.
+
+<details><summary>Amendment history</summary>
+
+- Acts and Regulations Publication Amendment Act 1999: repealed, on 5 August 2013, pursuant to [section 77(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
 
 An Act—
 
@@ -175,3 +187,17 @@ The [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/gu
 > (1) The High Court Rules, and any reprint of the High Court Rules, may be printed and published under section 14 of the Acts and Regulations Publication Act 1989 as if the High Court Rules were regulations within the meaning of that Act; and that section applies accordingly.
 >
 > (2) Sections 28A, 29(3), and 29A of the Evidence Act 1908 apply accordingly.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Acts and Regulations Publication Amendment Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Legislation Act 2012 (2012 No 119): [section 77(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
