@@ -9,17 +9,17 @@ assent: "2002-05-16"
 
 # Cadastral Survey Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 August 2013
 
 **Assent:** 16 May 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Land Information New Zealand.
 
@@ -871,7 +871,7 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 (4) Rules made under this section—
 
 - (a) apply subject to regulations made under this Part; and
-- (b) are regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+- (b) are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (5) The Surveyor-General must—
 
@@ -881,6 +881,7 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 <details><summary>Amendment history</summary>
 
 - Section 49(1)(a): amended, on 15 December 2005, by [section 4](../2005/92-cadastral-survey-amendment-act-2005.md#DLM361125) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 49(4)(b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
 
@@ -1381,7 +1382,7 @@ A certificate given by or on behalf of the Board to the effect that a person was
 
 ### Part 2 Amendments to Survey Regulations 1998
 
-*Amendment(s) incorporated in the regulation(s)*.
+*Amendment(s) incorporated in the regulations*.
 
 <a id="DLM142674"></a>
 
@@ -1391,55 +1392,55 @@ A certificate given by or on behalf of the Board to the effect that a person was
 
 <a id="DLM142675"></a>
 
-###### Foreshore and Seabed Endowment Revesting Act 1991 (1991 No 103)
+#### Foreshore and Seabed Endowment Revesting Act 1991 (1991 No 103)
 
 *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM142676"></a>
 
-###### Forestry Rights Registration Act 1983 (1983 No 42)
+#### Forestry Rights Registration Act 1983 (1983 No 42)
 
 *Amendment(s) incorporated in the [Act(s)](../1983/42-forestry-rights-registration-act-1983.md#DLM72604)*.
 
 <a id="DLM142677"></a>
 
-###### Forests Act 1949 (1949 No 19)
+#### Forests Act 1949 (1949 No 19)
 
 *Amendment(s) incorporated in the [Act(s)](../1949/19-forests-act-1949.md#DLM256647)*.
 
 <a id="DLM142678"></a>
 
-###### Harbour Boards Dry Land Endowment Revesting Act 1991 (1991 No 104)
+#### Harbour Boards Dry Land Endowment Revesting Act 1991 (1991 No 104)
 
 *Amendment(s) incorporated in the [Act(s)](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM249311)*.
 
 <a id="DLM142679"></a>
 
-###### Land Act 1948 (1948 No 64)
+#### Land Act 1948 (1948 No 64)
 
 *Amendment(s) incorporated in the [Act(s)](../1948/64-land-act-1948.md#DLM250592)*.
 
 <a id="DLM142685"></a>
 
-###### Land Transfer Amendment Act 1963 (1963 No 61)
+#### Land Transfer Amendment Act 1963 (1963 No 61)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md)*.
 
 <a id="DLM142686"></a>
 
-###### Maori Affairs Restructuring Act 1989 (1989 No 68)
+#### Maori Affairs Restructuring Act 1989 (1989 No 68)
 
 *Amendment(s) incorporated in the [Act(s)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170688)*.
 
 <a id="DLM142687"></a>
 
-###### Marine Farming Act 1971 (1971 No 29)
+#### Marine Farming Act 1971 (1971 No 29)
 
 *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM142688"></a>
 
-###### Public Audit Act 2001 (2001 No 10)
+#### Public Audit Act 2001 (2001 No 10)
 
 *Amendment(s) incorporated in the [Act(s)](../2001/10-public-audit-act-2001.md#DLM88987)*.
 
@@ -1455,17 +1456,17 @@ A certificate given by or on behalf of the Board to the effect that a person was
 
 <a id="DLM142691"></a>
 
-###### Crown Minerals Act 1991 (1991 No 70)
+#### Crown Minerals Act 1991 (1991 No 70)
 
 *Amendment(s) incorporated in the [Act(s)](../1991/70-crown-minerals-act-1991.md#DLM247371)*.
 
 <a id="DLM142692"></a>
 
-###### Survey Act 1986 (1986 No 123)
+#### Survey Act 1986 (1986 No 123)
 
 <a id="DLM142693"></a>
 
-###### Trustee Amendment Act 1988 (1988 No 119)
+#### Trustee Amendment Act 1988 (1988 No 119)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)*.
 
@@ -1475,56 +1476,29 @@ A certificate given by or on behalf of the Board to the effect that a person was
 
 <a id="DLM142695"></a>
 
-###### Survey Regulations 1998 (SR 1998/441)
+#### Survey Regulations 1998 (SR 1998/441)
 
 <a id="DLM142696"></a>
 
-###### Surveyors Professional Regulations 1977 (SR 1977/290)
+#### Surveyors Professional Regulations 1977 (SR 1977/290)
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Cadastral Survey Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Cadastral Survey Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
