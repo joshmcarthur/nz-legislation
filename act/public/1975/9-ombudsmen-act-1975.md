@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 8 August 2013
 
 **Assent:** 26 June 1975
 
@@ -1101,6 +1101,8 @@ Companies named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM546680
 
 Crown entities within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority)
 
+Crown Irrigation Investments Limited
+
 Crown Research Institutes
 
 District health boards
@@ -1390,6 +1392,7 @@ Te Waka Toi
 - Schedule 1 Part 2 Crown Forestry Management Limited: repealed, on 1 January 2003, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Part 2 Crown health enterprises: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Schedule 1 Part 2 Crown Health Financing Agency: repealed, on 1 July 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+- Schedule 1 Part 2 Crown Irrigation Investments Limited: inserted, on 8 August 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md#DLM5314406) of the Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013 (SR 2013/291).
 - Schedule 1 Part 2 Crown Research Institutes: inserted, on 15 June 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Schedule 1 Part 2 Decimal Currency Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Dispute Resolution Services Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -1924,6 +1927,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013](../../../secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md#DLM5314400) (SR 2013/291)
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
