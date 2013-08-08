@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2013-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 8 August 2013
 
 **Assent:** 21 December 2004
 
@@ -3434,6 +3434,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 | **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
+| Crown Irrigation Investments Limited | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |  |  |  |  |
 | Crown Research Institutes | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
 | New Zealand Venture Investment Fund Limited | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |  | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
 | Radio New Zealand Limited |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch2tick.jpg) |
@@ -3441,6 +3442,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 8 August 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/290-crown-entities-crown-irrigation-investments-limited-order-2013.md#DLM5314106) of the Crown Entities (Crown Irrigation Investments Limited) Order 2013 (SR 2013/290).
 - Schedule 2: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/353-crown-entities-new-zealand-fast-forward-fund-limited-order-2009.md#DLM2540010) of the Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009 (SR 2009/353).
 
 </details>
@@ -4180,6 +4182,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Crown Entities (Crown Irrigation Investments Limited) Order 2013](../../../secondary-legislation/pco-drafted/2013/290-crown-entities-crown-irrigation-investments-limited-order-2013.md#DLM5314100) (SR 2013/290)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [Part 1](../2013/51-crown-entities-amendment-act-2013.md#DLM5331000)
 
