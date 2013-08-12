@@ -9,7 +9,7 @@ assent: "2013-08-12"
 
 # Prohibition of Gang Insignia in Government Premises Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/56/en/2013-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/56/en/2013-08-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 12 August 2013
 
@@ -79,7 +79,7 @@ In this Act, unless the context otherwise requires,—
   - (xxiii) Outlaws MC:
   - (xxiv) Rebels MC:
   - (xxv) Red Devils MC:
-  - (xxvi) Road Nights MC:
+  - (xxvi) Road Knights MC:
   - (xxvii) Satans Slaves MC:
   - (xxviii) Sinn Fein MC (not being a branch, or an associated organisation, of the political party known by a similar name):
   - (xxix) Southern Vikings MC:
