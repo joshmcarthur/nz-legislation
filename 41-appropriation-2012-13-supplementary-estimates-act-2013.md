@@ -9,11 +9,25 @@ assent: "2013-06-28"
 
 # Appropriation (2012/13 Supplementary Estimates) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/41-appropriation-2012-13-supplementary-estimates-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/41-appropriation-2012-13-supplementary-estimates-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/41-appropriation-2012-13-supplementary-estimates-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/41/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/41-appropriation-2012-13-supplementary-estimates-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/41-appropriation-2012-13-supplementary-estimates-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/41-appropriation-2012-13-supplementary-estimates-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/41/en/2013-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 August 2013
 
 **Assent:** 28 June 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2012/13 Supplementary Estimates) Act 2013: repealed, on 13 August 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/54-appropriation-2013-14-estimates-act-2013.md) of the Appropriation (2013/14 Estimates) Act 2013 (2013 No 54).
+
+</details>
 
 <a id="DLM5199204"></a>
 
@@ -1111,14 +1125,20 @@ The appropriations listed in [Schedule 5](#DLM5199214)—
 |  |  | Procurement of Rockfall Protection Systems |
 |  |  | Red Zone Property Management Costs |
 
-**Legislative history**
+**Reprints notes**
 
-2013-05-16 Introduction (Bill 114–1)
+### 1 General
 
-2013-06-13 First reading
+This is a reprint of the Appropriation (2012/13 Supplementary Estimates) Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-06-26 Second reading, third reading
+### 2 Legal status
 
-2013-06-28 Royal assent
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-This Act is administered by the Treasury.
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Appropriation (2013/14 Estimates) Act 2013 (2013 No 54): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/54-appropriation-2013-14-estimates-act-2013.md)
