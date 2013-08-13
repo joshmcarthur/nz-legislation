@@ -9,11 +9,19 @@ assent: "2013-06-28"
 
 # Imprest Supply (First for 2013/14) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/42/en/2013-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/42/en/2013-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 August 2013
 
 **Assent:** 28 June 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Treasury.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -76,17 +84,25 @@ The purposes of this Act are—
 
 #### 6 Authority to incur expenses
 
-(1) Expenses may, during the 2013/14 year, be incurred in advance of appropriation in relation to any Vote.
+<details><summary>Amendment history</summary>
 
-(2) Expenses incurred under subsection (1) during the 2013/14 year must not exceed in the aggregate the sum of $14,500 million.
+- Section 6: repealed, on 13 August 2013, by [section 3(1)](#DLM5267796).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM5269716"></a>
 
 #### 7 Authority to incur capital expenditure
 
-(1) Capital expenditure may, during the 2013/14 year, be incurred in advance of appropriation in relation to any Vote.
+<details><summary>Amendment history</summary>
 
-(2) Capital expenditure incurred under subsection (1) during the 2013/14 year must not exceed in the aggregate the sum of $1,400 million.
+- Section 7: repealed, on 13 August 2013, by [section 3(1)](#DLM5267796).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM5269717"></a>
 
@@ -108,27 +124,28 @@ The purposes of this Act are—
 
 #### 10 Authority to exceed net assets confirmed in Appropriation Act
 
-(1) In this section,—
+<details><summary>Amendment history</summary>
 
-**excess amount** means the amount by which the net asset holding of a department or an Office of Parliament, during the 2013/14 year, exceeds the projected balance for that department or Office of Parliament
+- Section 10: repealed, on 13 August 2013, by [section 3(1)](#DLM5267796).
 
-**projected balance** means the projected balance of net assets at 30 June 2013 set out in column 9 of [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/41-appropriation-2012-13-supplementary-estimates-act-2013.md) of the Appropriation (2012/13 Supplementary Estimates) Act 2013.
+</details>
 
-(2) The amount of net asset holding in a department or an Office of Parliament during the 2013/14 year may exceed the projected balance for that department or Office of Parliament.
+*\[Repealed\]*
 
-(3) However, the aggregate of the excess amounts for all departments and Offices of Parliament together with the total net asset holding of any department that is not listed in [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/41-appropriation-2012-13-supplementary-estimates-act-2013.md) of the Appropriation (2012/13 Supplementary Estimates) Act 2013 must not exceed $800 million.
+**Reprints notes**
 
-(4) For the purposes of subsections (1) and (2), the amount of net asset holding in a department or an Office of Parliament does not include—
+### 1 General
 
-- (a) any operating surplus retained as agreed between the Minister and the Responsible Minister for a department or an Office of Parliament in accordance with [section 22(1)](../1989/44-public-finance-act-1989.md#DLM161638) of the Public Finance Act 1989 that is not reflected in [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/41-appropriation-2012-13-supplementary-estimates-act-2013.md) of the Appropriation (2012/13 Supplementary Estimates) Act 2013; or
-- (b) any remeasurement of a department’s or an Office of Parliament’s reported net asset holding as set out in [section 22(2)](../1989/44-public-finance-act-1989.md#DLM161638) of the Public Finance Act 1989 that is not reflected in [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/41-appropriation-2012-13-supplementary-estimates-act-2013.md) of the Appropriation (2012/13 Supplementary Estimates) Act 2013.
+This is a reprint of the Imprest Supply (First for 2013/14) Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-(5) Subsections (2) and (3) apply despite [section 22(3)](../1989/44-public-finance-act-1989.md#DLM161638) of the Public Finance Act 1989.
+### 2 Legal status
 
-**Legislative history**
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2013-06-26 Introduction (Bill 128–1), first reading, second reading, third reading
+### 3 Editorial and format changes
 
-2013-06-28 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Treasury.
+### 4 Amendments incorporated in this reprint
+
+Imprest Supply (First for 2013/14) Act 2013 (2013 No 42): [section 3(1)](#DLM5267796)
