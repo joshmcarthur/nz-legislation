@@ -10,9 +10,9 @@ gazetted: "2005-04-07"
 
 # Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/81/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/81/en/2013-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 16 August 2013
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 4th day of April 2005
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Department of Internal Affairs.
 
@@ -125,25 +125,49 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 ### 1 Notice of intended civil union
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form1g1.jpg)
+[r 6(a)](#DLM322410)
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form1g2.jpg)
+[Section 11](../../../act/public/2004/102-civil-union-act-2004.md#DLM323421), Civil Union Act 2004
+
+![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform1v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: replaced, on 16 August 2013, by [regulation 4](../2013/293-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2013.md#DLM5303908) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2013  (SR 2013/293).
+
+</details>
 
 <a id="DLM322417"></a>
 
 ### 2 Notice of intended civil union: where both parties ordinarily resident outside New Zealand
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form2g1.jpg)
+[r 6(b)](#DLM322410)
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form2g2.jpg)
+[Section 11](../../../act/public/2004/102-civil-union-act-2004.md#DLM323421), Civil Union Act 2004
+
+![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform2v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: replaced, on 16 August 2013, by [regulation 4](../2013/293-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2013.md#DLM5303908) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2013  (SR 2013/293).
+
+</details>
 
 <a id="DLM322420"></a>
 
 ### 3 Notice of intended civil union: change of relationship from marriage
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form3g1.jpg)
+[r 6(c)](#DLM322410)
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form3g2.jpg)
+[Sections 11](../../../act/public/2004/102-civil-union-act-2004.md#DLM323421) and [18](../../../act/public/2004/102-civil-union-act-2004.md#DLM323429), Civil Union Act 2004
+
+![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform3v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 3: replaced, on 16 August 2013, by [regulation 4](../2013/293-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2013.md#DLM5303908) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2013  (SR 2013/293).
+
+</details>
 
 <a id="DLM322423"></a>
 
@@ -155,17 +179,33 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 ### 5 Copy of particulars of civil union
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form5g1.jpg)
+[r 6(e)](#DLM322410)
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form5g2.jpg)
+[Section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422), Civil Union Act 2004
+
+![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform5v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 5: replaced, on 16 August 2013, by [regulation 4](../2013/293-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2013.md#DLM5303908) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2013  (SR 2013/293).
+
+</details>
 
 <a id="DLM322427"></a>
 
 ### 6 Copy of particulars of civil union: change of relationship from marriage
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form6g1.jpg)
+[r 6(f)](#DLM322410)
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form6g2.jpg)
+[Section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422), Civil Union Act 2004
+
+![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform6v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 6: replaced, on 16 August 2013, by [regulation 4](../2013/293-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2013.md#DLM5303908) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2013  (SR 2013/293).
+
+</details>
 
 <a id="DLM322429"></a>
 
@@ -179,49 +219,22 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 7 April 2005.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005 that incorporates all the amendments to that regulation as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2013](../2013/293-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2013.md#DLM5303900) (SR 2013/293)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
