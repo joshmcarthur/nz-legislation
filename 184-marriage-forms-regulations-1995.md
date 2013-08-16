@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Marriage (Forms) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/184/en/2012-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/184/en/2013-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2012
+**Version as at:** 16 August 2013
 
 Catherine A Tizard, Governor-General
 
@@ -57,7 +57,7 @@ There are hereby prescribed—
 
 - (a) subject to paragraphs (ab) and (b), for a notice of intended marriage under [section 23(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292308) of the Act, [form 1](#DLM204710):
 - (ab) for a notice of intended marriage under [section 23(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292308) of the Act where the parties are currently in a civil union with each other and wish to change the form of their relationship into marriage under [section 18](../../../act/public/2004/102-civil-union-act-2004.md#DLM323429) of the Civil Union Act 2004, [form 1A](#DLM204714):
-- (b) for a notice of intended marriage under [section 23(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292308) where the bride and groom are ordinarily resident outside New Zealand, [form 2](#DLM204718):
+- (b) for a notice of intended marriage under [section 23(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292308) where the parties to the marriage (whether bride, bridegroom, or partner) are ordinarily resident outside New Zealand, [form 2](#DLM204718):
 - (c) for a marriage licence under [section 24(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act, [form 3](#DLM204722):
 - (d) subject to paragraph (da), for a form to be issued under [section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act by a Registrar for the purpose of returning (under [section 56(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) information relating to marriages solemnised by marriage celebrants, exempt religious bodies, or under [section 32](../../../act/public/1955/92-marriage-act-1955.md#DLM292333) of the Act, [form 4](#DLM204724):
 - (da) for a form to be issued under [section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310) of the Act by a Registrar for the purpose of returning (under [section 56(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) information relating to marriages solemnised by marriage celebrants, exempt religious bodies, or under [section 32](../../../act/public/1955/92-marriage-act-1955.md#DLM292333) of the Act, which are a change in the form of relationship from civil union, [form 4A](#DLM204727):
@@ -71,6 +71,7 @@ There are hereby prescribed—
 
 - Regulation 3(a): amended, on 26 April 2005, by [regulation 3(1)](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322486) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
 - Regulation 3(ab): inserted, on 26 April 2005, by [regulation 3(2)](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322486) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
+- Regulation 3(b): amended, on 16 August 2013, by [regulation 4](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349708) of the Marriage (Forms) Amendment Regulations 2013 (SR 2013/294).
 - Regulation 3(d): substituted, on 26 April 2005, by [regulation 3(3)](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322486) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
 - Regulation 3(d): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 3(da): inserted, on 26 April 2005, by [regulation 3(3)](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322486) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
@@ -98,11 +99,15 @@ The following regulations are hereby consequentially revoked:
 
 ### 1 Notice of intended marriage
 
+[r 3(a)](#DLM204703)
+
+[Section 23(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292308), Marriage Act 1955
+
 |  |  |  |  |
 | --- | --- | --- | --- |
-| \[*Please print or write clearly*.\] |  | \[*Important: One of the parties must deliver the notice personally to the Registrar of Marriages and make the required statutory declaration. Please produce evidence, if available, of the dissolution of the most recent marriage or civil union of each of the parties, if any.*<br>**At least 3 days’ notice of intended marriage is required.**\] |  |
+| \[*Please print or write clearly*.\] |  | \[*Important: One of the parties must deliver the notice personally to the Registrar of Marriages and make the required statutory declaration. Please produce evidence, if available, of the dissolution of the most recent marriage or civil union of each of the parties, if any.*<br>**At least 3 days’ notice of intended marriage is required**\] |  |
 |  |  |  |  |
-| To the Registrar of Marriages |  |  | \_\_\_\_ Notice No: |
+| To the Registrar of Marriages in |  |  | \_\_\_\_ Notice No: |
 |  |  | Full address of place where marriage is to be solemnised and any alternative address below |  |
 | Notice is given that the parties named below intend to marry at either |  |  |  |
 |  |  |  |  |
@@ -114,107 +119,57 @@ The following regulations are hereby consequentially revoked:
 |  | by |  |  |
 |  |  |  |  |
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Bride |  |  |  |  |  | Bridegroom |  |  |  |  |  |
-| Current first or given name(s)<br>Current surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |
-| First or given name(s) at birth<br>(if different from above)<br>Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |
-| Full date and year of birth |  |  |  |  |  |  |  |  |  |  |  |  |
-| Place of birth |  |  |  |  |  |  |  |  |  |  |  |  |
-| Usual occupation, profession, or job |  |  |  |  |  |  |  |  |  |  |  |  |
-| What was your last relationship (if any)?<br>If previously married or in a civil union: | ○ | Marriage | ○ | Civil union | ○ | Never been married or in a civil union | ○ | Marriage | ○ | Civil union | ○ | Never been married or in a civil union |
-| (1) how did that relationship end? | ○ | By dissolution / divorce order |  |  | ○ | Death of <br>spouse / partner | ○ | By dissolution / divorce order |  |  | ○ | Death of <br>spouse / partner |
-| (2) when did that relationship end? | \[*date*\] |  |  |  |  |  | \[*date*\] |  |  |  |  |  |
-| Usual residential address in full including—<br>• flat number (if applicable)<br>• street number and name<br>• suburb or rural locality<br>• city, town, or district<br>• country (if not New Zealand) |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Mother:** First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |
-| Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Father:** First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |
-| Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | ***Parties to marriage*** |  |  |  |  |  |  |  |  |  |  |
+|  | Heading for copy of particulars and certificates/printouts for this marriage |  | *○* | Bride | *○* | Bridegroom | *○* | Partner |  | *○* | Bride | *○* | Bridegroom | *○* | Partner |
+| Current first or given name(s)<br>Current surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| First or given name(s) at birth<br>(if different from above)<br>Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Sex |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Full date of birth |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Place of birth |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Usual occupation, profession, or job |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| What was your last relationship (if any)?<br>If previously married or in a civil union: |  |  | *○* | Never been married or in a civil union | *○* | Marriage | *○* | Civil union |  | *○* | Never been married or in a civil union | *○* | Marriage | *○* | Civil union |
+|  | (1) how did that relationship end? |  | *○* | By dissolution/ divorce |  |  | *○* | Death of <br>spouse/ partner |  | *○* | By dissolution/ divorce |  |  | *○* | Death of <br>spouse/ partner |
+|  | (2) when did that relationship end? |  | \[*date*\] |  |  |  |  |  |  | \[*date*\] |  |  |  |  |  |
+| Usual residential address in full, including—<br>• flat number (if applicable)<br>• street number and name<br>• suburb or rural locality<br>• city, town, or district<br>• country (if not New Zealand) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  | ***Parents*** |  |  |  |  |  |  |  |  |  |  |
+|  | *○* | Mother | *○* | Father |  |  |  | *○* | Mother | *○* | Father |  |  |  |  |
+| First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | *○* | Mother | *○* | Father | *○* | Other parent |  | *○* | Mother | *○* | Father | *○* | Other parent |
+| First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 |  | **Statutory declaration** \[*The portion of form below to be completed in front of the Registrar.*\] |  |  |
 | I solemnly and sincerely declare— | 1 | that the information provided in this notice is true; and |  |
 |  | 2 | that I believe that the marriage is not prohibited by [section 15](../../../act/public/1955/92-marriage-act-1955.md#DLM292093) of the Marriage Act 1955; and |  |
-| †Delete paragraph 3 if not applicable. | †3 | that \[*name*\] being under the age of 18 years, the consents required by law to the intended marriage have been given; and |  |
+| †Delete paragraph 3 if not applicable. | †3 | that, \[*name*\] being under the age of 18 years, the consents required by law to the intended marriage have been given; and |  |
 |  | 4 | that there is no lawful impediment to the intended marriage. |  |
 | And I make this solemn declaration conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552). |  |  |  |
-| **Important**<br>[Section 15](../../../act/public/1955/92-marriage-act-1955.md#DLM292093) of the Marriage Act 1955 referred to in the statutory declaration and [Schedule 2](../../../act/public/1955/92-marriage-act-1955.md#DLM292639) of that Act setting out forbidden marriages are printed on the back of this form. | Declared at: \[*place, date*\].<br> \_\_\_\_ <br>Signature of party giving notice:<br> \_\_\_\_ <br>Print full name of party giving notice: |  | <br> \_\_\_\_ <br> \_\_\_\_ <br>Signature of Registrar of Marriages:<br> \_\_\_\_ <br>Print full name of Registrar of Marriages: |
+| **Important**<br>[Section 15](../../../act/public/1955/92-marriage-act-1955.md#DLM292093) of the Marriage Act 1955 referred to in the statutory declaration, and [Schedule 2](../../../act/public/1955/92-marriage-act-1955.md#DLM292639) of that Act setting out forbidden marriages, are printed on the back of this form. | Declared at: \[*place, date*\]<br> \_\_\_\_ <br>Signature of party giving notice:<br> \_\_\_\_ <br>Print full name of party giving notice: |  | <br> \_\_\_\_ <br> \_\_\_\_ <br>Signature of Registrar of Marriages:<br> \_\_\_\_ <br>Print full name of Registrar of Marriages: |
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 1: substituted, on 26 April 2005, by [regulation 4](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322487) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
+- Schedule form 1: replaced, on 16 August 2013, by [regulation 5](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349709) of the Marriage (Forms) Amendment Regulations 2013 (SR 2013/294).
 
 </details>
 
 <a id="DLM204714"></a>
 
-### 1A Notice of intended marriage: Change of relationship from civil union
+### 1A Notice of intended marriage: change of relationship from civil union
+
+[r 3(ab)](#DLM204703)
+
+[Section 23(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292308), Marriage Act 1955 and [section 18](../../../act/public/2004/102-civil-union-act-2004.md#DLM323429), Civil Union Act 2004
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| \[*Please print or write clearly*.\] |  | \[*Important: One of the parties must deliver the notice personally to the Registrar of Marriages and make the required statutory declaration. Please produce evidence of current civil union.*<br>**At least 3 days’ notice of intended marriage is required.**\] |  |
+| \[*Please print or write clearly*.\] |  | \[*Important: One of the parties must deliver the notice personally to the Registrar of Marriages and make the required statutory declaration. Please produce evidence of current civil union.*<br>**At least 3 days’ notice of intended marriage is required**\] |  |
 |  |  |  |  |
-| To the Registrar of Marriages |  |  | \_\_\_\_ Notice No: |
-|  |  | Full address of place where marriage is to be solemnised and any alternative address below |  |
-| Notice is given that the parties named below intend to marry at either |  |  |  |
-|  |  |  |  |
-|  | or at |  |  |
-|  |  | Date or approximate date of marriage |  |
-| \*A marriage licence is valid for 3 months only. | \*on |  |  |
-|  |  | Full name of marriage celebrant <br>(not required if marriage to be performed by Registrar) | Denomination or organisation |
-|  |  |  |  |
-|  | by |  |  |
-|  |  |  |  |
-
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  | Bride | Bridegroom |
-| Current first or given names(s)<br>Current surname or family name |  |  |
-| First or given name(s) at birth<br>(if different from above)<br>Surname or family name at birth<br>(if different from above) |  |  |
-| Full date and year of birth |  |  |
-| Place of birth |  |  |
-| Usual occupation, profession, or job |  |  |
-| Usual residential address in full including—<br>• flat number (if applicable)<br>• street number and name<br>• suburb or rural locality<br>• city, town, or district<br>• country (if not New Zealand) |  |  |
-| **Mother:** First or given name(s)<br>Surname or family name |  |  |
-| Surname or family name at birth<br>(if different from above) |  |  |
-| **Father:** First or given name(s)<br>Surname or family name |  |  |
-| Surname or family name at birth<br>(if different from above) |  |  |
-|  |  |  |
-|  | Change of relationship from civil union |  |
-| Date of civil union |  |  |
-| Place of civil union |  |  |
-| Country (if not New Zealand)<br>(Note: only some types of overseas relationships are recognised as civil unions in New Zealand) |  |  |
-|  |  |  |
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  | **Statutory declaration** \[*The portion of form below to be completed in front of the Registrar*.\] |  |  |
-| I solemnly and sincerely declare— | 1 | that the information provided in this notice is true; and |  |
-|  | 2 | that I believe that the marriage is not prohibited by [section 15](../../../act/public/1955/92-marriage-act-1955.md#DLM292093) of the Marriage Act 1955; and |  |
-| †Delete paragraph 3 if not applicable. | †3 | that \[*name*\] being under the age of 18 years, the consents required by law to the intended marriage have been given; and |  |
-|  | 4 | that there is no lawful impediment to the intended marriage; and |  |
-|  | 5 | that the above parties are in a civil union with each other and wish to change the form of relationship from a civil union to a marriage. |  |
-| And I make this solemn declaration conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552). |  |  |  |
-| **Important**<br>[Section 15](../../../act/public/1955/92-marriage-act-1955.md#DLM292093) of the Marriage Act 1955 referred to in the statutory declaration and [Schedule 2](../../../act/public/1955/92-marriage-act-1955.md#DLM292639) of that Act setting out forbidden marriages are printed on the back of this form. | Declared at: \[*place, date*\].<br> \_\_\_\_ <br>Signature of party giving notice:<br> \_\_\_\_ <br>Print full name of party giving notice: |  | \_\_\_\_ <br> \_\_\_\_ <br>Signature of Registrar of Marriages:<br> \_\_\_\_ <br>Print full name of Registrar of Marriages: |
-
-<details><summary>Amendment history</summary>
-
-- Schedule form 1A: inserted, on 26 April 2005, by [regulation 4](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322487) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
-
-</details>
-
-<a id="DLM204718"></a>
-
-### 2 Notice of intended marriage: Where both parties ordinarily resident outside New Zealand
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-| \[*Please print or write clearly*.\] |  |  |  |
-|  |  |  |  |
-| To the Registrar of Marriages |  |  | \_\_\_\_ Notice No: |
+| To the Registrar of Marriages in |  |  | \_\_\_\_ Notice No: |
 |  |  | Full address of place where marriage is to be solemnised and any alternative address below |  |
 | Notice is given that the parties named below intend to marry at either |  |  |  |
 |  |  |  |  |
@@ -228,19 +183,88 @@ The following regulations are hereby consequentially revoked:
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | Bride |  |  |  |  |  | Bridegroom |  |  |  |  |  |
+|  |  | ***Parties to marriage*** |  |  |  |  |  |  |  |  |  |  |  |
+|  | Heading for copy of particulars and certificates/printouts for this marriage | *○* | Bride | *○* | Bridegroom | *○* | Partner | *○* | Bride | *○* | Bridegroom | *○* | Partner |
 | Current first or given name(s)<br>Current surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | First or given name(s) at birth<br>(if different from above)<br>Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Sex |  |  |  |  |  |  |  |  |  |  |  |  |
+| Full date of birth |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Place of birth |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Usual occupation, profession, or job |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Usual residential address in full, including—<br>• flat number (if applicable)<br>• street number and name<br>• suburb or rural locality<br>• city, town, or district<br>• country (if not New Zealand) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | **Parents** |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | *○* | Mother | *○* | Father |  |  | *○* | Mother | *○* | Father |  |  |
+| First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | *○* | Mother | *○* | Father | *○* | Other parent | *○* | Mother | *○* | Father | *○* | Other parent |
+| First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | *Change of relationship from civil union* |  |  |  |  |  |  |  |  |  |  |  |
+|  | Date of civil union |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Place of civil union |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Country (if not New Zealand)<br>(**Note:** only some types of overseas relationships are recognised as civil unions in New Zealand.) |  |  |  |  |  |  |  |  |  |  |  |  |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  | **Statutory declaration** \[*The portion of form below to be completed in front of the Registrar*.\] |  |  |
+| I solemnly and sincerely declare— | 1 | that the information provided in this notice is true; and |  |
+|  | 2 | that I believe that the marriage is not prohibited by section 15 of the Marriage Act 1955; and |  |
+| †Delete paragraph 3 if not applicable. | †3 | that, \[*name*\] being under the age of 18 years, the consents required by law to the intended marriage have been given; and |  |
+|  | 4 | that there is no lawful impediment to the intended marriage; and |  |
+|  | 5 | that the above parties are in a civil union with each other and wish to change the form of relationship from a civil union to a marriage. |  |
+| And I make this solemn declaration conscientiously believing the same to be true and by virtue of the Oaths and Declarations Act 1957. |  |  |  |
+| **Important**<br>Section 15 of the Marriage Act 1955 referred to in the statutory declaration, and Schedule 2 of that Act setting out forbidden marriages, are printed on the back of this form. | Declared at: \[*place, date*\]<br> \_\_\_\_ <br>Signature of party giving notice:<br> \_\_\_\_ <br>Print full name of party giving notice: |  | \_\_\_\_ <br> \_\_\_\_ <br>Signature of Registrar of Marriages:<br> \_\_\_\_ <br>Print full name of Registrar of Marriages: |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 1A: replaced, on 16 August 2013, by [regulation 5](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349709) of the Marriage (Forms) Amendment Regulations 2013 (SR 2013/294).
+
+</details>
+
+<a id="DLM204718"></a>
+
+### 2 Notice of intended marriage: where both parties ordinarily resident outside New Zealand
+
+[r 3(b)](#DLM204703)
+
+[Section 23(1)](../../../act/public/1955/92-marriage-act-1955.md#DLM292308), Marriage Act 1955
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| \[*Please print or write clearly*.\] |  |  |  |
+|  |  |  |  |
+| To the Registrar of Marriages in |  |  | \_\_\_\_ Notice No: |
+|  |  | Full address of place where marriage is to be solemnised and any alternative address below |  |
+| Notice is given that the parties named below intend to marry at either |  |  |  |
+|  |  |  |  |
+|  | or at |  |  |
+|  |  | Date or approximate date of marriage |  |
+| \*A marriage licence is valid for 3 months only. | \*on |  |  |
+|  |  | Full name of marriage celebrant <br>(not required if marriage to be performed by Registrar) | Denomination or organisation |
+|  |  |  |  |
+|  | by |  |  |
+|  |  |  |  |
+
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | ***Parties to marriage*** |  |  |  |  |  |  |  |  |  |  |  |
+| Heading for copy of particulars and certificates/printouts for this marriage |  | *○* | Bride | *○* | Bridegroom | *○* | Partner | *○* | Bride | *○* | Bridegroom | *○* | Partner |
+| Current first or given name(s)<br>Current surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| First or given name(s) at birth<br>(if different from above)<br>Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Sex |  |  |  |  |  |  |  |  |  |  |  |  |
 | Full date and year of birth |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Place of birth |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Usual occupation, profession, or job |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| What was your last relationship (if any)?<br>If previously married or in a civil union: |  | ○ | Marriage | ○ | Civil union | ○ | Never been married or in a civil union | ○ | Marriage | ○ | Civil union | ○ | Never been married or in a civil union |
-| (1) how did that relationship end? |  | ○ | By dissolution / divorce order |  |  | ○ | Death of spouse / partner | ○ | By dissolution / divorce order |  |  | ○ | Death of spouse / partner |
-| (2) when did that relationship end? |  | \[*date*\] |  |  |  |  |  | \[*date*\] |  |  |  |  |  |
-| Usual residential address in full including—<br>• flat number (if applicable)<br>• street number and name<br>• suburb or rural locality<br>• city, town, or district<br>• country (if not New Zealand) |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Mother:** First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| What was your last relationship (if any)?<br>If previously married or in a civil union: |  | *○* | Never been married or in a civil union | *○* | Marriage | *○* | Civil union | *○* | Never been married or in a civil union | *○* | Marriage | *○* | Civil union |
+|  | (1) how did that relationship end? | *○* | By dissolution/ divorce |  |  | *○* | Death of spouse/ partner | *○* | By dissolution/ divorce |  |  | *○* | Death of spouse/ partner |
+|  | (2) when did that relationship end? | \[*date*\] |  |  |  |  |  | \[*date*\] |  |  |  |  |  |
+| Usual residential address in full, including—<br>• flat number (if applicable)<br>• street number and name<br>• suburb or rural locality<br>• city, town, or district<br>• country (if not New Zealand) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | ***Parents*** |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | *○* | Mother | *○* | Father |  |  | *○* | Mother | *○* | Father |  |  |
+| First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Father:** First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | *○* | Mother | *○* | Father | *○* | Other parent | *○* | Mother | *○* | Father | *○* | Other parent |
+| First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -252,58 +276,70 @@ The following regulations are hereby consequentially revoked:
 | --- | --- | --- | --- | --- |
 |  |  | **Statutory declaration** \[*The portion of form below to be completed in front of the Registrar or Commonwealth representative.*\] |  |  |
 | I solemnly and sincerely declare— |  | 1 | that the information provided in this notice is true; and |  |
-|  |  | 2 | that I believe that the marriage is not prohibited by [section 15](../../../act/public/1955/92-marriage-act-1955.md#DLM292093) of the Marriage Act 1955; and |  |
-| †Delete paragraph 3 if not applicable. |  | †3 | that \[*name*\] being under the age of 18 years, the consents required by law to the intended marriage have been given; and |  |
+|  |  | 2 | that I believe that the marriage is not prohibited by Section 15 of the Marriage Act 1955; and |  |
+| †Delete paragraph 3 if not applicable. |  | †3 | that, \[*name*\] being under the age of 18 years, the consents required by law to the intended marriage have been given; and |  |
 |  |  | 4 | that there is no lawful impediment to the intended marriage. |  |
-| ‡And I make this solemn declaration conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552). |  |  |  |  |
-| ‡*Declaration may be made either—* |  | Declared at: \[*place, date*\]. |  |  |
+| ‡And I make this solemn declaration conscientiously believing the same to be true and by virtue of the Oaths and Declarations Act 1957. |  |  |  |  |
+| ‡*Declaration may be made either—* |  | Declared at \[*place, date*\] |  |  |
 | *(a)* | *when notice sent to Registrar of Marriages from overseas; or* |  |  |  |
 | *(b)* | *when party attends an office of a Registrar of Marriages to collect marriage licence.* | Signature of party giving notice: |  | Signature of (cross out one):<br>Commonwealth representative:<br>(if declaration made before party’s arrival in New Zealand)<br>Registrar of Marriages:<br>(if declaration made after party’s arrival in New Zealand) |
 |  |  | Print full name of party giving notice: |  | Print full name of Commonwealth representative or Registrar of Marriages: |
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 2: substituted, on 26 April 2005, by [regulation 4](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322487) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
+- Schedule form 2: replaced, on 16 August 2013, by [regulation 5](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349709) of the Marriage (Forms) Amendment Regulations 2013 (SR 2013/294).
 
 </details>
 
 <a id="DLM204722"></a>
 
-### 3
+### 3 Marriage licence
 
 [r 3(c)](#DLM204703)
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | ![Image](184-marriage-forms-regulations-1995/962.jpg) |  |  |  |
-|  | Marriage licence |  |  |  |
-|  |  |  |  |  |
-| Registry |  |  | Notice No |  |
-|  |  |  |  |  |
-| To |  |  |  |  |
-| This licence authorises you (or any other Marriage Celebrant) to solemnise the marriage between: |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  | Full name of Bride |  |  |  |
-| and |  |  |  |  |
-|  | Full name of Bridegroom |  |  |  |
-| at either of the following places namely |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-| or at |  |  |  |  |
-|  | Date of expiry |  |  |  |
-|  |  |  |  |  |
-| on or before |  |  |  |  |
-|  |  |  |  |  |
-| Issued at |  |  |  |  |
-|  |  |  |  |  |
-| This |  | day of |  |  |
-|  |  |  | year | Signature of Registrar of Marriages: |
+[Section 24(1)(a)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310), Marriage Act 1955
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  |  |  |  |
+|  | Marriage licence |  |  |
+|  |  |  |  |
+| Registry |  | Notice No |  |
+|  |  |  |  |
+| To |  |  |  |
+| This licence authorises you (or any other marriage celebrant) to solemnise the marriage between: |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  | \[*Bride or bridegroom or partner*\] |  |  |
+| and |  |  |  |
+|  | \[*Bride or bridegroom or partner*\] |  |  |
+| at either of the following places, namely |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+| or at |  |  |  |
+|  | Date of expiry |  |  |
+|  |  |  |  |
+| on or before |  |  |  |
+|  |  |  |  |
+| Issued at |  |  |  |
+|  |  |  |  |
+| on |  |  |  |
+|  | Date |  | Signature of Registrar of Marriages: |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 3: replaced, on 16 August 2013, by [regulation 5](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349709) of the Marriage (Forms) Amendment Regulations 2013 (SR 2013/294).
+
+</details>
 
 <a id="DLM204724"></a>
 
 ### 4 Copy of particulars of marriage
+
+[r 3(d)](#DLM204703)
+
+[Section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310), Marriage Act 1955
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -314,18 +350,22 @@ The following regulations are hereby consequentially revoked:
 
 |  |  |  |
 | --- | --- | --- |
-|  |  |  |
-|  | Bride | Bridegroom |
-| Current first or given names(s)<br>Current surname or family name |  |  |
+|  | **Particulars of parties to marriage** |  |
+|  | \[*Bride or bridegroom or partner*\] | \[*Bride or bridegroom or partner*\] |
+| Current first or given name(s)<br>Current surname or family name |  |  |
 | First or given name(s) at birth<br>(if different from above)<br>Surname or family name at birth<br>(if different from above) |  |  |
+| Sex |  |  |
 | Full date and year of birth |  |  |
 | Place of birth |  |  |
 | Usual occupation, profession, or job |  |  |
 | Relationship status |  |  |
-| Usual residential address in full including—<br>• flat number (if applicable)<br>• street number and name<br>• suburb or rural locality<br>• city, town, or district<br>• country (if not New Zealand) |  |  |
-| **Mother:** First or given name(s)<br>Surname or family name |  |  |
+| Usual residential address in full |  |  |
+|  | **Parents** |  |
+|  | \[*Mother or father*\] | \[*Mother or father*\] |
+| First or given name(s)<br>Surname or family name |  |  |
 | Surname or family name at birth<br>(if different from above) |  |  |
-| **Father:** First or given name(s)<br>Surname or family name |  |  |
+|  | \[*Mother or father or other parent*\] | \[*Mother or father or other parent*\] |
+| First or given name(s)<br>Surname or family name |  |  |
 | Surname or family name at birth<br>(if different from above) |  |  |
 |  |  |  |
 
@@ -339,7 +379,7 @@ The following regulations are hereby consequentially revoked:
 |  | at |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
-|  | Between us | Signature of bride: | and | Signature of bridegroom: |
+|  | Between us | Signature: | and | Signature: |
 |  |  |  |  | Full residential address of witness |
 |  | In the presence of | Signature of witness: |  |  |
 |  |  | Name of witness: |  |  |
@@ -348,23 +388,27 @@ The following regulations are hereby consequentially revoked:
 |  |  | Signature of witness: |  |  |
 |  |  | Name of witness: |  |  |
 |  |  |  |  |  |
-|  | I certify that the marriage of the parties named above was solemnised in my presence | Signature of marriage celebrant or Registrar of Marriages: |  |  |
+|  | I certify that the marriage of the parties named above was solemnised in my presence. | Signature of marriage celebrant or Registrar of Marriages: |  |  |
 |  |  |  |  | Name of marriage celebrant or Registrar of Marriages |
 |  |  |  |  |  |
 |  | \[*Please see notes on reverse side.*\] |  |  | Denomination or name of organisation |
 |  |  |  |  |  |
-|  | **THIS COPY TO BE RETURNED TO THE REGISTRAR** |  |  | Registration number of marriage celebrant |
+|  |  |  |  | Registration number of independent marriage celebrant |
 |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 4: substituted, on 26 April 2005, by [regulation 4](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322487) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
+- Schedule form 4: replaced, on 16 August 2013, by [regulation 5](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349709) of the Marriage (Forms) Amendment Regulations 2013 (SR 2013/294).
 
 </details>
 
 <a id="DLM204727"></a>
 
-### 4A Copy of particulars of marriage: Change of relationship from civil union
+### 4A Copy of particulars of marriage: change of relationship from civil union
+
+r 3(da)
+
+[Section 24(1)(b)](../../../act/public/1955/92-marriage-act-1955.md#DLM292310), Marriage Act 1955 and [section 18](../../../act/public/2004/102-civil-union-act-2004.md#DLM323429), Civil Union Act 2004
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -375,24 +419,27 @@ The following regulations are hereby consequentially revoked:
 
 |  |  |  |
 | --- | --- | --- |
-|  |  |  |
-|  | Bride | Bridegroom |
-| Current first or given names(s)<br>Current surname or family name |  |  |
+|  | **Particulars of parties to marriage** |  |
+|  | \[*Bride or bridegroom or partner*\] | \[*Bride or bridegroom or partner*\] |
+| First or given names(s)<br>Surname or family name |  |  |
 | First or given name(s) at birth<br>(if different from above)<br>Surname or family name at birth<br>(if different from above) |  |  |
+| Sex |  |  |
 | Full date and year of birth |  |  |
 | Place of birth |  |  |
 | Usual occupation, profession, or job |  |  |
-| Usual residential address in full including—<br>• flat number (if applicable)<br>• street number and name<br>• suburb or rural locality<br>• city, town, or district<br>• country (if not New Zealand) |  |  |
-| **Mother:** First or given name(s)<br>Surname or family name |  |  |
+| Usual residential address in full |  |  |
+|  | **Parents** |  |
+|  | \[*Mother or father*\] | \[*Mother or father*\] |
+| First or given name(s)<br>Surname or family name |  |  |
 | Surname or family name at birth<br>(if different from above) |  |  |
-| **Father:** First or given name(s)<br>Surname or family name |  |  |
+|  | \[*Mother or father or other parent*\] | \[*Mother or father or other parent*\] |
+| First or given name(s)<br>Surname or family name |  |  |
 | Surname or family name at birth<br>(if different from above) |  |  |
 |  |  |  |
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-|  |  |  |  |  |
-|  |  | Change of relationship from civil union |  |  |
+|  |  | **Change of relationship from civil union** |  |  |
 |  | Date of civil union |  |  |  |
 |  | Place of civil union |  |  |  |
 |  | Country, if not New Zealand |  |  |  |
@@ -403,7 +450,7 @@ The following regulations are hereby consequentially revoked:
 |  | at |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
-|  | Between us | Signature of bride: | and | Signature of bridegroom: |
+|  | Between us | Signature: | and | Signature: |
 |  |  |  |  | Full residential address of witness |
 |  | In the presence of | Signature of witness: |  |  |
 |  |  | Name of witness: |  |  |
@@ -412,17 +459,17 @@ The following regulations are hereby consequentially revoked:
 |  |  | Signature of witness: |  |  |
 |  |  | Name of witness: |  |  |
 |  |  |  |  |  |
-|  | I certify that the marriage of the parties named above was solmenised in my presence | Signature of marriage celebrant or Registrar of Marriages: |  |  |
+|  | I certify that the marriage of the parties named above was solemnised in my presence. | Signature of marriage celebrant or Registrar of Marriages: |  |  |
 |  |  |  |  | Name of marriage celebrant or Registrar of Marriages |
 |  |  |  |  |  |
-|  | \[*Please see notes on reverse side.*\] |  |  | Denomination or name of organisation |
+|  | \[*Please see notes on reverse side.*\] |  |  | Denomination or organisation, if applicable |
 |  |  |  |  |  |
-|  | **THIS COPY TO BE RETURNED TO THE REGISTRAR** |  |  | Registration number of marriage celebrant |
+|  |  |  |  | Registration number of independent marriage celebrant |
 |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 4A: inserted, on 26 April 2005, by [regulation 4](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322487) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
+- Schedule form 4A: replaced, on 16 August 2013, by [regulation 5](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349709) of the Marriage (Forms) Amendment Regulations 2013 (SR 2013/294).
 
 </details>
 
@@ -432,9 +479,9 @@ The following regulations are hereby consequentially revoked:
 
 [r 3(e)](#DLM204703)
 
-Section 41, Marriage Act 1955
+[Section 41](../../../act/public/1955/92-marriage-act-1955.md#DLM292372), Marriage Act 1955
 
-**To**  the Registrar-General
+To the Registrar-General
 
 - (1) I, \[*full name*\], at present residing at \[*place*\], intend to marry \[*full name*\], a national or citizen of \[*country of nationality of partner*\], in \[*country of intended marriage*\].
 - (2) I apply for a certificate of no impediment to my intended marriage.
@@ -446,13 +493,17 @@ Section 41, Marriage Act 1955
 
   Place of birth:
 
-  Father's full name:
+  Full name of mother/father\*:
 
-  Father's full name at birth:
+  Mother's/father's\* full name at birth:
 
-  Mother's full name:
+  Full name of mother/father/other parent\*:
 
-  Mother's full name at birth:
+  Mother's/father's/other parent's\* full name at birth:
+
+  |  |
+  | --- |
+  | \*Select one. |
 
 ###### Select any of paragraphs 4 to 6 that apply.
 
@@ -464,7 +515,7 @@ Section 41, Marriage Act 1955
 
   How marriage ended:
 
-  Date and place of dissolution (if applicable):
+  Date and place of dissolution/divorce (if applicable):
 
 - (5) I have previously been in a civil union—
 
@@ -490,7 +541,7 @@ Section 41, Marriage Act 1955
 
   *Statement B*
 
-  Neither of my parents live in New Zealand.
+  Neither of my parents lives in New Zealand.
 
   The name and address of a relative/friend\* in New Zealand who has known me over a period of time is:
 
@@ -504,7 +555,7 @@ Signature of applicant:
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 5: replaced, on 25 February 2012, by [section 5(4)(a)](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509) of the Marriage Amendment Act 2012 (2012 No 13).
+- Schedule form 5: replaced, on 16 August 2013, by [regulation 5](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349709) of the Marriage (Forms) Amendment Regulations 2013 (SR 2013/294).
 
 </details>
 
@@ -593,26 +644,37 @@ Registrar of Marriages:
 
 ### 9 Certificate of marriage outside New Zealand
 
+[r 3(i)](#DLM204703)
+
+[Section 43](../../../act/public/1955/92-marriage-act-1955.md#DLM292375), Marriage Act 1955
+
 |  |
 | --- |
 | \[*Please print or write clearly*.\] |
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-|  | Bride | Bridegroom |
-| Current first or given names(s)<br>Current surname or family name |  |  |
-| First or given name(s) at birth<br>(if different from above)<br>Surname or family name at birth<br>(if different from above) |  |  |
-| Full date and year of birth |  |  |
-| Place of birth |  |  |
-| Usual occupation, profession, or job |  |  |
-| Relationship status |  |  |
-| Usual residential address in full including—<br>• flat number (if applicable)<br>• street number and name<br>• suburb or rural locality<br>• city, town, or district<br>• country (if not New Zealand) |  |  |
-| **Mother:** First or given name(s)<br>Surname or family name |  |  |
-| Surname or family name at birth<br>(if different from above) |  |  |
-| **Father:** First or given name(s)<br>Surname or family name |  |  |
-| Surname or family name at birth<br>(if different from above) |  |  |
-|  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | **Parties to marriage** |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | \[*Bride or bridegroom or partner*\] |  |  |  |  |  |  | \[*Bride or bridegroom or partner*\] |  |  |  |  |  |
+|  | Current first or given names(s)<br>Current surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | First or given name(s) at birth<br>(if different from above)<br>Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Sex |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Full date and year of birth |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Place of birth |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Usual occupation, profession, or job |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | What was your last relationship (if any)?<br>If previously married or in a civil union: | *○* | Never been married or in a civil union | *○* | Marriage | *○* | Civil union |  | *○* | Never been married or in a civil union | *○* | Marriage | *○* | Civil union |
+| (1) how did that relationship end? | *○* |  | By dissolution/ divorce |  |  | *○* | Death of <br>spouse/ partner | *○* |  | By dissolution/ divorce |  |  | *○* | Death of <br>spouse/partner |
+|  | (2) when did that relationship end? | \[*date*\] |  |  |  |  |  |  | \[*date*\] |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Usual residential address in full, including—<br>• flat number (if applicable)<br>• street number and name<br>• suburb or rural locality<br>• city, town, or district<br>• country (if not New Zealand) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | **Parents** |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | \[*Mother or father*\] |  |  |  |  |  |  | \[*Mother or father*\] |  |  |  |  |  |
+|  | First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | \[*Mother or father or other parent*\] |  |  |  |  |  |  | \[*Mother or father or other parent*\] |  |  |  |  |  |
+|  | First or given name(s)<br>Surname or family name |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Surname or family name at birth<br>(if different from above) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -624,7 +686,8 @@ Registrar of Marriages:
 |  | at |  |
 |  |  |  |
 |  |  |  |
-| I certify that I attended the marriage of the parties named above and that \[*show whether bride and/or groom*\] is a New Zealand citizen/are New Zealand citizens. I am satisfied that the marriage was solemnised in accordance with the formalities of the law of \[*name of country*\]. |  |  |
+| I certify that I attended the marriage of the parties named above and that \[*name of person*\] is a New Zealand citizen/both parties to the marriage are New Zealand citizens\*. I am satisfied that the marriage was solemnised in accordance with the formalities of the law of \[*name of country*\]. |  |  |
+|  | \*Select one |  |
 | Issued at \[*place, date*\]. |  |  |
 | Signature of New Zealand representative: |  |  |
 | Print full name of New Zealand representative: |  |  |
@@ -632,7 +695,7 @@ Registrar of Marriages:
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 9: substituted, on 26 April 2005, by [regulation 4](../2005/84-marriage-forms-amendment-regulations-2005.md#DLM322487) of the Marriage (Forms) Amendment Regulations 2005 (SR 2005/84).
+- Schedule form 9: replaced, on 16 August 2013, by [regulation 5](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349709) of the Marriage (Forms) Amendment Regulations 2013 (SR 2013/294).
 
 </details>
 
@@ -642,50 +705,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 7 September 1995.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Marriage (Forms) Regulations 1995. It incorporates all the amendments to the regulations as at 25 February 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Marriage (Forms) Regulations 1995 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Marriage (Forms) Amendment Regulations 2013](../2013/294-marriage-forms-amendment-regulations-2013.md#DLM5349700) (SR 2013/294)
 
 Marriage Amendment Act 2012 (2012 No 13): [section 5](../../../act/public/2012/13-marriage-amendment-act-2012.md#DLM4014509)
 
