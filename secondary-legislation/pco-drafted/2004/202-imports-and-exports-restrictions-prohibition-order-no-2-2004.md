@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2011-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2013-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 August 2011
+**Version as at:** 16 August 2013
 
 Dame Sian Elias, Administrator of the Government
 
@@ -22,11 +22,11 @@ At Wellington this 28th day of June 2004
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This order is administered by the Ministry of Economic Development.
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 3(1)](../../../act/public/1988/157-import-control-act-1988.md#DLM137920) and [3A(1)](../../../act/public/1988/157-import-control-act-1988.md#DLM137924) of the Imports and Exports (Restrictions) Act 1988, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -78,16 +78,27 @@ In this order, unless the context otherwise requires,—
 
 **exportation** has the meaning set out in [clause 5](#DLM271749)
 
-**hazardous waste** means any waste that—
+**hazardous waste**—
 
-- (a) either—
-  - (i) falls into one of the categories of waste specified in Part 1 of Schedule 3; or
-  - (ii) has as a constituent any substance specified in Part 2 of Schedule 3; and
-- (b) has any of the hazardous characteristics specified in Part 3 of Schedule 3
+- (a) means any waste that—
+  - (i) either falls into a category of waste specified in [Part 1](#DLM1849006) of Schedule 3 or has as a constituent any substance specified in [Part 2](#DLM1849005) of Schedule 3; and
+  - (ii) has any of the hazardous characteristics specified in [Part 3](#DLM1849006) of Schedule 3; and
+- (b) includes, in relation to exportation to or importation from a Basel Party, any other waste if the Basel Party has informed the Secretariat of the Basel Convention that the waste is considered or defined as hazardous under the Basel Party's national legislation; and
+- (c) includes, in relation to exportation to or importation from an OECD member country,—
+  - (i) any other waste if the OECD member country has informed the OECD Secretariat that the waste is considered or defined as hazardous under the OECD member country's legislation; and
+  - (ii) any other waste that has any of the hazardous characteristics specified in [Part 3](#DLM1849006) of Schedule 3
 
 **household waste** means any waste collected from households; and includes any residue from the incineration of that waste
 
 **importation** means the arrival in New Zealand in any manner, whether lawfully or unlawfully, from a point outside New Zealand, and **import** and **imported** have corresponding meanings
+
+**OECD Decision**—
+
+- (a) means Decision C(2001)107/FINAL concerning the Control of Transboundary Movements of Wastes Destined for Recovery Operations, made on 14 June 2001 by the Council of the Organisation for Economic Co-operation and Development; and
+- (b) includes the appendices to the decision; and
+- (c) includes any amendments to, or substitutions of, those documents that are or will become binding on New Zealand
+
+**OECD member country** means a Party to the Convention on the Organisation for Economic Co-operation and Development, done at Paris on 14 December 1960
 
 **Rotterdam chemical** means a chemical to which the Rotterdam Convention applies and which is listed in [Schedule 2](#DLM271764)
 
@@ -118,7 +129,10 @@ In this order, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Clause 4 **Act**: inserted, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 4 **hazardous waste**: replaced, on 16 August 2013, by [clause 4(1)](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477608) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
 - Clause 4 **Minister**: revoked, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 4 **OECD Decision**: inserted, on 16 August 2013, by [clause 4(2)](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477608) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
+- Clause 4 **OECD member country**: inserted, on 16 August 2013, by [clause 4(2)](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477608) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
 
 </details>
 
@@ -138,9 +152,20 @@ In this order, unless the context otherwise requires,—
 
 <a id="DLM271753"></a>
 
-#### 6 Exports of certain chemicals prohibited
+#### 6 Exportation of certain chemicals and waste prohibited
 
-The exportation of Stockholm chemicals, Rotterdam chemicals, banned chemicals, severely restricted chemicals, and wastes is prohibited, except as provided in [clauses 7 to 11](#DLM271754).
+(1) The exportation of Stockholm chemicals, Rotterdam chemicals, banned chemicals, severely restricted chemicals, hazardous waste, and household waste is prohibited, except as provided in [clauses 7 to 11](#DLM271754).
+
+(2) However, it is outright prohibited to export hazardous waste or other waste to—
+
+- (a) a Basel Party that has informed the Secretariat of the Basel Convention that it has prohibited importation of that waste; or
+- (b) an OECD member country that has informed the OECD Secretariat that it has prohibited importation of that waste.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: replaced, on 16 August 2013, by [clause 5](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477616) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
+
+</details>
 
 <a id="DLM271754"></a>
 
@@ -232,38 +257,46 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 
 <a id="DLM271758"></a>
 
-#### 11 When waste may be exported
+#### 11 When hazardous waste or household waste may be exported
 
-(1) A person may export hazardous waste or household waste (including waste that is, or contains, a Stockholm chemical) from New Zealand if the EPA grants the person a permit authorising the export of the waste.
+(1) A person may export hazardous waste or household waste (including waste that is or contains a Stockholm chemical) from New Zealand if the EPA grants the person a permit authorising the exportation of the waste.
 
-(2) Subject to subclause (3), the EPA must grant the permit if—
+(2) The EPA must grant a permit—
 
-- (a) the waste will be exported to a qualifying destination; and
-- (b) any of the following applies:
-  - (i) New Zealand does not have the technical capacity and the necessary facilities, capacity, or suitable disposal sites to dispose of the waste in an environmentally sound and efficient manner; or
-  - (ii) the waste is required as a raw material for any recycling or recovery industry in the importing State; or
-  - (iii) the exportation of the waste is in accordance with any criteria decided by the Basel Parties; and
-- (c) the waste can be disposed of or managed in an environmentally sound and efficient manner in the importing State; and
-- (d) exportation of the waste is otherwise in conformity with New Zealand’s obligations under the Basel Convention and, if relevant, the Waigani Convention.
+- (a) for exportation to a Basel Party, other than exportation to which paragraph (b) applies, if the requirements of subclause (3) are met; or
+- (b) for exportation to an OECD member country of waste intended for diversion if the requirements of subclause (4) are met.
 
-(3) The EPA must grant a permit authorising the exportation of any hazardous waste or household waste that comprises or contains a Stockholm chemical if—
+(3) The requirements of this subclause are that—
 
-- (a) the requirements set out in subclause (2) are met; and
-- (b) the exportation is in accordance with Article 6(1)(d) of the Stockholm Convention.
+- (a) the common requirements are met; and
+- (b) the importing State has not prohibited the importation of the waste as described in [clause 6(2)(a)](#DLM271753); and
+- (c) the importing State has consented in writing to the specific importation in question; and
+- (d) the exportation of the waste is otherwise in conformity with New Zealand’s obligations under the Basel Convention and, if relevant, the Waigani Convention.
 
-(4) In subclause (2), **qualifying destination** means a Basel Party that—
+(4) The requirements of this subclause are that—
 
-- (a) has not prohibited the importation of the waste; and
-- (b) has consented in writing to the specific import in question.
+- (a) the common requirements are met; and
+- (b) the importing State has not prohibited the importation of the waste as described in [clause 6(2)(a) or (b)](#DLM271753); and
+- (c) the exportation of the waste is otherwise in conformity with New Zealand’s obligations under the Basel Convention, the OECD Decision, and, if relevant, the Waigani Convention.
 
-(5) Despite subclauses (2) and (3), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+(5) Despite subclause (2), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+
+(6) In this clause,—
+
+**common requirements** means that—
+
+- (a) any of the following applies:
+  - (i) New Zealand does not have the technical capacity and the necessary facilities, capacity, or suitable disposal sites to dispose of the waste in an environmentally sound and efficient manner:
+  - (ii) the waste is required as a raw material for any recycling or recovery industry in the importing State:
+  - (iii) the waste is exported in accordance with any criteria decided by the Basel Parties; and
+- (b) the waste can be disposed of or managed in an environmentally sound and efficient manner in the importing State; and
+- (c) for waste that is or contains a Stockholm chemical, the exportation is in accordance with Article 6(1)(d) of the Stockholm Convention
+
+**intended for diversion** means that waste is intended to be, or required by any law of New Zealand to be, disposed of by any of the methods specified in [clause 2](#DLM272504) of Part 4 of Schedule 3.
 
 <details><summary>Amendment history</summary>
 
-- Clause 11(1): substituted, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Clause 11(2): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Clause 11(3): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Clause 11(5): added, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 11: replaced, on 16 August 2013, by [clause 6](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477618) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
 
 </details>
 
@@ -271,31 +304,54 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 
 <a id="DLM271761"></a>
 
-#### 12 Importation of wastes prohibited
+#### 12 Importation of certain waste prohibited
 
-The importation of wastes is prohibited, except as provided in [clause 13](#DLM271762).
-
-<a id="DLM271762"></a>
-
-#### 13 When waste may be imported
-
-(1) A person may import hazardous waste or household waste if the EPA grants a permit authorising the importation.
-
-(2) The EPA must grant a permit authorising the importation of a hazardous waste or household waste if—
-
-- (a) the waste—
-  - (i) is imported from a Basel Party or a Waigani Party that does not have the technical capacity and the necessary facilities, capacity, or suitable disposal sites to dispose of the waste in an environmentally sound and efficient manner; or
-  - (ii) is required as a raw material for any recycling or recovery industry in New Zealand; or
-  - (iii) is imported in accordance with any criteria decided by the Basel Parties; and
-- (b) the importation of the waste is otherwise in conformity with New Zealand’s obligations under the Basel Convention and, if relevant, the Waigani Convention.
-
-(3) Despite subclause (2), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+The importation of hazardous waste and household waste is prohibited, except as provided in [clause 13](#DLM271762).
 
 <details><summary>Amendment history</summary>
 
-- Clause 13(1): substituted, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Clause 13(2): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Clause 13(3): added, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 12: replaced, on 16 August 2013, by [clause 7](#DLM271754) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
+
+</details>
+
+<a id="DLM271762"></a>
+
+#### 13 When hazardous waste or household waste may be imported
+
+(1) A person may import hazardous waste or household waste if the EPA grants the person a permit authorising the importation of the waste.
+
+(2) The EPA must grant a permit—
+
+- (a) for importation from a Basel Party or Waigani Party, other than importation to which paragraph (b) applies, if the requirements of subclause (3) are met; or
+- (b) for importation from an OECD member country of waste intended for diversion if the requirements of subclause (4) are met.
+
+(3) The requirements of this subclause are that—
+
+- (a) the common requirements are met; and
+- (b) the importation of the waste is otherwise in conformity with New Zealand’s obligations under the Basel Convention and, if relevant, the Waigani Convention.
+
+(4) The requirements of this subclause are that—
+
+- (a) the common requirements are met; and
+- (b) the importation of the waste is otherwise in conformity with New Zealand’s obligations under the Basel Convention, the OECD Decision, and, if relevant, the Waigani Convention.
+
+(5) Despite subclause (2), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
+
+(6) In this clause,—
+
+**common requirements** means that—
+
+- (a) any of the following applies:
+  - (i) the exporting State does not have the technical capacity and the necessary facilities, capacity, or suitable disposal sites to dispose of the waste in an environmentally sound and efficient manner:
+  - (ii) the waste is required as a raw material for any recycling or recovery industry in New Zealand:
+  - (iii) the waste is imported in accordance with any criteria decided by the Basel Parties; and
+- (b) the waste can be disposed of or managed in an environmentally sound and efficient manner in New Zealand
+
+**intended for diversion** means that waste is intended to be, or required by any law of New Zealand to be, disposed of by any of the methods specified in [clause 2](#DLM272504) of Part 4 of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13: replaced, on 16 August 2013, by [clause 8](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477626) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
 
 </details>
 
@@ -403,13 +459,19 @@ Toxaphene
 
 <a id="DLM1849003"></a>
 
-## Schedule 3 Waste exports prohibited under Basel Convention
+## Schedule 3 Matters relating to hazardous waste and waste
 
-[cl 4](#DLM271770)
+[cls 4](#DLM271707), [11](#DLM271758), [13](#DLM271762)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 heading: replaced, on 16 August 2013, by [clause 9](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477632) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
+
+</details>
 
 <a id="DLM1849004"></a>
 
-## Part Categories of waste
+## Part 1 Categories of waste
 
 <a id="DLM271767"></a>
 
@@ -526,7 +588,7 @@ Waste arising from industrial waste disposal operations.
 
 <a id="DLM1849005"></a>
 
-## Part Hazardous constituents
+## Part 2 Hazardous constituents
 
 Acidic solutions and acids in solid form
 
@@ -584,7 +646,7 @@ Zinc compounds
 
 <a id="DLM1849006"></a>
 
-## Part Hazardous characteristic
+## Part 3 Hazardous characteristic
 
 <a id="DLM271786"></a>
 
@@ -704,7 +766,7 @@ A waste has other hazardous characteristics if it is capable by any means, after
 
 <a id="DLM1849007"></a>
 
-## Part Methods of disposal of wastes
+## Part 4 Methods of disposal of wastes
 
 <a id="DLM272503"></a>
 
@@ -754,50 +816,61 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 1 July 2004.
 
-**Notes**
+**Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013**
+
+Rt Hon Dame Sian Elias, Administrator of the Government
+
+**Order in Council**
+
+At Wellington this 12th day of August 2013
+
+Present:<br>Her Excellency the Administrator of the Government in Council<br>
+
+Pursuant to sections 3(1) and 3A(1) of the Imports and Exports (Restrictions) Act 1988, Her Excellency the Administrator of the Government makes the following order,—
+
+- (a) acting on the advice and with the consent of the Executive Council; and
+- (b) in compliance with the requirements of those provisions.
+
+**Order**
+
+#### 1 Title
+
+This order is the [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477600).
+
+#### 2 Commencement
+
+This order comes into force on 16 August 2013.
+
+#### 10 Transitional provision
+
+(1) This clause relates to the exportation or importation of hazardous waste or household waste if, at the commencement of this order,—
+
+- (a) a person had already applied for a permit authorising the exportation or importation; but
+- (b) the EPA had not yet decided whether to grant the permit.
+
+(2) The principal order applies, as amended by this order, to the exportation or importation of that waste.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 15 August 2013.
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004. The reprint incorporates all the amendments to the order as at 18 August 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477600) (SR 2013/315)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2011](../2011/253-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM3867496) (SR 2011/253)
 
