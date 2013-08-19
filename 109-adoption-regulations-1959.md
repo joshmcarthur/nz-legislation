@@ -10,9 +10,9 @@ gazetted: "1959-07-09"
 
 # Adoption Regulations 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1959/109/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1959/109/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 19 August 2013
 
 Cobham, Governor-General
 
@@ -22,9 +22,9 @@ At the Government House at Wellington this 8th day of July 1959
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -110,7 +110,7 @@ Every application for an adoption order shall be in [form 1](#DLM13685) of the S
 
 #### 7 Report as to character of applicants
 
-Before furnishing the report required under [section 10(1)](../../../act/public/1955/93-adoption-act-1955.md#DLM293162) of the Adoption Act 1955, a Social Worker shall make inquiries of the Police as to whether anything is known to them about the character of the applicants, and shall make known to the court the result of his inquiries.
+Before furnishing the report required under [section 10(1)](../../../act/public/1955/93-adoption-act-1955.md#DLM293162) of the Adoption Act 1955, a social worker shall make inquiries of the Police as to whether anything is known to them about the character of the applicants, and shall make known to the court the result of his inquiries.
 
 <details><summary>Amendment history</summary>
 
@@ -166,7 +166,7 @@ Unless the court directs otherwise, the applicants and the child proposed to be 
 
 #### 11 Notice of making of interim order
 
-On the making of an interim order the Registrar shall send to the applicants a notice in [form 4](#DLM13906) of the Schedule; and shall give written notification to the Social Worker of the particulars of the order.
+On the making of an interim order the Registrar shall send to the applicants a notice in [form 4](#DLM13906) of the Schedule; and shall give written notification to the social worker of the particulars of the order.
 
 <details><summary>Amendment history</summary>
 
@@ -186,7 +186,7 @@ Every application for the issue of an adoption order shall be in [form 5](#DLM13
 
 (1) On an adoption order being issued or made the Registrar shall send to the applicants or their solicitor notice of the issue or making thereof in [form 6](#DLM13911) of the Schedule.
 
-(2) An adoption order shall be drawn up in [form 7](#DLM13913) or [form 8](#DLM13916) of the Schedule. The order shall be filed in the court, and no copy shall issue out of the court except by order of the court or of the High Court made on special grounds. Notice of the making or issue of the adoption order shall be given to the Social Worker.
+(2) An adoption order shall be drawn up in [form 7](#DLM13913) or [form 8](#DLM13916) of the Schedule. The order shall be filed in the court, and no copy shall issue out of the court except by order of the court or of the High Court made on special grounds. Notice of the making or issue of the adoption order shall be given to the social worker.
 
 <details><summary>Amendment history</summary>
 
@@ -237,52 +237,59 @@ Where any form in the [Schedule](#DLM13684) is prescribed or authorised to be us
 
 [r 6](#DLM13666)
 
-In the District Court held at \[*place*\]
+In the District Court at \[*place*\]
 
 Adoption No: \[*specify*\]
 
-In the matter of the [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660):
+In the matter of the [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660)
 
 and
 
-In the matter of an application by \[*name*\] to adopt a child.
+In the matter of an application by \[*name(s)*\] to adopt a child
 
-(We) (I), \[*full name or names*\], of \[*address, occupation*\], will apply to the District Court at \[*place*\] on \[*to be filled in by the Registrar*\] \[*day*\], \[*date*\], at \[*time*\], to adopt\* \[*full name*\] a \[*sex*\] child, born at \[*place, date*\].
+- (1) We/I\*, \[*full name(s), address, occupation*\], will apply to the District Court at \[*place, date, time*\] to adopt \[*full name*\]†, a \[*sex*\] child, born at \[*place, date*\].
 
-|  |
-| --- |
-| \*Name may be omitted if applicants so wish. |
+  |  |
+  | --- |
+  | \*Select one. |
+  | †Name may be omitted if applicants wish. |
 
-We desire that on the making of the adoption order the names of the child shall be \[*names*\].
+- (2) We/I\* desire that on the making of the adoption order the names of the child will be \[*full name*\].
 
-The following information is submitted for the purposes of re-registration of the birth:
+  |  |
+  | --- |
+  | \*Select one. |
 
-Age of male applicant *at date of child's birth*: \[*age*\]
+- (3) The following information is submitted for the purposes of re-registration of the birth:\*
 
-Birthplace of male applicant: \[*place*\]
+  |  |  |
+  | --- | --- |
+  | Name applicant is known by: | Name applicant is known by: |
+  | Name on applicant's birth certificate (if different): | Name on applicant's birth certificate (if different): |
+  | Age of applicant at date of child's birth: | Age of applicant at date of child's birth: |
+  | Birthplace of applicant: | Birthplace of applicant: |
 
-Age of female applicant *at date of child's birth*: \[*age*\]
+  |  |
+  | --- |
+  | \*Complete both columns if more than 1 applicant. |
 
-Birthplace of female applicant: \[*place*\]
+- (4) We/I\* do/do not\* desire that the words “adoptive parent(s)” appear on the face of any certified copy of the entry of birth of the child after the birth has been re-registered.
 
-Maiden surname of female applicant: \[*name*\]
+  |  |
+  | --- |
+  | \*Select one. |
 
-†We (do not) desire that the words “adoptive parent(s)” appear on the face of any certified copy of the entry of birth of the child after the birth has been re-registered.
+Signed at \[*place*\] on \[*date*\]
 
-|  |
-| --- |
-| †Need not be completed when applicant is an unmarried woman. |
+Signature of applicant:
 
-Date: \[*place, date*\]
+\_\_\_\_
 
-Signature:
-
-Signature:
+Signature of applicant:
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 1: replaced, on 19 July 1962, by regulation 2 of the Adoption Regulations 1959, Amendment No 1 (SR 1962/91).
-- Schedule form 1: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Schedule form 1: replaced, on 19 August 2013, by [regulation 4](../2013/298-adoption-amendment-regulations-2013.md#DLM5350608) of the Adoption Amendment Regulations 2013 (SR 2013/298).
 
 </details>
 
@@ -304,28 +311,26 @@ and
 
 In the matter of an application to adopt \[*name*\].
 
-(We) (I), \[*full name or names*\], of \[*address, occupation*\], the parents (*or* the mother *or* the father *or* the guardian) of \[*full name*\], a \[*sex*\] child, born at \[*place, date*\], hereby consent to an order being made for the adoption of the said child by \[*full name*\], of \[*address, occupation*\], \*and \[*full name*\], his wife.
+(We) (I), \[*full name or names*\], of \[*address, occupation*\], the parents (*or* the mother *or* the father *or* the guardian) of \[*full name*\], a \[*sex*\] child, born at \[*place*\] on \[*date*\], hereby consent to an order being made for the adoption of the said child by \[*full name*\], of \[*address, occupation*\], \*and \[*full name*\], his or her spouse.
 
 \[*Where appropriate in accordance with [regulation 8(2)(a)](#DLM13668) of the Adoption Regulations 1959 add*\] A copy of the entry in the register of births relating to the said child is hereunto annexed.
 
 We/I have read the explanation set out below of the effect of an order.
 
-Signature: \[*name*\] on \[*date*\], in the presence of†—
+|  |  |
+| --- | --- |
+| Signed by the said \[*name*\] on \[*date*\], in the presence of†— | \[*Signature*\] |
+| AB<br>\[*Occupation and address*\] |  |
 
-AB
-
-\[*Occupation and address*\].
-
-Signature: \[*name*\] on \[*date*\], in the presence of†—
-
-CD
-
-\[*Occupation and address*\].
+|  |  |
+| --- | --- |
+| Signed by the said \[*name*\] on \[*date*\], in the presence of†— | \[*Signature*\] |
+| AB<br>\[*Occupation and address*\] |  |
 
 |  |
 | --- |
 | \*Delete if inapplicable. |
-| †Witness must be one of the persons specified in [section 7(8)](../../../act/public/1955/93-adoption-act-1955.md#DLM293138) of the Adoption Act 1955, but not the solicitor acting for the applicants. *See* [reg 9(2)](#DLM13669) of the Adoption Regulations 1959. |
+| †Witness must be one of the persons specified in [section 7(8)](../../../act/public/1955/93-adoption-act-1955.md#DLM293138) of the Adoption Act 1955, but not the solicitor acting for the applicants. *See* [regulation 9(2)](#DLM13669) of the Adoption Regulations 1959. |
 
 ###### *Effect of adoption order*
 
@@ -334,21 +339,23 @@ Upon the making of an adoption order—
 - (a) the child is deemed for all purposes and as regards all relationships to become a child of the adoptive parents:
 - (b) rights of guardianship and existing relationships in respect of the child cease except for the very special purpose of determining forbidden relationships in connection with marriage and with the crime of incest:
 - (c) rights in respect of property and succession to property are determined according to the relationships created by the adoption, but property rights acquired before the adoption are not affected:
-- (d) any paternity order or maintenance order or agreement which provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except where the child is adopted by the mother or by the mother and her husband:
+- (d) any paternity order or maintenance order or agreement which provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except where the child is adopted by the mother or by the mother and her spouse:
 
-  provided that, where the child is adopted by the mother or by the mother and her husband, the adoption does not prevent the making of any paternity order or maintenance order which could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order:
+  provided that, where the child is adopted by the mother or by the mother and her spouse, the adoption does not prevent the making of any paternity order or maintenance order which could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order:
 
 - (e) the domicile of the child is changed to that of the adoptive parents, but the child's race and nationality are not affected:
 - (f) the child is deemed to be a New Zealand citizen by birth if at least one of the adoptive parents is a New Zealand citizen.
 
 ###### *Certificate by witness*
 
-I hereby certify that before the said \[*specify*\] signed the foregoing consent I fully explained to him (*or* her *or* them) the effect of the making of an adoption order as set out in the [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660), and that he (*or* she *or* they) appeared fully to understand the same.
+I hereby certify that before the said \[*name(s)*\] signed the foregoing consent I fully explained to him (*or* her *or* them) the effect of the making of an adoption order as set out in the [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660), and that he (*or* she *or* they) appeared fully to understand the same.
 
 Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 2: amended, on 19 August 2013, by [regulation 5(1)](../2013/298-adoption-amendment-regulations-2013.md#DLM5350609) of the Adoption Amendment Regulations 2013 (SR 2013/298).
+- Schedule form 2: amended, on 19 August 2013, by [regulation 5(2)](../2013/298-adoption-amendment-regulations-2013.md#DLM5350609) of the Adoption Amendment Regulations 2013 (SR 2013/298).
 - Schedule form 2: amended, on 21 October 2002, by [regulation 6(a)](../2002/252-adoption-amendment-regulations-2002.md#DLM142293) of the Adoption Amendment Regulations 2002 (SR 2002/252).
 - Schedule form 2: amended, on 21 October 2002, by [regulation 6(b)](../2002/252-adoption-amendment-regulations-2002.md#DLM142293) of the Adoption Amendment Regulations 2002 (SR 2002/252).
 - Schedule form 2: amended, on 15 May 1980, by regulation 2(1)(a) of the Adoption Regulations 1959, Amendment No 2 (SR 1980/93).
@@ -368,28 +375,26 @@ Signature:
 
 ###### (Title as in form 2)
 
-(We) (I), \[*full name or names*\], of \[*address, occupation*\], the parents (*or* the mother *or* the father *or* the guardian) of \[*full name*\], a \[*sex*\] child, born at \[*place, date*\], hereby consent to an order being made for the adoption of the said child by the applicant or applicants named in Application No \[*specify*\], (*or* the person(s) who are (*or* is) entitled to receive the said child for adoption in accordance with an approval which was given on \[*date*\] by \[*name*\], a Social Worker), \*subject to the following conditions with respect to the religious denomination and practice of the applicants or any applicant or as to the religious denomination in which the applicant or applicants intend to bring up the child:
+(We) (I), \[*full name or names*\], of \[*address, occupation*\], the parents (*or* the mother *or* the father *or* the guardian) of \[*full name*\], a \[*sex*\] child, born at \[*place*\] on \[*date*\], hereby consent to an order being made for the adoption of the said child by the applicant or applicants named in Application No \[*specify*\], (*or* the person(s) who are (*or* is) entitled to receive the said child for adoption in accordance with an approval which was given on \[*date*\] by \[*name*\], a social worker), \*subject to the following conditions with respect to the religious denomination and practice of the applicants or any applicant or as to the religious denomination in which the applicant or applicants intend to bring up the child:
 
 \[*Where appropriate in accordance with [regulation 8(2)(a)](#DLM13668) of the Adoption Regulations 1959 add*\] A copy of the entry in the register of births relating to the said child is hereunto annexed.
 
 We/I have read the explanation set out below of the effect of an order.
 
-Signature: \[*name*\] on \[*date*\], in the presence of†—
+|  |  |
+| --- | --- |
+| Signed by the said \[*name*\] on \[*date*\], in the presence of†— | \[*Signature*\] |
+| AB<br>\[*Occupation and address*\] |  |
 
-AB
-
-\[*Occupation and address*\].
-
-Signature: \[*name*\] on \[*date*\], in the presence of†—
-
-CD
-
-\[*Occupation and address*\].
+|  |  |
+| --- | --- |
+| Signed by the said \[*name*\] on \[*date*\], in the presence of†— | \[*Signature*\] |
+| AB<br>\[*Occupation and address*\] |  |
 
 |  |
 | --- |
 | \*Delete reference to religious condition if inapplicable. |
-| †Witness must be one of the persons specified in [section 7(8)](../../../act/public/1955/93-adoption-act-1955.md#DLM293138) of the Adoption Act 1955, but not the solicitor acting for the applicants. *See* [reg 9(2)](#DLM13669) of the Adoption Regulations 1959. |
+| †Witness must be one of the persons specified in [section 7(8)](../../../act/public/1955/93-adoption-act-1955.md#DLM293138) of the Adoption Act 1955, but not the solicitor acting for the applicants. *See* [regulation 9(2)](#DLM13669) of the Adoption Regulations 1959. |
 
 ###### *Effect of adoption order*
 
@@ -398,9 +403,9 @@ Upon the making of an adoption order—
 - (a) the child is deemed for all purposes and as regards all relationships to become a child of the adoptive parents:
 - (b) rights of guardianship and existing relationships in respect of the child cease except for the very special purpose of determining forbidden relationships in connection with marriage and with the crime of incest:
 - (c) rights in respect of property and succession to property are determined according to the relationships created by the adoption, but property rights acquired before the adoption are not affected:
-- (d) any paternity order or maintenance order or agreement which provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except where the child is adopted by the mother or by the mother and her husband:
+- (d) any paternity order or maintenance order or agreement which provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except where the child is adopted by the mother or by the mother and her spouse:
 
-  provided that, where the child is adopted by the mother or by the mother and her husband, the adoption does not prevent the making of any paternity order or maintenance order which could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order:
+  provided that, where the child is adopted by the mother or by the mother and her spouse, the adoption does not prevent the making of any paternity order or maintenance order which could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order:
 
 - (e) the domicile of the child is changed to that of the adoptive parents, but the child's race and nationality are not affected:
 - (f) the child is deemed to be a New Zealand citizen by birth if at lease one of the adoptive parents is a New Zealand citizen.
@@ -413,6 +418,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 3: amended, on 19 August 2013, by [regulation 6](../2013/298-adoption-amendment-regulations-2013.md#DLM5350610) of the Adoption Amendment Regulations 2013 (SR 2013/298).
 - Schedule form 3: amended, on 21 October 2002, by [regulation 6(c)](../2002/252-adoption-amendment-regulations-2002.md#DLM142293) of the Adoption Amendment Regulations 2002 (SR 2002/252).
 - Schedule form 3: amended, on 21 October 2002, by [regulation 6(d)](../2002/252-adoption-amendment-regulations-2002.md#DLM142293) of the Adoption Amendment Regulations 2002 (SR 2002/252).
 - Schedule form 3: amended, on 15 May 1980, by regulation 3(1)(a) of the Adoption Regulations 1959, Amendment No 2 (SR 1980/93).
@@ -431,7 +437,7 @@ Signature:
 
 ###### (Title as in form 1)
 
-**To** \[*full name*\], of \[*address*\], †and \[*full name*\], his wife.
+**To** \[*full name*\], of \[*address*\], †and \[*full name*\], his or her spouse.
 
 |  |
 | --- |
@@ -440,17 +446,17 @@ Signature:
 On \[*date*\] the court made an order in relation to your application to adopt a child. The order was an interim order only as required by the [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660), and while it remains in force the following conditions apply:
 
 - (a) you are entitled to the custody of the child \*on the following terms: \[*specify*\]
-- (b) any Social Worker may, at all reasonable times, visit and enter the residence in which the child is living:
+- (b) any social worker may, at all reasonable times, visit and enter the residence in which the child is living:
 - (c) the child is not to be taken out of New Zealand without leave of the court:
-- (d) you must give to a Social Worker at least 7 days' notice before changing your residence:
+- (d) you must give to a social worker at least 7 days' notice before changing your residence:
 
   provided that where an emergency makes any immediate change necessary it will be sufficient if you give notice within 48 hours after leaving your previous residence.
 
-The interim order is not an adoption order. An adoption order cannot be obtained until after a further application has been made to the court after an interval of \[*specify*\]. The application to the court for the issue of the adoption order may be made after \[*date, year*\] \*if the child has then been continuously in your care for not less than \[*specify*\] since the date on which the interim order was made or since such earlier date (if any) as the placing or receiving or keeping of the child in your home for the purpose of adoption was approved by a Social Worker.
+The interim order is not an adoption order. An adoption order cannot be obtained until after a further application has been made to the court after an interval of \[*specify*\]. The application to the court for the issue of the adoption order may be made after \[*date*\] \*if the child has then been continuously in your care for not less than \[*specify*\] since the date on which the interim order was made or since such earlier date (if any) as the placing or receiving or keeping of the child in your home for the purpose of adoption was approved by a social worker.
 
-The application to the court for the adoption order must be made before \[*date, year*\]. The interim order will lapse on that date. If you do not apply in time you may lose the custody of the child.
+The application to the court for the adoption order must be made before \[*date*\]. The interim order will lapse on that date. If you do not apply in time you may lose the custody of the child.
 
-Signature:<br>(Registrar.)
+Signature:<br>(Registrar)
 
 |  |
 | --- |
@@ -458,6 +464,7 @@ Signature:<br>(Registrar.)
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 4: amended, on 19 August 2013, by [regulation 7](../2013/298-adoption-amendment-regulations-2013.md#DLM5350611) of the Adoption Amendment Regulations 2013 (SR 2013/298).
 - Schedule form 4: amended, on 1 April 1972, pursuant to [section 30(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
 
 </details>
@@ -475,11 +482,11 @@ The applicants hereby apply for the issue of an adoption order and state as foll
 - (1) The interim order is in force and has continued in force for not less than \[*set out the prescribed period fixed by or in accordance with [section 13](../../../act/public/1955/93-adoption-act-1955.md#DLM293169) of the Adoption Act 1955*\].
 - (2) \[*Where the child is under the age of 15 years state facts to show that paragraph (b) of [section 13(1)](../../../act/public/1955/93-adoption-act-1955.md#DLM293169) of the Adoption Act 1955 has been complied with.*\]
 
-Date: \[*place, date*\]
+Dated at: \[*place*\] on \[*date*\]
 
 Signatures:
 
-To the Registrar,<br>District Court,<br>\[*place*\]
+To the Registrar,<br>District Court,<br>\[*Place*\]
 
 <details><summary>Amendment history</summary>
 
@@ -497,9 +504,9 @@ To the Registrar,<br>District Court,<br>\[*place*\]
 
 **To** \[*specify*\]
 
-An adoption order was issued \[*or* made\] in respect of \[*state name of child following adoption*\] on \[*date, year*\].
+An adoption order was issued \[*or* made\] in respect of \[*name of child following adoption*\] on \[*date*\].
 
-Signature:<br>(Registrar.)
+Signature:<br>(Registrar)
 
 <a id="DLM13913"></a>
 
@@ -511,15 +518,15 @@ Signature:<br>(Registrar.)
 
 ###### (Title as in form 1)
 
-Whereas on the application of \[*name, address, and occupation*\], \*and \[*name*\], his wife, an interim order was made by \[*specify*\], District Court Judge, for the adoption of \[*full name*\], a \[*sex*\] child, born at \[*place, date*\], and the order specified that after the adoption order the child's name would be \[*specify*\].
+Whereas on the application of \[*name, address, and occupation*\], \*and \[*name*\], his or her spouse, an interim order was made by \[*name*\], District Court Judge, for the adoption of \[*full name*\], a \[*sex*\] child, born at \[*place*\] on \[*date*\], and the order specified that after the adoption order the child's name would be \[*specify*\].
 
 Now it is ordered that the said \[*specify*\] be and he/she is hereby adopted by the said \[*specify*\] and shall henceforth bear the name of \[*specify*\].
 
-Date: \[*place, date*\]
+Dated at: \[*place*\] on \[*date*\]
 
 \[Seal\]
 
-Signature:<br>(Registrar.)
+Signature:<br>(Registrar)
 
 |  |
 | --- |
@@ -527,6 +534,7 @@ Signature:<br>(Registrar.)
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 7: amended, on 19 August 2013, by [regulation 8](../2013/298-adoption-amendment-regulations-2013.md#DLM5350612) of the Adoption Amendment Regulations 2013 (SR 2013/298).
 - Schedule form 7: amended, on 21 October 2002, by [regulation 6(f)](../2002/252-adoption-amendment-regulations-2002.md#DLM142293) of the Adoption Amendment Regulations 2002 (SR 2002/252).
 
 </details>
@@ -541,13 +549,13 @@ Signature:<br>(Registrar.)
 
 ###### (Title as in form 1)
 
-Upon the application of \[*name, address, and occupation*\], \*and \[*name*\], his wife, it is ordered by \[*name*\], District Court Judge, that \[*full name*\], a \[*sex*\] child, born at \[*place, date*\], be and he/she is hereby adopted by the said \[*name*\] and shall henceforth bear the name of \[*name*\].
+Upon the application of \[*name, address, and occupation*\], \*and \[*name*\], his or her spouse, it is ordered by \[*name*\], District Court Judge, that \[*full name*\], a \[*sex*\] child, born at \[*place*\] on \[*date*\], be and he/she is hereby adopted by the said \[*name*\] and shall henceforth bear the name of \[*name*\].
 
-Date: \[*place, date*\]
+Dated at: \[*place*\] on \[*date*\]
 
 \[Seal\]
 
-Signature:<br>(Registrar.)
+Signature:<br>(Registrar)
 
 |  |
 | --- |
@@ -555,62 +563,36 @@ Signature:<br>(Registrar.)
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 8: amended, on 19 August 2013, by [regulation 9](../2013/298-adoption-amendment-regulations-2013.md#DLM5350613) of the Adoption Amendment Regulations 2013 (SR 2013/298).
 - Schedule form 8: amended, on 21 October 2002, by [regulation 6(f)](../2002/252-adoption-amendment-regulations-2002.md#DLM142293) of the Adoption Amendment Regulations 2002 (SR 2002/252).
 
 </details>
 
 T J Sherrard,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 July 1959.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Adoption Regulations 1959. The reprint incorporates all the amendments to the regulations as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Adoption Regulations 1959 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+[Adoption Amendment Regulations 2013](../2013/298-adoption-amendment-regulations-2013.md#DLM5350600) (SR 2013/298)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [Adoption Amendment Regulations 2004](../2004/161-adoption-amendment-regulations-2004.md#DLM264046) (SR 2004/161)
 
@@ -620,8 +602,4 @@ Adoption Amendment Regulations 2002 (SR 2002/252)
 
 Adoption Regulations 1959, Amendment No 2 (SR 1980/93)
 
-District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
-
 Department of Social Welfare Act 1971 (1971 No 60): [section 30(c), (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md)
-
-Adoption Regulations 1959, Amendment No 1 (SR 1962/91)
