@@ -9,17 +9,17 @@ assent: "1955-10-27"
 
 # Marriage Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 19 August 2013
 
 **Assent:** 27 October 1955
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -41,9 +41,11 @@ An Act to consolidate and amend the law relating to marriage
 
 #### 2 Interpretation
 
-(1) In this section, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
 **Commonwealth country** includes a territory for whose international relations the Government of a Commonwealth country is responsible
+
+**marriage** means the union of 2 people, regardless of their sex, sexual orientation, or gender identity
 
 **marriage celebrant** means a person authorised to act as a marriage celebrant under this Act
 
@@ -53,7 +55,7 @@ An Act to consolidate and amend the law relating to marriage
 
 **New Zealand representative** means a person who is for the time being a head of mission or head of post (within the meaning of [section 2](../1988/159-external-relations-act-1988.md#DLM138705) of the Foreign Affairs Act 1988) or a person assigned or reassigned to service overseas under [section 6](../1988/159-external-relations-act-1988.md#DLM138727) of that Act
 
-**service marriage** means a marriage solemnised outside New Zealand at a time when the person who solemnised it, and at least 1 party to it, is a member of a naval, military, or air force raised in New Zealand, and the person who solemnised it—
+**service marriage** means a marriage solemnised outside New Zealand at a time when the person who solemnised it, and at least one party to it, is a member of a naval, military, or air force raised in New Zealand, and the person who solemnised it—
 
 - (a) is both a chaplain and a marriage celebrant; or
 - (b) in the case only of a marriage solemnised before 1 September 1995, is a person duly authorised to solemnise it.
@@ -63,6 +65,7 @@ An Act to consolidate and amend the law relating to marriage
 <details><summary>Amendment history</summary>
 
 - Section 2: replaced, on 1 September 1995, by [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
+- Section 2(1) **marriage**: inserted, on 19 August 2013, by [section 5](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM4505010) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2(1) **Minister**: inserted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **minor**: inserted, on 26 April 2005, by [section 3](../2005/15-marriage-amendment-act-2005.md#DLM336312) of the Marriage Amendment Act 2005 (2005 No 15).
 - Section 2(1) **service marriage** paragraph (b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -74,9 +77,9 @@ An Act to consolidate and amend the law relating to marriage
 
 #### 3 Application of Act
 
-(1) The provisions of this Act, so far as they relate to capacity to marry, shall apply to the marriage of any person domiciled in New Zealand at the time of the marriage, whether the marriage is solemnized in New Zealand or elsewhere.
+(1) The provisions of this Act, so far as they relate to capacity to marry, shall apply to the marriage of any person domiciled in New Zealand at the time of the marriage, whether the marriage is solemnised in New Zealand or elsewhere.
 
-(2) The provisions of this Act, so far as they relate to the formalities of marriage, including the provisions relating to consents to the marriage of minors, shall apply to any marriage solemnized in New Zealand, and to any marriage solemnized under [section 44](#DLM292377), whether or not either of the parties to any such marriage is at the time of the marriage domiciled in New Zealand.
+(2) The provisions of this Act, so far as they relate to the formalities of marriage, including the provisions relating to consents to the marriage of minors, shall apply to any marriage solemnised in New Zealand, and to any marriage solemnised under [section 44](#DLM292377), whether or not either of the parties to any such marriage is at the time of the marriage domiciled in New Zealand.
 
 <a id="DLM292058"></a>
 
@@ -120,7 +123,7 @@ An Act to consolidate and amend the law relating to marriage
 
 <details><summary>Amendment history</summary>
 
-- Part 2 heading: amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
+- Part 2 heading: replaced, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
 
 </details>
 
@@ -128,7 +131,7 @@ An Act to consolidate and amend the law relating to marriage
 
 #### 7 List of marriage celebrants
 
-(1) The Registrar-General shall in each year prepare a list of marriage celebrants (in this Part referred to as the **list**) and shall cause the list to be published in the *Gazette*.
+(1) The Registrar-General shall in each year prepare a list of marriage celebrants (in this Part referred to as the list) and shall cause the list to be published in the *Gazette*.
 
 (2) The list shall contain the name of each person entitled under this Act to act as a marriage celebrant and shall be corrected or added to as the occasion may require. The Registrar-General shall cause each correction or addition to the list to be published in the *Gazette*.
 
@@ -150,9 +153,9 @@ An Act to consolidate and amend the law relating to marriage
 
 (1) Subject to the provisions of subsections (2) and (3), there shall be entered in the list the name of any minister of religion which has been sent to the Registrar-General by any of the religious bodies enumerated in [Schedule 1](#DLM292637).
 
-(2) The name of any minister of religion which has been sent to the Registrar-General as aforesaid shall be accompanied by a certificate to the effect that the minister is recognized by the religious body as a minister of religion of that body.
+(2) The name of any minister of religion which has been sent to the Registrar-General as aforesaid shall be accompanied by a certificate to the effect that the minister is recognised by the religious body as a minister of religion of that body.
 
-(3) The certificate shall be signed by the person or persons within New Zealand in whom ecclesiastical authority over the religious body is for the time being vested, or reputed to be vested, or, if there is no such person, by 2 duly recognized office bearers of the religious body.
+(3) The certificate shall be signed by the person or persons within New Zealand in whom ecclesiastical authority over the religious body is for the time being vested, or reputed to be vested, or, if there is no such person, by 2 duly recognised office bearers of the religious body.
 
 1908 No 113 s 9
 
@@ -166,9 +169,9 @@ An Act to consolidate and amend the law relating to marriage
 
 #### 9 Approval of organisations
 
-(1) Any organisation may apply to the Registrar-General in the manner hereinafter provided for approval as an organisation which may, pursuant to [section 10](#DLM292079), nominate persons to solemnise marriages, (therein and in this section referred to as an **approved organisation**).
+(1) Any organisation may apply to the Registrar-General in the manner hereinafter provided for approval as an organisation which may, pursuant to [section 10](#DLM292079), nominate persons to solemnise marriages, (therein and in this section referred to as an approved organisation).
 
-(2) Every such application shall be accompanied by a statement signed by the chief office bearer and 10 members of the organisation, all being of or over the age of 18 years, each of whom shall append his age and address, setting out:
+(2) Every such application shall be accompanied by a statement signed by the chief office bearer and 10 members of the organisation, all being of or over the age of 18 years, each of whom shall append his or her age and address, setting out:
 
 - (a) the objects and beliefs of the organisation; and
 - (b) the number or, if this cannot accurately be ascertained, the approximate number of members of the organisation of or over the age of 18 years:
@@ -177,9 +180,9 @@ provided that in the case of any organisation the constitution or tenets of whic
 
 (3) The signatures of the signatories to every application shall be attested by some other person who shall, by statutory declaration attached to the statement, verify the signatures as the genuine signatures of the persons whose signatures they purport to be.
 
-(4) If the Registrar-General is satisfied that the principal object or one of the principal objects of the organisation is to uphold or promote religious beliefs or philosophical or humanitarian convictions, he may by notice in the *Gazette* declare the organisation to be an approved organisation.
+(4) If the Registrar-General is satisfied that the principal object or one of the principal objects of the organisation is to uphold or promote religious beliefs or philosophical or humanitarian convictions, he or she may by notice in the *Gazette* declare the organisation to be an approved organisation.
 
-(4A) If the Registrar-General fails or refuses to declare the organisation an approved organisation, he shall, if required to do so by the organisation, refer the application to the Minister who, if he is satisfied that the principal object or one of the principal objects of the organisation is to uphold or promote beliefs or convictions as aforesaid, may direct the Registrar-General to declare the organisation, by notice in the *Gazette*, an approved organisation; and in that case the Registrar-General shall forthwith do so.
+(4A) If the Registrar-General fails or refuses to declare the organisation an approved organisation, he or she shall, if required to do so by the organisation, refer the application to the Minister who, if he or she is satisfied that the principal object or one of the principal objects of the organisation is to uphold or promote beliefs or convictions as aforesaid, may direct the Registrar-General to declare the organisation, by notice in the *Gazette*, an approved organisation; and in that case the Registrar-General shall forthwith do so.
 
 (5) *\[Repealed\]*
 
@@ -191,26 +194,26 @@ provided that in the case of any organisation the constitution or tenets of whic
 - (b) of whether or not its objects remain unchanged since it last stated them to the Registrar-General under this section; and
 - (c) if those objects do not so remain unchanged, stating its present objects.
 
-(6B) Where the Registrar-General is satisfied that an approved organisation has changed its name he shall notify the change by notice in the *Gazette* specifying that organisation's former and new names.
+(6B) Where the Registrar-General is satisfied that an approved organisation has changed its name he or she shall notify the change by notice in the *Gazette* specifying that organisation's former and new names.
 
 (6C) Where the Registrar-General—
 
 - (a) has been notified under subsection (6A) that the objects of an approved organisation have changed; or
 - (b) is satisfied that any of the objects of an approved organisation has changed since that organisation last stated its objects to the Registrar-General under this section,—
 
-he shall recommend to the Minister either—
+he or she shall recommend to the Minister either—
 
 - (c) that that organisation should continue to be an approved organisation; or
 - (d) that the Minister should cancel the approval of that organisation.
 
-(6D) The Registrar-General shall not recommend under subsection (6C) that an organisation should continue to be an approved organisation unless he is satisfied that the principal object or one of the principal objects of that organisation is to uphold or promote religious beliefs or philosophical or humanitarian convictions.
+(6D) The Registrar-General shall not recommend under subsection (6C) that an organisation should continue to be an approved organisation unless he or she is satisfied that the principal object or one of the principal objects of that organisation is to uphold or promote religious beliefs or philosophical or humanitarian convictions.
 
 (7) If—
 
 - (a) at any time, the Minister—
-  - (i) becomes satisfied that, in the light of information not available to him or the Registrar-General (as the case may be) when an organisation was approved, or by virtue of a change in the circumstances of an approved organisation, that organisation should not continue to be an approved organisation; or
+  - (i) becomes satisfied that, in the light of information not available to him or her or the Registrar-General (as the case may be) when an organisation was approved, or by virtue of a change in the circumstances of an approved organisation, that organisation should not continue to be an approved organisation; or
   - (ii) is not satisfied (whether or not as a result of a recommendation under subsection (6C)) that the principal object or one of the principal objects of an approved organisation is to uphold or promote religious beliefs or philosophical or humanitarian convictions; or
-- (b) for a continuous period of at least 12 months no person nominated by an approved organisation has his name on the list,—
+- (b) for a continuous period of at least 12 months no person nominated by an approved organisation has his or her name on the list,—
 
 the Minister may, by notice in the *Gazette*, cancel the approval of that organisation; and on the date of the publication of that notice that organisation shall cease to be an approved organisation.
 
@@ -248,9 +251,9 @@ the Minister may, by notice in the *Gazette*, cancel the approval of that organi
 
 (2) The certificate shall be signed and attested in the manner specified in [section 9](#DLM292066) for applications for approval.
 
-(3) If the Registrar-General is satisfied that any person so nominated is of good character and otherwise qualified to act as a marriage celebrant, and that the provisions of this Act in respect of the submission of his name have been complied with, he shall enter the name of the person on the list.
+(3) If the Registrar-General is satisfied that any person so nominated is of good character and otherwise qualified to act as a marriage celebrant, and that the provisions of this Act in respect of the submission of his or her name have been complied with, he or she shall enter the name of the person on the list.
 
-(4) If the Registrar-General fails or refuses to enter in the list the name of any person nominated pursuant to this section he shall, if required to do so by any signatory to the certificate accompanying the person's nomination, refer the nomination to the Minister, who may direct the Registrar-General to enter the person's name in the list, and in that case the Registrar-General shall forthwith enter the person's name in the list.
+(4) If the Registrar-General fails or refuses to enter in the list the name of any person nominated pursuant to this section he or she shall, if required to do so by any signatory to the certificate accompanying the person's nomination, refer the nomination to the Minister, who may direct the Registrar-General to enter the person's name in the list, and in that case the Registrar-General shall forthwith enter the person's name in the list.
 
 <details><summary>Amendment history</summary>
 
@@ -289,7 +292,7 @@ the Minister may, by notice in the *Gazette*, cancel the approval of that organi
 
 #### 12 Renewal of list
 
-Where it is desired that any person shall continue to act as a marriage celebrant, his name shall, in the month of December in each year, be sent to the Registrar-General, and the provisions of this Part shall apply in any such case as if it were an application for the original entry of the name of the person concerned in the list.
+Where it is desired that any person shall continue to act as a marriage celebrant, his or her name shall, in December in each year, be sent to the Registrar-General, and the provisions of this Part shall apply in any such case as if it were an application for the original entry of the name of the person concerned in the list.
 
 1908 No 113 s 12
 
@@ -307,17 +310,17 @@ Where it is desired that any person shall continue to act as a marriage celebran
 
 - (a) a marriage celebrant has died; or
 - (b) a marriage celebrant no longer wishes to be a marriage celebrant; or
-- (c) the organisation or religious body which submitted the name of a marriage celebrant no longer wishes him to be a marriage celebrant; or
+- (c) the organisation or religious body which submitted the name of a marriage celebrant no longer wishes him or her to be a marriage celebrant; or
 - (d) the organisation which submitted the name of a marriage celebrant is no longer an approved organisation,—
 
-he shall remove the name of the marriage celebrant from the list and shall publish in the *Gazette* a correction to that effect.
+he or she shall remove the name of the marriage celebrant from the list and shall publish in the *Gazette* a correction to that effect.
 
 (2) If the Minister is satisfied—
 
 - (a) that a marriage celebrant has wilfully failed or persistently neglected to register the particulars of any marriages or to forward or return to a Registrar or to the Registrar-General any documents required so to be forwarded or returned by this Act; or
 - (b) that a marriage celebrant whose name has been entered in the list pursuant to [section 11](#DLM292082) should not continue to be a marriage celebrant—
 
-he may direct the Registrar-General to remove the name of that marriage celebrant from the list, and the Registrar-General shall remove the name from the list and shall publish in the *Gazette* a correction to that effect.
+he or she may direct the Registrar-General to remove the name of that marriage celebrant from the list, and the Registrar-General shall remove the name from the list and shall publish in the *Gazette* a correction to that effect.
 
 <details><summary>Amendment history</summary>
 
@@ -330,7 +333,7 @@ he may direct the Registrar-General to remove the name of that marriage celebran
 
 #### 14 Evidence of list or correction to list
 
-(1) No person shall be entitled to act as a marriage celebrant unless his name appears in the list.
+(1) No person shall be entitled to act as a marriage celebrant unless his or her name appears in the list.
 
 (2) A copy of the *Gazette* purporting to contain a copy of any list or of any correction or addition to any list published in the *Gazette* in accordance with this Part shall be received in any court or before any person acting judicially as conclusive evidence of the truth of any statement in any copy published as aforesaid.
 
@@ -346,7 +349,7 @@ he may direct the Registrar-General to remove the name of that marriage celebran
 
 #### 14A This Part not to limit sections 32 and 32A
 
-Nothing in this Part limits [sections 32](#DLM292333) and 32A (which exempt the Quakers and certain other religious bodies from observing requirements in [Part 5](#DLM292323) relating to the solemnisation of marriage in the presence of marriage celebrants).
+Nothing in this Part limits [sections 32](#DLM292333) and [32A](#DLM292337) (which exempt the Quakers and certain other religious bodies from observing requirements in [Part 5](#DLM292323) relating to the solemnisation of marriage in the presence of marriage celebrants).
 
 <details><summary>Amendment history</summary>
 
@@ -364,7 +367,7 @@ Nothing in this Part limits [sections 32](#DLM292333) and 32A (which exempt the 
 
 (1) Subject to the provisions of this section, a marriage which is forbidden by the provisions of [Schedule 2](#DLM292639) shall be void.
 
-(2) Any persons who are not within the degrees of consanguinity but are within the degrees of affinity prohibited by the said [Schedule 2](#DLM292639) may apply to the High Court for its consent to their marriage, and the court, if it is satisfied that neither party to the intended marriage has by his or her conduct caused or contributed to the cause of the termination of any previous marriage of the other party, may make an order dispensing with the prohibition contained in [Schedule 2](#DLM292639) so far as it relates to the parties to the application and, if such an order is made, that prohibition shall cease to apply to the parties.
+(2) Any persons who are not within the degrees of consanguinity but are within the degrees of affinity prohibited by the said [Schedule 2](#DLM292639) may apply to the High Court for its consent to their marriage, and the court, if it is satisfied that neither party to the intended marriage has by his or her conduct caused or contributed to the cause of the termination of any previous marriage of the other party, may make an order dispensing with the prohibition contained in Schedule 2 so far as it relates to the parties to the application and, if such an order is made, that prohibition shall cease to apply to the parties.
 
 (3) The Registrar of the court where any order under this section is made shall send a copy in duplicate of the order to the Registrar-General.
 
@@ -380,11 +383,11 @@ Nothing in this Part limits [sections 32](#DLM292333) and 32A (which exempt the 
 
 <a id="DLM292095"></a>
 
-#### 16 Validation of certain marriages already solemnized
+#### 16 Validation of certain marriages already solemnised
 
-All marriages solemnized before the commencement of this Act that by virtue of [section 15](#DLM292093) would have been valid and lawful if this Act had been in force when they were solemnized shall be deemed to have been and to be valid and lawful, and the issue born of any such marriage (whether born before or after the commencement of this Act) shall be deemed to have been born in lawful wedlock:
+All marriages solemnised before the commencement of this Act that by virtue of [section 15](#DLM292093) would have been valid and lawful if this Act had been in force when they were solemnised shall be deemed to have been and to be valid and lawful, and the issue born of any such marriage (whether born before or after the commencement of this Act) shall be deemed to have been born in lawful wedlock:
 
-provided that where either of the parties to any such marriage has thereafter during the lifetime of the other party to the marriage and before the commencement of this Act lawfully married any other person, the first marriage shall be deemed to have been dissolved immediately before the solemnization of the second marriage:
+provided that where either of the parties to any such marriage has thereafter during the lifetime of the other party to the marriage and before the commencement of this Act lawfully married any other person, the first marriage shall be deemed to have been dissolved immediately before the solemnisation of the second marriage:
 
 provided also that this section shall not affect any estate, right, or interest in any real or personal property to which any person has become absolutely entitled before the commencement of this Act, or affect any proceedings commenced in any court before the commencement of this Act, or any decree, order, or judgment made or given (whether before or after the commencement of this Act) in any such proceedings.
 
@@ -394,7 +397,7 @@ provided also that this section shall not affect any estate, right, or interest 
 
 #### 17 Marriage of persons under 16 years of age
 
-(1) A marriage licence shall not be issued by any Registrar and no marriage shall be solemnized by any Registrar or marriage celebrant if either of the persons intending marriage is under the age of 16 years on the date of the notice of the intended marriage given under [section 23](#DLM292308).
+(1) A marriage licence shall not be issued by any Registrar and no marriage shall be solemnised by any Registrar or marriage celebrant if either of the persons intending marriage is under the age of 16 years on the date of the notice of the intended marriage given under [section 23](#DLM292308).
 
 (2) No marriage shall be void by reason only of an infringement of the provisions of this section.
 
@@ -410,12 +413,12 @@ provided also that this section shall not affect any estate, right, or interest 
 
 #### 18 Consent to marriage of minors
 
-(1) If either of the parties to an intended marriage is a minor, the Registrar shall not issue a licence authorizing the marriage or solemnize the marriage unless it has been consented to in accordance with this section.
+(1) If either of the parties to an intended marriage is a minor, the Registrar shall not issue a licence authorising the marriage or solemnise the marriage unless it has been consented to in accordance with this section.
 
 (2) Subject to the provisions of this section, consents to the marriage of a minor shall be obtained in accordance with the following provisions:
 
 - (a) if both the minor's parents are alive and living together, consents shall be obtained from both parents:
-- (b) if the minor's parents are living apart and he is living with one parent, consent shall be obtained from the parent with whom he is living:
+- (b) if the minor's parents are living apart and he or she is living with one parent, consent shall be obtained from the parent with whom he or she is living:
 - (c) if the parents are living apart and the minor is not living with either, consent shall be obtained:
   - (i) from both parents in any case where they are, or have been, married to each other, unless the consent of one parent is dispensed with by a District Court Judge:
   - (ii) from the mother in any case where the parents have never been married:
@@ -449,7 +452,7 @@ provided also that this section shall not affect any estate, right, or interest 
 
 #### 19 Application to Family Court Judge where consent refused
 
-(1) Where any person whose consent is required to a marriage refuses to give his consent, a Family Court Judge may, on application in that behalf, consent to the marriage and that consent shall have the same effect as if it had been given by the person whose consent has been refused.
+(1) Where any person whose consent is required to a marriage refuses to give his or her consent, a Family Court Judge may, on application in that behalf, consent to the marriage and that consent shall have the same effect as if it had been given by the person whose consent has been refused.
 
 (2) Where an application is made to a Family Court Judge for consent to a marriage, notice of the application shall be served on every person whose consent to the marriage is required under [section 18](#DLM292097):
 
@@ -470,9 +473,9 @@ provided that the Family Court Judge may in his discretion dispense with the ser
 
 #### 20 General provisions relating to consents
 
-(1) Every consent under [section 18](#DLM292097) shall be in writing witnessed by some person who, if resident in New Zealand, shall add his occupation and address, and the consent shall be delivered to the Registrar to whom notice of the intended marriage is given.
+(1) Every consent under [section 18](#DLM292097) shall be in writing witnessed by some person who, if resident in New Zealand, shall add his or her occupation and address, and the consent shall be delivered to the Registrar to whom notice of the intended marriage is given.
 
-(2) Any consent given under [section 18](#DLM292097) may, by notice in writing signed by the person giving his consent, be withdrawn at any time before the Registrar issues the marriage licence or solemnizes the marriage, as the case may be.
+(2) Any consent given under [section 18](#DLM292097) may, by notice in writing signed by the person giving his or her consent, be withdrawn at any time before the Registrar issues the marriage licence or solemnises the marriage, as the case may be.
 
 <a id="DLM292305"></a>
 
@@ -493,7 +496,7 @@ If any persons knowingly and wilfully marry without a marriage licence where a m
 
 #### 22 Marriages not to be void because of defects in procedure
 
-(1) Except as provided in [section 15](#DLM292093) or in [section 21](#DLM292305), no marriage shall be deemed to be void by reason of any error or defect in the notice, declaration, or licence required before solemnization, or in the registration of the marriage when solemnized where the identity of the parties is not questioned, or on account of any other infringement of the provisions of this Act.
+(1) Except as provided in [section 15](#DLM292093) or in [section 21](#DLM292305), no marriage shall be deemed to be void by reason of any error or defect in the notice, declaration, or licence required before solemnisation, or in the registration of the marriage when solemnised where the identity of the parties is not questioned, or on account of any other infringement of the provisions of this Act.
 
 (2) Nothing in this section shall exempt any marriage celebrant, Registrar, or other person who does anything contrary to the provisions of this Act from any penalty for any offence under this Act committed by any such person.
 
@@ -515,7 +518,7 @@ If any persons knowingly and wilfully marry without a marriage licence where a m
 
 (1) Where 2 persons intend to marry in New Zealand, one of them shall give notice in the prescribed form to a Registrar.
 
-(2) The person giving notice shall appear personally before the Registrar and shall make a statutory declaration in the prescribed form that the several particulars set forth in the notice are true, that he believes that the marriage is not prohibited by [section 15](#DLM292093), and that there is no other lawful impediment to the intended marriage.
+(2) The person giving notice shall appear personally before the Registrar and shall make a statutory declaration in the prescribed form that the several particulars set forth in the notice are true, that he or she believes that the marriage is not prohibited by [section 15](#DLM292093), and that there is no other lawful impediment to the intended marriage.
 
 (3) Notwithstanding subsection (2), where the 2 persons concerned are ordinarily resident outside New Zealand, the person giving notice may do so by posting the prescribed form to the Registrar; but in that case the Registrar shall not issue the licence until satisfied that one of those persons has made the appropriate statutory declaration.
 
@@ -536,7 +539,7 @@ If any persons knowingly and wilfully marry without a marriage licence where a m
 - (a) a marriage licence in the prescribed form, authorising the marriage of the persons named in it at the place, or either of 2 places (being a place or places situated in New Zealand), specified in it; and
 - (b) 2 copies of a form provided by the Registrar-General for the purpose of returning information relating to marriages solemnised by marriage celebrants or under [section 32](#DLM292333).
 
-(1A) a Registrar other than the Registrar to whom the notice was given may issue the licence and copies (and in that case the Registrar to whom the notice was given does not have to do so).
+(1A) A Registrar other than the Registrar to whom the notice was given may issue the licence and copies (and in that case the Registrar to whom the notice was given does not have to do so).
 
 (2) Notwithstanding subsection (1), if satisfied that—
 
@@ -559,11 +562,11 @@ a Registrar may issue a marriage licence and marriage return forms before the th
 
 (1) Any person may lodge with any Registrar a caveat against the marriage of any person named in the caveat on the ground that the marriage is one in respect of which a licence should not be issued under this Act.
 
-(2) Every caveat shall be in writing signed by or on behalf of the caveator, and shall state his full name and residential address and the particular grounds of objection on which the caveat is founded.
+(2) Every caveat shall be in writing signed by or on behalf of the caveator, and shall state his or her full name and residential address and the particular grounds of objection on which the caveat is founded.
 
-(3) Notice of any caveat may be given to any Registrar other than the Registrar with whom it was lodged. The notice shall be in writing signed by or on behalf of the caveator, and shall state his full name and residential address, the date and place of lodgment of the caveat, and the grounds of objection on which the caveat is founded.
+(3) Notice of any caveat may be given to any Registrar other than the Registrar with whom it was lodged. The notice shall be in writing signed by or on behalf of the caveator, and shall state his or her full name and residential address, the date and place of lodgment of the caveat, and the grounds of objection on which the caveat is founded.
 
-(4) Until the caveat has been withdrawn by the caveator or has been discharged as provided by [section 26](#DLM292315), no licence in respect of the marriage of the person to whom the caveat relates shall be issued by any Registrar with whom the caveat has been lodged or to whom notice of the caveat has been given in accordance with this section, and no such Registrar shall solemnize the marriage.
+(4) Until the caveat has been withdrawn by the caveator or has been discharged as provided by [section 26](#DLM292315), no licence in respect of the marriage of the person to whom the caveat relates shall be issued by any Registrar with whom the caveat has been lodged or to whom notice of the caveat has been given in accordance with this section, and no such Registrar shall solemnise the marriage.
 
 1908 No 113 s 22
 
@@ -571,11 +574,11 @@ a Registrar may issue a marriage licence and marriage return forms before the th
 
 #### 26 Discharge of caveat
 
-(1) On receiving notice under [section 23](#DLM292308) of an intended marriage against which he is aware that a caveat has been lodged, the Registrar shall submit the caveat to a Family Court Judge, or, if a Family Court Judge is not immediately available, to a District Court Judge who shall forthwith inquire into the grounds of objection stated in the caveat, and, if he is of the opinion that those grounds should not prevent the solemnization of the marriage, he shall discharge the caveat.
+(1) On receiving notice under [section 23](#DLM292308) of an intended marriage against which he or she is aware that a caveat has been lodged, the Registrar shall submit the caveat to a Family Court Judge, or, if a Family Court Judge is not immediately available, to a District Court Judge who shall forthwith inquire into the grounds of objection stated in the caveat, and, if he or she is of the opinion that those grounds should not prevent the solemnisation of the marriage, he or she shall discharge the caveat.
 
 (2) A caveat shall be deemed to be discharged after the expiration of 1 year from the date on which it was lodged unless within that time a notice of the intended marriage to which the caveat relates has been given.
 
-(3) Where a Family Court Judge (or a District Court Judge) has refused to discharge a caveat, any person may make an application to a Family Court Judge for the discharge of the caveat and the Family Court Judge, if he is of the opinion that there is no longer any reason why the intended marriage should not be solemnised, shall discharge the caveat.
+(3) Where a Family Court Judge (or a District Court Judge) has refused to discharge a caveat, any person may make an application to a Family Court Judge for the discharge of the caveat and the Family Court Judge, if he or she is of the opinion that there is no longer any reason why the intended marriage should not be solemnised, shall discharge the caveat.
 
 1908 No 113 s 22(2)
 
@@ -598,9 +601,9 @@ Any person who has lodged a caveat shall, if the court considers the grounds on 
 
 #### 28 Registrar to issue licence unless satisfied marriage unlawful
 
-A Registrar shall issue a marriage licence or solemnize a marriage, as the case may be, unless he has reasonable cause to believe that the marriage is prohibited by this Act or that any of the requirements of this Act have not been complied with:
+A Registrar shall issue a marriage licence or solemnise a marriage, as the case may be, unless he or she has reasonable cause to believe that the marriage is prohibited by this Act or that any of the requirements of this Act have not been complied with:
 
-provided that no Registrar shall be required to solemnise a marriage at a time or on a day when his office is not ordinarily open for the transaction of public business under this Act unless he has agreed to do so.
+provided that no Registrar shall be required to solemnise a marriage at a time or on a day when his or her office is not ordinarily open for the transaction of public business under this Act unless he or she has agreed to do so.
 
 1908 No 113 s 25
 
@@ -612,36 +615,39 @@ provided that no Registrar shall be required to solemnise a marriage at a time o
 
 <a id="DLM292322"></a>
 
-#### 29 Licence authorizes but not obliges marriage celebrant to solemnize marriage
+#### 29 Licence authorises but not obliges marriage celebrant to solemnise marriage
 
-A marriage licence shall authorize but not oblige any marriage celebrant to solemnize the marriage to which it relates.
+(1) A marriage licence shall authorise but not oblige any marriage celebrant to solemnise the marriage to which it relates.
+
+(2) Without limiting the generality of subsection (1), no celebrant who is a minister of religion recognised by a religious body enumerated in [Schedule 1](#DLM292637), and no celebrant who is a person nominated to solemnise marriages by an approved organisation, is obliged to solemnise a marriage if solemnising that marriage would contravene the religious beliefs of the religious body or the religious beliefs or philosophical or humanitarian convictions of the approved organisation.
 
 1908 No 113 s 28
 
 <details><summary>Amendment history</summary>
 
 - Section 29 heading: amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
-- Section 29: amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
+- Section 29(1): amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
+- Section 29(2): inserted, on 19 August 2013, by [section 6](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045101) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 
 </details>
 
 <a id="DLM292323"></a>
 
-## Part 5 Solemnization of marriage
+## Part 5 Solemnisation of marriage
 
 <a id="DLM292324"></a>
 
-#### 30 When marriage may be solemnized
+#### 30 When marriage may be solemnised
 
-(1) A marriage shall not be solemnized by a marriage celebrant until the marriage licence issued in respect of the marriage has been delivered to him.
+(1) A marriage shall not be solemnised by a marriage celebrant until the marriage licence issued in respect of the marriage has been delivered to him or her.
 
-(2) A marriage shall not be solemnized after the expiration of 3 months from the date of the licence issued in respect of the marriage.
+(2) A marriage shall not be solemnised after the expiration of 3 months from the date of the licence issued in respect of the marriage.
 
-(3) A marriage shall not be solemnized by a Registrar before the third day after notice of the intended marriage has been given to him:
+(3) A marriage shall not be solemnised by a Registrar before the third day after notice of the intended marriage has been given to him or her:
 
-provided that the Registrar, if he is satisfied that the marriage is not prohibited by this Act, that the requirements of this Act have been complied with, and that inconvenience would otherwise be caused to the persons intending marriage, may solemnize the marriage before that day.
+provided that the Registrar, if he or she is satisfied that the marriage is not prohibited by this Act, that the requirements of this Act have been complied with, and that inconvenience would otherwise be caused to the persons intending marriage, may solemnise the marriage before that day.
 
-(4) A marriage shall not be solemnized by a Registrar after the expiration of 3 months from the date when notice of the intended marriage was given to him, or, where a caveat has been lodged, after the expiration of 3 months from the date when the caveat was withdrawn or discharged.
+(4) A marriage shall not be solemnised by a Registrar after the expiration of 3 months from the date when notice of the intended marriage was given to him or her, or, where a caveat has been lodged, after the expiration of 3 months from the date when the caveat was withdrawn or discharged.
 
 1908 No 113 s 31
 
@@ -693,13 +699,13 @@ provided that the Registrar, if he is satisfied that the marriage is not prohibi
 
 #### 32 Marriage of Quakers
 
-(1) The provisions of this Part relating to the solemnization of marriages in the presence of a marriage celebrant shall not extend, and shall be deemed not to have extended, to any marriage solemnized (whether before or after the commencement of this Act) in accordance with the marriage regulations of the religious Society of Friends, commonly called Quakers, or in accordance with those regulations except so far as the regulations may require that marriages be solemnized at a place where public meetings for worship are regularly held:
+(1) The provisions of this Part relating to the solemnisation of marriages in the presence of a marriage celebrant shall not extend, and shall be deemed not to have extended, to any marriage solemnised (whether before or after the commencement of this Act) in accordance with the marriage regulations of the religious Society of Friends, commonly called Quakers, or in accordance with those regulations except so far as the regulations may require that marriages be solemnised at a place where public meetings for worship are regularly held:
 
-provided that no such marriage shall be solemnized unless a marriage licence has been issued:
+provided that no such marriage shall be solemnised unless a marriage licence has been issued:
 
 provided also that every such marriage shall be solemnised at a place stated in the marriage licence.
 
-(2) Every marriage to which this section applies shall be as valid as if solemnized under this Act before a marriage celebrant, and accordingly shall, for the purposes of this Act, wherever necessary be deemed to have been so solemnized.
+(2) Every marriage to which this section applies shall be as valid as if solemnised under this Act before a marriage celebrant, and accordingly shall, for the purposes of this Act, wherever necessary be deemed to have been so solemnised.
 
 (3) *\[Repealed\]*
 
@@ -713,7 +719,8 @@ provided also that every such marriage shall be solemnised at a place stated in 
 
 - Section 32(1): amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
 - Section 32(1) second proviso: replaced, on 1 January 1977, by [section 5(2)](../1976/8-marriage-amendment-act-1976.md#DLM437929) of the Marriage Amendment Act 1976 (1976 No 8).
-- Section 32(1) second proviso:  amended, on 15 December 1994, by section 2(2) of the Marriage Amendment Act 1994 (1994 No 153).
+- Section 32(1) second proviso: amended, on 15 December 1994, by section 2(2) of the Marriage Amendment Act 1994 (1994 No 153).
+- Section 32(2): amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
 - Section 32(3): repealed, on 1 September 1995, by [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 32(4): repealed, on 1 September 1995, by [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 
@@ -838,7 +845,7 @@ provided also that every such marriage shall be solemnised at a place stated in 
 
 (1) The Registrar-General must, in each year,—
 
-- (a) prepare a list of exempt religious bodies (in this section referred to as the **list**); and
+- (a) prepare a list of exempt religious bodies (in this section referred to as the list); and
 - (b) ensure that the list is published in the *Gazette*.
 
 (2) The list must contain the name of every exempt religious body and must be corrected or added to as often as is necessary to maintain its accuracy.
@@ -881,7 +888,7 @@ or words to similar effect.
 
 #### 33A Registrar-General may solemnise marriage
 
-With his prior consent, notice of an intended marriage may be given to the Registrar-General or Deputy Registrar-General, and the marriage may be solemnised before him, in the same manner and subject to the same requirements and conditions as if he were a Registrar.
+With his or her prior consent, notice of an intended marriage may be given to the Registrar-General or Deputy Registrar-General, and the marriage may be solemnised before him or her, in the same manner and subject to the same requirements and conditions as if he or she were a Registrar.
 
 <details><summary>Amendment history</summary>
 
@@ -893,13 +900,13 @@ With his prior consent, notice of an intended marriage may be given to the Regis
 
 #### 34 Proxy marriages
 
-(1) Notwithstanding the provisions of this Act, a marriage solemnized in New Zealand in the absence of 1 party to the marriage shall, if it is solemnized in accordance with this section, be lawful.
+(1) Notwithstanding the provisions of this Act, a marriage solemnised in New Zealand in the absence of one party to the marriage shall, if it is solemnised in accordance with this section, be lawful.
 
-(2) A Family Court Judge may, on application in that behalf, authorize the marriage in New Zealand of any person who is resident in New Zealand to any person who is outside New Zealand if the Judge is satisfied that the person who is outside New Zealand is unable to come to New Zealand by reason of the existence of a state of war or armed conflict or by reason of the conditions of his service as a member of the armed forces of any Commonwealth country, or of any country for the time being allied with any Commonwealth country.
+(2) A Family Court Judge may, on application in that behalf, authorise the marriage in New Zealand of any person who is resident in New Zealand to any person who is outside New Zealand if the Judge is satisfied that the person who is outside New Zealand is unable to come to New Zealand by reason of the existence of a state of war or armed conflict or by reason of the conditions of his or her service as a member of the armed forces of any Commonwealth country, or of any country for the time being allied with any Commonwealth country.
 
 (3) All the provisions of this Act shall, as far as they are applicable and with the necessary modifications, apply to any marriage to which this section relates.
 
-(4) Regulations under this Act may prescribe the form of any marriage to which this section relates before a Registrar, the manner and form in which the assent of the absent party to any such marriage shall be given, the time during which and the circumstances in which any document signed by the absent party may be revoked and the effect of any such revocation, and such other matters as may be considered necessary in respect of the solemnization and registration of any such marriage.
+(4) Regulations under this Act may prescribe the form of any marriage to which this section relates before a Registrar, the manner and form in which the assent of the absent party to any such marriage shall be given, the time during which and the circumstances in which any document signed by the absent party may be revoked and the effect of any such revocation, and such other matters as may be considered necessary in respect of the solemnisation and registration of any such marriage.
 
 <details><summary>Amendment history</summary>
 
@@ -918,7 +925,7 @@ With his prior consent, notice of an intended marriage may be given to the Regis
 
 (1) *\[Repealed\]*
 
-(2) Any person having lawful custody of a register book shall keep the book safely, and any such person who negligently loses the book, or wilfully or negligently destroys or defaces any entry in the book, or wilfully or negligently allows any entry in the book to be destroyed or defaced while the book is in his custody, commits an offence and shall be liable on conviction to a fine not exceeding $100.
+(2) Any person having lawful custody of a register book shall keep the book safely, and any such person who negligently loses the book, or wilfully or negligently destroys or defaces any entry in the book, or wilfully or negligently allows any entry in the book to be destroyed or defaced while the book is in his or her custody, commits an offence and shall be liable on conviction to a fine not exceeding $100.
 
 1908 No 113 ss 36(1), 39
 
@@ -985,9 +992,9 @@ With his prior consent, notice of an intended marriage may be given to the Regis
 
 #### 39 Foreign marriages of British subjects
 
-All marriages (whether solemnized before or after the commencement of this Act) which are valid in the United Kingdom by virtue of the Foreign Marriage Acts 1892 to 1947 of the Parliament of the United Kingdom, or by virtue of any Act of the Parliament of the United Kingdom passed in amendment of or in substitution for the Foreign Marriage Acts 1892 to 1947, shall be and shall be deemed always to have been as valid in New Zealand as if solemnized in New Zealand in accordance with this Act:
+All marriages (whether solemnised before or after the commencement of this Act) which are valid in the United Kingdom by virtue of the Foreign Marriage Acts 1892 to 1947 of the Parliament of the United Kingdom, or by virtue of any Act of the Parliament of the United Kingdom passed in amendment of or in substitution for the Foreign Marriage Acts 1892 to 1947, shall be and shall be deemed always to have been as valid in New Zealand as if solemnised in New Zealand in accordance with this Act:
 
-provided that where either of the parties to any such marriage has thereafter during the lifetime of the other party to the marriage and before the commencement of this Act lawfully married any other person, the first marriage shall be deemed to have been dissolved immediately before the solemnization of the second marriage:
+provided that where either of the parties to any such marriage has thereafter during the lifetime of the other party to the marriage and before the commencement of this Act lawfully married any other person, the first marriage shall be deemed to have been dissolved immediately before the solemnisation of the second marriage:
 
 provided also that this section shall not affect any estate, right, or interest in any real or personal property to which any person has become absolutely entitled before the commencement of this Act, or affect any proceedings commenced in any court before the commencement of this Act, or any decree, order, or judgment made or given (whether before or after the commencement of this Act) in any such proceedings.
 
@@ -995,9 +1002,9 @@ provided also that this section shall not affect any estate, right, or interest 
 
 #### 40 Marriages abroad of Commonwealth citizens and citizens of Ireland
 
-(1) All marriages (whether solemnized before or after the commencement of this Act) at least 1 party to which is a citizen of a Commonwealth country or of the Republic of Ireland solemnized in a country other than the country of which the party is a citizen in accordance with a form authorized in that case by the law of the country of which the party is a citizen shall be as valid in New Zealand as if solemnized in New Zealand in accordance with this Act.
+(1) All marriages (whether solemnised before or after the commencement of this Act) at least one party to which is a citizen of a Commonwealth country or of the Republic of Ireland solemnised in a country other than the country of which the party is a citizen in accordance with a form authorised in that case by the law of the country of which the party is a citizen shall be as valid in New Zealand as if solemnised in New Zealand in accordance with this Act.
 
-(2) Nothing in this section shall affect the validity of any marriage solemnized out of New Zealand in accordance with the law of the country where the marriage was solemnized.
+(2) Nothing in this section shall affect the validity of any marriage solemnised out of New Zealand in accordance with the law of the country where the marriage was solemnised.
 
 <a id="DLM292372"></a>
 
@@ -1030,13 +1037,13 @@ provided also that this section shall not affect any estate, right, or interest 
 
 #### 42 Notice of intended marriage outside New Zealand
 
-(1) Where any citizen of a Commonwealth country or of the Republic of Ireland resident in New Zealand for at least 7 days desires to marry outside New Zealand under the Foreign Marriage Acts 1892 to 1947 of the Parliament of the United Kingdom or to marry any such citizen in the United Kingdom, he may give notice to a Registrar in the prescribed form.
+(1) Where any citizen of a Commonwealth country or of the Republic of Ireland resident in New Zealand for at least 7 days desires to marry outside New Zealand under the Foreign Marriage Acts 1892 to 1947 of the Parliament of the United Kingdom or to marry any such citizen in the United Kingdom, he or she may give notice to a Registrar in the prescribed form.
 
-(2) The person giving notice shall appear personally before the Registrar and shall make a statutory declaration that the several particulars set forth in the notice are true and that he believes the marriage is not prohibited by [Schedule 2](#DLM292639) and that there is no other lawful impediment to the marriage.
+(2) The person giving notice shall appear personally before the Registrar and shall make a statutory declaration that the several particulars set forth in the notice are true and that he or she believes the marriage is not prohibited by [Schedule 2](#DLM292639) and that there is no other lawful impediment to the marriage.
 
-(3) If the person giving notice is under the age of 20 years, the same consents shall be required as in the case of a marriage to be solemnized in New Zealand.
+(3) If the person giving notice is under the age of 20 years, the same consents shall be required as in the case of a marriage to be solemnised in New Zealand.
 
-(4) The provisions of [section 25](#DLM292314) relating to caveats shall apply in respect of intended marriages to which this section relates as they apply to marriages intended to be solemnized in New Zealand.
+(4) The provisions of [section 25](#DLM292314) relating to caveats shall apply in respect of intended marriages to which this section relates as they apply to marriages intended to be solemnised in New Zealand.
 
 (5) Subject to the provisions of subsections (2) to (4), the Registrar shall, after the expiry of 14 days from the date of giving notice, issue a certificate in the prescribed form that notice of the intended marriage has been given.
 
@@ -1052,7 +1059,7 @@ provided also that this section shall not affect any estate, right, or interest 
 
 #### 43 New Zealand representative may attend marriage abroad of New Zealand citizen and give certificate
 
-(1) Any New Zealand representative who has attended the marriage of a New Zealand citizen in a country other than New Zealand and is satisfied that the marriage has been solemnized in accordance with the formalities of the law of that other country may give a certificate in the prescribed form and shall forward a duplicate copy of the certificate to the Registrar-General.
+(1) Any New Zealand representative who has attended the marriage of a New Zealand citizen in a country other than New Zealand and is satisfied that the marriage has been solemnised in accordance with the formalities of the law of that other country may give a certificate in the prescribed form and shall forward a duplicate copy of the certificate to the Registrar-General.
 
 (2) *\[Repealed\]*
 
@@ -1076,7 +1083,7 @@ A service marriage shall be deemed to have been and to be as valid as if it had 
 
 <a id="DLM292379"></a>
 
-#### 45 Record of service marriages solemnized outside New Zealand
+#### 45 Record of service marriages solemnised outside New Zealand
 
 <details><summary>Amendment history</summary>
 
@@ -1286,22 +1293,13 @@ A service marriage shall be deemed to have been and to be as valid as if it had 
 
 #### 56 Offence to deny or impugn validity of lawful marriage
 
-(1) Every person commits an offence against this Act, and shall be liable on conviction to a fine not exceeding $200, who—
-
-- (a) alleges, expressly or by implication, that any persons lawfully married are not truly and sufficiently married; or
-- (b) alleges, expressly or by implication, that the issue of any lawful marriage is illegitimate or born out of true wedlock.
-
-(2) For the purposes of this section the term **alleges** means making any verbal statement, or publishing or issuing any printed or written statement, or in any manner authorizing the making of any verbal statement, or in any manner authorizing or being party to the publication or issue of any printed or written statement.
-
-(3) A person shall not be deemed to make an allegation contrary to the provisions of this section by reason only of using in the solemnization of a marriage a form of marriage service which at the commencement of this Act was in use by the religious body to which that person belongs, or by reason only of the printing or issue of any book containing a copy of a form of marriage service in use at the commencement of this Act by any religious body.
-
-1920 No 65 s 7
-
 <details><summary>Amendment history</summary>
 
-- Section 56(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56: repealed, on 19 August 2013, by [section 7](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045102) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM292616"></a>
 
@@ -1317,9 +1315,9 @@ Any person who without the authority of the Registrar-General makes any alterati
 
 <a id="DLM292617"></a>
 
-#### 58 Offence to solemnize marriage contrary to provisions of this Act
+#### 58 Offence to solemnise marriage contrary to provisions of this Act
 
-Every Registrar who knowingly and wilfully issues any marriage licence or solemnizes any marriage contrary to the provisions of this Act, or where there is any other lawful impediment to the marriage, and every marriage celebrant who knowingly and wilfully solemnizes any marriage contrary to the provisions of this Act, or where there is any other lawful impediment to the marriage, commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 5 years, or to a fine not exceeding $600, or to both.
+Every Registrar who knowingly and wilfully issues any marriage licence or solemnises any marriage contrary to the provisions of this Act, or where there is any other lawful impediment to the marriage, and every marriage celebrant who knowingly and wilfully solemnises any marriage contrary to the provisions of this Act, or where there is any other lawful impediment to the marriage, commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 5 years, or to a fine not exceeding $600, or to both.
 
 1908 No 113 s 55
 
@@ -1332,9 +1330,9 @@ Every Registrar who knowingly and wilfully issues any marriage licence or solemn
 
 <a id="DLM292618"></a>
 
-#### 59 Offence to solemnize marriage falsely pretending to be marriage celebrant
+#### 59 Offence to solemnise marriage falsely pretending to be marriage celebrant
 
-Every person who falsely pretends to be a marriage celebrant and solemnizes any marriage, knowingly and wilfully so doing, commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 5 years.
+Every person who falsely pretends to be a marriage celebrant and solemnises any marriage, knowingly and wilfully so doing, commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 5 years.
 
 1908 No 113 s 54
 
@@ -1348,7 +1346,7 @@ Every person who falsely pretends to be a marriage celebrant and solemnizes any 
 
 <a id="DLM292619"></a>
 
-#### 60 Offences in connection with false statements and improper solemnization of marriages
+#### 60 Offences in connection with false statements and improper solemnisation of marriages
 
 Every person commits an offence and shall be liable on conviction to imprisonment for a term not exceeding 2 years, or to a fine not exceeding $400, or to both, who knowingly and wilfully—
 
@@ -1406,7 +1404,7 @@ No prosecution under this Act shall be commenced after the expiration of 3 years
 - (b) prescribing forms to be used for the purposes of this Act and the matters to be specified in such forms:
 - (c) providing for such other matters as are contemplated by or necessary to give full effect to the provisions of this Act and its due administration.
 
-(2) Where the Registrar-General or any Registrar is empowered by this Act to do any act for which a fee is payable, he may refuse to do the act until the fee is paid.
+(2) Where the Registrar-General or any Registrar is empowered by this Act to do any act for which a fee is payable, he or she may refuse to do the act until the fee is paid.
 
 (3) Notwithstanding the provisions of any regulations under this Act, the Registrar-General may dispense with the payment of any fee payable under this Act.
 
@@ -1453,8 +1451,8 @@ All fines recovered and all fees received by a Registrar or the Registrar-Genera
 
 <details><summary>Amendment history</summary>
 
-- Section 66: amended, on 1 January 1977, by [section 11](../1976/8-marriage-amendment-act-1976.md#DLM437935) of the Marriage Amendment Act 1976 (1976 No 8).
 - Section 66: amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 66: amended, on 1 January 1977, by [section 11](../1976/8-marriage-amendment-act-1976.md#DLM437935) of the Marriage Amendment Act 1976 (1976 No 8).
 
 </details>
 
@@ -1504,155 +1502,37 @@ The Salvation Army
 
 <a id="DLM292639"></a>
 
-## Schedule 2 Forbidden marriages
+## Schedule 2 Prohibited degrees of marriage
 
 [s 15(1)](#DLM292093)
 
-<a id="DLM4750509"></a>
-
-#### 1
-
-A man may not marry his—
-
-- (1) grandmother:
-- (2) grandfather's wife:
-- (3) wife's grandmother:
-- (4) father's sister:
-- (5) mother's sister:
-- (6) mother:
-- (7) stepmother:
-- (8) wife's mother:
-- (9) daughter:
-- (10) wife's daughter:
-- (11) son's wife:
-- (12) sister:
-- (13) son's daughter:
-- (14) daughter's daughter
-- (15) son's son's wife:
-- (16) daughter's son's wife:
-- (17) wife's son's daughter:
-- (18) wife's daughter's daughter:
-- (19) brother's daughter:
-- (20) sister's daughter.
-
-<a id="DLM4750510"></a>
-
-#### 2
-
-A woman may not marry her—
-
-- (1) grandfather:
-- (2) grandmother's husband:
-- (3) husband's grandfather:
-- (4) father's brother:
-- (5) mother's brother:
-- (6) father:
-- (7) stepfather:
-- (8) husband's father:
-- (9) son:
-- (10) husband's son:
-- (11) daughter's husband:
-- (12) brother:
-- (13) son's son:
-- (14) daughter's son:
-- (15) son's daughter's husband:
-- (16) daughter's daughter's husband:
-- (17) husband's son's son:
-- (18) husband's daughter's son:
-- (19) brother's son:
-- (20) sister's son.
-
-<a id="DLM4750511"></a>
-
-#### 3
-
-The foregoing provisions of this schedule with respect to any relationship shall apply whether the relationship is by the whole blood or by the half blood.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 3: amended, on 1 January 1970, by [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030) of the Status of Children Act 1969 (1969 No 18).
+- Schedule 2: replaced, on 19 August 2013, by [section 8](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM4505013) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 
 </details>
 
-<a id="DLM4750512"></a>
+(1) A person may not marry the person's—
 
-#### 4
+- (a) grandparent:
+- (b) parent:
+- (c) child:
+- (d) grandchild:
+- (e) sibling:
+- (f) parent's sibling:
+- (g) sibling's child:
+- (h) grandparent's spouse or civil union partner:
+- (i) parent's spouse or civil union partner:
+- (j) spouse's or civil union partner's parent:
+- (k) spouse's or civil union partner's grandparent:
+- (l) spouse's or civil union partner's child:
+- (m) child's spouse or civil union partner:
+- (n) grandchild's spouse or civil union partner:
+- (o) spouse's or civil union partner's grandchild.
 
-In this schedule, unless the context otherwise requires, the term **wife** means a former wife, whether she is alive or deceased, and whether her marriage was terminated by death or divorce or otherwise; and the term **husband** has a corresponding meaning.
+(2) The prohibited degrees of marriage apply whether the relationships described are by the whole blood or by the half blood.
 
-<a id="DLM4750513"></a>
-
-#### 5
-
-A man may not marry his—
-
-- (1) grandmother's civil union partner
-- (2) grandfather's civil union partner
-- (3) mother's civil union partner
-- (4) father's civil union partner
-- (5) son's civil union partner
-- (6) daughter's civil union partner
-- (7) grandson's civil union partner
-- (8) granddaughter's civil union partner
-- (9) civil union partner's grandmother
-- (10) civil union partner's mother
-- (11) civil union partner's daughter
-- (12) civil union partner's granddaughter.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 5: inserted, on 26 April 2005, by [section 5](../2005/15-marriage-amendment-act-2005.md#DLM336316) of the Marriage Amendment Act 2005 (2005 No 15).
-
-</details>
-
-<a id="DLM4750514"></a>
-
-#### 6
-
-A woman may not marry her—
-
-- (1) grandmother's civil union partner
-- (2) grandfather's civil union partner
-- (3) mother's civil union partner
-- (4) father's civil union partner
-- (5) son's civil union partner
-- (6) daughter's civil union partner
-- (7) granddaughter's civil union partner
-- (8) grandson's civil union partner
-- (9) civil union partner's grandfather
-- (10) civil union partner's father
-- (11) civil union partner's son
-- (12) civil union partner's grandson.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 6: inserted, on 26 April 2005, by [section 5](../2005/15-marriage-amendment-act-2005.md#DLM336316) of the Marriage Amendment Act 2005 (2005 No 15).
-
-</details>
-
-<a id="DLM4750515"></a>
-
-#### 7
-
-In this schedule, the term **civil union partner** means a former civil union partner whether he or she is alive or deceased, and whether the civil union was terminated by death or dissolution or otherwise.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 7: inserted, on 26 April 2005, by [section 5](../2005/15-marriage-amendment-act-2005.md#DLM336316) of the Marriage Amendment Act 2005 (2005 No 15).
-
-</details>
-
-<a id="DLM4750516"></a>
-
-#### 8
-
-In this schedule, a reference to a stepfather or stepmother is a reference to a relationship established by marriage.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 8: inserted, on 26 April 2005, by [section 5](../2005/15-marriage-amendment-act-2005.md#DLM336316) of the Marriage Amendment Act 2005 (2005 No 15).
-
-</details>
+(3) In this schedule, **spouse** and **civil union partner** include a former spouse or former civil union partner, whether alive or deceased, and whether the marriage or civil union was terminated by death, dissolution, or otherwise.
 
 <a id="DLM292656"></a>
 
@@ -1794,50 +1674,23 @@ In this schedule, a reference to a stepfather or stepmother is a reference to a 
 
 ###### Marriage Act 1890 (53 & 54 Vict, c 47)
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Marriage Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Marriage Act 1955 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Marriage (Definition of Marriage) Amendment Act 2013](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM4505000) (2013 No 20)
 
 [Marriage Amendment Act 2012](../2012/13-marriage-amendment-act-2012.md#DLM4014502) (2012 No 13)
 
