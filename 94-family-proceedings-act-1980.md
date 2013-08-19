@@ -9,17 +9,17 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 19 August 2013
 
 **Assent:** 21 January 1981
 
 **Commencement:** see section 1(2), (3)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -72,8 +72,8 @@ In this Act, unless the context otherwise requires,—
 **child of the marriage**—
 
 - (a) in relation to a marriage (other than a void marriage)—
-  - (i) means a child of the husband and wife; and
-  - (ii) includes, in relation to any proceedings under this Act, a child (whether or not a child of the husband or wife) who was a member of the family of the husband and wife at the time when the husband and wife ceased to live together or at the time immediately preceding the institution of the proceedings, whichever first occurred; and
+  - (i) means a child of both spouses together; and
+  - (ii) includes, in relation to any proceedings under this Act, a child (whether or not a child of either spouse) who was a member of the family of the spouses at the time when they ceased to live together or at the time immediately preceding the institution of the proceedings, whichever first occurred; and
 - (b) in relation to a void marriage—
   - (i) means a child of the parties to the void marriage; and
   - (ii) includes, in relation to any proceedings under this Act, a child (whether or not a child of either party to the void marriage) who was a member of the family of the parties to the void marriage at the time when those parties ceased to live together or at the time immediately preceding the institution of the proceedings, whichever first occurred
@@ -209,6 +209,7 @@ where the law of the country in which each of the parties is domiciled at the ti
 - Section 2 **buccal sample**: inserted, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 2 **child of the civil union**: inserted, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 **child of the de facto relationship**: inserted, on 1 July 2005, by [section 149](../2004/90-care-of-children-act-2004.md#DLM317984) of the Care of Children Act 2004 (2004 No 90).
+- Section 2 **child of the marriage** paragraph (a): replaced, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2 **Convention country**: replaced, on 1 July 2000, by [section 37](../1999/81-child-support-amendment-act-1999.md#DLM31269) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 2 **counsellor** paragraph (a)(i): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 **counsellor** paragraph (a)(ii): replaced, on 1 July 1994, by section 2 of the Family Proceedings Amendment Act 1994 (1994 No 32).
@@ -762,16 +763,18 @@ So long as a separation order remains in force, neither party to the marriage or
 
 (1) Subject to [section 40](#DLM40407), a separation order shall cease to have any force or effect if—
 
-- (a) the husband and the wife, or the civil union partners, with the free consent of both parties, have resumed cohabitation as husband and wife or as civil union partners; or
+- (a) the married couple, or the civil union partners, with the free consent of both parties, have resumed cohabitation as a married couple or as civil union partners; or
 - (b) the order is discharged by the court under [section 25](#DLM40254).
 
-(2) Without limiting the provisions of paragraph (a) of subsection (1), the husband or wife, or either civil union partner, may apply to a Family Court for the discharge of the separation order on the ground that it has ceased to have effect under that paragraph, and, on proof that the order has ceased to have effect as aforesaid, the court shall discharge the order.
+(2) Without limiting the provisions of paragraph (a) of subsection (1), either spouse, or either civil union partner, may apply to a Family Court for the discharge of the separation order on the ground that it has ceased to have effect under that paragraph, and, on proof that the order has ceased to have effect as aforesaid, the court shall discharge the order.
 
 1968 No 62 s 21
 
 <details><summary>Amendment history</summary>
 
+- Section 24(1)(a): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 24(1)(a): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 24(2): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 24(2): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
@@ -1732,7 +1735,7 @@ Without limiting or affecting the law relating to any other benefit, the liabili
   - (iii) the responsibilities of each spouse, civil union partner, or de facto partner for the ongoing daily care of any minor or dependent children of the marriage or civil union or (as the case requires) any minor or dependent children of the de facto relationship after the dissolution of the marriage or civil union or (as the case requires) after the de facto partners ceased to live together:
   - (iv) any other relevant circumstances.
 
-(4) If the marriage or civil union was immediately preceded by a de facto relationship between the husband and wife,—
+(4) If the marriage or civil union was immediately preceded by a de facto relationship between the spouses or partners,—
 
 - (a) for the purposes of subsection (3)(b), the de facto relationship must be treated as if it were part of the marriage or civil union; and
 - (b) for the purposes of subsection (3)(c)(i), the effects of the division of functions within the marriage or civil union include the effects of the division of functions within that de facto relationship.
@@ -1754,6 +1757,7 @@ Without limiting or affecting the law relating to any other benefit, the liabili
 - Section 64A(2)(c)(ii): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 64A(3)(c)(iii): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 64A(3)(c)(iii): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 64A(4): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 64A(4): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 64A(4)(a): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 64A(4)(b): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
@@ -2395,13 +2399,14 @@ Where a court makes a maintenance order under this Act, the Registrar shall, wit
 
 #### 94 Dissolution not to affect maintenance order
 
-No maintenance order in favour of a husband or wife or a civil union partner shall be deemed to be discharged by reason only of the dissolution of the marriage between the husband and the wife or the dissolution of the civil union between the civil union partners.
+No maintenance order in favour of a husband or wife or a civil union partner shall be deemed to be discharged by reason only of the dissolution of the marriage between the married couple or the dissolution of the civil union between the civil union partners.
 
 1968 No 62 s 81
 
 <details><summary>Amendment history</summary>
 
 - Section 94 heading: amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 94: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 94: amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
@@ -4845,50 +4850,23 @@ in respect of the enforcement of the liability of any person to pay maintenance 
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Family Proceedings Act 1980. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Proceedings Act 1980 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
