@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 19 August 2013
 
 **Former title:** Matrimonial Property Act 1976
 
@@ -19,15 +19,15 @@ assent: "1976-12-14"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
 <details><summary>Amendment history</summary>
 
-- Act name: amended, on 1 February 2002, by [section 5(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM86495) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Act name: amended, on 1 February 2002, by [section 5(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM86495) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -49,7 +49,7 @@ Title
 
 <details><summary>Amendment history</summary>
 
-- Section 1(1): amended, on 1 February 2002, by [section 5(2)](../1980/161-family-courts-act-1980.md#DLM42269) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 1(1): amended, on 1 February 2002, by [section 5(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM86495) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -97,7 +97,7 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 (1) This Act is mainly about how the property of married couples and civil union couples and couples who have lived in a de facto relationship is to be divided up when they separate or one of them dies.
 
-(2) This Act applies differently depending on the length of the marriage between the husband and wife or the civil union between the civil union partners or the de facto relationship between the de facto partners:
+(2) This Act applies differently depending on the length of the marriage, civil union, or de facto relationship:
 
 - (a) in the case of marriages and civil unions, special rules apply to marriages and civil unions of less than 3 years:
 - (b) in the case of de facto relationships, this Act usually applies only when the de facto partners have lived together for at least 3 years, but it may apply to shorter de facto relationships in certain circumstances.
@@ -108,7 +108,7 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 - Section 1C: inserted, on 1 February 2002, by [section 6](../2001/5-property-relationships-amendment-act-2001.md#DLM86496) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 1C(1): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 1C(2): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 1C(2): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 1C(2)(a): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -119,15 +119,15 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 (1) This Act is arranged in Parts, as follows:
 
-- (a) [Part 1](#DLM440953)—outline of this Act:
-- (b) [Part 2](#DLM440997)—preliminary provisions:
-- (c) [Part 3](#DLM441199)—application of this Act:
-- (d) [Part 4](#DLM441217)—division of relationship property:
-- (e) [Part 5](#DLM441320)—relationship property and creditors:
-- (f) [Part 6](#DLM441361)—contracting out:
-- (g) [Part 7](#DLM441435)—proceedings under this Act:
-- (h) [Part 8](#DLM441940)—division of property where one spouse or partner dies:
-- (i) [Part 9](#DLM442115)—transitional provisions and savings.
+- (a) [Part 1](#DLM440953)—Outline of this Act:
+- (b) [Part 2](#DLM440997)—Preliminary provisions:
+- (c) [Part 3](#DLM441199)—Application of this Act:
+- (d) [Part 4](#DLM441217)—Division of relationship property:
+- (e) [Part 5](#DLM441320)—Relationship property and creditors:
+- (f) [Part 6](#DLM441361)—Contracting out:
+- (g) [Part 7](#DLM441435)—Proceedings under this Act:
+- (h) [Part 8](#DLM441940)—Division of property where one spouse or partner dies:
+- (i) [Part 9](#DLM442115)—Transitional provisions and savings.
 
 (2) [Sections 1E to 1L](#DLM440967) summarise what each Part (other than this Part) contains.
 
@@ -140,7 +140,7 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 <a id="DLM440967"></a>
 
-#### 1E Part 2 (preliminary provisions)
+#### 1E Part 2 (Preliminary provisions)
 
 [Part 2](#DLM440997) contains provisions dealing with interpretation and with the application of this Act. Among other things, it—
 
@@ -156,7 +156,7 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 <a id="DLM440969"></a>
 
-#### 1F Part 3 (application of this Act)
+#### 1F Part 3 (Application of this Act)
 
 (1) [Part 3](#DLM441199) identifies—
 
@@ -180,9 +180,9 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 <a id="DLM440974"></a>
 
-#### 1G Part 4 (division of relationship property)
+#### 1G Part 4 (Division of relationship property)
 
-[Part 4](#DLM441217) sets out how the property of a husband and wife or civil union partners or de facto partners is to be divided when they separate and cannot agree on the matter. It deals with matters like—
+[Part 4](#DLM441217) sets out how the property of spouses, civil union partners, and de facto partners is to be divided when they separate and cannot agree on the matter. It deals with matters like—
 
 - (a) on what basis is the relationship property to be divided?
 - (b) what happens if the spouses or partners have been living together for less than 3 years?
@@ -192,7 +192,7 @@ This Part is intended only as a guide to the general scheme and effect of this A
 <details><summary>Amendment history</summary>
 
 - Section 1G: inserted, on 1 February 2002, by [section 6](../2001/5-property-relationships-amendment-act-2001.md#DLM86496) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 1G: amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 1G: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 1G(b): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 1G(c): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 1G(c): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -202,7 +202,7 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 <a id="DLM440980"></a>
 
-#### 1H Part 5 (relationship property and creditors)
+#### 1H Part 5 (Relationship property and creditors)
 
 [Part 5](#DLM441320) sets out how this Act affects the secured and unsecured creditors of the spouses or partners. It deals with matters like—
 
@@ -220,7 +220,7 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 <a id="DLM440984"></a>
 
-#### 1I Part 6 (contracting out)
+#### 1I Part 6 (Contracting out)
 
 [Part 6](#DLM441361) deals with the rights of spouses or partners to decide themselves how their property is to be divided. It deals with matters like—
 
@@ -239,7 +239,7 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 <a id="DLM440987"></a>
 
-#### 1J Part 7 (proceedings under this Act)
+#### 1J Part 7 (Proceedings under this Act)
 
 (1) [Part 7](#DLM441435)—
 
@@ -265,9 +265,9 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 <a id="DLM440990"></a>
 
-#### 1K Part 8 (division of property where one spouse or partner dies)
+#### 1K Part 8 (Division of property where one spouse or partner dies)
 
-[Part 8](#DLM441940) sets out how the property of a husband and wife, civil union partners, or de facto partners is to be divided when one of them dies. It deals with matters like—
+[Part 8](#DLM441940) sets out how the property of spouses, civil union partners, or de facto partners is to be divided when one of them dies. It deals with matters like—
 
 - (a) what if the deceased spouse or partner has left a will?
 - (b) can the estate of the deceased spouse or partner make a claim against the spouse or partner who is still alive?
@@ -277,6 +277,7 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 - Section 1K: inserted, on 1 February 2002, by [section 6](../2001/5-property-relationships-amendment-act-2001.md#DLM86496) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 1K heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 1K: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 1K: amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 1K(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 1K(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -285,7 +286,7 @@ This Part is intended only as a guide to the general scheme and effect of this A
 
 <a id="DLM440995"></a>
 
-#### 1L Part 9 (transitional provisions and savings)
+#### 1L Part 9 (Transitional provisions and savings)
 
 [Part 9](#DLM442115) contains—
 
@@ -325,13 +326,14 @@ This Part is intended only as a guide to the general scheme and effect of this A
 The purpose of this Act is—
 
 - (a) to reform the law relating to the property of married couples and civil union couples, and of couples who live together in a de facto relationship:
-- (b) to recognise the equal contribution of husband and wife to the marriage partnership, of civil union partners to the civil union, and of de facto partners to the de facto relationship partnership:
+- (b) to recognise the equal contribution of both spouses to the marriage partnership, of civil union partners to the civil union, and of de facto partners to the de facto relationship partnership:
 - (c) to provide for a just division of the relationship property between the spouses or partners when their relationship ends by separation or death, and in certain other circumstances, while taking account of the interests of any children of the marriage or children of the civil union or children of the de facto relationship.
 
 <details><summary>Amendment history</summary>
 
 - Section 1M: inserted, on 1 February 2002, by [section 7](../2001/5-property-relationships-amendment-act-2001.md#DLM86810) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 1M(a): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 1M(b): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 1M(b): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 1M(c): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 1M(c): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -517,13 +519,13 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 2: substituted, on 1 February 2002, by [section 8](../2001/5-property-relationships-amendment-act-2001.md#DLM86816) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 2: replaced, on 1 February 2002, by [section 8](../2001/5-property-relationships-amendment-act-2001.md#DLM86816) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 2 **child of the civil union**: inserted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **child of the marriage** paragraph (c): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **family chattels** paragraph (a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **family chattels** paragraph (b): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **family home** paragraph (a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 2 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2 **lawyer**: replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2 **life insurance policy** paragraph (a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **life insurance policy** paragraph (b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **life insurance policy** paragraph (c)(i): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -531,7 +533,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **superannuation scheme entitlement** paragraph (a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **superannuation scheme entitlement** paragraph (a): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **superannuation scheme entitlement** paragraph (b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 2 **voluntary agreement**: substituted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 2 **voluntary agreement**: replaced, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
 
@@ -547,15 +549,17 @@ In this Act, unless the context otherwise requires,—
 
 and **husband**, **spouse**, and **wife** each has a corresponding meaning.
 
-(2) For the purposes of this Act, the marriage of a husband and wife ends if—
+(2) For the purposes of this Act, the marriage of 2 people ends if—
 
-- (a) they cease to live together as husband and wife; or
+- (a) they cease to live together as a married couple; or
 - (b) their marriage is dissolved; or
 - (c) one of them dies.
 
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 1 February 2002, by [section 8](../2001/5-property-relationships-amendment-act-2001.md#DLM86816) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 2A(2): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 2A(2)(a): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 
 </details>
 
@@ -585,7 +589,7 @@ and **husband**, **spouse**, and **wife** each has a corresponding meaning.
 
 #### 2B Marriage includes immediately preceding de facto relationship
 
-For the purposes of this Act, if a marriage was immediately preceded by a de facto relationship between the husband (**A**) and the wife (**B**), the de facto relationship must be treated as if it were part of the marriage.
+For the purposes of this Act, if a marriage was immediately preceded by a de facto relationship between the 2 spouses (**A** and **B**), the de facto relationship must be treated as if it were part of the marriage.
 
 **Example**
 
@@ -599,6 +603,7 @@ If the de facto relationship of A and B lasts 2 years, and their marriage lasts 
 <details><summary>Amendment history</summary>
 
 - Section 2B: inserted, on 1 February 2002, by [section 8](../2001/5-property-relationships-amendment-act-2001.md#DLM86816) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 2B: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 
 </details>
 
@@ -629,12 +634,13 @@ If the de facto relationship of A and B lasts 1 year, and their civil union last
 
 For the purposes of this Act,—
 
-- (a) if a marriage was immediately preceded by a civil union between the husband and the wife, the civil union must be treated as if it were part of the marriage; and
+- (a) if a marriage was immediately preceded by a civil union between the spouses, the civil union must be treated as if it were part of the marriage; and
 - (b) if a civil union was immediately preceded by a marriage between the civil union partners, the marriage must be treated as if it were part of the civil union.
 
 <details><summary>Amendment history</summary>
 
 - Section 2BA: inserted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 2BA(a): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 
 </details>
 
@@ -682,7 +688,7 @@ For the purposes of this Act, a person is another person's **de facto partner** 
 - (a) the de facto partners cease to live together as a couple; or
 - (b) one of the de facto partners dies.
 
-Property (Relationships) Act 1984 (New South Wales) s 4(1)–(3)
+Property (Relationships) Act 1984 s 4(1)–(3) (NSW)
 
 <details><summary>Amendment history</summary>
 
@@ -697,22 +703,22 @@ Property (Relationships) Act 1984 (New South Wales) s 4(1)–(3)
 
 (1) In this Act, **relationship of short duration** means,—
 
-- (a) in relation to a marriage, a marriage in which the husband and wife have lived together as husband and wife—
+- (a) in relation to a marriage or civil union, a marriage or civil union in which the spouses or partners have lived together in the marriage or civil union—
   - (i) for a period of less than 3 years; or
-  - (ii) for a period of 3 years or longer, if the court, having regard to all the circumstances of the marriage, considers it just to treat the marriage as a relationship of short duration:
-- (ab) in relation to a civil union, a civil union in which the civil union partners have lived together as civil union partners—
-  - (i) for a period of less than 3 years; or
-  - (ii) for a period of 3 years or longer, if the court, having regard to all the circumstances of the civil union, considers it just to treat the civil union as a relationship of short duration:
+  - (ii) for a period of 3 years or longer, if the court, having regard to all the circumstances of the marriage or civil union, considers it just to treat the marriage or civil union as a relationship of short duration:
+- (ab) *\[Repealed\]*
 - (b) in relation to a de facto relationship, a de facto relationship in which the de facto partners have lived together as de facto partners—
   - (i) for a period of less than 3 years; or
   - (ii) for a period of 3 years or longer, if the court, having regard to all the circumstances of the de facto relationship, considers it just to treat the de facto relationship as a relationship of short duration.
 
-(2) For the purposes of paragraphs (a)(i), (ab)(i), and (b)(i) of subsection (1), in computing the period for which the parties have lived together as husband and wife, civil union partners, or as de facto partners, the court may exclude a period of resumed cohabitation that has the motive of reconciliation and is no longer than 3 months.
+(2) For the purposes of paragraphs (a)(i) and (b)(i) of subsection (1), in computing the period for which the parties have lived together as a married couple, civil union partners, or as de facto partners, the court may exclude a period of resumed cohabitation that has the motive of reconciliation and is no longer than 3 months.
 
 <details><summary>Amendment history</summary>
 
 - Section 2E: inserted, on 1 February 2002, by [section 8](../2001/5-property-relationships-amendment-act-2001.md#DLM86816) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 2E(1)(ab): inserted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 2E(1)(a): replaced, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 2E(1)(ab): repealed, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the  Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 2E(2): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2E(2): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -741,7 +747,7 @@ Property (Relationships) Act 1984 (New South Wales) s 4(1)–(3)
 <details><summary>Amendment history</summary>
 
 - Section 2F: inserted, on 1 February 2002, by [section 8](../2001/5-property-relationships-amendment-act-2001.md#DLM86816) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 2F(1): substituted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 2F(1): replaced, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2F(2): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -824,7 +830,7 @@ This Act shall bind the Crown.
 (3) Without limiting the generality of subsection (1),—
 
 - (a) the presumption of advancement does not apply between husband and wife:
-- (b) the presumption of resulting trust does not apply between husband and wife, civil union partners, or de facto partners:
+- (b) the presumption of resulting trust does not apply between spouses, civil union partners, or de facto partners:
 - (c) the presumption that the use of a wife's income by her husband with her consent during the marriage is a gift does not apply between husband and wife.
 
 (4) Where, in proceedings that are not proceedings under this Act, any question relating to relationship property arises between spouses or partners, or between either or both of them and any other person, the question must be decided as if it had been raised in proceedings under this Act.
@@ -838,10 +844,11 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 4: substituted, on 1 February 2002, by [section 9](../2001/5-property-relationships-amendment-act-2001.md#DLM86903) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 4: replaced, on 1 February 2002, by [section 9](../2001/5-property-relationships-amendment-act-2001.md#DLM86903) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 4(1)(a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 4(1)(b)(i): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 4(1)(b)(ii): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 4(3)(b): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 4(3)(b): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 4(4): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
@@ -946,7 +953,7 @@ Nothing in this Act shall apply in respect of any Maori land within the meaning 
 
 <details><summary>Amendment history</summary>
 
-- Section 7: substituted, on 1 February 2002, by [section 12](../2001/5-property-relationships-amendment-act-2001.md#DLM86911) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 7: replaced, on 1 February 2002, by [section 12](../2001/5-property-relationships-amendment-act-2001.md#DLM86911) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 7(2): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 7(2)(b): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
@@ -991,7 +998,7 @@ Nothing in this Act shall apply in respect of any Maori land within the meaning 
 
 - (a) the family home whenever acquired; and
 - (b) the family chattels whenever acquired; and
-- (c) all property owned jointly or in common in equal shares by the husband and the wife or by the partners; and
+- (c) all property owned jointly or in common in equal shares by the married couple or by the partners; and
 - (d) all property owned by either spouse or partner immediately before their marriage, civil union, or de facto relationship began, if—
   - (i) the property was acquired in contemplation of the marriage, civil union, or de facto relationship; and
   - (ii) the property was intended for the common use or common benefit of both spouses or partners; and
@@ -1014,17 +1021,18 @@ Nothing in this Act shall apply in respect of any Maori land within the meaning 
 - Section 8 heading: amended, on 1 February 2002, by [section 14(5)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 8(1): amended, on 1 February 2002, by [section 14(1)(a)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 8(1)(a): amended, on 1 February 2002, by [section 14(1)(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 8(1)(c): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 8(1)(c): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 8(1)(c): amended, on 1 February 2002, by [section 14(1)(c)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 8(1)(d): substituted, on 1 February 2002, by [section 14(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 8(1)(d): replaced, on 1 February 2002, by [section 14(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 8(1)(d): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 8(1)(d): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 8(1)(d)(i): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 8(1)(d)(ii): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 8(1)(e): substituted, on 1 February 2002, by [section 14(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 8(1)(e): replaced, on 1 February 2002, by [section 14(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 8(1)(e): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 8(1)(e): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 8(1)(ee): substituted, on 1 February 2002, by [section 14(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 8(1)(ee): replaced, on 1 February 2002, by [section 14(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 8(1)(ee): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 8(1)(ee): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 8(1)(ee)(i): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -1032,15 +1040,15 @@ Nothing in this Act shall apply in respect of any Maori land within the meaning 
 - Section 8(1)(ee)(ii): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 8(1)(ee)(ii): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 8(1)(f): repealed, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 8(1)(g): substituted, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 8(1)(g): replaced, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 8(1)(g): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 8(1)(h): substituted, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 8(1)(i): substituted, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 8(1)(h): replaced, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 8(1)(i): replaced, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 8(1)(i): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 8(1)(j): substituted, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 8(1)(k): substituted, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 8(1)(l): added, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 8(2): added, on 1 February 2002, by [section 14(4)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 8(1)(j): replaced, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 8(1)(k): replaced, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 8(1)(l): inserted, on 1 February 2002, by [section 14(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 8(2): inserted, on 1 February 2002, by [section 14(4)](../2001/5-property-relationships-amendment-act-2001.md#DLM86915) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 8(2): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -1057,7 +1065,7 @@ Nothing in this Act shall apply in respect of any Maori land within the meaning 
 
 (4) The following property is separate property, unless the court considers that it is just in the circumstances to treat the property or any part of the property as relationship property:
 
-- (a) all property acquired by either spouse or partner while they are not living together as husband and wife or as civil union partners or as de facto partners:
+- (a) all property acquired by either spouse or partner while they are not living together as a married couple or as civil union partners or as de facto partners:
 - (b) all property acquired, after the death of one spouse or partner, by the surviving spouse or partner, as provided in [section 84](#DLM442065).
 
 (5) Subject to subsection (6), all property acquired by either spouse or partner after an order of the court (other than an order made under [section 25(3))](#DLM441455) has been made defining the respective interests of the spouses or partners in the relationship property, or dividing or providing for the division of that property, is separate property.
@@ -1069,8 +1077,9 @@ Nothing in this Act shall apply in respect of any Maori land within the meaning 
 
 <details><summary>Amendment history</summary>
 
-- Section 9: substituted, on 1 February 2002, by [section 15](../2001/5-property-relationships-amendment-act-2001.md#DLM86916) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 9: replaced, on 1 February 2002, by [section 15](../2001/5-property-relationships-amendment-act-2001.md#DLM86916) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 9(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 9(4)(a): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 9(4)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 9(4)(a): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 9(4)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -1131,7 +1140,7 @@ Nothing in this Act shall apply in respect of any Maori land within the meaning 
 
 <details><summary>Amendment history</summary>
 
-- Section 10: substituted, on 1 February 2002, by [section 15](../2001/5-property-relationships-amendment-act-2001.md#DLM86916) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 10: replaced, on 1 February 2002, by [section 15](../2001/5-property-relationships-amendment-act-2001.md#DLM86916) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 10(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 10(1)(a)(iv): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 10(2): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -1191,7 +1200,7 @@ This Act (other than [Part 8](#DLM441940)) applies to the division of relationsh
 
 This Act also applies—
 
-- (a) in the circumstances described in [sections 4(4), 4(6)](#DLM441140), [21H](#DLM441400), [43(1)](#DLM441731), [44(1)](#DLM441739), [45(1)](#DLM441785), and [51(2)](#DLM441906), while both spouses or partners are alive and after the death of one of the spouses or partners:
+- (a) in the circumstances described in [sections 4(4)](#DLM441140), 4(6), [21H](#DLM441400), [43(1)](#DLM441731), [44(1)](#DLM441739), [45(1)](#DLM441785), and [51(2)](#DLM441906), while both spouses or partners are alive and after the death of one of the spouses or partners:
 - (b) in the circumstances described in [sections 25(3)](#DLM441455) and [28(1)](#DLM441495), while both spouses or partners are alive and after the death of one of the spouses or partners (although the sections are modified in proceedings commenced after the death of one of the spouses or partners):
 - (c) in the circumstances described in [sections 20 to 20F](#DLM441325),—
   - (i) while both spouses or partners are alive; and
@@ -1248,7 +1257,7 @@ This Act also applies—
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: replaced, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -1266,7 +1275,7 @@ This Act also applies—
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 11: replaced, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 11(1): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -1336,7 +1345,7 @@ This Act also applies—
 
 <details><summary>Amendment history</summary>
 
-- Section 12: substituted, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 12: replaced, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 12(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 12(2): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 12(3): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -1373,7 +1382,7 @@ For the purposes of [section 12](#DLM441231), a homestead's value is to be deter
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 13: replaced, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 13(1): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -1417,7 +1426,7 @@ For the purposes of [section 12](#DLM441231), a homestead's value is to be deter
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 14: replaced, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -1485,7 +1494,7 @@ For the purposes of [section 12](#DLM441231), a homestead's value is to be deter
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: replaced, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -1510,11 +1519,11 @@ For the purposes of [section 12](#DLM441231), a homestead's value is to be deter
 
 <details><summary>Amendment history</summary>
 
-- Section 15: substituted, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 15: replaced, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 15(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 15(1): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 15(2)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 15(2)(b): substituted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 15(2)(b): replaced, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
 
@@ -1549,7 +1558,7 @@ For the purposes of [section 12](#DLM441231), a homestead's value is to be deter
 - Section 15A(1)(a): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 15A(1)(b): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 15A(2)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 15A(2)(b): substituted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 15A(2)(b): replaced, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
 
@@ -1586,7 +1595,7 @@ For the purposes of [section 12](#DLM441231), a homestead's value is to be deter
 
 <details><summary>Amendment history</summary>
 
-- Section 16: substituted, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 16: replaced, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 16 heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 16(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 16(1)(a): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -1619,7 +1628,7 @@ For the purposes of [section 12](#DLM441231), a homestead's value is to be deter
 
 <details><summary>Amendment history</summary>
 
-- Section 17: substituted, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 17: replaced, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 17(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 17(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
@@ -1667,10 +1676,10 @@ For the purposes of [section 12](#DLM441231), a homestead's value is to be deter
 
 <details><summary>Amendment history</summary>
 
-- Section 18: substituted, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 18: replaced, on 1 February 2002, by [section 17](../2001/5-property-relationships-amendment-act-2001.md#DLM86926) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 18 heading: amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 18(1): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 18(1)(a)(i): substituted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 18(1)(a)(i): replaced, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 18(1)(a)(ii): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 18(1)(c): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 18(1)(e)(ii): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -1801,11 +1810,11 @@ Except as otherwise expressly provided in this Act, nothing in the Act shall—
 
 <details><summary>Amendment history</summary>
 
-- Section 20: substituted, on 1 February 2002, by [section 20](../2001/5-property-relationships-amendment-act-2001.md#DLM86968) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 20: replaced, on 1 February 2002, by [section 20](../2001/5-property-relationships-amendment-act-2001.md#DLM86968) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 20(1) **relationship debt** paragraph (a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 20(1) **relationship debt** paragraph (b): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 20(1) **relationship debt** paragraph (d): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 20(1) **relationship debt** paragraph (e): substituted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 20(1) **relationship debt** paragraph (e): replaced, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
 
@@ -1965,7 +1974,7 @@ Nothing in [sections 20 to 20E](#DLM441325) derogates from the provisions of the
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 August 2001, by [section 21(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM86983) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: replaced, on 1 August 2001, by [section 21(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM86983) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -1973,7 +1982,7 @@ Nothing in [sections 20 to 20E](#DLM441325) derogates from the provisions of the
 
 #### 21 Spouses or partners may contract out of this Act
 
-(1) A husband and wife, civil union partners, or de facto partners, or any 2 persons in contemplation of entering into a marriage, civil union, or de facto relationship, may, for the purpose of contracting out of the provisions of this Act, make any agreement they think fit with respect to the status, ownership, and division of their property (including future property).
+(1) Spouses, civil union partners, or de facto partners, or any 2 persons in contemplation of entering into a marriage, civil union, or de facto relationship, may, for the purpose of contracting out of the provisions of this Act, make any agreement they think fit with respect to the status, ownership, and division of their property (including future property).
 
 (2) An agreement made under this section may relate to the status, ownership, and division of property in either or both of the following circumstances:
 
@@ -1984,8 +1993,9 @@ Nothing in [sections 20 to 20E](#DLM441325) derogates from the provisions of the
 
 <details><summary>Amendment history</summary>
 
-- Section 21: substituted, on 1 August 2001, by [section 21(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM86983) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 21: replaced, on 1 August 2001, by [section 21(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM86983) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 21 heading: amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 21(1): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 21(1): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 21(1): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 21(2)(a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -1997,7 +2007,7 @@ Nothing in [sections 20 to 20E](#DLM441325) derogates from the provisions of the
 
 #### 21A Spouses or partners may settle differences by agreement
 
-(1) A husband and wife or civil union partners or de facto partners may, for the purpose of settling any differences that have arisen between them concerning property owned by either or both of them, make any agreement they think fit with respect to the status, ownership, and division of that property.
+(1) Spouses or civil union partners or de facto partners may, for the purpose of settling any differences that have arisen between them concerning property owned by either or both of them, make any agreement they think fit with respect to the status, ownership, and division of that property.
 
 (2) This section is subject to [section 47](#DLM441793).
 
@@ -2005,6 +2015,7 @@ Nothing in [sections 20 to 20E](#DLM441325) derogates from the provisions of the
 
 - Section 21A: inserted, on 1 August 2001, by [section 21(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM86983) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 21A heading: amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 21A(1): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 21A(1): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -2364,7 +2375,7 @@ This section applies to any agreement—
 (1) The following agreements, to the extent that the agreements were valid and would have been enforceable before 1 August 2001, have effect as if this Act had not been passed:
 
 - (a) an agreement to which [section 21P](#DLM441424) applies:
-- (b) an agreement to which [section 21Q](#DLM441426) applies, or to the extent that [section 21Q](#DLM441426) applies.
+- (b) an agreement to which [section 21Q](#DLM441426) applies, or to the extent that section 21Q applies.
 
 (2) This section is subject to [section 47](#DLM441793).
 
@@ -2439,7 +2450,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 February 2002, by [section 22](../2001/5-property-relationships-amendment-act-2001.md#DLM87216) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: replaced, on 1 February 2002, by [section 22](../2001/5-property-relationships-amendment-act-2001.md#DLM87216) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -2459,7 +2470,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 <details><summary>Amendment history</summary>
 
-- Section 22: substituted, on 1 February 2002, by [section 23](../2001/5-property-relationships-amendment-act-2001.md#DLM87219) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 22: replaced, on 1 February 2002, by [section 23](../2001/5-property-relationships-amendment-act-2001.md#DLM87219) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -2472,13 +2483,13 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 - (a) either spouse or partner, or both of them jointly:
 - (b) any person on whom the spouses or partners have made conflicting claims in respect of property.
 
-(2) The Official Assignee in Bankruptcy of the property of either spouse or partner may not apply for an order under [section 25(1)(a)](#DLM441455), but may apply for an order under [section 25(1)(b)](#DLM441455) or an order or declaration under [section 25(3)](#DLM441455).
+(2) The Official Assignee in bankruptcy of the property of either spouse or partner may not apply for an order under [section 25(1)(a)](#DLM441455), but may apply for an order under [section 25(1)(b)](#DLM441455) or an order or declaration under [section 25(3)](#DLM441455).
 
 (3) If one of the spouses or partners has died, the application of this section is modified by [section 88](#DLM442085) (except in a situation described in [section 10D(1))](#DLM441213).
 
 <details><summary>Amendment history</summary>
 
-- Section 23: substituted, on 1 February 2002, by [section 24](../2001/5-property-relationships-amendment-act-2001.md#DLM87221) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 23: replaced, on 1 February 2002, by [section 24](../2001/5-property-relationships-amendment-act-2001.md#DLM87221) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 23(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 23(1)(b): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 23(2): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -2507,7 +2518,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 <details><summary>Amendment history</summary>
 
-- Section 24: substituted, on 1 February 2002, by [section 25](../2001/5-property-relationships-amendment-act-2001.md#DLM87223) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 24: replaced, on 1 February 2002, by [section 25](../2001/5-property-relationships-amendment-act-2001.md#DLM87223) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 24(1)(a): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 24(1)(b): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 24(4): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -2528,7 +2539,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 (2) The court may not make an order under subsection (1) unless it is satisfied,—
 
 - (a) in the case of a marriage or civil union,—
-  - (i) that the husband and wife or civil union partners are living apart (whether or not they have continued to live in the same residence) or are separated; or
+  - (i) that the spouses or civil union partners are living apart (whether or not they have continued to live in the same residence) or are separated; or
   - (ii) that the marriage or civil union has been dissolved; or
 - (b) in the case of a de facto relationship, that the de facto partners no longer have a de facto relationship with each other; or
 - (c) that one spouse or partner is endangering the relationship property or seriously diminishing its value, by gross mismanagement or by wilful or reckless dissipation of property or earnings; or
@@ -2544,10 +2555,11 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 <details><summary>Amendment history</summary>
 
-- Section 25: substituted, on 1 February 2002, by [section 25](../2001/5-property-relationships-amendment-act-2001.md#DLM87223) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 25: replaced, on 1 February 2002, by [section 25](../2001/5-property-relationships-amendment-act-2001.md#DLM87223) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 25(1)(a)(i): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 25(1)(a)(ii): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 25(2)(a): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 25(2)(a)(i): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 25(2)(a)(i): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 25(2)(a)(ii): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 25(2)(c): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -2577,9 +2589,9 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 <details><summary>Amendment history</summary>
 
-- Section 26: substituted, on 1 February 2002, by [section 25](../2001/5-property-relationships-amendment-act-2001.md#DLM87223) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 26: replaced, on 1 February 2002, by [section 25](../2001/5-property-relationships-amendment-act-2001.md#DLM87223) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 26 heading: amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 26(1): substituted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 26(1): replaced, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 26(2): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -2648,7 +2660,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 - Section 27(3): amended, on 1 February 2002, by [section 26(3)(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87231) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 27(4): amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
 - Section 27(4): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 27(5): added, on 1 February 2002, by [section 26(4)](../2001/5-property-relationships-amendment-act-2001.md#DLM87231) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 27(5): inserted, on 1 February 2002, by [section 26(4)](../2001/5-property-relationships-amendment-act-2001.md#DLM87231) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 27(5): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -2686,13 +2698,13 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 <details><summary>Amendment history</summary>
 
-- Section 28(1): substituted, on 1 February 2002, by [section 27(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM87232) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 28(1): replaced, on 1 February 2002, by [section 27(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM87232) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 28(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 28(1A): inserted, on 1 February 2002, by [section 27(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM87232) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 28(1A)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 28(1A)(c): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 28(5A): inserted, on 10 July 1987, by section 2(2) of the Matrimonial Property Amendment Act 1987 (1987 No 151).
-- Section 28(7): added, on 1 February 2002, by [section 27(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87232) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 28(7): inserted, on 1 February 2002, by [section 27(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87232) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 28(7): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -2717,7 +2729,7 @@ shall have particular regard to the need to provide a home for any minor or depe
 - Section 28A: inserted, on 1 January 1984, by section 8 of the Matrimonial Property Amendment Act (No 2) 1983 (1983 No 145).
 - Section 28A(1): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 28A(1): amended, on 1 February 2002, by [section 28(1)(a)](../2001/5-property-relationships-amendment-act-2001.md#DLM87235) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 28A(3): added, on 1 February 2002, by [section 28(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87235) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 28A(3): inserted, on 1 February 2002, by [section 28(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87235) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 28A(3): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -2732,7 +2744,7 @@ shall have particular regard to the need to provide a home for any minor or depe
 
 <details><summary>Amendment history</summary>
 
-- Section 28B: substituted, on 1 February 2002, by [section 29](../2001/5-property-relationships-amendment-act-2001.md#DLM87236) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 28B: replaced, on 1 February 2002, by [section 29](../2001/5-property-relationships-amendment-act-2001.md#DLM87236) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -2898,7 +2910,7 @@ Where an application under this Act relates to any policy of assurance or insura
 
 <details><summary>Amendment history</summary>
 
-- Section 32: substituted, on 1 February 2002, by [section 35](../2001/5-property-relationships-amendment-act-2001.md#DLM87249) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 32: replaced, on 1 February 2002, by [section 35](../2001/5-property-relationships-amendment-act-2001.md#DLM87249) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 32(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 32(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 32(1)(b): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -2951,7 +2963,7 @@ Where an application under this Act relates to any policy of assurance or insura
 
 <details><summary>Amendment history</summary>
 
-- Section 33(3): substituted, on 1 February 2002, by [section 36(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM87253) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 33(3): replaced, on 1 February 2002, by [section 36(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM87253) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 33(3)(b): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 33(3)(c): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 33(3)(f): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -2962,7 +2974,7 @@ Where an application under this Act relates to any policy of assurance or insura
 - Section 33(4): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 33(4): amended, on 1 February 2002, by [section 36(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87253) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 33(5): amended, on 1 February 2002, by [section 36(3)](../2001/5-property-relationships-amendment-act-2001.md#DLM87253) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 33(7): added, on 1 January 1984, by section 9(2) of the Matrimonial Property Amendment Act (No 2) 1983 (1983 No 145).
+- Section 33(7): inserted, on 1 January 1984, by section 9(2) of the Matrimonial Property Amendment Act (No 2) 1983 (1983 No 145).
 - Section 33(7): amended, on 1 February 2002, by [section 36(4)](../2001/5-property-relationships-amendment-act-2001.md#DLM87253) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
@@ -2996,7 +3008,7 @@ Where application is made to the court for any order under any provision of this
 
 <details><summary>Amendment history</summary>
 
-- Section 35: substituted, on 18 May 2009, by [section 5](../2008/83-property-relationships-amendment-act-2008.md#DLM1303807) of the Property (Relationships) Amendment Act 2008 (2008 No 83).
+- Section 35: replaced, on 18 May 2009, by [section 5](../2008/83-property-relationships-amendment-act-2008.md#DLM1303807) of the Property (Relationships) Amendment Act 2008 (2008 No 83).
 
 </details>
 
@@ -3011,7 +3023,7 @@ Where application is made to the court for any order under any provision of this
 
 <details><summary>Amendment history</summary>
 
-- Section 35A: substituted, on 18 May 2009, by [section 6](../2008/83-property-relationships-amendment-act-2008.md#DLM1303809) of the Property (Relationships) Amendment Act 2008 (2008 No 83).
+- Section 35A: replaced, on 18 May 2009, by [section 6](../2008/83-property-relationships-amendment-act-2008.md#DLM1303809) of the Property (Relationships) Amendment Act 2008 (2008 No 83).
 
 </details>
 
@@ -3033,7 +3045,7 @@ In all proceedings under this Act, and whether by way of hearing in the first in
 
 <details><summary>Amendment history</summary>
 
-- Section 37(2): added, on 1 February 2002, by [section 40](../2001/5-property-relationships-amendment-act-2001.md#DLM87258) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 37(2): inserted, on 1 February 2002, by [section 40](../2001/5-property-relationships-amendment-act-2001.md#DLM87258) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 37(2): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -3081,8 +3093,8 @@ provided that, if the court thinks proper, it may order any party to refund to t
 
 - Section 38(2): amended, on 1 February 2002, by [section 42(a)](../2001/5-property-relationships-amendment-act-2001.md#DLM87261) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 38(2): amended, on 1 February 2002, by [section 42(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87261) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 38(4): substituted, on 1 July 1994, by section 4 of the Matrimonial Property Amendment Act 1994 (1994 No 45).
-- Section 38(4)(b): substituted, on 3 June 1998, by section 3 of the Matrimonial Property Amendment Act 1998 (1998 No 54).
+- Section 38(4): replaced, on 1 July 1994, by section 4 of the Matrimonial Property Amendment Act 1994 (1994 No 45).
+- Section 38(4)(b): replaced, on 3 June 1998, by section 3 of the Matrimonial Property Amendment Act 1998 (1998 No 54).
 
 </details>
 
@@ -3116,7 +3128,7 @@ provided that, if the court thinks proper, it may order any party to refund to t
 
 <details><summary>Amendment history</summary>
 
-- Section 39: substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 39: replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 39(6): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -3373,7 +3385,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 - Section 44C(2)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 44C(2)(c): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 44C(3)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 44C(4)(e): substituted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 44C(4)(e): replaced, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
 
@@ -3529,7 +3541,7 @@ provided that, notwithstanding anything in any enactment or in any instrument, n
 
 <details><summary>Amendment history</summary>
 
-- Section 47: substituted, on 1 February 2002, by [section 54](../2001/5-property-relationships-amendment-act-2001.md#DLM87294) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 47: replaced, on 1 February 2002, by [section 54](../2001/5-property-relationships-amendment-act-2001.md#DLM87294) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 47(1): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 47(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 47(3): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -3541,7 +3553,7 @@ provided that, notwithstanding anything in any enactment or in any instrument, n
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 February 2002, by [section 55](../2001/5-property-relationships-amendment-act-2001.md#DLM87296) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: replaced, on 1 February 2002, by [section 55](../2001/5-property-relationships-amendment-act-2001.md#DLM87296) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -3596,7 +3608,7 @@ As from the commencement of this Act, no restriction upon anticipation or aliena
 - Section 51(1): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 51(2): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 51(2): amended, on 1 February 2002, by [section 57](../2001/5-property-relationships-amendment-act-2001.md#DLM87299) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 51(5): added, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
+- Section 51(5): inserted, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
 
 </details>
 
@@ -3629,7 +3641,7 @@ Notwithstanding any enactment or rule of law, a minor who is or has been married
   - (ii) to the extent possible, the property order relating to the de facto relationship must be satisfied from the property that is attributable to that de facto relationship; and
   - (iii) to the extent that it is not possible to attribute all or any of the property to either the marriage or civil union or the de facto relationship, the property is to be divided in accordance with the contribution of the marriage or civil union and the de facto relationship to the acquisition of the property.
 
-(3) For the purposes of this section, a marriage and a de facto relationship are successive if the de facto relationship begins during the marriage, but after the spouses cease to live together as husband and wife.
+(3) For the purposes of this section, a marriage and a de facto relationship are successive if the de facto relationship begins during the marriage, but after the spouses cease to live together as a married couple.
 
 (3A) For the purposes of this section, a civil union and a de facto relationship are successive if the de facto relationship begins during the civil union, but after the civil union partners cease to live together as civil union partners.
 
@@ -3647,6 +3659,7 @@ Notwithstanding any enactment or rule of law, a minor who is or has been married
 - Section 52A(2)(b): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 52A(2)(b)(i): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 52A(2)(b)(iii): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 52A(3): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 52A(3A): inserted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -3698,16 +3711,16 @@ Notwithstanding any enactment or rule of law, a minor who is or has been married
 
 <details><summary>Amendment history</summary>
 
-- Section 53(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 53(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 53(1A): inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 53(2A): inserted, on 1 July 1994, by section 5 of the Matrimonial Property Amendment Act 1994 (1994 No 45).
 - Section 53(2A)(a): amended, on 1 February 2002, by [section 59(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM87504) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 53(2A)(ba): inserted, on 1 February 2002, by [section 59(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87504) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 53(2A)(ba): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 53(3): substituted, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
+- Section 53(3): replaced, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
 - Section 53(3): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
-- Section 53(3A): substituted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
-- Section 53(4): substituted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 53(3A): replaced, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 53(4): replaced, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 
 </details>
 
@@ -3775,7 +3788,7 @@ Notwithstanding any enactment or rule of law, a minor who is or has been married
 
 <details><summary>Amendment history</summary>
 
-- Section 55: substituted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 55: replaced, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 55(1)(ab): inserted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 55(2)(ab): inserted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
@@ -3789,7 +3802,7 @@ In the application of this Act to a spouse or partner who dies on or after 1 Feb
 
 <details><summary>Amendment history</summary>
 
-- Section 56: substituted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 56: replaced, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 56: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -3802,16 +3815,18 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 <details><summary>Amendment history</summary>
 
-- Section 57: substituted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 57: replaced, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 57: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
 
-### Death of spouse or partner Insolvent deceased spouse or partner
+### Death of spouse or partner
+
+### Insolvent deceased spouse or partner
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -3822,12 +3837,12 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 (1) If, had this Act not been passed, any property would have become vested in an appointee (within the meaning of [section 378(1)](../2006/55-insolvency-act-2006.md#DLM387733) of the Insolvency Act 2006) on an order being made under [section 379](../2006/55-insolvency-act-2006.md#DLM387746) of that Act to administer the estate of a deceased spouse or partner under [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of that Act, then that property (and no other property) becomes vested in an appointee as if this Act had not been passed.
 
-(2) If, had this Act not been passed, any property that is included in the estate of a deceased spouse or partner could have been dealt with in accordance with [section 31](../1969/52-administration-act-1969.md#DLM392842) of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629), then that property (and no other property) may be dealt with under that section as if this Act had not been passed.
+(2) If, had this Act not been passed, any property that is included in the estate of a deceased spouse or partner could have been dealt with in accordance with [section 31](../1969/52-administration-act-1969.md#DLM392842) of the Administration Act 1969, then that property (and no other property) may be dealt with under that section as if this Act had not been passed.
 
 <details><summary>Amendment history</summary>
 
-- Section 58: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 58(1): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 58: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 58(1): replaced, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 58(2): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -3857,8 +3872,8 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 <details><summary>Amendment history</summary>
 
-- Section 59: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 59(1)(a): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 59: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 59(1)(a): replaced, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 59(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 59(2): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 59(2)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -3872,7 +3887,7 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Heading: amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -3907,7 +3922,7 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 <details><summary>Amendment history</summary>
 
-- Section 60: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 60: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 60 heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 60(1)(a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 60(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -3922,7 +3937,7 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -3943,7 +3958,7 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 <details><summary>Amendment history</summary>
 
-- Section 61: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 61: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 61 heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 61(1): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 61(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -3977,7 +3992,7 @@ Nothing in this Act prevents a person from making an application under the [Law 
 
 <details><summary>Amendment history</summary>
 
-- Section 62: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 62: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 62(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 62(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 62(1)(a)(i): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -3997,7 +4012,7 @@ A surviving spouse or partner may not apply under this Act for a division of the
 
 <details><summary>Amendment history</summary>
 
-- Section 63: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 63: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 63 heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 63: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 63(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4017,7 +4032,7 @@ A surviving spouse or civil union partner may apply under this Act for a divisio
 
 <details><summary>Amendment history</summary>
 
-- Section 64: substituted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 64: replaced, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 64(a): amended, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Act 2007 (2007 No 36).
 
 </details>
@@ -4044,7 +4059,7 @@ A surviving spouse or civil union partner may apply under this Act for a divisio
 
 <details><summary>Amendment history</summary>
 
-- Section 65: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 65: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 65(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 65(2)(b)(ii): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 65(2)(c)(i): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4074,7 +4089,7 @@ A surviving spouse or civil union partner may apply under this Act for a divisio
 
 <details><summary>Amendment history</summary>
 
-- Section 66: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 66: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 66(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 66(2): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 66(3): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4092,7 +4107,7 @@ A surviving spouse or civil union partner may apply under this Act for a divisio
 
 <details><summary>Amendment history</summary>
 
-- Section 67: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 67: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 67(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -4107,7 +4122,7 @@ A surviving spouse or civil union partner may apply under this Act for a divisio
 
 <details><summary>Amendment history</summary>
 
-- Section 68: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 68: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 68(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -4135,7 +4150,7 @@ A surviving spouse or civil union partner may apply under this Act for a divisio
 
 <details><summary>Amendment history</summary>
 
-- Section 69: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 69: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 69(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 69(2)(a)(ii): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 69(2)(a)(iii): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4151,7 +4166,7 @@ The court may not set aside a choice of option under [section 69](#DLM442007) un
 
 <details><summary>Amendment history</summary>
 
-- Section 70: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 70: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 70: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -4160,7 +4175,7 @@ The court may not set aside a choice of option under [section 69](#DLM442007) un
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -4183,7 +4198,7 @@ whichever happens first.
 
 <details><summary>Amendment history</summary>
 
-- Section 71: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 71: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 71(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 71(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 71(2)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4197,7 +4212,7 @@ whichever happens first.
 (1) If a surviving spouse or partner chooses option A, the administrator or trustee of the estate of the deceased spouse or partner must not distribute any part of the estate before—
 
 - (a) the surviving spouse or partner applies for a division of relationship property under this Act; or
-- (b) the expiry of the period specified in [section 62(1)](#DLM441983) (or any extension of that period granted under [section 62(2)](#DLM441983)),—
+- (b) the expiry of the period specified in [section 62(1)](#DLM441983) (or any extension of that period granted under section 62(2)),—
 
 whichever happens first.
 
@@ -4205,7 +4220,7 @@ whichever happens first.
 
 <details><summary>Amendment history</summary>
 
-- Section 72: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 72: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 72(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 72(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
@@ -4234,7 +4249,7 @@ whichever happens first; and
 
 <details><summary>Amendment history</summary>
 
-- Section 73: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 73: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 73(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 73(3)(c): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
@@ -4261,7 +4276,7 @@ whichever happens first; and
 
 <details><summary>Amendment history</summary>
 
-- Section 74: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 74: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 74(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 74(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 74(1)(a)(iii): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4272,7 +4287,7 @@ whichever happens first; and
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -4287,7 +4302,7 @@ If the surviving spouse or partner chooses option A,—
 
 <details><summary>Amendment history</summary>
 
-- Section 75: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 75: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 75: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -4310,7 +4325,7 @@ If the surviving spouse or partner chooses option A,—
 
 <details><summary>Amendment history</summary>
 
-- Section 76: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 76: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 76(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 76(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 76(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4335,7 +4350,7 @@ If the surviving spouse or partner chooses option A,—
 
 <details><summary>Amendment history</summary>
 
-- Section 77: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 77: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 77 heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 77(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 77(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4363,7 +4378,7 @@ If the surviving spouse or partner chooses option A,—
 
 <details><summary>Amendment history</summary>
 
-- Section 78: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 78: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 78 heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 78(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 78(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4380,7 +4395,7 @@ If the surviving spouse or partner chooses option A,—
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -4398,7 +4413,7 @@ If the surviving spouse or partner chooses option A,—
 
 <details><summary>Amendment history</summary>
 
-- Section 79: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 79: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 79(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 79(1)(a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 79(1)(a): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4421,7 +4436,7 @@ If the surviving spouse or partner chooses option A,—
 
 <details><summary>Amendment history</summary>
 
-- Section 80: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 80: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 80(2)(a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 80(2)(a): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 80(2)(b): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4444,7 +4459,7 @@ If the surviving spouse or partner chooses option A,—
 
 <details><summary>Amendment history</summary>
 
-- Section 81: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 81: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 81 heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 81(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
@@ -4464,7 +4479,7 @@ If the surviving spouse or partner chooses option A,—
 
 <details><summary>Amendment history</summary>
 
-- Section 82: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 82: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 82 heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 82(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
@@ -4483,7 +4498,7 @@ If the surviving spouse or partner chooses option A,—
 
 <details><summary>Amendment history</summary>
 
-- Section 83: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 83: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 83(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 83(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 83(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4498,7 +4513,7 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 84: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 84: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 84: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -4522,7 +4537,7 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 85: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 85: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 85 heading: amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 85(1): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 85(2): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4547,7 +4562,7 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 86: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 86: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 86(1)(a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 86(1)(b): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 86(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4581,7 +4596,7 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 87: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 87: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 87 heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 87(1)(a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 87(2)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4594,14 +4609,14 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 #### 88 Who can apply
 
-(1) The following persons may apply for an order under [section 25(1)(a) or (b)](#DLM441455)  or an order or declaration under section [25(3)](#DLM441455):
+(1) The following persons may apply for an order under [section 25(1)(a) or (b)](#DLM441455)  or an order or declaration under section 25(3):
 
 - (a) the surviving spouse or partner:
 - (b) any person on whom conflicting claims in respect of property are made by the surviving spouse or partner and the personal representative of the deceased spouse or partner.
 
 (2) The personal representative of the deceased spouse or partner may, with the leave of the court, apply for an order under [section 25(1)(a)](#DLM441455). The court may grant leave only if it is satisfied that refusing leave would cause serious injustice.
 
-(3) The following persons may apply for an order under [section 25(1)(b)](#DLM441455) or an order or declaration under [section 25(3)](#DLM441455):
+(3) The following persons may apply for an order under [section 25(1)(b)](#DLM441455) or an order or declaration under section 25(3):
 
 - (a) the personal representative of the deceased spouse or partner:
 - (b) the Official Assignee in bankruptcy of the property of either spouse or partner:
@@ -4611,14 +4626,14 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 88: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 88: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 88(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 88(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 88(2): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 88(3)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 88(3)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
-- Section 88(3)(c): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Section 88(4): added, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
+- Section 88(3)(c): replaced, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 88(4): inserted, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
 
 </details>
 
@@ -4646,8 +4661,8 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 89: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 89(1): substituted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 89: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 89(1): replaced, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
 
@@ -4676,7 +4691,7 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 90: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 90: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 90(1)(a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 90(1)(a)(i): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 90(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4701,7 +4716,7 @@ All property acquired by the surviving spouse or partner after the death of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 91: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 91: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 91(1): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 91(2): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 91(3): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4719,7 +4734,7 @@ In [section 37(1)](#DLM441682), **any person having an interest in the property 
 
 <details><summary>Amendment history</summary>
 
-- Section 92: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 92: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 92: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -4732,7 +4747,7 @@ In [section 39(2)](#DLM441697), **any other person prejudicially affected** does
 
 <details><summary>Amendment history</summary>
 
-- Section 93: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 93: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 93: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 93: amended, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 
@@ -4765,7 +4780,7 @@ In [section 39(2)](#DLM441697), **any other person prejudicially affected** does
 
 <details><summary>Amendment history</summary>
 
-- Section 94: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 94: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 94 heading: amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 94(1)(a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 94(1)(b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -4778,7 +4793,7 @@ In [section 39(2)](#DLM441697), **any other person prejudicially affected** does
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -4792,7 +4807,7 @@ In [section 39(2)](#DLM441697), **any other person prejudicially affected** does
 
 <details><summary>Amendment history</summary>
 
-- Section 95: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 95: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 95(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 95(2): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
@@ -4804,7 +4819,7 @@ In [section 39(2)](#DLM441697), **any other person prejudicially affected** does
 
 <details><summary>Amendment history</summary>
 
-- Part 9: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Part 9: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -4812,7 +4827,7 @@ In [section 39(2)](#DLM441697), **any other person prejudicially affected** does
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -4840,7 +4855,7 @@ the proceedings continue under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 96: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 96: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -4853,7 +4868,7 @@ the proceedings continue under this Act.
 - (a) proceedings were commenced on or after 1 February 1977 and before 1 February 2002; and
 - (b) the hearing of the proceedings commenced before 1 February 2002,—
 
-the proceedings continue as if the [Property (Relationships) Amendment Act 2001](../2001/5-property-relationships-amendment-act-2001.md#DLM86487) had not been passed, unless the parties agree to the proceedings being continued under this Act as amended by the [Property (Relationships) Amendment Act 2001](../2001/5-property-relationships-amendment-act-2001.md#DLM86487).
+the proceedings continue as if the [Property (Relationships) Amendment Act 2001](../2001/5-property-relationships-amendment-act-2001.md#DLM86487) had not been passed, unless the parties agree to the proceedings being continued under this Act as amended by the Property (Relationships) Amendment Act 2001.
 
 (2) If—
 
@@ -4890,7 +4905,7 @@ the proceedings continue under this Act, as if this Act had not been amended by 
 
 <details><summary>Amendment history</summary>
 
-- Section 97: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 97: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -4914,7 +4929,7 @@ the proceedings continue under this Act, as if this Act had not been amended by 
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Heading: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -4930,7 +4945,7 @@ the proceedings continue under this Act, as if this Act had not been amended by 
 
 <details><summary>Amendment history</summary>
 
-- Section 98: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 98: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -4942,7 +4957,7 @@ The death of a spouse or de facto partner does not affect the validity or effect
 
 <details><summary>Amendment history</summary>
 
-- Section 99: added, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 99: inserted, on 1 February 2002, by [section 61](../2001/5-property-relationships-amendment-act-2001.md#DLM87507) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
 
@@ -4982,91 +4997,23 @@ The death of a spouse or de facto partner does not affect the validity or effect
 
 </details>
 
-**Property (Relationships) Amendment Act 2001**
-
-2001-04-03
-
-see section 2
-
-<a id="DLM4207100"></a>
-
-#### 1 Title
-
-(1) This Act is the [Property (Relationships) Amendment Act 2001](../2001/5-property-relationships-amendment-act-2001.md#DLM86487).
-
-(2) In this Act, the Act that was previously called the Matrimonial Property Act 1976 is called “the principal Act”.
-
-<a id="DLM4207103"></a>
-
-#### 2 Commencement
-
-Except as provided in sections 21(2), 64(5), and 64(7), this Act comes into force on 1 February 2002.
-
-<a id="DLM4207107"></a>
-
-#### 3 Purposes
-
-The purposes of this Act are—
-
-- (a) to rename the principal Act as the Property (Relationships) Act 1976; and
-- (b) to amend the principal Act so that it applies to the division of the property of married couples when one of them dies; and
-- (c) to make certain other amendments to the principal Act; and
-- (d) to extend the property division regime in the principal Act so that it applies to the division of the relationship property of couples who have lived in a de facto relationship, when they separate or one of them dies.
-
-<a id="DLM4207109"></a>
-
-#### 21 New Part 6 substituted
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) This section comes into force on 1 August 2001.
-
-(3) For the purposes of applying Part 6 of the principal Act during the period beginning on 1 August 2001 and ending with the close of 31 January 2002, all terms used in that Part have the meanings given to them in sections 2 to 2D of the principal Act (as substituted by section 8) as if section 8 were in force during that period.
-
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Property (Relationships) Act 1976. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Property (Relationships) Act 1976 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -5110,4 +5057,4 @@ Family Courts Act 1980 (1980 No 161): [section 17(1)](../1980/161-family-courts-
 
 District Courts Amendment Act 1979 (1979 No 125): [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
-Judicature Amendment At 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
