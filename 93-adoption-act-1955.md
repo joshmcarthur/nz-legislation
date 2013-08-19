@@ -9,17 +9,17 @@ assent: "1955-10-27"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 19 August 2013
 
 **Assent:** 27 October 1955
 
 **Commencement:** 27 October 1955
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -47,7 +47,7 @@ In this Act, unless the context otherwise requires,—
 
 **adoption order** means an adoption order made under this Act; and does not include an interim order
 
-**adoptive parent** means any person who adopts a child in accordance with an adoption order; and, in the case of an order made in favour of a husband and wife on their joint application, means both the husband and wife; but does not include a spouse who merely consents to an adoption
+**adoptive parent** means any person who adopts a child in accordance with an adoption order; and, in the case of an order made in favour of a married couple on their joint application, means both the spouses; but does not include a spouse who merely consents to an adoption
 
 **chief executive** means the chief executive of the department
 
@@ -89,6 +89,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 **adoption order**: amended, on 24 September 1965, by section 5(2) of the Adoption Amendment Act 1965 (1965 No 32).
 - Section 2 **adoption order**: amended, on 1 April 1963, by [section 2(a)](../1962/134-adoption-amendment-act-1962.md#DLM341182) of the Adoption Amendment Act 1962 (1962 No 134).
+- Section 2 **adoptive parent**: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2 **chief executive**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **child**: amended, on 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970 (1970 No 137).
 - Section 2 **child welfare officer**: repealed, on 1 April 1972, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
@@ -203,7 +204,7 @@ provided that, where application to the court for an adoption order is made befo
 (2) The persons whose consents to any such order in respect of any child are required as aforesaid, unless they are dispensed with by the court under [section 8](#DLM293149), shall be—
 
 - (a) the parents and guardians of the child as provided in subsections (3) to (5); and
-- (b) the spouse of the applicant in any case where the application is made by either a husband or a wife alone.
+- (b) the spouse of the applicant in any case where the application is made by either spouse alone.
 
 (3) The parents and guardians whose consents to any such order in respect of any child are required as aforesaid, unless they are dispensed with by the court under [section 8](#DLM293149), shall be,—
 
@@ -243,6 +244,7 @@ provided also that nothing in this subsection shall relieve the parent from any 
 
 <details><summary>Amendment history</summary>
 
+- Section 7(2)(b): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 7(3)(a): replaced, on 1 January 1970, by [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030) of the Status of Children Act 1969 (1969 No 18).
 - Section 7(3)(a): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 7(3)(b): replaced, on 1 January 1970, by [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030) of the Status of Children Act 1969 (1969 No 18).
@@ -512,7 +514,7 @@ Adoption Act 1950 s 6(4) (UK)
 
 - (a) the adopted child shall be deemed to become the child of the adoptive parent, and the adoptive parent shall be deemed to become the parent of the child, as if the child had been born to that parent in lawful wedlock:
 
-  provided that, where the adopted child is adopted by his mother either alone or jointly with her husband, the making of the adoption order shall not prevent the making of an affiliation order or maintenance order, or of an application for an affiliation order or maintenance order, in respect of the child:
+  provided that, where the adopted child is adopted by his mother either alone or jointly with her spouse, the making of the adoption order shall not prevent the making of an affiliation order or maintenance order, or of an application for an affiliation order or maintenance order, in respect of the child:
 
 - (b) the adopted child shall be deemed to cease to be the child of his existing parents (whether his natural parents or his adoptive parents under any previous adoption), and the existing parents of the adopted child shall be deemed to cease to be his parents, and any existing adoption order in respect of the child shall be deemed to be discharged under [section 20](#DLM293308):
 
@@ -526,7 +528,7 @@ Adoption Act 1950 s 6(4) (UK)
 - (h) any existing appointment as guardian of the adopted child shall cease to have effect:
 - (i) any affiliation order or maintenance order in respect of the adopted child and any agreement (not being in the nature of a trust) which provides for payments for the maintenance of the adopted child shall cease to have effect:
 
-  provided that, where the adopted child is adopted by his mother either alone or jointly with her husband, the order or agreement shall not cease to have effect by reason of the making of the adoption order:
+  provided that, where the adopted child is adopted by his mother either alone or jointly with her spouse, the order or agreement shall not cease to have effect by reason of the making of the adoption order:
 
   provided also that nothing in this paragraph shall prevent the recovery of any arrears which are due under any order or agreement at the date on which it ceases to have effect as aforesaid.
 
@@ -551,10 +553,12 @@ provided that,—
 - Section 16(1): replaced, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 16(1A): inserted, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 16(1B): inserted, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
+- Section 16(2)(a) proviso: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 16(2)(b) proviso: amended, on 26 April 2005, by [section 40(1)](../2004/102-civil-union-act-2004.md#DLM323476) of the Civil Union Act 2004 (2004 No 102).
 - Section 16(2)(e): replaced, on 1 January 1978, by [section 30(2)](../1977/61-citizenship-act-1977.md#DLM444037) of the Citizenship Act 1977 (1977 No 61).
 - Section 16(2)(f) proviso: repealed, on 1 January 1981, by [section 14(2)](../1976/17-domicile-act-1976.md#DLM438780) of the Domicile Act 1976 (1976 No 17).
 - Section 16(2)(g): repealed, on 1 January 1981, by [section 14(2)](../1976/17-domicile-act-1976.md#DLM438780) of the Domicile Act 1976 (1976 No 17).
+- Section 16(2)(i) proviso: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 16(4): inserted, on 1 July 1992, by [section 243](../1991/142-child-support-act-1991.md#DLM257701) of the Child Support Act 1991 (1991 No 142).
 - Section 16(5): inserted, on 1 July 1992, by [section 243](../1991/142-child-support-act-1991.md#DLM257701) of the Child Support Act 1991 (1991 No 142).
 - Section 16(6): inserted, on 1 July 1992, by [section 243](../1991/142-child-support-act-1991.md#DLM257701) of the Child Support Act 1991 (1991 No 142).
@@ -1100,50 +1104,23 @@ The enactments specified in [Schedule 1](#DLM293344) are hereby amended in the m
 
 *Amendment(s) incorporated in the [Act(s)](../1951/81-statutes-amendment-act-1951.md#DLM265526)*.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Adoption Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Adoption Act 1955 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
