@@ -9,17 +9,17 @@ assent: "1964-11-11"
 
 # Joint Family Homes Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 19 August 2013
 
 **Assent:** 11 November 1964
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -53,7 +53,7 @@ In this Act, unless the context otherwise requires,—
 
 **flat-owning company** means a flat-owning company within the meaning of [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
 
-**husband and wife**, in relation to any settled property, means the husband and wife on whom the property is settled under this Act
+**husband and wife**, in relation to any settled property, means the husband and wife on whom the property is settled under this Act; and every reference in this Act to a husband and wife must be taken to include any 2 people (of any sex) who are married
 
 **joint family home** means any land settled as a joint family home under this Act
 
@@ -88,12 +88,13 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 2 **constitution**: inserted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 2 **flat-owning company**: substituted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 **flat-owning company**: replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 **husband and wife**: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2 **land**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 **registered proprietor**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 **relative shares**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 **share certificate**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 2 **share register**: added, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 **share register**: inserted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 
 </details>
 
@@ -123,7 +124,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 3(2A): inserted, on 6 October 1965, by section 2 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
-- Section 3(3): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 3(3): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -148,12 +149,12 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1): substituted, on 8 November 1974, by [section 2(1)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430492) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 4(1): replaced, on 8 November 1974, by [section 2(1)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430492) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 4(1A): inserted, on 8 November 1974, by [section 2(1)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430492) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 4(3): added, on 6 October 1965, by section 3 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
+- Section 4(3): inserted, on 6 October 1965, by section 3 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
 - Section 4(3): amended, on 8 November 1974, by [section 2(2)(a)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430492) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 4(3): amended, on 8 November 1974, by [section 2(2)(b)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430492) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 4(4): added, on 8 November 1974, by [section 2(3)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430492) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 4(4): inserted, on 8 November 1974, by [section 2(3)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430492) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 
 </details>
 
@@ -195,8 +196,8 @@ provided that no such extension shall be granted unless the application for exte
 <details><summary>Amendment history</summary>
 
 - Section 5(1) proviso paragraph (d): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 5(1) proviso paragraph (e): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 5(1) proviso paragraph (f): added, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) proviso paragraph (e): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) proviso paragraph (f): inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(4): amended, on 8 November 1974, by [section 3(1)(a)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430493) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 5(4): amended, on 8 November 1974, by [section 3(1)(b)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430493) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 5(4A): inserted, on 8 November 1974, by [section 3(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430493) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
@@ -258,11 +259,11 @@ provided that no such extension shall be granted unless the application for exte
 - Section 7(1): amended, on 8 November 1974, by [section 4(a)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430494) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 7(1)(c): amended, on 15 November 1968, by section 2(1)(a) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
 - Section 7(1)(c): amended, on 15 November 1968, by section 2(1)(b) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
-- Section 7(2): added (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
+- Section 7(2): inserted (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
 - Section 7(2): amended, on 8 November 1974, by [section 4(b)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430494) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 7(2): amended, on 8 November 1974, by [section 4(c)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430494) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 7(2)(b): amended, on 8 November 1974, by [section 4(d)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430494) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 7(3): added (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
+- Section 7(3): inserted (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
 
 </details>
 
@@ -297,11 +298,11 @@ provided that no such extension shall be granted unless the application for exte
 - Section 8(1): amended, on 15 November 1968, by section 2(2) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
 - Section 8(1)(a): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(1)(b): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 8(1)(c): substituted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 8(2): substituted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(1)(c): replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(2): replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(3): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(3A): inserted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 8(4): substituted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(4): replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 8(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -359,8 +360,8 @@ provided that no such extension shall be granted unless the application for exte
 - Section 9(1): amended, on 15 November 1968, by section 2(3) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
 - Section 9(1)(a): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 9(1)(a): amended, on 15 November 1968, by section 2(3) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
-- Section 9(2)(d) first proviso subparagraph (iii): substituted, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 9(2)(d) second proviso: inserted, on 8 November 1974 (applying with respect to any interest that a husband and wife or either of them may have in a joint family home, whether the home is settled before or after the commencement of the Joint Family Homes Amendment Act 1974), by [section 5(1)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430495) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 9(2)(d) first proviso subparagraph (iii): replaced, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 9(2)(d) second proviso: inserted, on 8 November 1974 (applying with respect to any interest that a husband and wife or either of them may have in a joint family home, whether the home is settled before or after that date), by [section 5(1)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430495) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 9(2)(d) second proviso: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 9(2)(d) third proviso: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
@@ -418,16 +419,16 @@ provided that no such extension shall be granted unless the application for exte
 
 - Section 10(1)(c): amended, on 8 November 1974, by [section 6(1)(a)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430496) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 10(1)(c): amended, on 8 November 1974, by [section 6(1)(b)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430496) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 10(2A): inserted, on 20 October 1972 (applying to any court order referred to in this subsection whether made before or after the commencement of the Joint Family Homes Amendment Act 1972), by section 2(1) of the Joint Family Homes Amendment Act 1972 (1972 No 126).
+- Section 10(2A): inserted, on 20 October 1972 (applying to any court order referred to in this subsection whether made before or after that date), by section 2(1) of the Joint Family Homes Amendment Act 1972 (1972 No 126).
 - Section 10(2A): amended, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 10(2A): amended, on 1 January 1984, by section 12 of the Matrimonial Property Amendment Act (No 2) 1983 (1983 No 145).
+- Section 10(2A): amended, on 1 January 1984, by section 12 of the Property (Relationships) Amendment Act (No 2) 1983 (1983 No 145).
 - Section 10(2B): inserted, on 20 October 1972, by section 2(1) of the Joint Family Homes Amendment Act 1972 (1972 No 126).
 - Section 10(2C): inserted, on 20 October 1972, by section 2(1) of the Joint Family Homes Amendment Act 1972 (1972 No 126).
 - Section 10(3)(b): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 10(3)(c): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 10(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 10(8): added, on 8 November 1974, by [section 6(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430496) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 10(9): added, on 8 November 1974, by [section 6(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430496) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 10(8): inserted, on 8 November 1974, by [section 6(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430496) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 10(9): inserted, on 8 November 1974, by [section 6(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430496) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 
 </details>
 
@@ -461,7 +462,7 @@ the property shall, without transfer or conveyance but subject to all mortgages,
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 8 November 1974, by [section 7(1)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430497) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 11: replaced, on 8 November 1974, by [section 7(1)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430497) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 
 </details>
 
@@ -486,7 +487,7 @@ the property shall, without transfer or conveyance but subject to all mortgages,
 
 <details><summary>Amendment history</summary>
 
-- Section 12(2): substituted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 12(2): replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 12(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -549,7 +550,7 @@ The provisions of section 124 of the Companies Act 1955, or [section 91](../1993
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 13: replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 
 </details>
 
@@ -627,16 +628,16 @@ provided that no sale of any settled property for default in complying with any 
 - Section 16(1)(b) proviso: amended, on 8 November 1974, by [section 9(1)(b)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 16(2)(a): amended, on 8 November 1974, by [section 9(1)(c)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 16(2)(b): substituted, on 8 November 1974, by [section 9(3)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 16(2)(c): added, on 8 November 1974, by [section 9(3)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(2)(b): replaced, on 8 November 1974, by [section 9(3)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(2)(c): inserted, on 8 November 1974, by [section 9(3)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(2)(c) proviso: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 16(3)(a): substituted, on 8 November 1974, by [section 9(4)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(3)(a): replaced, on 8 November 1974, by [section 9(4)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(3)(a): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 16(3)(b): substituted, on 8 November 1974, by [section 9(4)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(3)(b): replaced, on 8 November 1974, by [section 9(4)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(3)(b)(i) proviso: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 16(5): added, on 8 November 1974, by [section 9(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(5): inserted, on 8 November 1974, by [section 9(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(5): amended, on 12 December 2002, pursuant to [clause 3](../../../secondary-legislation/pco-drafted/2002/364-joint-family-homes-specified-sum-order-2002.md#DLM169415) of the Joint Family Homes (Specified Sum) Order 2002 (SR 2002/364).
-- Section 16(6): added, on 8 November 1974, by [section 9(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(6): inserted, on 8 November 1974, by [section 9(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430499) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 
 </details>
 
@@ -746,10 +747,10 @@ provided that, instead of requiring the court to appoint a valuer, the persons c
 
 - Section 20(1): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 20(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 20(2): substituted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
-- Section 20(3): substituted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 20(2): replaced, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 20(3): replaced, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 20(4): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
-- Section 20(5): substituted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 20(5): replaced, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 20(5A): inserted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 20(5B): inserted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 
@@ -778,7 +779,7 @@ provided that, instead of requiring the court to appoint a valuer, the persons c
 
 <details><summary>Amendment history</summary>
 
-- Section 21: substituted, on 8 November 1974 (with subsection (2) applying with respect to any settlement under this Act where the settlement of any immediately preceding settlement is cancelled on or after the commencement of the Joint Family Homes Amendment Act 1974), by [section 11(1)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430701) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 21: replaced, on 8 November 1974 (with subsection (2) applying with respect to any settlement under this Act where the settlement of any immediately preceding settlement is cancelled on or after that date), by [section 11(1)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430701) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 
 </details>
 
@@ -900,50 +901,23 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### Joint Family Homes Amendment Act 1960 (1960 No 67)
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Joint Family Homes Act 1964. It incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Joint Family Homes Act 1964 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -965,7 +939,7 @@ Land Transfer Amendment Act 1993 (1993 No 124): [section 4](https://github.com/j
 
 Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
-Matrimonial Property Amendment Act (No 2) 1983 (1983 No 145): section 12
+Property (Relationships) Amendment Act (No 2) 1983 (1983 No 145): section 12
 
 District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
