@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 19 August 2013
 
 **Assent:** 4 December 1964
 
@@ -5614,7 +5614,7 @@ Where any applicant for a benefit dies before the completion of the investigatio
 For the purposes of determining any application for any benefit, or of reviewing any benefit already granted, or of determining the rate of any benefit, or of the granting of any payment of a funeral grant under [section 61DB](#DLM362709) or of any welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476), or of assessing the financial means of any person under [section 69FA](#DLM363393) or [Part 4](#DLM366044) the chief executive may in the chief executive's discretion—
 
 - (a) regard as single any applicant or beneficiary who is married or in a civil union but is living apart from his or her spouse or partner:
-- (b) regard as husband and wife any man and woman who, not being legally married or in a civil union, have entered into a relationship in the nature of marriage—
+- (b) regard as married any 2 people who, not being legally married or in a civil union, have entered into a relationship in the nature of marriage—
 
 and may determine a date on which they shall be regarded as having commenced to live apart or a date on which they shall be regarded as having entered into such a relationship, as the case may be, and may then in the chief executive's discretion grant a benefit, refuse to grant a benefit, or terminate, reduce, or increase any benefit already granted, from that date accordingly.
 
@@ -5627,6 +5627,7 @@ and may determine a date on which they shall be regarded as having commenced to 
 - Section 63: amended, on 1 August 1991, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 63: amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 63(a): replaced, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 63(b): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 63(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
@@ -12194,7 +12195,7 @@ In this Part, **date of means assessment** means,—
 
 #### 151 Conjugal status for purpose of means assessment
 
-(1) The chief executive's discretion under [section 63](#DLM363101) to regard certain people as husband and wife, or as single, and to determine the date on which they may be so regarded, applies for the purposes of this Part to a resident assessed as requiring care as if the resident were an applicant for a benefit.
+(1) The chief executive's discretion under [section 63](#DLM363101) to regard certain people as married, or as single, and to determine the date on which they may be so regarded, applies for the purposes of this Part to a resident assessed as requiring care as if the resident were an applicant for a benefit.
 
 (2) The chief executive may not determine that, for the purposes of this Part, a person is single by reason only that the person or his or her spouse or partner—
 
@@ -12204,6 +12205,7 @@ In this Part, **date of means assessment** means,—
 <details><summary>Amendment history</summary>
 
 - Section 151: inserted, on 1 July 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 151(1): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 
 </details>
 
@@ -16154,6 +16156,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [section 161](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166175)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/189-social-security-long-term-residential-care-amendment-regulations-no-2-2013.md) (SR 2013/189)
+
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
 [Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) (2013 No 13)
 
