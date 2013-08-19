@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 19 August 2013
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -19,9 +19,9 @@ assent: "1995-03-31"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -1024,7 +1024,13 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 
 (1) Subject to subsection (2), where there is deposited with the Registrar-General a declaration issued under [section 28](#DLM364150) or [section 29](#DLM364151) that relates to a person whose birth has been registered or is later registered, the Registrar-General shall, on payment of the prescribed fee (if any), include in the information relating to the birth recorded under this Act or a former Act information that the person is a person of the nominated sex.
 
-(2) The Registrar-General shall not at any time act under subsection (1) if the person concerned is then lawfully married to a person of the nominated sex.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): repealed, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+
+</details>
 
 <a id="DLM364154"></a>
 
@@ -1454,15 +1460,15 @@ Except as provided in [sections 56](#DLM364194), [57](#DLM364195), and [58](#DLM
 
 - (a) forthwith after solemnising a marriage,—
   - (i) enter on both forms provided under [section 24](../1955/92-marriage-act-1955.md#DLM292310) of the Marriage Act 1955 with the licence for the marriage the prescribed information relating to the marriage; and
-  - (ii) ensure that both forms are signed by the husband, the wife, the celebrant, and 2 witnesses to the solemnisation; and
+  - (ii) ensure that both forms are signed by each spouse, the celebrant, and 2 witnesses to the solemnisation; and
   - (iii) give one form to the parties; and
 - (b) within 10 days of solemnising the marriage, give, send, or post the other form to a Registrar.
 
 (2) If a marriage has been solemnised in accordance with the marriage regulations of the religious Society of Friends (commonly called Quakers) or, as the case may require, in accordance with the rules and procedures of an exempt religious body,—
 
-- (a) the husband and wife must, immediately after the solemnisation,—
+- (a) each spouse must, immediately after the solemnisation,—
   - (i) enter on both forms provided under [section 24](../1955/92-marriage-act-1955.md#DLM292310) of the Marriage Act 1955 with the licence for the marriage the prescribed information relating to the marriage; and
-  - (ii) ensure that both forms are signed by the husband, the wife, and 2 witnesses to the solemnisation; and
+  - (ii) ensure that both forms are signed by each spouse and 2 witnesses to the solemnisation; and
   - (iii) ensure that 1 form is given, sent, or posted to the registering officer of the Society of Friends or, as the case may require, the registering officer of the exempt religious body; and
 - (b) as soon as is practicable after receiving a form under paragraph (a)(iii) or subsection (4), the registering officer of the Society of Friends or, as the case may require, the registering officer of the exempt religious body must give, send, or post it to a Registrar.
 
@@ -1472,7 +1478,7 @@ Except as provided in [sections 56](#DLM364194), [57](#DLM364195), and [58](#DLM
 
 - (a) forthwith after the solemnisation,—
   - (i) make and keep a record of information relating to the marriage on the form for the time being supplied with licences under [section 24](../1955/92-marriage-act-1955.md#DLM292310) of the Marriage Act 1955, or in a form as nearly as possible in accordance with that form; and
-  - (ii) ensure that the record and 2 copies of it are signed by the husband, the wife, the person, and 2 witnesses to the solemnisation; and
+  - (ii) ensure that the record and 2 copies of it are signed by each spouse, the person, and 2 witnesses to the solemnisation; and
   - (iii) give one copy to the parties; and
 - (b) as soon as is practicable after the solemnisation, send or post the other copy to the Registrar-General.
 
@@ -1482,8 +1488,12 @@ Except as provided in [sections 56](#DLM364194), [57](#DLM364195), and [58](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 55(1)(a)(ii): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 55(2): substituted, on 1 January 2002, by [section 46](../2001/96-human-rights-amendment-act-2001.md#DLM122523) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 55(2)(a): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 55(2)(a)(ii): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 55(2A): inserted, on 1 January 2002, by [section 46](../2001/96-human-rights-amendment-act-2001.md#DLM122523) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 55(3)(a)(ii): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 
 </details>
 
@@ -2797,11 +2807,12 @@ has and may exercise and perform all the powers, functions, and duties of the Re
 
 (1) If a Registrar is satisfied (on reasonable grounds) after making any inquiries under [section 82](#DLM364762) that seem appropriate, that information in respect of a birth, death, marriage, civil union, or name change is or is likely to be incorrect, he or she must decline to record the information.
 
-(2) This section overrides anything in this Act to the contrary and is in addition to the powers of the Registrar-General under [sections 24(2), 24(3)(b)](#DLM364143), [25(b)](#DLM364145), [30(2)](#DLM364153), and [31](#DLM364154).
+(2) This section overrides anything in this Act to the contrary and is in addition to the powers of the Registrar-General under [sections 24(2), 24(3)(b)](#DLM364143), [25(b)](#DLM364145), and [31](#DLM364154).
 
 <details><summary>Amendment history</summary>
 
 - Section 83: substituted, on 24 January 2009, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 83(2): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 
 </details>
 
@@ -3365,52 +3376,25 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 
 *Amendment(s) incorporated in the [Act(s)](../1969/18-status-of-children-act-1969.md#DLM390653)*.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 Education Amendment Act 2013 (2013 No 34): [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
+
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
 [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) (2013 No 3)
 
