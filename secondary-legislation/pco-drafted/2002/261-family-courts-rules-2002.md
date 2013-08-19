@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 19 August 2013
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 16th day of September 2002
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the Ministry of Justice.
 
@@ -9411,33 +9411,51 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 ###### (Front page—Form A 1)
 
-We (*or* I), \[*full name(s)*\], of \[*address*\], \[*occupation*\], will apply to the Family Court at \[*place*\] on \[*to be filled in by the Registrar*\] \[*date*\], \[*time*\], to adopt \[\**full name*\] a \[*sex*\] child, born at \[*place*\] on \[*date*\].
+- (1) We/I\*, \[*full name(s), address, occupation*\], will apply to the Family Court at \[*place, date, time*\] to adopt \[*full name*\]†, a \[*sex*\] child, born at \[*place, date*\].
 
-|  |
-| --- |
-| \*Name may be omitted if applicants so wish. |
+  |  |
+  | --- |
+  | \*Select one. |
+  | †Name may be omitted if applicants wish. |
 
-We desire that on the making of the adoption order the names of the child will be \[*full name*\].
+- (2) We/I\* desire that on the making of the adoption order the names of the child will be \[*full name*\].
 
-The following information is submitted for the purposes of re-registration of the birth:
+  |  |
+  | --- |
+  | \*Select one. |
 
-- Age of male applicant at date of child's birth:  \_\_\_\_
-- Birthplace of male applicant:  \_\_\_\_
-- Age of female applicant at date of child's birth:  \_\_\_\_
-- Birthplace of female applicant:  \_\_\_\_
-- Maiden surname of female applicant:  \_\_\_\_
+- (3) The following information is submitted for the purposes of re-registration of the birth:\*
 
-\*We (\*do not) desire that the words “adoptive parent(s)” appear on the face of any certified copy of the entry of birth of the child after the birth has been re-registered.
+  |  |  |
+  | --- | --- |
+  | Name applicant is known by: | Name applicant is known by: |
+  | Name on applicant's birth certificate (if different): | Name on applicant's birth certificate (if different): |
+  | Age of applicant at date of child's birth: | Age of applicant at date of child's birth: |
+  | Birthplace of applicant: | Birthplace of applicant: |
 
-|  |
-| --- |
-| \*Delete if inapplicable. |
+  |  |
+  | --- |
+  | \*Complete both columns if more than 1 applicant. |
 
-Dated at \[*place*, \[*date*\]
+- (4) We/I\* do/do not\* desire that the words “adoptive parent(s)” appear on the face of any certified copy of the entry of birth of the child after the birth has been re-registered.
 
-\_\_\_\_ <br>Signature
+  |  |
+  | --- |
+  | \*Select one. |
 
-\_\_\_\_ <br>Signature
+Signed at \[*place*\] on \[*date*\]
+
+Signature of applicant:
+
+\_\_\_\_
+
+Signature of applicant:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form A 3: replaced, on 19 August 2013, by [rule 4(1)](../2013/300-family-courts-amendment-rules-no-2-2013.md#DLM5350808) of the Family Courts Amendment Rules (No 2) 2013 (SR 2013/300).
+
+</details>
 
 <a id="DLM2512503"></a>
 
@@ -9477,7 +9495,7 @@ On the making of an adoption order,—
 - (a) the child is deemed for all purposes and as regards all relationships to become a child of the adoptive parents:
 - (b) rights of guardianship and existing relationships in respect of the child cease except for the very special purpose of determining forbidden relationships in connection with marriage or civil union and with the crime of incest:
 - (c) rights in respect of property and succession to property are determined according to the relationships created by the adoption, but property rights acquired before the adoption are not affected:
-- (d) any paternity order or maintenance order or agreement that provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except if the child is adopted by the mother or by the mother and her husband. However, if the child is adopted by the mother or by the mother and her husband, the adoption does not prevent the making of any paternity order or maintenance order that could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order:
+- (d) any paternity order or maintenance order or agreement that provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except if the child is adopted by the mother or by the mother and her spouse. However, if the child is adopted by the mother or by the mother and her spouse, the adoption does not prevent the making of any paternity order or maintenance order that could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order:
 - (e) the domicile of the child is changed to that of the adoptive parents, but the child's race and nationality are not affected:
 - (f) the child must be treated as a New Zealand citizen by birth if at least one of the adoptive parents is a New Zealand citizen.
 
@@ -9489,6 +9507,7 @@ I certify that, before \[*full name(s)*\] signed the consent set out above, I fu
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form A 4: amended, on 19 August 2013, by [rule 4(2)](../2013/300-family-courts-amendment-rules-no-2-2013.md#DLM5350808) of the Family Courts Amendment Rules (No 2) 2013 (SR 2013/300).
 - Schedule 2 form A 4: amended, on 1 July 2005, by [rule 32(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 2 form A 4: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -9532,7 +9551,7 @@ On the making of an adoption order,—
 - (a) the child is deemed for all purposes and as regards all relationships to become a child of the adoptive parents:
 - (b) rights of guardianship and existing relationships in respect of the child cease except for the very special purpose of determining forbidden relationships in connection with marriage or civil union and with the crime of incest:
 - (c) rights in respect of property and succession to property are determined according to the relationships created by the adoption, but property rights acquired before the adoption are not affected:
-- (d) any paternity order or maintenance order or agreement that provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except if the child is adopted by the mother or by the mother and her husband. However, if the child is adopted by the mother or by the mother and her husband, the adoption does not prevent the making of any paternity order or maintenance order that could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order:
+- (d) any paternity order or maintenance order or agreement that provides for maintenance of the child, if made before the adoption order, ceases to have any effect except as to arrears owing and except if the child is adopted by the mother or by the mother and her spouse. However, if the child is adopted by the mother or by the mother and her spouse, the adoption does not prevent the making of any paternity order or maintenance order that could previously have been made or prevent the mother from making an application for a paternity order or a maintenance order:
 - (e) the domicile of the child is changed to that of the adoptive parents, but the child's race and nationality are not affected:
 - (f) the child must be treated as a New Zealand citizen by birth if at least one of the adoptive parents is a New Zealand citizen.
 
@@ -9544,6 +9563,7 @@ I certify that, before \[*full name(s)*\] signed the consent set out above, I fu
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form A 5: amended, on 19 August 2013, by [rule 4(3)](../2013/300-family-courts-amendment-rules-no-2-2013.md#DLM5350808) of the Family Courts Amendment Rules (No 2) 2013 (SR 2013/300).
 - Schedule 2 form A 5: amended, on 1 July 2005, by [rule 32(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326650) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 2 form A 5: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -15550,7 +15570,7 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], **swear** (*or* **affirm
 
 ###### Living apart
 
-[Section 40](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40407) of the Family Proceedings Act 1980 allows you to say that you have lived apart for 2 years even if you have come together as husband and wife, or as civil union partners, for some periods within that 2 years. This section applies if you have come together as husband and wife, or as civil union partners, for up to 3 months in total and if your purpose in coming together was to try to resume your marriage or civil union.
+[Section 40](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40407) of the Family Proceedings Act 1980 allows you to say that you have lived apart for 2 years even if you have come together as a married couple, or as civil union partners, for some periods within that 2 years. This section applies if you have come together as a married couple, or as civil union partners, for up to 3 months in total and if your purpose in coming together was to try to resume your marriage or civil union.
 
 ###### Documents
 
@@ -15569,6 +15589,7 @@ When you have completed this affidavit, these are the documents you must file:
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 12 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 6 form FP 12: amended, on 19 August 2013, by [rule 5(1)](../2013/300-family-courts-amendment-rules-no-2-2013.md#DLM5350809) of the Family Courts Amendment Rules (No 2) 2013 (SR 2013/300).
 - Schedule 6 form FP 12: amended, on 1 July 2005, by [rule 37(5)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 12: amended, on 1 July 2005, by [rule 37(5)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 12: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -15754,7 +15775,7 @@ Severally **sworn** (*or* **affirmed**) at \[*place*\] by both the above-named d
 
 ###### Living apart
 
-[Section 40](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40407) of the Family Proceedings Act 1980 allows you to say that you have lived apart for 2 years even if you have come together as husband and wife, or as civil union partners, for some periods within that 2 years. This section applies if you have come together as husband and wife, or as civil union partners, for up to 3 months in total and if your purpose in coming together was to try to resume your marriage or civil union.
+[Section 40](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40407) of the Family Proceedings Act 1980 allows you to say that you have lived apart for 2 years even if you have come together as a married couple, or as civil union partners, for some periods within that 2 years. This section applies if you have come together as a married couple, or as civil union partners, for up to 3 months in total and if your purpose in coming together was to try to resume your marriage or civil union.
 
 ###### Documents
 
@@ -15773,6 +15794,7 @@ When you have completed this affidavit, these are the documents you must file:
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 14 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 6 form FP 14: amended, on 19 August 2013, by [rule 5(2)](../2013/300-family-courts-amendment-rules-no-2-2013.md#DLM5350809) of the Family Courts Amendment Rules (No 2) 2013 (SR 2013/300).
 - Schedule 6 form FP 14: amended, on 1 July 2005, by [rule 37(7)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 14: amended, on 1 July 2005, by [rule 37(7)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 14: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -20394,50 +20416,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 19 September 2002.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Family Courts Rules 2002. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Family Courts Rules 2002 that incorporates all the amendments to those rules as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Family Courts Amendment Rules (No 2) 2013](../2013/300-family-courts-amendment-rules-no-2-2013.md#DLM5350800) (SR 2013/300)
 
 [Family Courts Amendment Rules 2013](../2013/181-family-courts-amendment-rules-2013.md#DLM5185529) (SR 2013/181)
 
