@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 19 August 2013
 
 **Assent:** 4 August 1908
 
@@ -7013,13 +7013,19 @@ Unless an Act or a rule expressly requires an original document to be served, se
 
 (1) This rule applies when defendants to a proceeding are—
 
-- (a) husband and wife; or
+- (a) a married couple; or
 - (b) civil union partners; or
 - (c) de facto partners.
 
 (2) Service on one spouse, civil union partner, or de facto partner is not to be treated as service on the other unless the court so orders.
 
 1908 No 89 Schedule 2 r 205
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 6.4(1)(a): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+
+</details>
 
 <a id="DLM1818818"></a>
 
@@ -29559,6 +29565,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [High Court (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013](../../../secondary-legislation/pco-drafted/2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md#DLM5193605) (SR 2013/196)
 
 [High Court Amendment Rules 2013](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049400) (SR 2013/128)
+
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
