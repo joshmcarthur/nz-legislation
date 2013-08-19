@@ -9,17 +9,17 @@ assent: "1954-09-29"
 
 # Maori Vested Lands Administration Act 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/60/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/60/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 19 August 2013
 
 **Assent:** 29 September 1954
 
 **Commencement:** 29 September 1954
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -615,11 +615,12 @@ Every valuation made for the purposes of [section 27](#DLM288034) shall be made 
 
 (1) Every new lease, and every renewal thereof, shall contain a provision to the effect that where the lessee desires to assign his lease, whether in whole or in part, he shall first offer to surrender the lease, in whole or in part, to the Māori Trustee for a consideration to be agreed on between the lessee and the Māori Trustee, and, failing agreement within 2 months from the date of the offer to surrender being made to the Māori Trustee as to the amount of the consideration, the lessee shall be at liberty to make any assignment which is otherwise permitted by his lease.
 
-(2) Nothing in any provision in any lease under subsection (1) shall apply to any assignment as between husband and wife, or between civil union partners or de facto partners, or to any assignment to any child, brother, or sister of the lessee, or to any assignment by operation of law or to any disposition by will.
+(2) Nothing in any provision in any lease under subsection (1) shall apply to any assignment as between spouses, or between civil union partners or de facto partners, or to any assignment to any child, brother, or sister of the lessee, or to any assignment by operation of law or to any disposition by will.
 
 <details><summary>Amendment history</summary>
 
 - Section 30(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 30(2): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 30(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -1312,7 +1313,7 @@ All leases hitherto granted by any former Maori Land Board in respect of any lan
 
 <a id="DLM288309"></a>
 
-#### 75 Restrictions on removal of timber by lessees under Maori Vested Lands Administration Act 1954
+#### 75 Restrictions on removal of timber by lessees
 
 No lessee under any lease to which [section 19](#DLM288021) applies shall, after the commencement of this Act, and no lessee holding under any other subsisting lease of vested land shall, after the expiry of his lease, cut or remove, or authorise or permit any other person to cut or remove, from the land comprised in the lease any timber or timber trees; and, if any lessee cuts or removes or authorises or permits any timber or timber trees to be cut or removed in contravention of the provisions of this section, the Māori Trustee may exercise in respect of the lease and the lessee the same remedies as he could have exercised if it had been a term of the lease that the lessee should not cut or remove or authorise or permit any timber or timber trees to be cut or removed and that he should be liable, at the suit of the lessor, for damages in respect of the timber or timber trees so cut or removed:
 
@@ -1566,7 +1567,7 @@ The lessor may at all reasonable times during the continuance of the term hereby
 
 That subject to the provisions of [section 29](#DLM288038) of the Act there are hereby excepted and reserved from this demise all milling timber flax coal lignite stone clay kauri-gum and other metals or minerals whatsoever in or upon the land hereby demised with full power and liberty to the said lessor its agents servants grantees or licensees to enter upon the said land for the purpose of searching for working winning getting and carrying away all such metals minerals and other things so reserved as aforesaid and for this purpose to make such roads erect such buildings sink such shafts, and do all such things as may be necessary:
 
-provided that in the exercise of such rights the lessor shall cause as little interference as possible with the lessee's user of the said land and provided further that the lessor shall pay a fair compensation to the lessee for all loss or damage sustained by the lessee by the exercise of any such powers by the lessor. The amount of any such compensation shall in default of agreement be determined by 2 arbitrators and in case the arbitrators cannot agree, by their umpire, in accordance with the provisions of the Arbitration Act 1908; and these presents shall for the purpose be deemed to be a submission under that Act.
+provided that in the exercise of such rights the lessor shall cause as little interference as possible with the lessee's use of the said land and provided further that the lessor shall pay a fair compensation to the lessee for all loss or damage sustained by the lessee by the exercise of any such powers by the lessor. The amount of any such compensation shall in default of agreement be determined by 2 arbitrators and in case the arbitrators cannot agree, by their umpire, in accordance with the provisions of the Arbitration Act 1908; and these presents shall for the purpose be deemed to be a submission under that Act.
 
 <a id="DLM4755341"></a>
 
@@ -1602,7 +1603,7 @@ Date:
 
 |  |  |  |
 | --- | --- | --- |
-| Signed by the Māori Trustee as lessor by \[*specify*\] acting for the Māori Trustee pursuant to section 9 of the Maori Trustee Act 1953 and sealed with the Māori Trustee's Seal of Office in the presence of: | ![Image](60-maori-vested-lands-administration-act-1954/maorisch1.jpg) | The Māori Trustee by \[*specify*\] acting for the Māori Trustee pursuant to section 9 of the Maori Trustee Act 1953. |
+| Signed by the Māori Trustee as lessor by \[*specify*\] acting for the Māori Trustee pursuant to section 9 of the Maori Trustee Act 1953 and sealed with the Māori Trustee's Seal of Office in the presence of: | \|<br>\|<br>\|<br>\|<br>\|<br>\| | The Māori Trustee by \[*specify*\] acting for the Māori Trustee pursuant to section 9 of the Maori Trustee Act 1953. |
 
 Signature:
 
@@ -1677,50 +1678,23 @@ Address:
 
 #### Thermal Springs Districts Act 1910 (1910 No 69) (Reprint of Statutes, Vol VI, p 366)
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Maori Vested Lands Administration Act 1954. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Vested Lands Administration Act 1954 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1), (2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
