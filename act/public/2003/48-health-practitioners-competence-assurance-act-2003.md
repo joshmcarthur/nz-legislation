@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 27 August 2013
 
 **Assent:** 18 September 2003
 
@@ -1139,6 +1139,7 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 **investigation** means any of the following:
 
 - (a) the proceedings of a Royal Commission or a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130):
+- (aa) an inquiry to which [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013 applies:
 - (b) the proceedings of an inquiry board appointed under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
 - (c) an inquiry required by the Director of Mental Health under [section 95](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263841) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (d) an inquiry conducted by the Director-General of Health:
@@ -1173,6 +1174,12 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 - (d) information that has become known solely as a result of a protected quality assurance activity (not being information of the kind described in paragraph (c)) may be disclosed in a judicial proceeding or an investigation only if its disclosure is permitted by [section 59](#DLM203860) or [section 60](#DLM203861).
 
 1995 No 95 s 66
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1) **investigation** paragraph (aa): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
+
+</details>
 
 <a id="DLM203852"></a>
 
@@ -1212,6 +1219,114 @@ Every notice issued under subsection (3), unless sooner revoked, remains in forc
 [Health Practitioners (Quality Assurance Activity—Auckland DHB) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/319-health-practitioners-quality-assurance-activityauckland-dhb-notice-2013.md)
 
 Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years after the date on which it is issued, but this subsection does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
+
+2018-08-27
+
+[Health Practitioners (Quality Assurance Activity—University of Otago SAMM Audit) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/376-health-practitioners-quality-assurance-activityuniversity-of-otago-samm-audit.md) [Health Practitioners (Quality Assurance Activity—ANZCA Trainee Portfolio System—Cases and Procedures) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/375-health-practitioners-quality-assurance-activityanzca-trainee-portfolio.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years after the date on which it is issued, but this subsection does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
+
+2018-11-23
+
+[Health Practitioners (Quality Assurance Activity—College of Intensive Care Medicine of Australia and New Zealand) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/475-health-practitioners-quality-assurance-activitycollege-of-intensive-care.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+
+2019-01-26
+
+[Health Practitioners (Quality Assurance Activity—MidCentral DHB Medical Oncology Department) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/9-health-practitioners-quality-assurance-activitymidcentral-dhb-medical-oncology.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+
+2019-03-17
+
+[Health Practitioners (Quality Assurance Activity—Australian and New Zealand Tripartite Anaesthetic Data Committee) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/113-health-practitioners-quality-assurance-activityaustralian-and-new-zealand.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+
+2019-03-18
+
+[Health Practitioners (Quality Assurance Activity—BreastSurgANZ Quality Audit) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/115-health-practitioners-quality-assurance-activitybreastsurganz-quality-audit.md)
+
+Under section 54(4) of this Act, this notice remains in force for a period of 5 years after the date in which it is issued, unless it is revoked before then.
+
+2019-04-15
+
+[Health Practitioners (Quality Assurance Activity—ANZCA Continuing Professional Development Program) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/139-health-practitioners-quality-assurance-activityanzca-continuing-professional.md)
+
+Under section 54(4) of this Act, this notice remains in force for a period of 5 years after the date in which it is issued, unless it is revoked before then.
+
+2019-05-10
+
+[Health Practitioners (Quality Assurance Activity—New Zealand Orthopaedic Association National Joint Registry) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/150-health-practitioners-quality-assurance-activitynew-zealand-orthopaedic.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+
+2019-06-24
+
+[Health Practitioners (Quality Assurance Activity—MercyAscot Hospitals) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/225-health-practitioners-quality-assurance-activitymercyascot-hospitals-notice-2014.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+
+2019-07-15
+
+[Health Practitioners (Quality Assurance Activity—Bi\_National Colorectal Cancer Audit) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/240-health-practitioners-quality-assurance-activitybi-national-colorectal-cancer.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+
+2019-08-28
+
+[Health Practitioners (Quality Assurance Activity—Royal Australian and New Zealand College of Psychiatrists' Peer Review Groups) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/258-health-practitioners-quality-assurance-activityroyal-australian-and-new-zealand.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless is is revoked before then.
+
+2019-08-08
+
+[Health Practitioners (Quality Assurance Activity—Central Otago Health Services Limited) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/286-health-practitioners-quality-assurance-activitycentral-otago-health-services.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+
+2019-08-25
+
+[Health Practitioners (Quality Assurance Activity—Royal Australasian College of Physicians MyCPD) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/289-health-practitioners-quality-assurance-activityroyal-australasian-college-of.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+
+2019-09-05
+
+[Health Practitioners (Quality Assurance Activity—Australasian College for Emergency Medicine) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/307-health-practitioners-quality-assurance-activityaustralasian-college-for.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+
+2019-09-15
+
+[Health Practitioners (Quality Assurance Activity—The Royal Australian and New Zealand College of Radiologists Radiology Events Register) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/308-health-practitioners-quality-assurance-activitythe-royal-australian-and-new.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+
+2019-09-15
+
+[Health Practitioners (Quality Assurance Activity—Taranaki DHB) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/309-health-practitioners-quality-assurance-activitytaranaki-dhb-notice-2014.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+
+2019-09-15
+
+[Health Practitioners (Quality Assurance Activity—Waikato DHB) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/310-health-practitioners-quality-assurance-activitywaikato-dhb-notice-2014.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+
+2020-02-12
+
+[Health Practitioners (Quality Assurance Activity—Records Review Study) Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/23-health-practitioners-quality-assurance-activityrecords-review-study-notice-2015.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+
+2020-02-19
+
+[Health Practitioners (Quality Assurance Activity—Pinnacle Incorporated Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/27-health-practitioners-quality-assurance-activitypinnacle-incorporated-notice-2015.md)
+
+This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
 
 <a id="DLM203853"></a>
 
@@ -1340,7 +1455,8 @@ A quality assurance activity ceases to be a protected quality assurance activity
 (1) If the Minister is satisfied, in respect of any information to which [section 59](#DLM203860) applies, that the information relates to conduct (whenever occurring) that constitutes or may constitute a serious offence, the Minister may, by notice in writing signed by the Minister, authorise the disclosure of that information, in any manner and on any conditions that are specified in the notice, for any 1 or more of the following purposes:
 
 - (a) for the purposes of the investigation and prosecution of offences:
-- (b) for the purposes of a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), or an inquiry board appointed under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+- (b) for the purposes of a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), or an inquiry board appointed under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
+- (c) for the purposes of an inquiry to which [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013 applies.
 
 (2) Subsection (1) does not authorise the Minister to authorise the disclosure of information of a non-factual nature (such as expressions of opinion) unless the information consists only of matter contained in a report prepared by a person who engaged in the protected quality assurance activity.
 
@@ -1356,11 +1472,17 @@ A quality assurance activity ceases to be a protected quality assurance activity
 
 1995 No 95 s 72
 
+<details><summary>Amendment history</summary>
+
+- Section 61(1)(c): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
+
+</details>
+
 <a id="DLM203863"></a>
 
 #### 62 Exclusion of liability
 
-(1) No civil or disciplinary proceedings lie against any person in respect of conduct engaged in good faith in connection with a protected quality assurance activity.
+(1) No civil or disciplinary proceedings lie against any person in respect of conduct engaged in in good faith in connection with a protected quality assurance activity.
 
 (2) This section continues to apply in respect of conduct that was engaged in by any person in connection with a protected quality assurance activity, even though that activity has since ceased to be a protected quality assurance activity.
 
@@ -1559,7 +1681,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
 #### 75 Practitioners and complainants may request changes in membership of professional conduct committee
 
-(1) Within 5 working days after being informed of the membership or intended membership of the professional conduct committee that is to consider a matter about a health practitioner, the practitioner or, in the case of a complaint, the complainant may give the authority concerned notice—
+(1) Within 5 working days after being informed of the membership or intended membership of the professional conduct committee that is to consider a matter about a health practitioner, the practitioner or, in the case of a complaint, the complainant, may give the authority concerned notice—
 
 - (a) requesting that any or all of the members or intended members not be appointed as, or not act as, members of that committee; and
 - (b) stating the reasons for the request.
@@ -2869,7 +2991,7 @@ On payment of the fee (if any) set by the Registrar's authority, the Registrar m
 
 #### 145 Restoration of entries
 
-(1) This section applies to a person if the entry in a register relating to him or her has been cancelled under [section 143(3)](#DLM204370), or [section 144(3) or (5)](#DLM204372).
+(1) This section applies to a person if the entry in a register relating to him or her has been cancelled under [section 143(3)](#DLM204370) or [section 144(3) or (5)](#DLM204372).
 
 (2) On the written application of a person to whom this section applies, the Registrar of the responsible authority must restore the entry in the register relating to the person unless the person could not be registered in accordance with [section 16](#DLM203392) or is subject to pending disciplinary proceedings under [Part 4](#DLM203865) or to an order under [section 101(1)(a)](#DLM204312).
 
@@ -5285,7 +5407,7 @@ An authority may, by an instrument in writing executed as a deed, appoint a pers
 
 ## Schedule 8 Regulations revoked
 
-[s 175(4)](#DLM205009)
+[s 175(5)](#DLM205009)
 
 <a id="DLM1943433"></a>
 
@@ -5438,6 +5560,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
