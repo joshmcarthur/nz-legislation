@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 27 August 2013
 
 **Assent:** 17 May 1993
 
@@ -67,7 +67,8 @@ An Act to promote and protect individual privacy in general accordance with the 
   - (x) a Royal Commission; or
   - (xi) a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); or
   - (xii) a commission of inquiry or board of inquiry or court of inquiry or committee of inquiry appointed, pursuant to, and not by, any provision of an Act, to inquire into a specified matter; or
-  - (xiii) in relation to its news activities, any news medium
+  - (xiii) in relation to its news activities, any news medium; or
+  - (xiv) an inquiry to which [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013 applies
 
 **collect** does not include receipt of unsolicited information
 
@@ -200,6 +201,7 @@ but, for the avoidance of doubt, does not include an individual's name used to i
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **agency** paragraph (b)(viii): amended, on 3 September 1996, by section 2(1) of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 2(1) **agency** paragraph (b)(xiv): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 2(1) **Commissioner**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **Complaints Review Tribunal** or **Tribunal**: repealed, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **Director of Human Rights Proceedings**: inserted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
@@ -1305,13 +1307,20 @@ Nothing in [principle 6 or principle 7](#DLM297038) applies in respect of—
 - (a) personal information in the course of transmission by post, telegram, cable, telex, facsimile transmission, electronic mail, or other similar means of communication; or
 - (b) evidence given or submissions made to—
   - (i) a Royal Commission; or
-  - (ii) a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130),—
+  - (ii) a commission of inquiry appointed by Order in Council under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); or
+  - (iii) an inquiry to which [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013 applies,—
 
-  at any time before the report of the Royal Commission or commission of inquiry has been published or, in the case of evidence or submissions given or made in the course of a sitting open to the public, at any time before the Royal Commission or commission of inquiry has reported to the Governor-General; or
+  at any time before the report of the Royal Commission, commission of inquiry, or inquiry, as the case may be, has been published or, in the case of evidence given or submissions made in the course of a public hearing, at any time before the report has been presented to the Governor-General or appointing Minister, as the case may be; or
 
 - (c) evidence given or submissions made to a commission of inquiry or board of inquiry or court of inquiry or committee of inquiry appointed, pursuant to, and not by, any provision of an Act, to inquire into a specified matter; or
 - (d) information contained in any correspondence or communication that has taken place between the office of the Ombudsmen and any agency and that relates to any investigation conducted by an Ombudsman under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), other than information that came into existence before the commencement of that investigation; or
 - (e) information contained in any correspondence or communication that has taken place between the office of the Commissioner and any agency and that relates to any investigation conducted by the Commissioner under this Act, other than information that came into existence before the commencement of that investigation.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(b): replaced, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
+
+</details>
 
 <a id="DLM297421"></a>
 
@@ -4707,6 +4716,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
