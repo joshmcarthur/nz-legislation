@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2013-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2013
+**Version as at:** 27 August 2013
 
 **Assent:** 14 December 2000
 
@@ -19,7 +19,7 @@ assent: "2000-12-14"
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Health.
 
@@ -4948,7 +4948,8 @@ In [clauses 4 to 6](#DLM82828), **information** means any information—
 (1) If the Minister is satisfied that information relates to conduct (whenever occurring) that constitutes or may constitute a serious offence, the Minister may, by notice in writing signed by the Minister, give a ministerial authority authorising the disclosure of the information, in the manner, and subject to any conditions, specified in the notice, for 1 or more of the following purposes:
 
 - (a) for the purposes of the investigation and prosecution of offences:
-- (b) for the purposes of a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
+- (b) for the purposes of a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130):
+- (c) for the purposes of an inquiry to which [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013 applies.
 
 (2) However, a ministerial authority may be given for information of a non-factual nature (for example, expressions of opinion) only if that information consists only of matter contained in a report or advice prepared by the mortality review committee.
 
@@ -4963,6 +4964,12 @@ In [clauses 4 to 6](#DLM82828), **information** means any information—
 - (b) create a duty to disclose that information.
 
 1995 No 95 s 72
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 6(1)(c): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
+
+</details>
 
 ### Supplementary procedure
 
@@ -6226,6 +6233,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
