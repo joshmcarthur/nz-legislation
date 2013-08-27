@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Commissions of Inquiry Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/25/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/25/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 27 August 2013
 
 **Assent:** 4 August 1908
 
@@ -60,20 +60,26 @@ In this Act, unless the context otherwise requires, **document** means a documen
 
 #### 2 Appointment of Commissions of Inquiry
 
-The Governor-General may, by Order in Council published in the *Gazette*, appoint any person or persons to be a Commission to inquire into and report upon any question arising out of or concerning—
+<details><summary>Amendment history</summary>
 
-- (a) the administration of the Government; or
-- (b) the working of any existing law; or
-- (c) the necessity or expediency of any legislation; or
-- (d) the conduct of any officer in the service of the Crown; or
-- (e) any disaster or accident (whether due to natural causes or otherwise) in which members of the public were killed or injured or were or might have been exposed to risk of death or injury:
-- (f) any other matter of public importance.
+- Section 2: repealed, on 27 August 2013, by [section 37](../2013/60-inquiries-act-2013.md#DLM1566188) of the Inquiries Act 2013 (2013 No 60).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM5568706"></a>
+
+#### 2A Application of this Act and relationship to Inquiries Act 2013
+
+This Act applies to—
+
+- (a) any entity that is or may be established under an enactment enacted before the commencement of the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100) (including those listed in [Schedule 1](../2013/60-inquiries-act-2013.md#DLM1566191) of that Act), and that derives powers from this Act; and
+- (b) any commission of inquiry or Royal commission appointed under this Act that has not completed its functions and obligations before the commencement of the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100).
 
 <details><summary>Amendment history</summary>
 
-- Section 2: replaced, on 2 October 1958, by section 2(1) of the Commissions of Inquiry Amendment Act 1958 (1958 No 58).
-- Section 2: amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 2(f): inserted, on 27 November 1970, by section 2 of the Commissions of Inquiry Amendment Act 1970 (1970 No 53).
+- Section 2A: inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 
 </details>
 
@@ -444,9 +450,13 @@ Rules prescribing a scale of costs payable in respect of any inquiry under this 
 
 #### 15 Extent of Act
 
-This Act shall extend and apply to all inquiries held by Commissioners appointed by the Governor-General or the Governor-General in Council under any Act or such Letters Patent as aforesaid.
+<details><summary>Amendment history</summary>
 
-1905 No 13 s 4
+- Section 15: repealed, on 27 August 2013, by [section 37](../2013/60-inquiries-act-2013.md#DLM1566188) of the Inquiries Act 2013 (2013 No 60).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM139194"></a>
 
@@ -468,6 +478,41 @@ This Act shall extend and apply to all inquiries held by Commissioners appointed
 
 *Amendment(s) incorporated in the Act(s).*
 
+**Inquiries Act 2013**
+
+2013-08-26
+
+see section 2
+
+<a id="DLM5568712"></a>
+
+#### 1 Title
+
+This Act is the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100).
+
+<a id="DLM5568713"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 4 Sanctions and miscellaneous matters
+
+### Subpart 2 Miscellaneous matters
+
+### Repeal, transitional provisions, and consequential amendments
+
+<a id="DLM5568714"></a>
+
+#### 38 Transitional provision
+
+(1) This Act does not apply to a Royal commission that has not completed its functions and obligations before the commencement of this Act.
+
+(2) The Commissions of Inquiry Act 1908 continues to apply to—
+
+- (a) any commission of inquiry or Royal commission appointed under that Act that has not completed its functions and obligations before the commencement of this Act; and
+- (b) any entity that is or may be established under an enactment enacted before the commencement of this Act, including those listed in Schedule 1, and that derives powers from the Commissions of Inquiry Act 1908.
+
 **Eprint notes**
 
 ### 1 General
@@ -479,6 +524,8 @@ This is an eprint of the Commissions of Inquiry Act 1908 that incorporates all t
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Inquiries Act 2013 (2013 No 60): [sections 37](../2013/60-inquiries-act-2013.md#DLM1566188), [39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
