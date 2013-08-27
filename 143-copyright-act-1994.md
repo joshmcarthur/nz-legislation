@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 27 August 2013
 
 **Assent:** 15 December 1994
 
@@ -934,7 +934,8 @@ Copyright in a typographical arrangement of a published edition expires at the e
 - (e) the New Zealand Parliamentary Debates:
 - (f) reports of select committees laid before the House of Representatives:
 - (g) judgments of any court or tribunal:
-- (h) reports of Royal commissions, commissions of inquiry, ministerial inquiries, or statutory inquiries.
+- (h) reports of Royal commissions, commissions of inquiry, ministerial inquiries, or statutory inquiries; or
+- (i) reports of any inquiry established under [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013.
 
 (1A) No Crown copyright exists in any work, whenever that work was made,—
 
@@ -948,6 +949,8 @@ Copyright in a typographical arrangement of a published edition expires at the e
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 1 November 1999, pursuant to [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
+- Section 27(1)(h): amended, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
+- Section 27(1)(i): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 27(1A): inserted, on 14 April 2005, by [section 3](../2005/33-copyright-amendment-act-2005.md#DLM341203) of the Copyright Amendment Act 2005 (2005 No 33).
 - Section 27(1B): inserted, on 14 April 2005, by [section 3](../2005/33-copyright-amendment-act-2005.md#DLM341203) of the Copyright Amendment Act 2005 (2005 No 33).
 - Section 27(2): subsection (1) brought into force, on 1 April 2001, by the [Copyright Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/245-copyright-act-commencement-order-2000.md#DLM13811) (SR 2000/245).
@@ -9236,6 +9239,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
