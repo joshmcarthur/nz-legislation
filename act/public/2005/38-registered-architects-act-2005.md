@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Registered Architects Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2013-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 30 August 2013
 
 **Assent:** 20 April 2005
 
@@ -315,13 +315,23 @@ The Board may, at any time, make any amendments to the register that are necessa
 
 (1) Any person may complain to the Board about the conduct of a registered architect in accordance with the rules.
 
-(2) The Board must, as soon as practicable after receiving a complaint, investigate the complaint and determine whether or not to proceed with it.
+(2) As soon as practicable after receiving a complaint, the Board must—
+
+- (a) decide whether to proceed with the complaint in accordance with the rules; and
+- (b) if it decides to proceed with the complaint, appoint 1 or more persons in accordance with the rules to investigate, and report on, the complaint; and
+- (c) determine the complaint in accordance with the rules after considering the report of that investigator or of those investigators (as the case may be).
 
 (3) If the Board determines not to proceed with a complaint because the matter relates to a building practitioner who is licensed under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the Board must refer the complaint to the Registrar of Licensed Building Practitioners appointed under that Act.
 
 (4) A complaint or inquiry, and any decision on the complaint or inquiry, may relate to a person who is no longer a registered architect but who was a registered architect at the time of the relevant conduct.
 
 2002 No 17 [s 20](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144844)
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): replaced, on 30 August 2013, by [section 4](../2012/66-registered-architects-amendment-act-2012.md#DLM4444608) of the Registered Architects Amendment Act 2012 (2012 No 66).
+
+</details>
 
 <a id="DLM344022"></a>
 
@@ -887,9 +897,12 @@ The financial year of the Board ends on 30 June or on any other date determined 
 **Disciplining of registered architects**
 
 - (i) the information that must be provided by complainants, and the way in which this information must be evaluated and decisions on whether or not to proceed with the complaint must be made and implemented:
-- (j) an investigating committee to investigate complaints about, and inquire into the conduct of, registered architects and former registered architects, and the powers and procedures of that committee under this Act:
-- (k) a disciplinary committee to hear complaints and matters referred to it by the investigating committee, and the powers and procedures of that committee under this Act:
-- (l) the way in which a disciplinary matter must be considered and decided on, and the way in which decisions on that matter must be implemented:
+- (j) how complaints about the conduct of registered architects or former registered architects must be dealt with, including—
+  - (i) the procedure for appointing a person or persons to investigate, and report on, a complaint:
+  - (ii) the requirement that at least 1 person appointed for the purpose specified in subparagraph (i) must not be a member of the Board:
+  - (iii) the procedure of the Board in determining a complaint:
+- (k) how a matter about the conduct of registered architects or former registered architects that is raised by the Board's own inquiries must be dealt with:
+- (l) how decisions on a complaint or inquiry must be implemented:
 
 **Rule-making procedures**
 
@@ -903,6 +916,14 @@ The financial year of the Board ends on 30 June or on any other date determined 
 (4) The rules must be consistent with this Act.
 
 2002 No 17 [s 39](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144871)
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2)(j): replaced, on 30 August 2013, by [section 5](../2012/66-registered-architects-amendment-act-2012.md#DLM4444609) of the Registered Architects Amendment Act 2012 (2012 No 66).
+- Section 67(2)(k): replaced, on 30 August 2013, by [section 5](../2012/66-registered-architects-amendment-act-2012.md#DLM4444609) of the Registered Architects Amendment Act 2012 (2012 No 66).
+- Section 67(2)(l): replaced, on 30 August 2013, by [section 5](../2012/66-registered-architects-amendment-act-2012.md#DLM4444609) of the Registered Architects Amendment Act 2012 (2012 No 66).
+
+</details>
 
 <a id="DLM344073"></a>
 
@@ -1644,5 +1665,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+[Registered Architects Amendment Act 2012](../2012/66-registered-architects-amendment-act-2012.md#DLM4444602) (2012 No 66)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
