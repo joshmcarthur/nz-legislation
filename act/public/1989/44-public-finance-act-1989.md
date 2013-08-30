@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2013-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 30 August 2013
 
 **Assent:** 26 July 1989
 
@@ -5374,10 +5374,13 @@ see (3) above
 
 </details>
 
+Meridian Energy Limited
+
 Mighty River Power Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 30 August 2013, by [section 8(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 5: amended, on 8 March 2013, by [section 8(4)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 </details>
@@ -5497,13 +5500,13 @@ Public Finance Amendment Act 2013 (2013 No 50): [Part 1](../2013/50-public-finan
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
-State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 8](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325)
+[Public Finance (Tāmaki Redevelopment Company Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md#DLM4679012) (SR 2012/250)
 
 [Public Finance (The Network for Learning Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md#DLM4674110) (SR 2012/222)
 
-[Public Finance (Tāmaki Redevelopment Company Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md#DLM4679012) (SR 2012/250)
-
 [Public Finance (Mixed Ownership Model) Amendment Act 2012](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538207) (2012 No 45)
+
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 8(1), (3), (4)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325)
 
 [Public Finance (Southern Response Earthquake Services Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md#DLM4414000) (SR 2012/70)
 
