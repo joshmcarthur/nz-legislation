@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2013
+**Version as at:** 30 August 2013
 
 **Assent:** 26 June 1975
 
@@ -200,7 +200,7 @@ provided that if the vacancy occurs less than 2 months before the close of that 
 
 <details><summary>Amendment history</summary>
 
-- Section 9: replaced, on 1 April 1985, by [section 9(2)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
+- Section 9: replaced (with effect on 1 April 1985), on 29 October 1985, by [section 9(2)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
 - Section 9(1): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
 - Section 9(1)(a): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 9(1)(b): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
@@ -243,7 +243,7 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 
 <details><summary>Amendment history</summary>
 
-- Section 12: replaced, on 1 July 1992, by section 4 of the Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
+- Section 12: replaced (with effect on 1 July 1992), on 18 December 1992, by section 4 of the Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
 
 </details>
 
@@ -286,7 +286,7 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 
 <details><summary>Amendment history</summary>
 
-- Section 13(7)(d): replaced, on 1 April 1989, by [section 39(1)](../1988/2-police-complaints-authority-act-1988.md#DLM126524) of the Police Complaints Authority Act 1988 (1988 No 2).
+- Section 13(7)(d): replaced, on 1 April 1989, by [section 39(1)](../1988/2-police-complaints-authority-act-1988.md#DLM126524) of the Independent Police Conduct Authority Act 1988 (1988 No 2).
 - Section 13(7)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 13(9): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
@@ -971,11 +971,11 @@ Treasury
 - Schedule 1 Part 1 Department of Lands and Survey: repealed, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Schedule 1 Part 1 Department of the Prime Minister and Cabinet: inserted, on 21 December 1989, by [clause 2(1)](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
 - Schedule 1 Part 1 Department of Scientific and Industrial Research: repealed, on 10 April 1998, by [section 48(2)](../1992/47-crown-research-institutes-act-1992.md#DLM265669) of the Crown Research Institutes Act 1992 (1992 No 47).
-- Schedule 1 Part 1 Department of Social Welfare: repealed, on 1 October 2001, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Schedule 1 Part 1 Department of Social Welfare: repealed (with effect on 1 October 2001), on 2 August 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Schedule 1 Part 1 Department of Statistics: repealed, on 15 December 1994, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
 - Schedule 1 Part 1 Department of Survey and Land Information: repealed, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Schedule 1 Part 1 Department of Trade and Industry: repealed, on 1 December 1988, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) of the Trade and Industry Act Repeal Act 1988 (1988 No 156).
-- Schedule 1 Part 1 Department of Work and Income: repealed, on 1 October 2001, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Schedule 1 Part 1 Department of Work and Income: repealed (with effect on 1 October 2001), on 2 August 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Schedule 1 Part 1 Education Review and Audit Agency: repealed, on 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Schedule 1 Part 1 Education Review Office: inserted, on 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Schedule 1 Part 1 Export Guarantee General Manager: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
@@ -1004,7 +1004,7 @@ Treasury
 - Schedule 1 Part 1 Ministry of Cultural Affairs: repealed, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Schedule 1 Part 1 Ministry of Economic Development: repealed, on 1 July 2012, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md#DLM4441506) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 - Schedule 1 Part 1 Ministry of Education: inserted, on 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
-- Schedule 1 Part 1 Ministry of Energy: repealed, on 31 December 1990, by [section 3(3)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194765) of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
+- Schedule 1 Part 1 Ministry of Energy: repealed, on 31 December 1990, by [section 3(3)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194765) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
 - Schedule 1 Part 1 Ministry of Energy Resources: repealed, on 1 April 1978, by section 26 of the Ministry of Energy Act 1977 (1977 No 33).
 - Schedule 1 Part 1 Ministry of External Relations and Trade: repealed, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Schedule 1 Part 1 Ministry of Fisheries: repealed, on 1 July 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/137-ombudsmen-act-schedule-1ministry-of-fisheries-order-2011.md#DLM3698300) of the Ombudsmen Act (Schedule 1—Ministry of Fisheries) Order 2011 (SR 2011/137).
@@ -1020,7 +1020,7 @@ Treasury
 - Schedule 1 Part 1 Ministry of Recreation and Sport: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 1 Ministry of Research, Science, and Technology: repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Schedule 1 Part 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md#DLM4441506) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
-- Schedule 1 Part 1 Ministry of Social Development: inserted, on 1 October 2001, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Schedule 1 Part 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Schedule 1 Part 1 Ministry of Women's Affairs: inserted, on 29 March 1985, by [section 4](../1985/60-local-government-amendment-act-1985.md#DLM75608) of the State Services Amendment Act 1985 (1985 No 64).
 - Schedule 1 Part 1 Ministry of Works and Development: repealed, on 1 April 1988, by section 2(a) of the Ombudsmen Amendment Act 1988 (1988 No 77).
 - Schedule 1 Part 1 Ministry of Youth Affairs: repealed, on 1 November 2004, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) of the Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
@@ -1137,8 +1137,6 @@ Gambling Commission
 
 Genesis Power Limited
 
-Government Computing Service
-
 Government Superannuation Appeals Board
 
 Government Superannuation Fund Authority and any subsidiary of that authority
@@ -1186,8 +1184,6 @@ Maritime New Zealand
 Medicines Classification Committee
 
 Medicines Review Committee
-
-Meridian Energy Limited
 
 Meteorological Service of New Zealand Limited
 
@@ -1291,8 +1287,6 @@ Related companies of district health boards (within the meaning of [section 2(4)
 
 Related companies of State enterprises (within the meaning of [section 2(2)](#DLM430989))
 
-Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency)
-
 Retirement Commissioner
 
 Social Workers Registration Board
@@ -1301,7 +1295,7 @@ Solid Energy New Zealand Limited
 
 South Pacific Arts Committee
 
-sponsors (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function
+Sponsors (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function
 
 Sport and Recreation New Zealand
 
@@ -1313,7 +1307,11 @@ Takeovers Panel
 
 Tāmaki Redevelopment Company Limited
 
+Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency)
+
 Te Taura Whiri I Te Reo Māori (Māori Language Commission)
+
+Te Waka Toi
 
 Television New Zealand Limited
 
@@ -1332,8 +1330,6 @@ Transpower New Zealand Limited
 Veterans' Affairs New Zealand
 
 Vice-Chancellors Committee
-
-Te Waka Toi
 
 <details><summary>Amendment history</summary>
 
@@ -1357,9 +1353,9 @@ Te Waka Toi
 - Schedule 1 Part 2 Aviation Security Service: inserted, on 1 December 2006, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md#DLM413373) of the Ombudsmen Act (Schedule 1) Order (No 3) 2006 (SR 2006/322).
 - Schedule 1 Part 2 Blood transfusion trust established under section 92J of the Health Act 1956: repealed, on 4 July 1998, by [section 10](../1998/86-health-amendment-act-1998.md#DLM428199) of the Health Amendment Act 1998 (1998 No 86).
 - Schedule 1 Part 2 Board established by section 8 of the Charities Act 2005: inserted, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Schedule 1 Part 2 Board of Trustees constituted under Part 9 of the Education Act 1989: inserted, on 19 January 1994, by [clause 2](../../../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md#DLM184891) of the Ombudsmen Act Schedule 1 Order 1993 (SR 1993/421).
 - Schedule 1 Part 2 Board of Trustees of the National Art Gallery, the National Museum, and the National War Memorial: repealed, on 1 July 1992, by [section 36](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260283) of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
 - Schedule 1 Part 2 Board of Trustees of the National Provident Fund: inserted, on 1 January 2003, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
+- Schedule 1 Part 2 Boards of Trustees constituted under Part 9 of the Education Act 1989: inserted, on 19 January 1994, by [clause 2](../../../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md#DLM184891) of the Ombudsmen Act Schedule 1 Order 1993 (SR 1993/421).
 - Schedule 1 Part 2 Broadcasting Commission: inserted, on 1 July 1989, by [section 88](../1989/25-broadcasting-act-1989.md#DLM158930) of the Broadcasting Act 1989 (1989 No 25).
 - Schedule 1 Part 2 Broadcasting Standards Authority: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Building Industry Authority: repealed, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -1386,14 +1382,14 @@ Te Waka Toi
 - Schedule 1 Part 2 Companies named in Schedule 4A of the Public Finance Act 1989: inserted, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Contact Energy Limited: repealed, on 18 June 1999, by [section 3(7)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912) of the State-Owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99).
 - Schedule 1 Part 2 Crown Asset Management Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Schedule 1 Part 2 Crown entities within the meaning of section 7 of the Crown Entities Act 2004: inserted, on 25 January 2005, by [section 131(2)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 1 Part 2 Crown entities within the meaning of section 7 of the Crown Entities Act 2004: amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Schedule 1 Part 2 Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority): inserted, on 25 January 2005, by [section 131(2)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Schedule 1 Part 2 Crown Fibre Holdings Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Crown Forestry Management Limited: repealed, on 1 January 2003, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Part 2 Crown health enterprises: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Schedule 1 Part 2 Crown Health Financing Agency: repealed, on 1 July 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 2 Crown Irrigation Investments Limited: inserted, on 8 August 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md#DLM5314406) of the Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013 (SR 2013/291).
-- Schedule 1 Part 2 Crown Research Institutes: inserted, on 15 June 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Schedule 1 Part 2 Crown Research Institutes: inserted, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Schedule 1 Part 2 Decimal Currency Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Dispute Resolution Services Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 District health boards: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -1403,10 +1399,10 @@ Te Waka Toi
 - Schedule 1 Part 2 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
 - Schedule 1 Part 2 Early Childhood Development Board: repealed, on 6 April 2004, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
 - Schedule 1 Part 2 Early Childhood Development Unit Board: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
-- Schedule 1 Part 2 Earthquake Commission: inserted, on 1 January 1994, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993 (1993 No 84).
 - Schedule 1 Part 2 Earthquake and War Damage Commission: repealed, on 1 January 1994, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993 (1993 No 84).
-- Schedule 1 Part 2 Education New Zealand: inserted, on 30 August 2011, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Schedule 1 Part 2 Earthquake Commission: inserted, on 1 January 1994, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993 (1993 No 84).
 - Schedule 1 Part 2 Education and Training Support Agency: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
+- Schedule 1 Part 2 Education New Zealand: inserted, on 30 August 2011, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Schedule 1 Part 2 Electoral Commission: inserted, on 1 July 1994, by section 282 of the Electoral Act 1993 (1993 No 87).
 - Schedule 1 Part 2 Electricity Authority: inserted, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 2 Electricity Commission and every subsidiary of the Electricity Commission: repealed, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
@@ -1424,19 +1420,17 @@ Te Waka Toi
 - Schedule 1 Part 2 Gambling Commission: inserted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Schedule 1 Part 2 GCS Limited: repealed, on 29 December 1994, by [section 6(1)](../1994/73-finance-act-1994.md#DLM332898) of the Finance Act 1994 (1994 No 73).
 - Schedule 1 Part 2 Genesis Power Limited: inserted, on 22 December 1998, by [clause 3](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270785) of the State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE Limited) Order 1998 (SR 1998/455).
-- Schedule 1 Part 2 Government Computing Service: inserted, on 18 December 1985, by section 7(4) of the State Services Amendment Act (No 2) 1985 (1985 No 197).
-- Schedule 1 Part 2 Government Computing Services Limited: repealed, on 8 August 1991, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Part 2 Government Life Insurance Corporation: repealed, on 20 August 1990, by [section 31(3)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) of the Tower Corporation Act 1990 (1990 No 2 (P)).
 - Schedule 1 Part 2 Government Property Services Limited: repealed, on 1 January 2003, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Part 2 Government Stores Board: repealed, on 1 January 1989, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Part 2 Government Superannuation Appeals Board: inserted, on 1 October 1995, by [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Schedule 1 Part 2 Government Superannuation Board: repealed, on 1 October 1995, by [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Schedule 1 Part 2 Government Superannuation Fund Authority and any subsidiary of that Authority: inserted, on 2 October 2001, by [section 36](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98897) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 1 Part 2 Government Superannuation Fund Authority and any subsidiary of that authority: inserted, on 2 October 2001, by [section 36](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98897) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Schedule 1 Part 2 Government Supply Brokerage Corporation (NZ) Limited: repealed, on 17 March 1992, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
-- Schedule 1 Part 2 Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation: inserted, on 12 October 2001, by [section 74](../2001/84-new-zealand-superannuation-act-2001.md#DLM114864) of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Schedule 1 Part 2 Guardians of New Zealand Superannuation and any subsidiary of the Guardians of New Zealand Superannuation: inserted, on 12 October 2001, by [section 74](../2001/84-new-zealand-superannuation-act-2001.md#DLM114864) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Schedule 1 Part 2 Hazards Control Commission: repealed, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Schedule 1 Part 2 Health Benefits Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Health and Disability Commissioner: inserted, on 21 October 1994, by [section 76(3)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334174) of the Health and Disability Commissioner Act 1994 (1994 No 88).
+- Schedule 1 Part 2 Health Benefits Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Health Funding Authority: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Schedule 1 Part 2 Health Promotion Agency: inserted, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 2 Health Quality and Safety Commission: inserted, on 9 November 2010, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
@@ -1447,13 +1441,12 @@ Te Waka Toi
 - Schedule 1 Part 2 Hillary Commission for Sport, Fitness, and Leisure: repealed, on 1 January 2003, by section 62 of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 - Schedule 1 Part 2 Hospital and health services: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Schedule 1 Part 2 Housing New Zealand Corporation: inserted, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Schedule 1 Part 2 Housing New Zealand Limited: inserted, on 4 June 1999, by [section 41](../1992/76-housing-restructuring-act-1992.md#DLM269655) of the Housing Restructuring Act 1992 (1992 No 76).
+- Schedule 1 Part 2 Housing New Zealand Limited: inserted, on 4 June 1999, by [section 41](../1992/76-housing-restructuring-act-1992.md#DLM269655) of the Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76).
 - Schedule 1 Part 2 Human Rights Commission: inserted, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
 - Schedule 1 Part 2 Hydro Energy Limited: repealed, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
 - Schedule 1 Part 2 Industry New Zealand: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Schedule 1 Part 2 Institutions established under Part 14 of the Education Act 1989: inserted, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Schedule 1 Part 2 KiwiRail Holdings Limited: inserted, on 31 December 2012, by [clause 4](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898507) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
-- Schedule 1 Part 2 Te Komihana Mo Te Reo Maori: repealed, on 20 June 1991, by section 2(6)(b) of the Maori Language Amendment Act 1991 (1991 No 40).
 - Schedule 1 Part 2 Kordia Group Limited: inserted, on 22 March 2007, by [clause 4(2)(b)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426135) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
 - Schedule 1 Part 2 Land Corporation Limited: repealed, on 12 April 2001, by [clause 4](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21620) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Schedule 1 Part 2 Land Settlement Board: repealed, on 1 February 1990, by section 6 of the Survey Amendment Act (No 3) 1989 (1989 No 139).
@@ -1478,7 +1471,7 @@ Te Waka Toi
 - Schedule 1 Part 2 Medicines Classification Committee: inserted, on 1 August 1984, by [section 113(a)](../1981/118-medicines-act-1981.md#DLM56594) of the Medicines Act 1981 (1981 No 118).
 - Schedule 1 Part 2 Medicines Review Committee: inserted, on 1 August 1984, by [section 113(a)](../1981/118-medicines-act-1981.md#DLM56594) of the Medicines Act 1981 (1981 No 118).
 - Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
-- Schedule 1 Part 2 Meridian Energy Limited: inserted, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
+- Schedule 1 Part 2 Meridian Energy Limited: repealed, on 30 August 2013, by [section 6(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326323) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 Part 2 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by [clause 3](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165477) of the State-Owned Enterprises Order 1992 (SR 1992/181).
 - Schedule 1 Part 2 Mighty River Power Limited: repealed, on 8 March 2013, by [section 6(4)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326323) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 Part 2 Mortality review committees: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -1495,7 +1488,7 @@ Te Waka Toi
 - Schedule 1 Part 2 National Provident Management Company Limited: repealed, on 17 April 1992, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Part 2 National Roads Board: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 - Schedule 1 Part 2 National Water and Soil Conservation Authority: repealed, on 1 April 1988, by section 2(b) of the Ombudsmen Amendment Act 1988 (1988 No 77).
-- Schedule 1 Part 2 The Network for Learning Limited: amended, on 27 September 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/223-ombudsmen-act-schedule-1the-network-for-learning-limited-order-2012.md#DLM4673912) of the Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012 (SR 2012/223).
+- Schedule 1 Part 2 The Network for Learning Limited: inserted, on 27 September 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/223-ombudsmen-act-schedule-1the-network-for-learning-limited-order-2012.md#DLM4673912) of the Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012 (SR 2012/223).
 - Schedule 1 Part 2 New Zealand 1990 Commission: inserted, on 10 December 1988, by section 15 of the New Zealand 1990 Commission Act 1988 (1988 No 168).
 - Schedule 1 Part 2 New Zealand Antarctic Institute: inserted, on 1 July 1996, by [section 18](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391307) of the New Zealand Antarctic Institute Act 1996 (1996 No 38).
 - Schedule 1 Part 2 New Zealand Army: repealed, on 1 July 1993, by section 5(2)(a) of the Ombudsmen Amendment Act 1993 (1993 No 34).
@@ -1514,7 +1507,7 @@ Te Waka Toi
 - Schedule 1 Part 2 New Zealand Forestry Council: inserted, on 16 December 1983, by section 34(1) of the New Zealand Forestry Council Act 1983 (1983 No 137).
 - Schedule 1 Part 2 New Zealand Game Bird Habitat Trust Board: inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Schedule 1 Part 2 New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa: inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
-- Schedule 1 Part 2 New Zealand Historic Places Trust: amended, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): amended, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by [section 64(4)](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118177) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 - Schedule 1 Part 2 New Zealand Liquid Fuels Investment Limited: repealed, on 20 July 1990, by [section 4(1)](../1990/49-state-owned-enterprises-amendment-act-no-2-1990.md#DLM210987) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
 - Schedule 1 Part 2 New Zealand Lotteries Commission: inserted, on 1 June 1987, by section 12 of the Gaming and Lotteries Amendment Act 1987 (1987 No 76).
@@ -1527,12 +1520,12 @@ Te Waka Toi
 - Schedule 1 Part 2 New Zealand Railways Corporation: inserted, on 1 April 1982, by [section 120(3)(b)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 - Schedule 1 Part 2 New Zealand Registered Architects' Board and every subsidiary of the New Zealand Registered Architects' Board: inserted, on 1 July 2005, by [section 82(1)](../2005/38-registered-architects-act-2005.md#DLM344094) of the Registered Architects Act 2005 (2005 No 38).
 - Schedule 1 Part 2 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
-- Schedule 1 Part 2 New Zealand Symphony Orchestra Limited: repealed, on 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
 - Schedule 1 Part 2 New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra: inserted, on 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
+- Schedule 1 Part 2 New Zealand Symphony Orchestra Limited: repealed, on 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
 - Schedule 1 Part 2 New Zealand Teachers Council: inserted, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Schedule 1 Part 2 New Zealand Tourism Board: inserted, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
-- Schedule 1 Part 2 New Zealand Trade Development Board: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Schedule 1 Part 2 New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Enterprise: inserted, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
+- Schedule 1 Part 2 New Zealand Trade Development Board: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Schedule 1 Part 2 New Zealand Trades Certification Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 New Zealand Transport Agency: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Schedule 1 Part 2 New Zealand Venture Investment Fund: inserted, on 1 January 2003, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
@@ -1553,8 +1546,8 @@ Te Waka Toi
 - Schedule 1 Part 2 Power Company Limited: repealed, on 20 March 1998, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) of the Southland Electricity Act 1993 (1993 No 147).
 - Schedule 1 Part 2 Privacy Commissioner: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Private Security Personnel Licensing Authority: inserted, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
-- Schedule 1 Part 2 Psychoactive Substances Appeals Committee: inserted, on 18 July 2013, pursuant to [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
-- Schedule 1 Part 2 Psychoactive Substances Expert Advisory Committee: inserted, on 18 July 2013, pursuant to [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Schedule 1 Part 2 Psychoactive Substances Appeals Committee: inserted, on 18 July 2013, pursuant to [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Schedule 1 Part 2 Psychoactive Substances Expert Advisory Committee: inserted, on 18 July 2013, pursuant to [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Schedule 1 Part 2 Public Health Commission: repealed, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 - Schedule 1 Part 2 Public Trust: inserted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Schedule 1 Part 2 Queen Elizabeth the Second Arts Council of New Zealand: repealed, on 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
@@ -1571,9 +1564,6 @@ Te Waka Toi
 - Schedule 1 Part 2 Related companies of hospital and health services (within the meaning of section 2(4)): repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Schedule 1 Part 2 Related companies of State enterprises (within the meaning of section 2(2)): inserted, on 10 April 1992, by section 3 of the Ombudsmen Amendment Act 1992 (1992 No 25).
 - Schedule 1 Part 2 Research and Education Advanced Network New Zealand Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Schedule 1 Part 2 Te Reo Whakapuaki Irirangi: inserted, on 1 July 1993, by [section 23](../1993/69-broadcasting-amendment-act-1993.md#DLM304208) of the Broadcasting Amendment Act 1993 (1993 No 69).
-- Schedule 1 Part 2 Te Reo Whakapuaki Iriangi: amended, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 1 Part 2 Research and Education Advanced Network New Zealand Limited: inserted, on 11 May 2006, by [clause 3](../../../secondary-legislation/pco-drafted/2006/95-ombudsmen-act-schedule-1-order-2006.md#DLM378022) of the Ombudsmen Act (Schedule 1) Order 2006 (SR 2006/95).
 - Schedule 1 Part 2 Residual Health Management Unit: repealed, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Schedule 1 Part 2 Retirement Commissioner: inserted, on 1 April 1994, by section 20 of the Retirement Income Act 1993 (1993 No 148).
 - Schedule 1 Part 2 Road Traffic Safety Research Council: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
@@ -1589,13 +1579,17 @@ Te Waka Toi
 - Schedule 1 Part 2 Southern Response Earthquake Services Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Special Education Service Board: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Schedule 1 Part 2 Specialist Education Services Board: repealed, on 25 October 2001, by [section 94(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Schedule 1 Part 2 sponsors: inserted, on 13 June 2013, by [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Schedule 1 Part 2 Sponsors (within the meaning of section 2(1) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function: inserted, on 13 June 2013, by [section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Schedule 1 Part 2 Sport and Recreation New Zealand: inserted, on 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 - Schedule 1 Part 2 State Insurance Investment Board: repealed, on 28 June 1990, by [section 21(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
 - Schedule 1 Part 2 Takeovers Panel: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Tāmaki Redevelopment Company Limited: inserted, on 31 August 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/251-ombudsmen-act-schedule-1tamaki-redevelopment-company-limited-order-2012.md#DLM4693013) of the Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/251).
+- Schedule 1 Part 2 Te Komihana Mo Te Reo Maori: repealed, on 20 June 1991, by section 2(6)(b) of the Maori Language Amendment Act 1991 (1991 No 40).
+- Schedule 1 Part 2 Te Reo Whakapuaki Irirangi: inserted, on 1 July 1993, by [section 23](../1993/69-broadcasting-amendment-act-1993.md#DLM304208) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Schedule 1 Part 2 Te Reo Whakapuaki Irirangi: amended, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Te Taura Whiri I Te Reo Māori: inserted, on 20 June 1991, by section 2(6)(a) of the Maori Language Amendment Act 1991 (1991 No 40).
 - Schedule 1 Part 2 Te Taura Whiri I Te Reo Māori: amended, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Part 2 Te Waka Toi: inserted, on 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 - Schedule 1 Part 2 Teacher Registration Board: repealed, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Schedule 1 Part 2 Technicians Certification Authority of New Zealand: repealed, on 1 April 1987, by [section 24(3)(e)](../1987/8-official-information-amendment-act-1987.md#DLM101352) of the Official Information Amendment Act 1987 (1987 No 8).
 - Schedule 1 Part 2 Telecom Corporation of New Zealand Limited: repealed, on 12 September 1990, by [section 6](../1990/20-finance-act-1990.md#DLM203569) of the Finance Act 1990 (1990 No 20).
@@ -1621,7 +1615,6 @@ Te Waka Toi
 - Schedule 1 Part 2 Vice-Chancellors Committee: inserted, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Schedule 1 Part 2 Vocational Training Council: repealed, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Schedule 1 Part 2 Waikato SOE Limited: repealed, on 16 April 1999, by [clause 3](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282635) of the State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102).
-- Schedule 1 Part 2 Te Waka Toi: inserted, on 1 July 1994, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 - Schedule 1 Part 2 Water Resources Council: repealed, on 1 April 1984, by section 2(4) of the Water and Soil Conservation Amendment Act 1983 (1983 No 151).
 - Schedule 1 Part 2 Waterfront Industry Restructuring Authority: repealed, on 1 October 1992, by [section 51(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/66-waterfront-industry-restructuring-act-1989.md) of the Waterfront Industry Restructuring Act 1989 (1989 No 66).
 - Schedule 1 Part 2 Works and Development Services Corporation (NZ) Limited: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
@@ -1722,11 +1715,11 @@ Scenic boards
 
 South Canterbury Wallaby Board
 
-Wairarapa Cadet Training Farm Trust Board
-
 Transitional Fish and Game Councils
 
 Waimakariri-Ashley Water Supply Board
+
+Wairarapa Cadet Training Farm Trust Board
 
 Wellington Regional Water Board
 
@@ -1743,14 +1736,14 @@ Wellington Regional Water Board
 - Schedule 1 Part 3 Auckland Museum Trust Board: inserted, on 2 September 1996, by section 32(1) of the Auckland War Memorial Museum Act 1996 (1996 No 4 (L)).
 - Schedule 1 Part 3 Auckland Regional Authority: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Schedule 1 Part 3 Auckland Regional Services Trust: repealed, on 1 October 1998, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) of the Local Government Amendment Act 1998 (1998 No 89).
-- Schedule 1 Part 3 Boards of trustees constituted under Part 9 of the Education Act 1989: repealed, on 19 January 1994, by [clause 3](../../../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md#DLM184892) of the Ombudsmen Act Schedule 1 Order 1993 (SR 1993/421).
+- Schedule 1 Part 3 Boards of Trustees constituted under Part 9 of the Education Act 1989: repealed, on 19 January 1994, by [clause 3](../../../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md#DLM184892) of the Ombudsmen Act Schedule 1 Order 1993 (SR 1993/421).
 - Schedule 1 Part 3 Boards of trustees under the School Trustees Act 1989: repealed, on 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Schedule 1 Part 3 Borough councils: repealed, on 1 July 1991, by [section 25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
 - Schedule 1 Part 3 Camp committees under the Children's Health Camps Act 1972: repealed, on 1 April 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Schedule 1 Part 3 Catchment commissions: repealed, on 1 April 1988, by section 2(c) of the Ombudsmen Amendment Act 1988 (1988 No 77).
 - Schedule 1 Part 3 Chatham Islands Council: inserted, on 1 November 1995, by [section 32(1)](../1995/41-chatham-islands-council-act-1995.md#DLM368047) of the Chatham Islands Council Act 1995 (1995 No 41).
 - Schedule 1 Part 3 Chatham Islands County Council: repealed, on 1 November 1995, by [section 32(1)](../1995/41-chatham-islands-council-act-1995.md#DLM368047) of the Chatham Islands Council Act 1995 (1995 No 41).
-- Schedule 1 Part 3 Christchurch–Lyttelton Road Tunnel Authority: repealed, on 1 April 1984, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) of the Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
+- Schedule 1 Part 3 Christchurch-Lyttelton Road Tunnel Authority: repealed, on 1 April 1984, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) of the Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
 - Schedule 1 Part 3 Civil Defence Emergency Management Groups established under the Civil Defence Emergency Management Act 2002: inserted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Schedule 1 Part 3 Committees of management of secondary schools: repealed, on 18 May 1989, by section 24(3)(a) of the School Trustees Act 1989 (1989 No 3).
 - Schedule 1 Part 3 Community boards: inserted, on 1 July 1991, by [section 25(2)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
@@ -1763,7 +1756,7 @@ Wellington Regional Water Board
 - Schedule 1 Part 3 Drainage boards: repealed, on 1 July 1991, by [section 25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
 - Schedule 1 Part 3 Education boards: repealed, on 1 October 1989, pursuant to [section 143(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Schedule 1 Part 3 Electric power boards: repealed, on 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) of the Energy Companies Act 1992 (1992 No 56).
-- Schedule 1 Part 3 Fish and game councils: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Schedule 1 Part 3 Fish and Game Councils: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 Part 3 Governing bodies of community colleges: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Schedule 1 Part 3 Governing bodies of secondary schools: repealed, on 18 May 1989, by section 24(3)(a) of the School Trustees Act 1989 (1989 No 3).
 - Schedule 1 Part 3 Governing bodies of teachers' colleges: repealed, on 1 January 1991, by [section 50(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
@@ -1787,7 +1780,7 @@ Wellington Regional Water Board
 - Schedule 1 Part 3 Secondary schools councils: repealed, on 1 October 1989, pursuant to [section 143(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Schedule 1 Part 3 Selwyn Plantation Board: repealed, on 8 October 1998, by [section 20(2)](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80697) of the Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)).
 - Schedule 1 Part 3 Town councils: repealed, on 1 July 1991, by [section 25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
-- Schedule 1 Part 3 Transitional fish and game councils: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Schedule 1 Part 3 Transitional Fish and Game Councils: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 Part 3 United councils: repealed, on 1 July 1991, by [section 25(1)](../1991/49-local-government-amendment-act-1991.md#DLM229888) of the Local Government Amendment Act 1991 (1991 No 49).
 - Schedule 1 Part 3 Waikato Electricity Authority and any electricity company as defined in section 2 of the Waikato Electricity Authority Act 1988: repealed, on 26 October 1993, by [section 79(2)](../1992/56-energy-companies-act-1992.md#DLM268363) of the Energy Companies Act 1992 (1992 No 56).
 - Schedule 1 Part 3 Waikato Valley Authority: repealed, on 1 April 1988, by section 2(c) of the Ombudsmen Amendment Act 1988 (1988 No 77).
@@ -1930,7 +1923,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013](../../../secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md#DLM5314400) (SR 2013/291)
 
-Psychoactive Substances Act 2013 (2013 No 53): [section 110](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
+Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
 Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
@@ -1948,7 +1941,7 @@ Biosecurity Law Reform Act 2012 (2012 No 73): [section 89](../2012/73-biosecurit
 
 [Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/251-ombudsmen-act-schedule-1tamaki-redevelopment-company-limited-order-2012.md#DLM4693007) (SR 2012/251)
 
-State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 6](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326323)
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 6(3), (4)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326323)
 
 Charities Amendment Act (No 2) 2012 (2012 No 43): [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647)
 
@@ -1958,19 +1951,13 @@ New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): [secti
 
 [Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012](../../../secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md#DLM4441500) (SR 2012/90)
 
-[Ombudsmen Act (Schedule 1—Southern Response Earthquake Services Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/69-ombudsmen-act-schedule-1southern-response-earthquake-services-limited-order-2012.md#DLM4413700) (SR 2012/69)
-
 [Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/56-ombudsmen-act-schedule-1ministry-for-primary-industries-order-2012.md#DLM4361552) (SR 2012/56)
-
-[Ombudsmen Act (Schedule 1––Crown Asset Management Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/14-ombudsmen-act-schedule-1crown-asset-management-limited-order-2012.md#DLM4295105) (SR 2012/14)
 
 National Animal Identification and Tracing Act 2012 (2012 No 2): [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Education Amendment Act 2011 (2011 No 66): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md)
-
-[Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011](../../../secondary-legislation/pco-drafted/2011/229-ombudsmen-act-schedule-1dispute-resolution-services-limited-order-2011.md#DLM3823300) (SR 2011/229)
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
@@ -1998,15 +1985,9 @@ Electricity Industry Act 2010 (2010 No 116): [section 166](../2010/116-electrici
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656)
 
-[Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/211-ombudsmen-act-schedule-1health-benefits-limited-order-2010.md#DLM3109806) (SR 2010/211)
-
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
-[Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010](../../../secondary-legislation/pco-drafted/2010/132-ombudsmen-act-schedule-1learning-state-limited-order-2010.md#DLM2967005) (SR 2010/132)
-
 [Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010](../../../secondary-legislation/pco-drafted/2010/92-ombudsmen-act-schedule-1new-zealand-food-safety-authority-order-2010.md#DLM2894885) (SR 2010/92)
-
-[Ombudsmen Act (Schedule 1) Order (No 2) 2009](../../../secondary-legislation/pco-drafted/2009/399-ombudsmen-act-schedule-1-order-no-2-2009.md#DLM2616206) (SR 2009/399)
 
 [Ombudsmen Act (Schedule 1) Order 2009](../../../secondary-legislation/pco-drafted/2009/354-ombudsmen-act-schedule-1-order-2009.md#DLM2539525) (SR 2009/354)
 
@@ -2086,7 +2067,7 @@ Business Development Boards Act Repeal Act 2003 (2003 No 64): [section 4(1)](htt
 
 Gambling Act 2003 (2003 No 51): [section 374](../2003/51-gambling-act-2003.md#DLM210735)
 
-State Sector Amendment Act 2003 (2003 No 41): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+State Sector Amendment Act 2003 (2003 No 41): [section 12(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
 New Zealand Trade and Enterprises Act 2003 (2003 No 27): [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801)
 
@@ -2114,7 +2095,7 @@ Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-r
 
 Education Standards Act 2001 (2001 No 88): [sections 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md), [94(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md)
 
-New Zealand Superannuation Act 2001 (2001 No 84): [section 74](../2001/84-new-zealand-superannuation-act-2001.md#DLM114864)
+New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): [section 74](../2001/84-new-zealand-superannuation-act-2001.md#DLM114864)
 
 Government Superannuation Fund Amendment Act 2001 (2001 No 47): [section 36](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98897)
 
@@ -2158,7 +2139,7 @@ State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikat
 
 State-Owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99): [section 3(7)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912)
 
-Local Government Amendment Act 1998 (1998 No 89): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md)
+Local Government Amendment Act 1998 (1998 No 89): [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md)
 
 Health Amendment Act 1998 (1998 No 86): [section 10](../1998/86-health-amendment-act-1998.md#DLM428199)
 
@@ -2256,7 +2237,7 @@ Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102): [sectio
 
 Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)): [section 20(2), (5)](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80697)
 
-Housing Restructuring Act 1992 (1992 No 76): [section 41](../1992/76-housing-restructuring-act-1992.md#DLM269655)
+Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76): [section 41](../1992/76-housing-restructuring-act-1992.md#DLM269655)
 
 Civil Aviation Amendment Act 1992 (1992 No 75): [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
 
@@ -2284,7 +2265,7 @@ New Zealand Tourism Board Act 1991 (1991 No 110): [section 18(2)](../1991/110-ne
 
 Finance Act 1991 (1991 No 93): [sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md)
 
-Local Government Amendment Act 1991 (1991 No 49): section 25
+Local Government Amendment Act 1991 (1991 No 49): section 25(1), (2), (4)
 
 Maori Language Amendment Act 1991 (1991 No 40): section 2(6)
 
@@ -2314,7 +2295,7 @@ Tower Corporation Act 1990 (1990 No 2 (P)): [section 31(3)](../../private/1990/2
 
 Acts and Regulations Publication Act 1989 (1989 No 142): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
 
-Ministry of Energy (Abolition) Act 1989 (1989 No 140): [section 3(3)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194765)
+Energy (Fuels, Levies, and References) Act 1989 (1989 No 140): [section 3(3)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194765)
 
 Survey Amendment Act (No 3) 1989 (1989 No 139): section 6
 
@@ -2354,7 +2335,7 @@ Ombudsmen Amendment Act 1988 (1988 No 77)
 
 State Sector Act 1988 (1988 No 20): [section 90(a), (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
-Police Complaints Authority Act 1988 (1988 No 2): [section 39(1)](../1988/2-police-complaints-authority-act-1988.md#DLM126524)
+Independent Police Conduct Authority Act 1988 (1988 No 2): [section 39(1)](../1988/2-police-complaints-authority-act-1988.md#DLM126524)
 
 Finance Act 1987 (1987 No 200): [section 2(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md)
 
