@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2013-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 30 August 2013
 
 **Assent:** 18 December 1986
 
@@ -942,8 +942,6 @@ Landcorp Farming Limited
 
 Learning Media Limited
 
-Meridian Energy Limited
-
 Meteorological Service of New Zealand Limited
 
 New Zealand Post Limited
@@ -983,7 +981,7 @@ Transpower New Zealand Limited
 - Schedule 1 Landcorp Farming Limited: inserted, on 12 April 2001, by [clause 3](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21619) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Schedule 1 Learning Media Limited: inserted, on 25 January 2005, by [section 4](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333209) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 - Schedule 1 MCS Limited: repealed, on 1 July 2010, by [section 16(1)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261085) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
-- Schedule 1 Meridian Energy Limited: inserted, on 16 April 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282623) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
+- Schedule 1 Meridian Energy Limited: repealed, on 30 August 2013, by [section 4(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326320) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by [clause 2](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165476) of the State-Owned Enterprises Order 1992 (SR 1992/181).
 - Schedule 1 Mighty River Power Limited: repealed, on 8 March 2013, by [section 4(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326320) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 National Provident Management Company Limited: repealed, on 17 April 1992, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
@@ -1035,8 +1033,6 @@ Landcorp Farming Limited
 
 Learning Media Limited
 
-Meridian Energy Limited
-
 Meteorological Service of New Zealand Limited
 
 New Zealand Post Limited
@@ -1073,7 +1069,7 @@ Transpower New Zealand Limited
 - Schedule 2 Landcorp Farming Limited: inserted, on 12 April 2001, by [clause 3](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21619) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Schedule 2 Learning Media Limited: inserted, on 25 January 2005, by [section 4](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333209) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 - Schedule 2 MCS Limited: repealed, on 1 July 2010, by [section 16(3)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261085) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
-- Schedule 2 Meridian Energy Limited: inserted, on 16 April 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282623) of the State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101).
+- Schedule 2 Meridian Energy Limited: repealed, on 30 August 2013, by [section 5(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326321) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 2 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by [clause 2](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165476) of the State-Owned Enterprises Order 1992 (SR 1992/181).
 - Schedule 2 Mighty River Power Limited: repealed, on 8 March 2013, by [section 5(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326321) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 2 National Provident Management Company Limited: repealed, on 10 December 1991, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
@@ -2403,9 +2399,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
-[State-Owned Enterprises Amendment Act 2012](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326306) (2012 No 44)
-
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [clause 3](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898506)
+
+[State-Owned Enterprises Amendment Act 2012](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326306) (2012 No 44)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
