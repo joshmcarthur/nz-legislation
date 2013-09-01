@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2013-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2013
+**Version as at:** 1 September 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 21st day of September 1998
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Social Development.
 
@@ -203,7 +203,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
     - (A) the total of all amounts received by the spouse or partner under merit grants:
     - (B) $750; or
   - (v) any student loan, as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, received by the spouse or partner; and
-- (d) does not include any amount received by way of family tax credit under the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md); and
+- (d) does not include any amount received by way of family tax credit under the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300); and
 - (e) does not include income from work that is a pre-requisite to a course
 
 **spouse**, in relation to an applicant, means a person who is legally married to that applicant if—
@@ -300,6 +300,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(iv)(A): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(v): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(v): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **spousal or partner's income** paragraph (d): amended, on 1 September 2013, by [regulation 4](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499208) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 - Regulation 2(1) **spousal or partner's income** paragraph (d): amended (with effect on 1 April 2007), on 19 December 2007, by [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Regulation 2(1) **spouse**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
@@ -569,7 +570,7 @@ SR 1991/295 r 20
   - (i) is paying the market rent for the area of the home occupied by the student; or
   - (ii) has responsibility for the payment of the outgoings payable for the area of the home occupied by the student.
 
-(4A) For the purposes of paragraph (b) of the definition of parental home in subclause (4), the **area of the home occupied by the student**  is the part of the premises comprising the home that the student occupies with his or her spouse (if any) and supported children (if any).
+(4A) For the purposes of paragraph (b) of the definition of parental home in subclause (4), the **area of the home occupied by the student** is the part of the premises comprising the home that the student occupies with his or her spouse (if any) and supported children (if any).
 
 (5) This regulation is subject to [regulations 4 to 6](#DLM259991), [12 to 16](#DLM260337), [20](#DLM260357), [28 to 31](#DLM260373), [34](#DLM260386), [35](#DLM260387), [40](#DLM260394), and [44 to 48](#DLM260807).
 
@@ -623,11 +624,12 @@ SR 1991/295 rr 34, 36
 
 - (a) he or she—
   - (i) is a New Zealand citizen; or
-  - (ii) satisfies the chief executive that he or she is ordinarily resident in New Zealand, has lived in New Zealand for at least 2 years, and has been entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand for at least 2 years; or
-  - (iii) satisfies the chief executive that he or she is a refugee or a protected person and is entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand; or
+  - (ii) satisfies the chief executive that he or she is ordinarily resident in New Zealand, has lived in New Zealand for at least 3 years, and has been entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand for at least 3 years; or
+  - (iii) satisfies the chief executive that he or she is recognised under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or a protected person and is entitled under the Immigration Act 2009 to reside indefinitely in New Zealand; or
   - (iv) satisfies the chief executive that he or she is entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand and was sponsored into New Zealand by a family member who, at the time of the student's entry into New Zealand,—
     - (A) was recognised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or protected person; and
     - (B) held a residence permit issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or a residence class visa issued under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
+- (ab) if the allowance is in respect of a course of study commencing on or after 1 January 2014, he or she is, when the course of study commences, under the age specified in [section 7(1)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001; and
 - (b) makes an application for an allowance in accordance with [Part 7](#DLM260393); and
 - (c) either—
   - (i) is enrolled in a full-time course at a tertiary provider or secondary school and meets the attendance and performance requirements of that provider or school for tuition; or
@@ -655,20 +657,29 @@ SR 1991/295 rr 34, 36
   - (ii) is the spouse or partner of such a student and is not a New Zealand citizen; and
 - (b) is not or has not subsequently become a person to whom subclause (1)(a) applies.
 
+(4) Subclauses (1) to (3) are subject to—
+
+- (a) [regulation 47B](#DLM5575628) (which relates to the effect of the 1 September 2013 changes to residence-related eligibility periods); and
+- (b) [regulation 47C](#DLM5575629) (which contains an exception to the ineligibility ground introduced on 1 September 2013).
+
 SR 1991/295 rr 9, 22(3)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12(1)(a): substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Regulation 12(1)(a)(ii): amended, on 1 September 2013, by [regulation 5(1)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+- Regulation 12(1)(a)(iii): amended, on 1 September 2013, by [regulation 5(2)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 - Regulation 12(1)(a)(iii): amended, immediately after 2 am on 29 November 2010, by [regulation 5(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(1)(a)(iv): added, immediately after 2 am on 29 November 2010, by [regulation 5(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(1)(a)(iv)(A): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 6](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946728) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 12(1)(ab): inserted, on 1 September 2013, by [regulation 5(3)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 - Regulation 12(1A): inserted, on 1 October 2010, by [regulation 4(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(1A): amended, immediately after 2 am on 29 November 2010, by [regulation 5(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(2): replaced, on 1 January 2013, by [regulation 8](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633926) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 12(2A): inserted, on 1 January 2013, by [regulation 8](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633926) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 12(3)(a)(ii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 12(3)(b): amended, on 1 October 2002, by [regulation 4](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142946) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
+- Regulation 12(4): inserted, on 1 September 2013, by [regulation 5(4)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 
 </details>
 
@@ -807,14 +818,14 @@ SR 1991/295 r 24
 (1) No student is entitled (except in the circumstances described in this regulation and in [regulation 30(3)](#DLM260378)) to receive for more than the following period allowances continued by [regulation 3](#DLM259987):
 
 - (a) 92 weeks, if the allowances are for any recognised course or courses of study leading to the completion of any recognised programme or programmes that are a full-time course or courses of secondary instruction:
-- (b) 200 weeks, if the allowances are for any other recognised course or courses of study.
+- (b) 200 weeks, if the allowances are for any other recognised course or courses of study, but that 200-week period is reduced to 120 weeks if, or insofar as, the other recognised course or courses of study are any course or courses commencing on or after 1 January 2014 and at the commencement of which the student is of or over the age of 40 years.
 
 (2) The period of 92 weeks specified in subclause (1)(a)—
 
 - (a) commences when a student first receives an allowance continued by [regulation 3](#DLM259987) in respect of the course or courses specified in subclause (1)(a); but
 - (b) does not include any period when no allowance of that type is paid.
 
-(3) The period of 200 weeks specified in subclause (1)(b)—
+(3) The period of 200 weeks or, as the case requires, the period of 120 weeks, specified in subclause (1)(b)—
 
 - (a) commences when a student first receives an allowance continued by [regulation 3](#DLM259987) in respect of the course or courses specified in subclause (1)(b); but
 - (b) does not include any period when no allowance of that type is paid.
@@ -826,19 +837,31 @@ SR 1991/295 r 24
 
 (5) No recipient of an allowance continued by [regulation 3](#DLM259987) is entitled to receive, or may receive, despite anything in these regulations, any payments under that allowance in respect of any period during which he or she undertakes paid employment that is recognised as fulfilling part of the requirements of the recognised course of study in respect of which the allowance was awarded.
 
-(6) The period of 92 weeks specified in subclause (1)(a) or, if applicable, the period of 200 weeks specified in subclause (1)(b) must be reduced, for a student who has been paid a basic grant, independent circumstances grant, or accommodation benefit before 1 January 1999, by the number of weeks calculated under [regulation 48](#DLM260813).
+(6) The period of 92 weeks specified in subclause (1)(a) or, if applicable, the period of 200 weeks or, as the case requires, the period of 120 weeks, specified in subclause (1)(b) must be reduced, for a student who has been paid a basic grant, independent circumstances grant, or accommodation benefit before 1 January 1999, by the number of weeks calculated under [regulation 48](#DLM260813).
 
-(7) The chief executive may, where he or she considers that in any particular case special circumstances exist, grant a person eligibility for an allowance continued by [regulation 3](#DLM259987) for a period longer than the period of 92 weeks specified in subclause (1)(a) or, if applicable, the period of 200 weeks specified in subclause (1)(b).
+(7) The chief executive may, where he or she considers that in any particular case special circumstances exist, grant a person eligibility for an allowance continued by [regulation 3](#DLM259987) for a period longer than whichever of the following maximum entitlement periods applies to the person (even if the person will or may, during that granted period of extended eligibility, achieve the age that is referred to in [regulation 12(1)(ab)](#DLM260337)):
+
+- (a) the 92-week period specified in subclause (1)(a):
+- (b) the 200-week period or, as the case requires, the 120-week period, specified in subclause (1)(b).
 
 (7A) For the purposes of subclause (7), special circumstances do not exist merely because a person has been affected by an amendment to these regulations.
 
-(8) Subclauses (1) to (7) are subject to [regulation 47A(c)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
+(8) Subclauses (1) to (7) are subject to—
+
+- (a) [regulation 47A(c)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011); and
+- (b) [regulation 47D](#DLM5575630) (which contains an exception to the 120-week maximum entitlement period introduced on 1 September 2013); and
+- (c) [regulation 47E](#DLM5575631) (which relates to savings for grants of extended eligibility made, or sought but not determined, on 1 September 2013).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 20: substituted, on 1 October 2010, by [regulation 8](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184411) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 20(1): amended, on 1 January 2013, by [regulation 13(2)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633931) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+- Regulation 20(1)(b): amended, on 1 September 2013, by [regulation 6(1)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499211) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+- Regulation 20(3): amended, on 1 September 2013, by [regulation 6(2)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499211) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+- Regulation 20(6): amended, on 1 September 2013, by [regulation 6(3)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499211) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+- Regulation 20(7): replaced, on 1 September 2013, by [regulation 6(4)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499211) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 - Regulation 20(7A): inserted, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 9](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633927) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+- Regulation 20(8): replaced, on 1 September 2013, by [regulation 6(5)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499211) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 
 </details>
 
@@ -1174,7 +1197,7 @@ SR 1991/295 r 43
 
 #### 40 Applications
 
-(1) Any person who, in any year, is enrolled or proposes to apply for enrolment in a recognised course of study at a secondary school or a tertiary provider may apply to the chief executive, on a form approved by the chief executive for the purpose, for an allowance continued by [regulation 3(a) to (e)](#DLM259987) to be awarded to him or her in respect of that course.
+(1) Any person who, in respect of any year, is enrolled or proposes to apply for enrolment in a recognised course of study at a secondary school or a tertiary provider may apply to the chief executive, on a form approved by the chief executive for the purpose, for an allowance continued by [regulation 3(a) to (e)](#DLM259987) to be awarded to him or her in respect of that course.
 
 (2) Every applicant for an allowance must forward the application to the chief executive.
 
@@ -1200,6 +1223,7 @@ SR 1991/295 r 3
 
 <details><summary>Amendment history</summary>
 
+- Regulation 40(1): amended, on 1 September 2013, by [regulation 7](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499212) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 - Regulation 40(4): substituted, on 7 October 2004, by [regulation 9(1)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286436) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 40(6A): inserted, on 7 October 2004, by [regulation 9(2)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286436) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 
@@ -1364,6 +1388,101 @@ An application made on or after 1 October 2010 for an allowance in respect of a 
 
 - Regulation 47A: inserted, on 1 October 2010, by [regulation 13](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184417) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 47A(a): amended, immediately after 2 am on 29 November 2010, by [regulation 14](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184419) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+
+</details>
+
+<a id="DLM5575628"></a>
+
+#### 47B Transitional provisions: 1 September 2013 changes to residence-related eligibility periods
+
+**General: only 2014 and later courses affected**
+
+(1) An application is subject to [regulation 12(1)(a)(ii)](#DLM260337) (as amended on 1 September 2013 by [regulation 5(1)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013) only if the application is for an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of a course of study commencing on or after 1 January 2014.
+
+(2) An application made on or after 1 September 2013 for an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of a course of study commencing before 1 January 2014 is therefore subject to [regulation 12(1)(a)(ii)](#DLM260337) (as in force immediately before 1 September 2013).
+
+**Exception: compliance in 2013 with former requirements, and studying in or after 2014**
+
+(3) An application must be treated as if the applicant complies with [regulation 12(1)(a)(ii)](#DLM260337) (as amended on 1 September 2013 by [regulation 5(1)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013) if—
+
+- (a) the application is for an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of a course of study commencing on or after 1 January 2014; and
+- (b) the chief executive is satisfied that the applicant, at any time or times before the close of 31 December 2014, complied with the requirements of [regulation 12(1)(a)(ii)](#DLM260337) (as in force immediately before 1 September 2013).
+
+**Exception: when allowance reliant on it commences**
+
+(4) No allowance granted in reliance on subclause (3) can commence before the date on which the applicant first complies with the requirements of [regulation 12(1)(a)(ii)](#DLM260337) (as in force immediately before 1 September 2013).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47B: inserted, on 1 September 2013, by [regulation 8](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499213) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+
+</details>
+
+<a id="DLM5575629"></a>
+
+#### 47C Transitional provisions: exception to ineligibility ground introduced on 1 September 2013
+
+**Allowance application approved for study in 2013, and studying in 2014**
+
+(1) An application is not subject to [regulation 12(1)(ab)](#DLM260337) (as inserted on 1 September 2013 by [regulation 5(3)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013) if—
+
+- (a) the application is for an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of a course of study commencing on or after 1 January 2014; and
+- (b) the chief executive is satisfied that the applicant,—
+  - (i) is or will be, when that course of study commences, of or over the age specified in [section 7(1)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001; and
+  - (ii) either—
+    - (A) before the close of 31 December 2013 had approved by the chief executive an application for (whether or not the applicant received) an allowance of that kind for any earlier course or courses of study commencing on or after 1 January 2013; or
+    - (B) on or after 1 January 2013 and before the close of 31 December 2013 received an allowance of that kind for any earlier course or courses of study commencing on or after 1 January 2012.
+
+**Exception ends with close of 31 December 2014**
+
+(2) The exception in subclause (1) ends at, and so is unavailable to the applicant after, the close of 31 December 2014.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47C: inserted, on 1 September 2013, by [regulation 8](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499213) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+
+</details>
+
+<a id="DLM5575630"></a>
+
+#### 47D Transitional provisions: exception to 120-week maximum entitlement period introduced on 1 September 2013
+
+**Allowance application approved for study in 2013, and studying in 2014**
+
+(1) An application is not subject to [regulation 20(1)(b) and (3)](#DLM260357) (as amended on 1 September 2013 by [regulation 6](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499211) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013), and is instead subject to the 200-week maximum entitlement under regulation 20(1)(b) and (3) (as in force immediately before 1 September 2013), if—
+
+- (a) the application is for an allowance continued by [regulation 3(a) to (c)](#DLM259987) in respect of a course of study commencing on or after 1 January 2014; and
+- (b) the chief executive is satisfied that the applicant,—
+  - (i) is or will be, when that course of study commences, of or over the age of 40 years; and
+  - (ii) either—
+    - (A) before the close of 31 December 2013 had approved by the chief executive an application for (whether or not the applicant received) an allowance of that kind for any earlier course or courses of study commencing on or after 1 January 2013; or
+    - (B) on or after 1 January 2013 and before the close of 31 December 2013 received an allowance of that kind for any earlier course or courses of study commencing on or after 1 January 2012.
+
+**Exception ends with close of 31 December 2014**
+
+(2) The exception in subclause (1) ends at, and so is unavailable to the applicant after, the close of 31 December 2014.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47D: inserted, on 1 September 2013, by [regulation 8](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499213) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+
+</details>
+
+<a id="DLM5575631"></a>
+
+#### 47E Savings provisions: extended eligibility granted, or sought but not determined, on 1 September 2013
+
+**Extended eligibility sought and granted**
+
+(1) Extended eligibility sought and granted under [regulation 20(7)](#DLM260357) before 1 September 2013 continues on and after that date as if the [Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499200) had not been made.
+
+**Extended eligibility sought but not determined**
+
+(2) Extended eligibility sought under [regulation 20(7)](#DLM260357), but not determined (declined or granted), before 1 September 2013 must be determined on or after that date as if the [Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499200) had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47E: inserted, on 1 September 2013, by [regulation 8](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499213) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 
 </details>
 
@@ -1739,37 +1858,15 @@ Pursuant to section 303 of the Education Act 1989, His Excellency the Governor-G
 
 **Regulations**
 
-<a id="DLM4733424"></a>
-
 #### 1 Title
 
 These regulations are the [Student Allowances Amendment Regulations (No 2) 2012](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633900).
-
-<a id="DLM4733425"></a>
 
 #### 2 Commencement
 
 (1) These regulations, except as provided in subclause (2), come into force on 6 September 2012.
 
 (2) Regulations 8, 10, and 13 come into force on 1 January 2013.
-
-<a id="DLM4733435"></a>
-
-#### 11 Transitional arrangement for certain postgraduate students
-
-(1) This regulation applies to a student—
-
-- (a) who, during the year ending 31 December 2012, was enrolled in a course of study leading to the completion of a programme (as that term was defined in the principal regulations before it was amended by regulations 5 and 6 of these regulations), and who was granted an allowance in respect of that course of study, and who intends to re-enrol in that course of study for study commencing on or after 1 January 2013; and
-- (b) who, but for this regulation, would cease to be eligible for an allowance by reason only of the amendments made by regulations 5 and 6 of these regulations; and
-- (c) who, in the year ending 31 December 2012,—
-  - (i) had a supported child or supported children and continues to have the same supported child or supported children; or
-  - (ii) was married to, or partnered with, a person and continues to be married to, or partnered with, the same person, whether with or without supported children.
-
-(2) If this regulation applies to a student at any time before the close of 31 December 2013, the eligibility of the student for an allowance must be assessed as if the term programme in the principal regulations had not been amended by regulations 5 and 6 of these regulations.
-
-(3) This regulation is revoked on 1 January 2014.
-
-<a id="DLM4733436"></a>
 
 #### 12 Continuation of certain approvals given in respect of part-time courses
 
@@ -1781,8 +1878,6 @@ These regulations are the [Student Allowances Amendment Regulations (No 2) 2012]
 - (b) the student otherwise qualifies for an allowance continued by regulation 3(a) to (c).
 
 (3) This regulation is revoked on 1 January 2015.
-
-<a id="DLM4967319"></a>
 
 #### 13 Amendments consequential on revocation of regulations 21 and 22 and saving for approvals given under those regulations
 
@@ -1798,50 +1893,23 @@ Michael Webster,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 9 August 2012.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Student Allowances Regulations 1998. The reprint incorporates all the amendments to the regulations as at 15 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Allowances Regulations 1998 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499200) (SR 2013/324)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
