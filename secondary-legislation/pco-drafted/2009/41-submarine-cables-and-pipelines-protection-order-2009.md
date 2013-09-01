@@ -10,7 +10,9 @@ gazetted: "2009-03-12"
 
 # Submarine Cables and Pipelines Protection Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/41/en/2009-03-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/41/en/2013-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2013
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 9th day of March 2009
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Transport.
 
 Pursuant to [section 12(1)](../../../act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375864) of the Submarine Cables and Pipelines Protection Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Transport, makes the following order.
 
@@ -131,7 +139,7 @@ All that area bounded by straight lines commencing at the low-water mark at Tiri
 
 ###### Area 6—Taharoa
 
-All that area bounded by straight lines commencing at the low-water mark in position 38°10.7034′S, 174°42.3317′E, then to position 38°10.9934′S, 174°40.1117′E, then to position 38°10.1934′S, 174°39.8117′E, then to the low-water mark in position 38°10.1434′S, 174°42.1217′E, then by the line of low water to the position of commencement.
+All that area bounded by straight lines commencing at the low-water mark in position 38°10.7034′S, 174°42.3317′E, then to position 38°11.0368′S, 174°39.774′E, then to position 38°10.1998′S, 174°39.4697′E, then to the low-water mark in position 38°10.1434′S, 174°42.1217′E, then by the line of low water to the position of commencement.
 
 <a id="DLM1847727"></a>
 
@@ -157,23 +165,32 @@ All that area bounded by straight lines commencing at position 39°34.7544′S, 
 
 All that area bounded by straight lines commencing at position 39°29.1447′S, 173°33.0120′E, then to position 39°32.6746′S, 173°26.0019′E, then to position 39°37.7945′S, 173°17.9418′E, then by the arc of the circle of 1.2 nautical miles radius centered in position 39°38.6945′S, 173°18.9118′E, then to position 39°39.5945′S, 173°19.8818′E, then by straight lines to position 39°34.6946′S, 173°27.5119′E, then to position 39°31.6647′S, 173°34.7920′E, then by the line of the outer limit of the territorial sea to the position of commencement.
 
+<details><summary>Amendment history</summary>
+
+- Schedule Area 6: amended, on 1 September 2013, by [clause 4](../2013/297-submarine-cables-and-pipelines-protection-order-2009-amendment-order-2013.md#DLM5371708) of the Submarine Cables and Pipelines Protection Order 2009 Amendment Order 2013 (SR 2013/297).
+
+</details>
+
 Michael Webster,<br>for Clerk of the Executive Council.
-
-<a id="DLM1847732"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force 28 days after its notification in the *Gazette*, revokes and replaces the [Submarine Cables and Pipelines Protection Order 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/246-submarine-cables-and-pipelines-protection-order-1992.md).
-
-There are 2 principal differences between the old order and the new order as follows:
-
-- the positions in the new order are expressed in terms of the co-ordinates used in the World Geodetic System 1984:
-- area 10 (Maui A and Maui B pipelines) was a restricted area in the old order. It is a protected area in the new order.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 12 March 2009.
 
-This order is administered by the Ministry of Transport.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Submarine Cables and Pipelines Protection Order 2009 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Submarine Cables and Pipelines Protection Order 2009 Amendment Order 2013](../2013/297-submarine-cables-and-pipelines-protection-order-2009-amendment-order-2013.md#DLM5371700) (SR 2013/297)
