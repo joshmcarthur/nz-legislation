@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 1 September 2013
 
 **Assent:** 4 August 1908
 
@@ -25205,7 +25205,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement C**
 
-- I attach to this affidavit a copy of the separation order/decree of judicial separation\* marked “\[*specify*\]”, made between my father and his wife/my mother and her husband\*. The order/decree\* was in force at the time of his/her\* death, and, at the time of his/her\* death, he/she\* was not living in a de facto relationship.
+- I attach to this affidavit a copy of the separation order/decree of judicial separation\* marked “\[*specify*\]”, made between my father and his wife or husband/my mother and her husband or wife\*. The order/decree\* was in force at the time of his/her\* death, and, at the time of his/her\* death, he/she\* was not living in a de facto relationship.
 
   |  |
   | --- |
@@ -25322,6 +25322,7 @@ Before me:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form PR 4: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 4: amended, on 1 September 2013, by [rule 18](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192031) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 - Schedule 2 Schedule 1 form PR 4: amended, on 4 June 2013, by [rule 9](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049413) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
@@ -25392,7 +25393,7 @@ I, \[*full name, place of residence, occupation*\], swear/solemnly and sincerely
 
 **Statement C**
 
-- I attach to this affidavit a copy of the separation order/decree of judicial separation\* marked “\[*specify*\]”, made between my son/daughter\*, the deceased, and his wife/her husband/civil union partner\*. The order/decree\* was in force at the time of his/her\* death, and at the time of his/her\* death he/she\* was not living in a de facto relationship.
+- I attach to this affidavit a copy of the separation order/decree of judicial separation\* marked “\[*specify*\]”, made between my son/daughter\*, the deceased, and his wife or husband/her husband or wife/civil union partner\*. The order/decree\* was in force at the time of his/her\* death, and at the time of his/her\* death he/she\* was not living in a de facto relationship.
 
   |  |
   | --- |
@@ -25502,6 +25503,7 @@ Before me:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form PR 5: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 5: amended, on 1 September 2013, by [rule 19](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192029) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 - Schedule 2 Schedule 1 form PR 5: amended, on 4 June 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049414) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
