@@ -9,13 +9,13 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 September 2013
 
 **Assent:** 20 December 1994
 
-**Commencement:** see section 1(2), (3)
+**Commencement:** see section 1
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -390,7 +390,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **IR5 taxpayer** is defined in [section 37(6)](#DLM351161) for the purposes of that section
 
-**Judicial officer** is defined in section 16(7) for the purposes of that section and [section 16C](#DLM350195)
+**issuing officer** is defined in [sections 16(7)](#DLM350182) and [16C(8)](#DLM350195) for the purposes of those sections
 
 **late filing penalty** means a civil penalty imposed under [section 139A](#DLM356114) or [139AAA](#DLM1263084) for not providing on time a tax return described in section 139A(1) or 139AAA(1), as applicable
 
@@ -922,7 +922,8 @@ under the tax law
 - Section 3(1) **interest paid to a taxpayer**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(32)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **interest period**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(32)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **issuer**: repealed, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(i)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 3(1) **judicial officer**: amended, on 18 December 2006, by [section 169(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(1) **issuing officer**: inserted, on 1 September 2013, by [section 302(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 3(1) **judicial officer**: repealed, on 1 September 2013, by [section 302(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 3(1) **late filing penalty**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 596(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) **late payment penalty**: substituted, on 20 May 1999 (applying on and after 1 April 1997), by [section 62(1)(d)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **late payment penalty** paragraph (b): amended, on 27 March 2001 (applying on and after 1 April 2002), by [section 44(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
@@ -2096,7 +2097,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 (1) Notwithstanding anything in any other Act, the Commissioner or any officer of the department authorised by the Commissioner in that behalf shall at all times have full and free access to all lands, buildings, and places, and to all documents, whether in the custody or under the control of a public officer or a body corporate or any other person whatever, for the purpose of inspecting any documents and any property, process, or matter which the Commissioner or officer considers necessary or relevant for the purpose of collecting any tax or duty under any of the Inland Revenue Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, or considers likely to provide any information otherwise required for the purposes of any of those Acts or any of those functions, and may, without fee or reward, make extracts from or copies of any such documents.
 
-(2) The occupier of land, or a building or place, that is entered or proposed to be entered by the Commissioner, or by an authorised officer, must—
+(2) Despite [sections 103(3)(b)(ii)](../2012/24-search-and-surveillance-act-2012.md#DLM2136795) and 103(7) of the Search and Surveillance Act 2012, the occupier of land, or a building or place, that is entered or proposed to be entered by the Commissioner, or by an authorised officer, must—
 
 - (a) provide the Commissioner or the officer with all reasonable facilities and assistance for the effective exercise of powers under this section; and
 - (b) answer all proper questions relating to the effective exercise of powers under this section, orally or, if required by the Commissioner or the officer, in writing, or by statutory declaration.
@@ -2105,24 +2106,20 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 (3) Notwithstanding subsection (1), the Commissioner, an authorised officer, or a person accompanying the Commissioner or the authorised officer, shall not enter any private dwelling except with the consent of an occupier or pursuant to a warrant issued under subsection (4).
 
-(4) A judicial officer who, on written application made on oath, is satisfied that the exercise by the Commissioner or an authorised officer of his or her functions under this section requires physical access to a private dwelling may issue to the Commissioner or an authorised officer a warrant to enter that private dwelling.
+(4) An issuing officer who, on application made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, is satisfied that the exercise by the Commissioner or an authorised officer of his or her functions under this section requires physical access to a private dwelling may issue to the Commissioner or an authorised officer a warrant to enter that private dwelling.
 
-(5) Every warrant issued under subsection (4)—
-
-- (a) shall be in a form prescribed by regulations made under this Act; and
-- (b) shall specify an authorised officer of the department, whether by name or in general, who may act under the warrant; and
-- (ba) shall specify whether other persons may accompany the officer acting under the warrant; and
-- (c) shall be valid for a period of 1 month from the date of its issue or such lesser period as the judicial officer considers appropriate; and
-- (d) shall state its period of validity, or the date on which it expires.
+(5) *\[Repealed\]*
 
 (6) Every person exercising the power of entry conferred by a warrant issued under subsection (4) shall produce the warrant of authority and evidence of identity—
 
 - (a) on first entering the private dwelling; and
 - (b) whenever subsequently reasonably required to do so.
 
+(6A) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [4](../2012/24-search-and-surveillance-act-2012.md#DLM2136801), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 (except [sections 102](../2012/24-search-and-surveillance-act-2012.md#DLM2136794), [103(3)(b)(ii)](../2012/24-search-and-surveillance-act-2012.md#DLM2136795), 103(4)(g), 103(7), [115(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2136807), [118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [130(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4355803)) apply.
+
 (7) In this section—
 
-**judicial officer** means any District Court Judge, Justice, Community Magistrate, or Registrar of a District Court; but does not include any person who is an officer or employee of the department
+**issuing officer** has the same meaning as in [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012
 
 **private dwelling** means any building or part of a building occupied as residential accommodation (including any garage, shed, and other building used in connection therewith); and includes any business premises that are or are within a private dwelling.
 
@@ -2134,12 +2131,17 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 - Section 16(1): amended, on 29 August 2011, by [section 143(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388894) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 16(1): amended, on 29 August 2011, by [section 143(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388894) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 16(2): substituted, on 26 March 2003, by [section 83(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186579) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(2): amended, on 1 September 2013, by [section 108(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166102) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 16(2): amended, on 1 September 2013, by [section 302(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 16(2A): inserted, on 26 March 2003, by [section 83(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186579) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(3): amended, on 26 March 2003, by [section 83(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(4): amended, on 1 September 2013, by [section 302(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 16(4): amended, on 26 March 2003, by [section 83(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(5)(b): substituted, on 26 March 2003 (applying to a warrant issued on or after 15 May 2003), by [section 83(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(5)(ba): inserted, on 26 March 2003 (applying to a warrant issued on or after 15 May 2003), by [section 83(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(7) **judicial officer**: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 16(5): repealed, on 1 September 2013, by [section 108(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166102) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 16(6A): inserted, on 1 September 2013, by [section 302(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 16(6A): amended, on 1 September 2013, by [section 108(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166102) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 16(7) **issuing officer**: inserted, on 1 September 2013, by [section 302(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 16(7) **judicial officer**: repealed, on 1 September 2013, by [section 302(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2178,9 +2180,9 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 - (a) the consent of an occupier:
 - (b) a warrant issued under subsection (2).
 
-(2) A judicial officer may issue, to the Commissioner or an authorised officer, a warrant for the purpose of removing documents from a place and retaining them for a full and complete inspection if, on written application made on oath, the judicial officer is satisfied that the exercise by the Commissioner or an authorised officer of his or her functions under [section 16](#DLM350182) may require removing documents from a place and retaining them for a full and complete inspection.
+(2) An issuing officer may issue, to the Commissioner or an authorised officer, a warrant for the purpose of removing documents from a place and retaining them for a full and complete inspection if, on application made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, the issuing officer is satisfied that the exercise by the Commissioner or an authorised officer of his or her functions under [section 16](#DLM350182) may require removing documents from a place and retaining them for a full and complete inspection.
 
-(3) Every warrant issued under subsection (2) must meet the requirements in [section 16(5)(a) to (d)](#DLM350182).
+(3) *\[Repealed\]*
 
 (4) Every person exercising the power to remove and retain conferred by a warrant issued under subsection (2) must produce the warrant of authority and evidence of identity—
 
@@ -2196,18 +2198,26 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 (7) The Commissioner or an officer of the department authorised by the Commissioner may make copies of documents retained under this section, and a copy of a document certified by or on behalf of the Commissioner is admissible in evidence in court as if it were the original.
 
-(8) In this section, **judicial officer** means a judicial officer as defined in [section 16(7)](#DLM350182).
+(8) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [4](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 (except [sections 102](../2012/24-search-and-surveillance-act-2012.md#DLM2136794), [103(3)(b)(ii)](../2012/24-search-and-surveillance-act-2012.md#DLM2136795), 103(4)(g), 103(7), [115(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2136807), [118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [130(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4355803)) apply.
+
+(9) In this section, **issuing officer** has the same meaning as in [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012.
 
 <details><summary>Amendment history</summary>
 
 - Section 16C: inserted, on 18 December 2006, by [section 173](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401589) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 16C(1): amended, on 29 August 2011, by [section 145(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 16C(2): amended, on 1 September 2013, by [section 302(8)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 16C(2): amended, on 1 September 2013, by [section 302(8)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 16C(2): amended, on 29 August 2011, by [section 145(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 16C(3): repealed, on 1 September 2013, by [section 109(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166103) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 16C(5): amended, on 29 August 2011, by [section 145(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 16C(5)(a): amended, on 29 August 2011, by [section 145(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 16C(6): amended, on 29 August 2011, by [section 145(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 16C(7): amended, on 29 August 2011, by [section 145(5)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 16C(7): amended, on 29 August 2011, by [section 145(5)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 16C(8): replaced, on 1 September 2013, by [section 302(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 16C(8): amended, on 1 September 2013, by [section 109(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166103) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 16C(9): inserted, on 1 September 2013, by [section 302(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -2391,7 +2401,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 
 #### 20 Privilege for confidential communications between legal practitioners and their clients
 
-(1) Subject to subsections (2) and (3), any information or document shall, for the purposes of [sections 16 to 19](#DLM350182), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907), be privileged from disclosure, if—
+(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), but subject to subsections (2) and (3), any information or document shall, for the purposes of [sections 16 to 19](#DLM350182), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907), be privileged from disclosure, if—
 
 - (a) it is a confidential communication, whether oral or written, passing between—
   - (i) a legal practitioner in the practitioner's professional capacity and another legal practitioner in such capacity; or
@@ -2419,6 +2429,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 <details><summary>Amendment history</summary>
 
 - Section 20 heading: substituted (with effect on 1 April 1995), on 12 December 1995, by section 3 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
+- Section 20(1): amended, on 1 September 2013, by [section 302(10)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20(1): amended, on 29 August 2011, by [section 149(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(1): amended, on 26 July 1996, by [section 8](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392960) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 20(2): amended, on 29 August 2011, by [section 149(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -2438,7 +2449,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 
 #### 20B No requirement to disclose tax advice document
 
-(1) A person (called in this section and [sections 20C to 20G](#DLM350424) an **information holder**) who is required under 1 or more of [sections 16 to 19](#DLM350182) or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
+(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), a person (called in this section and [sections 20C to 20G](#DLM350424) an **information holder**) who is required under 1 or more of [sections 16 to 19](#DLM350182) or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
 
 (2) A document is eligible to be a tax advice document for a person if the document—
 
@@ -2468,6 +2479,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 <details><summary>Amendment history</summary>
 
 - Section 20B: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of requirement is given after 21 June 2005), by [section 122(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356032) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 20B(1): amended, on 1 September 2013, by [section 302(11)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20B(1): amended, on 29 August 2011, by [section 150(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389002) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20B(1): amended, on 6 October 2009, by [section 600(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401597) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20B(2): amended, on 29 August 2011, by [section 150(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389002) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -21518,15 +21530,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
-
-Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 107](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166101), [110](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166104), [111](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256415), [113](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417), [115–118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166109)
+Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 107](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166101), [108](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166102), [109](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166103), [110](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166104), [111](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256415), [113](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417), [115–118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166109)
 
 State Sector Amendment Act 2013 (2013 No 49): [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 52](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029)
 
 [Tax Administration Amendment Act 2013](../2013/2-tax-administration-amendment-act-2013.md#DLM5020500) (2013 No 2)
+
+Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 170(1)–(3), (5), (6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985964), [171(1), (2), (4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977), [172–175](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985978), [178](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985982), [182](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985985), [186–188](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985988), [194–196](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691379), [199](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985998), [202–205](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986007)
 
@@ -21537,6 +21549,8 @@ Taxation (Budget Measures) Act 2012 (2012 No 38): [Part 2](../2012/38-taxation-b
 Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [Part 2](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324213)
 
 Student Loan Scheme Amendment Act 2012 (2012 No 32): [section 58](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989083)
+
+Search and Surveillance Act 2012 (2012 No 24): [section 302](../2012/24-search-and-surveillance-act-2012.md#DLM2137078)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -21669,8 +21683,6 @@ Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): [se
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
 
 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91): [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872)
-
-District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
 
 Rating Valuations Act 1998 (1998 No 69): [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717)
 
