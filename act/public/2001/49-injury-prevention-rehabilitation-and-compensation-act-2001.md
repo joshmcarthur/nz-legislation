@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 2 September 2013
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -690,7 +690,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 (1) **Earnings as an employee**, in relation to any person and any tax year, does not include—
 
-- (a) any income-tested benefit, veteran's pension, New Zealand superannuation, living alone payment, or schedular payment; or
+- (a) any income-tested benefit, veteran's pension, New Zealand superannuation, or schedular payment; or
 - (aa) any parental leave payments paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987; or
 - (b) any student allowance established in accordance with regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
 - (c) any amount allocated to a person or persons, other than the person who is the employee in question, under [sections CD 11](../2007/97-income-tax-act-2007.md#DLM1512564), [CW 63](../2007/97-income-tax-act-2007.md#DLM1513322), [DB 58](../2007/97-income-tax-act-2007.md#DLM1513753), [GB 23](../2007/97-income-tax-act-2007.md#DLM1516959), and [GB 24](../2007/97-income-tax-act-2007.md#DLM1516961) of the Income Tax Act 2007; or
@@ -703,13 +703,14 @@ irrespective of whether or not the particular person qualifies for New Zealand s
   - (ii) section DF 8A or section DF 8B of the Income Tax Act 1994 or [section DC 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or [section DC 3](../2007/97-income-tax-act-2007.md#DLM1513762) of the Income Tax Act 2007:
   - (iii) [sections FB 11](../2007/97-income-tax-act-2007.md#DLM1516349) and [FB 12](../2007/97-income-tax-act-2007.md#DLM1516351) of the Income Tax Act 2007.
 
-(2) In this section, **income-tested benefit**, **veteran's pension**, **New Zealand superannuation**, **living alone payment**, and **schedular payment** have the same meanings as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
+(2) In this section, **income-tested benefit**, **veteran's pension**, **New Zealand superannuation**, and **schedular payment** have the same meanings as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 1998 No 114 s 19
 
 <details><summary>Amendment history</summary>
 
 - Section 11(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 11(1)(a): amended, on 2 September 2013, by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 11(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(aa): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 11(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -719,6 +720,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 11(1)(h)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(h)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(h)(iii): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(2): amended, on 2 September 2013, by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 11(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -3292,7 +3294,8 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 - (h) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); or
 - (i) [subparts 1](../2011/62-student-loan-scheme-act-2011.md#DLM3180098), [2](../2011/62-student-loan-scheme-act-2011.md#DLM3180161), and [5](../2011/62-student-loan-scheme-act-2011.md#DLM3180259) of Part 2 or [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of the Student Loan Scheme Act 2011; or
 - (ia) [subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of Part 3 of the KiwiSaver Act 2006; or
-- (j) [section 157](../1994/166-tax-administration-act-1994.md#DLM356984) of the Tax Administration Act 1994.
+- (j) [section 157](../1994/166-tax-administration-act-1994.md#DLM356984) of the Tax Administration Act 1994; or
+- (k) [section 41B](../2011/4-legal-services-act-2011.md#DLM5588338) of the Legal Services Act 2011.
 
 1998 No 114 s 124
 
@@ -3303,6 +3306,8 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 - Section 123(2)(i): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 123(2)(i): amended (with effect on 1 April 2012), on 30 March 2013, by [section 45](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683018) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 123(2)(ia): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Section 123(2)(j): amended, on 2 September 2013, by [section 4](../2013/44-accident-compensation-amendment-act-2013.md#DLM5300206) of the Accident Compensation Amendment Act 2013 (2013 No 44).
+- Section 123(2)(k): inserted, on 2 September 2013, by [section 4](../2013/44-accident-compensation-amendment-act-2013.md#DLM5300206) of the Accident Compensation Amendment Act 2013 (2013 No 44).
 
 </details>
 
@@ -12778,9 +12783,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
+[Accident Compensation Amendment Act 2013](../2013/44-accident-compensation-amendment-act-2013.md#DLM5300200) (2013 No 44)
+
 Education Amendment Act 2013 (2013 No 34): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
+
+Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 45](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683018)
 
