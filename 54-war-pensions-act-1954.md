@@ -9,9 +9,9 @@ assent: "1954-09-30"
 
 # War Pensions Act 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/54-war-pensions-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/54-war-pensions-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/54/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 2 September 2013
 
 **Assent:** 30 September 1954
 
@@ -2292,6 +2292,8 @@ The Secretary may, in determining the rate of any pension payable in respect of 
 
 **Income Test 3** means that the applicable rate of veterans’ pension must be reduced by 70 cents for every $1 of the combined income of the person in receipt of a veteran’s pension and his or her spouse or civil union partner or de facto partner in excess of $100 per week
 
+**living alone**, in relation to a single person, has the meaning given to it by [section 67A](#DLM5579314)
+
 **New Zealand superannuation** means New Zealand superannuation paid or payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)
 
 **ordinarily resident**, in relation to any person, does not include being unlawfully resident in New Zealand
@@ -2301,6 +2303,10 @@ The Secretary may, in determining the rate of any pension payable in respect of 
 **Secretary** means the Secretary for War Pensions; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Secretary
 
 **single** means not married or in a civil union or a de facto relationship
+
+**single living alone rate** means the rate of a veteran's pension specified in clause 1(a) of [Schedule 11](#DLM286347) that is payable to a single person who is living alone
+
+**single sharing accommodation rate** means the rate of a veteran's pension specified in clause 1(b) of [Schedule 11](#DLM286347) that is payable to a single person who is not living alone
 
 **spouse** means the husband or wife of an applicant or person in receipt of a veteran’s pension, as the case may require.
 
@@ -2319,9 +2325,52 @@ The Secretary may, in determining the rate of any pension payable in respect of 
 - Section 67(1) **Income Test 3**: amended, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/106-war-pensions-amendment-act-no-2-2010.md) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
 - Section 67(1) **Income Test 3**: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 67(1) **Income Test 3**: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 67(1) **living alone**: inserted, on 2 September 2013, by [section 18](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365254) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 67(1) **New Zealand superannuation**: amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 67(1) **partner**: inserted, on 1 July 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/32-war-pensions-amendment-act-2006.md) of the War Pensions Amendment Act 2006 (2006 No 32).
 - Section 67(1) **single**: substituted, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 67(1) **single living alone rate**: inserted, on 2 September 2013, by [section 18](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365254) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 67(1) **single sharing accommodation rate**: inserted, on 2 September 2013, by [section 18](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365254) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+
+</details>
+
+<a id="DLM5579314"></a>
+
+#### 67A Meaning of living alone
+
+(1) A single person (**person A**) is **living alone** only if he or she meets the 2 conditions specified in subsections (2) and (3).
+
+(2) The first condition is that person A occupies a principal place of residence of a kind described in subsection (6).
+
+(3) The second condition is that person A does not share that residence with any person 18 years old or older, except a person to whom subsection (4) or (5) applies.
+
+(4) This subsection applies to person A's dependent child—
+
+- (a) who—
+  - (i) is 18 years old (despite the definition of child in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964); and
+  - (ii) is not financially independent; and
+  - (iii) is attending a school or a tertiary educational establishment; but
+- (b) only until the close of 31 December in the year in which the child turns 18 years old.
+
+(5) This subsection applies to a temporary visitor to person A's residence who stays there less than 13 weeks in any period of 26 weeks.
+
+(6) The place of residence referred to in subsection (2) is—
+
+- (a) a house or flat; or
+- (b) a boat or craft moored within any of the following sea or waters, whether or not it is from time to time travelling within that sea or any of those waters:
+  - (i) the territorial sea of New Zealand or any internal waters of New Zealand; or
+  - (ii) any waters within New Zealand, being any lake, estuary, lagoon, river, stream, creek, or other waters; or
+- (c) a hotel room, motel unit, a room in a boarding house, or a unit of accommodation in a caravan park.
+
+(7) In this section,—
+
+**boarding house** has the same meaning as in [section 66B](../1986/120-residential-tenancies-act-1986.md#DLM3280887) of the Residential Tenancies Act 1986
+
+**territorial sea of New Zealand** and **internal waters** have the same meanings as in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: inserted, on 2 September 2013, by [section 19](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365261) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 </details>
 
@@ -2572,14 +2621,16 @@ On the death of any person who is ordinarily resident in New Zealand on the date
 
 (2) A person to whom this section applies is entitled to receive a veteran’s pension at the rate payable to a person who is single—
 
-- (a) stated in clause 1(a) of [Schedule 11](#DLM286347), if the person has been granted a living alone payment under [section 74U](#DLM285813); or
-- (b) stated in clause 1(b) of [Schedule 11](#DLM286347), if the person has not been granted a living alone payment under [section 74U](#DLM285813).
+- (a) stated in clause 1(a) of [Schedule 11](#DLM286347), if the person is living alone; or
+- (b) stated in clause 1(b) of [Schedule 11](#DLM286347), if the person is not living alone.
 
 (3) Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse or partner under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
 
 <details><summary>Amendment history</summary>
 
 - Section 74BA: inserted, on 1 July 2006, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/32-war-pensions-amendment-act-2006.md) of the War Pensions Amendment Act 2006 (2006 No 32).
+- Section 74BA(2)(a): amended, on 2 September 2013, by [section 20(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365270) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 74BA(2)(b): amended, on 2 September 2013, by [section 20(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365270) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 </details>
 
@@ -2605,8 +2656,8 @@ On the death of any person who is ordinarily resident in New Zealand on the date
 (3) Every Order in Council made under subsection (2) must adjust the annual rates of the veterans’ pensions so that the weekly amount (before any abatement under [section 74D](#DLM285563) but after the deduction of standard tax) payable to—
 
 - (a) a couple who are married or in a civil union or in a de facto relationship and who are both qualified to receive a veteran’s pension is not less than 65% or more than 72.5% of the average ordinary time weekly earnings (males and females combined) as determined by the last Quarterly Employment Survey of wages published by Statistics New Zealand before 1 March in each year (after the deduction of standard tax and the earner levy payable on those earnings):
-- (b) a single person who has been granted a living alone payment is 65% of the weekly amount of the veteran’s pension (before any abatement under [section 74D](#DLM285563) but after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship and who are both qualified to receive a veteran’s pension:
-- (c) a single person who has not been granted a living alone payment is 60% of the weekly amount of the veteran’s pension (before any abatement under [section 74D](#DLM285563) but after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship and who are both qualified to receive a veteran’s pension.
+- (b) a single person who is living alone is 65% of the weekly amount of the veteran’s pension (before any abatement under [section 74D](#DLM285563) but after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship and who are both qualified to receive a veteran’s pension:
+- (c) a single person who is not living alone is 60% of the weekly amount of the veteran’s pension (before any abatement under [section 74D](#DLM285563) but after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship and who are both qualified to receive a veteran’s pension.
 
 (4) Every Order in Council made under subsection (2) must adjust the annual rates of the veterans’ pensions so that the rate of the veteran’s pension specified in clause 2(b) of [Schedule 11](#DLM286347) preserves its proportional relationship (before any abatement under [section 74D](#DLM285563) or before any calculation is made under Income Test 3, as the case may be, but after the deduction of standard tax) to the rates specified in clause 1 of that schedule.
 
@@ -2626,8 +2677,10 @@ On the death of any person who is ordinarily resident in New Zealand on the date
 - Section 74C(2A): amended, on 24 October 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/83-war-pensions-indexationbudget-measures-amendment-act-2012.md) of the War Pensions (Indexation—Budget Measures) Amendment Act 2012 (2012 No 83).
 - Section 74C(3)(a): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 74C(3)(b): amended, on 2 September 2013, by [section 21(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365271) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 74C(3)(b): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 74C(3)(c): amended, on 2 September 2013, by [section 21(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365271) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 74C(3)(c): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 74C(3)(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
 
@@ -2909,7 +2962,7 @@ A person is not entitled to be paid a veteran's pension under [section 74J](#DLM
 
 (2) *\[Repealed\]*
 
-(3) A person who is receiving a veteran’s pension overseas under [section 74J](#DLM285582) is not entitled to receive any living alone payment, supplementary or special benefit, temporary additional support, lump sum payment, or any other assistance under the Social Security Act 1964 or under any welfare programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+(3) A person who is receiving a veteran’s pension overseas under [section 74J](#DLM285582) is not entitled to receive any supplementary or special benefit, temporary additional support, lump sum payment, or any other assistance under the Social Security Act 1964 or under any welfare programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
 
 (4) Despite the provisions of [section 80BD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, on the death of a person who receives a veteran’s pension overseas under [section 74J](#DLM285582), the benefit terminates on a date to be determined by the Secretary, being a date not more than 4 weeks after the date of death.
 
@@ -2922,7 +2975,7 @@ A person is not entitled to be paid a veteran's pension under [section 74J](#DLM
 - Section 74M: inserted, on 15 April 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 74M(1): repealed, on 5 January 2010, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md) of the War Pensions Amendment Act 2009 (2009 No 41).
 - Section 74M(2): repealed, on 5 January 2010, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md) of the War Pensions Amendment Act 2009 (2009 No 41).
-- Section 74M(3): amended, on 5 January 2010, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md) of the War Pensions Amendment Act 2009 (2009 No 41).
+- Section 74M(3): amended, on 2 September 2013, by [section 22](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365272) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 74M(3): amended, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 74M(4): amended, on 5 January 2010, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md) of the War Pensions Amendment Act 2009 (2009 No 41).
 - Section 74M(5): amended, on 5 January 2010, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/41-war-pensions-amendment-act-2009.md) of the War Pensions Amendment Act 2009 (2009 No 41).
@@ -3048,15 +3101,17 @@ A person is not entitled to be paid a veteran's pension under [section 74J](#DLM
 
 A person being paid a benefit under [section 74O](#DLM285596) is not entitled to receive—
 
-- (a) any supplementary or special benefit, temporary additional support, lump sum payment, payment under a welfare programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, or any other assistance under that Act; or
-- (b) a living alone payment under [section 74U](#DLM285813).
+- (a) any supplementary or special benefit, temporary additional support, lump sum payment, payment under a welfare programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, or any other assistance under that Act.
+- (b) *\[Repealed\]*
 
 1990 No 26 [s 17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 74R: inserted, on 15 April 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 74R(a): amended, on 2 September 2013, by [section 23(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365273) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 74R(a): amended, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 74R(b): repealed, on 2 September 2013, by [section 23(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365273) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 </details>
 
@@ -3094,63 +3149,25 @@ Despite [sections 74(a)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 #### 74U Living alone payments
 
-(1) Any single person who receives a veteran’s pension and who is living alone in his or her principal place of residence is entitled to receive a living alone payment.
-
-(2) The living alone payment is included in the appropriate rate specified in clause 1(a) of [Schedule 11](#DLM286347).
-
-(3) A person is considered to be living alone only if he or she—
-
-- (a) occupies a principal place of residence that is referred to in subsection (4); and
-- (b) does not share that residence with any person of, or over the age of, 18 years, other than—
-  - (i) a dependent child of or over that age; or
-  - (ii) a temporary visitor who stays less than 13 weeks in any period of 26 weeks.
-
-(4) The principal places of residence are—
-
-- (a) a house or flat; or
-- (b) a boat or craft moored within—
-  - (i) the territorial sea of New Zealand or any internal waters of New Zealand, whether or not it is from time to time travelling within that sea or any of those waters; or
-  - (ii) any waters within New Zealand, being any lake, estuary, lagoon, river, stream, creek, or other waters, whether or not it is from time to time travelling within any of those waters; or
-- (c) a hotel room, motel unit, room in a licensed boarding-house, or unit of accommodation in a caravan park.
-
-(5) In this section, **territorial sea of New Zealand** and **internal waters** have the same meanings as in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).
-
-1990 No 26 [s 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 74U: inserted, on 15 April 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 74U(1): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
-- Section 74U(3)(b): amended, on 1 July 2006, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/32-war-pensions-amendment-act-2006.md) of the War Pensions Amendment Act 2006 (2006 No 32).
+- Section 74U: repealed, on 2 September 2013, by [section 24](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365274) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM285817"></a>
 
 #### 74V Commencement of living alone payments
 
-(1) Every living alone payment commences on the later of—
-
-- (a) the date on which the applicant becomes entitled to receive it; or
-- (b) the date on which the application is received.
-
-(2) However, if an application for a living alone payment is made as a result of the death of the spouse or civil union partner or de facto partner of the applicant, the living alone payment commences on—
-
-- (a) the date on which the applicant becomes entitled to receive it if the application is received within 28 days after the date of entitlement; or
-- (b) the date on which the application is received if it is received 28 days or more after the date of entitlement.
-
-(3) This section is subject to [section 80AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
-
-1990 No 26 [s 18B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 74V: inserted, on 15 April 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 74V(2): amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
-- Section 74V(2): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
-- Section 74V(3): added, on 2 July 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 74V: repealed, on 2 September 2013, by [section 24](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365274) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM285821"></a>
 
@@ -4161,11 +4178,12 @@ The Governor-General may, by Order in Council, upon or subject to such condition
 
 ## Schedule 11 Rates of veterans’ pensions
 
-[ss 74](#DLM285529), [74U](#DLM285813)
+[s 74](#DLM285529)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 11: substituted, on 15 April 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Schedule 11 heading: amended, on 2 September 2013, by [section 25(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365275) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 </details>
 
@@ -4173,8 +4191,8 @@ The following rates are before deduction of tax:
 
 |  |  | **Entitlements under [section 70(1)(b)(i)](#DLM285514) or section 70(2)** | **Entitlements under [section 70(1)(b)(ii)](#DLM285514) or [section 71](#DLM285523)** |
 | --- | --- | --- | --- |
-| 1 | - (a) to a single person who has been granted a living alone payment under [section 74U](#DLM285813) | $410.32 per week | $410.32 per week, subject to [section 74D](#DLM285563) |
-|  | - (b) to a single person who has not been granted a living alone payment under [section 74U](#DLM285813) | $377.05 per week | $377.05 per week, subject to [section 74D](#DLM285563) |
+| 1 | - (a) to a person at the single living alone rate | $410.32 per week | $410.32 per week, subject to [section 74D](#DLM285563) |
+|  | - (b) to a person at the single sharing accommodation rate | $377.05 per week | $377.05 per week, subject to [section 74D](#DLM285563) |
 |  | - (c) to a person who is married or in a civil union or in a de facto relationship | $310.34 per week | $310.34 per week, subject to [section 74D](#DLM285563) |
 | 2 | Alternative rate for a person who is married or in a civil union or in a de facto relationship, and whose spouse or civil union partner or de facto partner is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |  |
 |  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving or had applied for, and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $620.68 per week, subject to Income Test 3, or the rate specified in paragraph (b), whichever is the greater | $620.68 per week, subject to [section 74D](#DLM285563), or the rate specified in paragraph (b), whichever is the greater |
@@ -4182,9 +4200,11 @@ The following rates are before deduction of tax:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 11 item 1(a): amended, on 2 September 2013, by [section 25(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365275) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Schedule 11 item 1(a): amended, on 1 April 2013 (immediately after the commencement of the rest of the order), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
 - Schedule 11 item 1(a): amended, on 1 April 2013, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
 - Schedule 11 item 1(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
+- Schedule 11 item 1(b): amended, on 2 September 2013, by [section 25(3)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365275) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Schedule 11 item 1(b): amended, on 1 April 2013 (immediately after the commencement of the rest of the order), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
 - Schedule 11 item 1(b): amended, on 1 April 2013, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 (SR 2013/30).
 - Schedule 11 item 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/24-war-pensions-amendment-act-2005.md) of the War Pensions Amendment Act 2005 (2005 No 24).
@@ -4374,6 +4394,79 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 - (a) the rate at which he or she was entitled to be paid immediately before the commencement of section 6:
 - (b) the rate at which he or she became entitled to be paid on that commencement.
 
+**Social Assistance (Living Alone Payments) Amendment Act 2013**
+
+2013-04-05
+
+see section 2
+
+<a id="DLM5579351"></a>
+
+#### 1 Title
+
+This Act is the [Social Assistance (Living Alone Payments) Amendment Act 2013](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365202).
+
+<a id="DLM5579352"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the earlier of—
+
+- (a) a date appointed by the Governor-General by Order in Council:
+- (b) 2 September 2013.
+
+## Part 2 Amendments to War Pensions Act 1954
+
+### Transitional and savings provisions
+
+<a id="DLM5579355"></a>
+
+#### 26 Transitional provision for living alone payment
+
+(1) This section applies to a person who is receiving a living alone payment under section 74U of the principal Act immediately before the commencement of this Act.
+
+(2) On or after the commencement of this Act, the person is entitled to receive the single living alone rate of the veteran's pension specified in clause 1(a) of Schedule 11 of the principal Act (as amended by this Act) if, and so long as, he or she continues to be living alone within the meaning of section 74U of the principal Act (as it read immediately before the commencement of this Act).
+
+<a id="DLM5579356"></a>
+
+#### 27 References to living alone payment
+
+(1) A reference to a living alone payment under the principal Act in any agreement, deed, instrument, application, notice, or other document must, unless the context otherwise requires, be read as a reference to either of the following, as the context requires:
+
+- (a) the single living alone rate of a veteran's pension; or
+- (b) the difference between the single living alone rate and single sharing accommodation rate of a veteran's pension.
+
+(2) In this section,—
+
+**living alone** has the meaning given to it by section 67A of the principal Act (as amended by this Act)
+
+**single living alone rate** means the rate of a veteran's pension specified in clause 1(a) of Schedule 11 of the principal Act (as amended by this Act) that is payable to a single person who is living alone
+
+**single sharing accommodation rate** means the rate of a veteran's pension specified in clause 1(b) of Schedule 11 of the principal Act (as amended by this Act) that is payable to a single person who is not living alone.
+
+<a id="DLM5579363"></a>
+
+#### 28 Savings provision for person whose spouse or partner dies before commencement of this Act
+
+(1) This section applies if—
+
+- (a) a person's spouse or partner dies before the commencement of this Act; and
+- (b) the person does not apply for a living alone payment under the principal Act before that commencement; and
+- (c) the department receives information about the death of the person's spouse or partner (whether the information is received before or after the commencement of this Act).
+
+(2) If the person applies for a living alone payment, the person's entitlement to receive the payment under the principal Act must be determined under that Act (as it read immediately before the commencement of this Act) and, despite sections 24 and 25(2) of this Act, sections 74U and 74V and clause 1(a) of Schedule 11 of the principal Act (as they read immediately before the commencement of this Act) continue in force and apply to the person for that purpose.
+
+(3) If the person is granted a living alone payment,—
+
+- (a) the payment—
+  - (i) commences on—
+    - (A) the date on which it would have commenced under section 74V of the principal Act (as it read immediately before the commencement of this Act); or
+    - (B) any earlier date determined under section 80AA of the Social Security Act 1964 (if applicable); and
+  - (ii) continues until the commencement of this Act if, and so long as, there is no change in the person's circumstances affecting the person's entitlement to the living alone payment under section 74U of the principal Act (as it read immediately before the commencement of this Act); and
+- (b) on or after the commencement of this Act, the person is entitled to receive the single living alone rate of the veteran's pension specified in clause 1(a) of Schedule 11 of the principal Act (as amended by this Act) if, and so long as, he or she continues to be living alone within the meaning of section 74U of the principal Act (as it read immediately before the commencement of this Act).
+
+(4) If the person does not apply for a living alone payment, then on or after the commencement of this Act, the person is entitled to receive the single living alone rate of the veteran's pension specified in clause 1(a) of Schedule 11 of the principal Act (as amended by this Act) if, and so long as, he or she continues to be living alone within the meaning of section 67A of the principal Act (as so amended).
+
 **Reprints notes**
 
 ### 1 General
@@ -4389,6 +4482,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): [Part 2](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365251)
 
 [War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) (SR 2013/30)
 
