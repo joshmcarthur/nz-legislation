@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 2 September 2013
 
 **Assent:** 4 December 1964
 
@@ -129,7 +129,7 @@ Every person exercising or performing a function, duty or power under this Act m
 - (b) includes—
   - (i) New Zealand superannuation payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) and veterans' pensions payable under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
   - (ia) *\[Repealed\]*
-  - (ii) a living alone payment payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) and a living alone payment payable under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
+  - (ii) *\[Repealed\]*
   - (iia) an incentive payment, a youth payment, and a young parent payment:
   - (iii) an accommodation supplement payable under [section 61EA](#DLM362856):
   - (iv) a child disability allowance under [section 39A](#DLM361659):
@@ -601,8 +601,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **benefit** paragraph (b)(i): replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) **benefit** paragraph (b)(i): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) **benefit** paragraph (b)(ia): repealed, on 15 April 2005, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 3(1) **benefit** paragraph (b)(ii): replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 3(1) **benefit** paragraph (b)(ii): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 3(1) **benefit** paragraph (b)(ii): repealed, on 2 September 2013, by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 3(1) **benefit** paragraph (b)(iia): inserted, on 20 August 2012, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **benefit** paragraph (b)(iii): replaced, on 1 July 1993, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 3(1) **benefit** paragraph (b)(iv): replaced, on 1 September 1998, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -16160,6 +16159,8 @@ Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 201
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
 [Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) (2013 No 13)
+
+Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250)
 
 [Social Security (Rates of Benefits and Allowances) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) (SR 2013/19)
 
