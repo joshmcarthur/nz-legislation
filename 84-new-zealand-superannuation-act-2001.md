@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 2013
+**Version as at:** 2 September 2013
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -19,9 +19,9 @@ assent: "2001-10-11"
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Social Development and the Treasury.
 
@@ -74,9 +74,63 @@ The purpose of this Act is—
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of [Part 1](#DLM113985)
 
-**New Zealand superannuation** means the entitlements under [Part 1](#DLM113985), including both the standard and non-standard entitlements.
+**living alone**, in relation to a single person, has the meaning given to it by [section 4A](#DLM5578822)
+
+**New Zealand superannuation** means the entitlements under [Part 1](#DLM113985), including both the standard and non-standard entitlements
+
+**single living alone rate** means the rate of New Zealand superannuation specified in clause 1(a) of [Schedule 1](#DLM115004) that is payable to a single person who is living alone
+
+**single sharing accommodation rate** means the rate of New Zealand superannuation specified in clause 1(b) of [Schedule 1](#DLM115004) that is payable to a single person who is not living alone.
 
 (2) In this Act, unless the context otherwise requires, any expression used in [Part 1](#DLM113985) or [Schedule 1](#DLM115004) but not defined in this Act has the same meaning as it has in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **living alone**: inserted, on 2 September 2013, by [section 4](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365217) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 4(1) **single living alone rate**: inserted, on 2 September 2013, by [section 4](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365217) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 4(1) **single sharing accommodation rate**: inserted, on 2 September 2013, by [section 4](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365217) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+
+</details>
+
+<a id="DLM5578822"></a>
+
+#### 4A Meaning of living alone
+
+(1) A single person (**person A**) is **living alone** only if he or she meets the 2 conditions specified in subsections (2) and (3).
+
+(2) The first condition is that person A occupies a principal place of residence of a kind described in subsection (6).
+
+(3) The second condition is that person A does not share that residence with any person 18 years old or older, except a person to whom subsection (4) or (5) applies.
+
+(4) This subsection applies to person A's dependent child—
+
+- (a) who—
+  - (i) is 18 years old (despite the definition of child in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964); and
+  - (ii) is not financially independent; and
+  - (iii) is attending a school or a tertiary educational establishment; but
+- (b) only until the close of 31 December in the year in which the child turns 18 years old.
+
+(5) This subsection applies to a temporary visitor to person A's residence who stays there less than 13 weeks in any period of 26 weeks.
+
+(6) The place of residence referred to in subsection (2) is—
+
+- (a) a house or flat; or
+- (b) a boat or craft moored within any of the following sea or waters, whether or not it is from time to time travelling within that sea or any of those waters:
+  - (i) the territorial sea of New Zealand or any internal waters of New Zealand; or
+  - (ii) any waters within New Zealand, being any lake, estuary, lagoon, river, stream, creek, or other waters; or
+- (c) a hotel room, motel unit, a room in a boarding house, or a unit of accommodation in a caravan park.
+
+(7) In this section,—
+
+**boarding house** has the same meaning as in [section 66B](../1986/120-residential-tenancies-act-1986.md#DLM3280887) of the Residential Tenancies Act 1986
+
+**territorial sea of New Zealand** and **internal waters** have the same meanings as in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 2 September 2013, by [section 5](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365224) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+
+</details>
 
 <a id="DLM113939"></a>
 
@@ -278,67 +332,35 @@ No person is entitled to New Zealand superannuation unless the person—
 
 ### Living alone payments
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 2 September 2013, by [section 6](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365233) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+
+</details>
+
 <a id="DLM114201"></a>
 
 #### 13 Living alone payments
 
-(1) Any single person who receives New Zealand superannuation and who is living alone in his or her principal place of residence is entitled to receive a living alone payment.
-
-(2) The living alone payment is included in the appropriate rate stated in clause 1(a) of [Schedule 1](#DLM115004).
-
-(3) A person is considered to be living alone only if he or she—
-
-- (a) occupies a principal place of residence that is referred to in subsection (4); and
-- (b) does not share that residence with any person of or over the age of 18 years other than—
-  - (i) a dependent child of or over that age; or
-  - (ii) a temporary visitor who stays less than 13 weeks in any period of 26 weeks.
-
-(4) The places referred to in this subsection are—
-
-- (a) a house or flat; or
-- (b) a boat or craft moored within—
-  - (i) the territorial sea of New Zealand or any internal waters of New Zealand; or
-  - (ii) any waters within New Zealand, being any lake, estuary, lagoon, river, stream, creek, or other waters,—
-
-  whether or not it is from time to time travelling within that sea or any of those waters; or
-
-- (c) a hotel room, motel unit, a room in a licensed boardinghouse, or a unit of accommodation in a caravan park.
-
-(5) In this section, **territorial sea of New Zealand** and **internal waters** have the same meanings as in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).
-
-1990 No 26 [s 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 13(1): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 13(3)(b): amended, on 1 July 2006, by [section 4](../2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md#DLM374600) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
+- Section 13: repealed, on 2 September 2013, by [section 6](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365233) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM114204"></a>
 
 #### 14 Commencement of living alone payments
 
-(1) Every living alone payment commences on the later of—
-
-- (a) the date on which the applicant becomes entitled to receive it; or
-- (b) the date on which the application is received.
-
-(2) However, if an application for a living alone payment is made as a result of the death of the spouse or partner of the applicant, the living alone payment commences on—
-
-- (a) the date on which the applicant becomes entitled to receive it if the application is received within 28 days after the date of entitlement; or
-- (b) the date on which the application is received if it is received 28 days or more after the date of entitlement.
-
-(3) This section is subject to [section 80AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
-
-1990 No 26 [s 18B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 14(2): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 14(3): added, on 2 July 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 14: repealed, on 2 September 2013, by [section 6](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365233) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 ### Annual adjustment of New Zealand superannuation
 
@@ -389,8 +411,8 @@ No person is entitled to New Zealand superannuation unless the person—
 (1) The annual adjustment of New Zealand superannuation under [section 15](#DLM114207) must ensure that—
 
 - (a) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship, both of whom are qualified to receive New Zealand superannuation, is not less than 65% or more than 72.5% of the average ordinary time weekly earnings (males and females combined) as determined by the last Quarterly Employment Survey of wages published by the Department of Statistics before 1 March in each year (after the deduction of standard tax and the earner levies payable on those earnings):
-- (b) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who has been granted a living alone payment is 65% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union, both of whom are qualified to receive New Zealand superannuation:
-- (c) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who has not been granted a living alone payment is 60% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union, both of whom are qualified to receive New Zealand superannuation.
+- (b) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who is living alone is 65% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union, both of whom are qualified to receive New Zealand superannuation:
+- (c) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who is not living alone is 60% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union, both of whom are qualified to receive New Zealand superannuation.
 
 (2) In this section, **earner levies** means the levies payable under [section 219(1)](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
@@ -401,7 +423,9 @@ No person is entitled to New Zealand superannuation unless the person—
 - Section 16(1)(a): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 16(1)(a): amended, on 11 May 2005, by [section 63(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 16(1)(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 16(1)(b): amended, on 2 September 2013, by [section 7(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365234) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 16(1)(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 16(1)(c): amended, on 2 September 2013, by [section 7(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365234) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 16(1)(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 16(2): added, on 11 May 2005, by [section 63(4)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 16(2): amended, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -444,16 +468,18 @@ SR 1993/250 cl 3
 
 <a id="DLM114234"></a>
 
-#### 18 Living alone rate of payment for spouses or partners of persons in long-term residential care in hospital or rest home
+#### 18 Single living alone rate for spouses or partners of persons in long-term residential care in hospital or rest home
 
-However, every person to whom [section 17(2)(a) or (b)](#DLM114223) applies is entitled to receive New Zealand superannuation at the appropriate rate stated in clause 1(a) of [Schedule 1](#DLM115004) if the person has been granted a living alone payment under [section 13](#DLM114201).
+However, every person to whom [section 17(2)(a) or (b)](#DLM114223) applies is entitled to receive New Zealand superannuation at the single living alone rate if the person is living alone.
 
 SR 1993/250 cl 4
 
 <details><summary>Amendment history</summary>
 
+- Section 18 heading: amended, on 2 September 2013, by [section 8(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365235) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 18 heading: amended, on 1 July 2006, by [section 6](../2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md#DLM374602) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
 - Section 18 heading: amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 18: amended, on 2 September 2013, by [section 8(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365235) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 </details>
 
@@ -744,7 +770,7 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 
 (1) *\[Repealed\]*
 
-(2) A person who is receiving New Zealand superannuation overseas under [section 26](#DLM114259) is not entitled to receive any living alone payment, supplementary or special benefit, temporary additional support, lump sum payment, or any other assistance under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or under any welfare programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+(2) A person who is receiving New Zealand superannuation overseas under [section 26](#DLM114259) is not entitled to receive any supplementary or special benefit, temporary additional support, lump sum payment, or any other assistance under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or under any welfare programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
 
 (3) Despite the provisions of [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, on the death of a person who receives New Zealand superannuation overseas under [section 26](#DLM114259), the benefit terminates on a date to be determined by the chief executive, being a date not more than 4 weeks after the date of death.
 
@@ -759,7 +785,7 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 <details><summary>Amendment history</summary>
 
 - Section 29(1): repealed, on 5 January 2010, by [section 7(1)](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609416) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
-- Section 29(2): amended, on 5 January 2010, by [section 7(2)](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609416) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
+- Section 29(2): amended, on 2 September 2013, by [section 9](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365236) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 29(2): amended, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 29(4): repealed, on 5 January 2010, by [section 7(3)](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609416) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
 - Section 29(4A): inserted, on 5 January 2010, by [section 7(3)](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609416) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
@@ -868,14 +894,16 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 
 A person being paid a benefit under [section 31](#DLM114270) is not entitled to receive—
 
-- (a) any supplementary or special benefit, temporary additional support, lump sum payment, payment under a welfare programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, or any other assistance under that Act; or
-- (b) a living alone payment under [section 13](#DLM114201).
+- (a) any supplementary or special benefit, temporary additional support, lump sum payment, payment under a welfare programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, or any other assistance under that Act.
+- (b) *\[Repealed\]*
 
 1990 No 26 [s 17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 34(a): amended, on 2 September 2013, by [section 10(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365237) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 34(a): amended, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 34(b): repealed, on 2 September 2013, by [section 10(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365237) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 </details>
 
@@ -1797,8 +1825,8 @@ The following rates are before deduction of tax:
 
 |  |  | **$** |
 | --- | --- | --- |
-| 1 | - (a) to a single person who has been granted a living alone payment under [section 13](#DLM114201) | $410.32 a week |
-|  | - (b) to a single person who has not been granted a living alone payment under [section 13](#DLM114201) | $377.05 a week |
+| 1 | - (a) to a person at the single living alone rate | $410.32 a week |
+|  | - (b) to a person at the single sharing accommodation rate | $377.05 a week |
 |  | - (c) to a person who is married or in a civil union or in a de facto relationship | $310.34 a week |
 | - (2) Alternative rate for a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |  |
 |  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $620.68 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b), whichever is the greater |
@@ -1808,9 +1836,11 @@ The following rates are before deduction of tax:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 1(a) : amended, on 2 September 2013, by [section 11(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Schedule 1 clause 1(a): amended, on 1 April 2013 (immediately after clauses 4 and 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 1 clause 1(a): amended, on 1 April 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 1 clause 1(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Schedule 1 clause 1(b) : amended, on 2 September 2013, by [section 11(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Schedule 1 clause 1(b): amended, on 1 April 2013 (immediately after clauses 4 and 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 1 clause 1(b): amended, on 1 April 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) of the Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19).
 - Schedule 1 clause 1(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
@@ -2840,56 +2870,100 @@ United Future New Zealand
 
 Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004, the Commissioner must not delegate the power to appoint an attorney under [section 129](../2004/115-crown-entities-act-2004.md#DLM330396) of the Crown Entities Act 2004 without the prior written consent of the Minister.
 
-**Notes**
+**Social Assistance (Living Alone Payments) Amendment Act 2013**
+
+2013-04-05
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Social Assistance (Living Alone Payments) Amendment Act 2013](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365202).
+
+#### 2 Commencement
+
+This Act comes into force on the earlier of—
+
+- (a) a date appointed by the Governor-General by Order in Council:
+- (b) 2 September 2013.
+
+#### 3 Principal Act amended
+
+This Part amends the New Zealand Superannuation and Retirement Income Act 2001.
+
+#### 12 Transitional provision for living alone payment
+
+(1) This section applies to a person who is receiving a living alone payment under section 13 of the principal Act immediately before the commencement of this Act.
+
+(2) On or after the commencement of this Act, the person is entitled to receive the single living alone rate of New Zealand superannuation specified in clause 1(a) of Schedule 1 of the principal Act (as amended by this Act) if, and so long as, he or she continues to be living alone within the meaning of section 13 of the principal Act (as it read immediately before the commencement of this Act).
+
+#### 13 Transitional provision for living alone payment on basis of Social Security Appeal Authority's decision
+
+(1) This section applies to a person who is receiving a living alone payment under section 13 of the principal Act immediately before the commencement of this Act on the basis of the Social Security Appeal Authority's decision reported in \[2009\] NZSSAA 38 (19 June 2009).
+
+(2) On or after the commencement of this Act, the person is entitled to receive the single living alone rate of New Zealand superannuation specified in clause 1(a) of Schedule 1 of the principal Act (as amended by this Act) if, and so long as, there is no change in the person's circumstances affecting the person's entitlement to the living alone payment under section 13 of the principal Act (as it read immediately before the commencement of this Act).
+
+(3) This section overrides section 12.
+
+#### 14 References to living alone payment
+
+(1) A reference to a living alone payment under the principal Act in any agreement, deed, instrument, application, notice, or other document must, unless the context otherwise requires, be read as a reference to either of the following, as the context requires:
+
+- (a) the single living alone rate of New Zealand superannuation; or
+- (b) the difference between the single living alone rate and single sharing accommodation rate of New Zealand superannuation.
+
+(2) In this section,—
+
+**living alone** has the meaning given to it by section 4A of the principal Act (as amended by this Act)
+
+**single living alone rate** means the rate of New Zealand superannuation specified in clause 1(a) of Schedule 1 of the principal Act (as amended by this Act) that is payable to a single person who is living alone
+
+**single sharing accommodation rate** means the rate of New Zealand superannuation specified in clause 1(b) of Schedule 1 of the principal Act (as amended by this Act) that is payable to a single person who is not living alone.
+
+#### 15 Savings provision for person whose spouse or partner dies before commencement of this Act
+
+(1) This section applies if—
+
+- (a) a person's spouse or partner dies before the commencement of this Act; and
+- (b) the person does not apply for a living alone payment under the principal Act before that commencement; and
+- (c) the department receives information about the death of the person's spouse or partner (whether the information is received before or after the commencement of this Act).
+
+(2) If the person applies for a living alone payment, the person's entitlement to receive the payment under the principal Act must be determined under that Act (as it read immediately before the commencement of this Act) and, despite sections 6 and 11(1) of this Act, sections 13 and 14 and clause 1(a) of Schedule 1 of the principal Act (as they read immediately before the commencement of this Act) continue in force and apply to the person for that purpose.
+
+(3) If the person is granted a living alone payment,—
+
+- (a) the payment—
+  - (i) commences on—
+    - (A) the date on which it would have commenced under section 14 of the principal Act (as it read immediately before the commencement of this Act); or
+    - (B) any earlier date determined under section 80AA of the Social Security Act 1964 (if applicable); and
+  - (ii) continues until the commencement of this Act if, and so long as, there is no change in the person's circumstances affecting the person's entitlement to the living alone payment under section 13 of the principal Act (as it read immediately before the commencement of this Act); and
+- (b) on or after the commencement of this Act, the person is entitled to receive the single living alone rate of New Zealand superannuation specified in clause 1(a) of Schedule 1 of the principal Act (as amended by this Act) if, and so long as, he or she continues to be living alone within the meaning of section 13 of the principal Act (as it read immediately before the commencement of this Act).
+
+(4) If the person does not apply for a living alone payment, then on or after the commencement of this Act, the person is entitled to receive the single living alone rate of New Zealand superannuation specified in clause 1(a) of Schedule 1 of the principal Act (as amended by this Act) if, and so long as, he or she continues to be living alone within the meaning of section 4A of the principal Act (as so amended).
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
 Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
+
+Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): [Part 1](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365214)
 
 Social Security (Rates of Benefits and Allowances) Order 2013 (SR 2013/19): [clauses 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md), [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md)
 
