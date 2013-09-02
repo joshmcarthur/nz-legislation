@@ -9,11 +9,19 @@ assent: "2013-07-15"
 
 # Legal Services Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/43-legal-services-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/43-legal-services-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/43-legal-services-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/43/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/43-legal-services-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/43-legal-services-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/43-legal-services-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/43/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 September 2013
 
 **Assent:** 15 July 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -30,6 +38,12 @@ This Act is the Legal Services Amendment Act 2013.
 (1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more orders may be made appointing different dates for different provisions.
 
 (2) If any provision of this Act has not earlier been brought into force under subsection (1), it comes into force on the day that is 1 year after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: this Act brought into force, on 2 September 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/308-legal-services-amendment-act-2013-commencement-order-2013.md#DLM5383023) of the Legal Services Amendment Act 2013 Commencement Order 2013 (SR 2013/308).
+
+</details>
 
 <a id="DLM3935422"></a>
 
@@ -68,8 +82,6 @@ see section 2(1) This Act or parts of this Act can come into force earlier by OI
 > - (h) in respect of a proceeding that is specified in section 7(1)(j) to (n) and that involves, or is connected with, the recognition of a person as a refugee or protected person
 >
 > **user charge** means the amount that aided persons are required to pay by section 18A
-
-.
 
 <a id="DLM3935427"></a>
 
@@ -391,8 +403,6 @@ The following headings and sections are inserted after [section 41](../2011/4-le
 >
 > ### Decisions not to recover debt, write-offs, and refunds
 
-.
-
 <a id="DLM3935447"></a>
 
 #### 15 Commissioner to refund excess payments
@@ -418,8 +428,6 @@ The following headings and sections are inserted after [section 41](../2011/4-le
 (1) [Section 52(2)](../2011/4-legal-services-act-2011.md#DLM3142879) is amended by inserting the following paragraph after paragraph (d):
 
 > - (da) any decision to depart from, or to refuse to depart from, fees prescribed by regulations under section 114(1)(cc):
-
-.
 
 (2) [Section 52](../2011/4-legal-services-act-2011.md#DLM3142879) is amended by inserting the following subsection after subsection (3):
 
@@ -509,8 +517,6 @@ The following sections are inserted after [section 87](../2011/4-legal-services-
 
 > - (c) the provider takes an unauthorised payment from or in respect of a person in relation to any legal aid service or specified legal service provided to that person:
 
-.
-
 (2) [Section 103(4)(a)](../2011/4-legal-services-act-2011.md#DLM3142947) is amended by inserting “or will be deemed to have received it by virtue of section 115(2)” after “receive the notice”.
 
 (3) [Section 103](../2011/4-legal-services-act-2011.md#DLM3142947) is amended by adding the following subsection:
@@ -533,13 +539,9 @@ The following sections are inserted after [section 87](../2011/4-legal-services-
 > - (cc) providing for the Commissioner to authorise fees that depart from the fees prescribed under paragraph (ca) if, and only if, criteria prescribed under paragraph (cd) apply:
 > - (cd) prescribing criteria for the purposes of any authorisation that the Commissioner is empowered to give under paragraph (cc):
 
-.
-
 (2) [Section 114(1)](../2011/4-legal-services-act-2011.md#DLM3142961) is amended by inserting the following paragraph after paragraph (e):
 
 > - (ea) prescribing the amount of the user charge, including different amounts for user charges relating to different classes of proceeding:
-
-.
 
 (3) [Section 114(1)](../2011/4-legal-services-act-2011.md#DLM3142961) is amended by inserting the following paragraph after paragraph (i):
 
@@ -549,15 +551,11 @@ The following sections are inserted after [section 87](../2011/4-legal-services-
 
 > - (k) prescribing the way or ways in which the interest under section 40 is to be calculated and, in particular and without limitation, the rate or rates of interest, the periods during which interest accrues, and the circumstances in which, and the intervals at which, interest is compounded:
 
-.
-
 (5) [Section 114(1)(o)(ii)](../2011/4-legal-services-act-2011.md#DLM3142961) is amended by inserting “or 18A” after “section 18”.
 
 (6) [Section 114(1)](../2011/4-legal-services-act-2011.md#DLM3142961) is amended by repealing paragraph (w) and substituting the following paragraph:
 
 > - (w) prescribing the time frame or time frames in which claims for payment for legal aid services or specified legal services may be made, and different time frames may be prescribed for different classes, stages, or levels of complexity of services provided:
-
-.
 
 (7) [Section 114(2)](../2011/4-legal-services-act-2011.md#DLM3142961) is amended by inserting “including the calculation of interest,” after “calculating amounts,”.
 
@@ -595,7 +593,7 @@ The following sections are inserted after [section 87](../2011/4-legal-services-
 
 (4) Despite subsection (3), [section 10(3A)](../2011/4-legal-services-act-2011.md#DLM3142821) of the principal Act as inserted by [section 6(2)](#DLM4841664) of this Act also applies to any amount payable by an applicant in respect of a grant made before the commencement of section 6(2).
 
-(5) Until the commencement of [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, section 16A(8) of the principal Act, as inserted by [section 8](#DLM5300303) of this Act, must be read as if it declared that a notice under section 16A(7) of the principal Act is subject to the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but not to the Acts and Regulations Publication Act 1989.
+(5) Until the commencement of [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, [section 16A(8)](../2011/4-legal-services-act-2011.md#DLM5588300) of the principal Act, as inserted by [section 8](#DLM5300303) of this Act, must be read as if it declared that a notice under section 16A(7) of the principal Act is subject to the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but not to the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 (6) Despite subsection (3), the amendment made by [section 13](#DLM3935445), so far as applicable, applies to grants of legal aid made before the commencement of that section.
 
@@ -609,12 +607,20 @@ The following sections are inserted after [section 87](../2011/4-legal-services-
 
 (3) No payment made to the Commissioner or the Legal Services Agency in reimbursement of the fee for, and any expenses reasonably incurred in, lodging a prior caveat may be recovered or claimed by way of set-off.
 
-**Legislative history**
+**Reprints notes**
 
-2013-07-02 Divided from Legal Assistance Amendment Bill (Bill 316–2) by committee of the whole House as Bill 316–3A
+### 1 General
 
-2013-07-09 Third reading
+This is a reprint of the Legal Services Amendment Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-07-15 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Legal Services Amendment Act 2013 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/308-legal-services-amendment-act-2013-commencement-order-2013.md#DLM5383018) (SR 2013/308)
