@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2013
+**Version as at:** 2 September 2013
 
 **Assent:** 1 November 2007
 
@@ -4658,7 +4658,7 @@ amount , corresponding income year , income , income year , personal service reh
 - (a) an accident compensation payment:
 - (b) an education grant:
 - (c) an income-tested benefit:
-- (d) a living alone payment:
+- (d) *\[Repealed\]*
 - (e) a New Zealand superannuation payment:
 - (f) a parental leave payment paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
 - (g) a pension:
@@ -4691,20 +4691,22 @@ amount , corresponding income year , income , income year , personal service reh
 - (a) includes a gratuitous payment made to a person in return for services that the person, or their parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant, provided to the payer when the payment would not have been made if the services had not been provided; and
 - (b) does not include a payment made to the person because of, and within 1 year after, the death of that parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant.
 
-accident compensation payment , amount , chief executive of the administering department , education grant , income , income-tested benefit , living alone payment , New Zealand superannuation , pay , pension, personal service rehabilitation payment , veteran’s pension , year
+accident compensation payment , amount , chief executive of the administering department , education grant , income , income-tested benefit , New Zealand superannuation , pay , pension, personal service rehabilitation payment , veteran’s pension , year
 
 2004 No 35 s [CF 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section CF 1(2)(a) **accident compensation payment**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 7](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226516) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section CF 1(2)(b) **accident compensation payment**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 7](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226516) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section CF 1(2)(f) **accident compensation payment**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 26](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178419) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CF 1(2)(f) **accident compensation payment**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section CF 1(2)(g) **accident compensation payment**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 26](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178419) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CF 1(2)(g) **accident compensation payment**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section CF 1(2)(h) **accident compensation payment**: added (with effect on 1 April 2008), on 6 October 2009, by [section 26](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178419) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CF 1(2)(h) **accident compensation payment**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CF 1(1)(d): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section CF 1(2) **accident compensation payment** paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 7](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226516) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CF 1(2) **accident compensation payment** paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 7](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226516) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CF 1(2) **accident compensation payment** paragraph (f): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 26](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178419) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CF 1(2) **accident compensation payment** paragraph (f): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CF 1(2) **accident compensation payment** paragraph (g): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 26](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178419) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CF 1(2) **accident compensation payment** paragraph (g): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CF 1(2) **accident compensation payment** paragraph (h): added (with effect on 1 April 2008), on 6 October 2009, by [section 26](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178419) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CF 1(2) **accident compensation payment** paragraph (h): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CF 1 list of defined terms **living alone payment**: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section CF 1 list of defined terms **personal service rehabilitation payment**: inserted, on 1 July 2008, by [section 320(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172380) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -83558,7 +83560,7 @@ amount , amount of tax , Commissioner , employee , employer , employer monthly s
 - (b) an income-tested benefit:
 - (bb) a veteran's pension, other than a veteran's pension paid under [section 74J(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954:
 - (bc) New Zealand superannuation, other than New Zealand superannuation paid under [section 26(2)(b)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001:
-- (bd) a living alone payment:
+- (bd) *\[Repealed\]*
 - (c) a basic grant and independent circumstances grant made under regulations made under [section 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or an enactment substituted for those sections.
 
 **Parental leave payments**
@@ -83573,7 +83575,7 @@ amount , amount of tax , Commissioner , employee , employer , employer monthly s
 
 (9) An amount of an employer's superannuation cash contribution that an employee chooses to have treated as salary or wages under [section RD 68](#DLM1520170) is included in salary or wages.
 
-accident compensation earnings-related payment , accommodation , amount , de facto partner , employer's superannuation cash contribution , employer’s superannuation contribution , employment , exempt income , expenditure on account of an employee , extra pay , income , income-tested benefit , living alone payment , New Zealand superannuation , pay , salary or wages , schedular payment , veteran’s pension
+accident compensation earnings-related payment , accommodation , amount , de facto partner , employer's superannuation cash contribution , employer’s superannuation contribution , employment , exempt income , expenditure on account of an employee , extra pay , income , income-tested benefit , New Zealand superannuation , pay , salary or wages , schedular payment , veteran’s pension
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “salary or wages”
 
@@ -83594,7 +83596,7 @@ accident compensation earnings-related payment , accommodation , amount , de fac
 - Section RD 5(6)(b): substituted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bb): inserted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bc): inserted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 5(6)(bd): inserted, on 5 January 2010, by [section 102](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586209) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 5(6)(bd): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section RD 5(6)(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 122(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819725) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RD 5(8) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 504(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(8): added (with effect on 1 April 2008), on 6 October 2009, by [section 504(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -83603,6 +83605,7 @@ accident compensation earnings-related payment , accommodation , amount , de fac
 - Section RD 5(9): added (with effect on 1 April 2008), on 6 October 2009, by [section 504(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms **accommodation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 504(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 504(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5 list of defined terms **living alone payment**: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 
 </details>
 
@@ -92559,11 +92562,7 @@ In this Act, unless the context requires otherwise,—
 
 **livestock on the Chatham Islands** means livestock that are on hand on the Chatham Islands at the end of an income year
 
-**living alone payment** means a living alone payment under—
-
-- (a) [section 74U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
-- (b) [section 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990; or
-- (c) [section 13](../2001/84-new-zealand-superannuation-act-2001.md#DLM114201) of the New Zealand Superannuation and Retirement Income Act 2001
+**living alone payment**
 
 **loan**,—
 
@@ -93000,7 +92999,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) means New Zealand superannuation payable under [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001; and
 - (b) includes—
-  - (i) a living alone payment payable to a New Zealand superannuitant under [section 13](../2001/84-new-zealand-superannuation-act-2001.md#DLM114201) of the New Zealand Superannuation and Retirement Income Act 2001; and
+  - (i) *\[Repealed\]*
   - (ii) *\[Repealed\]*
   - (iii) *\[Repealed\]*
 - (c) does not include—
@@ -95400,6 +95399,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **listed limited partnership**: inserted, on 1 April 2008, by [section 23(9)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **listed PIE**: inserted, on 1 April 2010, by [section 557(116)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **listed research provider**: repealed, on 1 October 2009, by [section 20(4)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 **living alone payment**: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section YA 1 **loan** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(117)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **local authority** paragraph (b)(vii): substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 **local authority** paragraph (b)(ix): added, on 2 December 2011, by [section 14(2)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
@@ -95450,6 +95450,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **New Zealand banking group**: amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(27)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **New Zealand emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(127)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **New Zealand partnership**: inserted, on 1 April 2008, by [section 23(10)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **New Zealand superannuation** paragraph (b)(i): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(ii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(iii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **New Zealand superannuitant** paragraph (b)(ii): repealed, on 17 July 2013, by [section 98(28)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -119435,6 +119436,8 @@ Education Amendment Act 2013 (2013 No 34): [section 46](https://github.com/joshm
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
+
+Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): [section 16](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250)
 
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508)
 
