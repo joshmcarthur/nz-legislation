@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 4 September 2013
 
 **Assent:** 20 December 1989
 
@@ -1931,11 +1931,18 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 (2) The Bank must determine the form of the register and may amend the form from time to time as it considers necessary.
 
+(2A) The register must include—
+
+- (a) the name of each registered bank; and
+- (b) the current rating of each registered bank under [section 80](#DLM200384) (if any); and
+- (c) any other prescribed information.
+
 (3) The Bank must take all reasonable steps to ensure that the information contained in the public register is available to members of the public at all reasonable times.
 
 <details><summary>Amendment history</summary>
 
 - Section 69: substituted, on 1 November 2006, by [section 7](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385205) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 69(2A): inserted, on 4 September 2013, by [section 4](../2013/62-reserve-bank-of-new-zealand-amendment-act-2013.md#DLM5560807) of the Reserve Bank of New Zealand Amendment Act 2013 (2013 No 62).
 
 </details>
 
@@ -7437,6 +7444,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (d) authorising the Minister or the Bank or any other person to exercise any discretionary power or authority for the purposes of any such regulations:
 - (e) providing for the delegation of any of the powers or functions of the Minister (including the power of delegation) or the Bank under any such regulations:
 - (f) providing for and regulating the issue, registration, transfer, control, and redemption of any securities issued by the Bank:
+- (fa) prescribing information for the purposes of [section 69(2A)(c)](#DLM200340):
 - (g) pescribing forms for the purposes of this Act or of any such regulations, in any case where a form is not prescribed by this Act:
 - (h) providing for and regulating the giving or service of notices for the purposes of this Act or of any such regulations, and the effect of such notices:
 - (i) prescribing fees to be charged by the Bank in respect of any matter under this Act:
@@ -7444,6 +7452,12 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (k) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 1964 No 134 s 50; 1977 No 68 s 6
+
+<details><summary>Amendment history</summary>
+
+- Section 173(fa): inserted, on 4 September 2013, by [section 5](../2013/62-reserve-bank-of-new-zealand-amendment-act-2013.md#DLM5560808) of the Reserve Bank of New Zealand Amendment Act 2013 (2013 No 62).
+
+</details>
 
 <a id="DLM202410"></a>
 
@@ -8115,6 +8129,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Reserve Bank of New Zealand Amendment Act 2013](../2013/62-reserve-bank-of-new-zealand-amendment-act-2013.md#DLM5560800) (2013 No 62)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
