@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2013-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2013
+**Version as at:** 4 September 2013
 
 **Assent:** 26 July 1989
 
@@ -1284,7 +1284,10 @@ If the context requires, references in this Part to total debt, total operating 
 - (b) once prudent levels of total debt have been achieved, maintaining those levels by ensuring that, on average, over a reasonable period of time, total operating expenses do not exceed total operating revenues; and
 - (c) achieving and maintaining levels of total net worth that provide a buffer against factors that may impact adversely on total net worth in the future; and
 - (d) managing prudently the fiscal risks facing the Government; and
-- (e) pursuing policies that are consistent with a reasonable degree of predictability about the level and stability of tax rates for future years.
+- (e) when formulating revenue strategy, having regard to efficiency and fairness, including the predictability and stability of tax rates; and
+- (f) when formulating fiscal strategy, having regard to the interaction between fiscal policy and monetary policy; and
+- (g) when formulating fiscal strategy, having regard to its likely impact on present and future generations; and
+- (h) ensuring that the Crown's resources are managed effectively and efficiently.
 
 (2) However, the Government may depart from the principles of responsible fiscal management if—
 
@@ -1297,6 +1300,10 @@ If the context requires, references in this Part to total debt, total operating 
 <details><summary>Amendment history</summary>
 
 - Section 26G: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26G(1)(e): replaced, on 4 September 2013, by [section 4](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681512) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26G(1)(f): inserted, on 4 September 2013, by [section 4](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681512) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26G(1)(g): inserted, on 4 September 2013, by [section 4](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681512) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26G(1)(h): inserted, on 4 September 2013, by [section 4](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681512) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 
 </details>
 
@@ -1394,6 +1401,23 @@ All financial statements and forecast financial statements included in reports a
 
 </details>
 
+<a id="DLM5602005"></a>
+
+#### 26KA Contents of fiscal strategy report: management of the Crown's resources
+
+(1) The fiscal strategy report must include details of the Government's strategy for managing expenditure, assets, and liabilities in the period of at least 3 financial years commencing with the financial year to which the report relates.
+
+(2) Details of the Government's strategy for managing expenditure, assets, and liabilities may include—
+
+- (a) the outcomes sought from new or reallocated expenditure, assets, and liabilities; and
+- (b) any expected change over time in the major components of expenditure, assets, and liabilities.
+
+<details><summary>Amendment history</summary>
+
+- Section 26KA: inserted, on 4 September 2013, by [section 5](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681513) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+
+</details>
+
 <a id="DLM161679"></a>
 
 #### 26L Contents of fiscal strategy report: other matters
@@ -1401,7 +1425,9 @@ All financial statements and forecast financial statements included in reports a
 (1) The fiscal strategy report must include—
 
 - (a) an assessment of the extent to which the economic and fiscal update prepared under [section 26O(1)](#DLM161688) is consistent with the short-term intentions referred to in [section 26K(1)](#DLM161677); and
-- (b) if the economic and fiscal update departs from those short-term intentions, an explanation of the reasons for the departure.
+- (b) if the economic and fiscal update departs from those short-term intentions, an explanation of the reasons for the departure; and
+- (c) an assessment of the extent to which the fiscal performance of the Government, in the period since the most recent substantial change in the political party composition of the administration, is consistent with the Government's fiscal strategy report (if any) for that period; and
+- (d) details of the Government's revenue strategy, including the Government's objectives for the tax system and tax policy.
 
 (2) The fiscal strategy report must also include—
 
@@ -1413,9 +1439,15 @@ All financial statements and forecast financial statements included in reports a
 
 (3) The projections required by subsection (2)(a)(i) must relate to the period to which the long-term objectives referred to in [section 26J(1)(a)](#DLM161675) relate (which must be a period of 10 or more consecutive financial years commencing with the financial year to which the fiscal strategy report relates).
 
+(4) In subsection (1)(c), **administration** means the Ministers of the Crown for the time being.
+
 <details><summary>Amendment history</summary>
 
 - Section 26L: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26L(1)(b): amended, on 4 September 2013, by [section 6(1)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681515) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26L(1)(c): inserted, on 4 September 2013, by [section 6(2)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681515) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26L(1)(d): inserted, on 4 September 2013, by [section 6(2)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681515) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26L(4): inserted, on 4 September 2013, by [section 6(3)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681515) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 
 </details>
 
@@ -1445,11 +1477,14 @@ All financial statements and forecast financial statements included in reports a
 (3) The budget policy statement must,—
 
 - (a) if the long-term objectives referred to in [section 26J(1)(a)](#DLM161675) have changed from those stated in the most recent fiscal strategy report, indicate those amended long-term objectives and explain how they accord with the principles of responsible fiscal management; and
-- (b) if the short-term intentions referred to in [section 26K(1)](#DLM161677) have changed from those indicated in the most recent fiscal strategy report, indicate those amended short-term intentions and explain how they accord with the principles of responsible fiscal management and the long-term objectives in the most recent fiscal strategy report or the amended long-term objectives under paragraph (a).
+- (b) if the short-term intentions referred to in [section 26K(1)](#DLM161677) have changed from those indicated in the most recent fiscal strategy report, indicate those amended short-term intentions and explain how they accord with the principles of responsible fiscal management and the long-term objectives in the most recent fiscal strategy report or the amended long-term objectives under paragraph (a); and
+- (c) if the details of the Government's strategy for managing expenditure, assets, and liabilities (*see* [section 26KA](#DLM161677)) have changed from those stated in the most recent fiscal strategy report, indicate those amended details.
 
 <details><summary>Amendment history</summary>
 
 - Section 26M: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26M(3)(b): amended, on 4 September 2013, by [section 7(1)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681517) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+- Section 26M(3)(c): inserted, on 4 September 2013, by [section 7(2)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681517) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 
 </details>
 
@@ -1480,6 +1515,33 @@ All financial statements and forecast financial statements included in reports a
 <details><summary>Amendment history</summary>
 
 - Section 26N: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+### Investment statement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 September 2013, by [section 8](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681518) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+
+</details>
+
+<a id="DLM5602016"></a>
+
+#### 26NA Investment statement
+
+(1) The Minister must, before the end of 2017 and then at intervals not exceeding 4 years, present to the House of Representatives an investment statement prepared by the Treasury.
+
+(2) The investment statement must—
+
+- (a) describe and state the value of the Crown's significant assets and liabilities; and
+- (b) state how those assets and liabilities have changed in value over time; and
+- (c) forecast how those assets and liabilities are expected to change in value in each of at least the next 2 financial years after the financial year in which the investment statement is presented; and
+- (d) identify any significant differences between the information specified in paragraphs (a) to (c) and the equivalent information reported in the most recent previous investment statement.
+
+<details><summary>Amendment history</summary>
+
+- Section 26NA: inserted, on 4 September 2013, by [section 8](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681518) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 
 </details>
 
@@ -1752,43 +1814,43 @@ All financial statements and forecast financial statements included in reports a
 The Minister may arrange for the following to be published in advance of their being presented to the House of Representatives:
 
 - (a) a budget policy statement under [section 26M(1)](#DLM161682):
+- (aa) an investment statement under [section 26NA(1)](#DLM5602016):
 - (b) a half-year economic and fiscal update under [section 26S(1)](#DLM161696):
 - (c) a pre-election economic and fiscal update under [section 26T(1)](#DLM161698).
 
 <details><summary>Amendment history</summary>
 
 - Section 26X: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26X(aa): inserted, on 4 September 2013, by [section 9](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681521) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 
 </details>
 
 <a id="DLM162011"></a>
 
-#### 26Y Notification and availability of reports, statements, or updates
+#### 26Y Publication and availability of reports, statements, or updates
 
-(1) The Minister or, as the case may be, the Secretary must arrange to be published in the *Gazette* a notice about each of the following:
+(1) The Minister must arrange for a specified document to be published on an Internet site maintained by or on behalf of the Treasury as soon as practicable after the specified document is—
 
-- (a) a fiscal strategy report presented to the House of Representatives under [section 26I(1)](#DLM161673):
-- (b) a budget policy statement presented to the House of Representatives under [section 26M(1)](#DLM161682) or published under [section 26X](#DLM162009):
-- (c) a statement on the long-term fiscal position presented to the House of Representatives under [section 26N(1)](#DLM161685):
-- (d) an economic and fiscal update presented to the House of Representatives under [section 26O(1)](#DLM161688):
-- (e) a half-year economic and fiscal update presented to the House of Representatives under [section 26S(1)](#DLM161696) or published under [section 26X](#DLM162009):
-- (f) a pre-election economic and fiscal update published under [section 26T(1)](#DLM161698).
+- (a) published in advance of being presented to the House of Representatives (if permitted under [section 26X](#DLM162009)); or
+- (b) if paragraph (a) does not apply, presented to the House of Representatives.
 
-(2) The notice must—
+(2) The Secretary must ensure that the specified document remains available on the Internet site for inspection by members of the public for at least 5 financial years after the financial year (or, if the document relates to more than 1 financial year, the first financial year) to which the document relates.
 
-- (a) indicate where copies of the report, statement, or update are available—
-  - (i) for inspection by members of the public free of charge at the place where the notice indicated they would be available; and
-  - (ii) for purchase by members of the public at the place where the notice indicated they would be available; and
-- (b) in the case of a statement or update referred to in [section 26X](#DLM162009), indicate whether the statement or update has been published in advance of being presented to the House of Representatives.
+(3) Subsection (1)(a) is deemed to be satisfied if the advance publication referred to in that paragraph includes publication on an Internet site maintained by or on behalf of the Treasury, but subsection (2) applies to the specified document.
 
-(3) The Secretary must, for at least 6 months after the date of the publication of the notice, arrange for copies of the report, statement, or update referred to in that notice to be available—
+(4) In this section, **specified document** means—
 
-- (a) for inspection by members of the public free of charge; and
-- (b) for purchase by members of the public.
+- (a) a fiscal strategy report (*see* [section 26I](#DLM161673)):
+- (b) a budget policy statement (*see* [section 26M](#DLM161682)):
+- (c) a statement on the long-term fiscal position (*see* [section 26N](#DLM161685)):
+- (d) an investment statement (*see* [section 26NA](#DLM5602016)):
+- (e) an economic and fiscal update (*see* [section 26O](#DLM161688)):
+- (f) a half-year economic and fiscal update (*see* [section 26S](#DLM161696)):
+- (g) a pre-election economic and fiscal update (*see* [section 26T](#DLM161698)).
 
 <details><summary>Amendment history</summary>
 
-- Section 26Y: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26Y: replaced, on 4 September 2013, by [section 10](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM5243402) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 
 </details>
 
@@ -1796,7 +1858,7 @@ The Minister may arrange for the following to be published in advance of their b
 
 #### 26Z Power of Secretary to obtain information
 
-(1) The Secretary may request any department, any departmental agency, or any entity referred to in [section 27(3)(a) to (f)](#DLM162017), or any entity that manages an asset or liability of the Government, to supply to the Secretary any information that is necessary to enable the preparation of any fiscal forecasts and projections referred to in [sections 26L](#DLM161679), [26N](#DLM161685), [26O](#DLM161688), [26Q](#DLM161692), [26S](#DLM161696), and [26T](#DLM161698).
+(1) The Secretary may request any department, any departmental agency, or any entity referred to in [section 27(3)(a) to (f)](#DLM162017), or any entity that manages an asset or liability of the Government, to supply to the Secretary any information that is necessary to enable the preparation of any fiscal forecasts and projections referred to in [sections 26L](#DLM161679), [26N](#DLM161685), [26NA](#DLM5602016), [26O](#DLM161688), [26Q](#DLM161692), [26S](#DLM161696), and [26T](#DLM161698).
 
 (2) A request under subsection (1)—
 
@@ -1810,6 +1872,7 @@ The Minister may arrange for the following to be published in advance of their b
 <details><summary>Amendment history</summary>
 
 - Section 26Z: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26Z(1): amended, on 4 September 2013, by [section 11](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681523) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 - Section 26Z(1): amended, on 18 July 2013, by [section 15(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326064) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 26Z(4): amended, on 18 July 2013, by [section 15(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326064) of the Public Finance Amendment Act 2013 (2013 No 50).
 
@@ -5129,11 +5192,20 @@ those provisions shall continue to apply to—
 
 #### 88 Application, savings, and transitional provisions relating to amendments to Act
 
-The application, savings, and transitional provisions set out in [Schedule 1](#DLM163182), which relate to amendments made to this Act after 1 January 2013, have effect for the purposes of this Act.
+(1) The application, savings, and transitional provisions set out in [Schedule 1](#DLM163182), which relate to amendments made to this Act after 1 January 2013, have effect for the purposes of this Act.
+
+(2) The application, savings, and transitional provisions relating to the amendment Acts specified in the first column of the following table are set out in the Parts of [Schedule 1](#DLM163182) specified in the second column of the table.
+
+|  |  |
+| --- | --- |
+| **Amendment Act** | **Schedule 1 Part** |
+| Public Finance Amendment Act 2013 | [Part 1](#DLM5603347) |
+| Public Finance (Fiscal Responsibility) Amendment Act 2013 | [Part 2](#DLM5603350) |
 
 <details><summary>Amendment history</summary>
 
 - Section 88: replaced, on 18 July 2013, by [section 52](../2013/50-public-finance-amendment-act-2013.md#DLM5326327) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 88(2): inserted, on 4 September 2013, by [section 12](#DLM161601) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 
 </details>
 
@@ -5149,11 +5221,21 @@ The application, savings, and transitional provisions set out in [Schedule 1](#D
 
 </details>
 
+<a id="DLM5603347"></a>
+
+## Part 1 Provisions relating to Public Finance Amendment Act 2013
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: inserted, on 4 September 2013, by [section 13(2)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM5560302) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+
+</details>
+
 <a id="DLM5472738"></a>
 
 #### 1 Interpretation
 
-In this schedule,—
+In this Part,—
 
 **2013/14 financial year** means the financial year ending with 30 June 2014
 
@@ -5166,6 +5248,12 @@ In this schedule,—
 **new provision** means a provision of this Act as amended or inserted by the amendment Act, and **new section** has a corresponding meaning
 
 **old provision** means a provision of this Act as in force immediately before its amendment or repeal by the amendment Act, and **old section** has a corresponding meaning.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: amended, on 4 September 2013, by [section 13(3)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM5560302) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+
+</details>
 
 ### General application of provisions relating to financial year
 
@@ -5257,6 +5345,40 @@ see (3) above
 (2) If TRCL's first statement of intent includes information described in [section 141(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330542), (c), (d), (f), (g), or (h) or [section 142(1)(b)](../2004/115-crown-entities-act-2004.md#DLM330543) (a **specified provision**) of the Crown Entities Act 2004, [section 147](../2004/115-crown-entities-act-2004.md#DLM330548) of that Act applies as if the information were included in TRCL's first statement of intent under the specified provision.
 
 (3) In this clause, **TRCL's first statement of intent** means Tāmaki Redevelopment Company Limited's statement of intent for the 2013/14 financial year.
+
+<a id="DLM5603350"></a>
+
+## Part 2 Provision relating to Public Finance (Fiscal Responsibility) Amendment Act 2013
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 4 September 2013, by [section 13(4)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM5560302) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+
+</details>
+
+<a id="DLM5603321"></a>
+
+#### 9 Transitional provision relating to Public Finance (Fiscal Responsibility) Amendment Act 2013
+
+(1) In this clause, **commencement date** means the day on which the [Public Finance (Fiscal Responsibility) Amendment Act 2013](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681500) comes into force.
+
+(2) [Section 26M(3)(c)](#DLM161682) does not apply to a budget policy statement if the fiscal strategy report most recently presented to the House of Representatives was presented before the commencement date.
+
+(3) [Section 26NA(2)(d)](#DLM5602016) does not apply to the first investment statement presented to the House of Representatives under section 26NA.
+
+(4) This Part is repealed 4 years after the commencement date.
+
+2017-09-04
+
+[Public Finance Act 1989](#DLM160808)
+
+This Part is repealed 4 years after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 4 September 2013, by [section 13(4)](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM5560302) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
+
+</details>
 
 <a id="DLM163540"></a>
 
@@ -5495,6 +5617,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Finance (Fiscal Responsibility) Amendment Act 2013](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681500) (2013 No 67)
 
 Public Finance Amendment Act 2013 (2013 No 50): [Part 1](../2013/50-public-finance-amendment-act-2013.md#DLM5328666)
 
