@@ -9,17 +9,17 @@ assent: "2011-07-22"
 
 # District Courts Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/30/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/30-district-courts-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/30/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 4 September 2013
 
 **Assent:** 22 July 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -63,11 +63,11 @@ OIC SR 2011/386 2012-02-13
 
 Sections 9, 40, 41, and 44(1) of the District Courts Amendment Act 2011 come into force on 13 February 2012.
 
-OIC
+OIC SR 2013/410 2014-04-14
 
 [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
 
-The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates
+The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates. Sections 4, 10–39, 42,43, 44(2) to (4) and the Schedule.
 
 <a id="DLM2929734"></a>
 
@@ -318,7 +318,7 @@ The heading above [section 84A](https://github.com/joshmcarthur/nz-legislation/b
 > - (a) the judgment debtor or relevant officer must be brought before a Judge or Registrar as soon as possible for the purpose of commencing or continuing the hearing:
 > - (b) the judgment debtor or relevant officer is bailable as of right:
 > - (c) section 168 of the Criminal Procedure Act 2011 and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if an appearance at the hearing before a Judge or Registrar constituted part of the hearing of a charge, and as if references in those provisions to a court included references to a Judge or Registrar:
-> - (d) if the judgment debtor or relevant officer cannot practicably be brought before a Judge or Registrar, then a Police employee or bailiff may take the bail bond of the judgment debtor or relevant officer, and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if the bail bond were taken by a Police employee under section 21(1) of that Act.
+> - (d) if the judgment debtor or relevant officer cannot practicably be brought immediately before a Judge or Registrar, then a Police employee or bailiff may grant bail to the judgment debtor or relevant officer, and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under section 21(1) of that Act.
 >
 > (6) In this section, **summons** means—
 >
@@ -368,6 +368,7 @@ The heading above [section 84A](https://github.com/joshmcarthur/nz-legislation/b
 
 <details><summary>Amendment history</summary>
 
+- Section 14: amended, on 4 September 2013, by [section 44(2)](../2013/66-bail-amendment-act-2013.md#DLM4869226) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 14: amended, on 1 July 2013, by [section 6(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
 </details>
@@ -531,6 +532,12 @@ The heading above [section 84A](https://github.com/joshmcarthur/nz-legislation/b
 
 (3) [Section 84N(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) is amended by omitting “Every such application” and substituting “An application under subsection (1)”.
 
+OIC
+
+[District Courts Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/114-district-courts-amendment-act-2013.md)
+
+section 5 of the District Courts Amendment Act 2013 comes into force on the commencement of section 22(1) of this Act.
+
 <a id="DLM3556509"></a>
 
 #### 23 New sections 84O to 84OB substituted
@@ -594,10 +601,11 @@ The heading above [section 84A](https://github.com/joshmcarthur/nz-legislation/b
 > - (b) if the judgment debtor is brought before the Registrar, the Registrar must appoint a time and place for the judgment debtor to appear before a Judge for the purpose of commencing or continuing the hearing:
 > - (c) the judgment debtor is bailable as of right:
 > - (d) section 168 of the Criminal Procedure Act 2011 and Parts 1 to 3 of the Bail Act 2000 apply, with any modifications that may be necessary, as if the hearing of the application referred to in subsection (1) were the hearing of a charge:
-> - (e) if the judgment debtor cannot practicably be brought immediately before a Judge or Registrar, then any Police employee or any bailiff may take the bail bond of the judgment debtor, and Parts 1 to 3 of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a Police employee under section 21(1) of that Act.
+> - (e) if the judgment debtor cannot practicably be brought immediately before a Judge or Registrar, then a Police employee or bailiff may grant bail to the judgment debtor, and Parts 1 to 3 of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under section 21(1) of that Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 23: amended, on 4 September 2013, by [section 44(3)](../2013/66-bail-amendment-act-2013.md#DLM4869226) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 23: amended, on 1 July 2013, by [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 23: amended, on 1 July 2013, by [section 11(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 
@@ -865,7 +873,7 @@ The following section is inserted after [section 123](https://github.com/joshmca
 
 The enactments listed in the [Schedule](#DLM2930058) are amended in the manner set out in that schedule.
 
-OIC
+OIC SR 2013/410 2014-04-14
 
 [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) [Dunedin Southern Market Reserve Leasing Act 1882](../../local/1882/27-dunedin-southern-market-reserve-leasing-act-1882.md#DLM16366) [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md)
 
@@ -921,50 +929,23 @@ Heading to [section 10](../../local/1882/27-dunedin-southern-market-reserve-leas
 
 Definition of **writ of execution** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md): omit “warrant of distress” and substitute “warrant to seize property”.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the District Courts Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Amendment Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Bail Amendment Act 2013 (2013 No 66): [section 44](../2013/66-bail-amendment-act-2013.md#DLM4869226)
 
 [District Courts Amendment Act 2011 Commencement Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/386-district-courts-amendment-act-2011-commencement-order-2011.md) (SR 2011/386)
 
