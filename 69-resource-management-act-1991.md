@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 4 September 2013
 
 **Assent:** 22 July 1991
 
@@ -456,8 +456,6 @@ and once so agreed and set or declared shall not be changed in accordance with [
 
 **plan** has the meaning given in [section 43AA](#DLM2412743)
 
-**planning document** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
-
 **policy statement** has the meaning given in [section 43AA](#DLM2412743)
 
 **prescribed** means prescribed by regulations made under this Act
@@ -744,7 +742,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **permitted activity**: replaced, on 1 August 2003, by [section 3(9)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **permitted activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **plan**: replaced, on 1 October 2009, by [section 4(13)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **planning document**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) **planning document**: repealed, on 4 September 2013, by [section 4](../2013/63-resource-management-amendment-act-2013.md#DLM5463502) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 2(1) **Planning Tribunal** and **Tribunal**: repealed, on 17 December 1997, by [section 2(6)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **policy statement**: replaced, on 1 October 2009, by [section 4(14)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **production land** paragraph (b): amended, on 17 December 1997, by [section 2(7)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
@@ -1979,7 +1977,12 @@ The Minister of Aquaculture has the following functions under this Act:
 - (d) deciding whether to intervene in a matter under [section 149ZA](#DLM2418401):
 - (e) deciding under [section 149ZC](#DLM2418404) whether to notify an application or notice of requirement to which [section 149ZB](#DLM2418403) applies.
 
-(5) A delegation under subsection (4)—
+(4A) The Minister of Conservation may, in writing, delegate to the Environmental Protection Authority his or her functions, powers, and duties—
+
+- (a) under [section 149ZD(4)](#DLM2418406); and
+- (b) under [sections 357B(b)](#DLM239358), [357C](#DLM239360), and [357D](#DLM239362), in relation to a delegation to which paragraph (a) applies.
+
+(5) A delegation under subsection (4) or (4A)—
 
 - (a) is revocable at will, but the revocation does not take effect until it is communicated in writing to the EPA; and
 - (b) does not prevent the Minister from performing the functions or duties, or exercising the powers, concerned.
@@ -2006,7 +2009,9 @@ The Minister of Aquaculture has the following functions under this Act:
 - Section 29(1)(q): inserted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(4): inserted, on 1 October 2009, by [section 27(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(4): amended, on 1 July 2011, by [section 5](../2011/19-resource-management-amendment-act-2011.md#DLM3719712) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 29(4A): inserted, on 4 September 2013, by [section 5(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463504) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 29(5): inserted, on 1 October 2009, by [section 27(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(5): amended, on 4 September 2013, by [section 5(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463504) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -2156,46 +2161,79 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 <a id="DLM232582"></a>
 
-#### 32 Consideration of alternatives, benefits, and costs
+#### 32 Requirements for preparing and publishing evaluation reports
 
-(1) In achieving the purpose of this Act, before a proposed plan, proposed policy statement, change, or variation is publicly notified, a national policy statement or New Zealand coastal policy statement is notified under [section 48](#DLM233355), or a regulation is made, an evaluation must be carried out by—
+(1) An evaluation report required under this Act must—
 
-- (a) the Minister, for a national environmental standard or a national policy statement; or
-- (b) the Minister of Conservation, for the New Zealand coastal policy statement; or
-- (ba) the Minister of Aquaculture, for regulations made under [section 360A](#DLM4119186); or
-- (c) the local authority, for a policy statement or a plan (except for plan changes that have been requested and the request accepted under [clause 25(2)(b)](#DLM241526) of Schedule 1); or
-- (d) the person who made the request, for plan changes that have been requested and the request accepted under [clause 25(2)(b)](#DLM241526) of Schedule 1.
+- (a) examine the extent to which the objectives of the proposal being evaluated are the most appropriate way to achieve the purpose of this Act; and
+- (b) examine whether the provisions in the proposal are the most appropriate way to achieve the objectives by—
+  - (i) identifying other reasonably practicable options for achieving the objectives; and
+  - (ii) assessing the efficiency and effectiveness of the provisions in achieving the objectives; and
+  - (iii) summarising the reasons for deciding on the provisions; and
+- (c) contain a level of detail that corresponds to the scale and significance of the environmental, economic, social, and cultural effects that are anticipated from the implementation of the proposal.
 
-(2) A further evaluation must also be made by—
+(2) An assessment under subsection (1)(b)(ii) must—
 
-- (a) a local authority before making a decision under [clause 10](#DLM241242) or [clause 29(4)](#DLM241542) of Schedule 1; and
-- (b) the relevant Minister before issuing a national policy statement or New Zealand coastal policy statement.
+- (a) identify and assess the benefits and costs of the environmental, economic, social, and cultural effects that are anticipated from the implementation of the provisions, including the opportunities for—
+  - (i) economic growth that are anticipated to be provided or reduced; and
+  - (ii) employment that are anticipated to be provided or reduced; and
+- (b) if practicable, quantify the benefits and costs referred to in paragraph (a); and
+- (c) assess the risk of acting or not acting if there is uncertain or insufficient information about the subject matter of the provisions.
 
-(3) An evaluation must examine—
+(3) If the proposal (an **amending proposal**) will amend a standard, statement, regulation, plan, or change that is already proposed or that already exists (an **existing proposal**), the examination under subsection (1)(b) must relate to—
 
-- (a) the extent to which each objective is the most appropriate way to achieve the purpose of this Act; and
-- (b) whether, having regard to their efficiency and effectiveness, the policies, rules, or other methods are the most appropriate for achieving the objectives.
+- (a) the provisions and objectives of the amending proposal; and
+- (b) the objectives of the existing proposal to the extent that those objectives—
+  - (i) are relevant to the objectives of the amending proposal; and
+  - (ii) would remain if the amending proposal were to take effect.
 
-(3A) This subsection applies to a rule that imposes a greater prohibition or restriction on an activity to which a national environmental standard applies than any prohibition or restriction in the standard. The evaluation of such a rule must examine whether the prohibition or restriction it imposes is justified in the circumstances of the region or district.
+(4) If the proposal will impose a greater prohibition or restriction on an activity to which a national environmental standard applies than the existing prohibitions or restrictions in that standard, the evaluation report must examine whether the prohibition or restriction is justified in the circumstances of each region or district in which the prohibition or restriction would have effect.
 
-(4) For the purposes of the examinations referred to in subsections (3) and (3A), an evaluation must take into account—
+(5) The person who must have particular regard to the evaluation report must make the report available for public inspection—
 
-- (a) the benefits and costs of policies, rules, or other methods; and
-- (b) the risk of acting or not acting if there is uncertain or insufficient information about the subject matter of the policies, rules, or other methods.
+- (a) as soon as practicable after the proposal is made (in the case of a standard or regulation); or
+- (b) at the same time as the proposal is publicly notified.
 
-(5) The person required to carry out an evaluation under subsection (1) must prepare a report summarising the evaluation and giving reasons for that evaluation.
+(6) In this section,—
 
-(6) The report must be available for public inspection at the same time as the document to which the report relates is publicly notified or the regulation is made.
+**objectives** means,—
+
+- (a) for a proposal that contains or states objectives, those objectives:
+- (b) for all other proposals, the purpose of the proposal
+
+**proposal** means a proposed standard, statement, regulation, plan, or change for which an evaluation report must be prepared under this Act
+
+**provisions** means,—
+
+- (a) for a proposed plan or change, the policies, rules, or other methods that implement, or give effect to, the objectives of the proposed plan or change:
+- (b) for all other proposals, the policies or provisions of the proposal that implement, or give effect to, the objectives of the proposal.
 
 <details><summary>Amendment history</summary>
 
-- Section 32: replaced, on 1 August 2003, by [section 11](../2003/23-resource-management-amendment-act-2003.md#DLM195942) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 32(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 32(1)(ba): inserted, on 1 October 2011, by [section 10](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959732) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 32(1)(c): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 32(1)(d): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 32(3A): inserted, on 10 August 2005, by [section 13(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359937) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 32(4): amended, on 10 August 2005, by [section 13(3)](../2005/87-resource-management-amendment-act-2005.md#DLM359937) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 32: replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 70](../2013/63-resource-management-amendment-act-2013.md#DLM5463585) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM5602511"></a>
+
+#### 32AA Requirements for undertaking and publishing further evaluations
+
+(1) A further evaluation required under this Act—
+
+- (a) is required only for any changes that have been made to, or are proposed for, the proposal since the evaluation report for the proposal was completed (the **changes**); and
+- (b) must be undertaken in accordance with [section 32(1) to (4)](#DLM232582); and
+- (c) must, despite paragraph (b) and [section 32(1)(c)](#DLM232582), be undertaken at a level of detail that corresponds to the scale and significance of the changes; and
+- (d) must—
+  - (i) be published in an evaluation report that is made available for public inspection at the same time as the approved proposal (in the case of a national policy statement or a New Zealand coastal policy statement), or the decision on the proposal, is publicly notified; or
+  - (ii) be referred to in the decision-making record in sufficient detail to demonstrate that the further evaluation was undertaken in accordance with this section.
+
+(2) To avoid doubt, an evaluation report does not have to be prepared if a further evaluation is undertaken in accordance with subsection (1)(d)(ii).
+
+(3) In this section, **proposal** means a proposed statement, plan, or change for which a further evaluation must be undertaken under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 32AA: inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 70](../2013/63-resource-management-amendment-act-2013.md#DLM5463585) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -2203,13 +2241,22 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 #### 32A Failure to carry out evaluation
 
-(1) A challenge to an objective, policy, rule, or other method on the ground that [section 32](#DLM232582) has not been complied with may be made only in a submission under [Schedule 1](#DLM240686) or a submission under [section 49](#DLM233360).
+(1) A challenge to an objective, policy, rule, or other method on the ground that an evaluation report required under this Act has not been prepared or regarded, a further evaluation required under this Act has not been undertaken or regarded, or [section 32](#DLM232582) or [32AA](#DLM5602511) has not been complied with may be made only in a submission under [section 49](#DLM233360), [149E](#DLM2417771), [149F](#DLM2417772), or [149O](#DLM2417772) or under [Schedule 1](#DLM240686).
 
-(2) Subsection (1) does not preclude a person who is hearing a submission or an appeal on a proposed plan, proposed policy statement, change, or variation, or a submission on a national policy statement or New Zealand coastal policy statement, from taking into account the matters stated in [section 32](#DLM232582).
+(2) Subsection (1) does not prevent a person who is hearing a submission or an appeal on a proposal from having regard to the matters stated in [section 32](#DLM232582).
+
+(3) In this section, **proposal** means a proposed statement, plan, or change for which—
+
+- (a) an evaluation report must be prepared under this Act; or
+- (b) a further evaluation must be undertaken under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 32A: inserted, on 1 August 2003, by [section 11](../2003/23-resource-management-amendment-act-2003.md#DLM195942) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 32A(1): amended, on 4 September 2013, by [section 6](../2013/63-resource-management-amendment-act-2013.md#DLM5463505) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 32A(1): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 71(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 32A(2): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 71(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 32A(3): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 71(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -2342,7 +2389,9 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 (2) Every local authority shall monitor—
 
-- (a) the state of the whole or any part of the environment of its region or district to the extent that is appropriate to enable the local authority to effectively carry out its functions under this Act; and
+- (a) the state of the whole or any part of the environment of its region or district—
+  - (i) to the extent that is appropriate to enable the local authority to effectively carry out its functions under this Act; and
+  - (ii) in addition, by reference to any indicators or other matters prescribed by regulations made under this Act, and in accordance with the regulations; and
 - (b) the efficiency and effectiveness of policies, rules, or other methods in its policy statement or its plan; and
 - (c) the exercise of any functions, powers, or duties delegated or transferred by it; and
 - (d) the exercise of the resource consents that have effect in its region or district, as the case may be; and
@@ -2369,7 +2418,7 @@ and take appropriate action (having regard to the methods available to it under 
 - (e) in the case of a regional council, a copy of every Order in Council served on it under [section 154(a)](#DLM235481); and
 - (f) copies of any national environmental standard or national policy statement or New Zealand coastal policy statement; and
 - (g) records of all applications for resource consents received by it; and
-- (ga) records of all decisions under any of [sections 37](#DLM233046), [87E](#DLM2414716), [95 to 95F](#DLM234326), [198C](#DLM2420485), and [198H](#DLM2420490); and
+- (ga) records of all decisions under any of [sections 37](#DLM233046), [87E](#DLM2414716), [95 to 95G](#DLM234326), [198C](#DLM2420485), and [198H](#DLM2420490); and
 - (gb) records of all resource consents granted within the local authority's region or district; and
 - (gc) records of the transfer of any resource consent; and
 - (h) *\[Repealed\]*
@@ -2384,6 +2433,7 @@ and take appropriate action (having regard to the methods available to it under 
 <details><summary>Amendment history</summary>
 
 - Section 35(1): amended, on 1 October 2009, by [section 29(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 35(2)(a): replaced, on 4 September 2013, by [section 7(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463506) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 35(2)(b): replaced, on 1 August 2003, by [section 15(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(2)(d): amended, on 17 January 2005, by [section 10(1)](../2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md#DLM320750) of the Resource Management (Foreshore and Seabed) Amendment Act 2004 (2004 No 94).
 - Section 35(2)(e): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -2392,6 +2442,7 @@ and take appropriate action (having regard to the methods available to it under 
 - Section 35(5)(f): amended, on 1 October 2009, by [section 29(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 35(5)(g): replaced, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(5)(ga): inserted, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 35(5)(ga): amended, on 4 September 2013, by [section 7(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463506) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 35(5)(ga): amended, on 1 October 2009, by [section 29(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218512) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 35(5)(gb): inserted, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 35(5)(gc): inserted, on 1 August 2003, by [section 15(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195949) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -2435,6 +2486,8 @@ and take appropriate action (having regard to the methods available to it under 
 
 (6) Information kept and maintained by a local authority under this section must not be used by the local authority except for the purposes of this Act or regulations under this Act.
 
+(7) Information required to be provided under this section must be provided in accordance with any prescribed requirements.
+
 <details><summary>Amendment history</summary>
 
 - Section 35A: inserted, on 10 August 2005, by [section 16](../2005/87-resource-management-amendment-act-2005.md#DLM359940) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -2444,6 +2497,7 @@ and take appropriate action (having regard to the methods available to it under 
 - Section 35A(3)(b): amended, on 1 October 2009, by [section 30](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285928) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 35A(4): amended, on 1 October 2009, by [section 30](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285928) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 35A(6): amended, on 1 October 2009, by [section 30](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285928) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 35A(7): inserted, on 4 September 2013, by [section 8](../2013/63-resource-management-amendment-act-2013.md#DLM5463507) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -2834,6 +2888,8 @@ the authority shall hold the hearing in public (unless permitted to do otherwise
 - (c) not permit any person other than the chairperson or other member of the hearing body to question any party or witness; and
 - (d) not permit cross-examination.
 
+(3) Despite subsection (2), nothing in paragraph (c) or (d) of that subsection applies to a board of inquiry appointed under [section 149J](#DLM2417778).
+
 <details><summary>Amendment history</summary>
 
 - Section 39(1): amended, on 1 October 2009, by [section 36(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -2845,6 +2901,7 @@ the authority shall hold the hearing in public (unless permitted to do otherwise
 - Section 39(1)(d): amended, on 1 October 2009, by [section 36(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 39(1)(e): replaced, on 1 October 2009, by [section 36(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 39(1)(fa): inserted, on 1 October 2009, by [section 36(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 39(3): inserted, on 4 September 2013, by [section 9](../2013/63-resource-management-amendment-act-2013.md#DLM5463508) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -3116,7 +3173,12 @@ and upon the date that such order ceases to have effect, the provisions of the [
 
 #### 42A Reports to local authority
 
-(1) At any reasonable time before a hearing or, if no hearing is to be held, before the decision is made, a local authority may require an officer of a local authority (as local authority is defined in [section 42(6)(b)](#DLM233089)), or may commission a consultant or any other person employed for the purpose, to prepare a report on information provided on any matter described in [section 39(1)](#DLM233065) by the applicant or any person who made a submission.
+(1) At any reasonable time before a hearing or, if no hearing is to be held, before the decision is made, a local authority (as local authority is defined in [section 42(6)(b)](#DLM233089)) may require preparation of a report on information provided on any matter described in [section 39(1)](#DLM233065) by the applicant or any person who made a submission.
+
+(1AA) The local authority may—
+
+- (a) require an officer of the local authority to prepare the report; or
+- (b) commission a consultant or any other person employed for the purpose to prepare the report.
 
 (1A) The report does not need to repeat material from an assessment of environmental effects provided by the applicant.
 
@@ -3145,8 +3207,8 @@ and upon the date that such order ceases to have effect, the provisions of the [
 <details><summary>Amendment history</summary>
 
 - Section 42A: inserted, on 7 July 1993, by [section 30](../1993/65-resource-management-amendment-act-1993.md#DLM303335) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 42A(1): replaced, on 10 August 2005, by [section 26(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359964) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 42A(1): amended, on 1 October 2009, by [section 40(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 42A(1): replaced, on 4 September 2013, by [section 10](../2013/63-resource-management-amendment-act-2013.md#DLM5463509) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 42A(1AA): inserted, on 4 September 2013, by [section 10](../2013/63-resource-management-amendment-act-2013.md#DLM5463509) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 42A(1A): inserted, on 1 October 2009, by [section 40(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 42A(1B): inserted, on 1 October 2009, by [section 40(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 42A(3): replaced, on 1 October 2009, by [section 40(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285932) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -3578,7 +3640,8 @@ A national environmental standard may incorporate material by reference under [S
 - (b) to establish a process that—
   - (i) the Minister considers gives the public and iwi authorities adequate time and opportunity to comment on the proposed subject matter of the standard; and
   - (ii) requires a report and recommendation to be made to the Minister on those comments and the proposed subject matter of the standard; and
-- (c) to publicly notify the report and recommendation.
+- (ba) to prepare an evaluation report for the standard in accordance with [section 32](#DLM232582) and have particular regard to that report when deciding whether to recommend the making of the standard; and
+- (c) to publicly notify the report and recommendation made in accordance with paragraph (b)(ii).
 
 (3) The Minister need not follow the steps if the Minister is recommending the making of an amendment—
 
@@ -3588,6 +3651,8 @@ A national environmental standard may incorporate material by reference under [S
 <details><summary>Amendment history</summary>
 
 - Section 44: replaced, on 1 October 2009, by [section 45](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218568) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 44(2)(ba): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 72(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463700) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 44(2)(c): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 72(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463700) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -3668,12 +3733,15 @@ A national environmental standard may incorporate material by reference under [S
 If the Minister considers it desirable to issue a national policy statement, the Minister must—
 
 - (a) seek and consider comments from the relevant iwi authorities and the persons and organisations that the Minister considers appropriate; and
-- (b) then prepare a proposed national policy statement.
+- (b) then prepare a proposed national policy statement; and
+- (c) prepare an evaluation report for the proposed national policy statement in accordance with [section 32](#DLM232582) and have particular regard to that report when deciding whether to notify the statement.
 
 <details><summary>Amendment history</summary>
 
 - Section 46: replaced, on 20 May 2003, by [section 20](../2003/23-resource-management-amendment-act-2003.md#DLM195965) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 46(a): amended, on 10 August 2005, by [section 31](../2005/87-resource-management-amendment-act-2005.md#DLM359977) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 46(b): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 73(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463701) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 46(c): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 73(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463701) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -3685,6 +3753,7 @@ If the Minister considers it desirable to issue a national policy statement, the
 
 - (a) use the process set out in [sections 47 to 52](#DLM233353); or
 - (b) establish, and then use, a process that—
+  - (iaaa) notifies the public and iwi authorities of the proposed national policy statement; and
   - (i) gives the public adequate time and opportunity to make a submission on the statement; and
   - (ii) requires a report and recommendations to be made to the Minister on the submissions and the subject matter of the statement; and
   - (iii) incorporates [sections 51](#DLM233364) and [52](#DLM233367) as if their references to a board of inquiry were references to the person who prepares the report and recommendations.
@@ -3707,6 +3776,7 @@ If the Minister considers it desirable to issue a national policy statement, the
 <details><summary>Amendment history</summary>
 
 - Section 46A: inserted, on 10 August 2005, by [section 32](../2005/87-resource-management-amendment-act-2005.md#DLM359978) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 46A(1)(b)(iaaa): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 74](../2013/63-resource-management-amendment-act-2013.md#DLM5463702) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 46A(2)(b)(i): replaced, on 1 October 2009, by [section 46(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218572) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 46A(2)(b)(ia): inserted, on 1 October 2009, by [section 46(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218572) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 46A(3): repealed, on 1 October 2009, by [section 46(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218572) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -3867,10 +3937,13 @@ A national policy statement may incorporate material by reference under [Schedul
 
 #### 52 Consideration of recommendations and approval or withdrawal of statement
 
-(1) The Minister must consider a report and any recommendations made to him or her by a board of inquiry under [section 51](#DLM233364) and then may—
+(1) The Minister,—
 
-- (a) make any changes, or no changes, to the proposed national policy statement as he or she thinks fit; or
-- (b) withdraw all or part of the proposed national policy statement and give public notice of the withdrawal, including the reasons for the withdrawal.
+- (a) first, must consider a report and any recommendations made to him or her by a board of inquiry under [section 51](#DLM233364); and
+- (b) secondly, may—
+  - (i) make any changes, or no changes, to the proposed national policy statement as he or she thinks fit; or
+  - (ii) withdraw all or part of the proposed national policy statement and give public notice of the withdrawal, including the reasons for the withdrawal; and
+- (c) thirdly, must undertake a further evaluation of the proposed national policy statement in accordance with [section 32AA](#DLM5602511) and have particular regard to that evaluation when deciding whether to recommend the statement.
 
 (2) The Governor-General in Council may, on the recommendation of the Minister, approve a national policy statement.
 
@@ -3885,7 +3958,7 @@ A national policy statement may incorporate material by reference under [Schedul
 
 - Section 52: replaced, on 20 May 2003, by [section 22](../2003/23-resource-management-amendment-act-2003.md#DLM195969) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 52 heading: amended, on 1 October 2009, by [section 52(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 52(1): replaced, on 1 October 2009, by [section 52(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 52(1): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 75](../2013/63-resource-management-amendment-act-2013.md#DLM5463703) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 52(3)(c): replaced, on 1 October 2009, by [section 52(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -3894,11 +3967,14 @@ A national policy statement may incorporate material by reference under [Schedul
 
 #### 53 Changes to or review or revocation of national policy statements
 
-The Minister may review, change, or revoke a national policy statement after using one of the processes referred to in [section 46A(1)](#DLM233349) in relation to the preparation of a national policy statement.
+(1) The Minister may review, change, or revoke a national policy statement after using one of the processes referred to in [section 46A(1)](#DLM233349) in relation to the preparation of a national policy statement.
+
+(2) The Minister may, without using a process referred to in subsection (1), amend a national policy statement if the amendment is of minor effect or corrects a minor error.
 
 <details><summary>Amendment history</summary>
 
-- Section 53: amended, on 10 August 2005, by [section 34](../2005/87-resource-management-amendment-act-2005.md#DLM359982) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 53(1): amended, on 10 August 2005, by [section 34](../2005/87-resource-management-amendment-act-2005.md#DLM359982) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 53(2): inserted, on 4 September 2013, by [section 11](../2013/63-resource-management-amendment-act-2013.md#DLM5463510) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -4044,7 +4120,13 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 
 #### 61 Matters to be considered by regional council (policy statements)
 
-(1) A regional council shall prepare and change its regional policy statement in accordance with its functions under [section 30](#DLM232560), the provisions of [Part 2](#DLM231904), and its duty under [section 32](#DLM232582) and any regulations.
+(1) A regional council must prepare and change its regional policy statement in accordance with—
+
+- (a) its functions under [section 30](#DLM232560); and
+- (b) the provisions of [Part 2](#DLM231904); and
+- (c) its obligation (if any) to prepare an evaluation report in accordance with [section 32](#DLM232582); and
+- (d) its obligation to have particular regard to an evaluation report prepared in accordance with [section 32](#DLM232582); and
+- (e) any regulations.
 
 (2) In addition to the requirements of [section 62(2)](#DLM233397), when preparing or changing a regional policy statement, the regional council shall have regard to—
 
@@ -4072,6 +4154,7 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 <details><summary>Amendment history</summary>
 
 - Section 61 heading: amended, on 17 December 1997, by [section 11](../1997/104-resource-management-amendment-act-1997.md#DLM421713) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 61(1): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 76](../2013/63-resource-management-amendment-act-2013.md#DLM5463704) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 61(2)(a)(ii): repealed, on 1 August 2003, by [section 24(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195975) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 61(2)(a)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 61(2)(a)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
@@ -4239,7 +4322,14 @@ whether or not a coastal occupation charging regime applying to persons who occu
 
 #### 66 Matters to be considered by regional council (plans)
 
-(1) A regional council shall prepare and change any regional plan in accordance with its functions under [section 30](#DLM232560), the provisions of [Part 2](#DLM231904), a direction given under [section 25A(1)](#DLM232542), its duty under [section 32](#DLM232582), and any regulations.
+(1) A regional council must prepare and change any regional plan in accordance with—
+
+- (a) its functions under [section 30](#DLM232560); and
+- (b) the provisions of [Part 2](#DLM231904); and
+- (c) a direction given under [section 25A(1)](#DLM232542); and
+- (d) its obligation (if any) to prepare an evaluation report in accordance with [section 32](#DLM232582); and
+- (e) its obligation to have particular regard to an evaluation report prepared in accordance with [section 32](#DLM232582); and
+- (f) any regulations.
 
 (2) In addition to the requirements of [section 67(3) and (4)](#DLM233630), when preparing or changing any regional plan, the regional council shall have regard to—
 
@@ -4269,7 +4359,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
 <details><summary>Amendment history</summary>
 
 - Section 66 heading: amended, on 17 December 1997, by [section 13](../1997/104-resource-management-amendment-act-1997.md#DLM421715) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 66(1): amended, on 10 August 2005, by [section 40(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359990) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 66(1): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 77](../2013/63-resource-management-amendment-act-2013.md#DLM5463705) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 66(2): amended, on 10 August 2005, by [section 40(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359990) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 66(2)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 66(2)(c)(ii): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -4566,7 +4656,14 @@ The purpose of the preparation, implementation, and administration of district p
 
 #### 74 Matters to be considered by territorial authority
 
-(1) A territorial authority shall prepare and change its district plan in accordance with its functions under [section 31](#DLM232574), the provisions of [Part 2](#DLM231904), a direction given under [section 25A(2)](#DLM232542), its duty under [section 32](#DLM232582), and any regulations.
+(1) A territorial authority must prepare and change its district plan in accordance with—
+
+- (a) its functions under [section 31](#DLM232574); and
+- (b) the provisions of [Part 2](#DLM231904); and
+- (c) a direction given under [section 25A(2)](#DLM232542); and
+- (d) its obligation (if any) to prepare an evaluation report in accordance with [section 32](#DLM232582); and
+- (e) its obligation to have particular regard to an evaluation report prepared in accordance with [section 32](#DLM232582); and
+- (f) any regulations.
 
 (2) In addition to the requirements of [section 75(3) and (4)](#DLM233681), when preparing or changing a district plan, a territorial authority shall have regard to—
 
@@ -4589,7 +4686,7 @@ The purpose of the preparation, implementation, and administration of district p
 
 <details><summary>Amendment history</summary>
 
-- Section 74(1): amended, on 10 August 2005, by [section 45(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359997) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 74(1): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 78](../2013/63-resource-management-amendment-act-2013.md#DLM5463706) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 74(2): amended, on 10 August 2005, by [section 45(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359997) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 74(2)(a): replaced, on 17 December 1997, by [section 15(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 74(2)(b)(ii): repealed, on 1 August 2003, by [section 31(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195985) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -4672,17 +4769,34 @@ include rules in a district plan.
 - (d) be specific or general in its application:
 - (e) require a resource consent to be obtained for an activity causing, or likely to cause, adverse effects not covered by the plan.
 
-(4A) However, a rule must not prohibit or restrict the felling, trimming, damaging, or removal of any tree or group of trees in an urban environment unless the tree or group of trees is—
+(4A) A rule may prohibit or restrict the felling, trimming, damaging, or removal of a tree or trees on a single urban environment allotment only if, in a schedule to the plan,—
 
-- (a) specifically identified in the plan; or
-- (b) located within an area in the district that—
-  - (i) is a reserve (within the meaning of [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977); or
-  - (ii) is subject to a conservation management plan or conservation management strategy prepared in accordance with the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
+- (a) the tree or trees are described; and
+- (b) the allotment is specifically identified by street address or legal description of the land, or both.
 
-(4B) In subsection (4A), **urban environment** means an allotment no greater than 4 000 m<sup>2</sup>—
+(4B) A rule may prohibit or restrict the felling, trimming, damaging, or removal of trees on 2 or more urban environment allotments only if—
 
-- (a) that is connected to a reticulated water supply system and a reticulated sewerage system; and
-- (b) on which is a building used for industrial or commercial purposes, or a dwellinghouse.
+- (a) the allotments are adjacent to each other; and
+- (b) the trees on the allotments together form a group of trees; and
+- (c) in a schedule to the plan,—
+  - (i) the group of trees is described; and
+  - (ii) the allotments are specifically identified by street address or legal description of the land, or both.
+
+(4C) In subsections (4A) and (4B),—
+
+**group of trees** means a cluster, grove, or line of trees
+
+**urban environment allotment** or **allotment** means an allotment within the meaning of [section 218](#DLM236787)—
+
+- (a) that is no greater than 4 000 m<sup>2</sup>; and
+- (b) that is connected to a reticulated water supply system and a reticulated sewerage system; and
+- (c) on which there is a building used for industrial or commercial purposes or as a dwellinghouse; and
+- (d) that is not reserve (within the meaning of [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977) or subject to a conservation management plan or conservation management strategy prepared in accordance with the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
+
+(4D) To avoid doubt, subsections (4A) and (4B) apply—
+
+- (a) regardless of whether the tree, trees, or group of trees is, or the allotment or allotments are, also identified on a map in the plan; and
+- (b) regardless of whether the allotment or allotments are also clad with bush or other vegetation.
 
 (5) A rule may exempt from its coverage an area or class of contaminated land if the rule—
 
@@ -4698,8 +4812,10 @@ include rules in a district plan.
 - Section 76(3A): repealed, on 1 August 2003, by [section 33(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 76(3B): repealed, on 1 August 2003, by [section 33(3)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 76(4)(e): replaced, on 1 August 2003, by [section 33(4)](../2003/23-resource-management-amendment-act-2003.md#DLM195988) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 76(4A): inserted, on 1 October 2009, by [section 59(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218585) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 76(4B): inserted, on 1 October 2009, by [section 59(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218585) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 76(4A): replaced, on 4 September 2013, by [section 12](../2013/63-resource-management-amendment-act-2013.md#DLM5463511) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 76(4B): replaced, on 4 September 2013, by [section 12](../2013/63-resource-management-amendment-act-2013.md#DLM5463511) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 76(4C): inserted, on 4 September 2013, by [section 12](../2013/63-resource-management-amendment-act-2013.md#DLM5463511) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 76(4D): inserted, on 4 September 2013, by [section 12](../2013/63-resource-management-amendment-act-2013.md#DLM5463511) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 76(5): inserted, on 10 August 2005, by [section 47](../2005/87-resource-management-amendment-act-2005.md#DLM360100) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 76(5): amended, on 1 October 2009, by [section 59(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218585) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -5459,15 +5575,22 @@ In this Act, the term **resource consent** means any of the following:
 
 (6) In any other case, the consent authority must give the applicant its decision on the request within 15 working days after receiving the request.
 
+(6A) Despite the discretion to grant a request under subsection (5) or (6), if regulations have been made under [section 360(1)(hm)](#DLM239372),—
+
+- (a) the consent authority must grant the request if the value of the investment in the proposal is likely to meet or exceed a threshold amount prescribed by those regulations; but
+- (b) that obligation to grant the request does not apply if the consent authority determines, having regard to any matters prescribed by those regulations, that exceptional circumstances exist.
+
 (7) No submitter has a right to be heard by the consent authority on a request.
 
 (8) If the consent authority returns or declines the request, it must give the applicant its reasons, in writing or electronically, at the same time as it gives the applicant its decision.
 
-(9) If the consent authority declines the request under subsection (5) or (6) the applicant may object to the consent authority under [section 357A(1)(e)](#DLM239356).
+(9) If the consent authority declines the request under subsections (5) to (6A) the applicant may object to the consent authority under [section 357A(1)(e)](#DLM239356).
 
 <details><summary>Amendment history</summary>
 
 - Section 87E: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 87E(6A): inserted, on 4 September 2013, by [section 13(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463517) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 87E(9): amended, on 4 September 2013, by [section 13(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463517) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -5477,26 +5600,44 @@ In this Act, the term **resource consent** means any of the following:
 
 (1) If the consent authority does not grant the applicant's request under [section 87D](#DLM2414715), the consent authority must continue to process the application.
 
-(2) If the consent authority grants the applicant's request under [section 87D](#DLM2414715), the consent authority must continue to process the application and must comply with subsections (3) to (5).
+(2) If the consent authority grants the applicant's request under [section 87D](#DLM2414715), the consent authority must continue to process the application and must comply with subsections (3) to (7).
 
 (3) The consent authority must prepare a report on the application within the longer of the following periods:
 
 - (a) the period that ends 20 working days after the date on which the period for submissions on the application closes:
 - (b) the period that ends 20 working days after the date on which the authority decides to grant the request.
 
-(4) In the report, the consent authority may—
+(4) In the report, the consent authority must—
 
 - (a) address issues that are set out in [sections 104 to 112](#DLM234355) to the extent that they are relevant to the application; and
-- (b) suggest conditions that it considers should be imposed if the Environment Court grants the application.
+- (b) suggest conditions that it considers should be imposed if the Environment Court grants the application; and
+- (c) provide a summary of submissions received.
 
 (5) As soon as is reasonably practicable after the report is prepared, the consent authority must provide a copy to—
 
 - (a) the applicant; and
 - (b) every person who made a submission on the application.
 
+(6) The consent authority must ensure that it provides reasonable assistance to the Environment Court in relation to any matters raised in the authority's report.
+
+(7) In providing that assistance, the consent authority—
+
+- (a) is a party to the proceedings; and
+- (b) must be available to attend hearings to—
+  - (i) discuss or clarify any matter in its report:
+  - (ii) give evidence about its report:
+  - (iii) discuss submissions received and address issues raised by the submissions:
+  - (iv) provide any other relevant information requested by the court.
+
 <details><summary>Amendment history</summary>
 
 - Section 87F: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 87F(2): amended, on 4 September 2013, by [section 14(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463518) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 87F(4): amended, on 4 September 2013, by [section 14(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463518) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 87F(4)(b): amended, on 4 September 2013, by [section 14(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463518) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 87F(4)(c): inserted, on 4 September 2013, by [section 14(4)](../2013/63-resource-management-amendment-act-2013.md#DLM5463518) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 87F(6): inserted, on 4 September 2013, by [section 14(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463518) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 87F(7): inserted, on 4 September 2013, by [section 14(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463518) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -5509,13 +5650,13 @@ In this Act, the term **resource consent** means any of the following:
 - (a) receives a report provided under [section 87F(5)](#DLM2414717); and
 - (b) continues to want the application to be determined by the Environment Court instead of by a consent authority.
 
-(2) The applicant must,—
+(2) The application is referred to the Environment Court by the applicant,—
 
-- (a) within 10 working days after receiving the report, lodge with the Environment Court a notice of motion in the prescribed form specifying the orders sought and the grounds upon which the application is made, and a supporting affidavit as to the matters giving rise to the application; and
-- (b) as soon as is reasonably practicable after lodging the notice of motion, serve a copy of the notice of motion and affidavit on—
+- (a) within 10 working days after receiving the report, lodging with the Environment Court a notice of motion in the prescribed form applying for the grant of the resource consent (or the change or cancellation of the condition) and specifying the grounds upon which the application for the grant of the resource consent (or the change or cancellation of the condition) is made, and a supporting affidavit as to the matters giving rise to that application; and
+- (b) as soon as is reasonably practicable after lodging the notice of motion, serving a copy of the notice of motion and affidavit on—
   - (i) the consent authority that granted the applicant's request under [section 87D](#DLM2414715); and
   - (ii) every person who made a submission to the authority on the application; and
-- (c) tell the Registrar of the Environment Court when the copies have been served.
+- (c) telling the Registrar of the Environment Court by written notice when the copies have been served.
 
 (3) A consent authority served under subsection (2)(b)(i) must, without delay, provide the Environment Court with—
 
@@ -5524,9 +5665,9 @@ In this Act, the term **resource consent** means any of the following:
 - (c) all the submissions on the application that the authority received; and
 - (d) all the information and reports on the application that the authority was supplied with.
 
-(4) [Section 274](#DLM237755) applies to the notice of motion.
+(4) [Section 274](#DLM237755) applies to the notice of motion, and any person who has made a submission to the consent authority on the application and wishes to be heard on the matter by the Environment Court must give notice to the court in accordance with that section.
 
-(5) [Part 11](#DLM237637) applies to proceedings under this section.
+(5) [Parts 11](#DLM237637) and [11A](#DLM2421544) apply to proceedings under this section.
 
 (6) If considering a matter that is an application for a resource consent, the court must apply [sections 104 to 112](#DLM234355) and [138A](#DLM235273) as if it were a consent authority.
 
@@ -5540,6 +5681,9 @@ In this Act, the term **resource consent** means any of the following:
 <details><summary>Amendment history</summary>
 
 - Section 87G: inserted, on 1 October 2009, by [section 69](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218601) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 87G(2): replaced, on 4 September 2013, by [section 15(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463519) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 87G(4): amended, on 4 September 2013, by [section 15(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463519) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 87G(5): amended, on 4 September 2013, by [section 15(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463519) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 87G(8): inserted, on 1 October 2011, by [section 20](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958902) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
@@ -6171,18 +6315,19 @@ A consent authority must, within 10 working days after the day an application fo
 
 #### 95B Limited notification of consent application
 
-(1) If a consent authority does not publicly notify an application for a resource consent for an activity, it must decide (under [sections 95E](#DLM2416413) and [95F](#DLM2416414)) if there are any affected persons, an affected protected customary rights group, or affected customary marine title group in relation to the activity.
+(1) If a consent authority does not publicly notify an application for a resource consent for an activity, it must decide (under [sections 95E to 95G](#DLM2416413)) whether there is any affected person, affected protected customary rights group, or affected customary marine title group in relation to the activity.
 
 (2) The consent authority must give limited notification of the application to any affected person unless a rule or national environmental standard precludes limited notification of the application.
 
-(3) The consent authority must give limited notification of the application to an affected protected customary rights group or affected customary title group even if a rule or national environmental standard precludes public or limited notification of the application.
+(3) The consent authority must give limited notification of the application to an affected protected customary rights group or affected customary marine title group even if a rule or national environmental standard precludes public or limited notification of the application.
 
 (4) In subsections (1) and (3), the requirements relating to an affected customary marine title group apply only in the case of applications for accommodated activities.
 
 <details><summary>Amendment history</summary>
 
 - Section 95B: inserted, on 1 October 2009, by [section 76](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218638) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 95B(1): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 95B(1): replaced, on 4 September 2013, by [section 16(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463520) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 95B(3): amended, on 4 September 2013, by [section 16(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463520) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 95B(3): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 95B(4): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
@@ -6604,7 +6749,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 (2A) When considering an application affected by [section 124](#DLM235206) or [165ZH(1)(c)](#DLM236097), the consent authority must have regard to the value of the investment of the existing consent holder.
 
-(2B) When considering a resource consent application for an activity in an area within the scope of a planning document, a consent authority must have regard to any resource management matters set out in that planning document.
+(2B) When considering a resource consent application for an activity in an area within the scope of a planning document prepared by a customary marine title group under [section 85](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597401) of the Marine and Coastal Area (Takutai Moana) Act 2011, a consent authority must have regard to any resource management matters set out in that planning document.
 
 (2C) Subsection (2B) applies until such time as the regional council, in the case of a consent authority that is a regional council, has completed its obligations in relation to its regional planning documents under [section 93](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597408) of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
@@ -6638,6 +6783,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - Section 104(2A): inserted, on 10 August 2005, by [section 59](../2005/87-resource-management-amendment-act-2005.md#DLM360118) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 104(2A): amended, on 1 October 2011, by [section 23(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959747) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 104(2B): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 104(2B): amended, on 4 September 2013, by [section 17](../2013/63-resource-management-amendment-act-2013.md#DLM5463521) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 104(2C): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(3): amended, on 1 October 2009, by [section 83(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(a): replaced, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -6736,7 +6882,7 @@ After considering an application for a resource consent for a discretionary acti
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 2 March 2004, by [section 7](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM238104) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
+- Heading: repealed, on 4 September 2013, by [section 18](../2013/63-resource-management-amendment-act-2013.md#DLM5463522) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -7871,7 +8017,7 @@ Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 - (a) the notice of review under [section 129](#DLM235238) were an application for a resource consent; and
 - (b) the consent holder were the applicant for a resource consent.
 
-(3) [Sections 95 to 95F](#DLM234326) apply, with all necessary modifications, as if—
+(3) [Sections 95 to 95G](#DLM234326) apply, with all necessary modifications, as if—
 
 - (a) the review of consent conditions were an application for a resource consent for a discretionary activity; and
 - (b) the references to a resource consent and to the activity were references only to the review of the conditions and to the effects of the change of conditions respectively.
@@ -7880,7 +8026,7 @@ Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 
 (5) If a regional plan or regional coastal plan states that a rule will affect the exercise of existing resource consents under [section 68(7)](#DLM233635), a consent authority—
 
-- (a) is not required to comply with [sections 95 to 95F](#DLM234326); but
+- (a) is not required to comply with [sections 95 to 95G](#DLM234326); but
 - (b) must hear submissions only from the consent holder if the consent holder requests (within 20 working days of service of the notice under [section 129](#DLM235238)) to be heard.
 
 (6) Where a consent which would otherwise be heard under subsection (5) is a consent granted for a restricted coastal activity, the provisions of subsection (2) shall apply except that the only persons who may be heard in relation to the matter are the consent holder and the Minister of Conservation.
@@ -7896,9 +8042,11 @@ Except as provided in [section 123A](#DLM4119047) or [125](#DLM235211),—
 
 - Section 130(2): replaced, on 1 October 2009, by [section 96(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218667) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 130(3): replaced, on 1 August 2003, by [section 56(1)](../2003/23-resource-management-amendment-act-2003.md#DLM196340) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 130(3): amended, on 4 September 2013, by [section 19](../2013/63-resource-management-amendment-act-2013.md#DLM5463523) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 130(3): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 130(4): repealed, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 130(5): replaced, on 1 August 2003, by [section 56(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196340) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 130(5)(a): amended, on 4 September 2013, by [section 19](../2013/63-resource-management-amendment-act-2013.md#DLM5463523) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 130(5)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 130(6): inserted, on 7 July 1993, by [section 75(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303395) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 130(6): amended, on 1 October 2009, by [section 96(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218667) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -7984,11 +8132,12 @@ Nothing in [sections 127 to 132](#DLM235220) limits the power of the Environment
 
 #### 133A Minor corrections of resource consents
 
-A consent authority that grants a resource consent may, within 15 working days of the grant, issue an amended consent that corrects minor mistakes or defects in the consent.
+A consent authority that grants a resource consent may, within 20 working days of the grant, issue an amended consent that corrects minor mistakes or defects in the consent.
 
 <details><summary>Amendment history</summary>
 
 - Section 133A: inserted, on 10 August 2005, by [section 73](../2005/87-resource-management-amendment-act-2005.md#DLM360136) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 133A: amended, on 4 September 2013, by [section 20](../2013/63-resource-management-amendment-act-2013.md#DLM5463524) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -8470,7 +8619,11 @@ In this Part, unless the context requires another meaning,—
 
 (6) If a local authority or an applicant requests the Minister to call in a matter (by making a direction under subsection (2)) and the Minister decides not to do so, the EPA must give notice of the Minister's decision to the local authority and the applicant.
 
+(6A) When requesting the Minister to call in a matter (by making a direction under subsection (2)), a local authority or an applicant must at the same time serve the other party (the local authority or the applicant, as the case may be) with notice of the request.
+
 (7) To avoid doubt, the Minister may make a direction under subsection (2) that differs from the direction recommended by the EPA under [section 144A](#DLM3874041).
+
+(8) The Minister must not make a direction under subsection (2)(b) if [section 149C(2)(a) or (b)](#DLM2417769) applies (which relates to a request for the preparation of a regional plan or a request for a change to a plan).
 
 <details><summary>Amendment history</summary>
 
@@ -8478,7 +8631,9 @@ In this Part, unless the context requires another meaning,—
 - Section 142(3): replaced, on 1 July 2011, by [section 10(1)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
 - Section 142(4)(b): amended, on 1 July 2011, by [section 10(2)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
 - Section 142(4)(c): inserted, on 1 July 2011, by [section 10(2)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 142(6A): inserted, on 4 September 2013, by [section 21(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463525) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 142(7): inserted, on 1 July 2011, by [section 10(3)](../2011/19-resource-management-amendment-act-2011.md#DLM3719718) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 142(8): inserted, on 4 September 2013, by [section 21(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463525) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -8486,7 +8641,7 @@ In this Part, unless the context requires another meaning,—
 
 #### 143 Restriction on when local authority may request call in
 
-A local authority (whether acting as an applicant or a local authority) may not make a request to the Minister in respect of either of the following matters unless it has complied with the consultation provisions in [clauses 2](#DLM240693), [3](#DLM240695), and, if relevant, [4](#DLM241208) of Schedule 1 in relation to the matter:
+A local authority (whether acting as an applicant or a local authority) may not make a request to the Minister in respect of either of the following matters unless it has complied with the consultation provisions in [clauses 2](#DLM240693), [3](#DLM240695), and, if relevant, [4](#DLM241208) of Schedule 1, and with [clause 5(1)(a)](#DLM241213) of Schedule 1, in relation to the matter:
 
 - (a) a change to a plan proposed by the local authority under [clause 2](#DLM240693) of Schedule 1; or
 - (b) a variation to a proposed plan.
@@ -8494,6 +8649,7 @@ A local authority (whether acting as an applicant or a local authority) may not 
 <details><summary>Amendment history</summary>
 
 - Section 143: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 143: amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 79](../2013/63-resource-management-amendment-act-2013.md#DLM5463900) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -8628,10 +8784,13 @@ The Minister must not call in a matter (by making a direction under [section 142
   - (ii) the day on which the EPA receives all the information and reports required under section 149:
 - (b) any recommendation made by the EPA under this section must relate to both the plan change request and its concurrent application.
 
+(6) The EPA must not recommend to the Minister that he or she make a direction under [section 147(1)(b)](#DLM235413) if [section 149C(2)(a) or (b)](#DLM2417769) applies (which relates to a request for the preparation of a regional plan or a request for a change to a plan).
+
 <details><summary>Amendment history</summary>
 
 - Section 146: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 146(5): inserted, on 1 October 2011, by [section 38](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958905) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 146(6): inserted, on 4 September 2013, by [section 22](../2013/63-resource-management-amendment-act-2013.md#DLM5463526) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -8664,10 +8823,13 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 (7) For the purposes of a plan change request made, and a concurrent application lodged, under [subpart 4](#DLM4119149) of Part 7A, a direction given under this section must relate to both.
 
+(8) The Minister must not make a direction under subsection (1)(b) if [section 149C(2)(a) or (b)](#DLM2417769) applies (which relates to a request for the preparation of a regional plan or a request for a change to a plan).
+
 <details><summary>Amendment history</summary>
 
 - Section 147: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 147(7): inserted, on 1 October 2011, by [section 39](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958906) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 147(8): inserted, on 4 September 2013, by [section 23](../2013/63-resource-management-amendment-act-2013.md#DLM5463527) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -8703,10 +8865,11 @@ The Minister must not call in a matter (by making a direction under [section 142
 
 #### 149 EPA may request further information or commission report
 
-(1) Subsection (2) applies in relation to a matter—
+(1) Subsection (2) applies to a matter if—
 
-- (a) that has been lodged with the EPA under [section 145](#DLM235409); or
-- (b) that the Minister has called in (by making a direction under [section 142(2)](#DLM235402)) after it was lodged with the local authority.
+- (a) the matter has been lodged with the EPA under [section 145](#DLM235409); or
+- (b) a request relating to the matter has been made by a local authority or an applicant for a direction under [section 142(1)(b)](#DLM235402); or
+- (c) the Minister decides, at his or her own initiative, to apply [section 142](#DLM235402).
 
 (2) The EPA may,—
 
@@ -8740,6 +8903,7 @@ The Minister must not call in a matter (by making a direction under [section 142
 <details><summary>Amendment history</summary>
 
 - Section 149: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149(1): replaced, on 4 September 2013, by [section 24](../2013/63-resource-management-amendment-act-2013.md#DLM5463528) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 149(5): amended, on 1 July 2011, by [section 12(1)(a)](../2011/19-resource-management-amendment-act-2011.md#DLM3719721) of the Resource Management Amendment Act 2011 (2011 No 19).
 - Section 149(5): amended, on 1 July 2011, by [section 12(1)(b)](../2011/19-resource-management-amendment-act-2011.md#DLM3719721) of the Resource Management Amendment Act 2011 (2011 No 19).
 - Section 149(6): amended, on 1 July 2011, by [section 12(2)(a)](../2011/19-resource-management-amendment-act-2011.md#DLM3719721) of the Resource Management Amendment Act 2011 (2011 No 19).
@@ -9035,7 +9199,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 (1) This section applies if the Minister makes a direction under [section 142(2)(a)](#DLM235402) or [147(1)(a)](#DLM235413) to refer a matter to a board of inquiry for decision.
 
-(2) As soon as practicable after making the direction, the Minister must appoint a board of inquiry to decide the matter.
+(2) As soon as practicable after making the direction, the Minister must appoint a board of inquiry to decide the matter and to complete the performance or exercise of its functions, duties, and powers in relation to the matter (including any appeals in relation to the matter that are filed in any court).
 
 (3) The Minister must appoint—
 
@@ -9047,6 +9211,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149J: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149J(2): amended, on 4 September 2013, by [section 25](../2013/63-resource-management-amendment-act-2013.md#DLM5463529) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -9095,11 +9260,15 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 - (a) must keep a full record of any hearings or proceedings:
 - (b) may permit a party to question any other party or witness:
-- (c) may permit cross-examination.
+- (c) may permit cross-examination:
+- (d) without limiting [sections 39](#DLM233065), [40 to 41C](#DLM233077), [99](#DLM234338), and [99A](#DLM234340),—
+  - (i) may direct that a conference of a group of experts be held:
+  - (ii) may direct that a conference be held of submitters who wish to be heard at the hearing, the applicant, and any relevant local authority, or any of them.
 
 <details><summary>Amendment history</summary>
 
 - Section 149L: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149L(4)(d): inserted, on 4 September 2013, by [section 26](../2013/63-resource-management-amendment-act-2013.md#DLM5463530) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -9126,7 +9295,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 - (a) the board must serve notice of its decision on the applicant and the local authority; and
 - (b) the local authority must prepare the proposed plan or change in accordance with [section 149N](#DLM2417782); and
-- (c) the EPA must give public notice of the proposed plan or change, invite submissions on it under [section 149O](#DLM2417783), and invite further submissions on it under [section 149F](#DLM2417772); and
+- (c) the EPA must do anything required of it by [sections 149F](#DLM2417772) and [149O](#DLM2417783); and
 - (d) the board must—
   - (i) conduct an inquiry on the proposed plan or change in accordance with [sections 149L](#DLM235419) and [149P(1)](#DLM2417784); and
   - (ii) apply [section 149P(6) or (7)](#DLM2417784), as the case may be; and
@@ -9143,6 +9312,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149M: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149M(4)(c): replaced, on 4 September 2013, by [section 27](../2013/63-resource-management-amendment-act-2013.md#DLM5463531) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 149M(4A): inserted, on 1 October 2011, by [section 43](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958911) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 
 </details>
@@ -9268,7 +9438,8 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 - (a) must apply [clause 10(1) to (3)](#DLM241242) of Schedule 1 as if it were a local authority; and
 - (b) may exercise the powers under [section 293](#DLM238246) as if it were the Environment Court; and
-- (c) must apply [sections 66 to 70B](#DLM233620) and [77A to 77D](#DLM233699) as if it were a regional council.
+- (c) must apply [sections 66 to 70B](#DLM233620) and [77A to 77D](#DLM233699) as if it were a regional council; and
+- (d) must apply [section 165H](#DLM236036) as if it were a regional council, if the matter involves a rule in a regional coastal plan or proposed regional coastal plan that relates to the allocation of space in a common marine and coastal area for the purposes of an activity.
 
 (7) A board of inquiry considering a matter that is a change to a district plan or a variation to a proposed district plan—
 
@@ -9289,6 +9460,8 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 - Section 149P: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 149P(1)(c): amended, on 1 October 2011, by [section 47(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 149P(6)(c): amended, on 4 September 2013, by [section 28(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463532) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 149P(6)(d): inserted, on 4 September 2013, by [section 28(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463532) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 149P(8): inserted, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 149P(9): inserted, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 149P(10): inserted, on 1 October 2011, by [section 47(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958914) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
@@ -9352,6 +9525,10 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (b) the day on which the EPA gave public notice under [section 149O](#DLM2417783) of the proposed plan or change, if that section applies to the matter before the board; or
 - (c) the day on which the EPA gave limited notification under [section 149ZC(4)](#DLM2418404), if the EPA gave that notice for the matter before the board.
 
+(2A) If the 9-month period ending on the deadline specified in subsection (2) includes any days that fall during the **holiday period** (being the 22-day period starting on 20 December in any year and ending with 10 January in the following year), then the deadline is deferred by that number of days.
+
+(2B) However, if the deadline specified in subsection (2) falls during the holiday period, then the deadline is deferred by 22 days.
+
 (3) The report—
 
 - (a) must state the board's decision; and
@@ -9380,7 +9557,33 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149R: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149R(2A): inserted, on 4 September 2013, by [section 29](../2013/63-resource-management-amendment-act-2013.md#DLM5463533) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 149R(2B): inserted, on 4 September 2013, by [section 29](../2013/63-resource-management-amendment-act-2013.md#DLM5463533) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 149R(7): inserted, on 1 October 2011, by [section 44](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3958912) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="DLM5596236"></a>
+
+#### 149RA Minor corrections of board decisions, etc
+
+(1) At any time during its term of appointment, a board of inquiry may issue an amendment to a decision, or an amended decision, that corrects minor mistakes or defects in any decision of the board, and this power includes the powers set out in subsections (2) to (4).
+
+(2) The board may correct a resource consent as if the board were a consent authority acting under [section 133A](#DLM235259) (which applies within 20 working days of the grant of the resource consent).
+
+(3) The board may amend a proposed plan as if the board were a local authority acting under [clause 16(2)](#DLM241278) of Schedule 1 before the earlier of the following:
+
+- (a) the day on which the local authority approves the proposed plan under [clause 17](#DLM241290) of Schedule 1 or the day on which the Minister of Conservation approves the proposed regional coastal plan under [clause 19](#DLM241501) of Schedule 1, whichever applies:
+- (b) the day that is 40 working days after the day on which any appeals relating to the matter have been determined and all rights of appeal have expired.
+
+(4) The board may correct a requirement before the earlier of the following:
+
+- (a) the day on which the local authority includes the relevant designation or heritage order in its district plan and any proposed district plan under [section 175(2)](#DLM236254):
+- (b) the day that is 40 working days after the day on which any appeals relating to the matter have been determined and all rights of appeal have expired.
+
+<details><summary>Amendment history</summary>
+
+- Section 149RA: inserted, on 4 September 2013, by [section 30](../2013/63-resource-management-amendment-act-2013.md#DLM5463535) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -9406,9 +9609,15 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (b) the local authority; and
 - (c) any person who made a submission on the matter.
 
+(5) The EPA must, on request by a board of inquiry, request the Minister to grant an extension under subsection (1) in relation to any matter before the board.
+
+(6) Subsection (5) does not limit subsection (1).
+
 <details><summary>Amendment history</summary>
 
 - Section 149S: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149S(5): inserted, on 4 September 2013, by [section 31](../2013/63-resource-management-amendment-act-2013.md#DLM5463537) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 149S(6): inserted, on 4 September 2013, by [section 31](../2013/63-resource-management-amendment-act-2013.md#DLM5463537) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -9745,11 +9954,12 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 - (c) a notice of requirement to alter a designation:
 - (d) a notice of requirement to alter a heritage order.
 
-(3) In addition to making a recommendation to the Minister under [section 146](#DLM235411) on whether to make a direction under [section 147(1)(a), (b), or (c)](#DLM235413) in relation to the application or notice, the EPA must also recommend whether the application or notice should be notified under [sections 95A to 95F](#DLM2416409).
+(3) In addition to making a recommendation to the Minister under [section 146](#DLM235411) on whether to make a direction under [section 147(1)(a), (b), or (c)](#DLM235413) in relation to the application or notice, the EPA must also recommend whether the application or notice should be notified under [sections 95A to 95G](#DLM2416409).
 
 <details><summary>Amendment history</summary>
 
 - Section 149ZB: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149ZB(3): amended, on 4 September 2013, by [section 32](../2013/63-resource-management-amendment-act-2013.md#DLM5463538) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -9759,7 +9969,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 (1) If the Minister decides to make a direction under [section 147(1)(a) or (b)](#DLM235413) for an application or notice of requirement to which [section 149ZB](#DLM2418403) applies, the Minister must also decide whether to notify the application or notice.
 
-(2) The Minister must apply [sections 95A to 95F](#DLM2416409) (but without the time limit specified by [section 95](#DLM234326)), with all necessary modifications, in making his or her decision under subsection (1).
+(2) The Minister must apply [sections 95A to 95G](#DLM2416409) (but without the time limit specified by [section 95](#DLM234326)), with all necessary modifications, in making his or her decision under subsection (1).
 
 (3) If the Minister decides that the application or notice is to be publicly notified, [sections 149C to 149E](#DLM2417769) apply.
 
@@ -9772,6 +9982,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149ZC: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149ZC(2): amended, on 4 September 2013, by [section 33](../2013/63-resource-management-amendment-act-2013.md#DLM5463539) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -10554,7 +10765,12 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
   - (i) a rule in relation to the allocation of space is necessary or desirable in the circumstances of the region; and
   - (ii) if the proposed method of allocating space is not allocation of authorisations, or the proposed allocation of authorisations is not by public tender, the proposed method is the most appropriate for allocation of space in the circumstances of the region, having regard to its efficiency and effectiveness compared to other methods of allocating space.
 
-(2) [Section 32(1) to (3)](#DLM232582) do not apply to the inclusion of a rule in accordance with subsection (1).
+(1A) The regional council must—
+
+- (a) prepare a report summarising the matters required by subsection (1); and
+- (b) make the report available for public inspection at the same time, or as soon as practicable after, the rule is included in the regional coastal plan or proposed regional coastal plan.
+
+(2) [Sections 32](#DLM232582) and [32AA](#DLM5602511) do not apply to the inclusion of a rule in accordance with subsection (1).
 
 (3) Subsection (1) applies subject to an Order in Council made under [section 165K](#DLM236043).
 
@@ -10567,6 +10783,8 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 <details><summary>Amendment history</summary>
 
 - Section 165H: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165H(1A): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 80(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463707) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 165H(2): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 80(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463707) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -11412,11 +11630,16 @@ In this section and [sections 165ZFD to 165ZFH](#DLM4119126),—
 
 (4) If the regional council receives requests under subsection (2) from all the applicants in respect of affected applications within the required period, the regional council must decide whether to grant or decline the applicants’ requests that all the affected applications be determined by the Environment Court.
 
+(4A) Despite the discretion to grant a request under subsection (4), if regulations have been made under [section 360(1)(hm)](#DLM239372),—
+
+- (a) the regional council must grant the request if the value of the investment in the proposal is likely to meet or exceed a threshold amount prescribed by those regulations; but
+- (b) that obligation to grant the request does not apply if the consent authority determines, having regard to any matters prescribed by those regulations, that exceptional circumstances exist.
+
 (5) If subsection (4) applies and the regional council declines the requests, or if the regional council does not receive requests under subsection (2) from all applicants in respect of affected applications within the required period, the regional council must continue to process and hear together the affected applications in accordance with this section and [section 165ZFF](#DLM4119130).
 
 (6) If subsection (4) applies and the regional council grants the requests, the regional council must prepare a report on each of the affected applications within the period that ends 20 working days after the date on which the regional council decided to grant the requests.
 
-(7) [Section 87F(4) and (5)](#DLM2414717) apply to a report prepared under subsection (6) on an affected application.
+(7) [Section 87F(4) to (6)](#DLM2414717) apply to a report prepared under subsection (6) on an affected application.
 
 (8) Each applicant in respect of an affected application must advise the regional council within 5 working days after receipt of a report prepared under subsection (6), whether the applicant continues to want the affected application to be determined by the Environment Court instead of by the regional council.
 
@@ -11443,6 +11666,8 @@ In this section and [sections 165ZFD to 165ZFH](#DLM4119126),—
 <details><summary>Amendment history</summary>
 
 - Section 165ZFE: inserted, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 165ZFE(4A): inserted, on 4 September 2013, by [section 34(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463540) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 165ZFE(7): amended, on 4 September 2013, by [section 34(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463540) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -12069,7 +12294,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - (a) for a public work within its district and for which it has financial responsibility; or
 - (b) in respect of any land, water, subsoil, or airspace where a restriction is necessary for the safe or efficient functioning or operation of a public work.
 
-(1A) The territorial authority must decide whether to notify the notice of requirement under [sections 95A to 95F](#DLM2416409) (but without the time limit specified by [section 95](#DLM234326)), which apply with all necessary modifications and as if—
+(1A) The territorial authority must decide whether to notify the notice of requirement under [sections 95A to 95G](#DLM2416409) (but without the time limit specified by [section 95](#DLM234326)), which apply with all necessary modifications and as if—
 
 - (a) a reference to a resource consent were a reference to the requirement; and
 - (b) a reference to an applicant or a consent authority were a reference to the territorial authority; and
@@ -12109,6 +12334,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - Section 168A: inserted, on 7 July 1993, by [section 86](../1993/65-resource-management-amendment-act-1993.md#DLM303508) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 168A(1): replaced, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(1A): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 168A(1A): amended, on 4 September 2013, by [section 35](../2013/63-resource-management-amendment-act-2013.md#DLM5463541) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 168A(1B): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(2): replaced, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 168A(2A): inserted, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -12122,7 +12348,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 #### 169 Further information, notification, submissions, and hearing for notice of requirement to territorial authority
 
-(1) If a territorial authority is given a notice of requirement under [section 168](#DLM236221), the territorial authority must decide whether to notify the notice under [sections 95 to 95F](#DLM234326), which apply with all necessary modifications and as if—
+(1) If a territorial authority is given a notice of requirement under [section 168](#DLM236221), the territorial authority must decide whether to notify the notice under [sections 95 to 95G](#DLM234326), which apply with all necessary modifications and as if—
 
 - (a) a reference to a resource consent were a reference to the requirement; and
 - (b) a reference to an applicant were a reference to the requiring authority; and
@@ -12138,6 +12364,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 <details><summary>Amendment history</summary>
 
 - Section 169: replaced, on 1 October 2009, by [section 103](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286120) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 169(1): amended, on 4 September 2013, by [section 36](../2013/63-resource-management-amendment-act-2013.md#DLM5463542) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -12723,7 +12950,7 @@ all functions, powers, and duties of the body corporate under this Act in relati
 
 (1) This section applies if a territorial authority decides to issue a notice of requirement for a heritage order within its own district for the purposes described in [section 189(1) and (2)](#DLM236720).
 
-(2) The territorial authority must decide whether to notify the notice of requirement under [sections 95A to 95F](#DLM2416409) (but without the time limit specified by [section 95](#DLM234326)), which apply with all necessary modifications and as if—
+(2) The territorial authority must decide whether to notify the notice of requirement under [sections 95A to 95G](#DLM2416409) (but without the time limit specified by [section 95](#DLM234326)), which apply with all necessary modifications and as if—
 
 - (a) a reference to a resource consent were a reference to the requirement; and
 - (b) a reference to an applicant or a consent authority were a reference to the territorial authority; and
@@ -12762,6 +12989,7 @@ all functions, powers, and duties of the body corporate under this Act in relati
 <details><summary>Amendment history</summary>
 
 - Section 189A: replaced, on 1 October 2009, by [section 112](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218737) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 189A(2): amended, on 4 September 2013, by [section 37](../2013/63-resource-management-amendment-act-2013.md#DLM5463543) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -12769,7 +12997,7 @@ all functions, powers, and duties of the body corporate under this Act in relati
 
 #### 190 Further information, notification, submissions, and hearing for notice of requirement to territorial authority
 
-(1) If a territorial authority is given a notice of requirement under [section 189](#DLM236720), the territorial authority must decide whether to notify the notice under [sections 95 to 95F](#DLM234326), which apply with all necessary modifications and as if—
+(1) If a territorial authority is given a notice of requirement under [section 189](#DLM236720), the territorial authority must decide whether to notify the notice under [sections 95 to 95G](#DLM234326), which apply with all necessary modifications and as if—
 
 - (a) a reference to a resource consent were a reference to the requirement; and
 - (b) a reference to an applicant were a reference to the heritage protection authority; and
@@ -12799,6 +13027,7 @@ all functions, powers, and duties of the body corporate under this Act in relati
 <details><summary>Amendment history</summary>
 
 - Section 190: replaced, on 1 October 2009, by [section 113](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286128) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 190(1): amended, on 4 September 2013, by [section 38](../2013/63-resource-management-amendment-act-2013.md#DLM5463544) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -13108,15 +13337,22 @@ the Environment Court may make an order giving the heritage protection authority
 
 (5) In any other case, the territorial authority must give the requiring authority or heritage protection authority its decision on the request within 15 working days after receiving the request.
 
+(5A) Despite the discretion to grant a request under subsection (4) or (5), if regulations have been made under [section 360(1)(hm)](#DLM239372),—
+
+- (a) the territorial authority must grant the request if the value of the investment in the proposal is likely to meet or exceed a threshold amount prescribed by those regulations; but
+- (b) that obligation to grant the request does not apply if the territorial authority determines, having regard to any matters prescribed by those regulations, that exceptional circumstances exist.
+
 (6) No submitter has a right to be heard by the territorial authority on a request.
 
 (7) If the territorial authority returns or declines the request, it must give the requiring authority or heritage protection authority its reasons, in writing or electronically, at the same time as it gives the authority its decision.
 
-(8) If the territorial authority declines the request under subsection (4) or (5), the requiring authority or heritage protection authority may object to the territorial authority under [section 357](#DLM239342).
+(8) If the territorial authority declines the request under subsections (4) to (5A), the requiring authority or heritage protection authority may object to the territorial authority under [section 357](#DLM239342).
 
 <details><summary>Amendment history</summary>
 
 - Section 198C: inserted, on 1 October 2009, by [section 119](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286135) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 198C(5A): inserted, on 4 September 2013, by [section 39(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463545) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198C(8): amended, on 4 September 2013, by [section 39(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463545) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -13126,26 +13362,44 @@ the Environment Court may make an order giving the heritage protection authority
 
 (1) If the territorial authority does not grant the request under [section 198B](#DLM236746), it must continue to process the requirement.
 
-(2) If the territorial authority decides to grant the request under [section 198B](#DLM236746), it must continue to process the requirement and must comply with subsections (3) to (5).
+(2) If the territorial authority decides to grant the request under [section 198B](#DLM236746), it must continue to process the requirement and must comply with subsections (3) to (7).
 
 (3) The territorial authority must prepare a report on the requirement within the longer of the following periods:
 
 - (a) the period that ends 20 working days after the date on which the period for submissions on the requirement closes:
 - (b) the period that ends 20 working days after the date on which the territorial authority decides to grant the request.
 
-(4) In the report, the territorial authority may—
+(4) In the report, the territorial authority must—
 
 - (a) address issues that are set out in [section 171](#DLM236241) or [191](#DLM236729) to the extent that they are relevant to the requirement; and
-- (b) suggest conditions that it considers should be imposed if the Environment Court confirms the requirement (with or without modifications).
+- (b) suggest conditions that it considers should be imposed if the Environment Court confirms the requirement (with or without modifications); and
+- (c) provide a summary of submissions received.
 
 (5) As soon as is reasonably practicable after the report is prepared, the territorial authority must provide a copy to—
 
 - (a) the requiring authority or heritage protection authority; and
 - (b) every person who made a submission on the requirement.
 
+(6) The territorial authority must ensure that it provides reasonable assistance to the Environment Court in relation to any matters raised in the authority's report.
+
+(7) In providing that assistance, the territorial authority—
+
+- (a) is a party to the proceedings; and
+- (b) must be available to attend hearings to—
+  - (i) discuss or clarify any matter in its report:
+  - (ii) give evidence about its report:
+  - (iii) discuss submissions received and address issues raised by the submissions:
+  - (iv) provide any other relevant information requested by the court.
+
 <details><summary>Amendment history</summary>
 
 - Section 198D: inserted, on 1 October 2009, by [section 119](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286135) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 198D(2): amended, on 4 September 2013, by [section 40(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463546) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198D(4): amended, on 4 September 2013, by [section 40(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463546) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198D(4)(b): amended, on 4 September 2013, by [section 40(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463546) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198D(4)(c): inserted, on 4 September 2013, by [section 40(4)](../2013/63-resource-management-amendment-act-2013.md#DLM5463546) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198D(6): inserted, on 4 September 2013, by [section 40(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463546) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198D(7): inserted, on 4 September 2013, by [section 40(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463546) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -13158,13 +13412,13 @@ the Environment Court may make an order giving the heritage protection authority
 - (a) receives a report under [section 198D(5)](#DLM2420486); and
 - (b) continues to want the requirement to be the subject of a decision by the Environment Court instead of a recommendation by the territorial authority and a decision by the requiring authority or heritage protection authority.
 
-(2) The requiring authority or heritage protection authority must,—
+(2) The requirement is referred to the Environment Court by the requiring authority or heritage protection authority,—
 
-- (a) within 10 working days after receiving the report, lodge with the Environment Court a notice of motion in the prescribed form specifying the orders sought and the grounds upon which the application is made, and a supporting affidavit as to the matters giving rise to the application; and
-- (b) as soon as is reasonably practicable after lodging the notice of motion, serve a copy of the notice of motion and affidavit on—
+- (a) within 10 working days after receiving the report, lodging with the Environment Court a notice of motion in the prescribed form applying for confirmation of the requirement and specifying the grounds upon which the application for confirmation is made, and a supporting affidavit as to the matters giving rise to that application; and
+- (b) as soon as is reasonably practicable after lodging the notice of motion, serving a copy of the notice of motion and affidavit on—
   - (i) the territorial authority that granted the requiring authority's or heritage protection authority's request under [section 198B](#DLM2420484); and
   - (ii) every person who made a submission to the territorial authority on the requirement; and
-- (c) tell the Registrar of the Environment Court when the copies have been served.
+- (c) telling the Registrar of the Environment Court by written notice when the copies have been served.
 
 (3) A territorial authority served under subsection (2)(b)(i) must, without delay, provide the Environment Court with—
 
@@ -13173,9 +13427,9 @@ the Environment Court may make an order giving the heritage protection authority
 - (c) all the submissions on the requirement that the authority received; and
 - (d) all the information and reports on the requirement that the authority was supplied with.
 
-(4) [Section 274](#DLM237755) applies to the notice of motion.
+(4) [Section 274](#DLM237755) applies to the notice of motion, and any person who has made a submission to the territorial authority on the requirement and wishes to be heard on the matter by the Environment Court must give notice to the court in accordance with that section.
 
-(5) [Part 11](#DLM237637) applies to proceedings under this section.
+(5) [Parts 11](#DLM237637) and [11A](#DLM2421544) apply to proceedings under this section.
 
 (6) If considering a matter that is a notice of requirement for a designation or to alter a designation, the court—
 
@@ -13197,6 +13451,9 @@ the Environment Court may make an order giving the heritage protection authority
 <details><summary>Amendment history</summary>
 
 - Section 198E: inserted, on 1 October 2009, by [section 119](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286135) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 198E(2): replaced, on 4 September 2013, by [section 41(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463547) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198E(4): amended, on 4 September 2013, by [section 41(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463547) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198E(5): amended, on 4 September 2013, by [section 41(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463547) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -13272,23 +13529,41 @@ The territorial authority that would have dealt with the requirement had the Env
 
 #### 198J Territorial authority's subsequent processing
 
-(1) The territorial authority must continue to process the requirement and must comply with subsections (2) to (4).
+(1) The territorial authority must continue to process the requirement and must comply with subsections (2) to (6).
 
 (2) The territorial authority must prepare a report on the requirement within the longer of the following periods:
 
 - (a) the period that ends 20 working days after the date on which the period for submissions on the requirement closes:
 - (b) the period that ends 20 working days after the date on which the territorial authority makes its decision under [section 198H(1)](#DLM2420490).
 
-(3) In the report, the territorial authority may—
+(3) In the report, the territorial authority must—
 
 - (a) address issues that are set out in [section 168A(3)](#DLM236227) or [189A(10)](#DLM236722) to the extent that they are relevant to the requirement; and
-- (b) suggest conditions that it considers should be imposed if the Environment Court confirms the requirement (with or without modifications).
+- (b) suggest conditions that it considers should be imposed if the Environment Court confirms the requirement (with or without modifications); and
+- (c) provide a summary of submissions received.
 
 (4) As soon as is reasonably practicable after the report is prepared, the territorial authority must provide a copy to every person who made a submission on the requirement.
+
+(5) The territorial authority must ensure that it provides reasonable assistance to the Environment Court in relation to any matters raised in the authority's report.
+
+(6) In providing that assistance, the territorial authority—
+
+- (a) is a party to the proceedings; and
+- (b) must be available to attend hearings to—
+  - (i) discuss or clarify any matter in its report:
+  - (ii) give evidence about its report:
+  - (iii) discuss submissions received and address issues raised by the submissions:
+  - (iv) provide any other relevant information requested by the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 198J: inserted, on 1 October 2009, by [section 119](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286135) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 198J(1): amended, on 4 September 2013, by [section 42(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463548) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198J(3): amended, on 4 September 2013, by [section 42(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463548) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198J(3)(b): amended, on 4 September 2013, by [section 42(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463548) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198J(3)(c): inserted, on 4 September 2013, by [section 42(4)](../2013/63-resource-management-amendment-act-2013.md#DLM5463548) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198J(5): inserted, on 4 September 2013, by [section 42(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463548) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198J(6): inserted, on 4 September 2013, by [section 42(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463548) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -13296,11 +13571,11 @@ The territorial authority that would have dealt with the requirement had the Env
 
 #### 198K Environment Court decides
 
-(1) If the territorial authority continues to want the requirement to be determined by the Environment Court, the authority must,—
+(1) If the territorial authority continues to want the requirement to be determined by the Environment Court, the requirement is referred to the court by the territorial authority,—
 
-- (a) within 10 working days after preparing the report, lodge with the Environment Court a notice of motion in the prescribed form specifying the orders sought and the grounds upon which the application is made, and a supporting affidavit as to the matters giving rise to the application; and
-- (b) as soon as is reasonably practicable after lodging the notice of motion, serve a copy of the notice of motion and affidavit on every person who made a submission to the territorial authority on the requirement; and
-- (c) tell the Registrar of the Environment Court when the copies have been served.
+- (a) within 10 working days after preparing the report, lodging with the Environment Court a notice of motion in the prescribed form applying for confirmation of the requirement and specifying the grounds upon which the application for confirmation is made, and a supporting affidavit as to the matters giving rise to that application; and
+- (b) as soon as is reasonably practicable after lodging the notice of motion, serving a copy of the notice of motion and affidavit on every person who made a submission to the territorial authority on the requirement; and
+- (c) telling the Registrar of the Environment Court by written notice when the copies have been served.
 
 (2) The territorial authority must, without delay, provide the Environment Court with—
 
@@ -13309,9 +13584,9 @@ The territorial authority that would have dealt with the requirement had the Env
 - (c) all the submissions on the requirement that the territorial authority received; and
 - (d) all the information and reports on the requirement that the territorial authority was supplied with.
 
-(3) [Section 274](#DLM237755) applies to the notice of motion.
+(3) [Section 274](#DLM237755) applies to the notice of motion, and any person who has made a submission to the territorial authority on the requirement and wishes to be heard on the matter by the Environment Court must give notice to the court in accordance with that section.
 
-(4) [Part 11](#DLM237637) applies to proceedings under this section.
+(4) [Parts 11](#DLM237637) and [11A](#DLM2421544) apply to proceedings under this section.
 
 (5) If considering a matter that is a notice of requirement for a designation or to alter a designation, the court—
 
@@ -13333,6 +13608,9 @@ The territorial authority that would have dealt with the requirement had the Env
 <details><summary>Amendment history</summary>
 
 - Section 198K: inserted, on 1 October 2009, by [section 119](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286135) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 198K(1): replaced, on 4 September 2013, by [section 43(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463549) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198K(3): amended, on 4 September 2013, by [section 43(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463549) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 198K(4): amended, on 4 September 2013, by [section 43(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463549) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -15353,6 +15631,8 @@ There shall be paid, out of money appropriated by Parliament for the purpose, to
 
 (1) Except as expressly provided in this Act, the Environment Court may regulate its own proceedings in such manner as it thinks fit.
 
+(1A) However, the Environment Court must regulate its proceedings in a manner that best promotes their timely and cost-effective resolution.
+
 (2) Environment Court proceedings may be conducted without procedural formality where this is consistent with fairness and efficiency.
 
 (3) The Environment Court shall recognise tikanga Maori where appropriate.
@@ -15363,6 +15643,7 @@ There shall be paid, out of money appropriated by Parliament for the purpose, to
 
 - Section 269 heading: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 269(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 269(1A): inserted, on 4 September 2013, by [section 44](../2013/63-resource-management-amendment-act-2013.md#DLM5463550) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 269(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 269(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 269(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -15456,6 +15737,7 @@ The Environment Court shall conduct any conference or hearing at a place as near
 - (b) a local authority:
 - (c) the Attorney-General representing a relevant aspect of the public interest:
 - (d) a person who has an interest in the proceedings that is greater than the interest that the general public has, but the person's right to be a party is limited by [section 308C](#DLM2421550) if the person is a person A as defined in [section 308A](#DLM2421545) and the proceedings are an appeal against a decision under this Act in favour of a person B as defined in section 308A:
+- (da) a person who has an interest in the proceedings that is greater than the interest that the general public has, but the person’s right to be a party is limited by [section 308CA](#DLM5599500) if the person is person A as defined in [section 308A](#DLM2421545) and the proceedings are for an application for a resource consent or a notice of requirement by person B as defined in section 308A:
 - (e) a person who made a submission to which the following apply:
   - (i) it was made about the subject matter of the proceedings; and
   - (ii) [section 308B(2)](#DLM2421549) and [clauses 6(4)](#DLM241221) and [29(1B)](#DLM241542) of Schedule 1 were irrelevant to it:
@@ -15464,11 +15746,19 @@ The Environment Court shall conduct any conference or hearing at a place as near
   - (ii) [section 308B(2)](#DLM2421549) or [clauses 6(4)](#DLM241221) or [29(1B)](#DLM241542) of Schedule 1 was relevant to it; and
   - (iii) it was made in compliance with whichever of [section 308B(2)](#DLM2421549) or [clauses 6(4)](#DLM241221) or [29(1B)](#DLM241542) of Schedule 1 was relevant to it.
 
-(2) A person described in subsection (1) may become a party to the proceedings by giving notice to the Environment Court and to all other parties within 15 working days after—
+(2) A person described in subsection (1) may become a party to the proceedings by giving notice within 15 working days after—
 
 - (a) the period for lodging a notice of appeal ends, if the proceedings are an appeal:
 - (b) the decision to hold an inquiry, if the proceedings are an inquiry:
 - (c) the proceedings are commenced, in any other case.
+
+(2A) A notice given under subsection (2) must be given to—
+
+- (a) the Environment Court; and
+- (b) the relevant local authority; and
+- (c) the appellant, in the case of an appeal, or the person who commenced proceedings, in any other case.
+
+(2B) The person giving notice under subsection (2) must, no later than 5 working days after the deadline for giving that notice, give the same notice to all other parties.
 
 (3) The notice given under subsection (2) must state—
 
@@ -15490,19 +15780,24 @@ The Environment Court shall conduct any conference or hearing at a place as near
 
 (6) For the purposes of determining whether a person has an interest in proceedings greater than the interest that the general public has, the Environment Court must have regard to every relevant statutory acknowledgment (within the meaning of an Act specified in [Schedule 11](#DLM242504)) in accordance with the provisions of the relevant Act in that schedule.
 
-(7) Subsection (2) is subject to [section 281](#DLM237795).
+(7) Subsections (2) to (2B) are subject to [section 281](#DLM237795).
 
 <details><summary>Amendment history</summary>
 
 - Section 274: replaced, on 1 August 2003, by [section 76](../2003/23-resource-management-amendment-act-2003.md#DLM196367) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 274(1): replaced, on 1 October 2009, by [section 128(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218760) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 274(1)(da): inserted, on 4 September 2013, by [section 45(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463551) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 274(2): replaced, on 1 October 2009, by [section 128(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218760) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 274(2): amended, on 4 September 2013, by [section 45(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463551) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 274(2A): inserted, on 4 September 2013, by [section 45(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463551) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 274(2B): inserted, on 4 September 2013, by [section 45(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463551) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 274(3)(b): amended, on 1 October 2009, by [section 128(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218760) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 274(4): replaced, on 10 August 2005, by [section 99](../2005/87-resource-management-amendment-act-2005.md#DLM360187) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 274(4A): inserted, on 10 August 2005, by [section 99](../2005/87-resource-management-amendment-act-2005.md#DLM360187) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 274(4B): inserted, on 10 August 2005, by [section 99](../2005/87-resource-management-amendment-act-2005.md#DLM360187) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 274(4B): amended, on 1 October 2009, by [section 128(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218760) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 274(6): amended, on 1 October 2009, by [section 128(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218760) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 274(7): replaced, on 4 September 2013, by [section 45(4)](../2013/63-resource-management-amendment-act-2013.md#DLM5463551) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -15769,13 +16064,14 @@ or may decline to make any such order.
 
 (1) A person directly affected by the exercise of a power by a Registrar may apply to an Environment Judge to reconsider the matter.
 
-(2) The application must be by notice to the Registrar and other persons affected, within 5 working days after the Registrar's determination or action.
+(2) The application must be by notice to the Registrar and other persons affected, within 10 working days after the Registrar's determination or action.
 
 (3) The Environment Judge may confirm, modify, or reverse the decision of the Registrar.
 
 <details><summary>Amendment history</summary>
 
 - Section 281B: inserted, on 10 August 2005, by [section 104](../2005/87-resource-management-amendment-act-2005.md#DLM360192) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 281B(2): amended, on 4 September 2013, by [section 46](../2013/63-resource-management-amendment-act-2013.md#DLM5463552) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -15881,9 +16177,15 @@ any officer of the court, with or without the assistance of any constable or oth
 
 (6) The Environment Court may order a party who fails to proceed with a hearing at the time the court arranges, or who fails to give adequate notice of the abandonment of the proceedings, to pay to any other party or to the Crown any of the costs and expenses incurred by the other party or the Crown.
 
+(7) The Environment Court may order an applicant to pay the costs and expenses that a consent authority or a territorial authority incurred in assisting the court in relation to a report provided by the authority under [section 87F](#DLM2414717), [165ZFE(6)](#DLM4119128), [198D](#DLM2420486), or [198J](#DLM2420492) and that the court considers reasonable.
+
+(8) In deciding whether to make an order under subsection (7), the court must apply a presumption that such costs are to be ordered against the applicant.
+
 <details><summary>Amendment history</summary>
 
 - Section 285: replaced, on 1 October 2009, by [section 130](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218764) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 285(7): inserted, on 4 September 2013, by [section 47](../2013/63-resource-management-amendment-act-2013.md#DLM5463553) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 285(8): inserted, on 4 September 2013, by [section 47](../2013/63-resource-management-amendment-act-2013.md#DLM5463553) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -16419,11 +16721,14 @@ In this Part,—
 
 - (a) **person A** means a person who is a trade competitor of person B:
 - (b) **person B** means the person of whom person A is a trade competitor:
-- (c) **person C** means a person who has knowingly received, is knowingly receiving, or may knowingly receive direct or indirect help from person A to bring an appeal or be a party to an appeal against a decision under this Act in favour of person B.
+- (c) **person C** means a person who has knowingly received, is knowingly receiving, or may knowingly receive direct or indirect help from person A—
+  - (i) to bring an appeal or be a party to an appeal against a decision under this Act in favour of person B:
+  - (ii) to be a party to a proceeding before the Environment Court that was lodged by person B under [section 87G](#DLM2414718), [149T](#DLM2417789), [165ZFE(9)(a)(ii)](#DLM4119128), [198E](#DLM2420487), or [198K](#DLM2420493).
 
 <details><summary>Amendment history</summary>
 
 - Section 308A: inserted, on 1 October 2009, by [section 135](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218771) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 308A(c): replaced, on 4 September 2013, by [section 48](../2013/63-resource-management-amendment-act-2013.md#DLM5463554) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -16463,11 +16768,28 @@ In this Part,—
 
 </details>
 
+<a id="DLM5599500"></a>
+
+#### 308CA Limit on representation at proceedings as party under section 274
+
+(1) This section applies when person A wants to be a party under [section 274](#DLM237755) to a proceeding before the Environment Court under [section 87G](#DLM2414718), [149T](#DLM2417789), [165ZFE(9)(a)(ii)](#DLM4119128), [198E](#DLM2420487), or [198K](#DLM2420493) on the ground that person A has an interest in the proceedings that is greater than the interest that the general public has.
+
+(2) Person A may be a party to the proceeding only if directly affected by an effect of the subject matter of the proceeding that—
+
+- (a) adversely affects the environment; and
+- (b) does not relate to trade competition or the effects of trade competition.
+
+<details><summary>Amendment history</summary>
+
+- Section 308CA: inserted, on 4 September 2013, by [section 49](../2013/63-resource-management-amendment-act-2013.md#DLM5463556) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
 <a id="DLM2421551"></a>
 
 #### 308D Limit on appealing under this Act
 
-Person A must not bring an appeal, or be a party to an appeal, under this Act for any of the following purposes:
+Person A must not bring an appeal, or be a party to an appeal, under this Act, or become a party to a proceeding under [section 87G](#DLM2414718), [149T](#DLM2417789), [165ZFE(9)(a)(ii)](#DLM4119128), [198E](#DLM2420487), or [198K](#DLM2420493), for any of the following purposes:
 
 - (a) protecting person A from trade competition:
 - (b) preventing person B from engaging in trade competition:
@@ -16476,6 +16798,7 @@ Person A must not bring an appeal, or be a party to an appeal, under this Act fo
 <details><summary>Amendment history</summary>
 
 - Section 308D: inserted, on 1 October 2009, by [section 135](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218771) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 308D: amended, on 4 September 2013, by [section 50](../2013/63-resource-management-amendment-act-2013.md#DLM5463558) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -16483,13 +16806,14 @@ Person A must not bring an appeal, or be a party to an appeal, under this Act fo
 
 #### 308E Prohibition on using surrogate
 
-(1) Person A must not directly or indirectly help person C to bring an appeal for any of the purposes in [section 308D](#DLM2421551) against a decision under this Act in favour of person B.
+Person A must not, for any of the purposes in [section 308D](#DLM2421551), directly or indirectly help person C—
 
-(2) Person A must not directly or indirectly help person C to be a party to an appeal for any of the purposes in [section 308D](#DLM2421551) against a decision under this Act in favour of person B.
+- (a) to bring an appeal, or be a party to an appeal, against a decision under this Act in favour of person B:
+- (b) to be a party to a proceeding before the Environment Court that was lodged by person B under [section 87G](#DLM2414718), [149T](#DLM2417789), [165ZFE(9)(a)(ii)](#DLM4119128), [198E](#DLM2420487), or [198K](#DLM2420493).
 
 <details><summary>Amendment history</summary>
 
-- Section 308E: inserted, on 1 October 2009, by [section 135](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218771) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 308E: replaced, on 4 September 2013, by [section 51](../2013/63-resource-management-amendment-act-2013.md#DLM5463559) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -16499,12 +16823,16 @@ Person A must not bring an appeal, or be a party to an appeal, under this Act fo
 
 Person C must tell the court if person C—
 
-- (a) appears before the court as the appellant, or as a party to an appeal, against a decision under this Act in favour of person B; and
-- (b) has knowingly received, is knowingly receiving, or may knowingly receive direct or indirect help from person A to bring the appeal or be a party to the appeal for any of the purposes in [section 308D](#DLM2421551).
+- (a) appears before the court—
+  - (i) as the appellant, or as a party to an appeal, against a decision under this Act in favour of person B:
+  - (ii) as a party to a proceeding before the Environment Court that was lodged by person B under [section 87G](#DLM2414718), [149T](#DLM2417789), [165ZFE(9)(a)(ii)](#DLM4119128), [198E](#DLM2420487), or [198K](#DLM2420493); and
+- (b) has knowingly received, is knowingly receiving, or may knowingly receive direct or indirect help from person A to bring the appeal or be a party to the appeal, or to be a party to the proceeding, for any of the purposes in [section 308D](#DLM2421551).
 
 <details><summary>Amendment history</summary>
 
 - Section 308F: inserted, on 1 October 2009, by [section 135](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218771) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 308F(a): replaced, on 4 September 2013, by [section 52(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463561) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 308F(b): amended, on 4 September 2013, by [section 52(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463561) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -16519,9 +16847,12 @@ Person C must tell the court if person C—
 - (c) conspired with any other person in the contravention of any of the provisions in this Part:
 - (d) was in any other way knowingly concerned in the contravention of any of the provisions in this Part.
 
-(2) Any person (other than person A or person C) who was a party to an appeal against a decision under this Act in favour of person B may bring the proceedings.
+(2) The proceedings may be brought by any person (other than person A or person C) who was—
 
-(3) The proceedings must not be commenced until the appeal against the decision under this Act in favour of person B is determined.
+- (a) a party to an appeal against a decision under this Act in favour of person B; or
+- (b) a party to a proceeding before the Environment Court that was lodged by person B under [section 87G](#DLM2414718), [149T](#DLM2417789), [165ZFE(9)(a)(ii)](#DLM4119128), [198E](#DLM2420487), or [198K](#DLM2420493).
+
+(3) The proceedings must not be commenced until the appeal or proceedings referred to in subsection (2) are determined.
 
 (4) The proceedings must be commenced within 6 years after the contravention.
 
@@ -16530,6 +16861,8 @@ Person C must tell the court if person C—
 <details><summary>Amendment history</summary>
 
 - Section 308G: inserted, on 1 October 2009, by [section 135](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218771) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 308G(2): replaced, on 4 September 2013, by [section 53](../2013/63-resource-management-amendment-act-2013.md#DLM5463562) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 308G(3): replaced, on 4 September 2013, by [section 53](../2013/63-resource-management-amendment-act-2013.md#DLM5463562) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -16625,7 +16958,7 @@ Person C must tell the court if person C—
 A declaration may declare—
 
 - (a) the existence or extent of any function, power, right, or duty under this Act, including (but, except as expressly provided, without limitation)—
-  - (i) any duty imposed by [section 32](#DLM232582) (other than any duty in relation to a plan or proposed plan or any provision of a plan or proposed plan); and
+  - (i) any duty under this Act to prepare and have particular regard to an evaluation report or to undertake and have particular regard to a further evaluation or imposed by [section 32](#DLM232582) or [32AA](#DLM5602511) (other than any duty in relation to a plan or proposed plan or any provision of a plan or proposed plan); and
   - (ii) any duty imposed by [section 55](#DLM233372); or
 - (b) whether, contrary to [section 62(3)](#DLM233397), a provision or proposed provision of a regional policy statement—
   - (i) does not, or is not likely to, give effect to a provision or proposed provision of a national policy statement or New Zealand coastal policy statement; or
@@ -16641,11 +16974,12 @@ A declaration may declare—
 - (e) the point at which the landward boundary of the coastal marine area crosses any river; or
 - (f) whether or not a territorial authority has made and is continuing to make substantial progress or effort towards giving effect to a designation as required by [section 184A](#DLM236295); or
 - (g) the matters provided for in [section 379](#DLM239845) (provisions deemed to be plans or rules in plans); or
-- (h) any other issue or matter relating to the interpretation, administration, and enforcement of this Act, except for an issue as to whether any of [sections 95 to 95F](#DLM234326) have been, or will be contravened.
+- (h) any other issue or matter relating to the interpretation, administration, and enforcement of this Act, except for an issue as to whether any of [sections 95 to 95G](#DLM234326) have been, or will be contravened.
 
 <details><summary>Amendment history</summary>
 
 - Section 310(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 310(a)(i): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 81](../2013/63-resource-management-amendment-act-2013.md#DLM5463708) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 310(b): replaced, on 10 August 2005, by [section 115(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360609) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 310(ba): inserted, on 10 August 2005, by [section 115(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360609) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 310(bb): inserted, on 10 August 2005, by [section 115(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360609) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -16656,7 +16990,7 @@ A declaration may declare—
 - Section 310(g): inserted, on 7 July 1993, by [section 138(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303565) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 310(g): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 310(h): inserted, on 1 August 2003, by [section 82(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196377) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 310(h): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 310(h): amended, on 4 September 2013, by [section 54](../2013/63-resource-management-amendment-act-2013.md#DLM5463563) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -16841,11 +17175,12 @@ After hearing the applicant, and any person served with notice of the applicatio
 Except as provided in [section 320](#DLM238555) (which relates to interim enforcement orders), before deciding an application for an enforcement order, the Environment Court shall—
 
 - (a) hear the applicant; and
-- (b) hear any person against whom the order is sought who wishes to be heard.
+- (b) hear any person against whom the order is sought who wishes to be heard, but only if that person notifies the Registrar that he or she wishes to be heard within 15 working days after the date on which he or she was notified of the application.
 
 <details><summary>Amendment history</summary>
 
 - Section 318: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 318(b): amended, on 4 September 2013, by [section 55](../2013/63-resource-management-amendment-act-2013.md#DLM5463564) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -17262,15 +17597,16 @@ as far as they can be ascertained, as soon as practicable after its issue.
 
 - (a) any public work for which any person has financial responsibility; or
 - (b) any natural and physical resource or area for which a local authority or consent authority has jurisdiction under this Act; or
-- (c) any project or work or network utility operation for which any network utility operator is approved as a requiring authority under [section 167](#DLM236219)—
+- (c) any project or work or network utility operation for which any network utility operator is approved as a requiring authority under [section 167](#DLM236219); or
+- (ca) any service or system that any lifeline utility operates or provides—
 
-is, in the opinion of the person or the authority or the network utility operator, affected by or likely to be affected by—
+is, in the opinion of the person, authority, network utility operator, or lifeline utility, affected by or likely to be affected by—
 
 - (d) an adverse effect on the environment which requires immediate preventive measures; or
 - (e) an adverse effect on the environment which requires immediate remedial measures; or
 - (f) any sudden event causing or likely to cause loss of life, injury, or serious damage to property—
 
-the provisions of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) shall not apply to any activity undertaken by or on behalf of that person, authority, or network utility operator to remove the cause of, or mitigate any actual or likely adverse effect of, the emergency.
+the provisions of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) shall not apply to any activity undertaken by or on behalf of that person, authority, network utility operator, or lifeline utility to remove the cause of, or mitigate any actual or likely adverse effect of, the emergency.
 
 (1A) Subsection (1) applies whether or not the adverse effect or sudden event was foreseeable.
 
@@ -17287,14 +17623,21 @@ which is, in the reasonable opinion of that local authority or consent authority
 
 (4) Nothing in this section shall authorise any person to do anything in relation to an emergency involving a marine oil spill or suspected marine oil spill within the meaning of [section 281](../1994/104-maritime-transport-act-1994.md#DLM337618) of the Maritime Transport Act 1994.
 
+(5) In this section and [section 330A](#DLM239008), **lifeline utility** means a lifeline utility within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 other than a lifeline utility that is a network utility operator to which subsection (1)(c) applies.
+
 <details><summary>Amendment history</summary>
 
 - Section 330 heading: amended, on 20 August 1998, by [section 18](../1994/105-resource-management-amendment-act-1994.md#DLM341419) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 330(1): amended, on 4 September 2013, by [section 56(3)](../2013/63-resource-management-amendment-act-2013.md#DLM5463565) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 330(1): amended, on 4 September 2013, by [section 56(4)](../2013/63-resource-management-amendment-act-2013.md#DLM5463565) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 330(1)(c): amended, on 4 September 2013, by [section 56(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463565) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 330(1)(c): amended, on 7 July 1993, by [section 150(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303578) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 330(1)(ca): inserted, on 4 September 2013, by [section 56(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463565) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 330(1)(f): amended, on 7 July 1993, by [section 150(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303578) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 330(1A): inserted, on 10 August 2005, by [section 120(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360614) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 330(2A): inserted, on 10 August 2005, by [section 120(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360614) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 330(4): inserted, on 20 August 1998, by [section 18](../1994/105-resource-management-amendment-act-1994.md#DLM341419) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 330(5): inserted, on 4 September 2013, by [section 56(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463565) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -17302,17 +17645,19 @@ which is, in the reasonable opinion of that local authority or consent authority
 
 #### 330A Resource consents for emergency works
 
-(1) Where an activity is undertaken under [section 330](#DLM239003), the person (other than the occupier), authority, or network utility operator who or which undertook the activity shall advise the appropriate consent authority, within 7 days, that the activity has been undertaken.
+(1) Where an activity is undertaken under [section 330](#DLM239003), the person (other than the occupier), authority, network utility operator, or lifeline utility who or which undertook the activity shall advise the appropriate consent authority, within 7 days, that the activity has been undertaken.
 
-(2) Where such an activity, but for [section 330](#DLM239003), contravenes any of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) and the adverse effects of the activity continue, then the person (other than the occupier), authority, or network utility operator who or which undertook the activity shall apply in writing to the appropriate consent authority for any necessary resource consents required in respect of the activity within 20 working days of the notification under subsection (1).
+(2) Where such an activity, but for [section 330](#DLM239003), contravenes any of [sections 9](#DLM231918), [12](#DLM231949), [13](#DLM231970), [14](#DLM231974), and [15](#DLM231978) and the adverse effects of the activity continue, then the person (other than the occupier), authority, network utility operator, or lifeline utility who or which undertook the activity shall apply in writing to the appropriate consent authority for any necessary resource consents required in respect of the activity within 20 working days of the notification under subsection (1).
 
 (3) If the application is made within the time stated in subsection (2), the activity may continue until the application for a resource consent and any appeals have been finally determined.
 
 <details><summary>Amendment history</summary>
 
 - Section 330A: inserted, on 7 July 1993, by [section 151](../1993/65-resource-management-amendment-act-1993.md#DLM303579) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 330A(1): amended, on 4 September 2013, by [section 57](../2013/63-resource-management-amendment-act-2013.md#DLM5463567) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 330A(1): amended, on 10 August 2005, by [section 121(1)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM360615) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 330A(1): amended, on 10 August 2005, by [section 121(1)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM360615) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 330A(2): amended, on 4 September 2013, by [section 57](../2013/63-resource-management-amendment-act-2013.md#DLM5463567) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 330A(2): amended, on 10 August 2005, by [section 121(2)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM360615) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 330A(2): amended, on 10 August 2005, by [section 121(2)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM360615) of the Resource Management Amendment Act 2005 (2005 No 87).
 
@@ -17486,7 +17831,7 @@ may issue a warrant authorising the entry and search of any place or vehicle.
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 1 October 2012, by [section 300(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012 (2012 No 24).
+- Heading: replaced, on 4 September 2013, by [section 58](../2013/63-resource-management-amendment-act-2013.md#DLM5463568) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -17494,13 +17839,43 @@ may issue a warrant authorising the entry and search of any place or vehicle.
 
 #### 336 Return of property seized under sections 323 and 328
 
+(1) Where any property is seized and impounded under [section 323](#DLM238565) or [328](#DLM238597) (which relate to failure to comply with an abatement notice to reduce noise or an excessive noise direction), the owner of the property or the person from whom it was seized may apply to the local authority, consent authority, or Police station where the property is held, at any time, to have the property returned to him or her.
+
+(2) Where an application is made under subsection (1), the local authority, consent authority, or constable with authority to do so must arrange for the return of the property if—
+
+- (a) satisfied that the return of the property is not likely to lead to a resumption of the emission of noise beyond a reasonable level; and
+- (b) the applicant has paid all costs incurred by the local authority, consent authority, or Police in seizing, impounding, transporting, and storing the property.
+
+(3) Where the local authority, consent authority, or constable with authority to do so refuses to return the property for the reason specified in subsection (2)(a), the applicant may make an application to the Environment Court, and [section 325(2)](#DLM238569) applies as if—
+
+- (a) the reference to service of the abatement notice on the appellant were reference to any refusal under this section; and
+- (b) the time limit for lodging the application were 6 months from the date of seizure.
+
+(4) The Environment Court, on an application under subsection (3), may—
+
+- (a) order the return of the property subject to any conditions relating to the continued reduction of noise as it thinks fit; or
+- (b) refuse the application for the return of the property.
+
+(5) Where—
+
+- (a) any property seized under [section 323](#DLM238565) or [328](#DLM238597) is not claimed within 6 months of its seizure; or
+- (b) the return of the property has been refused under subsection (3) and no application has been lodged within 6 months of the date of seizure; or
+- (c) the Environment Court has refused the return of the property under subsection (4)(b),—
+
+the local authority, the consent authority, or the Police may dispose of the property in accordance with subsection (6).
+
+(6) Any local authority, consent authority, or constable wishing to dispose of property under subsection (5)—
+
+- (a) must give written notice to the person from whom the property was seized, where the person's address is known; and
+- (b) may sell or cause the property to be otherwise disposed of; and
+- (c) may, where any proceeds are realised, apply these to the payment of costs and expenses incurred in selling the property under this section and any costs incurred in seizing, impounding, transporting, and storing the property; and
+- (d) must, on demand, pay the remainder of the proceeds to the person from whom the property was seized.
+
 <details><summary>Amendment history</summary>
 
-- Section 336: repealed, on 1 October 2012, by [section 300(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 336: replaced, on 4 September 2013, by [section 58](../2013/63-resource-management-amendment-act-2013.md#DLM5463568) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM239036"></a>
 
@@ -18275,13 +18650,14 @@ any of those persons may apply to the Environment Court for an order authorising
 
 (7) A requiring authority whose application to a territorial authority is not granted under [section 184](#DLM236292) has a right of objection to the territorial authority.
 
-(8) A requiring authority or heritage protection authority whose request to a territorial authority is not granted under [section 198C(4) or (5)](#DLM2420485) has a right of objection to the territorial authority.
+(8) A requiring authority or heritage protection authority whose request to a territorial authority is not granted under [section 198C(4) to (5A)](#DLM2420485) has a right of objection to the territorial authority.
 
 (9) A person has a right of objection to a regional council about a public notice given by the council under [section 369(11)](#DLM239805).
 
 <details><summary>Amendment history</summary>
 
 - Section 357: replaced, on 1 October 2009, by [section 142](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286143) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357(8): amended, on 4 September 2013, by [section 59](../2013/63-resource-management-amendment-act-2013.md#DLM5463571) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -18300,7 +18676,7 @@ any of those persons may apply to the Environment Court for an order authorising
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) in respect of an application or a submission that a consent authority declines to process or to consider, as provided for by [section 99(8)](#DLM234338), for the person who made the application or submission:
-- (e) in respect of a decision of the authority under [section 87E(5) or (6)](#DLM2414716), for a person who made a request under [section 87D](#DLM2414715):
+- (e) in respect of a decision of the authority under [section 87E(5) to (6A)](#DLM2414716), for a person who made a request under [section 87D](#DLM2414715):
 - (f) in respect of the consent authority's decision on an application or review described in subsections (2) to (5), for an applicant or consent holder, if—
   - (i) the application or review was notified; and
   - (ii) either no submissions were received or any submissions received were withdrawn:
@@ -18321,6 +18697,7 @@ any of those persons may apply to the Environment Court for an order authorising
 - Section 357A(1)(b): repealed, on 1 October 2009, by [section 143(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357A(1)(c): repealed, on 1 October 2009, by [section 143(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357A(1)(e): replaced, on 1 October 2009, by [section 143(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357A(1)(e): amended, on 4 September 2013, by [section 60](../2013/63-resource-management-amendment-act-2013.md#DLM5463572) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 357A(1)(f): inserted, on 1 October 2009, by [section 143(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357A(1)(g): inserted, on 1 October 2009, by [section 143(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357A(2): replaced, on 1 October 2009, by [section 143(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218787) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -18360,19 +18737,21 @@ There is a right of objection,—
 (3) In the case of an objection made under [section 357](#DLM239342) or section [357A](#DLM239356), the person or body to which the objection is made must—
 
 - (a) consider the objection within 20 working days; and
-- (b) give at least 5 working days' written notice to the objector of the date, time, and place for a hearing of the objection.
+- (b) if the objection has not been resolved, give at least 5 working days' written notice to the objector of the date, time, and place for a hearing of the objection.
 
 (4) In the case of an objection made under [section 357B](#DLM239358), the person or body to which the objection is made must—
 
 - (a) consider the objection as soon as reasonably practicable; and
-- (b) give at least 5 working days' written notice to the objector of the date, time, and place for a hearing of the objection.
+- (b) if the objection has not been resolved, give at least 5 working days' written notice to the objector of the date, time, and place for a hearing of the objection.
 
 <details><summary>Amendment history</summary>
 
 - Section 357C: inserted, on 10 August 2005, by [section 124](../2005/87-resource-management-amendment-act-2005.md#DLM360624) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 357C(1): replaced, on 1 October 2009, by [section 144(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349367) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357C(3): amended, on 1 October 2009, by [section 144(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349367) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357C(3)(b): amended, on 4 September 2013, by [section 61](../2013/63-resource-management-amendment-act-2013.md#DLM5463573) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 357C(4): amended, on 1 October 2009, by [section 144(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349367) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 357C(4)(b): amended, on 4 September 2013, by [section 61](../2013/63-resource-management-amendment-act-2013.md#DLM5463573) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -18474,7 +18853,13 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - (hh) prescribing any operations of a ship, aircraft, or offshore installation as a normal operation:
 - (hi) prescribing criteria for the exercise, in a particular hearing or class of hearing, of any of the powers specified in [sections 41B](#DLM233084) and [41C](#DLM233086):
 - (hj) providing for discounts on administrative charges imposed under [section 36](#DLM233023) when local authorities are responsible for applications for a resource consent and applications to change or cancel conditions under [section 127](#DLM235220) not being processed within the time limits in this Act:
-- (hk) requiring local authorities to provide information under [sections 35](#DLM233009) and [35A](#DLM233021) to the Minister within the time limits specified in the regulations:
+- (hk) prescribing, for the purposes of [section 35(2)(a)(ii)](#DLM233009),—
+  - (i) indicators or other matters by reference to which a local authority is required to monitor the state of the environment of its region or district:
+  - (ii) standards, methods, or requirements applying to the monitoring, which may differ depending on what is being monitored:
+- (hl) requiring local authorities to provide information gathered under [sections 35](#DLM233009) and [35A](#DLM233021) to the Minister, and prescribing the content of the information to be provided and the manner in which, and time limits by which, it must be provided:
+- (hm) prescribing, for the purposes of [sections 87E](#DLM2414716), [165ZFE](#DLM4119128), and [198C](#DLM2420485),—
+  - (i) threshold amounts, which may differ for proposals of different types or in different locations; and
+  - (ii) matters to which an authority is required to have regard in determining whether exceptional circumstances exist:
 - (i) providing for any other such matters as are contemplated by, or necessary for giving full effect to, this Act and for its due administration.
 
 (2) Any regulations may apply generally or may apply or be applied from time to time by the Minister by notice in the *Gazette*, within any specified district or region of any local authority or within any specified part of New Zealand, or to any specified class or classes of persons.
@@ -18495,6 +18880,8 @@ All rents, royalties, and other sums of money which the holders of resource cons
 
 - (a) generally within New Zealand or to those areas of New Zealand specified in the regulations:
 - (b) generally to rules or resource consents, or to rules or resource consents made by the consent authorities specified in the regulations.
+
+(2E) Regulations may be made under [section 360(1)(hm)](#DLM239372) only on the Minister's recommendation. Before making the recommendation, the Minister must have regard to the intent of such regulations, which is to require requests for direct referral to be granted for proposals of a significant economic scale.
 
 (3) All regulations made under subsection (1)(g) that are still in force on the day that is 5 years after the date of commencement of this Act shall expire at the close of that day.
 
@@ -18524,11 +18911,14 @@ All rents, royalties, and other sums of money which the holders of resource cons
 - Section 360(1)(hh): inserted, on 17 December 1997, by [section 60(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 360(1)(hi): inserted, on 10 August 2005, by [section 127](../2005/87-resource-management-amendment-act-2005.md#DLM360633) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 360(1)(hj): inserted, on 1 October 2009, by [section 147(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218789) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 360(1)(hk): inserted, on 1 October 2009, by [section 147(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218789) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 360(1)(hk): replaced, on 4 September 2013, by [section 62(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463574) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 360(1)(hl): inserted, on 4 September 2013, by [section 62(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463574) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 360(1)(hm): inserted, on 4 September 2013, by [section 62(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463574) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 360(2A): inserted, on 1 February 1995, by [section 26(3)](../1994/105-resource-management-amendment-act-1994.md#DLM341427) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 360(2B): inserted, on 1 February 1995, by [section 26(3)](../1994/105-resource-management-amendment-act-1994.md#DLM341427) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 360(2C): inserted, on 17 December 1997, by [section 60(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 360(2D): inserted, on 17 December 1997, by [section 60(3)](../1997/104-resource-management-amendment-act-1997.md#DLM421771) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 360(2E): inserted, on 4 September 2013, by [section 62(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463574) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 360(4): inserted, on 1 October 2009, by [section 147(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218789) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -18580,7 +18970,8 @@ All rents, royalties, and other sums of money which the holders of resource cons
     - (A) any national policy statement; and
     - (B) any New Zealand coastal policy statement; and
     - (C) any regional policy statement; and
-  - (iv) the regional coastal plan as amended by the proposed regulations will not duplicate or conflict with any national environmental standard.
+  - (iv) the regional coastal plan as amended by the proposed regulations will not duplicate or conflict with any national environmental standard; and
+- (d) has prepared an evaluation report for the proposed regulations in accordance with [section 32](#DLM232582) and had particular regard to that report when deciding whether to recommend the making of the regulations.
 
 (3) For the purposes of subsection (2)(b)(iv), the Minister of Aquaculture must—
 
@@ -18595,6 +18986,8 @@ All rents, royalties, and other sums of money which the holders of resource cons
 <details><summary>Amendment history</summary>
 
 - Section 360B: inserted, on 1 October 2011, by [section 57](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959934) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 360B(2)(c)(iv): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 82(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463709) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 360B(2)(d): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 82(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463709) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -19519,12 +19912,12 @@ in respect of any determination of any application or of the determination of an
 
 (1) Where an application to which [section 389(1)](#DLM239887) applies has, before the commencement of this Act, been publicly notified or advertised in accordance with the enactment under which the application was made—
 
-- (a) the application shall not be notified under [sections 95 to 95F](#DLM234326); and
+- (a) the application shall not be notified under [sections 95 to 95G](#DLM234326); and
 - (b) any objection or submission in respect of the application that has been or is made in accordance with that public notification or advertisement, and which has not been withdrawn, shall be deemed to be a submission made under [section 96](#DLM234329)—
 
 but otherwise the provisions of this Act shall apply in respect of the application.
 
-(2) Where the enactment under which the application to which [section 389(1)](#DLM239887) applies did not require the application to be publicly notified or advertised, the application shall not be notified under [sections 95 to 95F](#DLM234326); but otherwise the provisions of this Act shall apply in respect of the application.
+(2) Where the enactment under which the application to which [section 389(1)](#DLM239887) applies did not require the application to be publicly notified or advertised, the application shall not be notified under [sections 95 to 95G](#DLM234326); but otherwise the provisions of this Act shall apply in respect of the application.
 
 (3) The granting or declining of an application to which [section 389(1)](#DLM239887) applies—
 
@@ -19534,7 +19927,9 @@ but otherwise the provisions of this Act shall apply in respect of the applicati
 <details><summary>Amendment history</summary>
 
 - Section 390C: inserted, on 7 July 1993, by [section 181](../1993/65-resource-management-amendment-act-1993.md#DLM303711) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 390C(1)(a): amended, on 4 September 2013, by [section 63](../2013/63-resource-management-amendment-act-2013.md#DLM5463575) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 390C(1)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 390C(2): amended, on 4 September 2013, by [section 63](../2013/63-resource-management-amendment-act-2013.md#DLM5463575) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 390C(2): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -19618,7 +20013,7 @@ then the consent authority may grant a discharge permit to the approval holder u
 
 (2) Where the provisions of subsection (1) are satisfied, the consent authority shall determine the application in accordance with the following provisions:
 
-- (a) the application shall not be notified under [sections 95 to 95F](#DLM234326); and
+- (a) the application shall not be notified under [sections 95 to 95G](#DLM234326); and
 - (b) the consent authority shall not hold a hearing in terms of [section 100](#DLM234343) to determine the application; and
 - (c) any discharge permit granted under this section shall expire 1 year after the date on which it commences; and
 - (d) in all other respects the application shall be determined by the consent authority in accordance with the provisions of this Act.
@@ -19626,6 +20021,7 @@ then the consent authority may grant a discharge permit to the approval holder u
 <details><summary>Amendment history</summary>
 
 - Section 391A: inserted, on 7 July 1993, by [section 182](../1993/65-resource-management-amendment-act-1993.md#DLM303712) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 391A(2)(a): amended, on 4 September 2013, by [section 64](../2013/63-resource-management-amendment-act-2013.md#DLM5463576) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 391A(2)(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -19662,7 +20058,7 @@ then the application shall be deemed to be an application for a coastal permit f
   - (ii) before the date of commencement of this Act, under section 33 or section 102A or section 110 of the Town and Country Planning Act 1977, a consent relating to the harbour works the subject of the application has been granted or has been sought but has not been determined at that date; or
   - (iii) the harbour works the subject of the application are, at the date of commencement of this Act, a permitted use under the provisions of any operative maritime planning scheme under the Town and Country Planning Act 1977 or under any proposed variation, change, or review of any operative maritime planning scheme under that Act which, at the date of commencement of this Act, has been publicly notified—
 
-  the application shall not be notified under [sections 95 to 95F](#DLM234326); and
+  the application shall not be notified under [sections 95 to 95G](#DLM234326); and
 
 - (f) notwithstanding paragraph (e), where the harbour works the subject of any such application are a restricted coastal activity (including a restricted coastal activity the subject of a direction in accordance with [section 372](#DLM239824)), the provisions of [sections 117 to 119A](#DLM234875) shall apply except that the application shall not be notified and the Minister of Conservation shall be the only person who may make a submission on the application.
 
@@ -19689,6 +20085,7 @@ then, notwithstanding anything in this Act, the Governor-General may vest the la
 
 - Section 393(1)(b): amended, on 7 July 1993, by [section 184(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 393(1)(e): replaced, on 7 July 1993, by [section 184(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 393(1)(e): amended, on 4 September 2013, by [section 65](../2013/63-resource-management-amendment-act-2013.md#DLM5463577) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 393(1)(e): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 393(1)(f): inserted, on 7 July 1993, by [section 184(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 393(4): inserted, on 7 July 1993, by [section 184(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303714) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -20054,7 +20451,7 @@ Where an application for approval of a scheme plan of subdivision has been made 
 
 (3) For the purposes of this section and [sections 410](#DLM240379) and [411](#DLM240380), **development** has the same meaning as in [section 271A](../1974/66-local-government-act-1974.md#DLM419984) of the Local Government Act 1974 before its repeal by this Act.
 
-(4) Where a district plan or proposed district plan has been deemed to be constituted by [section 373](#DLM239827) and a provision, expressly or by implication and whether or not subject to conditions, of that plan or proposed plan authorised a development without further consent or approval from the former consent authority being required, then, notwithstanding [section 374(3)(a)](#DLM239831), such a development is deemed to be a controlled activity only for the purposes of subsections (1) and (2), and any application for a land use consent to which this subsection applies shall not be notified under [sections 95 to 95F](#DLM234326).
+(4) Where a district plan or proposed district plan has been deemed to be constituted by [section 373](#DLM239827) and a provision, expressly or by implication and whether or not subject to conditions, of that plan or proposed plan authorised a development without further consent or approval from the former consent authority being required, then, notwithstanding [section 374(3)(a)](#DLM239831), such a development is deemed to be a controlled activity only for the purposes of subsections (1) and (2), and any application for a land use consent to which this subsection applies shall not be notified under [sections 95 to 95G](#DLM234326).
 
 (5) This section shall cease to have effect in a district on the date that the proposed district plan for the district becomes operative, not being a proposed district plan constituted under [section 373](#DLM239827).
 
@@ -20063,6 +20460,7 @@ Where an application for approval of a scheme plan of subdivision has been made 
 - Section 409(1): amended, on 17 December 1997, by [section 65](../1997/104-resource-management-amendment-act-1997.md#DLM421777) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 409(2A): inserted, on 7 July 1993, by [section 194(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303724) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 409(4): inserted, on 7 July 1993, by [section 194(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303724) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 409(4): amended, on 4 September 2013, by [section 66](../2013/63-resource-management-amendment-act-2013.md#DLM5463578) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 409(4): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 409(5): inserted, on 7 July 1993, by [section 194(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303724) of the Resource Management Amendment Act 1993 (1993 No 65).
 
@@ -20888,6 +21286,30 @@ Except as expressly provided in this Act, nothing in this Act shall affect the r
 
 All charges fixed by special order made under section 24K of the Water and Soil Conservation Act 1967 in respect of the financial year ending with 30 June 1992 may be collected as if that Act had not been repealed by this Act.
 
+<a id="DLM5600405"></a>
+
+## Part 16 Transitional provisions for amendments made on or after commencement of Resource Management Amendment Act 2013
+
+<details><summary>Amendment history</summary>
+
+- Part 16: inserted, on 4 September 2013, by [section 67](../2013/63-resource-management-amendment-act-2013.md#DLM5463579) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="DLM5600406"></a>
+
+#### 434 Transitional provisions for amendments made on or after commencement of Resource Management Amendment Act 2013
+
+(1) The transitional provisions set out in [Schedule 12](#DLM242515) have effect for the purposes of this Act.
+
+(2) The provisions relate to amendments made to this Act on or after the commencement of the [Resource Management Amendment Act 2013](../2013/63-resource-management-amendment-act-2013.md#DLM4921601).
+
+<details><summary>Amendment history</summary>
+
+- Section 434: inserted, on 4 September 2013, by [section 67](../2013/63-resource-management-amendment-act-2013.md#DLM5463579) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
 <a id="DLM240686"></a>
 
 ## Schedule 1 Preparation, change, and review of policy statements and plans
@@ -21088,7 +21510,10 @@ A local authority is not required to comply with [clause 3](#DLM240695) to the e
 
 #### 5 Public notice and provision of document to public bodies
 
-(1) A local authority that has prepared a proposed policy statement or plan shall publicly notify it.
+(1) A local authority that has prepared a proposed policy statement or plan must—
+
+- (a) prepare an evaluation report for the proposed policy statement or plan in accordance with [section 32](#DLM232582) and have particular regard to that report when deciding whether to proceed with the statement or plan; and
+- (b) publicly notify the proposed policy statement or plan if the local authority decides to proceed with the policy statement or plan.
 
 (1A) A territorial authority shall, not earlier than 60 working days before public notification or later than 10 working days after public notification of its plan, either—
 
@@ -21130,7 +21555,7 @@ and shall send a copy of the public notice to any other person who, in the terri
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 5(1): replaced, on 7 July 1993, by [section 211(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303744) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 5(1): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 83](../2013/63-resource-management-amendment-act-2013.md#DLM5463710) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Schedule 1 clause 5(1A): inserted, on 7 July 1993, by [section 211(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303744) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 5(1A)(a): amended, on 1 October 2009, by [section 149(7)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 5(1A)(a): amended, on 7 July 2004, by [section 13](../2004/66-local-government-rating-amendment-act-2004.md#DLM304049) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
@@ -21327,6 +21752,7 @@ Where submissions are made but no person indicates they wish to be heard, or the
 - (a) must include the reasons for accepting or rejecting the submissions and, for that purpose, may address the submissions by grouping them according to—
   - (i) the provisions of the proposed statement or plan to which they relate; or
   - (ii) the matters to which they relate; and
+- (ab) must include a further evaluation of the proposed policy statement or plan undertaken in accordance with [section 32AA](#DLM5602511); and
 - (b) may include—
   - (i) matters relating to any consequential alterations necessary to the proposed statement or plan arising from the submissions; and
   - (ii) any other matter relevant to the proposed statement or plan arising from the submissions.
@@ -21335,6 +21761,7 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 (4) The local authority must—
 
+- (aaa) have particular regard to the further evaluation undertaken in accordance with subclause (2)(ab) when making its decision; and
 - (a) give its decision no later than 2 years after notifying the proposed policy statement or plan under [clause 5](#DLM241213); and
 - (b) publicly notify the decision within the same time.
 
@@ -21343,6 +21770,8 @@ Where submissions are made but no person indicates they wish to be heard, or the
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 10: replaced, on 1 October 2009, by [section 149(9)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 10(2)(ab): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 84(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463711) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Schedule 1 clause 10(4)(aaa): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 84(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463711) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -21676,13 +22105,14 @@ A local authority may amend, without using the process in this schedule, an oper
 
 #### 22 Form of request
 
-(1) A request made under [clause 21](#DLM241515) shall be made to the appropriate local authority in writing and shall explain the purpose of, and reasons for, the proposed plan or change to a policy statement or plan and contain an evaluation under [section 32](#DLM232582) for any objectives, policies, rules, or other methods proposed.
+(1) A request made under [clause 21](#DLM241515) shall be made to the appropriate local authority in writing and shall explain the purpose of, and reasons for, the proposed plan or change to a policy statement or plan and contain an evaluation report prepared in accordance with [section 32](#DLM232582) for the proposed plan or change.
 
 (2) Where environmental effects are anticipated, the request shall describe those effects, taking into account the provisions of [Schedule 4](#DLM242008), in such detail as corresponds with the scale and significance of the actual or potential environmental effects anticipated from the implementation of the change, policy statement, or plan.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 22: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 22(1): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 85](../2013/63-resource-management-amendment-act-2013.md#DLM5463712) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Schedule 1 clause 22(1): amended, on 1 August 2003, by [section 92(13)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
@@ -21746,6 +22176,11 @@ As a result of further or additional information, commissioned reports, or other
 
 whichever is the latest, decide under which of subclauses (2), (3), and (4), or a combination of subclauses (2) and (4), the request shall be dealt with.
 
+(1A) The local authority must have particular regard to the evaluation report prepared for the proposed plan or change in accordance with [clause 22(1)](#DLM241518)—
+
+- (a) when making a decision under subclause (1); and
+- (b) when dealing with the request under subclause (2), (3), or (4).
+
 (2) The local authority may either—
 
 - (a) adopt the request, or part of the request, as if it were a proposed policy statement or plan made by the local authority itself and, if it does so,—
@@ -21773,6 +22208,7 @@ whichever is the latest, decide under which of subclauses (2), (3), and (4), or 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 25: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 25(1A): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 86](../2013/63-resource-management-amendment-act-2013.md#DLM5463713) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Schedule 1 clause 25(2): replaced, on 17 December 1997, by [section 72](../1997/104-resource-management-amendment-act-1997.md#DLM421787) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Schedule 1 clause 25(2)(a)(iii): amended, on 1 October 2009, by [section 149(16)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 25(2A): inserted, on 1 October 2009, by [section 149(17)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -21862,7 +22298,10 @@ Where a local authority accepts the request or part of the request under [clause
 
 (3) The person who made the request has the right to appear before the local authority under [clause 8B](#DLM241231).
 
-(4) After considering a plan or change, the local authority may decline, approve, or approve with modifications, the plan or change, and shall give reasons for its decision.
+(4) After considering a plan or change, undertaking a further evaluation of the plan or change in accordance with [section 32AA](#DLM5602511), and having particular regard to that evaluation, the local authority—
+
+- (a) may decline, approve, or approve with modifications the plan or change; and
+- (b) must give reasons for its decision.
 
 (5) In addition to those persons covered by [clause 11](#DLM241247), the local authority shall serve a copy of its decision on the person who made the request under [clause 21](#DLM241515).
 
@@ -21880,6 +22319,7 @@ Where a local authority accepts the request or part of the request under [clause
 - Schedule 1 clause 29(1): amended, on 1 October 2009, by [section 149(18)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 29(1A): inserted, on 1 October 2009, by [section 149(19)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 29(1B): inserted, on 1 October 2009, by [section 149(19)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Schedule 1 clause 29(4): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 87](../2013/63-resource-management-amendment-act-2013.md#DLM5463714) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Schedule 1 clause 29(6): amended, on 1 August 2003, by [section 92(14)(a)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Schedule 1 clause 29(6): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Schedule 1 clause 29(7): amended, on 1 August 2003, by [section 92(14)(b)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -23441,15 +23881,128 @@ Waitaha Claims Settlement Act 2013
 
 <a id="DLM242515"></a>
 
-## Schedule 12 Adverse effects assessment and report and controls in relation to a recognised customary activity
+## Schedule 12 Transitional provisions for amendments made on or after commencement of Resource Management Amendment Act 2013
 
-[ss 17A](#DLM232508), [17B](#DLM232510)
+[s 434](#DLM5600406)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Schedule 12: replaced, on 4 September 2013, by [section 68](../2013/63-resource-management-amendment-act-2013.md#DLM5463582) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
+
+<a id="DLM5600407"></a>
+
+#### 1 Interpretation
+
+In this schedule, **amendment Act** means the [Resource Management Amendment Act 2013](../2013/63-resource-management-amendment-act-2013.md#DLM4921601), which amends this Act.
+
+<a id="DLM5600409"></a>
+
+#### 2 Existing section 32 applies to some proposed policy statements and plans
+
+If [Part 2](../2013/63-resource-management-amendment-act-2013.md#DLM5463902) of the amendment Act comes into force on or after the date of the last day for making further submissions on a proposed policy statement or plan (as publicly notified in accordance with [clause 7(1)(d)](#DLM241223) of Schedule 1), the further evaluation for that proposed policy statement or plan must be undertaken as if Part 2 had not come into force.
+
+<a id="DLM5600410"></a>
+
+#### 3 National policy statements
+
+An amendment made by the amendment Act applies to a national policy statement whether the statement was issued before or after the commencement of the amendment.
+
+<a id="DLM5600411"></a>
+
+#### 4 Existing rules providing for protection of trees
+
+(1) An existing rule or part of a rule in a district plan or proposed district plan that complied with [section 76(4A)](#DLM233685) immediately before its amendment by the amendment Act is revoked, without further authority than this section, on the day that is 24 months after the date on which [Part 1](../2013/63-resource-management-amendment-act-2013.md#DLM5463901) of the amendment Act comes into force.
+
+(2) Subclause (1) applies unless the rule or part of the rule complies with [section 76(4A) and (4B)](#DLM233685) as inserted by the amendment Act.
+
+<a id="DLM5600412"></a>
+
+#### 5 Certain new rules providing for protection of trees may take effect once plan change notified
+
+(1) Subclause (2) applies if, before the date referred to in [clause 4(1)](#DLM5600411),—
+
+- (a) a territorial authority has made a rule, or amended a rule, so that it complies with [section 76(4A) and (4B)](#DLM233685) as inserted by the amendment Act; and
+- (b) the rule has not yet taken effect; but
+- (c) the proposed plan or change containing the rule has been notified.
+
+(2) The rule has legal effect on and from the date referred to in [clause 4(1)](#DLM5600411).
+
+<a id="DLM5600413"></a>
+
+#### 6 Proposals of national significance
+
+(1) Subclause (2) relates to the following amendments made by the amendment Act (which relate to proposals of national significance):
+
+- (a) the amendments to [sections 29](#DLM232556) and [39](#DLM233065) and to [Part 6AA](#DLM2418625) (sections 140 to 149ZE):
+- (b) the amendment to [section 32A](#DLM232591) made by [section 6](../2013/63-resource-management-amendment-act-2013.md#DLM5463505) of the amendment Act:
+- (c) the amendment that inserts [section 42A(1) and (1AA)](#DLM233096).
+
+(2) The amendments apply to any matter—
+
+- (a) whether it was lodged with a local authority or the EPA, or initiated by a local authority, before or after the commencement of the amendments; and
+- (b) whether it was referred to or prepared by a board of inquiry before or after the commencement of the amendments.
+
+(3) However, if a request for the Minister to call in a matter was made before the commencement of the amendment that inserts [section 142(6A)](#DLM235402), the request must be determined as if the amendment had not been made.
+
+<a id="DLM5600414"></a>
+
+#### 7 Notices of requirement
+
+(1) This clause relates to an amendment made by the amendment Act that affects a requirement for a designation or heritage order.
+
+(2) The requirement must be determined as if the amendment had not been made if, immediately before the commencement of the amendment,—
+
+- (a) 1 or more of the following had occurred:
+  - (i) a notice of the requirement had been given under [section 168(1) or (2)](#DLM236221) or [189(1)](#DLM236720):
+  - (ii) the territorial authority had resolved to publicly notify the requirement under [section 168A(1)](#DLM236227):
+  - (iii) the territorial authority had given notice of the requirement under [section 189A(1)](#DLM236722):
+  - (iv) a requiring authority had given notice of the requirement, and the requirement was for a modified designation, under [clause 4](#DLM241208) of Schedule 1:
+  - (v) the territorial authority had decided to include the requirement in its proposed district plan under [clause 4](#DLM241208) of Schedule 1; but
+- (b) the requirement had not proceeded to the stage at which no further appeal was possible.
+
+(3) Subclauses (1) and (2) also apply as if a requirement to alter a designation or heritage order were a requirement for a designation or heritage order.
+
+(4) This clause is subject to [clause 6](#DLM5600413).
+
+<a id="DLM5600415"></a>
+
+#### 8 Applications and matters
+
+(1) Subclause (3) applies to anything specified in subclause (2) that, immediately before the commencement of an amendment made by the amendment Act,—
+
+- (a) had been lodged with or initiated by a local authority or a Minister; but
+- (b) had not proceeded to the stage at which no further appeal was possible.
+
+(2) The things referred to in subclause (1) are—
+
+- (a) an application for a resource consent (or anything treated by this Act as if it were an application for a resource consent):
+- (b) any other matter in relation to a resource consent (or in relation to anything treated by this Act as if it were a resource consent):
+- (c) an application for a water conservation order under [section 201(1)](#DLM236755):
+- (d) an application to revoke or amend a water conservation order under [section 216(2)](#DLM236781):
+- (e) an application or a proposal to vary or cancel an instrument creating an esplanade strip under [section 234(1) or (3)](#DLM237263):
+- (f) a matter of creating an esplanade strip by agreement under [section 235(1)](#DLM237266).
+
+(3) The application or matter must be determined as if the amendment had not been made.
+
+(4) This clause is subject to [clauses 6](#DLM5600413) and [7](#DLM5600414).
+
+(5) This clause does not apply to an amendment made by [Part 2](../2013/63-resource-management-amendment-act-2013.md#DLM5463902) of the amendment Act.
+
+<a id="DLM5600416"></a>
+
+#### 9 Enforcement proceedings
+
+(1) This clause relates to the amendment made by the amendment Act to [section 318](#DLM238548) (which relates to the right to be heard in proceedings for an application for an enforcement order).
+
+(2) If an application was made for an enforcement order before the commencement of the amendment, the application must be determined as if the amendment had not been made.
+
+<a id="DLM5600417"></a>
+
+#### 10 Return of property
+
+The insertion of [section 336](#DLM239034) by the amendment Act is to be treated as having commenced on 1 October 2012 and section 336 is to be treated as having had continuous effect despite [section 300(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137070) of the Search and Surveillance Act 2012.
 
 **Resource Management Amendment Act 2003**
 
@@ -23907,6 +24460,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Management Amendment Act 2013 (2013 No 63): [Parts 1](../2013/63-resource-management-amendment-act-2013.md#DLM5463901), [2](../2013/63-resource-management-amendment-act-2013.md#DLM5463902)
 
 Waitaha Claims Settlement Act 2013 (2013 No 38): [section 40](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732523)
 
