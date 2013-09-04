@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 4 September 2013
 
 **Assent:** 17 July 1987
 
@@ -1069,13 +1069,31 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 **minutes**, in relation to any meeting of any local authority, means any minutes or other record of the proceedings of any such meeting.
 
+(1A) Despite subsection (1), **meeting**, in relation to a local authority that is a board of inquiry or special tribunal given authority to conduct hearings under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) or [202](../1991/69-resource-management-act-1991.md#DLM236756) of the Resource Management Act 1991, is limited to any hearing that the board or tribunal holds under [section 149L](../1991/69-resource-management-act-1991.md#DLM2417780) or [206](../1991/69-resource-management-act-1991.md#DLM236760) of that Act.
+
 (2) For the avoidance of doubt, it is hereby declared that any meeting of a local authority or of any committee or subcommittee of a local authority, at which no resolutions or decisions are made is not a meeting for the purposes of this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 45(1) **meeting**: amended, on 1 October 1991, by section 3(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 - Section 45(1) **meeting** paragraph (a): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 45(1A): inserted, on 4 September 2013, by [section 4](../2013/65-local-government-official-information-and-meetings-amendment-act-2013.md#DLM5464208) of the Local Government Official Information and Meetings Amendment Act 2013 (2013 No 65).
 - Section 45(2): added, on 1 October 1991, by section 3(2) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
+
+</details>
+
+<a id="DLM5601409"></a>
+
+#### 45A Application of this Part to certain local authorities
+
+The only provisions of this Part that apply to the following local authorities are [sections 48](#DLM123095) and [53](#DLM123608):
+
+- (a) a board of inquiry given authority to conduct hearings under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) of the Resource Management Act 1991; and
+- (b) a special tribunal given authority to conduct hearings under [section 202](../1991/69-resource-management-act-1991.md#DLM236756) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: inserted, on 4 September 2013, by [section 5](../2013/65-local-government-official-information-and-meetings-amendment-act-2013.md#DLM5464210) of the Local Government Official Information and Meetings Amendment Act 2013 (2013 No 65).
 
 </details>
 
@@ -1375,6 +1393,20 @@ The Governor-General may from time to time, by Order in Council, make regulation
 (1) The enactments specified in [Schedule 4](#DLM123655) are hereby repealed.
 
 (2) The Orders in Council specified in [Schedule 5](#DLM123658) are hereby revoked.
+
+<a id="DLM5601417"></a>
+
+#### 59 Transitional provisions for amendments made on or after commencement of Local Government Official Information and Meetings Amendment Act 2013
+
+(1) The transitional provisions set out in [Schedule 6](#DLM5601421) have effect for the purposes of this Act.
+
+(2) The provisions relate to amendments made to this Act on or after the commencement of the [Local Government Official Information and Meetings Amendment Act 2013](../2013/65-local-government-official-information-and-meetings-amendment-act-2013.md#DLM5464202).
+
+<details><summary>Amendment history</summary>
+
+- Section 59: inserted, on 4 September 2013, by [section 6](../2013/65-local-government-official-information-and-meetings-amendment-act-2013.md#DLM5464212) of the Local Government Official Information and Meetings Amendment Act 2013 (2013 No 65).
+
+</details>
 
 <a id="DLM123616"></a>
 
@@ -1796,6 +1828,30 @@ The general subject of each matter to be considered while the public is excluded
 
 #### Public Bodies Meetings Order 1979 (SR 1979/215)
 
+<a id="DLM5601421"></a>
+
+## Schedule 6 Transitional provisions for amendments made on or after commencement of Local Government Official Information and Meetings Amendment Act 2013
+
+[s 59](#DLM5601417)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: inserted, on 4 September 2013, by [section 7](../2013/65-local-government-official-information-and-meetings-amendment-act-2013.md#DLM5464214) of the Local Government Official Information and Meetings Amendment Act 2013 (2013 No 65).
+
+</details>
+
+<a id="DLM5601422"></a>
+
+#### 1 Interpretation
+
+In this schedule, **amendment Act** means the [Local Government Official Information and Meetings Amendment Act 2013](../2013/65-local-government-official-information-and-meetings-amendment-act-2013.md#DLM5464202), which amends this Act.
+
+<a id="DLM5601424"></a>
+
+#### 2 Application of amendments to boards of inquiry and special tribunals
+
+The amendments made by the amendment Act apply to a board of inquiry appointed under [section 149J](../1991/69-resource-management-act-1991.md#DLM2417778) of the Resource Management Act 1991, or to a special tribunal appointed under [section 202](../1991/69-resource-management-act-1991.md#DLM236756) of that Act, whether appointed before or after the commencement of the amendments.
+
 **Reprints notes**
 
 ### 1 General
@@ -1811,6 +1867,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government Official Information and Meetings Amendment Act 2013](../2013/65-local-government-official-information-and-meetings-amendment-act-2013.md#DLM5464202) (2013 No 65)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
