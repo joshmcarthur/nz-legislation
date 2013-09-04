@@ -9,17 +9,17 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 2013
+**Version as at:** 4 September 2013
 
 **Assent:** 24 October 1957
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -2950,12 +2950,13 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 - (a) the defendant must be brought before the Registrar:
 - (b) the defendant is bailable as of right:
 - (c) [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011 and [Part 3](../2000/38-bail-act-2000.md#DLM68938) of the Bail Act 2000 apply with any necessary modifications as if the appearance before the Registrar constituted part of the hearing of a charge:
-- (d) for the purpose of any bail application by the defendant, if the defendant cannot practicably be brought immediately before the Registrar, a District Court Judge, or a Community Magistrate, then a Police employee or a bailiff may take the bail bond of the defendant and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
+- (d) for the purpose of any bail application by the defendant, if the defendant cannot practicably be brought immediately before the Registrar, a District Court Judge, or a Community Magistrate, then a Police employee or a bailiff may grant bail to the defendant, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 88AB: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 88AB(c): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 88AB(d): replaced, on 4 September 2013, by [section 45(2)](../2013/66-bail-amendment-act-2013.md#DLM4869227) of the Bail Amendment Act 2013 (2013 No 66).
 
 </details>
 
@@ -2969,12 +2970,13 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 - (b) if the defendant is brought before the Registrar, the Registrar must appoint a time and place for the defendant to appear before a District Court Judge or Community Magistrate:
 - (c) the defendant is bailable as of right:
 - (d) [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011 and [Part 3](../2000/38-bail-act-2000.md#DLM68938) of the Bail Act 2000 apply with any necessary modifications as if the appearance before the Registrar or a District Court Judge or Community Magistrate constituted part of the hearing of a charge:
-- (e) if the defendant cannot practicably be brought immediately before a District Court Judge or Community Magistrate or the Registrar, then a Police employee or a bailiff may take the bail bond of the defendant and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
+- (e) if the defendant cannot practicably be brought immediately before the Registrar, a District Court Judge, or a Community Magistrate, then a Police employee or a bailiff may grant bail to the defendant, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 88AC: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 88AC(d): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 88AC(e): replaced, on 4 September 2013, by [section 45(3)](../2013/66-bail-amendment-act-2013.md#DLM4869227) of the Bail Amendment Act 2013 (2013 No 66).
 
 </details>
 
@@ -7544,50 +7546,23 @@ The purpose of this Act is to facilitate the monitoring of compliance with the l
 - (a) before 18 April 2012; or
 - (b) on or after that date on an application made before that date.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Summary Proceedings Act 1957. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Proceedings Act 1957 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Bail Amendment Act 2013 (2013 No 66): [section 45](../2013/66-bail-amendment-act-2013.md#DLM4869227)
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
