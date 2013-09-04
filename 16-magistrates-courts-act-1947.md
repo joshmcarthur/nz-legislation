@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 4 September 2013
 
 **Assent:** 24 October 1947
 
@@ -2479,7 +2479,7 @@ the order shall not be enforced by committal, but a Judge or a Registrar may iss
 - (a) the judgment debtor shall be brought before a Judge or a Registrar as soon as possible for the purpose of commencing or continuing the examination:
 - (b) the judgment debtor shall be bailable as of right:
 - (c) [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011 and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 shall apply with any necessary modifications as if any such appearance at the examination before a Judge or Registrar constituted part of the hearing of a charge, and as if references in those provisions to a court included references to a Judge or Registrar:
-- (d) if the judgment debtor cannot practicably be brought immediately before a Judge or a Registrar, any Police employee or any bailiff may take the bail bond of the judgment debtor, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a constable under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
+- (d) if the judgment debtor cannot practically be brought immediately before a Judge or a Registrar, then a Police employee or bailiff may grant bail to the judgment debtor, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
 
 1957 No 87 [s 88](../1957/87-summary-proceedings-act-1957.md#DLM312264); 1987 No 165 [s 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235)
 
@@ -2489,8 +2489,7 @@ the order shall not be enforced by committal, but a Judge or a Registrar may iss
 - Section 84C(1): amended, on 10 April 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
 - Section 84C(2)(c): amended, on 1 July 2013, by [section 6(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 84C(2)(c): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 84C(2)(d): substituted, on 10 April 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
-- Section 84C(2)(d): amended, on 1 July 2013, by [section 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+- Section 84C(2)(d): replaced, on 4 September 2013, by [section 43(2)](../2013/66-bail-amendment-act-2013.md#DLM4869225) of the Bail Amendment Act 2013 (2013 No 66).
 
 </details>
 
@@ -2856,7 +2855,7 @@ the court may, on the application of the judgment creditor, order the respondent
 
 - (a) the judgment debtor shall be bailable as of right:
 - (b) [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011 and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 shall apply, with such modifications as may be necessary, as if the application under subsection (1) was the hearing of a charge:
-- (c) if the judgment debtor cannot practicably be brought immediately before a Judge or a Registrar, any Police employee or any bailiff may take the bail bond of the judgment debtor, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply with any necessary modifications as if the bail bond were taken by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
+- (c) if the judgment debtor cannot practically be brought immediately before a Judge or a Registrar, then a Police employee or bailiff may grant bail to the judgment debtor, and [Parts 1 to 3](../2000/38-bail-act-2000.md#DLM68901) of the Bail Act 2000 apply, with any necessary modifications, as if the bail were granted by a Police employee under [section 21(1)](../2000/38-bail-act-2000.md#DLM68931) of that Act.
 
 (7) An order made under subsection (1) shall have effect as if the judgment debtor, following conviction, had been sentenced to community work, and the relevant provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002, with any necessary modifications, shall apply accordingly.
 
@@ -2874,8 +2873,7 @@ the court may, on the application of the judgment creditor, order the respondent
 - Section 84O(1): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 84O(6)(b): amended, on 1 July 2013, by [section 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 84O(6)(b): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 84O(6)(c): substituted, on 10 April 2006, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/8-district-courts-amendment-act-2006.md) of the District Courts Amendment Act 2006 (2006 No 8).
-- Section 84O(6)(c): amended, on 1 July 2013, by [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+- Section 84O(6)(c): replaced, on 4 September 2013, by [section 43(3)](../2013/66-bail-amendment-act-2013.md#DLM4869225) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 84O(7): amended, on 1 July 2013, by [section 11(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
 - Section 84O(7): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 84O(8): amended, on 1 July 2013, by [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/88-district-courts-amendment-act-no-2-2011.md) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
@@ -4056,6 +4054,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Bail Amendment Act 2013 (2013 No 66): [section 43](../2013/66-bail-amendment-act-2013.md#DLM4869225)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
