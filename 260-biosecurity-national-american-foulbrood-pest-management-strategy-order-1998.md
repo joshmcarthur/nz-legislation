@@ -10,9 +10,9 @@ gazetted: "1998-09-10"
 
 # Biosecurity (National American Foulbrood Pest Management Plan) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/260/en/2012-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/260/en/2013-09-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2012
+**Version as at:** 5 September 2013
 
 **Former title:** Biosecurity (National American Foulbrood Pest Management Strategy) Order 1998
 
@@ -24,9 +24,9 @@ At Wellington this 7th day of September 1998
 
 Present: <br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry for Primary Industries.
 
@@ -92,13 +92,14 @@ Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM
 
 **mailing cage** means a cage used for transporting a queen honey bee and attendant worker honey bees
 
-**moveable-frame hive** means a beehive containing frames in which the combs are built, and where the frames may be separately and easily removed from the beehive for examination without causing damage to the combs.
+**moveable-frame hive** means a beehive from which any frame or comb (as the case may be) that forms part of the beehive may be easily removed for visual inspection without causing damage to that frame or comb.
 
 (2) Unless the context otherwise requires, terms and expressions used in this order have the same meaning as in the Act.
 
 <details><summary>Amendment history</summary>
 
 - Clause 2(1) **authorised person**: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 2(1) **moveable-frame hive**: replaced, on 5 September 2013, by [clause 4](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449507) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
 
 </details>
 
@@ -139,10 +140,7 @@ The organism *Paenibacillus larvae larvae*, also known as *Bacillus larvae*, the
 
 #### 5 Objectives of plan
 
-(1) The primary objective of the plan is to manage American foulbrood to reduce the reported incidence of American foulbrood,—
-
-- (a) during the 4 years beginning on 1 July 1999, by an average of 10% each year of the reported incidence of American foulbrood cases in the year beginning on 1 July 1999; and
-- (b) during the 5 years beginning on 1 July 2003, by an amount sufficient to ensure that the reported incidence of American foulbrood cases in the year beginning on 1 July 2007 is 0.1% or less.
+(1) The primary objective of the plan is to manage American foulbrood so as to reduce the reported incidence of American foulbrood by an average of 5% each year.
 
 (2) The secondary objectives of the plan are—
 
@@ -155,7 +153,7 @@ The organism *Paenibacillus larvae larvae*, also known as *Bacillus larvae*, the
 <details><summary>Amendment history</summary>
 
 - Clause 5 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Clause 5(1): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 5(1): replaced, on 5 September 2013, by [clause 5](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449511) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
 - Clause 5(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -164,11 +162,50 @@ The organism *Paenibacillus larvae larvae*, also known as *Bacillus larvae*, the
 
 #### 6 Management agency
 
-The management agency responsible for implementing the plan is the National Beekeepers' Association of New Zealand Incorporated.
+(1) The management agency responsible for implementing the plan is the National Beekeepers' Association of New Zealand Incorporated.
+
+(2) The management agency must, in implementing the plan, work towards achieving the objectives of the plan.
 
 <details><summary>Amendment history</summary>
 
-- Clause 6: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 6(1): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 6(2): inserted, on 5 September 2013, by [clause 6](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449512) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+
+</details>
+
+<a id="DLM5602106"></a>
+
+#### 6A Overview of obligations of management agency and beekeeper
+
+(1) The management agency's obligations are to—
+
+- (a) implement the plan in accordance with the plan rules ([clauses 6](#DLM258665) and [9](#DLM258668)):
+- (b) work towards achieving the objectives of the plan ([clauses 5](#DLM258663) and [6](#DLM258665)):
+- (c) keep a register of apiaries ([clause 23](#DLM258685)):
+- (d) monitor American foulbrood disease levels ([clause 40](#DLM258905)):
+- (e) audit beekeepers' compliance with their obligations ([clause 40](#DLM258905)):
+- (f) audit the accuracy of statements regarding American foulbrood made in documents required to be submitted to the management agency ([clause 40](#DLM258905)):
+- (g) approve methods of inspection for American foulbrood ([clause 35](#DLM258698)).
+
+(2) A beekeeper's obligations are to—
+
+- (a) ensure that bees owned by that beekeeper are not situated in a place for more than 30 consecutive days except as provided in [clause 15](#DLM258677) (clause 15):
+- (b) comply with requirements to notify a place as an apiary ([clauses 15](#DLM258677) and [17](#DLM258679)):
+- (c) comply with information and notification requirements under [clauses 10](#DLM258670), [17](#DLM258679), [21](#DLM258683), [24](#DLM258686), [27](#DLM258689), and [32](#DLM258695):
+- (d) notify any American foulbrood case to the management agency within 7 days of becoming aware of the case ([clause 26](#DLM258688)):
+- (e) ensure, where American foulbrood is discovered in a beehive owned by that beekeeper, that all honey bees, bee products, and appliances associated with that honey bee colony are destroyed unless otherwise directed ([clause 28](#DLM258690)):
+- (f) ensure that materials associated with American foulbrood are not used and not accessible to honey bees ([clause 29](#DLM258691)):
+- (g) ensure that drugs concealing American foulbrood symptoms are not used in apiaries, honey bees, appliances, or bee products ([clause 14](#DLM258674)):
+- (h) ensure that beehives owned by that beekeeper are inspected for American foulbrood by an authorised person ([clause 32](#DLM258695)).
+
+(3) This clause—
+
+- (a) is an overview of the obligations of the management agency and the beekeeper under this order and is not an exhaustive statement of those obligations:
+- (b) is for guidance only, and if any other provision of this order conflicts with a provision of this clause, the other provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6A: inserted, on 5 September 2013, by [clause 7](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449513) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
 
 </details>
 
@@ -176,11 +213,12 @@ The management agency responsible for implementing the plan is the National Beek
 
 #### 7 Term of plan
 
-The plan remains in force until 30 September 2008.
+The plan remains in force until 1 April 2023.
 
 <details><summary>Amendment history</summary>
 
 - Clause 7 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 7: amended, on 5 September 2013, by [clause 8](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449515) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
 - Clause 7: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -189,13 +227,14 @@ The plan remains in force until 30 September 2008.
 
 #### 8 Powers used to implement plan
 
-(1) The powers conferred on a management agency under [sections 128](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316345), [135](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316371), and [136](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316372) of the Act may be exercised to implement the plan.
+(1) The powers conferred on a management agency under [sections 128](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316345), [131](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316356), [135](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316371), and [136](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316372) of the Act may be exercised to implement the plan.
 
 (2) The powers conferred on an authorised person under [sections 106](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316077), [109](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316083), [119](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316319), [121](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316321), [122](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316331), and [130](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316351) of the Act may be exercised to implement the plan.
 
 <details><summary>Amendment history</summary>
 
 - Clause 8 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 8(1): amended, on 5 September 2013, by [clause 9](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449516) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
 - Clause 8(1): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Clause 8(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
@@ -306,15 +345,13 @@ The plan remains in force until 30 September 2008.
 
 #### 15 Prohibition on keeping bees in place other than apiary
 
-(1) No beekeeper may permit beehives owned by that beekeeper to be situated in a place for more than 30 consecutive days unless—
-
-- (a) the provisions of [clause 16](#DLM258678) apply; or
-- (b) that place has been notified as an apiary, in accordance with [clause 17](#DLM258679), by that beekeeper.
+(1) No beekeeper may permit beehives owned by that beekeeper to be situated in a place for more than 30 consecutive days unless that place has been notified as an apiary, in accordance with [clause 17](#DLM258679), by that beekeeper.
 
 (2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 15(1): replaced, on 5 September 2013, by [clause 10](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449517) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
 - Clause 15(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -323,20 +360,13 @@ The plan remains in force until 30 September 2008.
 
 #### 16 Transitional provision for notification of apiaries
 
-(1) A beekeeper is not obliged to notify the management agency of a place as an apiary if—
-
-- (a) that place was registered as an apiary under the Apiaries Act 1969; and
-- (b) that beekeeper was the person who registered the apiary under the Apiaries Act 1969 or the person who had notified the Registrar of his or her occupancy under section 6(2) of the Apiaries Act 1969; and
-- (c) that beekeeper owned the beehives in that apiary on 1 October 1998 and continues to own those beehives; and
-- (d) where there is more than 1 beehive in that apiary, each beehive owned by the beekeeper is situated 200 metres or less from another beehive owned by the same beekeeper.
-
-(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Clause 16(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 16: revoked, on 5 September 2013, by [clause 11](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449518) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM258679"></a>
 
@@ -349,9 +379,15 @@ The plan remains in force until 30 September 2008.
 
 (2) Where the beehives in a place are owned by more than 1 beekeeper, that place must be notified as a separate apiary by each beekeeper.
 
-(3) The notification of an apiary must be in writing and must include the full name and address of the beekeeper and the number of honey bee colonies in the apiary, the name and initial of the occupier of the place where the apiary is situated, the road name (if any) and address of the place where the apiary is situated, and a written description of the location of the apiary, including a Land Information New Zealand Topographic Map 260 Series grid reference.
+(3) The notification of an apiary must be in writing and must include the full name and address of the beekeeper and the number of honey bee colonies in the apiary, the name and initial of the occupier of the place where the apiary is situated, the road name (if any) and address of the place where the apiary is situated, and a written description of the location of the apiary, including a Land Information New Zealand Topographic Map 260 Series grid reference, or a reference based on the Global Positioning System (GPS).
 
 (4) The notification must state whether the beehives are situated in the apiary for all of the calendar year or for specified months of the calendar year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17(3): amended, on 5 September 2013, by [clause 12](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449519) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+
+</details>
 
 <a id="DLM258680"></a>
 
@@ -399,14 +435,13 @@ The plan remains in force until 30 September 2008.
 (2) Where a beekeeper transfers the ownership of a beehive marked with identification codes, the beekeeper must—
 
 - (a) remove all the identification codes or alter all the identification codes in such as way as to make it clear that identification codes no longer apply to that beehive; and
-- (b) notify the management agency of—
-  - (i) the name and address of the transferee; and
-  - (ii) the alteration or removal of the identification codes.
+- (b) notify the management agency of the name and address of the transferee.
 
 (3) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 21(2)(b): replaced, on 5 September 2013, by [clause 13](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449520) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
 - Clause 21(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -467,28 +502,49 @@ The plan remains in force until 30 September 2008.
 (1) Where—
 
 - (a) 1 or more beehives have been situated for more than 30 consecutive days in a place that has not been notified to the management agency as an apiary; and
-- (b) the provisions of [clause 16](#DLM258678) do not apply; and
+- (b) *\[Revoked\]*
 - (c) an authorised person has complied with subclause (2); and
-- (d) the beekeeper has not notified the management agency of that place as an apiary before the expiry of the time limits in subclause (2)(b) or (c), whichever is the later,—
+- (d) the beekeeper has not notified the management agency of that place as an apiary before the expiry of the time limit in subclause (2)(b),—
 
-an authorised person may destroy the beehives and all honey bees, bee products, and appliances associated with those beehives.
+an authorised person may destroy the beehives and all honey bees, bee products, and appliances associated with those beehives (**associated matter**).
 
 (2) Before action is taken under subclause (1), an authorised person must make reasonable attempts to find the owner of the beehives by—
 
 - (a) making inquiries, including inquiries of the occupier of the place where the beehives are situated; and
-- (b) fixing 1 weatherproof notice to one of the beehives instructing the owner to notify the management agency of that place as an apiary within 30 days of the date of the notice; and
-- (c) publishing a notice in a daily newspaper circulating in the place where the beehives are situated and a notice in the official journal of the management agency; and each notice must include the location of the beehives and an instruction to the owner of the beehives to notify the management agency of that place as an apiary within 30 days of the date of the last publication of that notice.
+- (b) fixing 1 weatherproof notice to one of the beehives instructing the owner to notify the management agency of that place as an apiary within 30 days of the date of the notice.
+- (c) *\[Revoked\]*
+
+(3) An authorised person must maintain records of—
+
+- (a) all beehives and associated matter destroyed under subclause (1); and
+- (b) the actions taken to identify the owner of the beehives and associated matter before their destruction.
+
+<details><summary>Amendment history</summary>
+
+- Clause 25(1): amended, on 5 September 2013, by [clause 14(3)](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449521) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+- Clause 25(1)(b): revoked, on 5 September 2013, by [clause 14(1)](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449521) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+- Clause 25(1)(d): amended, on 5 September 2013, by [clause 14(2)](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449521) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+- Clause 25(2)(b): amended, on 5 September 2013, by [clause 14(4)](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449521) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+- Clause 25(2)(c): revoked, on 5 September 2013, by [clause 14(5)](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449521) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+- Clause 25(3): inserted, on 5 September 2013, by [clause 14(6)](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449521) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+
+</details>
 
 <a id="DLM258688"></a>
 
 #### 26 Notification of American foulbrood
 
-(1) Where an American foulbrood case is discovered in a beehive, the person in charge of the keeping of the honey bees must, within 7 days of becoming aware of the case, notify the management agency and the beekeeper, in writing, of the American foulbrood case.
+(1) Where an American foulbrood case is discovered in a beehive,—
 
-(2) A breach of this rule is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
+- (a) the person in charge of the keeping of the honey bees must, within 7 days of becoming aware of the American foulbrood case, notify the management agency and the beekeeper in writing of the case; and
+- (b) an authorised person must, within 7 days of becoming aware of the American foulbrood case, notify the management agency in writing of the case.
+
+(2) A breach of the rule in subclause (1)(a) is an offence under [section 154N(18)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4759461) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 26(1): replaced, on 5 September 2013, by [clause 15(1)](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449522) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+- Clause 26(2): amended, on 5 September 2013, by [clause 15(2)](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449522) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
 - Clause 26(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -497,7 +553,7 @@ an authorised person may destroy the beehives and all honey bees, bee products, 
 
 #### 27 Annual Disease Return
 
-(1) On or before 1 June in each year, every beekeeper must, for all beehives owned by that beekeeper, complete and send to the management agency an Annual Disease Return.
+(1) On or before 1 June in each year, every beekeeper must, for all beehives owned by that beekeeper, complete and send, whether electronically or otherwise, to the management agency an Annual Disease Return.
 
 (2) An Annual Disease Return must be in the form provided by or obtained from the management agency and must contain—
 
@@ -510,6 +566,7 @@ an authorised person may destroy the beehives and all honey bees, bee products, 
 
 <details><summary>Amendment history</summary>
 
+- Clause 27(1): amended, on 5 September 2013, by [clause 16](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449523) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
 - Clause 27(3): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -669,6 +726,7 @@ Where an authorised person, or person referred to in [clause 32(2)](#DLM258695),
 
 (1) A beekeeper and the management agency may at any time enter into, or amend, a Disease Elimination Conformity Agreement if—
 
+- (aaa) the beekeeper has passed a course in American foulbrood case recognition; and
 - (a) the beekeeper agrees to implement the agreement by ensuring that the persons named in the agreement as the persons responsible for disease management supervise or carry out the procedures and practices specified in that agreement; and
 - (b) the management agency is satisfied—
   - (i) that the practices and procedures set out in the agreement are, if carried out, sufficient to reduce or maintain at zero the overall annual rate of American foulbrood cases in beehives owned by the beekeeper; and
@@ -693,6 +751,12 @@ Where an authorised person, or person referred to in [clause 32(2)](#DLM258695),
 
 (4) The methods specified by a Disease Elimination Conformity Agreement for inspection or sterilisation are not required to be methods approved under [clause 29](#DLM258691) or [clause 35](#DLM258698), but must be methods generally recognised by the scientific community as methods effective in detecting American foulbrood or in sterilising appliances contaminated with American foulbrood.
 
+<details><summary>Amendment history</summary>
+
+- Clause 37(1)(aaa): inserted, on 5 September 2013, by [clause 17](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449524) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+
+</details>
+
 <a id="DLM258902"></a>
 
 #### 38 Amendment of Disease Elimination Conformity Agreement by management agency
@@ -708,7 +772,9 @@ Where an authorised person, or person referred to in [clause 32(2)](#DLM258695),
 
 #### 39 Review of Certificate of Inspection Exemption
 
-(1) The management agency must review each Certificate of Inspection Exemption annually and may at any time revoke it by written notice to a beekeeper given in accordance with subclause (2) if, following consultation with the beekeeper, the management agency is satisfied on reasonable grounds that—
+(1AAA) The management agency must monitor on an annual basis the level of American foulbrood disease in beehives owned by beekeepers holding a Certificate of Inspection Exemption.
+
+(1) The management agency may at any time revoke a Certificate of Inspection Exemption by written notice to a beekeeper given in accordance with subclause (2) if, following consultation with the beekeeper, the management agency is satisfied on reasonable grounds that—
 
 - (a) the beekeeper has breached the Disease Elimination Conformity Agreement; or
 - (b) the overall annual rate of American foulbrood cases is increasing in the beehives owned by that beekeeper.
@@ -717,32 +783,32 @@ Where an authorised person, or person referred to in [clause 32(2)](#DLM258695),
 
 (3) The Disease Elimination Conformity Agreement is cancelled at the time of the revocation.
 
+<details><summary>Amendment history</summary>
+
+- Clause 39(1AAA): inserted, on 5 September 2013, by [clause 18(1)](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449525) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+- Clause 39(1): amended, on 5 September 2013, by [clause 18(2)](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449525) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
+
+</details>
+
 ### Inspections and audits
 
 <a id="DLM258905"></a>
 
 #### 40 Inspections and audits
 
-(1) On or after 1 September each year and on or before 31 May of the following year, the management agency must—
+(1) The management agency must—
 
-- (a) audit beekeepers' compliance with their obligations in accordance with the plan to complete and send to the management agency Annual Disease Returns, Certificates of Inspection, and notifications of American foulbrood cases; and
-- (b) audit the accuracy of the statements regarding American foulbrood made in Annual Disease Returns, Certificates of Inspection, and notifications of American foulbrood cases; and
-- (c) audit beekeepers' compliance with the provisions of [clauses 28](#DLM258690), [29](#DLM258691), and [31](#DLM258693) and the obligations in any applicable Disease Elimination Conformity Agreements, and
-- (d) carry out surveillance of beehives to detect American foulbrood cases; and
-- (e) carry out work, other than the work specified in paragraphs (a), (b), (c), or (d), to enable the management agency to measure the success of the plan in achieving its primary objective.
+- (a) audit a beekeeper's compliance with his or her obligations under this order if the management agency has reasonable grounds to suspect that—
+  - (i) there has been a significant or recurring failure by the beekeeper to comply with any of those obligations; or
+  - (ii) any statement made by the beekeeper in an Annual Disease Return, a Certificate of Inspection, or a notification of an American foulbrood case is inaccurate, misleading, or false in a material particular; and
+- (b) carry out surveillance of beehives to detect American foulbrood; and
+- (c) from time to time carry out work, other than the work specified in paragraphs (a) and (b), to enable the management agency to measure the success of the plan in achieving its primary objective.
 
-(2) In carrying out the matters specified in subclause (1)(b) to (e), the management agency must ensure that a selection of honey bee colonies is inspected based on the results of the actions taken under subclause (3).
-
-(3) In carrying out the matters specified in subclause (1)(b) to (e), the management agency must—
-
-- (a) take samples for spore testing from honey bee colonies and beehives selected in a manner to be determined by the management agency; and
-- (b) carry out statistically significant sampling to verify the statements regarding American foulbrood made in Annual Disease Returns, Certificates of Inspection, and notifications of American foulbrood cases; and
-- (c) analyse the Annual Disease Returns, Certificates of Inspection, notifications of American foulbrood cases, and the results of the spore testing conducted under paragraph (a).
+(2) The management agency may audit a beekeeper's compliance with his or her obligations under this order in any area that, in the management agency's opinion, has a high or persistent incidence of American foulbrood disease.
 
 <details><summary>Amendment history</summary>
 
-- Clause 40(1)(a): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Clause 40(1)(e): amended, on 18 September 2012, pursuant to [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 40: replaced, on 5 September 2013, by [clause 19](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449526) of the Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013 (SR 2013/311).
 
 </details>
 
@@ -780,53 +846,26 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 10 September 1998.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Biosecurity (National American Foulbrood Pest Management Plan) Order 1998. The reprint incorporates all the amendments to the order as at 18 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Biosecurity (National American Foulbrood Pest Management Plan) Order 1998 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013](../2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md#DLM5449500) (SR 2013/311)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
-[Biosecurity (National American Foulbrood Pest Management Strategy) Amendment Order 2003](../2003/284-biosecurity-national-american-foulbrood-pest-management-strategy-amendment.md#DLM220158) (SR 2003/28)
+[Biosecurity (National American Foulbrood Pest Management Strategy) Amendment Order 2003](../2003/284-biosecurity-national-american-foulbrood-pest-management-strategy-amendment.md#DLM220158) (SR 2003/284)
 
 Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md)
