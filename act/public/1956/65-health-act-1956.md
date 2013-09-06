@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2013-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 6 September 2013
 
 **Assent:** 25 October 1956
 
@@ -7523,7 +7523,7 @@ Brucellosis
 
 Creutzfeldt Jakob Disease and other spongiform encephalopathies
 
-*Cronobacter* species
+*Cronobacter*  species
 
 Diphtheria
 
@@ -7548,6 +7548,8 @@ Leptospirosis
 Malaria
 
 Measles
+
+Middle East Respiratory Syndrome
 
 Mumps
 
@@ -7583,6 +7585,7 @@ Yellow fever
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 Section B: amended, on 6 September 2013, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2013/355-infectious-and-notifiable-diseases-order-2013.md#DLM5553706) of the Infectious and Notifiable Diseases Order 2013 (SR 2013/355).
 - Schedule 1 Part 1 Section B: amended, on 13 December 2012, by [clause 3(a)](../../../secondary-legislation/pco-drafted/2012/339-infectious-and-notifiable-diseases-order-2012.md#DLM4865552) of the Infectious and Notifiable Diseases Order 2012 (SR 2012/339).
 - Schedule 1 Part 1 Section B: amended, on 13 December 2012, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2012/339-infectious-and-notifiable-diseases-order-2012.md#DLM4865552) of the Infectious and Notifiable Diseases Order 2012 (SR 2012/339).
 - Schedule 1 Part 1 Section B: amended, on 13 December 2012, by [clause 3(c)](../../../secondary-legislation/pco-drafted/2012/339-infectious-and-notifiable-diseases-order-2012.md#DLM4865552) of the Infectious and Notifiable Diseases Order 2012 (SR 2012/339).
@@ -7663,11 +7666,13 @@ Venereal granuloma
 - (3) plague
 - (4) yellow fever
 - (5) non-seasonal influenza (capable of being transmitted between human beings)
+- (6) Middle East Respiratory Syndrome
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 3: inserted, on 19 December 2006, by [section 4(3)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
-- Schedule 1 Part 3: amended, at 4 pm on 29 April 2009, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2009/113-health-non-seasonal-influenza-order-2009.md#DLM2008606) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
+- Schedule 1 Part 3 item 6: inserted, on 6 September 2013, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2013/355-infectious-and-notifiable-diseases-order-2013.md#DLM5553706) of the Infectious and Notifiable Diseases Order 2013 (SR 2013/355).
+- Schedule 1 Part 3 item 5: inserted, at 4 pm on 29 April 2009, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2009/113-health-non-seasonal-influenza-order-2009.md#DLM2008606) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
 
 </details>
 
@@ -8237,6 +8242,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Infectious and Notifiable Diseases Order 2013](../../../secondary-legislation/pco-drafted/2013/355-infectious-and-notifiable-diseases-order-2013.md#DLM5553700) (SR 2013/355)
 
 Education Amendment Act 2013 (2013 No 34): [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
