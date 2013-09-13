@@ -10,9 +10,9 @@ gazetted: "2011-09-01"
 
 # Education (2012 School Staffing) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/300/en/2011-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/300/en/2013-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 December 2011
+**Version as at:** 13 September 2013
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,11 +22,17 @@ At Wellington this 29th day of August 2011
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (2012 School Staffing) Order 2011: revoked, on 13 September 2013, by [clause 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) of the Education (2014 School Staffing) Order 2013 (SR 2013/314).
+
+</details>
 
 Pursuant to [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -1477,80 +1483,28 @@ The [Education (2010 School Staffing) Order 2009](https://github.com/joshmcarthu
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3969141"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on the day after the date on which it is notified in the *Gazette*, sets limits on the numbers of teachers who may be employed at payrolled schools during the 2012 school year.
-
-The changes, other than minor drafting changes, from the order relating to the 2011 school year are as follows:
-
-- references to kura teina and kura tuakana schools have been removed, as those schools have now been established fully as Kura Kaupapa Maori:
-- a new category of special education students, special education extension students, is included in the order (see *[clauses 6 and 7](#DLM3968446)*), and the roll ranges (in *[clause 26](#DLM3963727)*) and staffing allowances (in *[clause 29](#DLM3963709)*) in respect of those students are adjusted at the same rates as for special education students with high needs:
-- special education students with high or very high needs may also be classified by the Secretary as special education sensory students (see *[clause 6](#DLM3968446)*), and special education staffing allowances for those students are allocated (in *[clause 29](#DLM3963709)*) to Kelston Deaf Education Centre, van Asch Deaf Education Centre, and BLENNZ:
-- the inclusion in *[clause 18](#DLM3963705)* of additional salary units for area schools with a principal grading roll of greater than 1 400:
-- allocation to individual schools of a support allowance for each resource teacher: learning and behaviour has ceased and the allowances will be allocated across schools by the Secretary:
-- increasing middle management allowances for high schools (in *[clause 21](#DLM3968453)*):
-- increasing middle management allowances for area schools with a secondary roll of greater than 59 (see *[clause 22(3)](#DLM3968455)*):
-- an additional staffing allowance of 2 FTTEs for area schools with a provisional roll of 750 or greater (see *[clause 40](#DLM3968457)*):
-- for high schools, extending to 24 months from 12 months the time that the head of department beginning teacher time allowance is available (see *[clause 33](#DLM3963748)*):
-- extending from 10 weeks to 12 months the availability of the overseas teacher time allowance for high schools and area schools (see *[clause 36](#DLM3968460)*):
-- exemptions from the order's limitations for a commissioner appointed under [section 78N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 in respect of a school the commissioner administers, if the Secretary is satisfied that the exemption is necessary in the circumstances (see *[clause 70](#DLM3968463)*):
-- references in *[clause 26](#DLM3963727)* and *[Schedule 9](#DLM3968403)* to Felix Donnelly College have been removed, following the school's closure:
-- because of the establishment of a new special school, Thurston Place College, for students who are in the care of Child, Youth and Family, its entitlement staffing, etc, is included in *[Schedule 8](#DLM3968401)*:
-- an increase from U4 to U6 in the principal's grade for Kingslea School (see *[Schedule 8](#DLM3968401)*).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 September 2011.
 
 This order is administered by the Ministry of Education.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Education (2012 School Staffing) Order 2011. The reprint incorporates all the amendments to the order as at 2 December 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (2012 School Staffing) Order 2011 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Education (2014 School Staffing) Order 2013 (SR 2013/314): [clause 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md)
 
 [Education (2012 School Staffing) Amendment Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/417-education-2012-school-staffing-amendment-order-2011.md) (SR 2011/417)
