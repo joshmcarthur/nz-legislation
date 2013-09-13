@@ -10,7 +10,9 @@ gazetted: "2013-08-15"
 
 # Education (2014 School Staffing) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/314/en/2013-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/314/en/2013-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 September 2013
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 12th day of August 2013
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Education.
 
 Pursuant to [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -1057,6 +1065,30 @@ An international student must not be included in any roll or special education l
 
 (2) [Clause 61](#DLM5472412) overrides subclause (1).
 
+<a id="DLM5617901"></a>
+
+#### 62A Secondary students enrolled in combined secondary-tertiary courses
+
+(1) Every secondary student enrolled in a combined secondary-tertiary course must be treated as a fraction of a full-time student calculated in accordance with the following formula:
+
+a = b ÷ (b + c)
+
+where—
+
+*a* is the fraction of a full-time student calculation result
+
+*b* is the average number of hours of secondary schooling tuition the student receives or is to receive in a week
+
+*c* is the average number of tertiary learning hours the student receives or is to receive in a week.
+
+(2) For the purposes of this clause, **combined secondary-tertiary course** means a course of combined secondary and tertiary education for a secondary student that the Secretary has, by notice in writing to the school where the student is enrolled, approved as a course to which this clause applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 62A: inserted, on 13 September 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/378-education-2014-school-staffing-amendment-order-2013.md) of the Education (2014 School Staffing) Amendment Order 2013 (SR 2013/378).
+
+</details>
+
 <a id="DLM5472477"></a>
 
 ## Part 5 Provisions relating to specified schools or types of school
@@ -1402,22 +1434,24 @@ The [Education (2012 School Staffing) Order 2011](https://github.com/joshmcarthu
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM5472967"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 13 September 2013, sets limits on the numbers of teachers who may be employed at payrolled schools during the 2014 school year.
-
-The changes, other than minor drafting changes, from the [Education (2013 School Staffing) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) (the **2012 order**) are as follows:
-
-- in *[Schedule 2](#DLM5472439)*, the reference to Karamu High School has been deleted and a reference to Hastings Boys' High School has been added:
-- in *[Schedule 7](#DLM5472457)*, which was [Schedule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) in the 2012 order, the reference to McKenzie Residential School has been deleted:
-- in *[Schedules 7](#DLM5472457) and [8](#DLM5472459)*, which were [Schedules 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) and [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/97-education-2013-school-staffing-order-2012.md) respectively in the 2012 order, the figures have been adjusted.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 15 August 2013.
 
-This order is administered by the Ministry of Education.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Education (2014 School Staffing) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Education (2014 School Staffing) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/378-education-2014-school-staffing-amendment-order-2013.md) (SR 2013/378)
