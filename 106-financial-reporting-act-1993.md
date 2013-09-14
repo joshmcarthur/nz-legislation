@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Financial Reporting Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/106-financial-reporting-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/106-financial-reporting-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/106/en/2013-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 14 September 2013
 
 **Assent:** 28 September 1993
 
@@ -1341,11 +1341,12 @@ A certificate purporting to be signed by any member of the Board as to any of th
 
 (4) The FMA may vary or revoke an exemption in the same way as an exemption may be granted under this section.
 
-(5) The FMA must not grant an exemption under this section in respect of an issuer that is a licensed insurer.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 35A: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 35A(5): repealed, on 14 September 2013, by [section 4(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -2076,6 +2077,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 4(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
