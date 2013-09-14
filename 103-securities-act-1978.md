@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2013-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 14 September 2013
 
 **Assent:** 20 October 1978
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Business, Innovation and Employment.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate and amend the law relating to the offering of securities to the public, and to extend the application thereof
 
@@ -366,90 +366,90 @@ and **written** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **advertisement**: substituted, on 1 October 1997, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **advertisement**: replaced, on 1 October 1997, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **approved superannuation scheme**: repealed, on 22 March 1989, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (1989 No 10).
-- Section 2(1) **associated persons** or **persons associated with each other**: substituted, on 1 October 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **associated persons** or **persons associated with each other**: replaced, on 1 October 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **associated persons** or **persons associated with each other** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **authorised advertisement**: amended, on 1 October 1997, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **authorised life insurance company**: repealed, on 1 October 1997, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **bonus bond**: inserted, on 1 October 1997, by [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **books and papers** or **books or papers**: repealed, on 1 October 1997, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **chattel**: substituted, on 15 April 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 2(1) **chattel**: replaced, on 15 April 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **chattel**: amended, on 24 November 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) of the Securities Amendment Act 2009 (2009 No 56).
 - Section 2(1) **civil liability event**: inserted, on 25 October 2006, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 2(1) **Commission**: repealed, on 1 May 2011, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 2(1) **company**: substituted, on 15 April 2004, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 2(1) **company**: replaced, on 15 April 2004, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **contributory mortgage broker**: inserted, on 16 December 1982, by section 2(2) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) **convertible note**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) **co-operative company** paragraph (a): substituted, on 1 September 1996, by [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310) of the Co-operative Companies Act 1996 (1996 No 24).
-- Section 2(1) **co-operative company** paragraph (b): substituted, on 1 September 1996, by [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310) of the Co-operative Companies Act 1996 (1996 No 24).
-- Section 2(1) **co-operative company** paragraph (c): substituted, on 16 December 1982, by section 2(3) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 2(1) **co-operative company** paragraph (d): added, on 16 December 1982, by section 2(3) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 2(1) **court**: substituted, on 1 December 2002, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 2(1) **co-operative company** paragraph (a): replaced, on 1 September 1996, by [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310) of the Co-operative Companies Act 1996 (1996 No 24).
+- Section 2(1) **co-operative company** paragraph (b): replaced, on 1 September 1996, by [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310) of the Co-operative Companies Act 1996 (1996 No 24).
+- Section 2(1) **co-operative company** paragraph (c): replaced, on 16 December 1982, by section 2(3) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) **co-operative company** paragraph (d): inserted, on 16 December 1982, by section 2(3) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) **court**: replaced, on 1 December 2002, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 2(1) **date of a balance sheet** or **date of an interim balance sheet**: repealed, on 1 October 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 2(1) **date of a prospectus**: amended, on 15 April 2004, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **date of a registered prospectus**: inserted, on 16 December 1982, by section 2(5) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) **date of a registered prospectus**: amended, on 15 April 2004, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **date of a statement of financial position** or **date of an interim statement of financial position**: inserted, on 1 October 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
-- Section 2(1) **debt security**: substituted, on 1 October 1997, by [section 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **debt security**: replaced, on 1 October 1997, by [section 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **delayed allotment order**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) **delayed allotment order**: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) **director**: substituted, on 16 December 1982, by section 2(7) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) **director**: replaced, on 16 December 1982, by section 2(7) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) **director** paragraph (b): amended, on 2 May 2008, by [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) **director** paragraph (c): amended, on 2 May 2008, by [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) **director** paragraph (d): amended, on 2 May 2008, by [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) **disclosure obligation**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 2(1) **distribute**: substituted, on 1 October 1997, by [section 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **document**: substituted, on 1 December 2002, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 2(1) **distribute**: replaced, on 1 October 1997, by [section 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **document**: replaced, on 1 December 2002, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 2(1) **emissions units**: inserted, on 24 November 2009, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) of the Securities Amendment Act 2009 (2009 No 56).
-- Section 2(1) **equity security**: substituted, on 1 October 1997, by [section 3(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **equity security**: replaced, on 1 October 1997, by [section 3(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **expert**: amended, on 15 April 2004, by [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **expert**: amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) **expert**: amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) **expert**: amended, on 3 May 2001, by [section 5(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 2(1) **government department**: substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 2(1) **government department**: replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) **government department** paragraph (a): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) **greenhouse gas**: inserted, on 24 November 2009, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/56-securities-amendment-act-2009.md) of the Securities Amendment Act 2009 (2009 No 56).
 - Section 2(1) **interest in a superannuation scheme**: inserted, on 1 October 1997, by [section 3(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **investment statement**: inserted, on 1 October 1997, by [section 3(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **issuer**: substituted, on 1 October 1997, by [section 3(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **issuer**: replaced, on 1 October 1997, by [section 3(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **issuer** paragraph (f): amended, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 2(1) **issuer** paragraph (g): added, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 2(1) **issuer** paragraph (g): inserted, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) **KiwiSaver scheme**: inserted, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) **KiwiSaver trustee**: inserted, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) **labour share**: repealed, on 15 April 2004, by [section 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **life insurance company**: inserted, on 1 July 1989, by [section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (1988 No 234).
-- Section 2(1) **life insurance policy**: substituted, on 1 October 1997, by [section 3(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **local authority**: substituted, on 9 April 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
-- Section 2(1) **manager**: substituted, on 1 October 1997, by [section 3(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **manager** paragraph (a): substituted, on 15 April 2004, by [section 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 2(1) **manager** paragraph (c): added, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 2(1) **Minister**: substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) **life insurance policy**: replaced, on 1 October 1997, by [section 3(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **local authority**: replaced, on 9 April 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Section 2(1) **manager**: replaced, on 1 October 1997, by [section 3(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **manager** paragraph (a): replaced, on 15 April 2004, by [section 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 2(1) **manager** paragraph (c): inserted, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 2(1) **Minister**: replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **offered in a simplified disclosure prospectus**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) **overseas regulator**: repealed, on 1 May 2011, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 2(1) **participatory security**: substituted, on 1 October 1997, by [section 3(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **participatory security**: replaced, on 1 October 1997, by [section 3(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **participatory security trustee**: inserted, on 15 April 2004, by [section 3(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) **portfolio investment entity**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) **portfolio investment interest**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) **principal officer** proviso: amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) **prohibition order**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) **prohibition order**: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) **promoter**: substituted, on 16 December 1982, by section 2(9) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) **promoter**: replaced, on 16 December 1982, by section 2(9) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) **promoter** paragraph (c): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 2(1) **prospective investor**: inserted, on 1 October 1997, by [section 3(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **prospectus**: substituted, on 16 December 1982, by section 2(10) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 2(1) **qualified auditor**: substituted, on 1 October 1997, by [section 3(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **prospectus**: replaced, on 16 December 1982, by section 2(10) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) **qualified auditor**: replaced, on 1 October 1997, by [section 3(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **receive**: inserted, on 1 October 1997, by [section 3(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **register**: inserted, on 1 July 2013, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2(1) **registered bank**: inserted, on 24 March 1995, by section 13(2) of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Section 2(1) **registered prospectus**: substituted, on 1 May 2011, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 2(1) **Registrar**: substituted, on 1 May 2011, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 2(1) **registered prospectus**: replaced, on 1 May 2011, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 2(1) **Registrar**: replaced, on 1 May 2011, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2(1) **regulations**: inserted, on 1 October 1997, by [section 3(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **relative**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **restricted KiwiSaver scheme** and **restricted scheme**: inserted, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 2(1) **scheme**: inserted, on 1 October 1997, by [section 3(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **security**: substituted, on 1 October 1997, by [section 3(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **security**: replaced, on 1 October 1997, by [section 3(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **send**: inserted, on 1 October 1997, by [section 3(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(1) **simplified disclosure prospectus**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) **superannuation scheme**: inserted, on 1 October 1997, by [section 3(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
@@ -459,11 +459,11 @@ and **written** has a corresponding meaning.
 - Section 2(1) **trustee corporation**: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) **trustee corporation**: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) **trustee corporation**: amended, on 1 January 1987, pursuant to [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
-- Section 2(1) **unit**: added, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **unit trust**: added, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **unit trustee**: added, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **working day**: added, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2(1) **writing**: added, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **unit**: inserted, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **unit trust**: inserted, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **unit trustee**: inserted, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **working day**: inserted, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2(1) **writing**: inserted, on 1 October 1997, by [section 3(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2(2): repealed, on 1 October 1997, by [section 3(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 
 </details>
@@ -509,7 +509,7 @@ those advertisements are deemed to be a single advertisement within the meaning 
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 1 October 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2A(2)(c): added, on 1 May 2011, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 2A(2)(c): inserted, on 1 May 2011, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 2A(3)(b): repealed, on 15 April 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 
 </details>
@@ -642,12 +642,12 @@ shall not constitute an offer of securities to the public.
 - Section 3(2)(c): repealed, on 1 July 2001, by [section 12(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91747) of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 3(2)(d): repealed, on 1 July 2001, by [section 12(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91747) of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 3(3): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 3(4): substituted, on 1 September 1983, by section 3(1) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 3(4): replaced, on 1 September 1983, by section 3(1) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 3(6): repealed, on 15 April 2004, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 3(7): added, on 1 September 1983, by section 3(2) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 3(8): added, on 15 April 2004, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 3(7): inserted, on 1 September 1983, by section 3(2) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 3(8): inserted, on 15 April 2004, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 3(8): amended, on 28 July 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 3(9): added, on 15 April 2004, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 3(9): inserted, on 15 April 2004, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 3(9): amended, on 28 July 2009, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
 </details>
@@ -686,8 +686,8 @@ shall not constitute an offer of securities to the public.
 - Section 4(2): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 4(2): amended, on 1 September 1983, by section 4(b) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 4(3): amended, on 1 October 1997, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 4(4): added, on 1 October 1997, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 4(5): added, on 15 April 2004, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 4(4): inserted, on 1 October 1997, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 4(5): inserted, on 15 April 2004, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 
 </details>
 
@@ -820,7 +820,7 @@ shall not constitute an offer of securities to the public.
 - (b) *\[Repealed\]*
 - (c) the National Provident Fund Board established by the National Provident Fund Act 1950; or
 - (d) the Reserve Bank of New Zealand constituted under the Reserve Bank of New Zealand Act 1964; or
-- (e) Housing New Zealand Corporation established by the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md); or
+- (e) Housing New Zealand Corporation established by the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md).
 - (f) *\[Repealed\]*
 
 (3A) Nothing in [sections 37](#DLM28302), [37A(1)(c) and (d) and (1A)](#DLM28351), and [39 to 43B](#DLM28821) applies in respect of a debt security the issuer of which is a local authority.
@@ -854,18 +854,18 @@ shall not constitute an offer of securities to the public.
 
 - Section 5(1)(a): repealed, on 1 July 1989, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (1988 No 234).
 - Section 5(1)(b): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
-- Section 5(1)(d): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 5(1)(d): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 5(1)(d): amended, on 28 July 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(1)(g): repealed, on 1 September 1983, by section 5(1) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 5(1)(h): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 5(1)(h): amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 5(1)(h): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 5(1)(h): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwsie), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 5(1)(h): amended, on 15 April 2004, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 5(1)(j): repealed, on 1 September 1983, by section 5(1) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 5(1)(k): added, on 1 May 2007, by [section 110](../2003/112-retirement-villages-act-2003.md#DLM220981) of the Retirement Villages Act 2003 (2003 No 112).
-- Section 5(2): substituted, on 1 May 2011, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 5(1)(k): inserted, on 1 May 2007, by [section 110](../2003/112-retirement-villages-act-2003.md#DLM220981) of the Retirement Villages Act 2003 (2003 No 112).
+- Section 5(2): replaced, on 1 May 2011, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(2A): repealed, on 1 October 1997, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(2B): repealed, on 1 October 1997, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 5(2C): substituted, on 1 October 1997, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 5(2C): replaced, on 1 October 1997, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(2C): amended, on 1 May 2011, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(2CA): inserted, on 15 April 2004, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 5(2CA)(a)(ii): amended, on 28 July 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
@@ -878,7 +878,7 @@ shall not constitute an offer of securities to the public.
 - Section 5(2CD): amended, on 28 July 2009, by [section 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(2CDA): inserted, on 28 July 2009, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(2CE): inserted, on 15 April 2004, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 5(2CE)(c): substituted, on 28 July 2009, by [section 7(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 5(2CE)(c): replaced, on 28 July 2009, by [section 7(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(2CF): inserted, on 15 April 2004, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 5(2CF) **investment advice**: amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 5(2CG): inserted, on 15 April 2004, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
@@ -898,7 +898,7 @@ shall not constitute an offer of securities to the public.
 - Section 5(3B): inserted, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3C): inserted, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3D): inserted, on 9 April 2008, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
-- Section 5(4): substituted, on 1 September 1983, by section 5(5) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 5(4): replaced, on 1 September 1983, by section 5(5) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 5(4): amended, on 1 May 2011, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(4): amended, on 1 May 2011, by [section 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(4): amended, on 1 October 1997, by [section 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
@@ -981,7 +981,7 @@ The exemption in [section 5A](#DLM27537) is subject to the conditions that—
 
 - Section 5C: inserted, on 15 April 2004, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 5C(1) **employer superannuation scheme** paragraph (a)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 5C(1) **manager**: substituted, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 5C(1) **manager**: replaced, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 5C(1) **partner**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -994,7 +994,7 @@ The exemption in [section 5A](#DLM27537) is subject to the conditions that—
 
 (2) All the provisions of this Act shall apply in respect of a security that has previously been allotted (whether in New Zealand or elsewhere) if the security was originally allotted with a view to its being offered for sale to the public in New Zealand and the security has not previously been offered for sale to the public in New Zealand or to the public outside New Zealand under an application regime under [Part 5](#DLM30166).
 
-(2AA) A provision of [Part 2](#DLM28186) or the Regulations applies to a previously allotted security that is offered to a person outside New Zealand if—
+(2AA) A provision of [Part 2](#DLM28186) or the regulations applies to a previously allotted security that is offered to a person outside New Zealand if—
 
 - (a) the provision applies to the security under [section 77](#DLM30198); and
 - (b) the security was originally allotted with a view to its being offered for sale to the public outside New Zealand in circumstances in which an application regime under [Part 5](#DLM30166) would have applied to the security; and
@@ -1023,7 +1023,7 @@ The exemption in [section 5A](#DLM27537) is subject to the conditions that—
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 1 July 1994, by section 2(1) of the Securities Amendment Act 1993 (1993 No 120).
+- Section 6: replaced, on 1 July 1994, by section 2(1) of the Securities Amendment Act 1993 (1993 No 120).
 - Section 6(1): amended, on 1 May 2011, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 6(1): amended, on 1 October 1997, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 6(2): amended, on 1 December 2002, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
@@ -1055,7 +1055,7 @@ The exemption in [section 5A](#DLM27537) is subject to the conditions that—
 
 <details><summary>Amendment history</summary>
 
-- Section 6A: substituted, on 1 July 1994, by section 2 of the Securities Amendment Act 1994 (1994 No 15).
+- Section 6A: replaced, on 1 July 1994, by section 2 of the Securities Amendment Act 1994 (1994 No 15).
 - Section 6A(1)(a): amended, on 1 May 2011, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 6A(1)(a): amended, on 1 October 1997, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 6A(1)(b): amended, on 1 December 2002, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
@@ -1088,7 +1088,7 @@ The exemption in [section 5A](#DLM27537) is subject to the conditions that—
 
 <details><summary>Amendment history</summary>
 
-- Section 7: substituted, on 1 December 2002, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 7: replaced, on 1 December 2002, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -1630,7 +1630,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 33(1): substituted, on 1 October 1997, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 33(1): replaced, on 1 October 1997, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 33(2)(a): amended, on 1 October 2011, by [section 68(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651303) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 33(2)(ab): inserted, on 1 May 2011, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 33(3)(a): amended, on 1 October 2011, by [section 68(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651303) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
@@ -1656,11 +1656,11 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 34: substituted, on 1 September 1983, by section 14 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 34(1)(a): substituted, on 28 July 1997, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/54-securities-amendment-act-no-2-1997.md) of the Securities Amendment Act (No 2) 1997 (1997 No 54).
+- Section 34: replaced, on 1 September 1983, by section 14 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 34(1)(a): replaced, on 28 July 1997, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/54-securities-amendment-act-no-2-1997.md) of the Securities Amendment Act (No 2) 1997 (1997 No 54).
 - Section 34(1)(a): amended, on 1 May 2011, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 34(2): added, on 1 October 1997, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 34(3): added, on 28 July 2009, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 34(2): inserted, on 1 October 1997, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 34(3): inserted, on 28 July 2009, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
 </details>
 
@@ -1676,7 +1676,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 35(3): substituted, on 1 October 1997, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 35(3): replaced, on 1 October 1997, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 
 </details>
 
@@ -1744,13 +1744,13 @@ provided that a director shall not be so liable if he or she proves that the def
 
 <details><summary>Amendment history</summary>
 
-- Section 37: substituted, on 1 September 1983, by section 15 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 37: replaced, on 1 September 1983, by section 15 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 37(1A): inserted, on 28 July 2009, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 37(1B): inserted, on 1 May 2011, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37(2): amended, on 15 April 2004, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37(2): amended, on 1 October 1997, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 37(2A): inserted, on 15 April 2004, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 37(3): substituted, on 15 April 2004, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37(3): replaced, on 15 April 2004, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37(5)(a): repealed, on 15 April 2004, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 37(6): amended, on 1 October 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 37(6) proviso: amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
@@ -1834,7 +1834,7 @@ provided that a director shall not be so liable if he or she proves that the def
 <details><summary>Amendment history</summary>
 
 - Section 37AC: inserted, on 15 April 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 37AC(1)(e)(i): substituted, on 1 May 2011, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 37AC(1)(e)(i): replaced, on 1 May 2011, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -1869,7 +1869,7 @@ provided that a director shall not be so liable if he or she proves that the def
 - Section 37AD(1)(b)(iii): amended, on 1 May 2011, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37AD(1)(b)(iv): amended, on 1 May 2011, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37AD(1)(b)(vi): replaced, on 1 July 2013, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 37AD(1)(b)(vii): added, on 28 July 2009, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 37AD(1)(b)(vii): inserted, on 28 July 2009, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 37AD(1A): inserted, on 28 July 2009, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 37AD(2): amended, on 1 May 2011, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
@@ -2233,10 +2233,10 @@ provided that a director shall not be so liable if he or she proves that the def
 <details><summary>Amendment history</summary>
 
 - Section 37A: inserted, on 1 September 1983, by section 16 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 37A(1): substituted, on 1 October 1997, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 37A(1): replaced, on 1 October 1997, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 37A(1)(a): amended, on 1 October 1997, by [section 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 37A(1)(ab): inserted, on 28 July 2009, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 37A(1)(ab)(i)(B): substituted, on 1 May 2011, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 37A(1)(ab)(i)(B): replaced, on 1 May 2011, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 37A(1)(ab)(ii): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 37A(1)(b): amended, on 1 October 1997, by [section 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 - Section 37A(1)(c)(i): amended, on 1 October 1997, by [section 4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
@@ -2459,7 +2459,7 @@ If the court makes a relief order under [section 37C](#DLM28372) or [section 37D
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 October 1997, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Heading: replaced, on 1 October 1997, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 
 </details>
 
@@ -2480,9 +2480,9 @@ In this Act, the term **authorised advertisement** means,—
 
 <details><summary>Amendment history</summary>
 
-- Section 38: substituted, on 1 October 1997, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 38(b): substituted, on 1 October 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
-- Section 38(c): added, on 1 October 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 38: replaced, on 1 October 1997, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 38(b): replaced, on 1 October 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 38(c): inserted, on 1 October 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 
 </details>
 
@@ -2557,7 +2557,7 @@ the FMA may make an order prohibiting the distribution of that advertisement or 
 - Section 38B(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38B(4): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38B(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 38B(7): substituted, on 1 May 2011, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 38B(7): replaced, on 1 May 2011, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 38B(8): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -2621,7 +2621,7 @@ The purpose of an investment statement is to—
 <details><summary>Amendment history</summary>
 
 - Section 38E: inserted, on 1 October 1997, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 38E(1)(c): substituted, on 1 October 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 38E(1)(c): replaced, on 1 October 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) of the Securities Amendment Act 1997 (1997 No 16).
 
 </details>
 
@@ -2655,9 +2655,9 @@ The purpose of an investment statement is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 39: substituted, on 1 September 1983, by section 19 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 39(2): added, on 1 October 1997, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 39(3): added, on 1 October 1997, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 39: replaced, on 1 September 1983, by section 19 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 39(2): inserted, on 1 October 1997, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 39(3): inserted, on 1 October 1997, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 
 </details>
 
@@ -2680,7 +2680,7 @@ The purpose of an investment statement is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 40: substituted, on 1 September 1983, by section 20 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 40: replaced, on 1 September 1983, by section 20 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 40(1)(a): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 40(1)(b): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 
@@ -2705,7 +2705,7 @@ The purpose of an investment statement is to—
 
 - Section 41(1)(b)(i): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 41(1)(b)(ii): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 41(2): added, on 1 May 2011, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 41(2): inserted, on 1 May 2011, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -2730,7 +2730,7 @@ The purpose of an investment statement is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 42: substituted, on 1 May 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 42: replaced, on 1 May 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -2761,7 +2761,7 @@ The purpose of an investment statement is to—
 
 <details><summary>Amendment history</summary>
 
-- Section 43: substituted, on 1 May 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 43: replaced, on 1 May 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -2795,7 +2795,7 @@ It is not the function of the Registrar, when acting under [section 42](#DLM2882
 
 (3) If a prospectus, or an instrument to amend a prospectus, is registered under [section 42](#DLM28829) or [43](#DLM28836), the Registrar may, in any manner that the Registrar thinks fit, give notice of the registration to any person or class of persons or to the public generally.
 
-(4) The Registrar may, in any manner that the Registrar thinks fit, give notice to any person or class of persons or to the public generally of any changes in the information referred to in section 43P in respect of a registered prospectus.
+(4) The Registrar may, in any manner that the Registrar thinks fit, give notice to any person or class of persons or to the public generally of any changes in the information referred to in [section 43P](#DLM5329508) in respect of a registered prospectus.
 
 <details><summary>Amendment history</summary>
 
@@ -3154,7 +3154,7 @@ It is not the function of the Registrar, when acting under [section 42](#DLM2882
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Heading: repealed, on 14 September 2013, pursuant to [section 4(2)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -3162,197 +3162,73 @@ It is not the function of the Registrar, when acting under [section 42](#DLM2882
 
 #### 43N Register of securities offers
 
-(1) A register called the register of securities offers is established.
-
-(2) The register must be kept by the Registrar.
-
-(3) The register may be—
-
-- (a) an electronic register; or
-- (b) kept in any other manner that the Registrar thinks fit.
-
-(4) The register must be operated at all times unless—
-
-- (a) the Registrar suspends the operation of the register, in whole or in part, in accordance with subsection (5); or
-- (b) otherwise provided in regulations.
-
-(5) The Registrar may refuse access to the register or otherwise suspend the operation of the register, in whole or in part, if the Registrar considers that it is not practical to provide access to the register.
-
 <details><summary>Amendment history</summary>
 
-- Section 43N: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 43N: repealed, on 14 September 2013, by [section 4(2)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5329507"></a>
 
 #### 43O Purpose of register
 
-The purpose of the register is—
-
-- (a) to give public notice of offers of securities made under registered prospectuses; and
-- (b) to enable any person to—
-  - (i) obtain information contained in, or concerning, registered prospectuses; and
-  - (ii) obtain other information about, or copies of documents relating to, offers of securities made under registered prospectuses; and
-  - (iii) compare information about offers of securities made under registered prospectuses; and
-- (c) to assist any person to decide whether or not to subscribe for securities offered to the public; and
-- (d) to assist any person to perform a financial adviser service (within the meaning of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)) or to otherwise comment on an offer of securities to the public; and
-- (e) to assist any person—
-  - (i) in the exercise of the person's powers under this Act or any other enactment; or
-  - (ii) in the performance of the person's functions or duties under this Act or any other enactment.
-
 <details><summary>Amendment history</summary>
 
-- Section 43O: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 43O: repealed, on 14 September 2013, by [section 4(2)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5329508"></a>
 
 #### 43P Contents of register
 
-(1) The register must contain all of the following information and documents, to the extent that the information or documents are relevant, for each registered prospectus:
-
-- (a) the name of the issuer and the issuer's financial service provider number (if any):
-- (b) the name of every promoter in relation to the offer and the promoter's financial service provider number, if any (subject to subsection (3)):
-- (c) the name of every relevant trustee or supervisor and the relevant trustee or supervisor's financial service provider number (if any):
-- (d) the name of the offer that is specified in the prospectus and the registration number for the prospectus (as specified in the certificate given under [section 42](#DLM28829)):
-- (e) the type of security or securities being offered (for example, an equity security, a debt security, a participatory security, a unit in a unit trust, an interest in a superannuation scheme, or a life insurance policy):
-- (f) the date of the prospectus:
-- (g) the date specified in the prospectus as the last day on which the offer is able to be accepted or, if there is no such date, a statement to that effect:
-- (h) if there is any minimum or maximum number or amount of the securities being offered, the number or amount:
-- (i) the status of the prospectus (being a status that is determined and described in the prescribed manner):
-- (j) the date of registration of the prospectus and of every instrument that amends the prospectus:
-- (k) a copy of the prospectus and of every instrument that amends the prospectus:
-- (l) a copy of each investment statement distributed by or on behalf of the issuer in respect of the offer:
-- (m) a copy of any relevant deed (incorporating or together with all amendments to the deed):
-- (n) a copy of all documents that are required by the regulations to be attached to, or to accompany, the prospectus when it is delivered to the Registrar for registration:
-- (o) a copy of any certificate registered under [section 37A(1A)](#DLM28351) and any financial statements that accompany that certificate:
-- (p) any notice or information provided by the FMA in respect of the prospectus or an investment statement for the offer under [section 43J](#DLM3724905) or [43K](#DLM3724906):
-- (q) a copy of the most recent financial statements of, or relating to, the issuer (and, if there is a scheme, the scheme) that have been registered under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, together with a copy of the auditor's report on those statements:
-- (r) any documents, information, and other matters made publicly available under [section 54C](#DLM3726526):
-- (s) any other prescribed matters.
-
-(2) However, the register is not required to contain information or documents that are prescribed as being information or documents that are not required to be contained in the register.
-
-(3) Subsection (1)(b) does not apply in respect of a director who is a promoter merely as a result of paragraph (b) of the definition of promoter in [section 2](#DLM26805).
-
-(4) The register must also contain—
-
-- (a) all other documents required to be registered by the Registrar under this Act; and
-- (b) any other prescribed information or documents.
-
-(5) In this section and [section 43S](#DLM5329518),—
-
-**financial service provider number**, in relation to a person, is the number given to the person on the person's registration under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
-
-**relevant deed** means, in the case of an offer of—
-
-- (a) debt securities, the trust deed:
-- (b) participatory securities, the deed of participation:
-- (c) units in a unit trust, the trust deed for the unit trust:
-- (d) interests in a superannuation scheme, the trust deed for the superannuation scheme
-
-**relevant trustee or supervisor** means, in the case of an offer of—
-
-- (a) debt securities, the trustee:
-- (b) participatory securities, the statutory supervisor:
-- (c) units in a unit trust, the unit trustee:
-- (d) interests in a superannuation scheme, the superannuation trustee.
-
 <details><summary>Amendment history</summary>
 
-- Section 43P: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 43P: repealed, on 14 September 2013, by [section 4(2)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5329515"></a>
 
 #### 43Q Duty to notify relevant matters and provide certain documents and information to Registrar
 
-(1) An issuer must, in the prescribed manner,—
-
-- (a) notify the Registrar of any relevant changes in respect of a registered prospectus within 5 working days of becoming aware of the change; and
-- (b) provide to the Registrar a copy of any documents, information, and other matters made, or to be made, publicly available under [section 54C](#DLM3726526) before the date that is 5 working days after that material is made available under that section; and
-- (c) provide to the Registrar, before the date that is 5 working days after it is first distributed, a copy of each investment statement that is, or is to be, distributed by or on behalf of the issuer in respect of the offer.
-
-(2) In this section, **relevant changes**, in respect of a registered prospectus,—
-
-- (a) means—
-  - (i) any change in the information referred to in [section 43P(1)(a) to (h)](#DLM5329508) in respect of the prospectus; or
-  - (ii) any change in circumstances that would result in a change to the status of the prospectus as referred to in [section 43P(1)(i)](#DLM5329508); or
-  - (iii) any other prescribed change that is relevant to the issuer, the scheme (if any), or the prospectus; but
-- (b) does not include—
-  - (i) any change in respect of which the FMA is required to notify the Registrar (for example, an order made under [section 43G](#DLM3724901)); or
-  - (ii) any change that occurs after the period within which allotments of securities may be made under the prospectus has ended as a result of [section 37A(1)(c)](#DLM28351); or
-  - (iii) any other change that is prescribed.
-
-(3) An issuer commits an offence and is liable on conviction to a fine not exceeding $300,000 if the issuer,—
-
-- (a) without reasonable excuse, contravenes subsection (1); or
-- (b) in purported compliance with subsection (1), supplies a document, information, or other matter knowing it to be false or misleading.
-
-(4) This section does not apply to changes that occur, or investment statements that are distributed, before the commencement of this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 43Q: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 43Q: repealed, on 14 September 2013, by [section 4(2)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5329517"></a>
 
 #### 43R Amendments to register
 
-(1) The Registrar may amend the register if—
-
-- (a) an issuer or the FMA informs the Registrar of information that is different from the information entered on the register; or
-- (b) the Registrar is satisfied at any time that the register contains a typographical error or a mistake, or omits information supplied to the Registrar.
-
-(2) The Registrar must amend the register if the regulations require the Registrar to do so in circumstances specified by the regulations.
-
 <details><summary>Amendment history</summary>
 
-- Section 43R: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 43R: repealed, on 14 September 2013, by [section 4(2)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5329518"></a>
 
 #### 43S Search of register
 
-(1) A person may search the register in accordance with this Act or the regulations.
-
-(2) The register may be searched only by reference to the following criteria:
-
-- (a) the name of an offer as specified in a prospectus:
-- (b) the registration number of a prospectus:
-- (c) the name of an issuer:
-- (d) the name of a promoter:
-- (e) the name of a relevant trustee or supervisor:
-- (f) the financial service provider number of an issuer, a promoter, or a relevant trustee or supervisor:
-- (g) the status of a prospectus (being a status that is determined and described in the prescribed manner):
-- (h) prospectuses that have a particular date or have a date within a range of dates:
-- (i) prospectuses that were registered on a particular date or at any time during a range of dates:
-- (j) prospectuses under which offers are open for acceptance on a particular date or at any time during a range of dates:
-- (k) orders made by the FMA in respect of prospectuses that are in force on a particular date or at any time during a range of dates:
-- (l) the type of security being offered:
-- (m) any other prescribed criteria:
-- (n) any combination of the criteria in paragraphs (a) to (m).
-
-(3) A search of the register may be carried out only by the following persons for the following purposes:
-
-- (a) an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual:
-- (b) a person, for a purpose referred to in [section 43O](#DLM5329507):
-- (c) a person, for the purpose of advising another person in connection with any of the purposes referred to in this section.
-
-(4) A person who searches the register for personal information in breach of this section must be treated, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, as having breached an information privacy principle under [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 43S: inserted, on 1 July 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 43S: repealed, on 14 September 2013, by [section 4(2)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM28844"></a>
 
@@ -3401,7 +3277,7 @@ The purpose of the register is—
 
 <details><summary>Amendment history</summary>
 
-- Section 44A: substituted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 44A: replaced, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 44A heading: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 44A(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 44A(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -3448,7 +3324,7 @@ The purpose of the register is—
 <details><summary>Amendment history</summary>
 
 - Section 44AB: inserted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 44AB(1): substituted, on 1 May 2011, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 44AB(1): replaced, on 1 May 2011, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 44AB(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 44AB(2)(b)(iv): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 44AB(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -3468,7 +3344,7 @@ If the FMA thinks it necessary or desirable in the public interest for a delayed
 
 - Section 44AC: inserted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 44AC: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 44AC(a): substituted, on 1 May 2011, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 44AC(a): replaced, on 1 May 2011, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -3577,7 +3453,7 @@ Regardless of which option is taken by Issuer A or Tom, if Issuer A allots secur
 <details><summary>Amendment history</summary>
 
 - Section 44AF: inserted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 44AF(1): substituted, on 1 May 2011, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 44AF(1): replaced, on 1 May 2011, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 44AF(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 44AF(2)(b)(iv): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 44AF(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -3653,7 +3529,7 @@ If the FMA makes a prohibition order,—
 - Section 44B: inserted, on 1 September 1983, by section 24 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 44B heading: amended, on 1 May 2011, by [section 84(5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 44B(1): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 44B(2): substituted, on 1 May 2011, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 44B(2): replaced, on 1 May 2011, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 44B(2A): inserted, on 1 May 2011, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 44B(2B): inserted, on 1 May 2011, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 44B(2C): inserted, on 1 May 2011, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
@@ -3768,7 +3644,7 @@ provided that no such order shall deprive any other person of any estate or inte
 
 <details><summary>Amendment history</summary>
 
-- Section 46: substituted, on 1 May 2011, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 46: replaced, on 1 May 2011, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -3792,7 +3668,7 @@ provided that no such order shall deprive any other person of any estate or inte
 
 <details><summary>Amendment history</summary>
 
-- Section 47: substituted, on 1 May 2011, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 47: replaced, on 1 May 2011, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -3827,7 +3703,7 @@ It is not the function of the Registrar, when acting under [section 46](#DLM2888
 
 <details><summary>Amendment history</summary>
 
-- Section 48: substituted, on 1 October 2011, by [section 69](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651305) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 48: replaced, on 1 October 2011, by [section 69](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651305) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 </details>
 
@@ -3861,7 +3737,7 @@ In making any such order the court shall have regard to the interests of all cre
 
 <details><summary>Amendment history</summary>
 
-- Section 49(1)(a): substituted, on 1 October 2011, by [section 70(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651308) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 49(1)(a): replaced, on 1 October 2011, by [section 70(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651308) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 49(3)(fa): inserted, on 1 October 2011, by [section 70(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651308) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 </details>
@@ -3891,7 +3767,7 @@ In making any such order the court shall have regard to the interests of all cre
 
 <details><summary>Amendment history</summary>
 
-- Section 50: substituted, on 1 October 1997, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 50: replaced, on 1 October 1997, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 
 </details>
 
@@ -4028,7 +3904,7 @@ of which it is the issuer.
 
 <details><summary>Amendment history</summary>
 
-- Section 51: substituted, on 1 October 1997, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 51: replaced, on 1 October 1997, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 51(8)(ca): inserted, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 51(11): amended, on 15 April 2004, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 
@@ -4052,7 +3928,7 @@ of which it is the issuer.
 
 <details><summary>Amendment history</summary>
 
-- Section 52: substituted, on 1 October 1997, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 52: replaced, on 1 October 1997, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 52(6): amended, on 15 April 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 
 </details>
@@ -4083,7 +3959,7 @@ of which it is the issuer.
 
 <details><summary>Amendment history</summary>
 
-- Section 53: substituted, on 1 October 1997, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 53: replaced, on 1 October 1997, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 
 </details>
 
@@ -4156,7 +4032,7 @@ Every issuer shall make the accounting records required to be kept under [sectio
 
 - Section 53E: inserted, on 1 October 1997, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 53E(2): repealed, on 15 April 2004, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 53E(3): substituted, on 15 April 2004, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 53E(3): replaced, on 15 April 2004, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 
 </details>
 
@@ -4197,8 +4073,8 @@ provided that it shall be sufficient compliance with the provisions of this subs
 <details><summary>Amendment history</summary>
 
 - Section 54(1): amended, on 1 October 1997, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 54(3): substituted, on 24 November 2009, by [section 10](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166004) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 54(4): substituted, on 24 November 2009, by [section 10](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166004) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 54(3): replaced, on 24 November 2009, by [section 10](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166004) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 54(4): replaced, on 24 November 2009, by [section 10](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166004) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -4328,7 +4204,7 @@ For the purposes of this Act,—
 
 <details><summary>Amendment history</summary>
 
-- Section 55: substituted, on 1 October 1997, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 55: replaced, on 1 October 1997, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 
 </details>
 
@@ -4514,16 +4390,16 @@ the directors of the issuer, except any without whose knowledge or consent the a
 
 <details><summary>Amendment history</summary>
 
-- Section 56: substituted, on 1 September 1983, by section 27 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 56 heading: substituted, on 25 October 2006, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 56(1): substituted, on 25 October 2006, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 56: replaced, on 1 September 1983, by section 27 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 56 heading: replaced, on 25 October 2006, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 56(1): replaced, on 25 October 2006, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 56(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 56(2): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 56(2): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 56(3): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(3)(a): substituted, on 1 May 2011, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 56(3)(a): replaced, on 1 May 2011, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 56(3)(a): amended, on 1 May 2011, pursuant to [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 56(3)(b): substituted, on 1 May 2011, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 56(3)(b): replaced, on 1 May 2011, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 56(3)(b): amended, on 1 May 2011, pursuant to [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 56(3)(ba): inserted, on 25 October 2006, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 56(3)(c): amended, on 25 October 2006, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
@@ -4561,13 +4437,13 @@ the directors of the issuer, except any without whose knowledge or consent the a
 
 <details><summary>Amendment history</summary>
 
-- Section 57: substituted, on 1 September 1983, by section 28 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 57 heading: substituted, on 25 October 2006, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 57(1): substituted, on 25 October 2006, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 57: replaced, on 1 September 1983, by section 28 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 57 heading: replaced, on 25 October 2006, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 57(1): replaced, on 25 October 2006, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 57(2): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 57(2)(a): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 57(2)(a): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 57(2)(b): substituted, on 1 May 2011, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 57(2)(b): replaced, on 1 May 2011, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 57(2)(b): amended, on 1 May 2011, pursuant to [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 57(2)(ba): inserted, on 25 October 2006, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 57(2)(c): amended, on 25 October 2006, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
@@ -4597,8 +4473,8 @@ the directors of the issuer, except any without whose knowledge or consent the a
 <details><summary>Amendment history</summary>
 
 - Section 57A: inserted, on 1 September 1983, by section 29 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 57A heading: substituted, on 25 October 2006, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 57A(1): substituted, on 25 October 2006, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 57A heading: replaced, on 25 October 2006, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 57A(1): replaced, on 25 October 2006, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 57A(2): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 57A(2)(a): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 57A(2)(b): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
@@ -4700,7 +4576,7 @@ commits an offence.
 
 <details><summary>Amendment history</summary>
 
-- Section 58: substituted, on 15 December 1994, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/158-securities-amendment-act-no-2-1994.md) of the Securities Amendment Act (No 2) 1994 (1994 No 158).
+- Section 58: replaced, on 15 December 1994, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/158-securities-amendment-act-no-2-1994.md) of the Securities Amendment Act (No 2) 1994 (1994 No 158).
 - Section 58(3): amended, on 1 May 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 58(5): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -4758,7 +4634,7 @@ each commits an offence, and is liable on conviction to a fine not exceeding $30
 
 <details><summary>Amendment history</summary>
 
-- Section 59A: substituted, on 1 May 2011, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 59A: replaced, on 1 May 2011, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 59A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4901,7 +4777,7 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 <details><summary>Amendment history</summary>
 
 - Section 60E: inserted, on 25 October 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 60E(1): substituted, on 1 May 2011, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 60E(1): replaced, on 1 May 2011, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60E(2A): inserted, on 1 May 2011, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60E(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -4974,7 +4850,7 @@ Corporations Act 2001 s 1323(1) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 60G: inserted, on 25 October 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 60G(1): substituted, on 1 May 2011, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 60G(1): replaced, on 1 May 2011, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60G(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 60G(3) **civil proceedings**: inserted, on 1 May 2011, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 60G(3) **financial markets legislation**: inserted, on 1 May 2011, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
@@ -5059,7 +4935,7 @@ A person commits an offence who contravenes an order by the court under [section
 - (a) in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or both:
 - (b) in the case of a body corporate, to a fine not exceeding $300,000.
 
-Corporations Act 2001 s 1323(9), (10) (Aust).
+Corporations Act 2001 s 1323(9), (10) (Aust)
 
 <details><summary>Amendment history</summary>
 
@@ -5081,7 +4957,7 @@ Corporations Act 2001 s 1323(9), (10) (Aust).
 
 <details><summary>Amendment history</summary>
 
-- Section 61: substituted, on 15 April 2004, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 61: replaced, on 15 April 2004, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) of the Securities Amendment Act 2004 (2004 No 31).
 
 </details>
 
@@ -5202,7 +5078,7 @@ it appears to the court hearing the case that the person is or may be liable in 
 - Section 63(1): amended, on 3 May 2001, by [section 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 63(1): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 63(1)(a): amended, on 28 July 2009, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 63(1)(b): substituted, on 1 September 1983, by section 33 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 63(1)(b): replaced, on 1 September 1983, by section 33 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 63(1)(b): amended, on 28 July 2009, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 63(2): amended, on 3 May 2001, by [section 5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 63(2): amended, on 3 May 2001, by [section 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) of the Securities Amendment Act 2001 (2001 No 25).
@@ -5250,7 +5126,7 @@ Nothing in this Act shall limit or diminish any liability that any person may in
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 25 October 2006, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Heading: replaced, on 25 October 2006, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
 
@@ -5380,13 +5256,15 @@ A person that considers that a decision of the FMA under any of the following pr
 
 #### 66 Registers to be kept by Registrar for purposes of this Act
 
+(1) The Registrar shall cause to be kept in the office of each District Registrar of Companies such registers as he or she considers necessary for the purposes of this Act, and all matters required by this Act to be registered or recorded by the Registrar shall be recorded therein.
+
+(2) [Sections 360](../1993/105-companies-act-1993.md#DLM323203), [361](../1993/105-companies-act-1993.md#DLM323208), and [363](../1993/105-companies-act-1993.md#DLM323211) of the Companies Act 1993 apply in respect of any documents kept by the Registrar for the purposes of this Act as if they were documents kept for the purposes of that Act.
+
 <details><summary>Amendment history</summary>
 
-- Section 66: repealed, on 1 July 2013, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 66: treated as being in force (after being repealed on 1 July 2013 by section 40 of the Securities Amendment Act 2011 (2011 No 6)), on 14 September 2013, by [section 4(2)(b)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM29717"></a>
 
@@ -5978,16 +5856,16 @@ A person that considers that a decision of the FMA under any of the following pr
 <details><summary>Amendment history</summary>
 
 - Section 70(1): amended, on 12 March 2009, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 70(1)(b): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(b): replaced, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(b): amended, on 2 September 1996, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(b)(i): amended, on 2 September 1996, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(b)(ii): amended, on 2 September 1996, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(b)(iii): amended, on 2 September 1996, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 70(1)(c): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(c): replaced, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(c): amended, on 2 September 1996, by [section 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(ca): inserted, on 2 September 1996, by [section 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 70(1)(cb): inserted, on 1 May 2011, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 70(1)(d): substituted, on 28 July 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 70(1)(d): replaced, on 28 July 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 70(1)(e): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(f): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
 - Section 70(1)(g): amended, on 1 October 2011, by [section 73(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651315) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
@@ -5995,7 +5873,7 @@ A person that considers that a decision of the FMA under any of the following pr
 - Section 70(1)(hb): inserted, on 1 July 2013, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70(1A): inserted, on 1 October 2011, by [section 73(2)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651315) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 70(2): amended, on 12 March 2009, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 70(3): substituted, on 12 March 2009, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 70(3): replaced, on 12 March 2009, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 70(3): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 70(3A): repealed, on 21 December 1988, by [section 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (1988 No 234).
 - Section 70(4): repealed, on 21 December 1988, by [section 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (1988 No 234).
@@ -6174,8 +6052,8 @@ An amendment to, or replacement of, material incorporated by reference in regula
 - Section 70A: inserted, on 21 December 1988, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 (1988 No 234).
 - Section 70A(1)(b): amended, on 1 May 2011, by [section 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(1)(b): amended, on 1 May 2011, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 70A(1)(c): added, on 1 May 2011, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 70A(1)(d): added, on 1 May 2011, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 70A(1)(c): inserted, on 1 May 2011, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 70A(1)(d): inserted, on 1 May 2011, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(1A): inserted, on 1 May 2011, by [section 45(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(3)(a): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 70A(3)(a)(i): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -6282,13 +6160,13 @@ An amendment to, or replacement of, material incorporated by reference in regula
 
 The purpose of this Part is to enable recognition and application regimes to be implemented that—
 
-- (a) provide for exemptions from [Part 2](#DLM28186) and the Regulations so that issuers may offer securities in New Zealand in accordance with the securities laws of designated countries:
-- (b) extend the territorial scope of [Part 2](#DLM28186) and the Regulations so that issuers may offer securities in designated countries in accordance with New Zealand securities laws, and investors in those countries may rely on and enforce those laws:
+- (a) provide for exemptions from [Part 2](#DLM28186) and the regulations so that issuers may offer securities in New Zealand in accordance with the securities laws of designated countries:
+- (b) extend the territorial scope of [Part 2](#DLM28186) and the regulations so that issuers may offer securities in designated countries in accordance with New Zealand securities laws, and investors in those countries may rely on and enforce those laws:
 - (c) provide for enforcement in New Zealand of fines and pecuniary penalties imposed for breaches of securities laws of designated countries.
 
 <details><summary>Amendment history</summary>
 
-- Section 71: substituted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 71: replaced, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6300,13 +6178,13 @@ In this Part, **country** includes a State, a territory, a country, or a group o
 
 <details><summary>Amendment history</summary>
 
-- Section 72: substituted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 72: replaced, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
 <a id="DLM30182"></a>
 
-### Subpart 2 Exemption from Part 2 and Regulations for New Zealand offers under recognition regime
+### Subpart 2 Exemption from Part 2 and regulations for New Zealand offers under recognition regime
 
 <details><summary>Amendment history</summary>
 
@@ -6316,9 +6194,9 @@ In this Part, **country** includes a State, a territory, a country, or a group o
 
 <a id="DLM30183"></a>
 
-#### 73 Exemption from Part 2 and Regulations for New Zealand offers under recognition regime
+#### 73 Exemption from Part 2 and regulations for New Zealand offers under recognition regime
 
-(1) A provision of [Part 2](#DLM28186) or the Regulations does not apply to a security offered to a person in New Zealand if—
+(1) A provision of [Part 2](#DLM28186) or the regulations does not apply to a security offered to a person in New Zealand if—
 
 - (a) a recognition regime set out in regulations made under [section 74](#DLM30187) applies to the security; and
 - (b) the recognition regime provides an exemption from that provision for the security; and
@@ -6332,17 +6210,17 @@ In this Part, **country** includes a State, a territory, a country, or a group o
 
 <details><summary>Amendment history</summary>
 
-- Section 73: substituted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 73: replaced, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
 <a id="DLM30187"></a>
 
-#### 74 Power to exempt from Part 2 and Regulations under recognition regime
+#### 74 Power to exempt from Part 2 and regulations under recognition regime
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations, for the purpose of implementing a recognition regime for a designated country, that provide for—
 
-- (a) exemptions from provisions of [Part 2](#DLM28186) and the Regulations; and
+- (a) exemptions from provisions of [Part 2](#DLM28186) and the regulations; and
 - (b) the other matters set out in [section 75](#DLM30190).
 
 (2) The Minister may recommend making an Order in Council under this section only—
@@ -6354,7 +6232,7 @@ In this Part, **country** includes a State, a territory, a country, or a group o
 
 <details><summary>Amendment history</summary>
 
-- Section 74: substituted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 74: replaced, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 74(2)(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -6367,7 +6245,7 @@ In this Part, **country** includes a State, a territory, a country, or a group o
 
 - (a) the country to which the recognition regime applies; and
 - (b) the classes of securities to which the recognition regime applies (whether by reference to type of issuer, offer, or any other matter); and
-- (c) the exemptions from provisions of [Part 2](#DLM28186) and the Regulations for those securities; and
+- (c) the exemptions from provisions of [Part 2](#DLM28186) and the regulations for those securities; and
 - (d) the preconditions that must be met for the recognition regime to apply, for example (without limitation), requiring specified information relating to the offer or securities to be provided to the FMA or Registrar; and
 - (e) the terms and conditions that must be complied with under the recognition regime, for example (without limitation), requiring—
   - (i) the offer of the securities to be made in accordance with specified provisions of the designated country's laws:
@@ -6378,7 +6256,7 @@ In this Part, **country** includes a State, a territory, a country, or a group o
 
 <details><summary>Amendment history</summary>
 
-- Section 75: substituted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 75: replaced, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 75(1)(d): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 75(1)(e)(iii): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -6404,14 +6282,14 @@ In this Part, **country** includes a State, a territory, a country, or a group o
 
 <details><summary>Amendment history</summary>
 
-- Section 76: substituted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 76: replaced, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 76(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM30197"></a>
 
-### Subpart 3 Extension of Part 2 and Regulations to overseas offers under application regime
+### Subpart 3 Extension of Part 2 and regulations to overseas offers under application regime
 
 <details><summary>Amendment history</summary>
 
@@ -6421,9 +6299,9 @@ In this Part, **country** includes a State, a territory, a country, or a group o
 
 <a id="DLM30198"></a>
 
-#### 77 Extension of Part 2 and Regulations to overseas offers under application regime
+#### 77 Extension of Part 2 and regulations to overseas offers under application regime
 
-A provision of [Part 2](#DLM28186) or the Regulations applies to a security that is offered to a person outside New Zealand if—
+A provision of [Part 2](#DLM28186) or the regulations applies to a security that is offered to a person outside New Zealand if—
 
 - (a) an application regime set out in regulations made under [section 78](#DLM30400) applies to the security; and
 - (b) the application regime applies that provision to the security; and
@@ -6431,17 +6309,17 @@ A provision of [Part 2](#DLM28186) or the Regulations applies to a security that
 
 <details><summary>Amendment history</summary>
 
-- Section 77: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 77: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
 <a id="DLM30400"></a>
 
-#### 78 Power to extend Part 2 and Regulations under application regime
+#### 78 Power to extend Part 2 and regulations under application regime
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations, for the purpose of implementing an application regime for a designated country, that provide for—
 
-- (a) the application of provisions of [Part 2](#DLM28186) and the Regulations to securities offered to persons in that country; and
+- (a) the application of provisions of [Part 2](#DLM28186) and the regulations to securities offered to persons in that country; and
 - (b) the other matters set out in [section 79](#DLM30402).
 
 (2) The Minister may recommend making an Order in Council under this section only—
@@ -6451,7 +6329,7 @@ A provision of [Part 2](#DLM28186) or the Regulations applies to a security that
 
 <details><summary>Amendment history</summary>
 
-- Section 78: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 78: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 78(2)(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -6464,7 +6342,7 @@ A provision of [Part 2](#DLM28186) or the Regulations applies to a security that
 
 - (a) the country to which the application regime applies; and
 - (b) the classes of securities to which the application regime applies (whether by reference to type of issuer, offer, or any other matter); and
-- (c) the provisions of [Part 2](#DLM28186) and the Regulations that apply to those securities; and
+- (c) the provisions of [Part 2](#DLM28186) and the regulations that apply to those securities; and
 - (d) whether or not, or the extent to which, exemptions from those provisions granted by the FMA under [section 70B](#DLM3727623) may also apply for those securities; and
 - (e) the preconditions (if any) that must be met for the application regime to apply; and
 - (f) the terms and conditions (if any) that must be complied with under the application regime.
@@ -6473,8 +6351,8 @@ A provision of [Part 2](#DLM28186) or the Regulations applies to a security that
 
 <details><summary>Amendment history</summary>
 
-- Section 79: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 79(1)(d): substituted, on 1 May 2011, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 79: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 79(1)(d): replaced, on 1 May 2011, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) of the Securities Amendment Act 2011 (2011 No 6).
 
 </details>
 
@@ -6484,7 +6362,7 @@ A provision of [Part 2](#DLM28186) or the Regulations applies to a security that
 
 <details><summary>Amendment history</summary>
 
-- Subpart 4 heading: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Subpart 4 heading: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6500,7 +6378,7 @@ This subpart applies to a judgment given by a court under a provision of the law
 
 <details><summary>Amendment history</summary>
 
-- Section 80: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 80: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6515,7 +6393,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 81: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 81: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6539,7 +6417,7 @@ In this subpart, unless the context requires otherwise,—
 
 <details><summary>Amendment history</summary>
 
-- Section 82: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 82: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6551,7 +6429,7 @@ The High Court must register a judgment to which this subpart applies under [sec
 
 <details><summary>Amendment history</summary>
 
-- Section 83: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 83: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 83: amended, on 25 October 2006, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 
 </details>
@@ -6569,7 +6447,7 @@ as if the judgment had been given by the High Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 84: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 84: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6584,7 +6462,7 @@ A registered judgment is capable of being enforced in or by the High Court only 
 
 <details><summary>Amendment history</summary>
 
-- Section 85: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 85: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6608,7 +6486,7 @@ A registered judgment is capable of being enforced in or by the High Court only 
 
 <details><summary>Amendment history</summary>
 
-- Section 86: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 86: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6628,7 +6506,7 @@ A registered judgment is capable of being enforced in or by the High Court only 
 
 <details><summary>Amendment history</summary>
 
-- Section 87: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 87: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6643,7 +6521,7 @@ Interest on the amount of a registered judgment—
 
 <details><summary>Amendment history</summary>
 
-- Section 88: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 88: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6655,7 +6533,7 @@ If a judgment is registered in the High Court under this subpart, the courts of 
 
 <details><summary>Amendment history</summary>
 
-- Section 89: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 89: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6672,7 +6550,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 90: added, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 90: inserted, on 1 December 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 
 </details>
 
@@ -6711,208 +6589,21 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 item 1: amended, on 1 August 2008, pursuant to [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Schedule 2 item 2: substituted, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Schedule 2 item 2: replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
 - Schedule 2 item 2: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Schedule 2 item 3: repealed, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
 - Schedule 2 item 4: repealed, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
-- Schedule 2 item 5: substituted, on 1 October 1996, by section 23 of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Schedule 2 item 5: replaced, on 1 October 1996, by section 23 of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - Schedule 2 item 5: amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Schedule 2 item 6: substituted, on 1 January 2004, by [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
-- Schedule 2 item 8: substituted, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
+- Schedule 2 item 6: replaced, on 1 January 2004, by [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Schedule 2 item 8: replaced, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Schedule 2 item 9: amended, on 1 April 1987, pursuant to section 81(3) of the Survey Act 1986 (1986 No 123).
 - Schedule 2 item 10: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Schedule 2 item 11: substituted, on 1 July 2006, by [section 87](../2005/38-registered-architects-act-2005.md#DLM344303) of the Registered Architects Act 2005 (2005 No 38).
+- Schedule 2 item 11: replaced, on 1 July 2006, by [section 87](../2005/38-registered-architects-act-2005.md#DLM344303) of the Registered Architects Act 2005 (2005 No 38).
 - Schedule 2 item 12: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Schedule 2 item 13: added, on 1 September 1983, by section 36 of the Securities Amendment Act 1982 (1982 No 147).
+- Schedule 2 item 13: inserted, on 1 September 1983, by section 36 of the Securities Amendment Act 1982 (1982 No 147).
 
 </details>
-
-**Securities Amendment Act 2006**
-
-24 October 2006
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Securities Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md).
-
-#### 2 Commencement
-
-(1) This Act comes into force on the day after the date on which it receives the Royal assent.
-
-(2) However, the following provisions only come into force on a date to be appointed by the Governor-General by Order in Council:
-
-- (a) new section 27(1)(b) of the Securities Act 1978 as substituted by section 5:
-- (b) section 19:
-- (c) in the Schedule, the repeal of sections 382(1)(c) and 383(1)(d) of the Companies Act 1993.
-
-(3) For the purposes of subsection (2), 1 or more orders may be made bringing different provisions into force on different dates.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2): brought into force, on 29 February 2008, by the [Securities Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/369-securities-amendment-act-2006-commencement-order-2007.md#DLM1061132) (SR 2007/369).
-
-</details>
-
-#### 3 Principal Act amended
-
-This Act amends the Securities Act 1978.
-
-### Transitional provisions
-
-#### 24 Transitional provision for existing offences and contraventions
-
-(1) The principal Act continues to have effect as if it were not amended by this subpart for the purpose of—
-
-- (a) investigating an existing offence or contravention:
-- (b) commencing or completing proceedings for an existing offence or contravention:
-- (c) imposing a penalty or other remedy, or making an order, in relation to an existing offence or contravention.
-
-(2) In this section, **existing offence or contravention** means—
-
-- (a) an offence under, or contravention of, the principal Act that was committed or done in respect of a prospectus that was registered, or an advertisement that was distributed, before the commencement of this subpart; and
-- (b) in any other case, an offence under, or contravention of, the principal Act that was committed or done before the commencement of this subpart.
-
-**Securities Amendment Act 2011**
-
-2011-04-18
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Securities Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md).
-
-#### 2 Commencement
-
-(1) This Act (apart from sections 5(3), 16(3), 22, 40, 43(2), and 49(3) to (6)) comes into force on 1 May 2011.
-
-(2) Sections 5(3), 16(3), 22, 40, 43(2), and 49(3) to (6) come into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
-
-(3) To the extent that the provisions referred to in subsection (2) are not previously brought into force under that subsection, those provisions come into force on 1 July 2013.
-
-#### 3 Principal Act amended
-
-This Act amends the Securities Act 1978.
-
-<a id="DLM4165200"></a>
-
-#### 31 Time limit for applying for civil remedies
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Nothing in subsection (1)—
-
-- (a) enables an application for a pecuniary penalty order to be made that was barred before the commencement of this section; or
-- (b) affects any proceedings commenced before the commencement of this section.
-
-<a id="DLM4165202"></a>
-
-#### 37 When Court may prohibit payment or transfer of money, securities, or other property
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) Section 60G(1) of the principal Act (as substituted by this section) applies in respect of—
-
-- (a) a contravention, fraud, negligence, default, breach of duty, or other misconduct regardless of whether it was committed before or after the commencement of this section; and
-- (b) a prosecution or proceeding regardless of whether it begins before or after the commencement of this section.
-
-<a id="DLM4165210"></a>
-
-#### 38 What orders may be made
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Section 60H(1)(ga) of the principal Act (as inserted by this section) applies in respect of—
-
-- (a) a contravention, fraud, negligence, default, breach of duty, or other misconduct regardless of whether it was committed before or after the commencement of this section; and
-- (b) a prosecution or proceeding regardless of whether it begins before or after the commencement of this section.
-
-### Transitional provisions
-
-#### 49 Registration of prospectus continues
-
-(1) If a prospectus was registered under the principal Act before the commencement of this subsection (or is registered in accordance with section 53),—
-
-- (a) the prospectus must continue to be treated as being a registered prospectus under the principal Act; and
-- (b) the principal Act (as amended by this Act) continues to apply to the prospectus as if it had been registered under section 42 of the principal Act (as substituted by this Act); and
-- (c) every memorandum of amendments to the prospectus registered under the principal Act before the commencement of this subsection (or in accordance with section 53) must continue to be treated as registered.
-
-(2) However,—
-
-- (a) subsection (1) does not apply if, before the commencement of this subsection, the registration of the prospectus has been cancelled; and
-- (b) sections 43B to 43E of the principal Act (as substituted by this Act) do not apply to a prospectus referred to in subsection (1) (except as referred to in paragraph (c)); and
-- (c) sections 43B and 43C of the principal Act (as substituted by this Act) apply to an instrument to amend a prospectus referred to in subsection (1) only if the instrument is registered after the commencement of this subsection.
-
-(3) For the purpose of including information and documents in the register for a current prospectus, the issuer of the securities to which the prospectus relates must, within 40 working days after the commencement of this subsection, supply the prescribed information and documents to the Registrar in the prescribed manner.
-
-(4) The Registrar is not required to include in the register information and documents for a prospectus registered before the commencement of this subsection if—
-
-- (a) the period within which allotments of securities may be made under the prospectus in accordance with the principal Act finally ended before the commencement of this subsection (for example, as a result of section 37A(1)(c) of the principal Act); or
-- (b) that information or those documents are of a kind that is prescribed as being information or documents that are not required to be included in the register.
-
-(5) In subsection (3), **current prospectus**—
-
-- (a) means a prospectus that was registered before the commencement of this subsection and under which allotments may still be made in accordance with the principal Act after that commencement; but
-- (b) does not include a prospectus if no allotments of securities will be made under the prospectus after the date that is 40 working days after the commencement of this subsection.
-
-(6) An issuer commits an offence and is liable on  conviction to a fine not exceeding $30,000 if the issuer,—
-
-- (a) without reasonable excuse, fails to comply with subsection (3); or
-- (b) in purported compliance with that subsection, supplies information or a document knowing it to be false or misleading.
-
-<details><summary>Amendment history</summary>
-
-- Section 49(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 6).
-
-</details>
-
-#### 50 Regulations for purposes of section 49
-
-(1) The Governor-General may, by Order in Council, on the recommendation of the Minister in accordance with subsection (2), make regulations prescribing—
-
-- (a) information and documents for the purposes of section 49(3); and
-- (b) the manner of supplying that information and those documents to the Registrar; and
-- (c) information and documents for the purposes of section 49(4)(b).
-
-(2) The Minister must consult with the FMA before making a recommendation under subsection (1).
-
-(3) Different matters may be prescribed under subsection (1) in respect of different kinds of securities or different classes of issuers.
-
-#### 51 FMA may perform functions formerly performed by Registrar of Companies in relation to registration of prospectuses
-
-For the purpose of effectively managing the transition relating to the amendments in sections 20 and 21 of this Act (which include changes to the process for registering prospectuses), the FMA may, in the manner that it thinks fit and on a temporary basis, perform the same, or substantially similar, functions as the Registrar of Companies performed, before the commencement of this section, in relation to the registration of prospectuses under the principal Act (whether those functions were performed on a formal or an informal basis).
-
-#### 52 Registration of deeds continues
-
-If a trust deed or deed of participation was registered under the principal Act before the commencement of this section (or is registered in accordance with section 53),—
-
-- (a) the deed must continue to be treated as being a deed that is registered under the principal Act; and
-- (b) the principal Act (as amended by this Act) continues to apply to the deed as if it had been registered under section 46 of the principal Act (as substituted by this Act); and
-- (c) every instrument of amendments to the deed registered under the principal Act before the commencement of this section (or in accordance with section 53) must continue to be treated as registered.
-
-#### 53 Prospectuses, amendments, and deeds delivered but not yet registered must be dealt with under old law
-
-(1) If, before the commencement of this section,—
-
-- (a) a prospectus is delivered for registration under the principal Act but the Registrar has not yet decided whether or not to register it, the prospectus must be dealt with in accordance with section 42 of the principal Act as in force before the commencement of section 21:
-- (b) a memorandum of amendments is delivered for registration under section 43 of the principal Act but the Registrar has not yet decided whether or not to register it, the memorandum must be dealt with in accordance with section 43 of the principal Act as in force before the commencement of section 21:
-- (c) a copy of a trust deed or deed of participation is delivered for registration under section 46 of the principal Act but the Registrar has not yet decided whether or not to register it, the deed must be dealt with in accordance with section 46 of the principal Act as in force before the commencement of section 27:
-- (d) an instrument of amendments is delivered for registration under section 47 of the principal Act but the Registrar has not yet decided whether or not to register it, the instrument must be dealt with in accordance with section 47 of the principal Act as in force before the commencement of section 27.
-
-(2) In subsection (1), **Registrar** has the same meaning as in section 2(1) of the principal Act (as in force before the commencement of section 5(2)).
-
-#### 54 Exemptions continue in force
-
-(1) This section applies to every exemption granted under section 5(5) of the principal Act that is in force immediately before the commencement of this section.
-
-(2) The exemption—
-
-- (a) continues in force as if it were granted under section 70B of the principal Act (as inserted by this Act); and
-- (b) may be amended or revoked as if granted under that section.
 
 **Reprints notes**
 
@@ -6929,6 +6620,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 4(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
