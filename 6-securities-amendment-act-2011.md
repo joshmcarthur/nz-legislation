@@ -9,19 +9,19 @@ assent: "2011-04-18"
 
 # Securities Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/6-securities-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/6-securities-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/6/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/6-securities-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/6-securities-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/6/en/2013-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 14 September 2013
 
 **Assent:** 18 April 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment .
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -35,9 +35,9 @@ This Act is the Securities Amendment Act 2011.
 
 #### 2 Commencement
 
-(1) This Act (apart from sections [5(3)](#DLM3637720), [16(3)](#DLM3637744), [22](#DLM3637770), [40](#DLM3638213), [43(2)](#DLM3638216), and [49(3) to (6)](#DLM3638228)) comes into force on 1 May 2011.
+(1) This Act (apart from [sections 5(3)](#DLM3637720), [16(3)](#DLM3637744), [22](#DLM3637770), [40](#DLM3638213), [43(2)](#DLM3638216), and [49(3) to (6)](#DLM3638228)) comes into force on 1 May 2011.
 
-(2) Sections [5(3)](#DLM3637720), [16(3)](#DLM3637744), [22](#DLM3637770), [40](#DLM3638213), [43(2)](#DLM3638216), and [49(3) to (6)](#DLM3638228) come into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+(2) [Sections 5(3)](#DLM3637720), [16(3)](#DLM3637744), [22](#DLM3637770), [40](#DLM3638213), [43(2)](#DLM3638216), and [49(3) to (6)](#DLM3638228) come into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
 
 (3) To the extent that the provisions referred to in subsection (2) are not previously brought into force under that subsection, those provisions come into force on 1 July 2013.
 
@@ -80,17 +80,19 @@ The Long Title is amended by omitting “**to establish a Securities Commission;
 
 .
 
-(3) [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is amended by inserting the following definition in its appropriate alphabetical order:
-
-> **register** means, except in respect of a register kept under section 51, the register of securities offers kept under sections 43N to 43S
-
-.
+(3) *\[Repealed\]*
 
 2013-07-01
 
 [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 see section 2(2); section 5(3) to come into force by OIC, but if not, then come into force on 1 July 2013 (see section 2(3))
+
+<details><summary>Amendment history</summary>
+
+- Section 5(3): repealed, on 14 September 2013, by [section 4(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3637734"></a>
 
@@ -193,11 +195,7 @@ see section 2(2); section 5(3) to come into force by OIC, but if not, then come 
 
 (2) [Section 37AD(1)(b)(iv)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is amended by omitting “section 5” and substituting “this Act”.
 
-(3) [Section 37AD(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is amended by repealing subparagraph (vi) and substituting the following subparagraph:
-
-> - (vi) a statement that information concerning that prospectus can be obtained from the register:
-
-.
+(3) *\[Repealed\]*
 
 (4) [Section 37AD(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is amended by omitting “section 5 or section 5A” and substituting “this Act”.
 
@@ -206,6 +204,12 @@ see section 2(2); section 5(3) to come into force by OIC, but if not, then come 
 [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 see section 2(2); section 16(3) to come into force by OIC, but if not, then come into force on 1 July 2013 (see section 2(3))
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3): repealed, on 14 September 2013, by [section 4(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3637745"></a>
 
@@ -549,158 +553,6 @@ see section 2(2); section 16(3) to come into force by OIC, but if not, then come
 
 #### 22 New heading and sections 43N to 43S inserted
 
-The following heading and sections are inserted after section 43M (as inserted by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)):
-
-> ### Register of securities offers
->
-> #### 43N Register of securities offers
->
-> (1) A register called the register of securities offers is established.
->
-> (2) The register must be kept by the Registrar.
->
-> (3) The register may be—
->
-> - (a) an electronic register; or
-> - (b) kept in any other manner that the Registrar thinks fit.
->
-> (4) The register must be operated at all times unless—
->
-> - (a) the Registrar suspends the operation of the register, in whole or in part, in accordance with subsection (5); or
-> - (b) otherwise provided in regulations.
->
-> (5) The Registrar may refuse access to the register or otherwise suspend the operation of the register, in whole or in part, if the Registrar considers that it is not practical to provide access to the register.
->
-> #### 43O Purpose of register
->
-> The purpose of the register is—
->
-> - (a) to give public notice of offers of securities made under registered prospectuses; and
-> - (b) to enable any person to—
->   - (i) obtain information contained in, or concerning, registered prospectuses; and
->   - (ii) obtain other information about, or copies of documents relating to, offers of securities made under registered prospectuses; and
->   - (iii) compare information about offers of securities made under registered prospectuses; and
-> - (c) to assist any person to decide whether or not to subscribe for securities offered to the public; and
-> - (d) to assist any person to perform a financial adviser service (within the meaning of the Financial Advisers Act 2008) or to otherwise comment on an offer of securities to the public; and
-> - (e) to assist any person—
->   - (i) in the exercise of the person's powers under this Act or any other enactment; or
->   - (ii) in the performance of the person's functions or duties under this Act or any other enactment.
->
-> #### 43P Contents of register
->
-> (1) The register must contain all of the following information and documents, to the extent that the information or documents are relevant, for each registered prospectus:
->
-> - (a) the name of the issuer and the issuer's financial service provider number (if any):
-> - (b) the name of every promoter in relation to the offer and the promoter's financial service provider number, if any (subject to subsection (3)):
-> - (c) the name of every relevant trustee or supervisor and the relevant trustee or supervisor's financial service provider number (if any):
-> - (d) the name of the offer that is specified in the prospectus and the registration number for the prospectus (as specified in the certificate given under section 42):
-> - (e) the type of security or securities being offered (for example, an equity security, a debt security, a participatory security, a unit in a unit trust, an interest in a superannuation scheme, or a life insurance policy):
-> - (f) the date of the prospectus:
-> - (g) the date specified in the prospectus as the last day on which the offer is able to be accepted or, if there is no such date, a statement to that effect:
-> - (h) if there is any minimum or maximum number or amount of the securities being offered, the number or amount:
-> - (i) the status of the prospectus (being a status that is determined and described in the prescribed manner):
-> - (j) the date of registration of the prospectus and of every instrument that amends the prospectus:
-> - (k) a copy of the prospectus and of every instrument that amends the prospectus:
-> - (l) a copy of each investment statement distributed by or on behalf of the issuer in respect of the offer:
-> - (m) a copy of any relevant deed (incorporating or together with all amendments to the deed):
-> - (n) a copy of all documents that are required by the regulations to be attached to, or to accompany, the prospectus when it is delivered to the Registrar for registration:
-> - (o) a copy of any certificate registered under section 37A(1A) and any financial statements that accompany that certificate:
-> - (p) any notice or information provided by the FMA in respect of the prospectus or an investment statement for the offer under section 43J or 43K:
-> - (q) a copy of the most recent financial statements of, or relating to, the issuer (and, if there is a scheme, the scheme) that have been registered under section 18 of the Financial Reporting Act 1993, together with a copy of the auditor's report on those statements:
-> - (r) any documents, information, and other matters made publicly available under section 54C:
-> - (s) any other prescribed matters.
->
-> (2) However, the register is not required to contain information or documents that are prescribed as being information or documents that are not required to be contained in the register.
->
-> (3) Subsection (1)(b) does not apply in respect of a director who is a promoter merely as a result of paragraph (b) of the definition of promoter in section 2.
->
-> (4) The register must also contain—
->
-> - (a) all other documents required to be registered by the Registrar under this Act; and
-> - (b) any other prescribed information or documents.
->
-> (5) In this section and section 43S,—
->
-> **financial service provider number**, in relation to a person, is the number given to the person on the person's registration under the Financial Service Providers (Registration and Dispute Resolution) Act 2008
->
-> **relevant deed** means, in the case of an offer of—
->
-> - (a) debt securities, the trust deed:
-> - (b) participatory securities, the deed of participation:
-> - (c) units in a unit trust, the trust deed for the unit trust:
-> - (d) interests in a superannuation scheme, the trust deed for the superannuation scheme
->
-> **relevant trustee or supervisor** means, in the case of an offer of—
->
-> - (a) debt securities, the trustee:
-> - (b) participatory securities, the statutory supervisor:
-> - (c) units in a unit trust, the unit trustee:
-> - (d) interests in a superannuation scheme, the superannuation trustee.
->
-> #### 43Q Duty to notify relevant matters and provide certain documents and information to Registrar
->
-> (1) An issuer must, in the prescribed manner,—
->
-> - (a) notify the Registrar of any relevant changes in respect of a registered prospectus within 5 working days of becoming aware of the change; and
-> - (b) provide to the Registrar a copy of any documents, information, and other matters made, or to be made, publicly available under section 54C before the date that is 5 working days after that material is made available under that section; and
-> - (c) provide to the Registrar, before the date that is 5 working days after it is first distributed, a copy of each investment statement that is, or is to be, distributed by or on behalf of the issuer in respect of the offer.
->
-> (2) In this section, **relevant changes**, in respect of a registered prospectus,—
->
-> - (a) means—
->   - (i) any change in the information referred to in section 43P(1)(a) to (h) in respect of the prospectus; or
->   - (ii) any change in circumstances that would result in a change to the status of the prospectus as referred to in section 43P(1)(i); or
->   - (iii) any other prescribed change that is relevant to the issuer, the scheme (if any), or the prospectus; but
-> - (b) does not include—
->   - (i) any change in respect of which the FMA is required to notify the Registrar (for example, an order made under section 43G); or
->   - (ii) any change that occurs after the period within which allotments of securities may be made under the prospectus has ended as a result of section 37A(1)(c); or
->   - (iii) any other change that is prescribed.
->
-> (3) An issuer commits an offence and is liable on conviction to a fine not exceeding $300,000 if the issuer,—
->
-> - (a) without reasonable excuse, contravenes subsection (1); or
-> - (b) in purported compliance with subsection (1), supplies a document, information, or other matter knowing it to be false or misleading.
->
-> (4) This section does not apply to changes that occur, or investment statements that are distributed, before the commencement of this section.
->
-> #### 43R Amendments to register
->
-> (1) The Registrar may amend the register if—
->
-> - (a) an issuer or the FMA informs the Registrar of information that is different from the information entered on the register; or
-> - (b) the Registrar is satisfied at any time that the register contains a typographical error or a mistake, or omits information supplied to the Registrar.
->
-> (2) The Registrar must amend the register if the regulations require the Registrar to do so in circumstances specified by the regulations.
->
-> #### 43S Search of register
->
-> (1) A person may search the register in accordance with this Act or the regulations.
->
-> (2) The register may be searched only by reference to the following criteria:
->
-> - (a) the name of an offer as specified in a prospectus:
-> - (b) the registration number of a prospectus:
-> - (c) the name of an issuer:
-> - (d) the name of a promoter:
-> - (e) the name of a relevant trustee or supervisor:
-> - (f) the financial service provider number of an issuer, a promoter, or a relevant trustee or supervisor:
-> - (g) the status of a prospectus (being a status that is determined and described in the prescribed manner):
-> - (h) prospectuses that have a particular date or have a date within a range of dates:
-> - (i) prospectuses that were registered on a particular date or at any time during a range of dates:
-> - (j) prospectuses under which offers are open for acceptance on a particular date or at any time during a range of dates:
-> - (k) orders made by the FMA in respect of prospectuses that are in force on a particular date or at any time during a range of dates:
-> - (l) the type of security being offered:
-> - (m) any other prescribed criteria:
-> - (n) any combination of the criteria in paragraphs (a) to (m).
->
-> (3) A search of the register may be carried out only by the following persons for the following purposes:
->
-> - (a) an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual:
-> - (b) a person, for a purpose referred to in section 43O:
-> - (c) a person, for the purpose of advising another person in connection with any of the purposes referred to in this section.
->
-> (4) A person who searches the register for personal information in breach of this section must be treated, for the purposes of Part 8 of the Privacy Act 1993, as having breached an information privacy principle under section 66(1)(a)(i) of that Act.
-
 2013-07-01
 
 [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
@@ -709,9 +561,11 @@ see section 2(2); section 22 to come into force by OIC, but if not, then comes i
 
 <details><summary>Amendment history</summary>
 
-- Section 22: amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 22: repealed, on 14 September 2013, by [section 4(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3637785"></a>
 
@@ -1056,13 +910,19 @@ The following sections are inserted after [section 65F](https://github.com/joshm
 
 #### 40 Section 66 repealed
 
-[Section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is repealed.
-
 2013-07-01
 
 [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 see section 2(2); section 40 to come into force by OIC, but if not, then comes into force on 1 July 2013 (see section 2(3))
+
+<details><summary>Amendment history</summary>
+
+- Section 40: repealed, on 14 September 2013, by [section 4(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3638214"></a>
 
@@ -1086,29 +946,19 @@ The heading to [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 .
 
-(2) [Section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is amended by inserting the following paragraphs after paragraph (h):
-
-> - (ha) prescribing procedures, requirements, and other matters, not inconsistent with this Act, for the register, including matters that relate to—
->   - (i) the operation of the register:
->   - (ii) the form of the register:
->   - (iii) the information or documents to be contained in the register:
->   - (iv) prescribing information and documents for the purposes of section 43P(2):
->   - (v) the information and documents to be supplied under sections 41(2) and 43(2):
->   - (vi) access to the register:
->   - (vii) search criteria for the register:
->   - (viii) circumstances in which amendments must be made to the register:
->   - (ix) the manner in which the status of a registered prospectus is determined and manner in which that status is described in the register:
-> - (hb) prescribing matters for the purposes of section 43Q, including—
->   - (i) the manner in which information, documents, or other matters are notified or provided:
->   - (ii) changes for the purposes of section 43Q(2)(a)(iii) and (b)(iii):
-
-.
+(2) *\[Repealed\]*
 
 2013-07-01
 
 [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 see section 2(2); section 43(2) to come into force by OIC, but if not, then comes into force on 1 July 2013 (see section 2(3))
+
+<details><summary>Amendment history</summary>
+
+- Section 43(2): repealed, on 14 September 2013, by [section 4(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
 
 <a id="DLM3638217"></a>
 
@@ -1230,22 +1080,13 @@ The following sections are inserted after [section 70A](https://github.com/joshm
 - (b) sections 43B to 43E of the principal Act (as substituted by this Act) do not apply to a prospectus referred to in subsection (1) (except as referred to in paragraph (c)); and
 - (c) sections 43B and 43C of the principal Act (as substituted by this Act) apply to an instrument to amend a prospectus referred to in subsection (1) only if the instrument is registered after the commencement of this subsection.
 
-(3) For the purpose of including information and documents in the register for a current prospectus, the issuer of the securities to which the prospectus relates must, within 40 working days after the commencement of this subsection, supply the prescribed information and documents to the Registrar in the prescribed manner.
+(3) *\[Repealed\]*
 
-(4) The Registrar is not required to include in the register information and documents for a prospectus registered before the commencement of this subsection if—
+(4) *\[Repealed\]*
 
-- (a) the period within which allotments of securities may be made under the prospectus in accordance with the principal [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) finally ended before the commencement of this subsection (for example, as a result of [section 37A(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the principal Act); or
-- (b) that information or those documents are of a kind that is prescribed as being information or documents that are not required to be included in the register.
+(5) *\[Repealed\]*
 
-(5) In subsection (3), **current prospectus**—
-
-- (a) means a prospectus that was registered before the commencement of this subsection and under which allotments may still be made in accordance with the principal [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) after that commencement; but
-- (b) does not include a prospectus if no allotments of securities will be made under the prospectus after the date that is 40 working days after the commencement of this subsection.
-
-(6) An issuer commits an offence and is liable on conviction to a fine not exceeding $30,000 if the issuer,—
-
-- (a) without reasonable excuse, fails to comply with subsection (3); or
-- (b) in purported compliance with that subsection, supplies information or a document knowing it to be false or misleading.
+(6) *\[Repealed\]*
 
 2013-07-01
 
@@ -1255,7 +1096,10 @@ see section 2(2); section 49(3) to (6) to come into force by OIC, but if not, th
 
 <details><summary>Amendment history</summary>
 
-- Section 49(6): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 49(3): repealed, on 14 September 2013, by [section 4(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(4): repealed, on 14 September 2013, by [section 4(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(5): repealed, on 14 September 2013, by [section 4(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(6): repealed, on 14 September 2013, by [section 4(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -1313,49 +1157,20 @@ If a trust deed or deed of participation was registered under the principal [Act
 - (a) continues in force as if it were granted under section 70B of the principal Act (as inserted by this Act); and
 - (b) may be amended or revoked as if granted under that section.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Securities Amendment Act 2011. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Amendment Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 4(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561110)
