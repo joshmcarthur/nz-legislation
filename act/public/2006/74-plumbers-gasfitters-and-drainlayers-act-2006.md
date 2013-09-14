@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2013-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 14 September 2013
 
 **Assent:** 4 December 2006
 
@@ -2595,16 +2595,24 @@ The Board has all of the powers that are reasonably necessary or expedient to en
 
 <a id="DLM397749"></a>
 
-#### 143 Disciplinary levy
+#### 143 Disciplinary and prosecution levy
 
-(1) The Board may, by notice in the *Gazette*, impose on every registered person a disciplinary levy of any amount it thinks fit for the purpose of funding the costs arising out of—
+(1) The Board may, by notice in the *Gazette*, impose on every registered person a disciplinary and prosecution levy of any amount it thinks fit for the purpose of funding the costs arising out of—
 
 - (a) investigations into allegations or complaints against registered persons; and
-- (b) proceedings concerning discipline under [Part 3](#DLM397181).
+- (b) proceedings concerning discipline under [Part 3](#DLM397181); and
+- (c) investigations into, and prosecutions against persons for, the breach of any Act or regulation relating to sanitary plumbing, gasfitting, or drainlaying.
 
 (2) Any notice imposing any levy under this section may exempt from liability to pay the levy any class or classes of registered person, and may provide for the waiver or refund of any levy.
 
 1976 No 69 [s 14B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 143 heading: amended, on 14 September 2013, by [section 4(1)](../2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md#DLM5073018) of the Plumbers, Gasfitters, and Drainlayers Amendment Act 2013 (2013 No 73).
+- Section 143(1): replaced, on 14 September 2013, by [section 4(2)](../2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md#DLM5073018) of the Plumbers, Gasfitters, and Drainlayers Amendment Act 2013 (2013 No 73).
+
+</details>
 
 <a id="DLM397750"></a>
 
@@ -2972,6 +2980,49 @@ Subject to any order of the court, every decision, direction, or order of the Bo
 (2) Subsection (1) does not exclude the liability of any body or person for anything done or omitted in bad faith or without reasonable care.
 
 1976 No 69 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+<a id="DLM5629005"></a>
+
+#### 171A Validation of disciplinary levy
+
+(1) A disciplinary levy payable during the period beginning on 1 April 2007 and ending on the close of 11 January 2012 is and always has been validly imposed by the Board.
+
+(2) Money received by the Board in payment of a disciplinary levy validated by subsection (1) is and always has been lawfully collected and applied.
+
+(3) In this section, **disciplinary levy payable** means a disciplinary levy payable or purportedly payable in accordance with the following:
+
+- (a) Plumbers, Gasfitters and Drainlayers Board (Fees) Amendment Notice 2007 (*Gazette* 2007, p 414):
+- (b) Plumbers, Gasfitters and Drainlayers Board (Fees) Amendment Notice (No 2) 2007 (*Gazette* 2007, p 575) as amended by the Corrigendum to the Plumbers, Gasfitters and Drainlayers Board (Fees) Amendment Notice (No 2) 2007 (*Gazette* 2007, p 721):
+- (c) Plumbers, Gasfitters and Drainlayers Board (Fees) Amendment Notice (No 3) 2007 (*Gazette* 2007, p 3635):
+- (d) Plumbers, Gasfitters and Drainlayers Board (Fees) Notice 2010 (*Gazette* 2010, p 936) as amended by the Amendment to the Plumbers, Gasfitters and Drainlayers Board (Fees) Notice 2010 (*Gazette* 2010, p 1675):
+- (e) Plumbers, Gasfitters and Drainlayers Board (Fees) Notice 2010 (*Gazette* 2010, p 2140) as amended by the Amendment to the Plumbers, Gasfitters and Drainlayers Board (Fees) Notice 2010 (*Gazette* 2010, p 2213) and republished as the Plumbers, Gasfitters and Drainlayers Board (Fees) Notice 2010 (*Gazette* 2010, p 3604).
+
+<details><summary>Amendment history</summary>
+
+- Section 171A: inserted, on 14 September 2013, by [section 5](../2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md#DLM5073020) of the Plumbers, Gasfitters, and Drainlayers Amendment Act 2013 (2013 No 73).
+
+</details>
+
+<a id="DLM5629007"></a>
+
+#### 171B Validation of offences fee
+
+(1) An offences fee payable on and from 12 January 2012 is and always has been validly prescribed by the Board.
+
+(2) The Board must not amend an offences fee validated by subsection (1), but may revoke it.
+
+(3) Money received by the Board in payment of an offences fee validated by subsection (1) is and always has been lawfully collected and applied.
+
+(4) In this section, **offences fee payable** means an offences fee payable or purportedly payable in accordance with the following:
+
+- (a) Plumbers, Gasfitters and Drainlayers Board (Fees) Notice 2010 (*Gazette* 2010, p 3604) as amended by the Amendment to the Plumbers, Gasfitters and Drainlayers Board (Fees) Notice 2010 (*Gazette* 2011, p 5677):
+- (b) Plumbers, Gasfitters and Drainlayers (Fees and Disciplinary Levy) Notice 2013 (*Gazette* 2012, p 4495).
+
+<details><summary>Amendment history</summary>
+
+- Section 171B: inserted, on 14 September 2013, by [section 5](../2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md#DLM5073020) of the Plumbers, Gasfitters, and Drainlayers Amendment Act 2013 (2013 No 73).
+
+</details>
 
 ### Regulations
 
@@ -3590,6 +3641,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Plumbers, Gasfitters, and Drainlayers Amendment Act 2013](../2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md#DLM5073000) (2013 No 73)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
