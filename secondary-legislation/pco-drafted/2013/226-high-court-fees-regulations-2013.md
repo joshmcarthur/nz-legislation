@@ -10,7 +10,9 @@ gazetted: "2013-05-23"
 
 # High Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2013-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2013-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 September 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [section 18(4)](../../../act/public/1969/52-administration-act-1969.md#DLM392821) of the Administration Act 1969, [section 11(4)](../../../act/public/1973/119-admiralty-act-1973.md#DLM411666) of the Admiralty Act 1973, [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, [sections 57](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365777) and [339(g)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367832) of the Lawyers and Conveyancers Act 2006, [sections 67(2)(b)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132727) and [70(2)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132731) of the Local Government (Rating) Act 2002, [section 52](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282962) of the Māori Trustee Act 1953, [section 363(d)](../../../act/public/2007/91-property-law-act-2007.md#DLM969643) of the Property Law Act 2007, [section 147](../../../act/public/2007/91-property-law-act-2007.md#DLM969321) of the Public Trust Act 2001, and [section 41](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381727) of the Trustee Companies Act 1967, His Excellency the Governor-General, acting—
 
@@ -46,7 +54,7 @@ These regulations are the High Court Fees Regulations 2013.
 - (a) 1 July 2013; and
 - (b) the date appointed under [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 for the coming into force of [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of that Act.
 
-ON the coming into force of section 33 of the District Courts Amendment Act 2011 insert a history note in this section to reflect the later of that date or 1 July 2013. See reg 2(2) of this regulation.
+ON the coming into force of section 33 of the District Courts Amendment Act 2011 insert a history note in this section to reflect the later of that date or 1 July 2013. See reg 2(2) of this regulation. SR 2013/410 brought into force s 33 of the Act on 14 April 2014/ 2014-04-14
 
 [High Court Fees Regulations 2013](#DLM5196100)
 
@@ -127,7 +135,29 @@ In these regulations, unless the context otherwise requires,—
 
 (1) The fees specified in the fourth column of the [fees table](#DLM5196180) are payable, and must be taken by the proper officer of the court, in proceedings to which these regulations apply in respect of the matters specified in the third column of the fees table.
 
-(2) This regulation is subject to [regulation 6](#DLM5196145).
+(2) Subclause (1) is subject to [regulation 6](#DLM5196145).
+
+(3) Despite [regulation 7](#DLM5196147), no hearing or scheduling fee may be charged for—
+
+- (a) a hearing that—
+  - (i) is not opposed by the respondent; and
+  - (ii) takes place in a list sitting:
+- (b) any portion of a hearing that takes place in a list sitting if the hearing—
+  - (i) is opposed by the respondent; and
+  - (ii) is adjourned to a specified date and time.
+
+(4) For the purposes of determining the hearing or scheduling fee for a hearing specified in subclause (3)(b), the first day or first half-day of the hearing is the day or half-day of the date specified in the adjournment.
+
+(5) In subclause (3), **list sitting** means a sitting in which different applications are sequentially called before a Judge, an Associate Judge, or a Registrar of the High Court.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2): amended, on 16 September 2013, by [regulation 4(1)](388-high-court-fees-amendment-regulations-2013.md#DLM5569216) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
+- Regulation 5(3): inserted, on 16 September 2013, by [regulation 4(2)](388-high-court-fees-amendment-regulations-2013.md#DLM5569216) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
+- Regulation 5(4): inserted, on 16 September 2013, by [regulation 4(2)](388-high-court-fees-amendment-regulations-2013.md#DLM5569216) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
+- Regulation 5(5): inserted, on 16 September 2013, by [regulation 4(2)](388-high-court-fees-amendment-regulations-2013.md#DLM5569216) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
+
+</details>
 
 <a id="DLM5196145"></a>
 
@@ -489,11 +519,11 @@ The following regulations are revoked:
 | *Scheduling* |  | 17 | For scheduling the hearing date for an application or proceeding,— |  |  |
 |  |  |  | - (a) in the case of an exempt application |  | no fee |
 |  |  |  | - (b) in the case of an interlocutory application |  | no fee |
-|  |  |  | - (c) in the case of an application or proceeding to which item 2 or 3 applies |  | 640 |
+|  |  |  | - (c) in the case of an application or proceeding to which item 2, 3, or 48 applies |  | 640 |
 |  |  |  | - (d) in any other case |  | 1,600 |
 |  |  |  |  |  |  |
 | *Hearings (see regulation 7)* |  | 18 | Hearing an exempt application or an exempt interlocutory application |  | no fee |
-|  | 19 |  | Hearing an application or proceeding to which item 2 or 3 applies, for each half-day or part half-day after the first half-day |  | 640 |
+|  | 19 |  | Hearing an application or proceeding to which item 2, 3, or 48 applies, for each half-day or part half-day after the first half-day |  | 640 |
 |  | 20 |  | Hearing any other application or proceeding, for each half-day or part half-day after the first half-day |  | 1,600 |
 |  |  |  |  |  |  |
 | *Judicial settlement conferences* |  | 21 | Judicial settlement conference |  | 640 |
@@ -577,34 +607,33 @@ The following regulations are revoked:
 |  |  | 69 | Filing a request for a commission for the appraisement and sale of any property ([HCR 25.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 2,000 |
 |  |  | 70 | Selling property under a commission for sale ([HCR 25.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 500 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule item 17(c): amended, on 16 September 2013, by [regulation 5(1)](388-high-court-fees-amendment-regulations-2013.md#DLM5569218) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
+- Schedule item 19: amended, on 16 September 2013, by [regulation 5(2)](388-high-court-fees-amendment-regulations-2013.md#DLM5569218) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM5196184"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations (except *item 29* in the fees table in the *[Schedule](#DLM5196180)*) come into force on 1 July 2013. They implement changes to civil fees resulting from a civil fees review by the Ministry of Justice (*see* http://www.justice.govt.nz/services/court-fees/documents).
-
-The regulations require scheduling fees and estimated hearing fees to be paid in advance of a hearing. Estimated hearing fees are calculated on the basis of the time estimate for the hearing, and are refunded if the hearing does not take place. Fees for additional hearing time must be paid on the final day of the hearing. The regulations also provide for prepaid hearing fees to be refunded if a hearing takes less than the estimated hearing time. If a hearing involves 1 or more counterclaims, cross-claims, claims against third or subsequent parties, or cross-appeals, the court may give directions about what portion of the hearing fee is payable by each party.
-
-The regulations consolidate fees previously prescribed by the following regulations:
-
-- [Administration (Fee) Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/330-administration-fee-regulations-1997.md):
-- [Admiralty (Fees) Order 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/333-admiralty-fees-order-1997.md):
-- [High Court Fees Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md):
-- [Māori Trustee Regulations 2009](../2009/169-maori-trustee-regulations-2009.md#DLM2134934):
-- [Property Law (Mortgagees' Sales Forms and Fees) Regulations 2007](../2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md#DLM1061028):
-- [Public Trust Regulations 2002](../2002/198-public-trust-regulations-2002.md#DLM135713):
-- [Rating (Fees) Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/325-rating-fees-regulations-1997.md):
-- [Sheriffs' Fees Regulations 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md):
-- [Trustee Companies (Fees) Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/329-trustee-companies-fees-regulations-1997.md).
-
-The regulations also prescribe a number of new fees.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 23 May 2013.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the High Court Fees Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[High Court Fees Amendment Regulations 2013](388-high-court-fees-amendment-regulations-2013.md#DLM5569208) (SR 2013/388)
