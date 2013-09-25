@@ -9,17 +9,17 @@ assent: "1995-12-15"
 
 # Domestic Violence Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2013-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 25 September 2013
 
 **Assent:** 15 December 1995
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -218,6 +218,7 @@ and **tenancy** has a corresponding meaning
   - (ii) harassment:
   - (iii) damage to property:
   - (iv) threats of physical abuse, sexual abuse, or psychological abuse:
+  - (iva) financial or economic abuse (for example, denying or limiting access to financial resources, or preventing or restricting employment opportunities or access to education):
   - (v) in relation to a child, abuse of the kind set out in subsection (3).
 
 (3) Without limiting subsection (2)(c), a person psychologically abuses a child if that person—
@@ -233,6 +234,12 @@ but the person who suffers that abuse is not regarded, for the purposes of this 
 - (b) a number of acts that form part of a pattern of behaviour may amount to abuse for that purpose, even though some or all of those acts, when viewed in isolation, may appear to be minor or trivial.
 
 (5) Behaviour may be psychological abuse for the purposes of subsection (2)(c) which does not involve actual or threatened physical or sexual abuse.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2)(c)(iva): inserted, on 25 September 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+
+</details>
 
 <a id="DLM372120"></a>
 
@@ -1413,13 +1420,14 @@ as they apply in relation to the making of an application for a protection order
 
 (2) It is a defence in a prosecution for an offence under subsection (1) if the defendant proves that he or she had a reasonable excuse for breaching the protection order.
 
-(3) Every person who is convicted of an offence against this section is liable to imprisonment for a term not exceeding 2 years.
+(3) Every person who is convicted of an offence against this section is liable to imprisonment for a term not exceeding 3 years.
 
 (4) To avoid doubt, a failure to comply with a direction made under [section 32(1) or (2)](#DLM372172) to attend a specified programme is not a breach of a protection order under subsection (1)(b).
 
 <details><summary>Amendment history</summary>
 
 - Section 49: substituted, on 28 October 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 49(3): amended, on 25 September 2013, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 - Section 49(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1465,6 +1473,85 @@ Where a protection order is in force, any constable may arrest, without warrant,
 </details>
 
 *\[Repealed\]*
+
+<a id="DLM5651104"></a>
+
+## Part 2A Programmes
+
+<details><summary>Amendment history</summary>
+
+- Part 2A: inserted, on 25 September 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+
+</details>
+
+<a id="DLM5651105"></a>
+
+#### 51A Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**approval** means an approval of a service provider under [section 51B](#DLM5651121) that has not been suspended or cancelled
+
+**assessment**, in relation to a respondent, means an assessment of the respondent undertaken by a service provider to determine—
+
+- (a) the extent to which the respondent poses a safety risk to any person or the public; and
+- (b) what, if any, non-violence programme is the most appropriate for the respondent to attend
+
+**non-violence programme** means a programme that—
+
+- (a) is provided by a service provider; and
+- (b) is provided to a respondent; and
+- (c) has the primary objective of stopping or preventing domestic violence on the part of the respondent
+
+**programmes** means—
+
+- (a) safety programmes; and
+- (b) non-violence programmes
+
+**respondent** means the person against whom an application has been made for an order under this Act, and includes an associated respondent
+
+**safety programme** means a programme that—
+
+- (a) is provided by a service provider; and
+- (b) is provided to a protected person; and
+- (c) has the primary objective of promoting (whether by education, information, support, or otherwise) the protection of the protected person from domestic violence
+
+**service provider** means a person or an organisation that has been granted an approval to do either or both of the following:
+
+- (a) undertake assessments:
+- (b) provide programmes.
+
+<details><summary>Amendment history</summary>
+
+- Section 51A: inserted, on 25 September 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+
+</details>
+
+### Approval of service providers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 September 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+
+</details>
+
+<a id="DLM5651121"></a>
+
+#### 51B Service providers
+
+(1) The Secretary may decide to grant, suspend, or cancel an approval of a person or an organisation as a service provider.
+
+(2) A person or an organisation seeking an approval under subsection (1) must follow the process (if any) prescribed by regulations made under [section 127(a)(i)](#DLM372842).
+
+(3) In deciding whether to grant, suspend, or cancel an approval under subsection (1), the Secretary must apply the criteria (if any) prescribed by regulations made under [section 127(a)(ii)](#DLM372842).
+
+(4) The Secretary must publish on an Internet site maintained by or on behalf of the Ministry of Justice a list of service providers.
+
+<details><summary>Amendment history</summary>
+
+- Section 51B: inserted, on 25 September 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+
+</details>
 
 <a id="DLM372402"></a>
 
@@ -3311,21 +3398,13 @@ No action or proceedings may be brought against the Crown or any constable in re
 
 The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) making provision for organisations and persons to be approved to provide programmes, and for the approval of programmes for the purposes of this Act, including (without limitation),—
-  - (i) constituting, or providing for the constitution or appointment of, panels or other groups or bodies for the purposes of regulations made under this paragraph, prescribing the powers, duties, and functions of such panels, groups, or bodies, and regulating their procedures:
-  - (ii) providing for the payment of fees or allowances, or both, to all, or any class of, the members of any panel, group, or body for whose constitution or appointment subparagraph (i) provides, including (without limitation) providing for the payment, by the Crown, of remuneration by way of fees, or allowances, and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) as if such persons were members of a statutory Board:
-  - (iii) providing for the specifying of conditions subject to which approvals may be granted, for the variation and withdrawal of approvals, and for the revocation, variation, and addition of any condition of any approval:
-  - (iv) providing for approvals to be granted for an indefinite period, or for a limited period:
-  - (iva) providing for the review of a decision to refuse an application for approval:
-  - (ivb) providing for the review of a decision to cancel an approval:
-  - (v) providing for the review of approvals:
-  - (vi) providing for organisations approved as programme providers to authorise persons to act as programme providers for the purposes of this Act:
-- (b) prescribing transitional provisions relating to the coming into force of [section 29](#DLM372169), in so far as that section provides for Registrars to authorise the provision of programmes to persons who are not children, which regulations may provide that, notwithstanding anything in that section or [section 2](#DLM371932), for such period (not exceeding 1 year) beginning on the commencement of section 29 (to the extent that it so provides), and subject to such conditions as are specified in the regulations, authorities may be given under section 29 in respect of programmes that have not been approved in accordance with regulations made under this section, or are not provided by programme providers that are approved in accordance with such regulations, or both:
-- (c) prescribing transitional provisions relating to the coming into force of [section 32](#DLM372172), which regulations may provide that, notwithstanding anything in that section or [section 2](#DLM371932), for such period (not exceeding 1 year) beginning on the commencement of section 32, and subject to such conditions as are specified in the regulations, directions may be made under section 32 in respect of programmes that have not been approved in accordance with regulations made under this section, or are not provided by programme providers that are approved in accordance with such regulations, or both:
-- (d) making provision for the determination of the number of programme sessions that may be provided pursuant to [section 29](#DLM372169) or [section 32](#DLM372172):
-- (e) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of programmes provided pursuant to [section 29](#DLM372169) or [section 32](#DLM372172), which fees and expenses may differ according to—
-  - (i) the number of sessions determined to be provided pursuant to those sections:
-  - (ii) whether or not the programmes are to be provided in a specified number of proceedings during a specified period:
+- (a) prescribing for the purposes of [section 51B](#DLM5651121)—
+  - (i) the process to be followed by a person or an organisation seeking an approval; and
+  - (ii) the criteria that the Secretary must apply when deciding whether to grant, suspend, or cancel an approval:
+- (b) prescribing the amount of fees and expenses, or a method for calculating the amount of fees and expenses, payable for the provision of assessments and programmes under [Part 2A](#DLM5651104):
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
 - (f) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by lawyers appointed under [section 81](#DLM372454), which fees and expenses may differ according to the complexity of the proceedings and the time spent, and according to whether or not professional services are to be provided in a specified number of proceedings during a specified period:
 - (g) prescribing the fees, travelling allowances, and expenses payable to persons called by the court under [section 82](#DLM372456); and prescribing the circumstances in which, and the extent (if any) to which, such fees, travelling allowances, and expenses are payable (in whole or in part) to persons to whom that section applies by virtue of [section 42](#DLM372182):
 - (h) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
@@ -3334,8 +3413,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Section 127(a)(iva): inserted, on 22 October 2003, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/71-domestic-violence-amendment-act-2003.md) of the Domestic Violence Amendment Act 2003 (2003 No 71).
-- Section 127(a)(ivb): inserted, on 22 October 2003, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/71-domestic-violence-amendment-act-2003.md) of the Domestic Violence Amendment Act 2003 (2003 No 71).
+- Section 127(a): replaced, on 25 September 2013, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 127(b): replaced, on 25 September 2013, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 127(c): repealed, on 25 September 2013, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 127(d): repealed, on 25 September 2013, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 127(e): repealed, on 25 September 2013, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 
 </details>
 
@@ -3427,50 +3509,23 @@ has effect and may be varied, discharged, and enforced, for the purposes of this
 
 1982 No 120 s 43
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Domestic Violence Act 1995. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Domestic Violence Act 1995 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Domestic Violence Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) (2013 No 77)
 
 [Domestic Violence Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) (2012 No 10)
 
