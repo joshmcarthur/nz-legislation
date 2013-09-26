@@ -9,17 +9,17 @@ assent: "2003-04-01"
 
 # Government Communications Security Bureau Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/9/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/9-government-communications-security-bureau-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/9/en/2013-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 26 September 2013
 
 **Assent:** 1 April 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Government Communications Security Bureau.
 
@@ -47,9 +47,17 @@ The purpose of this Act is to—
 
 - (a) continue the Government Communications Security Bureau and establish it as a department of State:
 - (b) specify the objective and functions of the Bureau:
-- (c) specify the circumstances in which the Bureau requires an interception warrant or a computer access authorisation to intercept foreign communications:
-- (d) specify the conditions that are necessary for the issue of an interception warrant or a computer access authorisation and the matters that may be authorised by a warrant or an authorisation:
-- (e) specify the circumstances in which the Bureau may use interception devices to intercept foreign communications without a warrant or an authorisation.
+- (c) specify the circumstances in which the Bureau requires an interception warrant or access authorisation to intercept communications:
+- (d) specify the conditions that are necessary for the issue of an interception warrant or access authorisation and the matters that may be authorised by a warrant or an authorisation:
+- (e) specify the circumstances in which the Bureau may use interception devices to intercept communications without a warrant or an authorisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(c): replaced, on 26 September 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 3(d): replaced, on 26 September 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 3(e): replaced, on 26 September 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM187185"></a>
 
@@ -57,51 +65,43 @@ The purpose of this Act is to—
 
 In this Act, unless the context otherwise requires,—
 
-**access**, in relation to any computer system, means instruct, communicate with, store data in, retrieve data from, or otherwise make use of any of the resources of, the computer system
+**access**, in relation to any information infrastructure, means instruct, communicate with, store data in, retrieve data from, or otherwise make use of any of the resources of, the information infrastructure
+
+**access authorisation** means an authorisation issued under [section 15A(1)(b)](#DLM5650721)
 
 **Bureau** means the Government Communications Security Bureau continued by [section 6](#DLM187827)
 
-**communication** includes signs, signals, impulses, writing, images, sounds, or data that a person or machine produces, sends, receives, processes, or holds in any medium
-
-**computer access authorisation** or **authorisation** means an authorisation issued under [section 19](#DLM187848)
-
-**computer system**—
-
-- (a) means—
-  - (i) a computer; or
-  - (ii) 2 or more interconnected computers; or
-  - (iii) any communication links between computers or to remote terminals or any other device; or
-  - (iv) 2 or more interconnected computers combined with any communication links between computers or to remote terminals or any other device; and
-- (b) includes any part of the items described in paragraph (a) and all related input, output, processing, storage, software, or communication facilities, and stored data
+**communication** includes signs, signals, impulses, writing, images, sounds, information, or data that a person or machine produces, sends, receives, processes, or holds in any medium
 
 **Director** means the chief executive of the Bureau; and includes a person who, under [section 10](#DLM187831), exercises or performs the functions, duties, or powers of the Director
-
-**foreign communications** means communications that contain, or may reasonably be expected to contain, foreign intelligence
-
-**foreign intelligence** means information about the capabilities, intentions, or activities of a foreign organisation or a foreign person
 
 **foreign organisation** means—
 
 - (a) a Government of any country other than New Zealand:
 - (b) an entity controlled by the Government of any country other than New Zealand:
 - (c) a company or body corporate that is incorporated outside New Zealand, or any company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that is, for the purposes of the Companies Act 1993, a subsidiary of any company or body corporate incorporated outside New Zealand:
-- (d) an unincorporated body of persons consisting exclusively of foreign organisations or foreign persons that carry on activities wholly outside New Zealand:
+- (d) an unincorporated body of persons consisting principally of foreign organisations or foreign persons that carry on activities wholly outside New Zealand:
 - (e) an international organisation:
 - (f) a person acting in his or her capacity as an agent or a representative of any Government, body, or organisation referred to in any of paragraphs (a) to (e)
 
 **foreign person** means an individual who is neither a New Zealand citizen nor a permanent resident; and includes a person acting in his or her capacity as an agent or a representative of such an individual
 
+**incidentally obtained intelligence** means intelligence—
+
+- (a) that is obtained in the course of gathering intelligence about the capabilities, intentions, or activities of foreign organisations or foreign persons; but
+- (b) that is not intelligence of the kind referred to in paragraph (a)
+
+**information infrastructure** includes electromagnetic emissions, communications systems and networks, information technology systems and networks, and any communications carried on, contained in, or relating to those emissions, systems, or networks
+
 **intercept** includes hear, listen to, record, monitor, acquire, or receive a communication, or acquire its substance, meaning, or sense
 
 **interception device** means any electronic, mechanical, electromagnetic, optical, or electro-optical instrument, apparatus, equipment, or other device that is used or is capable of being used to intercept communications
 
-**interception warrant** means a warrant issued under [section 17](#DLM187845)
+**interception warrant** means a warrant issued under [section 15A(1)(a)](#DLM5650721)
 
 **medium** means any form in which communications may be produced, sent, received, processed, or held; and includes electromagnetic, acoustic, or other energy
 
 **Minister** means the Minister of the Crown who, under any warrant or with the authority of the Prime Minister, is for the time being responsible for the Bureau
-
-**network** has the same meaning as in [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001; but does not include a line (within the meaning of that Act) that is used exclusively by the Bureau
 
 **permanent resident** means a person who is, or who is deemed to be, the holder of a residence class visa under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)
 
@@ -117,6 +117,18 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **access**: amended, on 26 September 2013, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 4 **access authorisation**: inserted, on 26 September 2013, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 4 **communication**: amended, on 26 September 2013, by [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 4 **computer access authorisation** or **authorisation**: repealed, on 26 September 2013, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 4 **computer system**: repealed, on 26 September 2013, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 4 **foreign communications**: repealed, on 26 September 2013, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 4 **foreign intelligence**: repealed, on 26 September 2013, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 4 **foreign organisation** paragraph (d): amended, on 26 September 2013, by [section 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 4 **incidentally obtained intelligence**: inserted, on 26 September 2013, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 4 **information infrastructure**: inserted, on 26 September 2013, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 4 **interception warrant**: amended, on 26 September 2013, by [section 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 4 **network**: repealed, on 26 September 2013, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 - Section 4 **permanent resident**: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 4 **serious crime** paragraph (a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4 **serious crime** paragraph (b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -128,6 +140,18 @@ In this Act, unless the context otherwise requires,—
 #### 5 Act binds the Crown
 
 This Act binds the Crown.
+
+<a id="DLM5650739"></a>
+
+#### 5A Transitional provisions relating to amendments to Act
+
+The [Schedule](#DLM5652331) contains transitional provisions relating to amendments made to this Act after 1 January 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 26 September 2013, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM187826"></a>
 
@@ -145,61 +169,227 @@ This Act binds the Crown.
 
 #### 7 Objective of Bureau
 
-(1) The objective of the Bureau is to contribute to the national security of New Zealand by providing—
+The objective of the Bureau, in performing its functions, is to contribute to—
 
-- (a) foreign intelligence that the Government of New Zealand requires to protect and advance—
-  - (i) the security or defence of New Zealand; or
-  - (ii) the international relations of the Government of New Zealand; or
-  - (iii) New Zealand’s international well-being or economic well-being; and
-- (b) foreign intelligence to meet international obligations and commitments of the Government of New Zealand; and
-- (c) advice, assistance, and protection to departments of State and other instruments of the Executive Government of New Zealand in order to—
-  - (i) protect and enhance the security of their communications, information systems, and computer systems; or
-  - (ii) protect their environments from electronic or other forms of technical surveillance by foreign organisations or foreign persons.
+- (a) the national security of New Zealand; and
+- (b) the international relations and well-being of New Zealand; and
+- (c) the economic well-being of New Zealand.
 
-(2) For the purposes of subsection (1)(a)(iii), the interests of New Zealand’s international well-being or economic well-being are relevant only to the extent that they are affected by the actions or intentions of foreign organisations or foreign persons.
+<details><summary>Amendment history</summary>
+
+- Section 7: replaced, on 26 September 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM187829"></a>
 
 #### 8 Functions of Bureau
 
-(1) The Bureau has the following functions:
+(1) [Sections 8A to 8C](#DLM5647923) set out the functions of the Bureau.
 
-- (a) to gather foreign intelligence, in accordance with the foreign intelligence requirements of the Government of New Zealand,—
-  - (i) by intercepting communications under the authority of this Act; or
-  - (ii) by co-operating with public authorities or other entities in New Zealand and abroad; or
-  - (iii) by collecting information in any other lawful manner:
-- (b) to decipher, decode, and translate foreign communications:
-- (c) to examine and analyse foreign communications and foreign intelligence:
-- (d) to provide reports on foreign intelligence to the Minister and any person or office holder, whether in New Zealand or abroad, authorised by the Minister:
-- (e) to co-operate with, or to provide advice and assistance to, any public authority or other entity, in New Zealand or abroad,—
-  - (i) on the protection of information that the public authority or other entity produces, sends, receives, or holds in any medium; or
-  - (ii) on any matter that is relevant—
-    - (A) to the functions of the public authority or other entity; and
-    - (B) to any purpose specified in subsection (2).
+(2) The order in which the functions are set out is not to be taken as specifying any order of importance or priority.
 
-(2) The Bureau may perform its functions only for the following purposes:
+(3) The performance of the Bureau's functions and the relative importance and priority of the functions, if any, are to be determined, from time to time, by the Director, subject to the control of the Minister.
 
-- (a) to pursue its objective:
-- (b) to protect the safety of any person:
-- (c) in support of the prevention or detection of serious crime.
+(4) Without limiting subsection (3), the performance of the Bureau's functions under [section 8A](#DLM5647923) (information assurance and cybersecurity) and [section 8C](#DLM5647925) (co-operation with other entities to facilitate their functions) is at the discretion of the Director.
 
-(3) The performance of the Bureau’s functions is subject to the control of the Minister.
+(5) In addition to the functions set out in [sections 8A to 8C](#DLM5647923), the Bureau has the functions (if any) conferred on it by or under any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: replaced, on 26 September 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5647923"></a>
+
+#### 8A Information assurance and cybersecurity
+
+This function of the Bureau is—
+
+- (a) to co-operate with, and provide advice and assistance to, any public authority whether in New Zealand or overseas, or to any other entity authorised by the Minister, on any matters relating to the protection, security, and integrity of—
+  - (i) communications, including those that are processed, stored, or communicated in or through information infrastructures; and
+  - (ii) information infrastructures of importance to the Government of New Zealand; and
+- (b) without limiting paragraph (a), to do everything that is necessary or desirable to protect the security and integrity of the communications and information infrastructures referred to in paragraph (a), including identifying and responding to threats or potential threats to those communications and information infrastructures; and
+- (c) to report on anything done under paragraphs (a) and (b) and provide any intelligence gathered as a result and any analysis of the intelligence to—
+  - (i) the Minister; and
+  - (ii) any person or office holder (whether in New Zealand or overseas) authorised by the Minister to receive the report or intelligence.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 26 September 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5647924"></a>
+
+#### 8B Intelligence gathering and analysis
+
+(1) This function of the Bureau is—
+
+- (a) to gather and analyse intelligence (including from information infrastructures) in accordance with the Government's requirements about the capabilities, intentions, and activities of foreign persons and foreign organisations; and
+- (b) to gather and analyse intelligence about information infrastructures; and
+- (c) to provide any intelligence gathered and any analysis of the intelligence to—
+  - (i) the Minister; and
+  - (ii) any person or office holder (whether in New Zealand or overseas) authorised by the Minister to receive the intelligence.
+
+(2) For the purpose of performing its function under subsection (1)(a) and (b), the Bureau may co-operate with, and provide advice and assistance to, any public authority (whether in New Zealand or overseas) and any other entity authorised by the Minister for the purposes of this subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 8B: inserted, on 26 September 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5647925"></a>
+
+#### 8C Co-operation with other entities to facilitate their functions
+
+(1) This function of the Bureau is to co-operate with, and provide advice and assistance to, the following for the purpose of facilitating the performance of their functions:
+
+- (a) the New Zealand Police; and
+- (b) the New Zealand Defence Force; and
+- (c) the New Zealand Security Intelligence Service.
+
+(2) To avoid doubt, the Bureau may perform its function under subsection (1)—
+
+- (a) only to the extent that the advice and assistance are provided for the purpose of activities that the entities may lawfully undertake; and
+- (b) subject to and in accordance with any limitations, restrictions, and protections under which those entities perform their functions and exercise their powers; and
+- (c) even though the advice and assistance might involve the exercise of powers by, or the sharing of the capabilities of, the Bureau that the Bureau is not, or could not be, authorised to exercise or share in the performance of its other functions.
+
+(3) Any advice or assistance provided by the Bureau under subsection (1) to another entity is subject to—
+
+- (a) the jurisdiction of any other body or authority to the same extent as the other entity's actions are subject to the other body's or authority's jurisdiction (for example, the Independent Police Conduct Authority in relation to advice and assistance provided to the New Zealand Police); and
+- (b) the oversight of the Inspector-General of Intelligence and Security under his or her functions in [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Section 8C: inserted, on 26 September 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5647926"></a>
+
+#### 8D Principles underpinning performance of Bureau's functions
+
+(1) In performing its functions under this Act, the Bureau acts—
+
+- (a) in accordance with New Zealand law and all human rights standards recognised by New Zealand law, except to the extent that they are, in relation to national security, modified by an enactment:
+- (b) in the discharge of its operational functions, independently and impartially:
+- (c) with integrity and professionalism:
+- (d) in a manner that facilitates effective democratic oversight.
+
+(2) Subsection (1) does not impose particular duties on, or give particular powers to, the Bureau, the Director, or any employee of the Bureau.
+
+(3) The Director must take all reasonable steps to ensure that—
+
+- (a) the activities of the Bureau are limited to those that are relevant to the discharge of its functions:
+- (b) the Bureau is kept free from any influence or consideration that is not relevant to its functions:
+- (c) the Bureau does not take any action for the purpose of furthering or harming the interests of any political party in New Zealand.
+
+(4) The Director must consult regularly with the Leader of the Opposition for the purpose of keeping him or her informed about matters relating to the Bureau's functions under [sections 8A to 8C](#DLM5647923).
+
+<details><summary>Amendment history</summary>
+
+- Section 8D: inserted, on 26 September 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5647927"></a>
+
+#### 8E Director has full powers for purpose of performing Bureau's functions
+
+(1) The Director has all the powers that are necessary or desirable for the purpose of performing the functions of the Bureau.
+
+(2) Subsection (1) applies subject to this Act, any other enactment, and the general law.
+
+<details><summary>Amendment history</summary>
+
+- Section 8E: inserted, on 26 September 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM187830"></a>
 
-#### 9 Director of Bureau
+#### 9 Appointment of Director
 
-(1) The Director of the Bureau is appointed by the Governor-General.
+(1) The Director of the Bureau is appointed by the Governor-General, on the recommendation of the Prime Minister, for a term not exceeding 5 years, and may from time to time be reappointed.
 
-(2) The remuneration of the Director is determined by the Higher Salaries Commission under the [Higher Salaries Commission Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636).
+(2) To avoid doubt, the mere fact that a person holds the position of Director does not entitle the person to be reappointed or to expect to be reappointed.
 
-(3) The Director holds office during the pleasure of the Governor-General and is subject to any conditions (other than remuneration) determined by the Minister.
+<details><summary>Amendment history</summary>
 
-(4) Despite subsection (3), the person who, at the commencement of this Act, holds office as Director—
+- Section 9: replaced, on 26 September 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 
-- (a) continues to hold that office in accordance with the person’s contract of employment; and
-- (b) until a determination of the kind referred to in subsection (2) is made in respect of the person, continues to be remunerated in accordance with that contract; and
-- (c) is eligible to be reappointed as Director.
+</details>
+
+<a id="DLM5647940"></a>
+
+#### 9A Appointment process
+
+The State Services Commissioner—
+
+- (a) is responsible for managing the process for the appointment of the Director; and
+- (b) must provide advice on the nominations for Director to the Prime Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 26 September 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5647941"></a>
+
+#### 9B Remuneration and conditions of appointment of Director
+
+(1) The Director is paid the remuneration and allowances determined by the Remuneration Authority.
+
+(2) The other terms and conditions of the Director's appointment are determined from time to time by the State Services Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 9B: inserted, on 26 September 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5647942"></a>
+
+#### 9C Removal from office
+
+(1) The Governor-General may at any time for just cause, on the recommendation of the Prime Minister, remove the Director from office.
+
+(2) The removal must be made by written notice to the Director.
+
+(3) The notice must—
+
+- (a) state the date on which the removal takes effect, which must not be earlier than the date on which the notice is received; and
+- (b) state the reasons for the removal.
+
+(4) The State Services Commissioner is responsible for advising the Prime Minister on any proposal to remove the Director from office.
+
+(5) In this section, **just cause** includes misconduct, inability to perform the functions of office, and neglect of duty.
+
+<details><summary>Amendment history</summary>
+
+- Section 9C: inserted, on 26 September 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5647943"></a>
+
+#### 9D Review of performance of Director
+
+(1) The Minister may direct the State Services Commissioner or another person to review, either generally or in respect of any particular matter, the performance of the Director.
+
+(2) The person conducting a review under subsection (1) must report to the Minister on the manner and extent to which the Director is fulfilling all of the requirements imposed on the Director, whether under this Act or otherwise.
+
+(3) No review under this section may consider any security operations undertaken, or proposed to be undertaken.
+
+<details><summary>Amendment history</summary>
+
+- Section 9D: inserted, on 26 September 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM187831"></a>
 
@@ -217,12 +407,14 @@ This Act binds the Crown.
 
 (1) A person who is or was an employee of the Bureau may not disclose or use any information gained by or conveyed to the person through the person’s connection with the Bureau except in the strict course of the person’s official duties or as authorised by the Minister.
 
-(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000 who contravenes subsection (1).
+(2) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or to a fine not exceeding $5,000 who contravenes subsection (1).
 
 1969 No 24 [s 12A(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 11(2): amended, on 26 September 2013, by [section 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 11(2): amended, on 26 September 2013, by [section 9(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 - Section 11(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -233,13 +425,16 @@ This Act binds the Crown.
 
 (1) As soon as practicable after each year ending on 30 June, the Director must deliver to the Minister a report on the activities of the Bureau during that year as if it were an annual report under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
 
-(2) When the Minister receives a copy of a report under subsection (1), the Minister must, without delay, submit a copy of the report to the members of the Intelligence and Security Committee established under the [Intelligence and Security Committee Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md).
+(2) When the Minister receives a copy of a report under subsection (1), the Minister must, as soon as practicable, submit a copy of the report to the members of the Intelligence and Security Committee established under the [Intelligence and Security Committee Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md).
 
 (3) Within 30 sitting days after receiving the report under subsection (1), the Minister must present to the House of Representatives a copy of the report that accords with any directions given under subsection (4), and includes—
 
 - (a) *\[Repealed\]*
 - (b) a statement as to whether or not any interception warrants were in force during the year to which the report relates; and
-- (c) a statement as to whether or not any computer access authorisations were in force during the year to which the report relates; and
+- (ba) if any interception warrants have been issued during the year to which the report relates, the number of warrants issued; and
+- (c) a statement as to whether or not any access authorisations were in force during the year to which the report relates; and
+- (ca) if any access authorisations have been issued during the year to which the report relates, the number of authorisations issued; and
+- (cb) a statement as to whether the Bureau has, under its function specified in [section 8C(1)](#DLM5647925), provided during the year to which the report relates any advice or assistance and, if so, the number of instances on which advice or assistance has been provided; and
 - (d) a statement setting out—
   - (i) a summary of the Bureau’s equal employment opportunities programme for the year to which the report relates; and
   - (ii) an account of the extent to which the Bureau was able to meet, during the year to which the report relates, the equal employment opportunities programme for that year.
@@ -257,14 +452,25 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 12(1): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 12(2): amended, on 26 September 2013, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 - Section 12(3)(a): repealed, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 12(3)(ba): inserted, on 26 September 2013, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 12(3)(c): amended, on 26 September 2013, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 12(3)(ca): inserted, on 26 September 2013, by [section 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 12(3)(cb): inserted, on 26 September 2013, by [section 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 - Section 12(4): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
 <a id="DLM187837"></a>
 
-## Part 3 Interception of communications
+## Part 3 Intercepting communications and accessing information infrastructures
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: replaced, on 26 September 2013, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 ### Purpose of Part
 
@@ -272,18 +478,37 @@ This Act binds the Crown.
 
 #### 13 Purpose of Part
 
-The purpose of this Part is,—
+The purpose of this Part is—
 
-- (a) subject to the restrictions imposed by this Part, to enable the Bureau to obtain foreign intelligence; and
-- (b) to authorise the interception of communications (whether under [section 16](#DLM187843) or under an interception warrant or a computer access authorisation) only if the purpose of the interception is to obtain foreign intelligence.
+- (a) to authorise the Bureau to intercept communications and access information infrastructures for the purpose of performing its functions under [sections 8A](#DLM5647923) and [8B](#DLM5647924); and
+- (b) to place restrictions and limitations on—
+  - (i) the interception of communications and the accessing of information infrastructures; and
+  - (ii) the retention and use of information derived from the interception of communications and the accessing of information infrastructures.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 26 September 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 ### Restrictions imposed on interceptions
 
 <a id="DLM187841"></a>
 
-#### 14 Interceptions not to target domestic communications
+#### 14 Interceptions not to target New Zealand citizens or permanent residents for intelligence-gathering purposes
 
-Neither the Director, nor an employee of the Bureau, nor a person acting on behalf of the Bureau may authorise or take any action for the purpose of intercepting the communications of a person (not being a foreign organisation or a foreign person) who is a New Zealand citizen or a permanent resident.
+(1) In performing the Bureau's function in [section 8B](#DLM5647924), the Director, any employee of the Bureau, and any person acting on behalf of the Bureau must not authorise or do anything for the purpose of intercepting the private communications of a person who is a New Zealand citizen or a permanent resident of New Zealand, unless (and to the extent that) the person comes within the definition of foreign person or foreign organisation in [section 4](#DLM187185).
+
+(2) Any incidentally obtained intelligence obtained by the Bureau in the performance of its function in [section 8B](#DLM5647924)—
+
+- (a) is not obtained in breach of [section 8B](#DLM5647924); but
+- (b) must not be retained or disclosed except in accordance with [sections 23](#DLM187853) and [25](#DLM187855).
+
+<details><summary>Amendment history</summary>
+
+- Section 14: replaced, on 26 September 2013, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM187842"></a>
 
@@ -291,96 +516,274 @@ Neither the Director, nor an employee of the Bureau, nor a person acting on beha
 
 (1) Unless authorised by an interception warrant to do so, neither the Director, nor an employee of the Bureau, nor a person acting on behalf of the Bureau may—
 
-- (a) physically connect an interception device to any part of a network; or
+- (a) physically connect an interception device to any part of an information infrastructure; or
 - (b) install an interception device in a place for the purpose of intercepting communications that occur in the place.
 
-(2) Unless authorised by [section 16](#DLM187843) or by a computer access authorisation to do so, neither the Director, nor an employee of the Bureau, nor a person acting on behalf of the Bureau may access a computer system that the person concerned is not otherwise authorised to access.
+(2) Unless authorised by [section 16](#DLM187843) or by an access authorisation to do so, neither the Director, nor an employee of the Bureau, nor a person acting on behalf of the Bureau may access an information infrastructure that the person concerned is not otherwise authorised to access.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(a): amended, on 26 September 2013, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 15(2): amended, on 26 September 2013, by [section 14(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 15(2): amended, on 26 September 2013, by [section 14(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+### Authorisations to intercept communications or access information infrastructures
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5650721"></a>
+
+#### 15A Authorisation to intercept communications or access information infrastructures
+
+(1) For the purpose of performing the Bureau's functions under [section 8A](#DLM5647923) or [8B](#DLM5647924), the Director may apply in writing to the Minister for the issue of—
+
+- (a) an interception warrant authorising the use of interception devices to intercept communications not otherwise lawfully obtainable by the Bureau of the following kinds:
+  - (i) communications made or received by 1 or more persons or classes of persons specified in the authorisation or made or received in 1 or more places or classes of places specified in the authorisation:
+  - (ii) communications that are sent from, or are being sent to, an overseas country:
+- (b) an access authorisation authorising the accessing of 1 or more specified information infrastructures or classes of information infrastructures that the Bureau cannot otherwise lawfully access.
+
+(2) The Minister may grant the proposed interception warrant or access authorisation if satisfied that—
+
+- (a) the proposed interception or access is for the purpose of performing a function of the Bureau under [section 8A](#DLM5647923) or [8B](#DLM5647924); and
+- (b) the outcome sought to be achieved under the proposed interception or access justifies the particular interception or access; and
+- (c) the outcome is not likely to be achieved by other means; and
+- (d) there are satisfactory arrangements in place to ensure that nothing will be done in reliance on the warrant or authorisation beyond what is necessary for the proper performance of a function of the Bureau; and
+- (e) there are satisfactory arrangements in place to ensure that the nature and consequences of acts done in reliance on the warrant or authorisation will be reasonable, having regard to the purposes for which they are carried out.
+
+(3) Before issuing a warrant or an authorisation, the Minister must consult the Minister of Foreign Affairs about the proposed warrant or authorisation.
+
+(4) The Minister may issue a warrant or an authorisation subject to any conditions that the Minister considers desirable in the public interest.
+
+(5) This section applies despite anything in any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 26 September 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5650722"></a>
+
+#### 15B Involvement of Commissioner of Security Warrants
+
+(1) An application for, and issue of, an interception warrant or access authorisation under [section 15A](#DLM5650721) must be made jointly to, and issued jointly by, the Minister and the Commissioner of Security Warrants if anything that may be done under the warrant or authorisation is for the purpose of intercepting the private communications of a New Zealand citizen or permanent resident of New Zealand under—
+
+- (a) [section 8A](#DLM5647923); or
+- (b) [section 8B](#DLM5647924), to the extent that intercepting the person's private communications under that section is not precluded by [section 14](#DLM187841).
+
+(2) For the purposes of subsection (1), [section 15A](#DLM5650721) applies—
+
+- (a) as if references to the Minister were references to the Minister and the Commissioner of Security Warrants; and
+- (b) with any other necessary modifications.
+
+(3) In this section, **Commissioner of Security Warrants** means the Commissioner of Security Warrants appointed under [section 5A](#DLM5650739) of the New Zealand Security Intelligence Service Act 1969.
+
+<details><summary>Amendment history</summary>
+
+- Section 15B: inserted, on 26 September 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5650724"></a>
+
+#### 15C Privileged communications
+
+(1) No interception warrant or access authorisation is to be issued under [section 15A](#DLM5650721), and no powers are to be exercised under an interception warrant or access authorisation issued under section 15A, for the purpose of intercepting the privileged communications of New Zealand citizens or permanent residents of New Zealand.
+
+(2) In subsection (1), **privileged communications** means communications that are privileged in proceedings in a court of law under [section 54](../2006/69-evidence-act-2006.md#DLM393659), [56](../2006/69-evidence-act-2006.md#DLM393663), [58](../2006/69-evidence-act-2006.md#DLM393665), or [59](../2006/69-evidence-act-2006.md#DLM393667) of the Evidence Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 15C: inserted, on 26 September 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5650726"></a>
+
+#### 15D Information that interception warrant or access authorisation must contain
+
+(1) Every interception warrant and access authorisation must specify the following information:
+
+- (a) the date of issue:
+- (b) the person, persons, or classes of persons authorised to make the interception or obtain the access:
+- (c) the period for which the warrant or authorisation is issued, being a period not exceeding 12 months:
+- (d) the function or functions of the Bureau to which the warrant or authorisation relates:
+- (e) the purpose of the warrant or authorisation:
+- (f) any conditions under which interception may be made or access may be obtained.
+
+(2) Every interception warrant must also specify the following information:
+
+- (a) if the purpose of the warrant is to authorise the interception of the communications of 1 or more persons, the person, persons, or classes of persons whose communications may be intercepted:
+- (b) if the purpose of the warrant is to intercept communications at 1 or more places, the place, places, or classes of places that the warrant applies to.
+
+(3) Every access authorisation must also specify the information infrastructure, information infrastructures, or classes of information infrastructures that the authorisation applies to.
+
+<details><summary>Amendment history</summary>
+
+- Section 15D: inserted, on 26 September 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5650727"></a>
+
+#### 15E Warrant or authorisation may authorise persons to assist person giving effect to warrant or authorisation
+
+(1) A warrant or an authorisation may request 1 or more persons or classes of persons to give any assistance that is reasonably necessary to give effect to the warrant or authorisation.
+
+(2) If a request is made, under subsection (1), to 1 or more persons or classes of persons who are employees (the **employees**), the warrant or authorisation must also request the persons who are the employers of the employees, or any other persons in any way in control of the employees, to make the services of the employees available to the Bureau.
+
+(3) On an application made in writing by the Director, the Minister may amend a warrant or authorisation (as appropriate)—
+
+- (a) by substituting a person, persons, or classes of persons for the person, persons, or classes of persons specified in the warrant under [section 15D(2)(a)](#DLM5650726):
+- (b) by substituting another person, other persons, or other classes of persons for a person, persons, or classes of persons requested under subsection (1):
+- (c) by adding any person, persons, or classes of persons to the persons requested under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 15E: inserted, on 26 September 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5650729"></a>
+
+#### 15F Expiry of warrant or authorisation not to prevent further application
+
+The expiry of an interception warrant or of an authorisation does not prevent a further application for an interception warrant or an authorisation in respect of the same subject matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 15F: inserted, on 26 September 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM187843"></a>
 
-#### 16 Certain interceptions permitted without interception warrant or computer access authorisation
+#### 16 Certain interceptions permitted without interception warrant or access authorisation
 
-(1) The Director, or an employee of the Bureau, or a person acting on behalf of the Bureau may, without an interception warrant, or, as the case requires, without a computer access authorisation, intercept foreign communications only if the interception is authorised by this Act or by another enactment.
+(1A) This section—
 
-(2) The Director, or an employee of the Bureau, or a person acting on behalf of the Bureau may, without an interception warrant, or, as the case requires, without a computer access authorisation, intercept foreign communications by using an interception device, but only if—
+- (a) applies to the interception of communications for the purpose of the Bureau's functions in [sections 8A](#DLM5647923) and [8B](#DLM5647924); but
+- (b) does not authorise anything to be done for the purpose of intercepting the private communications of a New Zealand citizen or permanent resident of New Zealand.
+
+(1) The Director, or an employee of the Bureau, or a person acting on behalf of the Bureau may, without an interception warrant, or, as the case requires, without a computer access authorisation, intercept communications only if the interception is authorised by this Act or by another enactment.
+
+(2) The Director, or an employee of the Bureau, or a person acting on behalf of the Bureau may, without an interception warrant, or, as the case requires, without an access authorisation, intercept communications by using an interception device or by accessing an information infrastructure, but only if—
 
 - (a) the interception does not involve any activity specified in [section 15(1)](#DLM187842); and
-- (b) any access to a computer system is limited to access to 1 or more communication links between computers or to remote terminals; and
-- (c) the interception is carried out by the Director or with the authority of the Director for the purpose of obtaining foreign intelligence; and
-- (d) the foreign communications do not contain private communications other than private communications that—
-  - (i) are produced, sent, or received by, or sent to, a foreign organisation or a foreign person; and
-  - (ii) contain, or may reasonably be expected to contain, foreign intelligence.
+- (b) any access to an information infrastructure is limited to access to 1 or more communication links between computers or to remote terminals; and
+- (c) the interception is carried out by the Director or with the authority of the Director for the purpose of performing the Bureau's function in [section 8A](#DLM5647923) or [8B](#DLM5647924).
 
 (3) This section is subject to [section 14](#DLM187841).
 
+<details><summary>Amendment history</summary>
+
+- Section 16 heading: amended, on 26 September 2013, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 16(1A): inserted, on 26 September 2013, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 16(1): amended, on 26 September 2013, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 16(2): replaced, on 26 September 2013, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
 ### Interception warrants
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 September 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM187845"></a>
 
 #### 17 Issue of interception warrant
 
-(1) The Director may apply in writing to the Minister for the issue of an interception warrant authorising the use of interception devices to intercept communications not otherwise lawfully obtainable by the Bureau.
+<details><summary>Amendment history</summary>
 
-(2) If satisfied on evidence given on oath by the Director that the conditions specified in subsection (3) apply to the proposed warrant, the Minister may issue the warrant to authorise the interception of either or both of the following kinds of communication:
+- Section 17: repealed, on 26 September 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 
-- (a) foreign communications made or received by 1 or more persons specified in the warrant or made or received in 1 or more places specified in the warrant:
-- (b) foreign communications that are sent from, or are being sent to, an overseas country.
+</details>
 
-(3) The conditions referred to in subsection (2) are that—
-
-- (a) the interception to be authorised by the proposed warrant is essential for the protection or advancement of 1 or more of the interests specified in [section 7(1)(a)](#DLM187828); and
-- (b) the value of the information sought to be obtained under the proposed warrant justifies the particular interception; and
-- (c) the information is not likely to be obtained by other means; and
-- (d) if the communications to be intercepted are of the kind specified in subsection (2)(a), that there are reasonable grounds for believing—
-  - (i) that any person specified in the proposed warrant as a person whose communications may be intercepted is a foreign person or a foreign organisation; and
-  - (ii) that any place to be specified in the proposed warrant is occupied by a foreign organisation or a foreign person.
-
-(4) Before issuing a warrant, the Minister must consult the Minister of Foreign Affairs and Trade about the proposed warrant.
-
-(5) The Minister may issue a warrant subject to any conditions that the Minister considers advisable in the public interest.
-
-(6) This section is subject to [section 14](#DLM187841).
-
-1969 No 24 [ss 4A(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md), [4B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+*\[Repealed\]*
 
 <a id="DLM187846"></a>
 
 #### 18 Persons acting under warrant
 
-(1) Every interception warrant must specify the person or class of person who may make the interception authorised by the warrant.
+<details><summary>Amendment history</summary>
 
-(2) A warrant may also request 1 or more persons or class of persons to give any assistance that is reasonably necessary to give effect to the warrant.
+- Section 18: repealed, on 26 September 2013, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 
-(3) If a request is made, under subsection (2), to 1 or more persons or class of persons who are employees (the **employees**), the warrant must also request the persons who are the employers of the employees, or any other persons in any way in control of the employees, to make the services of the employees available to the Bureau.
+</details>
 
-(4) On an application made in writing by the Director, the Minister may amend a warrant—
+*\[Repealed\]*
 
-- (a) by substituting another person for the person specified in the warrant under subsection (1):
-- (b) by substituting another person or another class of persons for a person or class of persons requested under subsection (2):
-- (c) by adding any person or class of persons to the persons requested under subsection (2).
+### Register of interception warrants and access authorisations
 
-1969 No 24 [s 4D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+<details><summary>Amendment history</summary>
 
-### Computer access authorisation
+- Heading: replaced, on 26 September 2013, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM187848"></a>
 
-#### 19 Authorisation to access computer system
+#### 19 Register of interception warrants and access authorisations
 
-(1) The Minister may, on the written application of the Director, authorise the Director or a specified employee, or a specified class of employees, of the Bureau to access a computer system of a specified foreign organisation or foreign person.
+(1) The Director must keep a register of interception warrants and access authorisations issued under this Part.
 
-(2) Before the Minister grants an authorisation, he or she must be satisfied on evidence given on oath by the Director that—
+(2) The following information must be entered in the register in relation to every interception warrant and access authorisation issued under this Part:
 
-- (a) the access to be authorised is essential for the protection or advancement of 1 or more of the interests specified in [section 7(1)(a)](#DLM187828); and
-- (b) that the persons whose computer system is to be accessed are foreign persons or foreign organisations; and
-- (c) the value of the information sought to be obtained under the authorisation justifies the access; and
-- (d) the information is not likely to be obtained by other means.
+- (a) the information specified in [section 15D](#DLM5650726); and
+- (b) whether the warrant or authorisation contains a request to give assistance under [section 15E(1)](#DLM5650727); and
+- (c) any person, persons, or classes of persons substituted or added under [section 15E(3)](#DLM5650727).
 
-(3) Every authorisation must be in writing.
+(3) The Director must make the register available to the Minister or the Inspector-General of Intelligence and Security as and when requested by the Minister or the Inspector-General.
 
-(4) Before issuing an authorisation, the Minister must consult the Minister of Foreign Affairs and Trade about the proposed authorisation.
+(4) As soon as practicable after information specified in [section 15D(2)(a)](#DLM5650726) is entered in the register, the Director must notify the Inspector-General of Intelligence and Security if the information relates to a New Zealand citizen or a permanent resident of New Zealand.
 
-(5) The Minister may issue an authorisation subject to any conditions that the Minister considers advisable in the public interest.
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 26 September 2013, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+### Urgent issue of warrants and authorisations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2013, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5650768"></a>
+
+#### 19A Urgent issue of warrants and authorisations
+
+(1) This section applies if—
+
+- (a) the Minister is unavailable to issue an interception warrant or access authorisation; and
+- (b) circumstances make it necessary to issue a warrant or an authorisation before the Minister is available to do so.
+
+(2) Any of the following may issue a warrant or an authorisation:
+
+- (a) the Attorney-General:
+- (b) the Minister of Defence:
+- (c) the Minister of Foreign Affairs.
+
+(3) A person issuing a warrant or an authorisation under subsection (2) may do so only to the same extent and subject to the same terms and conditions as apply to the issue of a warrant or an authorisation by the Minister.
+
+(4) A person issuing a warrant or an authorisation under subsection (2) must, as soon as practicable after the Minister becomes available, advise the Minister about the issue of the warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 26 September 2013, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 ### Provisions applicable to warrants, authorisations, and powers under section 16
 
@@ -388,36 +791,55 @@ Neither the Director, nor an employee of the Bureau, nor a person acting on beha
 
 #### 20 Director’s functions in relation to warrants and authorisations not to be delegated
 
-Despite [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Director may not delegate to any person the Director’s functions under [section 17](#DLM187845) or [section 19](#DLM187848).
+Despite [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Director may not delegate to any person the Director’s functions under [section 15A](#DLM5650721).
+
+<details><summary>Amendment history</summary>
+
+- Section 20: amended, on 26 September 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM187851"></a>
 
-#### 21 Action taken in accordance with warrant or authorisation justified
+#### 21 Immunity from civil and criminal liability
 
-(1) Every person who is authorised to give effect, or to assist in giving effect, to an interception warrant or to a computer access authorisation is justified in taking, in accordance with the terms and conditions of the warrant or authorisation, any reasonable action necessarily involved in giving, or assisting to give, effect to the warrant or authorisation.
+(1) Every person is immune from civil or criminal liability—
 
-(2) In any proceedings, a certificate by the Attorney-General as to any matters specified in a warrant or authorisation is sufficient evidence of those matters and, if such a certificate is produced, it is not necessary to produce the warrant or authorisation to which the certificate relates.
+- (a) for any act done in good faith in order to obtain a warrant or an authorisation under this Act:
+- (b) for anything done in good faith under a warrant or an authorisation under this Act or under [section 16](#DLM187843), if done in a reasonable manner.
 
-1969 No 24 [s 4A(6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+(2) Every person is immune from civil and criminal liability for any act done in good faith and in a reasonable manner in order to assist a person to do anything authorised by a warrant or an authorisation under this Act or under [section 16](#DLM187843).
+
+(3) In any civil proceeding in which a person asserts that he or she has an immunity under this section, the onus is on the person to prove the facts necessary to establish the basis of the claim.
+
+(4) [Section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies to the Director and any employee of the Bureau subject to this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 21: replaced, on 26 September 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM187852"></a>
 
 #### 22 Term of warrant or authorisation
 
-(1) Every interception warrant and every computer access authorisation must specify a period not exceeding 12 months for which the warrant or authorisation is valid.
+<details><summary>Amendment history</summary>
 
-(2) The expiry of an interception warrant or of an authorisation does not prevent a further application for an interception warrant or an authorisation in respect of the same subject matter.
+- Section 22: repealed, on 26 September 2013, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 
-1969 No 24 [s 4C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM187853"></a>
 
 #### 23 Destruction of irrelevant records obtained by interception
 
-(1) Every person who intercepts any communication under [section 16](#DLM187843) or under an interception warrant or a computer access authorisation must, as soon as practicable after the interception, destroy any copy that he or she may make of the communication, or any part of the communication, and any record, whether in writing or otherwise, of the information obtained by that interception, except to the extent that the information recorded in the copy or record relates directly or indirectly to—
+(1) Every person who intercepts any communication under [section 16](#DLM187843) or under an interception warrant or a access authorisation must, as soon as practicable after the interception, destroy any copy that he or she may make of the communication, or any part of the communication, and any record, whether in writing or otherwise, of the information obtained by that interception, except to the extent permitted by [section 25](#DLM187855) or to the extent that the information recorded in the copy or record relates directly or indirectly to—
 
-- (a) the protection or advancement of 1 or more of the interests specified in [section 7(1)(a)](#DLM187828); or
-- (b) any of the Bureau’s functions under [section 8](#DLM187829).
+- (a) the protection or advancement of 1 or more of the interests specified in [section 7](#DLM187828); or
+- (b) any of the Bureau’s functions under [section 8A](#DLM5647923) or [8B](#DLM5647924).
 
 (2) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who knowingly fails to comply with subsection (1).
 
@@ -425,6 +847,10 @@ Despite [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1): amended, on 26 September 2013, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 23(1): amended, on 26 September 2013, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 23(1)(a): amended, on 26 September 2013, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 23(1)(b): amended, on 26 September 2013, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 - Section 23(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -433,21 +859,119 @@ Despite [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 #### 24 Duty to minimise impact of interception on third parties
 
-Every person who, in accordance with [section 16](#DLM187843) or with an interception warrant or with a computer access authorisation, intercepts or assists in intercepting the communications of 1 or more persons must take all practicable steps that are reasonable in the circumstances to minimise the likelihood of intercepting communications that are not relevant to the persons whose communications are to be intercepted.
+Every person who, in accordance with [section 16](#DLM187843) or with an interception warrant or with an access authorisation, intercepts or assists in intercepting the communications of 1 or more persons must take all practicable steps that are reasonable in the circumstances to minimise the likelihood of intercepting communications that are not relevant to the persons whose communications are to be intercepted.
 
 1969 No 24 [s 4F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 24: amended, on 26 September 2013, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
 <a id="DLM187855"></a>
 
-#### 25 Prevention or detection of serious crime
+#### 25 When incidentally obtained intelligence may be retained and communicated to other persons
 
-Despite [section 23](#DLM187853), the Director, for the purpose of preventing or detecting serious crime in New Zealand or in any other country, may retain any information that comes into the possession of the Bureau and may communicate that information to employees of the New Zealand Police or to any other persons, and in any manner, that the Director thinks fit.
+(1) Despite [section 23](#DLM187853), the Director may—
 
-1969 No 24 [s 4H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+- (a) retain incidentally obtained intelligence that comes into the possession of the Bureau for 1 or more of the purposes specified in subsection (2); and
+- (b) communicate that intelligence to the persons specified in subsection (3).
+
+(2) The purposes are—
+
+- (a) preventing or detecting serious crime in New Zealand or any other country:
+- (b) preventing or avoiding the loss of human life on the high seas:
+- (c) preventing or responding to threats to human life in New Zealand or any other country:
+- (d) identifying, preventing, or responding to threats or potential threats to the security or defence of New Zealand or any other country.
+
+(3) The persons are—
+
+- (a) any employee of the New Zealand Police:
+- (b) any member of the New Zealand Defence Force:
+- (c) the Director of Security under the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md):
+- (d) any public authority (whether in New Zealand or overseas) that the Director thinks fit to receive the information.
 
 <details><summary>Amendment history</summary>
 
-- Section 25: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 25: replaced, on 26 September 2013, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+### Protection and disclosure of personal information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5652320"></a>
+
+#### 25A Formulation of policy on personal information
+
+(1) As soon as is reasonably practicable after the commencement of this section, the Director must, in consultation with the Inspector-General of Intelligence and Security and the Privacy Commissioner, formulate a policy that applies to the Bureau (in a manner compatible with the requirements of national security) the principles set out in [section 25B](#DLM5652321).
+
+(2) The policy must require—
+
+- (a) all employees and persons acting on behalf of the Bureau to comply with the policy; and
+- (b) the level of compliance with the policy to be regularly audited.
+
+(3) The Director must advise the Privacy Commissioner of the results of audits conducted under the policy.
+
+(4) The Privacy Commissioner may provide a report to the Inspector-General of Intelligence and Security if the results of the audits disclose issues that need to be addressed.
+
+(5) The Director must regularly review the policy at intervals of not more than 3 years and, if he or she considers it appropriate to do so, revise the policy in consultation with the Inspector-General of Intelligence and Security and the Privacy Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 25A: inserted, on 26 September 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5652321"></a>
+
+#### 25B Principles to protect personal information
+
+The principles referred to in [section 25A(1)](#DLM5652320) are as follows:
+
+- (a) the Bureau must not collect personal information unless—
+  - (i) the information is collected for a lawful purpose connected with a function of the Bureau; and
+  - (ii) the collection of the information is reasonably necessary for that purpose, having regard to the nature of intelligence gathering:
+- (b) the Bureau must ensure—
+  - (i) that any personal information it holds is protected by such security safeguards as it is reasonable in the circumstances to take against—
+    - (A) loss; and
+    - (B) access, use, modification, or disclosure, except with the authority of the Bureau; and
+    - (C) other misuse; and
+  - (ii) that if it is necessary for any personal information that it holds to be given to a person in connection with the provision of a service to the Bureau, everything reasonably within the power of the Bureau is done to prevent unauthorised use or unauthorised disclosure of the information:
+- (c) the Bureau must not use personal information without taking such steps (if any) as are, in the light of the interests and constraints of national security and the nature of intelligence gathering, reasonable to ensure that, having regard to the purpose for which the information is proposed to be used, the information is accurate, up to date, complete, relevant, and not misleading:
+- (d) the Bureau must not keep personal information longer than is required for the purposes for which the information may be lawfully used.
+
+<details><summary>Amendment history</summary>
+
+- Section 25B: inserted, on 26 September 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5652327"></a>
+
+## Part 3A Transitional provisions relating to amendments to Act
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: inserted, on 26 September 2013, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+<a id="DLM5652328"></a>
+
+#### 25C Transitional provisions relating to amendments to Act
+
+The transitional provisions set out in the [Schedule](#DLM5652331), which relate to amendments made to this Act after 1 January 2013, have effect for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 25C: inserted, on 26 September 2013, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 
 </details>
 
@@ -515,55 +1039,42 @@ Despite [section 23](#DLM187853), the Director, for the purpose of preventing or
 
 The Crimes (Exemption of Listening Device) Order 1997 (SR 1997/145) is revoked.
 
-**Notes**
+<a id="DLM5652331"></a>
+
+## Schedule Transitional provisions relating to amendments made to Act after 1 January 2013
+
+[ss 5A](#DLM5650739), [25C](#DLM5652328)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 26 September 2013, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
+
+- (1) Clauses (2) and (3) apply to computer access authorisations and interception warrants issued under this Act and in force immediately before the commencement of the [Government Communications Security Bureau Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md).
+- (2) The computer access authorisations and interception warrants continue in force as if the amendments made by the [Government Communications Security Bureau Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) had not come into force.
+- (3) The computer access authorisations and interception warrants are to be treated as having expired at the close of the third month after the date on which the [Government Communications Security Bureau Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) received the Royal assent, unless they have expired earlier.
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Government Communications Security Bureau Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013 as specified in the list of amendments at the end of these notes.
+This is a reprint of the Government Communications Security Bureau Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Government Communications Security Bureau Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) (2013 No 57)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Immigration Act 2009 (2009 No 51):[section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
-
-Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
