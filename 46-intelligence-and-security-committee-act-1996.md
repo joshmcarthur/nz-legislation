@@ -9,9 +9,9 @@ assent: "1996-07-01"
 
 # Intelligence and Security Committee Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/46/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/46-intelligence-and-security-committee-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/46/en/2013-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 26 September 2013
 
 **Assent:** 1 July 1996
 
@@ -117,16 +117,28 @@ There is hereby established a committee to be known as the Intelligence and Secu
 (1) The functions of the Committee are—
 
 - (a) subject to subsection (2), to examine the policy, administration, and expenditure of each intelligence and security agency:
+- (ab) without limiting paragraph (a), to conduct an annual financial review of the performance of an intelligence and security agency in the previous financial year after the responsible Minister has submitted a copy of the agency's annual report to the Committee:
 - (b) subject to subsection (2), to consider any bill, petition, or other matter in relation to an intelligence and security agency referred to the Committee by the House of Representatives:
 - (c) to receive and consider the annual report of each intelligence and security agency:
 - (d) to consider any matter (not being a matter relating directly to the activities of an intelligence and security agency) referred to the Committee by the Prime Minister by reason of that matter's security or intelligence implications:
-- (e) subject to [section 18](#DLM392280), to report to the House of Representatives on the activities of the Committee.
+- (e) subject to [section 18](#DLM392280),—
+  - (i) to present an annual report to the House of Representatives on the activities of the Committee; and
+  - (ii) to make an annual report publicly available on the Internet site of the New Zealand Parliament:
+- (f) to consider and discuss with the Inspector-General of Intelligence and Security his or her annual report as presented to the House of Representatives under [section 27(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996.
 
 (2) The functions of the Committee do not include—
 
 - (a) inquiring into any matter within the jurisdiction of the Inspector-General of Intelligence and Security appointed under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) of the Inspector-General of Intelligence and Security Act 1996; or
 - (b) inquiring into any matter that is operationally sensitive, including any matter that relates to intelligence collection and production methods or sources of information; or
 - (c) originating or conducting inquiries into complaints by individuals concerning the activities of an intelligence and security agency that are capable of being resolved under any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1)(ab): inserted, on 26 September 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+- Section 6(1)(e): replaced, on 26 September 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+- Section 6(1)(f): inserted, on 26 September 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
 
 <a id="DLM392268"></a>
 
@@ -144,6 +156,33 @@ There is hereby established a committee to be known as the Intelligence and Secu
 (3) The chairperson of the Committee shall be the Prime Minister or such other member of the Committee as shall be appointed from time to time by the Prime Minister as the chairperson of the Committee.
 
 (4) For the avoidance of doubt, it is hereby declared that any member of Parliament who acts as a member of the Committee shall be deemed, in so acting, to be acting in his or her official capacity as a member of Parliament.
+
+<a id="DLM5648408"></a>
+
+#### 7A Further provisions relating to chairperson and Leader of the Opposition
+
+(1) Subsection (2) applies if—
+
+- (a) the Committee is, in the course of conducting a financial review of an intelligence and security agency, discussing any matter relating to the performance of the intelligence and security agency; and
+- (b) the Prime Minister is the responsible Minister under the legislation governing the intelligence security agency.
+
+(2) If the Prime Minister is chairing the meeting of the Committee at which the matter is discussed,—
+
+- (a) the Prime Minister must not act as chairperson of the Committee; and
+- (b) another member of the Committee nominated by the Prime Minister, being one of the 2 members appointed under [section 7(1)(c)](#DLM392268), must act as chairperson.
+
+(3) The chairperson of the Committee may appoint either of the following (if not already a member of the Committee) to be an alternate chairperson to act as chairperson at the discretion of the chairperson in the absence of the chairperson at a meeting of the Committee:
+
+- (a) the Deputy Prime Minister:
+- (b) the Attorney-General.
+
+(4) The Leader of the Opposition may appoint the person who acts as his or her deputy in the House of Representatives to act in place of the Leader of the Opposition in the absence of the Leader of the Opposition at a meeting of the Committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 26 September 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
 
 <a id="DLM392269"></a>
 
@@ -202,7 +241,15 @@ his or her office as a nominated member of the Committee shall become vacant and
 
 (2) The proceedings of the Committee shall be held in private unless the Committee by unanimous resolution resolves otherwise.
 
+(2A) However, subsection (2) does not apply when the Committee is performing its function specified in [section 6(1)(ab)](#DLM392267).
+
 (3) Where the proceedings of the Committee are conducted in private, the Committee may, having regard to the requirements of security and to such other matters as the Committee thinks fit, give directions as to the persons who may be present.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2A): inserted, on 26 September 2013, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
 
 <a id="DLM392274"></a>
 
@@ -220,9 +267,17 @@ his or her office as a nominated member of the Committee shall become vacant and
 
 (6) No member of the Committee may be represented at any meeting of the Committee by any other person.
 
+(6A) Subsection (6) applies subject to [section 7A](#DLM5648408).
+
 (7) The chief executive of the Department of the Prime Minister and Cabinet shall, with the concurrence of the Committee, appoint such officers as are required to assist the Committee in the conduct of its business.
 
 (8) Only a person who has an appropriate security clearance may be appointed to assist the Committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(6A): inserted, on 26 September 2013, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
 
 <a id="DLM392275"></a>
 
@@ -290,7 +345,7 @@ his or her office as a nominated member of the Committee shall become vacant and
 
 #### 18 Restrictions on reports to House of Representatives
 
-(1) The Committee shall in discharging its function of reporting to the House of Representatives, have regard generally to the requirements of security.
+(1) The Committee shall in discharging its function of presenting an annual report or other report to the House of Representatives, have regard generally to the requirements of security.
 
 (2) The Committee shall not in a report to the House of Representatives disclose—
 
@@ -308,6 +363,12 @@ his or her office as a nominated member of the Committee shall become vacant and
   - (ii) to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand,—
 
 unless the Committee considers that there are compelling reasons in the public interest why the information should be so disclosed or published.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1): amended, on 26 September 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
 
 <a id="DLM392281"></a>
 
@@ -346,6 +407,129 @@ unless the Committee considers that there are compelling reasons in the public i
 
 </details>
 
+### Periodic reviews
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 September 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
+
+<a id="DLM5648420"></a>
+
+#### 21 Requirement to hold periodic reviews
+
+A review of the intelligence and security agencies, the legislation governing them, and their oversight legislation must, in accordance with the terms of reference specified under [section 22(3)(a)](#DLM5648421), be—
+
+- (a) commenced before 30 June 2015; and
+- (b) afterwards, held at intervals not shorter than 5 years and not longer than 7 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 21: inserted, on 26 September 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
+
+<a id="DLM5648421"></a>
+
+#### 22 Appointment of reviewers and related matters
+
+(1) A review under [section 21](#DLM5648420) must be conducted by 2 persons (**reviewers**) appointed by the Attorney-General.
+
+(2) The reviewers appointed under subsection (1) must have an appropriate security clearance.
+
+(3) The Attorney-General must also specify—
+
+- (a) the terms of reference for the review, which may include any matter relevant to the functions, effectiveness, and efficiency of the intelligence and security agencies and their contribution to national security; and
+- (b) any matters that he or she considers that the reviewers should take into account in determining how to conduct the review; and
+- (c) the date by which the review is to be concluded.
+
+(4) Before doing anything under this section, the Attorney-General must consult the Committee.
+
+(5) The persons appointed as reviewers, the terms of reference of the review, any matters specified in relation to the conduct of the review, and the date by which the review must be concluded must be notified in the *Gazette* as soon as practicable after the appointment of the reviewers.
+
+<details><summary>Amendment history</summary>
+
+- Section 22: inserted, on 26 September 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
+
+<a id="DLM5648423"></a>
+
+#### 23 Provision of information
+
+To assist the reviewers to conduct their review,—
+
+- (a) the reviewers may ask the chief executive of an intelligence and security agency and the Inspector-General of Intelligence and Security to provide information; and
+- (b) the chief executive of an intelligence and security agency or the Inspector-General of Intelligence and Security may provide information to the reviewers, whether in response to a request under paragraph (a) or on his or her own initiative.
+
+<details><summary>Amendment history</summary>
+
+- Section 23: inserted, on 26 September 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
+
+<a id="DLM5648424"></a>
+
+#### 24 Report of reviewers
+
+(1) After completing a review, the reviewers must prepare a report containing the results of their review.
+
+(2) The report must be provided to the Committee by the date specified for the completion of the review.
+
+(3) After the Committee has considered the report, the Committee must present the report to the House of Representatives.
+
+(4) For the purposes of subsection (3), [section 18](#DLM392280) applies, with all necessary modifications, as if the report had been prepared by the Committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 24: inserted, on 26 September 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
+
+<a id="DLM5648425"></a>
+
+#### 25 Remuneration of reviewers
+
+(1) A reviewer is entitled—
+
+- (a) to receive remuneration not within paragraph (b) for services as a reviewer at a rate and of a kind determined by the Attorney-General in accordance with the fees framework; and
+- (b) in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a reviewer.
+
+(2) For the purposes of subsection (1), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: inserted, on 26 September 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
+
+<a id="DLM5648427"></a>
+
+#### 26 Provision of administrative and other support
+
+(1) The Ministry of Justice is responsible for providing to the reviewers the administrative, secretarial, and other support necessary for the reviewers to conduct their review effectively and efficiently.
+
+(2) A person providing administrative, secretarial, or other support under subsection (1) must have an appropriate security clearance.
+
+<details><summary>Amendment history</summary>
+
+- Section 26: inserted, on 26 September 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
+
+<a id="DLM5648428"></a>
+
+#### 27 Reviewers to determine own procedure
+
+The reviewers may determine their own procedure subject to any matters specified under [section 22(3)(b)](#DLM5648421).
+
+<details><summary>Amendment history</summary>
+
+- Section 27: inserted, on 26 September 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+
+</details>
+
 **Reprints notes**
 
 ### 1 General
@@ -361,6 +545,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Intelligence and Security Committee Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) (2013 No 59)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
