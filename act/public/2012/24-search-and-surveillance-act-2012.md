@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2013-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2013-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2013
+**Version as at:** 26 September 2013
 
 **Assent:** 5 April 2012
 
@@ -919,10 +919,16 @@ Nothing in this Part affects the common law defence of necessity as it applies t
 - (b) covert audio recording of a voluntary oral communication between 2 or more persons made with the consent of at least 1 of them:
 - (c) activities carried out under the authority of an interception warrant issued under—
   - (i) [section 4A(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969; or
-  - (ii) [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003:
+  - (ii) section 15A(1)(a) of the Government Communications Security Bureau Act 2003:
 - (d) activities carried out by the enforcement officer's use of a surveillance device, if that use is authorised under any enactment other than this Act.
 
 (2) Subsection (1)(b) does not prevent an enforcement officer from applying for a warrant authorising covert audio recording in the circumstances set out in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1)(c)(ii): amended, on 26 September 2013, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+
+</details>
 
 <a id="DLM2136701"></a>
 
@@ -6810,6 +6816,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Government Communications Security Bureau Amendment Act 2013 (2013 No 57): [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md)
 
 [Search and Surveillance Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/302-search-and-surveillance-act-commencement-order-2013.md#DLM5349000) (SR 2013/302)
 
