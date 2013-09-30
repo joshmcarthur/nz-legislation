@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2013-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2013
+**Version as at:** 30 September 2013
 
 **Assent:** 15 December 1994
 
@@ -4323,7 +4323,7 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 (1) An IPAP need not comply with either of the obligations in [section 122C(1)](#DLM3976083) in respect of the services it provides by way of a cellular mobile network.
 
-(2) Subsection (1) is repealed with the close of 30 September 2013 (but *see* subsection (3)(c)).
+(2) Subsection (1) is repealed with the close of 30 September 2015 (but *see* subsection (3)(c)).
 
 (3) The Governor-General may, by Order in Council made on the recommendation of the Minister, do all or any of the following:
 
@@ -4334,7 +4334,7 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 (4) The powers in subsection (3) may be exercised more than once.
 
-2013-10-01
+2015-10-01
 
 [Copyright Act 1994](#DLM345633)
 
@@ -4343,6 +4343,7 @@ repeal s 122S(1)
 <details><summary>Amendment history</summary>
 
 - Section 122S: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 122S(2): amended, on 30 September 2013, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/336-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2013.md) of the Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2013 (SR 2013/336).
 
 </details>
 
@@ -9239,6 +9240,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/336-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2013.md) (SR 2013/336)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
