@@ -10,7 +10,15 @@ gazetted: "2012-09-27"
 
 # Fisheries (Total Allowable Catch) Notice 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/297/en/2012-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/297/en/2013-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 September 2013
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 13](../../../act/public/1996/88-fisheries-act-1996.md#DLM395507) and [14](../../../act/public/1996/88-fisheries-act-1996.md#DLM395514) of the Fisheries Act 1996, the Minister for Primary Industries, having satisfied the requirements of those sections, gives the following notice.
 
@@ -109,21 +117,25 @@ The [Fisheries (Total Allowable Catch) Notice 2009](https://github.com/joshmcart
 | Bluenose | 3, 4, 5, 6 | BNS3 | 194 |
 | Bluenose | 7 | BNS7 | 69 |
 | Bluenose | 8 | BNS8 | 33 |
+| Dredge oyster | 4 | OYS4 | 50 |
 | Dredge oyster | 7C | OYS7C | 72 |
 | Elephant fish | 3, 4 | ELE3 | 1 060 |
 | Elephant fish | 5, 6 | ELE5 | 188.5 |
 | Ghost shark | 2 | GSH2 | 100 |
 | Ghost shark | 8 | GSH8 | 39 |
 | Hapuku and bass | 3 | HPB3 | 537.6 |
-| Hoki | 1, 2, 3, 4, 5, 6, 7, 8, 9 | HOK1 | 131 340 |
+| Hoki | 1, 2, 3, 4, 5, 6, 7, 8, 9 | HOK1 | 151 540 |
 | John dory | 7 | JDO7 | 161 |
+| Kingfish | 7 | KIN7 | 41 |
 | Kingfish | 8, 9 | KIN8 | 92 |
-| Ling | 7, 8 | LIN7 | 2 501 |
+| Leatherjacket | 3, 5, 6 | LEA3 | 140 |
+| Ling | 5 | LIN5 | 4 036 |
+| Ling | 7, 8 | LIN7 | 3 144 |
 | Mako shark | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 | MAK1 | 276 |
 | Orange roughy | 2A | ORH2A | 919 |
 | Orange roughy | 2B | ORH2B | 147 |
 | Orange roughy | 3A | ORH3A | 436 |
-| Orange roughy | 3B, 4, 5A, 6 | ORH3B | 3 780 |
+| Orange roughy | 3B, 4, 5A, 6 | ORH3B | 4 725 |
 | Orange roughy | 7A | ORH7A | 525 |
 | Oreo | 3A, 3B | OEO3A | 3 518 |
 | Patagonian toothfish | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 | PTO1 | 50 |
@@ -137,43 +149,42 @@ The [Fisheries (Total Allowable Catch) Notice 2009](https://github.com/joshmcart
 | Redbait | 10 | RBT10 | 0 |
 | Rig | 2 | SPO2 | 130 |
 | Rubyfish | 4 | RBY4 | 19 |
-| Scampi | 2 | SCI2 | 105 |
+| Scampi | 2 | SCI2 | 140 |
+| Sea perch, Jock Stewart | 1 | SPE1 | 58 |
+| Snapper | 1 | SNA1 | 8 050 |
 | Southern bluefin tuna | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and the high seas and any other waters outside New Zealand fisheries waters | STN1 | 830 |
 | Stargazer | 7 | STA7 | 1 072 |
 | Trevally | 2 | TRE2 | 349.263 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 30 September 2013 (applying on and from 1 October 2013), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/397-fisheries-total-allowable-catch-notice-2012-amendment-notice-2013.md) of the Fisheries (Total Allowable Catch) Notice 2012 Amendment Notice 2013 (SR 2013/397).
+- Schedule: amended, on 30 September 2013 (applying on and from 1 October 2013), by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/397-fisheries-total-allowable-catch-notice-2012-amendment-notice-2013.md) of the Fisheries (Total Allowable Catch) Notice 2012 Amendment Notice 2013 (SR 2013/397).
+
+</details>
 
 Dated at Wellington this 24th day of September 2012.
 
 Hon David Carter,<br>Minister for Primary Industries.
 
-<a id="DLM4768827"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice comes into force on 30 September 2012 and applies to and from the fishing year starting on 1 October 2012. It replaces the [Fisheries (Total Allowable Catch) Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/270-fisheries-total-allowable-catch-notice-2009.md). The total allowable catch for fishstocks CDL2, KBB3G, KBB4G, BCO5, BCO8, OYS7C, ELE3, HPB3, HOK1, KIN8, LIN7, ORH2A, ORH2B, ORH3A, ORH3B, ORH7A, OEO3A, PTO1, RBT1, RBT3, RBT7, RBT10, SPO2, RBY4, SCI2, STA7, and TRE2 remain unchanged from the 2009 Notice.
-
-The total allowable catch for fishstocks BNS1, BNS2, BNS3, BNS7, BNS8, ELE5, GSH2, GSH8, JDO7, GUR3, GUR7, MAK1, POR2, POS1, and STN1 are amended as follows:
-
-- the TAC for BNS1 is reduced to 425 tonnes:
-- the TAC for BNS2 is reduced to 474 tonnes:
-- the TAC for BNS3 is reduced to 194 tonnes:
-- the TAC for BNS7 is reduced to 69 tonnes:
-- the TAC for BNS8 is reduced to 33 tonnes:
-- the TAC for ELE5 is increased to 188.5 tonnes:
-- the TAC for GSH2 is increased to 100 tonnes (from that set in the Fisheries (Total Allowable Catch) Notice 2006:
-- the TAC for GSH8 is increased to 39 tonnes (from that set in the Fisheries (Total Allowable Catch) Notice 2006:
-- the TAC for GUR3 is increased to 1 163 tonnes:
-- the TAC for GUR7 is increased to 855 tonnes:
-- the TAC for JDO7 is increased to 161 tonnes:
-- the TAC for MAK1 is reduced to 276 tonnes (from that set in the Fisheries (Total Allowable Catch) Notice (No 2) 2004):
-- the TAC for POR2 is increased to 22 tonnes (from that set in the Fisheries (Total Allowable Catch) Notice 2004):
-- the TAC for POS1 is reduced to 129 tonnes (from that set in the Fisheries (Total Allowable Catch) Notice (No 2) 2004):
-- the TAC for STN1 is increased to 830 tonnes (from that set in the Fisheries (Total Allowable Catch) Notice (No 2) 2004).
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 September 2012.
 
-This notice is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Fisheries (Total Allowable Catch) Notice 2012 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Fisheries (Total Allowable Catch) Notice 2012 Amendment Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/397-fisheries-total-allowable-catch-notice-2012-amendment-notice-2013.md) (SR 2013/397)
