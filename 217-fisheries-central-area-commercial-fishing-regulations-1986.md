@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Central Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 October 2013
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -102,7 +102,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **kina** means the shellfish that has the scientific name *Evechinus chloroticus*, also commonly known as the sea egg; and includes the purple urchin that has the scientific name *Centrostephanus rodgersii*
 
-**licensed fish receiver** means the person who is the holder of a fish receiver's licence or certificate of recognition pursuant to the Fisheries (Licensed Fish Receivers) Regulations 1986 (SR 1986/190)
+**licensed fish receiver**  means a holder of a fish receiver licence granted under the [Fisheries (Licensed Fish Receivers) Regulations 1997](../1997/291-fisheries-licensed-fish-receivers-regulations-1997.md#DLM241426)
 
 **long-finned eel** means a fish of the species *Anguilla dieffenbachi*
 
@@ -122,7 +122,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **pilchard** means the fish *Sardinops neopilchardus*
 
-**quota management area 3** means the quota management area CRA3—Gisborne as defined in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996
+**quota management area CRA3** means the quota management area CRA3—Gisborne as defined in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996
 
 **ribaldo** means a fish of the species *Mora moro*
 
@@ -206,7 +206,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **leatherjacket**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **lessonia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **licensed concession fish packing house**: revoked, on 1 April 1996, by regulation 2(2) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
-- Regulation 2(1) **licensed fish receiver**: inserted, on 1 April 1996, by regulation 2(3) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
+- Regulation 2(1) **licensed fish receiver**: replaced, on 1 October 2013, by [regulation 4(1)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544907) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
 - Regulation 2(1) **limpet**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **lookdown dory**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **macrocystis**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
@@ -221,7 +221,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **prawn**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **pterocladia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **queen scallop**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-- Regulation 2(1) **quota management area 3**: substituted, on 31 March 2003, by [regulation 3(2)](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183405) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
+- Regulation 2(1) **quota management area CRA3**: amended, on 1 October 2013, by [regulation 4(2)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544907) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
 - Regulation 2(1) **ray's bream**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **red moki**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **saury**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
@@ -903,51 +903,24 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 #### 14J Closed season for rock lobster
 
-(1) No commercial fisher shall take any rock lobster from the waters of quota management area 3, or be in possession of any rock lobster taken from those waters, or fish using any rock lobster pot in those waters, during—
-
-- (a) the month of May in any year.
-- (b) *\[Revoked\]*
-- (c) *\[Revoked\]*
-
-(2) Notwithstanding subclause (1), a commercial fisher may possess any rock lobster taken from the waters of quota management area 3 during any period specified in that subclause, if the rock lobster was taken from those waters on a day to which that subclause does not apply.
-
-(3) No person shall sell or possess for sale or process rock lobster taken from the waters of quota management area 3 during any period specified in subclause (1).
-
-(4) Notwithstanding subclause (3), a person may sell or possess for sale or process any rock lobster taken from the waters of quota management area 3 in any period specified in subclause (1), if the rock lobster was taken from those waters on a day to which subclause (1) does not apply.
-
-(5) *\[Revoked\]*
-
-(6) *\[Revoked\]*
-
-(7) *\[Revoked\]*
-
-(8) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Regulation 14J: substituted, on 1 April 1996, by regulation 3 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
-- Regulation 14J(1): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-- Regulation 14J(1)(a): amended, on 31 August 2002, by [regulation 3(1)(a)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
-- Regulation 14J(1)(b): revoked, on 31 August 2002, by [regulation 3(1)(b)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
-- Regulation 14J(1)(c): revoked, on 31 August 2002, by [regulation 3(1)(b)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
-- Regulation 14J(2): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-- Regulation 14J(5): revoked, on 31 August 2002, by [regulation 3(2)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
-- Regulation 14J(6): revoked, on 31 August 2002, by [regulation 3(2)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
-- Regulation 14J(7): revoked, on 31 August 2002, by [regulation 3(2)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
-- Regulation 14J(8): revoked, on 31 August 2002, by [regulation 3(2)](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142242) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/246).
+- Regulation 14J: revoked, on 1 October 2013, by [regulation 5](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544912) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM107918"></a>
 
-#### 14K Concession relating to male spiny rock lobster
+#### 14K Special provisions relating to male spiny rock lobster
 
-(1) Notwithstanding [regulation 37](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to regulation [41](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77080) of those regulations, any person authorised under a quota to take spiny rock lobster from quota management area 3 may take or be in possession of or sell to a licensed fish receiver an undersize male spiny rock lobster, if—
+(1) Notwithstanding [regulation 37](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to regulation [41](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77080) of those regulations, any person authorised under a quota to take spiny rock lobster from quota management area CRA3 may take or be in possession of or sell to a licensed fish receiver an undersize male spiny rock lobster, if—
 
-- (a) the spiny rock lobster is taken from quota management area 3 during the months of June, July, or August in any year, or during the month of September in the year 2000; and
+- (a) the spiny rock lobster is taken from quota management area CRA3 during the months of June, July, or August in any year; and
 - (b) either—
-  - (i) the spiny rock lobster was, or (if on board a fishing vessel) is to be, landed at a point lying within quota management area 3; or
-  - (ii) the spiny rock lobster was, or (if on board a fishing vessel) is to be, landed at a point lying outside quota management area 3 with the prior approval of the chief executive of the Ministry of Fisheries, and in accordance with such conditions as the chief executive imposes; and
+  - (i) the spiny rock lobster was, or (if on board a fishing vessel) is to be, landed at a point lying within quota management area CRA3; or
+  - (ii) the spiny rock lobster was, or (if on board a fishing vessel) is to be, landed at a point lying outside quota management area CRA3 with the prior approval of the chief executive of the Ministry of Fisheries, and in accordance with such conditions as the chief executive imposes; and
 - (c) the spiny rock lobster is, or (if on board a fishing vessel) is to be, delivered and sold to a licensed fish receiver; and
 - (d) the width of the tail of the spiny rock lobster is not less than 52 mm when measured in accordance with [regulation 14L](#DLM107924).
 
@@ -956,11 +929,14 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 <details><summary>Amendment history</summary>
 
 - Regulation 14K: substituted, on 1 April 1996, by regulation 3 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
+- Regulation 14K heading: replaced, on 1 October 2013, by [regulation 6(1)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544913) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
+- Regulation 14K(1): amended, on 1 October 2013, by [regulation 6(2)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544913) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
 - Regulation 14K(1): amended, on 1 October 2001, by [regulation 9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-- Regulation 14K(1)(a): amended, on 31 March 2003, by [regulation 4](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183408) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
+- Regulation 14K(1)(a): amended, on 1 October 2013, by [regulation 6(2)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544913) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
+- Regulation 14K(1)(a): amended, on 1 October 2013, by [regulation 6(3)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544913) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
 - Regulation 14K(1)(a): amended, on 1 September 2000, by [regulation 4](../2000/158-fisheries-central-area-commercial-fishing-amendment-regulations-2000.md#DLM6924) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2000 (SR 2000/158).
-- Regulation 14K(1)(b)(i): amended, on 31 March 2003, by [regulation 4](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183408) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
-- Regulation 14K(1)(b)(ii): amended, on 31 March 2003, by [regulation 4](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183408) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
+- Regulation 14K(1)(b)(i): amended, on 1 October 2013, by [regulation 6(2)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544913) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
+- Regulation 14K(1)(b)(ii): amended, on 1 October 2013, by [regulation 6(2)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544913) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
 - Regulation 14K(2): amended, on 1 October 2001, by [regulation 9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
@@ -990,19 +966,30 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 <a id="DLM107928"></a>
 
-#### 14M Processing and sale of quota management area 3 male spiny rock lobster
+#### 14M Processing and sale of quota management area CRA3 male spiny rock lobster
 
-(1) Any person who sells or possesses or processes male spiny rock lobsters or male spiny rock lobster tails pursuant to the authority of [regulation 14K](#DLM107918) shall ensure that, except as otherwise authorised by these regulations,—
+(1) Any person who sells or possesses or processes male spiny rock lobsters or male spiny rock lobster tails pursuant to the authority of [regulation 14K](#DLM107918) must ensure that, except as otherwise authorised by these regulations,—
 
 - (a) all tailing and processing of male spiny rock lobsters and processing of male spiny rock lobster tails is carried out by a licensed fish receiver; and
-- (b) male spiny rock lobsters and male spiny rock lobster tails are held in a container clearly and legibly marked with the words “Gisborne rock lobsters”.
+- (b) male spiny rock lobsters, or male spiny rock lobster tails, intended for sale in New Zealand are held in a container clearly and legibly marked “CRA3 rock lobsters”; and
+- (c) male spiny rock lobsters, or male spiny rock lobster tails, intended for export are—
+  - (i) exported directly from a licensed fish receiver; or
+  - (ii) delivered to an export transhipment point approved by the chief executive under subclause (2) and in accordance with the relevant conditions of any approval.
 
-(2) No licensed fish receiver shall sell or otherwise transfer to any person within New Zealand other than a licensed fish receiver any rock lobster with a tail, or any rock lobster tail, measuring less than 54 mm.
+(2) The chief executive may, subject to any conditions the chief executive thinks fit, approve in writing any premises or point within New Zealand as an export transhipment point to which male spiny rock lobsters, or male spiny rock lobster tails, taken in accordance with [regulation 14K](#DLM107918) may be sent by a licensed fish receiver.
+
+(3) Despite subclause (1), a person must not sell or transfer to any person within New Zealand between 1 October and 31 May in any year male spiny rock lobster with a tail, or male spiny rock lobster tails, measuring less than 54 mm.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14M: substituted, on 1 April 1996, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1996/21).
+- Regulation 14M heading: amended, on 1 October 2013, by [regulation 7(1)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544914) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
 - Regulation 14M heading: amended, on 31 March 2003, by [regulation 5](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM183409) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/23).
+- Regulation 14M(1): amended, on 1 October 2013, by [regulation 7(2)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544914) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
+- Regulation 14M(1)(b): replaced, on 1 October 2013, by [regulation 7(3)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544914) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
+- Regulation 14M(1)(c): inserted, on 1 October 2013, by [regulation 7(3)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544914) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
+- Regulation 14M(2): replaced, on 1 October 2013, by [regulation 7(4)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544914) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
+- Regulation 14M(3): inserted, on 1 October 2013, by [regulation 7(4)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544914) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
 
 </details>
 
@@ -1024,7 +1011,7 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 (1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 7B](#DLM107723), [13](#DLM107750), [13A](#DLM107754), [14B(4)](#DLM107772) or (5), [14D](#DLM107783), or [14E](#DLM107786).
 
-(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM107693), [3A](#DLM107696), [4 to 6](#DLM107701), [6A](#DLM107708), [6B](#DLM107713), [6C](#DLM1651303), [7](#DLM107716), [7A](#DLM107719), [7C](#DLM107727), [7D](#DLM107730), [8](#DLM107734), [9](#DLM107736), [9A](#DLM107741), [9B](#DLM2416035), [10 to 12](#DLM107744), [14](#DLM107757), [14G](#DLM107796), [14H](#DLM107799), [14I](#DLM107901), [14J](#DLM107905), and [14M](#DLM107928).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM107693), [3A](#DLM107696), [4 to 6](#DLM107701), [6A](#DLM107708), [6B](#DLM107713), [6C](#DLM1651303), [7](#DLM107716), [7A](#DLM107719), [7C](#DLM107727), [7D](#DLM107730), [8](#DLM107734), [9](#DLM107736), [9A](#DLM107741), [9B](#DLM2416035), [10 to 12](#DLM107744), [14](#DLM107757), [14G](#DLM107796), [14H](#DLM107799), [14I](#DLM107901),  and [14M](#DLM107928).
 
 <details><summary>Amendment history</summary>
 
@@ -1032,6 +1019,7 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 - Regulation 16(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 16(1): amended, on 1 April 2004, by [regulation 4(1)](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250208) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/69).
 - Regulation 16(1): amended, on 2 October 2003, by [regulation 5(1)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208863) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225).
+- Regulation 16(2): amended, on 1 October 2013, by [regulation 8](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544915) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
 - Regulation 16(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 16(2): amended, on 1 October 2009, by [regulation 23](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271668) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 16(2): amended, on 1 June 2009, by [regulation 4](../2009/101-fisheries-central-area-commercial-fishing-amendment-regulations-2009.md#DLM1934307) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/101).
@@ -1186,50 +1174,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 4 September 1986.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Central Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Central Area Commercial Fishing) Regulations 1986 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544900) (SR 2013/326)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -1256,8 +1217,6 @@ Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM181898) (SR 2003/23)
 
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156345) (SR 2002/275)
-
-[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002](../2002/246-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM142235) (SR 2002/246)
 
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82109) (SR 2001/261)
 
