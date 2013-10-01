@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 October 2013
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -153,10 +153,7 @@ and in relation to any permit holder during the period when the permit holder is
 - (b) in relation to any scallop or queen scallop, the greatest diameter of the shell:
 - (c) in relation to any paua (including any virgin paua), the greatest overall length of the shell measured on a plane parallel to the ventral surface of the paua
 
-**licensed fish receiver's premises** means—
-
-- (a) the premises of a licensed fish receiver located in the Southland region; or
-- (b) the premises of a licensed fish receiver not located in the Southland region, if the chief executive has authorised the premises to receive and process Southland concession area rock lobster for export
+**licensed fish receiver** means a holder of a fish receiver licence granted under the [Fisheries (Licensed Fish Receivers) Regulations 1997](../1997/291-fisheries-licensed-fish-receivers-regulations-1997.md#DLM241426)
 
 **limpet** means a shellfish of the genus *Cellana* or *Notoacmea*
 
@@ -194,6 +191,8 @@ and in relation to any permit holder during the period when the permit holder is
 
 **queen scallop** means the mollusc *Chlamys delicatula*
 
+**quota management area CRA8** means the quota management area CRA8—Southern as defined in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM395396) of Schedule 1 of the Fisheries Act 1996
+
 **red coral** means a hydrocoral of the order *Stylasterina*
 
 **red rock crab** means a crab of the species *Plagusia carpense*
@@ -215,26 +214,6 @@ and in relation to any permit holder during the period when the permit holder is
 **set net** includes a gill net or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
 
 **Southland and Sub-Antarctic fishery management areas** means the fishery management areas described as fishery management area 5—Southland and fishery management area 6—Sub-Antarctic in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996
-
-**Southland concession area** means the southern rock lobster fishery bounded—
-
-- (a) by the shoreline commencing in a generally southerly direction from Abut Head (at 43°06.52′S and 170°15.80′E) to Long Point (at 46°34.66′S and 169°35.10′E); and
-- (b) by a straight line from Long Point on a true compass bearing of 135°; and
-- (c) by a straight line from Abut Head on a true compass bearing of 315°; and
-- (d) by the outer limit of the exclusive economic zone of New Zealand
-
-**Southland concession pack** means a container that—
-
-- (a) contains only whole rock lobsters or whole rock lobster tails; and
-- (b) does not exceed 25 kg in net weight; and
-- (c) is packed at a licensed fish receiver's premises; and
-- (d) is inscribed with—
-  - (i) the words “Southland concession pack”; and
-  - (ii) the name of the licensed fish receiver's premises at which it was packed; and
-  - (iii) the location of the licensed fish receiver's premises; and
-  - (iv) the date on which the rock lobster or rock lobster tails were packed; and
-  - (v) the net weight of the rock lobster or rock lobster tails in the pack; and
-- (e) when sold, is sealed with an unbroken seal fixed in accordance with the direction of a fishery officer
 
 **Southland Region** means the Southland Region as constituted by the Local Government (Southland Region) Reorganisation Order 1989 (*Gazette* 1989, p 2430)
 
@@ -275,7 +254,7 @@ but does not include a Danish seine net
 
 (2) In these regulations, a reference to a named quota management area is a reference to the area of that name as defined in [Schedule 2](267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM117058) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986 (SR 1986/267).
 
-(3) For the purposes of authorising premises to receive and process Southland concession area rock lobster for export, the chief executive may grant an authorisation subject to such terms and conditions as the chief executive thinks fit.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -321,7 +300,8 @@ but does not include a Danish seine net
 - Regulation 2(1) **leatherjacket**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **lessonia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **licensed concession fish packing house**: revoked, on 1 April 2004, by [regulation 3(1)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250218) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 2(1) **licensed fish receiver's premises**: inserted, on 1 April 2004, by [regulation 3(1)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250218) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
+- Regulation 2(1) **licensed fish receiver**: inserted, on 1 October 2013, by [regulation 4(2)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544607) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 2(1) **licensed fish receiver's premises**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544607) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
 - Regulation 2 **longfinned eel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **low headline height trawl net**: inserted, on 1 October 2008, by [regulation 4](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564116) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
 - Regulation 2(1) **macrocystis**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
@@ -333,6 +313,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **place or port of registry**: amended, on 1 October 2001, by [regulation 3(4)(b)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **porphyra**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **pterocladia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 2(1) **quota management area CRA8**: inserted, on 1 October 2013, by [regulation 4(2)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544607) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
 - Regulation 2(1) **rat tail**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **ray's bream**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **ribaldo**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
@@ -352,11 +333,8 @@ but does not include a Danish seine net
 - Regulation 2(1) **southern blue whiting**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **southern bluefin tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **Southland and Sub-Antarctic fishery management areas**: substituted, on 1 June 2009, by [regulation 4(4)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 2(1) **Southland concession area** paragraph (a): amended, on 1 June 2009, by [regulation 4(5)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 2(1) **Southland concession area** paragraph (a): amended, on 1 June 2009, by [regulation 4(5)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
-- Regulation 2(1) **Southland concession pack** paragraph (c): amended, on 1 April 2004, by [regulation 3(2)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250218) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 2(1) **Southland concession pack** paragraph (d)(ii): amended, on 1 April 2004, by [regulation 3(2)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250218) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 2(1) **Southland concession pack** paragraph (d)(iii): amended, on 1 April 2004, by [regulation 3(2)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250218) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
+- Regulation 2(1) **Southland concession area**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544607) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 2(1) **Southland concession pack**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544607) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
 - Regulation 2(1) **Southland Region**: inserted, on 1 April 2004, by [regulation 3(3)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250218) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
 - Regulation 2(1) **spiny sea dragon**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **sprat**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
@@ -370,7 +348,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **yellowfin tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **yellowtail kingfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **zostera**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 2(3): added, on 1 April 2004, by [regulation 3(4)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250218) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
+- Regulation 2(3): revoked, on 1 October 2013, by [regulation 4(3)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544607) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
 
 </details>
 
@@ -748,30 +726,37 @@ in the waters enclosed by a line commencing at a point 46°45.2′S and 167°3.3
 
 <a id="DLM112400"></a>
 
-#### 5C Concession relating to female rock lobster
+#### 5C Special provisions relating to female rock lobster
 
-(1) Notwithstanding [regulation 37](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to [regulation 41](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77080) of those regulations, any person authorised to take rock lobster from quota management area CRA8—southern (as defined in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996) may take or be in possession of or sell to a licensed fish receiver's premises an undersize rock lobster that is a female, or the tail of an undersize female rock lobster, provided that—
+(1) Notwithstanding [regulation 37](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to [regulation 41](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77080) of those regulations, any person authorised to take rock lobster from quota management area CRA8 may take or be in possession of or sell to a licensed fish receiver an undersize rock lobster that is a female, or the tail of an undersize female rock lobster, provided that—
 
-- (a) the rock lobster is taken from the Southland concession area; and
-- (b) the rock lobster was, or, if on board a fishing vessel, is to be, landed at a point lying within the Southland concession area; and
-- (c) the rock lobster is, or, if on board a fishing vessel, is to be, delivered and sold to a licensed fish receiver's premises; and
+- (a) the rock lobster is taken from quota management area CRA8; and
+- (b) the rock lobster was, or, if on board a fishing vessel, is to be, landed at a point lying within quota management area CRA8; and
+- (c) the rock lobster is, or, if on board a fishing vessel, is to be, delivered and sold to a licensed fish receiver—
+  - (i) within the Southland Region; or
+  - (ii) outside the Southland Region, subject to the licensed fish receiver being approved by the chief executive under subclause (3) and in accordance with the relevant conditions of any approval; and
 - (d) the width of the tail of the rock lobster is not less than 57 mm when measured in accordance with [regulation 5D](#DLM112412).
 
-(2) Notwithstanding [regulation 37(2)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to [regulation 5E](#DLM112417) of these regulations, a licensed fish receiver's premises may sell or possess or process a female rock lobster, or female rock lobster tail, taken in accordance with subclause (1).
+(2) Notwithstanding [regulation 37(2)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to [regulation 5E](#DLM112417) of these regulations, a licensed fish receiver may sell or possess or process a female rock lobster, or female rock lobster tail, taken in accordance with subclause (1).
+
+(3) The chief executive may, subject to any conditions the chief executive thinks fit, approve in writing any licensed fish receiver outside the Southland Region as a point to which female rock lobster or tails taken in accordance with subclause (1) may be delivered and sold.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5C: inserted, on 1 August 1989, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1989/199).
-- Regulation 5C heading: substituted, on 1 April 1996, by regulation 2 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/22).
-- Regulation 5C(1): amended, on 1 April 2004, by [regulation 4](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250223) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 5C(1): amended, on 31 March 2003, by [regulation 3](../2003/24-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM183419) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2003 (SR 2003/24).
+- Regulation 5C heading: replaced, on 1 October 2013, by [regulation 5(1)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544612) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5C(1): amended, on 1 October 2013, by [regulation 5(2)(a)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544612) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5C(1): amended, on 1 October 2013, by [regulation 5(2)(b)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544612) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
 - Regulation 5C(1): amended, on 1 October 2001, by [regulation 6(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83289) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 5C(1): amended, on 1 October 2001, by [regulation 15](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83299) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 5C(1): amended, on 1 October 1990, by regulation 2 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1990/216).
 - Regulation 5C(1)(a): substituted, on 1 April 1996, by regulation 2(1) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 21 (SR 1996/22).
-- Regulation 5C(1)(c): amended, on 1 April 2004, by [regulation 4](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250223) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 5C(2): amended, on 1 April 2004, by [regulation 4](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250223) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
+- Regulation 5C(1)(a): amended, on 1 October 2013, by [regulation 5(3)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544612) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5C(1)(b): amended, on 1 October 2013, by [regulation 5(4)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544612) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5C(1)(c): replaced, on 1 October 2013, by [regulation 5(5)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544612) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5C(2): amended, on 1 October 2013, by [regulation 5(6)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544612) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
 - Regulation 5C(2): amended, on 1 October 2001, by [regulation 15](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83299) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 5C(3): inserted, on 1 October 2013, by [regulation 5(7)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544612) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
 
 </details>
 
@@ -801,44 +786,32 @@ in the waters enclosed by a line commencing at a point 46°45.2′S and 167°3.3
 
 <a id="DLM112417"></a>
 
-#### 5E Processing and sale of Southland concession area rock lobster
+#### 5E Processing and sale of quota management area CRA8 female rock lobster
 
-(1) Any person who sells or possesses or processes any rock lobster or rock lobster tail pursuant to the authority of [regulation 5B(2)](#DLM112294) or [regulation 5C(2)](#DLM112400) shall ensure, as far as that person is able, that, except as otherwise authorised by these regulations,—
+(1) Any person who sells or possesses or processes any rock lobster or rock lobster tail pursuant to the authority of [regulation 5C(2)](#DLM112400) must ensure that, except as otherwise authorised by these regulations—
 
-- (a) all tailing and processing of the rock lobster, or tails, is carried out in a licensed fish receiver's premises; and
-- (b) the rock lobster, or tails, are packed in a Southland concession pack; and
-- (c) the rock lobster, or tails, are either exported directly from a licensed fish receiver's premises, or are delivered to an export transhipment point approved by the chief executive pursuant to subclause (2) in accordance with the relevant terms and conditions of any such approval; and
-- (d) before the removal of the rock lobster, or tails, from a licensed fish receiver's premises, the licensed fish receiver's premises has furnished to the District Compliance Manager of the Ministry of Fisheries at Invercargill full written particulars relating to—
-  - (i) the quantity of rock lobster or tails to be transported from the licensed fish receiver's premises; and
-  - (ii) the intended transport mode and storage method of the rock lobster or tails so transported; and
-  - (iii) the name and destination of the ship, or the flight number and destination of the aircraft, on which they are to be exported from New Zealand.
+- (a) all tailing and processing of female rock lobster or tails is carried out by a licensed fish receiver; and
+- (b) female rock lobster, or tails, intended for sale in New Zealand are held in a container clearly and legibly marked “CRA8 rock lobsters”; and
+- (c) female rock lobster, or tails, intended for export are either—
+  - (i) exported directly from a licensed fish receiver; or
+  - (ii) delivered to an export transhipment point approved by the chief executive under subclause (2) and in accordance with the relevant conditions of any approval.
+- (d) *\[Revoked\]*
 
-(2) The chief executive may, subject to such terms and conditions as the chief executive thinks fit, approve in writing any premises or point within New Zealand as an export transhipment point to which rock lobster or tails taken pursuant to [regulation 5B](#DLM112294) or [regulation 5C](#DLM112400) may be sent by a licensed fish receiver's premises.
+(2) The chief executive may, subject to any conditions the chief executive thinks fit, approve in writing any premises or point within New Zealand as an export transhipment point to which female rock lobster or tails taken in accordance with [regulation 5C](#DLM112400) may be sent by a licensed fish receiver.
 
-(3) Any licensed fish receiver's premises processing rock lobster or tails taken pursuant to [regulation 5B](#DLM112294) or [regulation 5C](#DLM112400) shall keep and maintain records in respect of such rock lobster, and tails, detailing—
-
-- (a) the place and date of each purchase, and the purchase invoice number; and
-- (b) the vessel name, registration number, and name of the southern controlled licence holder or the licensed fish receiver's premises from which the rock lobster or tail was purchased; and
-- (c) the number of containers received; and
-- (d) the greenweight in kilograms received; and
-- (e) the unit price, including any advance or other form of payment per kilogram; and
-- (f) the inventory of Southland concession packs held on the premises; and
-- (g) in respect of all sales, the sales invoice number, the purchaser, the quantity sold, and the destination.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5E: inserted, on 1 August 1989, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 6 (SR 1989/199).
-- Regulation 5E(1)(a): amended, on 1 April 2004, by [regulation 5(1)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250224) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 5E(1)(c): amended, on 1 April 2004, by [regulation 5(1)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250224) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 5E(1)(c): amended, on 1 October 2001, by [regulation 7](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83290) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 5E(1)(d): amended, on 1 April 2004, by [regulation 5(1)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250224) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 5E(1)(d): amended, on 1 October 2001, by [regulation 8](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83291) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 5E(1)(d)(i): amended, on 1 April 2004, by [regulation 5(1)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250224) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 5E(2): amended, on 1 April 2004, by [regulation 5(1)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250224) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 5E(2): amended, on 1 October 2001, by [regulation 7](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83290) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
-- Regulation 5E(3): amended, on 1 April 2004, by [regulation 5(1)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250224) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 5E(3)(b): amended, on 1 April 2004, by [regulation 5(1)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250224) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
-- Regulation 5E(3)(f): amended, on 1 April 2004, by [regulation 5(2)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250224) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
+- Regulation 5E heading: replaced, on 1 October 2013, by [regulation 6(1)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544613) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5E(1): amended, on 1 October 2013, by [regulation 6(2)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544613) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5E(1)(a): replaced, on 1 October 2013, by [regulation 6(3)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544613) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5E(1)(b): replaced, on 1 October 2013, by [regulation 6(3)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544613) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5E(1)(c): replaced, on 1 October 2013, by [regulation 6(3)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544613) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5E(1)(d): revoked, on 1 October 2013, by [regulation 6(3)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544613) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5E(2): replaced, on 1 October 2013, by [regulation 6(4)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544613) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
+- Regulation 5E(3): revoked, on 1 October 2013, by [regulation 6(5)](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544613) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013 (SR 2013/328).
 
 </details>
 
@@ -1379,50 +1352,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 4 September 1986.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2013](../2013/328-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5544600) (SR 2013/328)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2012](../2012/52-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM4362166) (SR 2012/52)
 
@@ -1443,8 +1389,6 @@ Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regul
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250211) (SR 2004/70)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2003](../2003/227-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM208879) (SR 2003/227)
-
-[Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2003](../2003/24-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM183412) (SR 2003/24)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2002](../2002/278-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM156397) (SR 2002/278)
 
