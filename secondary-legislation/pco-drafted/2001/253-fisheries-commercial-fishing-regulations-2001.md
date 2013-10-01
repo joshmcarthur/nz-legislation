@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 October 2013
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 17th day of September 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -1147,17 +1147,13 @@ Injured or drowning marine turtles must be treated in accordance with standards 
 
 #### 52 Use of fyke nets to take eels in South Island fisheries waters
 
-(1) Despite regulations [55](#DLM78008) and [75](#DLM78045), commercial fishers must not use fyke nets to take eels in South Island fisheries waters.
-
-(2) Subclause (1) does not apply if 2 escapement tubes with an inside diameter of not less than 31 mm are incorporated behind the last trap or throat, and before the last part of the net capable of holding eels while in the water (except that the inside diameter of both ends of the tube must be at least 32 mm).
-
-SR 1986/215 r 31G
-
 <details><summary>Amendment history</summary>
 
-- Regulation 52(1): amended, on 1 June 2009, by [regulation 5](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943308) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+- Regulation 52: revoked, on 1 October 2013, by [regulation 4](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548018) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
 
 </details>
+
+*\[Revoked\]*
 
 ### Brown bullhead catfish
 
@@ -1588,11 +1584,11 @@ SR 1986/215 r 47B
 
 #### 75 Tubes must be incorporated in fyke nets
 
-Without limiting  [regulation 52](#DLM77098), commercial fishers must not use fyke nets unless—
+Commercial fishers must not use fyke nets unless—
 
 - (a) 2 escapement tubes are incorporated between the last trap or throat and the last part of each net that is capable of holding finfish while in the water; and
 - (b) the escapement tubes are—
-  - (i) not less than 25 mm in inside diameter (except that the inside diameter of both ends of the tube must be at least 29 mm); and
+  - (i) not less than 31 mm in inside diameter (except that the inside diameter of both ends of the tube must be at least 32 mm); and
   - (ii) not less than 35 mm in length; and
   - (iii) placed so as to project inside the net not more than 10 mm.
 
@@ -1600,7 +1596,9 @@ SR 1986/215 r 49
 
 <details><summary>Amendment history</summary>
 
-- Regulation 75: amended, on 1 June 2009, by [regulation 7](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943311) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+- Regulation 75: amended, on 1 October 2013, by [regulation 5(1)](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548019) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
+- Regulation 75(b)(i): amended, on 1 October 2013, by [regulation 5(2)](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548019) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
+- Regulation 75(b)(i): amended, on 1 October 2013, by [regulation 5(3)](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548019) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
 
 </details>
 
@@ -1626,22 +1624,40 @@ SR 1986/215 r 51
 
 <a id="DLM78049"></a>
 
-#### 76A Underwater breathing apparatus allowed when harvesting deepwater clam
+#### 76A Underwater breathing apparatus allowed when taking certain species
 
-(1) If a commercial fisher is carrying and operating an automatic location communicator on board a New Zealand fishing vessel that is being used for fishing for deepwater clam, the commercial fisher may—
+(1) This subclause applies to—
 
-- (a) use or have underwater breathing apparatus when taking deepwater clam:
-- (b) have underwater breathing apparatus while in possession of deepwater clam:
-- (c) have underwater breathing apparatus on board the vessel for the purpose of taking deepwater clam.
+- (a) deepwater clam:
+- (b) horse mussel:
+- (c) sea cucumber:
+- (d) kina, if taken from quota management area SUR4:
+- (e) paua, if taken from quota management area PAU4.
 
-(2) Nothing in subclause (1) allows a commercial fisher—
+(2) If a commercial fisher is carrying and operating an automatic location communicator on board a New Zealand fishing vessel that is being used for fishing for any of the species to which subclause (1) applies (the **specified species**), the commercial fisher may—
 
-- (a) to use or have underwater breathing apparatus when taking fish, aquatic life, or seaweed other than deepwater clam; or
-- (b) to have underwater breathing apparatus on board a vessel from which is taken fish, aquatic life, or seaweed other than deepwater clam.
+- (a) use or have underwater breathing apparatus when taking the specified species:
+- (b) have underwater breathing apparatus when in possession of the specified species:
+- (c) have underwater breathing apparatus on board the vessel for the purpose of taking the specified species.
+
+(3) Nothing in subclause (2) allows a commercial fisher—
+
+- (a) to use or have underwater breathing apparatus when taking fish, aquatic life, or seaweed other than the specified species; or
+- (b) to have underwater breathing apparatus on board a vessel from which fish, aquatic life, or seaweed, other than the specified species, is taken.
+
+(4) In this regulation,—
+
+**horse mussel** means a shellfish of the species *Atrina zelandica*
+
+**quota management area PAU4** has the meaning set out in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Act
+
+**quota management area SUR4** means the area defined as fishery management area 4—South East (Chatham Rise) in [Part 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209636) of Schedule 1 of the Act
+
+**sea cucumber** means a holothurian of the species *Stichopus mollis*.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 76A: inserted, on 1 October 2006, by [regulation 6](../2006/235-fisheries-commercial-fishing-amendment-regulations-no-2-2006.md#DLM404522) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2006 (SR 2006/235).
+- Regulation 76A: replaced, on 1 October 2013, by [regulation 6](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548020) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
 
 </details>
 
@@ -1815,12 +1831,13 @@ SR 1986/215 r 56A
 
 (1) A person commits an offence who contravenes or fails to comply with [regulation 6](#DLM77026).
 
-(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),  [52(1)](#DLM77098), [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [76](#DLM78047), [77](#DLM78051), or [80](#DLM78058).
+(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [76](#DLM78047), [77](#DLM78051), or [80](#DLM78058).
 
 (3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (2), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [58](#DLM78012), [58B(1)](#DLM78015), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 84(2): amended, on 1 October 2013, by [regulation 7](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548031) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
 - Regulation 84(2): amended, on 1 October 2009, by [regulation 7(1)](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284025) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 - Regulation 84(2): amended, on 1 June 2009, by [regulation 11(1)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943317) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
 - Regulation 84(2): amended, on 1 October 2008, by [regulation 6(1)](../2008/272-fisheries-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563409) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/272).
@@ -2457,50 +2474,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 20 September 2001.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Fisheries (Commercial Fishing) Amendment Regulations 2013](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548010) (SR 2013/325)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
