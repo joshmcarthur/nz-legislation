@@ -10,9 +10,9 @@ gazetted: "2002-02-07"
 
 # Energy Efficiency (Energy Using Products) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 October 2013
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 5th day of February 2002
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -377,6 +377,8 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 |  |  | AS/NZS 4776.1.2:2008: Liquid-chilling packages using the vapour compression cycle—Method of rating and testing for performance—Testing |  |
 | Close control air conditioners | AS/NZS 4965.2:2008: Performance of close control airconditioners—Minimum energy performance standard (MEPS) requirements |  | AS/NZS 4965.1:2008: Performance of close control airconditioners—Testing for rating |
 | Compact fluorescent lamps | AS/NZS 4847.2:2010: Self-ballasted lamps for general lighting services—Minimum Energy Performance standards (MEPS) requirements, except that, despite clauses 4.2 and 5.3, the standard applies, with all necessary modifications, as if the provisions concerning the option for alternative certification by the Efficient Lighting Initiative or UK Energy Saving Trust programmes that is available in Australia is also available in New Zealand |  | AS/NZS 4847.1:2010: Self-ballasted lamps for general lighting services—Test methods—Energy performance |
+| Computer monitors | AS/NZS 5815.2:2013: Information technology equipment—Energy performance of computer monitors—Part 2: Minimum energy performance standards (MEPS) and energy rating labels |  | AS/NZS 5815.1:2012: Information technology equipment—Energy performance of computer monitors—Part 1: Methods of measurement of energy performance |
+| Computers | AS/NZS 5813.2:2012: Information technology equipment—Energy performance of computers—Part 2: Minimum energy performance standards (MEPS) for computers |  | AS/NZS 5813.1:2012: Information technology equipment—Energy performance of computers—Part 1: Methods of measurement of energy performance<br>In the case of “deemed to comply” computers (refer clause 4.4 of 5813.2:2012), AS/NZS 5814.1:2012: Information technology equipment—Energy performance of internal power supplies—Part 1: Methods of measurement of energy performance |
 | Distribution transformers | AS 2374.1.2–2003: Power transformers—Minimum Energy Performance Standard (MEPS) requirements for distribution transformers |  | AS 60076.1–2005: Power transformers—Part 1: General |
 | Dry-type distribution transformers | AS 2374.1.2–2003: Power transformers—Minimum Energy Performance Standard (MEPS) requirements for distribution transformers |  | AS 60076.11–2006: Power transformers—Part 11: Dry-type transformers |
 | External power supplies | AS/NZS 4665.2:2005: Performance of external power supplies—Minimum energy performance standard (MEPS) requirements |  | AS/NZS 4665.1:2005: Performance of external power supplies—Test method and energy performance mark |
@@ -396,6 +398,7 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 October 2013, by [regulation 6](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029101) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
 - Schedule 1: amended, on 1 April 2013, by [regulation 4(1)](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029122) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
 - Schedule 1: amended, on 1 April 2013, by [regulation 4(2)](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029122) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
 - Schedule 1: amended, on 1 October 2012, by [regulation 6(1)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667421) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
@@ -418,6 +421,7 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 | **Product class** | **Mandatory energy performance labelling** | **Testing standards** |
 | --- | --- | --- |
 | Clothes washing machines | AS/NZS 2040.2:2005: Performance of household electrical appliances—Clothes washing machines—Part 2: Energy efficiency labelling requirements | AS/NZS 2040.1:2005: Performance of household electrical appliances—Clothes washing machines—Part 1: Methods for measuring performance, energy and water consumption |
+| Computer monitors | AS/NZS 5815.2:2013: Information technology equipment—Energy performance of computer monitors—Part 2: Minimum energy performance standards (MEPS) and energy rating labels | AS/NZS 5815.1:2012: Information technology equipment—Energy performance of computer monitors—Part 1: Methods of measurement of energy performance |
 | Dishwashers | AS/NZS 2007.2:2005: Performance of household electrical appliances—Dishwashers—Part 2: Energy efficiency labelling requirements | AS/NZS 2007.1:2005: Performance of household electrical appliances—Dishwashers—Part 1: Methods for measuring performance, energy and water consumption |
 | Household refrigerating appliances | AS/NZS 4474.2:2009: Performance of household electrical appliances—Refrigerating appliances—Energy labelling and minimum energy performance standard requirements | AS/NZS 4474.1:2007: Performance of household electrical appliances—Refrigerating appliances—Energy consumption and performance |
 | Rotary clothes dryers | AS/NZS 2442.2:2000: Performance of household electrical appliances—Rotary clothes dryers—Energy labelling requirements | AS/NZS 2442.1:1996: Performance of household electrical appliances—Rotary clothes dryers—Energy consumption and performance |
@@ -426,6 +430,7 @@ Despite anything in [regulation 15](#DLM108790), [regulations 4](#DLM108774) and
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 October 2013, by [regulation 7](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029103) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
 - Schedule 2: amended, on 1 April 2013, by [regulation 5(1)](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029125) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
 - Schedule 2: amended, on 1 April 2013, by [regulation 5(2)](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029125) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2013 (SR 2013/28).
 - Schedule 2: amended, on 1 October 2012, by [regulation 7(1)](../2012/249-energy-efficiency-energy-using-products-amendment-regulations-2012.md#DLM4667423) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2012 (SR 2012/249).
@@ -486,82 +491,21 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 7 February 2002.
 
-**Energy Efficiency (Energy Using Products) Amendment Regulations 2004**
-
-Silvia Cartwright, Governor-General
-
-**Order in Council**
-
-At Wellington this 30th day of August 2004
-
-Present:<br>Her Excellency the Governor-General in Council
-
-Pursuant to section 36(1) of the Energy Efficiency and Conservation Act 2000, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
-
-**Regulations**
-
-#### 1 Title
-
-(1) These regulations are the [Energy Efficiency (Energy Using Products) Amendment Regulations 2004](../2004/273-energy-efficiency-energy-using-products-amendment-regulations-2004.md#DLM283909).
-
-(2) In these regulations, the Energy Efficiency (Energy Using Products) Regulations 2002 (SR 2002/9) are called “the principal regulations”.
-
-#### 2 Commencement
-
-These regulations come into force on the 28th day after the date of their notification in the *Gazette*.
-
-#### 4 Transitional provisions
-
-Regulations 4 and 5 of the principal regulations do not apply to the items in the product classes described in the Schedule if the item concerned was manufactured in, or imported into, New Zealand before 1 October 2004.
-
-Diane Morcom,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 2 September 2004.
-
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Energy Efficiency (Energy Using Products) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Energy Efficiency (Energy Using Products) Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 [Energy Efficiency (Energy Using Products) Amendment Regulations 2013](../2013/28-energy-efficiency-energy-using-products-amendment-regulations-2013.md#DLM5029156) (SR 2013/28)
 
