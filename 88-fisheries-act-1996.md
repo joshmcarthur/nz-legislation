@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 October 2013
 
 **Assent:** 13 August 1996
 
@@ -16355,10 +16355,9 @@ SCACS
 
 SFE17
 
-STN1
-
 <details><summary>Amendment history</summary>
 
+- Schedule 5A: amended, on 1 October 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2012/353-fisheries-schedules-5a-and-6-order-2012.md#DLM4896353) of the Fisheries (Schedules 5A and 6) Order 2012 (SR 2012/353).
 - Schedule 5A: amended, on 1 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/293-fisheries-schedule-5a-order-2011.md#DLM3941111) of the Fisheries (Schedule 5A) Order 2011 (SR 2011/293).
 - Schedule 5A: amended, on 1 October 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md#DLM3188919) of the Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297).
 - Schedule 5A: amended, on 1 October 2004, by [clause 4](../../../secondary-legislation/pco-drafted/2004/278-fisheries-schedules-3-5a-and-6-order-2004.md#DLM284602) of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
