@@ -10,9 +10,9 @@ gazetted: "1991-04-11"
 
 # Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 October 2013
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 8th day of April 1991
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -379,7 +379,7 @@ In these regulations, unless the context otherwise requires,—
 | Hapuku/bass | 5 | 3 |
 | Sea perch (Jock Stewart) | 10 | 10 |
 | Paua | 10 | 10 |
-| Rock lobster | 6 | 3 |
+| Rock lobster | 6 | 6 |
 | Scallops | 10 | 10 |
 
 (2) No person may, on any day,—
@@ -395,7 +395,8 @@ In these regulations, unless the context otherwise requires,—
 (4) The maximum daily numbers specified in the table set out in subclause (1) are subject to the following conditions:
 
 - (a) the maximum daily numbers of fish specified in the second column of the table includes any fish taken from the internal waters of Fiordland in accordance with subclause (3):
-- (b) the maximum daily numbers specified in the third column of the table in respect of blue cod are subject to the prohibition set out in [regulation 3A(2)](#DLM146176).
+- (b) the maximum daily numbers specified in the third column of the table in respect of blue cod are subject to the prohibition set out in [regulation 3A(2)](#DLM146176):
+- (c) the maximum daily number specified in the third column of the table in respect of rock lobster does not apply within the waters of Milford Sound, as described in item 15 of the [Schedule](#DLM146323), where the maximum daily number of rock lobsters that may be taken or possessed is 3.
 
 (5) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit of fish (as specified in this regulation).
 
@@ -404,6 +405,8 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 4AA: inserted, on 30 June 2005, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 4AA(1): amended, on 1 October 2013, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/330-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2013 (SR 2013/330).
+- Regulation 4AA(4)(c): inserted, on 1 October 2013, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/330-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2013 (SR 2013/330).
 
 </details>
 
@@ -605,6 +608,26 @@ No person may use, or have in the person's possession, a dredge with a bar or bi
 
 </details>
 
+<a id="DLM5656906"></a>
+
+#### 5D Use of rock lobster pots prohibited in Pendulo Reach, Doubtful Sound
+
+A person must not use or set a rock lobster pot or rock lobster holding pot within the area of the internal waters of Fiordland known as Pendulo Reach, Doubtful Sound, enclosed by a line—
+
+- (a) commencing at Espinosa Point at 45º18.86ʹS and 167º00.45ʹE; then
+- (b) proceeding in a straight line in a north-westerly direction to Quintano Point on Secretary Island at 45º18.16ʹS and 166º58.57ʹE; then
+- (c) proceeding in a straight line in an easterly direction to Omapere Rock at 45º18.17ʹS and 166º59.72ʹE; then
+- (d) proceeding in a straight line in a north-easterly direction to Common Head on Secretary Island at 45º17.87ʹS and 167º00.16ʹE; then
+- (e) proceeding in a straight line in an easterly direction to an unnamed point at 45º17.73ʹS and 167º01.82ʹE; then
+- (f) proceeding in a straight line in a south-westerly direction to an unnamed point at 45º18.12ʹS and 167º01.49ʹE; then
+- (g) proceeding in a generally westerly direction along the mean high-water mark to the point of commencement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5D: inserted, on 1 October 2013, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/330-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2013 (SR 2013/330).
+
+</details>
+
 <a id="DLM146313"></a>
 
 #### 6 Taking and possession of red coral prohibited
@@ -615,7 +638,7 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 
 #### 7 Offences and penalties
 
-(1) A person commits an offence and is liable on conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 3A(1)](#DLM146176), [4(7)](#DLM146180), [4AA(5)](#DLM146190), [4AAB(3)](#DLM146193) or (4), [4A](#DLM146195), [5(1A) or (3)](#DLM146198), [5A](#DLM146302), [5AA(1)(a) or (2)](#DLM146305), [5B(2)](#DLM146310), [5C](#DLM1089619), or [6](#DLM146313).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 3A(1)](#DLM146176), [4(7)](#DLM146180), [4AA(5)](#DLM146190), [4AAB(3)](#DLM146193) or (4), [4A](#DLM146195), [5(1A) or (3)](#DLM146198), [5A](#DLM146302), [5AA(1)(a) or (2)](#DLM146305), [5B(2)](#DLM146310), [5C](#DLM1089619), [5D](#DLM5656906), or [6](#DLM146313).
 
 (2) A person commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of [regulations 4(8)](#DLM146180), [4AA(6)](#DLM146190), [4AAC(1)](#DLM1659700), [5(1B) or (4)](#DLM146198), [5AA(3)](#DLM146305), or [5B(3)](#DLM146310).
 
@@ -627,14 +650,21 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 
 - (a) not more than 15 rock lobster are possessed; and
 - (b) the daily limit for rock lobster specified in [regulation 4AA(2)](#DLM146190) was not exceeded; and
-- (c) not more than 3 of the rock lobster possessed were taken from within the internal waters of Fiordland; and
-- (d) the rock lobster are held in containers or bags that—
+- (c) not more than 3 of the rock lobster possessed were taken from within the waters of Milford Sound, as described in item 15 of the [Schedule](#DLM146323); and
+- (d) in the case of rock lobster held on board or landed from a vessel, including rock lobster removed from any holding pot, the rock lobster are held in containers or bags that—
   - (i) contain only rock lobster taken on a single day; and
   - (ii) are clearly labelled to record—
     - (A) the individual fisher's full name; and
     - (B) the date on which that fisher took the rock lobster; and
     - (C) the number of rock lobster held in the container or bag; and
-    - (D) the number of those rock lobster (if any) taken from within the internal waters of Fiordland.
+    - (D) the number of those rock lobster (if any) taken from within the waters of Milford Sound, as described in item 15 of the Schedule; and
+- (e) in the case of rock lobster held temporarily in a holding pot at sea, the fisher maintains, and is able to immediately produce upon the request of a fishery officer, a legible written record containing the following information:
+  - (i) the individual fisher's full name:
+  - (ii) the date on which the fisher took the rock lobster:
+  - (iii) the number of rock lobster held in each rock lobster holding pot, including the number of rock lobster taken from within the waters of Milford Sound, as described in item 15 of the [Schedule](#DLM146323):
+  - (iv) the Global Positioning System (GPS) co-ordinates or physical location of each rock lobster holding pot:
+  - (v) the date on which the fisher removed rock lobster from each rock lobster holding pot:
+  - (vi) the number of rock lobster removed from each rock lobster holding pot.
 
 (6) Despite subclause (4), any fish taken in accordance with [regulation 4AA](#DLM146190) must, for the purposes of the subclause (3) defence, be included in the total number of fish possessed.
 
@@ -643,6 +673,7 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 <details><summary>Amendment history</summary>
 
 - Regulation 7: substituted, on 1 October 2001, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 7(1): amended, on 1 October 2013, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/330-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2013 (SR 2013/330).
 - Regulation 7(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 7(1): amended, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/251-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2009 (SR 2009/251).
 - Regulation 7(1): amended, on 30 June 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/177-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/177).
@@ -654,6 +685,10 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 - Regulation 7(2): amended, on 30 June 2005, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
 - Regulation 7(4): added, on 30 June 2005, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
 - Regulation 7(5): added, on 30 June 2005, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 7(5)(c): amended, on 1 October 2013, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/330-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2013 (SR 2013/330).
+- Regulation 7(5)(d): amended, on 1 October 2013, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/330-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2013 (SR 2013/330).
+- Regulation 7(5)(d)(ii)(D): amended, on 1 October 2013, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/330-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2013 (SR 2013/330).
+- Regulation 7(5)(e): inserted, on 1 October 2013, by [regulation 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/330-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2013 (SR 2013/330).
 - Regulation 7(6): added, on 30 June 2005, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
 - Regulation 7(7): added, on 30 June 2005, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
 
@@ -704,50 +739,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 11 April 1991.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/330-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2013/330)
 
 [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/51-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2012/51)
 
