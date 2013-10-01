@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 October 2013
 
 Paul Reeves, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -88,14 +88,6 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (a) any person who takes any fish, aquatic life, or seaweed for the purposes of sale:
 - (b) any person who is engaged in any capacity on a New Zealand fishing vessel:
 - (c) any person who has a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Fisheries Act 1996 entitling the person to take any species or class of fish, aquatic life, or seaweed
-
-**consumer pack** means a container which—
-
-- (a) contains only whole rock lobsters or whole rock lobster tails; and
-- (b) does not exceed 1 kg in net weight; and
-- (c) when sold, is sealed with an unbroken seal; and
-- (d) is inscribed with the words “Crayfish Consumer Pack”, “Crayfish (Tails) Consumer Pack”, “Rock Lobster Consumer Pack”, or “Rock Lobster (Tails) Consumer Pack”, as the case may be, and the name of the proprietor of the licensed fish receiver's premises, the location of the licensed fish receiver's premises, and the net weight of the rock lobster or rock lobster tails in the pack; and
-- (e) is packed at a licensed fish receiver's premises
 
 **Cooks turban** means the shellfish *Cookia sulcata*
 
@@ -181,10 +173,7 @@ and in relation to any permit holder during the period when the permit holder is
 - (c) in relation to any scallop or queen scallop, the greatest diameter of the shell:
 - (d) in relation to any paua (including any virgin paua), the greatest overall length of the shell measured on a plane parallel to the ventral surface of the paua
 
-**licensed fish receiver's premises** means premises—
-
-- (a) situated in Otago; and
-- (b) the proprietor of which is the holder of a fish receiver's licence granted under the [Fisheries (Licensed Fish Receivers) Regulations 1997](../1997/291-fisheries-licensed-fish-receivers-regulations-1997.md#DLM241426)
+**licensed fish receiver** means a holder of a fish receiver licence granted under the [Fisheries (Licensed Fish Receivers) Regulations 1997](../1997/291-fisheries-licensed-fish-receivers-regulations-1997.md#DLM241426)
 
 **limpet** means a shellfish of the genus *Cellana* or *Notoacmea*
 
@@ -212,9 +201,7 @@ and in relation to any permit holder during the period when the permit holder is
 
 **open season** means that period of a year not prescribed as a closed season
 
-**Otago Concession Area** means those waters lying seaward of the mean high-water mark between a straight line drawn from the Waitaki River South Head Aero Beacon (at 44°56.1′S and 171°08′E) on a true compass bearing of 135°; and a straight line drawn from Nugget Point Lighthouse (at 46°27′S and 169°49′E) on a true compass bearing of 135°; and within New Zealand fisheries waters
-
-**Otago Concession Buffer Zone** means the waters of the sea lying seaward of the mean high-water mark between a straight line drawn from Nugget Point Lighthouse (at 46°27′S and 169°49′E) on a true compass bearing of 135°; and a straight line drawn from Long Point (at 46°34.1′S and 169°34.1′E) on a true compass bearing of 135°
+**Otago Region** means the Otago Region as constituted by the Local Government (Otago Region) Reorganisation Order 1989 (13 June 1989) 99 *New Zealand Gazette* 2408
 
 **otter board** means any device, including a paravane, used or capable of being used to keep a net or a trawl net open
 
@@ -230,11 +217,13 @@ and in relation to any permit holder during the period when the permit holder is
 
 **pipi** means the shellfish *Paphies australis*
 
-**place or port of domicile**, in relation to any fishing vessel, means the place or port at which the vessel is based and from which fishing is substantially carried out, as specified in the fishing permit for the time being in force in respect of the vessel; and **domiciled** has a corresponding meaning
-
 **place or port of registry**, in relation to a registered fishing vessel, means the place or port at which the fishing vessel is registered pursuant to [section 103](../../../act/public/1996/88-fisheries-act-1996.md#DLM396970) or [section 105](../../../act/public/1996/88-fisheries-act-1996.md#DLM396982) of the Act
 
+**point of consumption** means the point in time when a rock lobster or rock lobster tail is being prepared for consumption, and excludes any time the rock lobster or rock lobster tail is stored in a refrigerator or other storage device prior to being prepared for consumption
+
 **queen scallop** means the mollusc *Chlamys delicatula*
+
+**quota management area CRA7** means quota management area CRA7—Otago as defined in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996
 
 **red coral** means a hydrocoral of the order *Stylasterina*
 
@@ -322,8 +311,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **commercial fisher**: inserted, on 1 October 2001, by [regulation 3(3)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **commercial fisherman**: revoked, on 1 October 2001, by [regulation 3(3)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **conger eel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
-- Regulation 2(1) **consumer pack** paragraph (d): amended, on 27 June 2003, by [regulation 3(1)](../2003/142-fisheries-south-east-area-commercial-fishing-amendment-regulations-2003.md#DLM193736) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/142).
-- Regulation 2(1) **consumer pack** paragraph (e): amended, on 27 June 2003, by [regulation 3(2)](../2003/142-fisheries-south-east-area-commercial-fishing-amendment-regulations-2003.md#DLM193736) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/142).
+- Regulation 2(1) **consumer pack**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 2(1) **durvillea**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **East Otago taiapure**: inserted, on 1 October 2010, by [regulation 4](../2010/298-fisheries-south-east-area-commercial-fishing-amendment-regulations-2010.md#DLM3188607) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2010 (SR 2010/298).
 - Regulation 2(1) **ecklonia radiata**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
@@ -339,7 +327,8 @@ but does not include a Danish seine net
 - Regulation 2(1) **leatherjacket**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **lessonia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **licensed fish packing house**: revoked, on 27 June 2003, by [regulation 3(3)](../2003/142-fisheries-south-east-area-commercial-fishing-amendment-regulations-2003.md#DLM193736) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/142).
-- Regulation 2(1) **licensed fish receiver's premises**: inserted, on 27 June 2003, by [regulation 3(3)](../2003/142-fisheries-south-east-area-commercial-fishing-amendment-regulations-2003.md#DLM193736) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/142).
+- Regulation 2(1) **licensed fish receiver**: inserted, on 1 October 2013, by [regulation 4(2)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
+- Regulation 2(1) **licensed fish receiver's premises**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 2(1) **long-finned eel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **low headline height trawl net**: inserted, on 1 October 2008, by [regulation 4](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563907) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
 - Regulation 2(1) **macrocystis**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
@@ -348,11 +337,17 @@ but does not include a Danish seine net
 - Regulation 2(1) **male short-finned eel migration area**: amended, on 14 January 2005, by [regulation 6](../2004/439-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2004.md#DLM304197) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2004 (SR 2004/439).
 - Regulation 2(1) **measuring device**: amended, on 1 October 2001, by [regulation 3(4)(b)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **mud crab**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 2(1) **Otago Concession Area**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
+- Regulation 2(1) **Otago Concession Buffer Zone**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
+- Regulation 2(1) **Otago Region**: inserted, on 1 October 2013, by [regulation 4(2)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 2(1) **oyster**: amended, on 1 October 1994, by regulation 2 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1994/174).
 - Regulation 2(1) **pilchard**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 2(1) **place or port of domicile**: revoked, on 1 October 2013, by [regulation 4(1)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 2(1) **place or port of registry**: amended, on 1 October 2001, by [regulation 3(4)(c)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 2(1) **point of consumption**: inserted, on 1 October 2013, by [regulation 4(2)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 2(1) **porphyra**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **pterocladia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 2(1) **quota management area CRA7** : inserted, on 1 October 2013, by [regulation 4(2)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 2(1) **rat tail**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **ray's bream**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **saury**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
@@ -966,32 +961,24 @@ No commercial fisher shall take any fish from, or have in possession any fish ta
 
 <a id="DLM110372"></a>
 
-#### 6 Special provisions relating to taking of rock lobster from Otago Concession Area
+#### 6 Special provisions relating to taking of rock lobster from quota management area CRA7
 
-(1) Notwithstanding [regulation 37(1)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to [regulation 41](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77080) of those regulations, a commercial fisher may take and be in possession of an undersize rock lobster or the tail of an undersize rock lobster provided that—
+(1) Despite [regulation 37](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to [regulation 41](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77080) of those regulations, any person authorised to take rock lobster from quota management area CRA7 may take or be in possession of or sell to a licensed fish receiver an undersize rock lobster, or undersize rock lobster tail, if—
 
-- (a) the lobster is taken from the Otago Concession Area during the period commencing with 21 June in any year and ending with 19 November in the same year (both days inclusive); and
+- (a) the lobster is taken from quota management area CRA7; and
 - (b) the length of the tail of the lobster is not less than 127 mm; and
-- (c) the fishing vessel used in taking the lobster is registered at Dunedin and domiciled at a port or place within the Otago Concession Area; and
-- (d) the lobster is, or is to be, landed at that port or place of domicile; and
-- (e) the lobster is, or is to be, delivered untailed and unprocessed to a licensed fish receiver's premises.
+- (c) the lobster is, or, if on board a fishing vessel, is to be, landed at a point lying within quota management area CRA7; and
+- (d) the rock lobster is, or, if on board a fishing vessel, is to be, delivered and sold to a licensed fish receiver—
+  - (i) within the Otago Region; or
+  - (ii) outside the Otago Region, subject to the licensed fish receiver being approved by the chief executive under subclause (2) in accordance with the relevant conditions of any approval.
 
-(2) *\[Revoked\]*
+(2) The chief executive may, subject to any conditions the chief executive thinks fit, approve in writing any licensed fish receiver outside the Otago Region as a point to which rock lobster or rock lobster tails taken pursuant to subclause (1) may be delivered and sold.
 
 (3) In subclause (1), a reference to an undersize rock lobster is a reference to a rock lobster that is undersize according to the provisions of [regulation 37](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001.
 
-(4) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6: substituted, on 1 June 1988, by regulation 3 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1988/105).
-- Regulation 6(1): amended, on 1 October 2001, by [regulation 4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
-- Regulation 6(1): amended, on 1 October 2001, by [regulation 12](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84042) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
-- Regulation 6(1)(a): amended, on 22 April 1993, by regulation 2 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1993/48).
-- Regulation 6(1)(e): amended, on 27 June 2003, by [regulation 4](../2003/142-fisheries-south-east-area-commercial-fishing-amendment-regulations-2003.md#DLM193739) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/142).
-- Regulation 6(2): revoked, on 1 October 1992, by regulation 4 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1992/116).
-- Regulation 6(3): amended, on 1 October 2001, by [regulation 12](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84042) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
-- Regulation 6(4): revoked, on 1 October 1992, by regulation 4 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1992/116).
+- Regulation 6: replaced, on 1 October 2013, by [regulation 5](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544716) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 
 </details>
 
@@ -1037,23 +1024,37 @@ No commercial fisher shall take any fish from, or have in possession any fish ta
 
 <a id="DLM110384"></a>
 
-#### 7 Processing and sale of Otago Concession Area rock lobster
+#### 7 Processing and sale of quota management area CRA7 rock lobster
 
-Notwithstanding [regulation 37](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77074) of the Fisheries (Commercial Fishing) Regulations 2001, but subject to [regulation 41](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77080) of those regulations, a person may sell or possess for sale or process for sale undersize rock lobster taken in accordance with [regulation 6(1)](#DLM110372) provided that—
+(1) Any person who sells, possesses, or processes any rock lobster or rock lobster tail under [regulation 6](#DLM110372) must ensure that, except as otherwise authorised by these regulations,—
 
 - (a) no rock lobster is tailed or processed unless it is alive immediately before tailing or processing commences:
-- (b) all tailing and processing is carried out in a licensed fish receiver's premises:
-- (c) any rock lobster or rock lobster tail intended for export is packed in a container which is sealed under the direction of a fishery officer:
-- (d) prior to the removal from the licensed fish receiver's premises of any container containing any rock lobster or rock lobster tail intended for export, the exporter of the rock lobster or rock lobster tail has, in writing, given the District Compliance Manager, Ministry of Fisheries, Dunedin, full particulars relating to the intended transport and storage of the rock lobster or rock lobster tail between the licensed fish receiver's premises and the ship or aircraft on which they are exported from New Zealand:
-- (e) every rock lobster or rock lobster tail that is intended for sale in New Zealand is packed into a consumer pack.
+- (b) all tailing and processing of rock lobster, or rock lobster tail, is carried out by a licensed fish receiver:
+- (c) every rock lobster or rock lobster tail that is intended for export is—
+  - (i) exported directly from a licensed fish receiver; or
+  - (ii) delivered to an export transhipment point approved by the chief executive under subclause (2) in accordance with the relevant conditions of any approval:
+- (d) every rock lobster or rock lobster tail that is intended for sale in New Zealand must be tagged or labelled, and the tag or label must—
+  - (i) be attached by a licensed fish receiver prior to the removal of the rock lobster from the licensed fish receiver's premises for the purpose of sale; and
+  - (ii) be secure and cannot be reused; and
+  - (iii) clearly show that the rock lobster was taken from quota management area CRA7; and
+  - (iv) clearly show a unique numerical or alphabetical identifier (or both) for each rock lobster.
+
+(2) The chief executive may, subject to any conditions the chief executive thinks fit, approve in writing any premises or point within New Zealand as an export transhipment point to which rock lobster or rock lobster tails taken under [regulation 6(1)](#DLM110372) may be sent by a licensed fish receiver.
+
+(3) Any licensed fish receiver that processes rock lobster or rock lobster tail that is intended for sale in New Zealand must keep and maintain records detailing—
+
+- (a) the unique numerical or alphabetical identifier (or both) of the tag or label attached to each rock lobster or rock lobster tail; and
+- (b) the name and address of the person buying or otherwise acquiring each individually tagged or labelled rock lobster or rock lobster tail; and
+- (c) the sales invoice number for each individually tagged or labelled rock lobster or rock lobster tail.
+
+(4) No person may sell or possess rock lobster or rock lobster tail that is not tagged or labelled in accordance with regulation 7(1)(d), and that is intended for sale in New Zealand, unless the rock lobster or rock lobster tail is—
+
+- (a) in the process of being taken under [regulation 6(1)](#DLM110372) and has not yet reached a licensed fish receiver for tagging or labelling in accordance with regulation 7(1)(d); or
+- (b) at the point of consumption.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7: amended, on 1 October 2001, by [regulation 12](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84042) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
-- Regulation 7: amended, on 1 June 1988, by regulation 4 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1988/105).
-- Regulation 7(b): amended, on 27 June 2003, by [regulation 5](../2003/142-fisheries-south-east-area-commercial-fishing-amendment-regulations-2003.md#DLM193739) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/142).
-- Regulation 7(d): amended, on 27 June 2003, by [regulation 5](../2003/142-fisheries-south-east-area-commercial-fishing-amendment-regulations-2003.md#DLM193739) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2003 (SR 2003/142).
-- Regulation 7(d): amended, on 1 October 2001, by [regulation 5](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84033) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 7: replaced, on 1 October 2013, by [regulation 6](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544718) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 
 </details>
 
@@ -1061,11 +1062,12 @@ Notwithstanding [regulation 37](../2001/253-fisheries-commercial-fishing-regulat
 
 #### 7A Taking, possession, processing, and sale of certain rock lobster prohibited
 
-Notwithstanding regulation 41(1)(g) of the Fisheries (Commercial Fishing) Regulations 2001, a rock lobster taken from the Otago Concession Area in accordance with [regulation 6(1)](#DLM110372) may be taken, possessed, processed, or sold, notwithstanding that the calcified bar or any part of the exoskeleton (the outer shell of the tail) of the second abdominal segment of the rock lobster is fractured, or that any part of any primary pleural spine of the second abdominal segment is broken, provided that the rock lobster is in such a state that its tail can be properly measured as required under these regulations.
+Notwithstanding [regulation 41(1)(g)](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77080) of the Fisheries (Commercial Fishing) Regulations 2001, a rock lobster taken from the quota management area CRA7 in accordance with [regulation 6(1)](#DLM110372) may be taken, possessed, processed, or sold, notwithstanding that the calcified bar or any part of the exoskeleton (the outer shell of the tail) of the second abdominal segment of the rock lobster is fractured, or that any part of any primary pleural spine of the second abdominal segment is broken, provided that the rock lobster is in such a state that its tail can be properly measured as required under these regulations.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7A: inserted, on 1 June 1988, by regulation 5 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1988/105).
+- Regulation 7A: amended, on 1 October 2013, by [regulation 8(1)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544721) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 7A: amended, on 1 October 2001, by [regulation 12](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84042) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 
 </details>
@@ -1074,38 +1076,25 @@ Notwithstanding regulation 41(1)(g) of the Fisheries (Commercial Fishing) Regula
 
 #### 8 Closed season for rock lobster
 
-No commercial fisher shall—
-
-- (a) take any rock lobster from the waters of the Otago Concession Area; or
-- (b) be in possession of any rock lobster taken from those waters; or
-- (c) fish using any rock lobster pot in those waters—
-
-during the period commencing on 20 November in any year and ending with 31 May in the next year (both days inclusive).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8: substituted, on 31 March 1994, by regulation 2 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1994/28).
-- Regulation 8: amended, on 1 October 2009, by [regulation 4](../2009/250-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2288544) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/250).
-- Regulation 8: amended, on 1 October 2001, by [regulation 4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 8: revoked, on 1 October 2013, by [regulation 7](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544720) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM110397"></a>
 
 #### 8A Rock lobster fishing prohibited in Otago Concession Buffer Zone
 
-No commercial fisher shall—
-
-- (a) take any rock lobster from the waters of the Otago Concession Buffer Zone; or
-- (b) be in possession of any rock lobster taken from those waters; or
-- (c) fish using any rock lobster pot in those waters.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8A: inserted, on 31 March 1994, by regulation 2 of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1994/28).
-- Regulation 8A: amended, on 1 October 2001, by [regulation 4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 8A: revoked, on 1 October 2013, by [regulation 7](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544720) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM110700"></a>
 
@@ -1127,10 +1116,11 @@ No commercial fisher may—
 
 #### 9 Tailing at sea permitted in specified area
 
-Notwithstanding [regulation 42](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77081) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to tailing of rock lobsters, it shall be lawful for the holder of a current southern rock lobster controlled fishery licence to tail at sea in the uncooked state any rock lobster lawfully taken from that part of the sea lying seaward of the mean high-water mark south of the Otago Concession Buffer Zone.
+Notwithstanding [regulation 42](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77081) of the Fisheries (Commercial Fishing) Regulations 2001 or any other regulations made pursuant to the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the Act relating to tailing of rock lobsters, it shall be lawful for the holder of a current southern rock lobster controlled fishery licence to tail at sea in the uncooked state any rock lobster lawfully taken from that part of the sea lying seaward of the mean high-water mark south of quota management area CRA7.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9: amended, on 1 October 2013, by [regulation 8(2)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544721) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 9: amended, on 1 October 2001, by [regulation 6](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84034) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 9: amended, on 1 October 2001, by [regulation 12](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84042) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 
@@ -1751,18 +1741,21 @@ No commercial fisher may—
 
 #### 12 Offences
 
-(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3(3)](#DLM110319), [3E](#DLM110338), [3F,](#DLM1092701) [4B(4)](#DLM110348), [7(e)](#DLM110384), [10AA](#DLM110714), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3(3)](#DLM110319), [3E](#DLM110338), [3F,](#DLM1092701) [4B(4)](#DLM110348), [7(1)(c)](#DLM110384), 7(1)(d), [10AA](#DLM110714), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
 
-(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1)](#DLM110319), [(2)](#DLM110319), or [(4)](#DLM110319), [3A](#DLM110324), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355), [5](#DLM110358), [5AAA](#DLM1659915), [5AAC](#DLM1659917), [5A](#DLM110365), [5B](#DLM110368), [6](#DLM110372), [6A](#DLM110380), [7(a) to (d)](#DLM110384), [7A](#DLM110391), [8](#DLM110394) to [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [10BA](#DLM3296139), [10E](#DLM3296142), [11A](#DLM110737), [11D to 11F](#DLM110763), [11H(2)](#DLM110779) and [(3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), or [11Q](#DLM111046).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1)](#DLM110319), [(2)](#DLM110319), or [(4)](#DLM110319), [3A](#DLM110324), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355), [5](#DLM110358), [5AAA](#DLM1659915), [5AAC](#DLM1659917), [5A](#DLM110365), [5B](#DLM110368), [6](#DLM110372), [6A](#DLM110380), [7(1)(a)](#DLM110384) and 7(1)(b), [7A](#DLM110391), [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [10BA](#DLM3296139), [10E](#DLM3296142), [11A](#DLM110737), [11D to 11F](#DLM110763), [11H(2) and (3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), or [11Q](#DLM111046).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12: substituted, on 1 October 2001, by [regulation 11](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84040) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 12(1): amended, on 1 October 2013, by [regulation 8(3)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544721) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 12(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 12(1): amended, on 1 June 2009, by [regulation 9(1)(a)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 12(1): amended, on 1 June 2009, by [regulation 9(1)(b)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 12(1): amended, on 20 November 2008, by [regulation 7](../2008/407-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2008.md#DLM1689212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2008 (SR 2008/407).
 - Regulation 12(1): amended, on 1 October 2007, by [regulation 6](../2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md#DLM972127) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2007 (SR 2007/249).
+- Regulation 12(2): amended, on 1 October 2013, by [regulation 8(4)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544721) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
+- Regulation 12(2): amended, on 1 October 2013, by [regulation 8(5)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544721) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 12(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 12(2): amended, on 1 October 2010, by [regulation 8](../2010/298-fisheries-south-east-area-commercial-fishing-amendment-regulations-2010.md#DLM3188620) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2010 (SR 2010/298).
 - Regulation 12(2): amended, on 1 June 2009, by [regulation 9(2)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
@@ -1792,50 +1785,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 4 September 1986.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544700) (SR 2013/327)
 
 [Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2012](../2012/50-fisheries-south-east-area-commercial-fishing-amendment-regulations-2012.md#DLM4362193) (SR 2012/50)
 
@@ -1844,8 +1810,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011
 Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-fisheries-regulations-revocation-order-2011.md#DLM3643203)
 
 [Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2010](../2010/298-fisheries-south-east-area-commercial-fishing-amendment-regulations-2010.md#DLM3188600) (SR 2010/298)
-
-[Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2009](../2009/250-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2288537) (SR 2009/250)
 
 [Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947200) (SR 2009/103)
 
@@ -1889,13 +1853,9 @@ Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 19
 
 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1994/174)
 
-Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1994/28)
-
 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 15 (SR 1993/355)
 
 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/282)
-
-Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 13 (SR 1993/48)
 
 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1992/116)
 
