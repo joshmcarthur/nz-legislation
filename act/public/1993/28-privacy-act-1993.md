@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2013
+**Version as at:** 3 October 2013
 
 **Assent:** 17 May 1993
 
@@ -4182,6 +4182,28 @@ The income of the Commissioner shall be exempt from income tax.
 
 Documents held by local authorities and containing authorities for the carrying out of any work for or in connection with the construction, alteration, demolition, or removal of a building, where the authority was granted under any bylaw made under the authority of [section 684(1)(22)](../1974/66-local-government-act-1974.md#DLM423807) of the Local Government Act 1974 or any equivalent provision of any former enactment.
 
+<a id="DLM5658600"></a>
+
+## Schedule 2A Approved information sharing agreements
+
+[ss 96L(3)](#DLM5060452), [96Z](#DLM5060474)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A: inserted, on 3 October 2013, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
+
+</details>
+
+| **Name of agreement** | **Public service(s) to be facilitated by agreement** | **Internet address where copy of agreement can be accessed** | **Lead agency for agreement** | **Description of personal information or type of personal information to be shared under agreement** |
+| --- | --- | --- | --- | --- |
+| Supply of Adult Passport Information for the Purpose of Locating Overseas-Based Student Loan Borrowers who are in Default of their Repayment Obligations and Child Support Liable Parents Living Overseas who are in Default of their Repayment and Contact Obligations Information Sharing Agreement | - (a) Inland Revenue collecting student loan debt (inclusive of core assessment, penalties, and interest):<br>- (b) Inland Revenue collecting child support liable parent debt (inclusive of core assessments and penalties):<br>- (c) Inland Revenue advising overseas-based borrowers of their student loan obligations and entitlements, and requiring compliance with those obligations:<br>- (d) Inland Revenue advising liable parents living overseas of their child support payment obligations and entitlements, and requiring compliance with those obligations. | http://www.ird.govt.nz | Inland Revenue | - (a) first name(s)<br>- (b) surname<br>- (c) date of birth<br>- (d) passport number<br>- (e) personal telephone number<br>- (f) work telephone number<br>- (g) mobile telephone number<br>- (h) home address<br>- (i) passport delivery address<br>- (j) email address |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A: amended, on 3 October 2013, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/374-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md) of the Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affairs) Order 2013 (SR 2013/374).
+
+</details>
+
 <a id="DLM298748"></a>
 
 ## Schedule 3 Information matching provisions
@@ -4716,6 +4738,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affairs) Order 2013 (SR 2013/374): [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/374-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
