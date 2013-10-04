@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 4 October 2013
 
 **Assent:** 22 July 1991
 
@@ -3854,7 +3854,7 @@ where—
 
 (3) Every person who commits an offence against [section 100(3)](#DLM5227231) is liable on conviction to a fine not exceeding $3,000.
 
-(3A) Every person who commits an offence against [section 100(3A)](#DLM5227231) is liable on summary conviction to a fine not exceeding $800,000.
+(3A) Every person who commits an offence against [section 100(3A)](#DLM5227231) is liable on conviction to a fine not exceeding $800,000.
 
 (4) A court may sentence any person who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002, with all necessary modifications, apply accordingly.
 
@@ -3873,6 +3873,7 @@ where—
 - Section 101(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 101(3): amended, on 24 May 2013, by [section 54(3)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 101(3A): inserted, on 24 May 2013, by [section 54(4)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756297) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101(3A): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Section 101(4): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
@@ -3929,12 +3930,12 @@ In [sections 101B](#DLM5237809) and [101C](#DLM5237810),—
 
 (3) In prosecuting an offence against subsection (2), it is not necessary for the prosecution to prove that the person intended to commit the offence.
 
-(4) A person who commits an offence against subsection (1) is liable on summary conviction,—
+(4) A person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $50,000:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
-(5) A person who commits an offence against subsection (2) is liable on summary conviction to a fine not exceeding $10,000.
+(5) A person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $10,000.
 
 (6) For the purposes of subsection (2), the chief executive may specify a non-interference zone by notice published in a fortnightly edition of the *New Zealand Notices to Mariners* (under Part 25 of the Maritime Rules).
 
@@ -3952,6 +3953,8 @@ In [sections 101B](#DLM5237809) and [101C](#DLM5237810),—
 <details><summary>Amendment history</summary>
 
 - Section 101B: inserted, on 24 May 2013, by [section 55](../2013/14-crown-minerals-amendment-act-2013.md#DLM5137916) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 101B(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 101B(5): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -4922,6 +4925,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 [Crown Minerals Amendment Act 2013](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756102) (2013 No 14)
 
