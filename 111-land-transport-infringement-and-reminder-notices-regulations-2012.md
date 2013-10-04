@@ -10,7 +10,9 @@ gazetted: "2012-06-07"
 
 # Land Transport (Infringement and Reminder Notices) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/111/en/2012-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/111/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 October 2013
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 5th day of June 2012
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Transport.
 
 Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -337,7 +345,7 @@ If there is anything in these notes you do not understand, you should consult a 
 
 ###### Defences relating to moving vehicle offences and special vehicle lane offences
 
-- (7) You have a defence if another person has, by virtue of an order under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
+- (7) You have a defence if another person has, by virtue of an order under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
 - (8) Where the acts or omissions of another person are presumed to be yours (as set out in paragraph 6), you may have a complete defence (in addition to those indicated in paragraphs 2 and 7) to any proceedings against you for the moving vehicle offence or the special vehicle lane offence if you prove that,—
   - (a) at the time the alleged offence was committed,—
     - (i) you were not lawfully entitled to possession of the vehicle (either jointly with any other person or as an individual); or
@@ -352,6 +360,12 @@ If there is anything in these notes you do not understand, you should consult a 
 If you do not request a hearing and you do not pay the infringement fee (including any towage fees) within 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
 **Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM4506520"></a>
 
@@ -617,7 +631,7 @@ If there is anything in these notes you do not understand, you should consult a 
 
 ###### Defences related to stationary vehicle offences
 
-- (7) You have a defence if you prove another person has, by virtue of an order under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
+- (7) You have a defence if you prove another person has, by virtue of an order under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
 - (8) Where the acts or omissions of another person are presumed to be yours (as set out in paragraph 6), you may have a complete defence (in addition to those indicated in paragraphs 2 and 7) to any proceedings against you for the stationary vehicle offence if you prove that—
   - (a) at the time the alleged offence was committed,—
     - (i) you were not lawfully entitled to possession of the vehicle (either jointly with any other person or as an individual); or
@@ -632,6 +646,12 @@ If there is anything in these notes you do not understand, you should consult a 
 If you do not request a hearing and you do not pay the infringement fee (including any towage fees) within 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
 **Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM4506531"></a>
 
@@ -778,7 +798,7 @@ If there is anything in these notes you do not understand, you should consult a 
 
 ###### Defences relating to moving vehicle offences and special vehicle lane offences
 
-- (7) You have a defence if another person has, by virtue of an order under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
+- (7) You have a defence if another person has, by virtue of an order under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
 - (8) Where the acts or omissions of another person are presumed to be yours (as set out in paragraph 6) you may have a complete defence (in addition to those indicated in paragraphs 2 and 7) to any proceedings against you for the moving vehicle offence or the special vehicle lane offence if you prove that,—
   - (a) at the time the alleged offence was committed,—
     - (i) you were not lawfully entitled to possession of the vehicle (either jointly with another person or as an individual); or
@@ -798,7 +818,7 @@ If there is anything in these notes you do not understand, you should consult a 
 
 ###### Defences relating to stationary vehicle offences
 
-- (11) You have a defence if you prove another person has, by virtue of an order under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
+- (11) You have a defence if you prove another person has, by virtue of an order under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
 - (12) Where the acts or omissions of another person are presumed to be yours (as set out in paragraph 10), you may have a complete defence (in addition to those indicated in paragraphs 2 and 11) to any proceedings against you for the stationary vehicle offence if you prove that,—
   - (a) at the time the alleged offence was committed,—
     - (i) you were not lawfully entitled to possession of the vehicle (either jointly with any other person or as an individual); or
@@ -813,6 +833,12 @@ If there is anything in these notes you do not understand, you should consult a 
 If you do not request a hearing and you do not pay the infringement fee or the amount of the infringement fee remaining unpaid (including any towage fees) within 28 days after the service of this notice, you will become liable to pay a fine and court costs.
 
 **Note**: All payments, queries, and correspondence regarding this notice must be directed to the enforcement authority at the address shown on the front of this notice. When writing, please include the date of the alleged infringement offence, the reminder notice number, the vehicle registration number (if shown on the front of this form), and your address for replies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM4506524"></a>
 
@@ -1176,7 +1202,7 @@ If there is anything in these notes you do not understand, you should consult a 
 
 ###### Defences relating to special vehicle lane offences
 
-- (7) You have a defence if another person has, by virtue of an order under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
+- (7) You have a defence if another person has, by virtue of an order under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
 - (8) Where the acts or omissions of another person are presumed to be yours (as set out in paragraph 6), you may have a complete defence (in addition to those indicated in paragraphs 2 and 7) to any proceedings against you for the special vehicle lane offence if you prove that—
   - (a) at the time the alleged offence was committed,—
     - (i) you were not lawfully entitled to possession of the vehicle (either jointly with another person or as an individual); or
@@ -1192,18 +1218,32 @@ If you do not request a hearing and you do not pay the infringement fee (includi
 
 **Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM4506713"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 August 2012, prescribe infringement notices and reminder notices for the purpose of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612). The notices are updated to reflect changes to the Land Transport Act 1998 and the infringement offence provisions in the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), and to reflect the new [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800). The regulations replace the [Land Transport (Infringement and Reminder Notices) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md).
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 7 June 2012.
 
-These regulations are administered by the Ministry of Transport.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Land Transport (Infringement and Reminder Notices) Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
