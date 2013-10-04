@@ -9,11 +9,17 @@ assent: "2012-03-26"
 
 # Southland District Council (Stewart Island/Rakiura Visitor Levy) Empowering Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2012/1-southland-district-council-stewart-island-rakiura-visitor-levy-empowering-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2012/1-southland-district-council-stewart-island-rakiura-visitor-levy-empowering-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2012/1-southland-district-council-stewart-island-rakiura-visitor-levy-empowering-act.md) · [Official version](https://www.legislation.govt.nz/act/local/2012/1/en/2012-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2012/1-southland-district-council-stewart-island-rakiura-visitor-levy-empowering-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2012/1-southland-district-council-stewart-island-rakiura-visitor-levy-empowering-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2012/1-southland-district-council-stewart-island-rakiura-visitor-levy-empowering-act.md) · [Official version](https://www.legislation.govt.nz/act/local/2012/1/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 October 2013
 
 **Assent:** 26 March 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -136,7 +142,7 @@ Levies collected under this Act and revenue collected by an approved operator—
 
 (2) A person who is alleged to have committed an infringement offence may either—
 
-- (a) be proceeded against under the [Summary Proceedings Act 1957](../../public/1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against by filing a charging document under [section 14](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice under [section 11](#DLM3938530).
 
 (3) If an infringement notice has been issued under [section 11](#DLM3938530), proceedings for the offence to which the notice relates may be commenced in accordance with [section 21](../../public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with all necessary modifications.
@@ -146,6 +152,12 @@ Levies collected under this Act and revenue collected by an approved operator—
 **infringement fee**, in relation to an infringement offence, means the amount prescribed by regulations made under [section 14](#DLM3938533) as the infringement fee for the offence
 
 **infringement offence** means an offence that is declared, by regulations made under [section 14](#DLM3938533), to be an infringement offence for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2)(a): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3938527"></a>
 
@@ -224,18 +236,22 @@ All infringement fees paid in respect of infringement offences must be paid to t
 The Governor-General may from time to time, by Order in Council, make regulations—
 
 - (a) setting the infringement fee for each infringement offence, which must be not less than $150 or more than $500:
-- (b) prescribing the form of the notice given under [section 8](#DLM3938527).
+- (b) prescribing the form of the notice given under [section 11](#DLM3938530).
 
-**Legislative history**
+**Reprints notes**
 
-2010-05-26 Introduction (Bill 159–1)
+### 1 General
 
-2010-06-16 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Southland District Council (Stewart Island/Rakiura Visitor Levy) Empowering Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2011-08-16 Reported from Local Government and Environment Committee (Bill 159–2)
+### 2 Legal status
 
-2012-02-29 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2012-03-21 Third reading
+### 3 Editorial and format changes
 
-2012-03-26 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
