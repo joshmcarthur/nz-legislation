@@ -10,7 +10,15 @@ gazetted: "2011-08-25"
 
 # Te Waikoropupū Springs Scenic Reserve Bylaws 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/296/en/2011-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/296/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 October 2013
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These bylaws are administered by the Department of Conservation.
 
 Pursuant to [section 106(3)](../../../act/public/1977/66-reserves-act-1977.md#DLM445028) of the Reserves Act 1977, the Minister of Conservation makes the following bylaws.
 
@@ -235,7 +243,13 @@ A person commits an offence against these bylaws if the person breaches or fails
 
 #### 20 Penalties
 
-A person who commits an offence against these bylaws is liable, on summary conviction, to the penalty specified in [section 104(c)](../../../act/public/1977/66-reserves-act-1977.md#DLM445020) of the Reserves Act 1977.
+A person who commits an offence against these bylaws is liable, on conviction, to the penalty specified in [section 104(c)](../../../act/public/1977/66-reserves-act-1977.md#DLM445020) of the Reserves Act 1977.
+
+<details><summary>Amendment history</summary>
+
+- Bylaw 20: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3675354"></a>
 
@@ -257,20 +271,24 @@ Dated at Wellington this 14th day of July 2011.
 
 Kate Wilkinson,<br>Minister of Conservation.
 
-<a id="DLM3675357"></a>
-
-## Explanatory note
-
-*This note is not part of the bylaws, but is intended to indicate their general effect.*
-
-These bylaws revoke and replace the [Pupu Springs Scenic Reserve Bylaws 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md).
-
-One reason for the revocation and replacement is that the Pupu Springs Scenic Reserve was renamed Te Waikoropupū Springs Scenic Reserve in February 2011. The other reason is that Te Waikoropupū Management Plan recommends the prohibition of various activities that are not prohibited by the existing bylaws—for example, camping and lighting fires.
-
-The bylaws come into force 28 days after they are notified in the *Gazette*.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 25 August 2011.
 
-These bylaws are administered by the Department of Conservation.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Te Waikoropupū Springs Scenic Reserve Bylaws 2011 that incorporates all the amendments to those bylaws as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
