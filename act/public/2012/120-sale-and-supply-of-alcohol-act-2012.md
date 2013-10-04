@@ -9,11 +9,19 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2012-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 October 2013
 
 **Assent:** 18 December 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3298,7 +3306,13 @@ Where any person has neglected or omitted to do any act or thing in the precise 
 
 (2) The licensing authority may order the removal into the High Court of any case stated under this section; and on removal the High Court has the same power to adjudicate on the proceedings as the licensing authority had.
 
-(3) The provisions of [section 78](../1957/87-summary-proceedings-act-1957.md#DLM311855) of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, apply to any case stated under this section as if the reference in subsection (3) of that section to either party were a reference to any party to the proceedings before the licensing authority.
+(3) The provisions of [subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, apply to any case stated under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 209(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3339698"></a>
 
@@ -3306,9 +3320,15 @@ Where any person has neglected or omitted to do any act or thing in the precise 
 
 (1) The licensing authority may state a case for the opinion of the High Court on any question of law arising in any proceedings before it.
 
-(2) The provisions of [section 78](../1957/87-summary-proceedings-act-1957.md#DLM311855) of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, apply to any case stated under this section as if the reference in subsection (3) of that section to either party were a reference to any party to the proceedings before the licensing authority.
+(2) The provisions of [subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, apply to any case stated under this section.
 
 1989 No 63 [s 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 210(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3934700"></a>
 
@@ -4190,12 +4210,18 @@ In [sections 261 to 264](#DLM3339775),—
 
 (1) A person who is alleged to have committed an infringement offence (other than an offence against [section 259](#DLM3951580)) may either—
 
-- (a) be proceeded against for the alleged offence by the laying of an information under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (a) be proceeded against for the alleged offence by the filing of a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902); or
 - (b) be served with an infringement notice as provided for in [section 262](#DLM3339776).
 
 (2) A person who is alleged to have committed an offence against [section 259](#DLM3951580) may be served with an infringement notice as provided for in [section 262](#DLM3339776).
 
 1989 No 63 [s 162B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 261(1)(a): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3339776"></a>
 
@@ -4457,7 +4483,7 @@ A District Court presided over by 1 or more Community Magistrates has jurisdicti
 
 #### 278 Notice of prosecution or conviction of managers and licensees
 
-(1) Any person who lays an information for an offence against this Act against a manager of any licensed premises must send a copy of the information to the licensee.
+(1) Any person who files a charging document for an offence against this Act against a manager of any licensed premises must send a copy of the charging document to the licensee.
 
 (2) On the conviction of a manager of any licensed premises of an offence against this Act, the Registrar of the court by which the conviction is entered must send a notice of the conviction, together with any recommendation made by the court in respect of the manager's certificate, to—
 
@@ -4467,6 +4493,12 @@ A District Court presided over by 1 or more Community Magistrates has jurisdicti
 (3) On the conviction of a licensee or a manager for an offence against this Act, the Registrar of the court by which the conviction was entered must send a notice of the conviction, together with any recommendation made by the court in respect of the licence, to the secretary of the licensing authority, the Police, the inspector, and the Medical Officer of Health.
 
 1989 No 63 [s 184](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 278(1): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3339801"></a>
 
@@ -6656,7 +6688,7 @@ Porirua Community Trust
 
 <a id="DLM3340042"></a>
 
-#### [Alcohol Advisory Council Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) (1976 No 143)
+#### Alcohol Advisory Council Act 1976 (1976 No 143)
 
 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md): insert in its appropriate alphabetical order:
 
@@ -6668,7 +6700,7 @@ Porirua Community Trust
 
 <a id="DLM3340045"></a>
 
-#### [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) (1966 No 97)
+#### Alcoholism and Drug Addiction Act 1966 (1966 No 97)
 
 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md): insert in its appropriate alphabetical order:
 
@@ -6686,7 +6718,7 @@ Definition of **alcoholic** in [section 2](https://github.com/joshmcarthur/nz-le
 
 <a id="DLM3340049"></a>
 
-#### [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) (1971 No 53)
+#### Armed Forces Discipline Act 1971 (1971 No 53)
 
 [Section 2(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM401069): insert in its appropriate alphabetical order:
 
@@ -6702,19 +6734,19 @@ Heading above [section 51](../1971/53-armed-forces-discipline-act-1971.md#DLM402
 
 <a id="DLM3340052"></a>
 
-#### [Auckland Domain Act 1987](../../local/1987/7-auckland-domain-act-1987.md#DLM78160) (1987 No 7)
+#### Auckland Domain Act 1987 (1987 No 7)
 
 [Section 11(1)(d)](../../local/1987/7-auckland-domain-act-1987.md#DLM78184): omit “intoxicating liquor” and substitute “alcohol (within the meaning of section 5 of the Sale and Supply of Alcohol Act 2012)”.
 
 <a id="DLM3340053"></a>
 
-#### [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) (1928 No 29)
+#### Auctioneers Act 1928 (1928 No 29)
 
 [Section 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md): omit “Sale of Liquor Act 1989” and substitute “Sale and Supply of Alcohol Act 2012”.
 
 <a id="DLM3340054"></a>
 
-#### [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) (1989 No 25)
+#### Broadcasting Act 1989 (1989 No 25)
 
 Definition of **liquor** in [section 2(1)](../1989/25-broadcasting-act-1989.md#DLM155371): repeal.
 
@@ -6728,7 +6760,7 @@ Definition of **liquor** in [section 2(1)](../1989/25-broadcasting-act-1989.md#D
 
 <a id="DLM3340057"></a>
 
-#### [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (1990 No 98)
+#### Civil Aviation Act 1990 (1990 No 98)
 
 [Section 65I(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md): omit “an intoxicating liquor, or” and substitute “alcohol (within the meaning of section 5(1) of the Sale and Supply of Alcohol Act 2012) or an intoxicating”.
 
@@ -6746,7 +6778,7 @@ Definition of **liquor** in [section 2(1)](../1989/25-broadcasting-act-1989.md#D
 > (3) The Governor-General may, from time to time, by Order in Council, make regulations for either or both of the following purposes:
 >
 > - (a) prescribing the circumstances and conditions relating to the control of the sale of alcohol at international airports to passengers on aircraft departing from or arriving in New Zealand who are of or over the age referred to in subsection (1)(a) or (b) (as the case requires):
-> - (b) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $1,000, that may, on summary conviction, be imposed in respect of any such offence.
+> - (b) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $1,000, that may, on conviction, be imposed in respect of any such offence.
 >
 > (4) A person commits an offence who—
 >
@@ -6759,7 +6791,7 @@ Definition of **liquor** in [section 2(1)](../1989/25-broadcasting-act-1989.md#D
 
 <a id="DLM3340059"></a>
 
-#### [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) (2004 No 50)
+#### Corrections Act 2004 (2004 No 50)
 
 [Section 45(1)(d)](../2004/50-corrections-act-2004.md#DLM295454): repeal and substitute:
 
@@ -6769,13 +6801,13 @@ Definition of **liquor** in [section 2(1)](../1989/25-broadcasting-act-1989.md#D
 
 <a id="DLM3340060"></a>
 
-#### [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (1996 No 27)
+#### Customs and Excise Act 1996 (1996 No 27)
 
 Paragraph (c)(ii) of the definition of **manufacture** in section 2(1): omit “Sale of Liquor Act 1989” and substitute “Sale and Supply of Alcohol Act 2012”.
 
 <a id="DLM3340061"></a>
 
-#### [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) (1990 No 28)
+#### Defence Act 1990 (1990 No 28)
 
 Heading to [section 89](../1990/28-defence-act-1990.md#DLM206904): omit “**liquor**” and substitute “**alcohol**”.
 
@@ -6793,7 +6825,7 @@ Heading to [section 89](../1990/28-defence-act-1990.md#DLM206904): omit “**liq
 
 <a id="DLM3340063"></a>
 
-#### [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) (1993 No 87)
+#### Electoral Act 1993 (1993 No 87)
 
 [Section 155(3)](../1993/87-electoral-act-1993.md#DLM309686): omit “Sale of Liquor Act 1989” and substitute “Sale and Supply of Alcohol Act 2012”.
 
@@ -6803,13 +6835,13 @@ Heading to [section 89](../1990/28-defence-act-1990.md#DLM206904): omit “**liq
 
 <a id="DLM3340064"></a>
 
-#### [Electricity Industry Reform Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) (1998 No 88)
+#### Electricity Industry Reform Act 1998 (1998 No 88)
 
 [Section 90(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md): omit “Sale of Liquor Act 1989” and substitute “Sale and Supply of Alcohol Act 2012”.
 
 <a id="DLM3340065"></a>
 
-#### [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) (2003 No 51)
+#### Gambling Act 2003 (2003 No 51)
 
 [Section 4(1)](../2003/51-gambling-act-2003.md#DLM207804): insert in its appropriate alphabetical order:
 
@@ -6835,13 +6867,13 @@ Paragraph (b)(iva) of the definition of **key person** in [section 4(1)](../2003
 
 <a id="DLM3340070"></a>
 
-#### [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) (1956 No 65)
+#### Health Act 1956 (1956 No 65)
 
 [Section 80(4)](../1956/65-health-act-1956.md#DLM307251): omit “Sale of Liquor Act 1989” and substitute “Sale and Supply of Alcohol Act 2012”.
 
 <a id="DLM3340071"></a>
 
-#### [Hotel Association of New Zealand Act 1969](../1969/139-hotel-association-of-new-zealand-act-1969.md#DLM394327) (1969 No 139)
+#### Hotel Association of New Zealand Act 1969 (1969 No 139)
 
 [Section 2](../1969/139-hotel-association-of-new-zealand-act-1969.md#DLM394333): insert in its appropriate alphabetical order:
 
@@ -6863,25 +6895,25 @@ Paragraph (b)(iva) of the definition of **key person** in [section 4(1)](../2003
 
 <a id="DLM3340074"></a>
 
-#### [Innkeepers Act 1962](../1962/140-innkeepers-act-1962.md#DLM345307) (1962 No 140)
+#### Innkeepers Act 1962 (1962 No 140)
 
 [Section 2](../1962/140-innkeepers-act-1962.md#DLM345313): omit “Sale of Liquor Act 1989” in each place where it appears and substitute in each case “Sale and Supply of Alcohol Act 2012”.
 
 <a id="DLM3340075"></a>
 
-#### [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) (2001 No 35)
+#### Local Electoral Act 2001 (2001 No 35)
 
 [Section 126(2)](../2001/35-local-electoral-act-2001.md#DLM94790): omit “Sale of Liquor Act 1989” and substitute “Sale and Supply of Alcohol Act 2012”.
 
 <a id="DLM3340076"></a>
 
-#### [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) (2002 No 6)
+#### Local Government (Rating) Act 2002 (2002 No 6)
 
 Notes to Part 2 of [Schedule 1](../2002/6-local-government-rating-act-2002.md#DLM133512): omit “Sale of Liquor Act 1989” and substitute “Sale and Supply of Alcohol Act 2012”.
 
 <a id="DLM3340077"></a>
 
-#### [Maori Community Development Act 1962](../1962/133-maori-welfare-act-1962.md#DLM341044) (1962 No 133)
+#### Maori Community Development Act 1962 (1962 No 133)
 
 [Section 2](../1962/133-maori-welfare-act-1962.md#DLM341051): insert in its appropriate alphabetical order:
 
@@ -6891,7 +6923,7 @@ Notes to Part 2 of [Schedule 1](../2002/6-local-government-rating-act-2002.md#DL
 
 <a id="DLM3340080"></a>
 
-#### [Misuse of Drugs Amendment Act 2005](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356223) (2005 No 81)
+#### Misuse of Drugs Amendment Act 2005 (2005 No 81)
 
 [Section 31](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356285): insert in its appropriate alphabetical order:
 
@@ -6923,7 +6955,7 @@ Paragraph (b)(vii) of the definition of **substance** in [section 31](../2005/81
 
 <a id="DLM3340085"></a>
 
-#### [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) (1981 No 119)
+#### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
 [Section 115(1)(e)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58265): omit “intoxicating liquor” in each place where it appears and substitute in each case “alcohol”.
 
@@ -6933,13 +6965,13 @@ Paragraph (b)(vii) of the definition of **substance** in [section 31](../2005/81
 
 <a id="DLM3340087"></a>
 
-#### [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100) (2008 No 72)
+#### Policing Act 2008 (2008 No 72)
 
 [Section 45(b)](../2008/72-policing-act-2008.md#DLM1102247): omit “Liquor Licensing Authority, a District Licensing Agency” and substitute “Alcohol Regulatory and Licensing Authority, a licensing committee”.
 
 <a id="DLM4925362"></a>
 
-#### [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400) (2010 No 115)
+#### Private Security Personnel and Private Investigators Act 2010 (2010 No 115)
 
 In [section 10(b)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594507) replace “Sale of Liquor Act 1989” with “Sale and Supply of Alcohol Act 2012”.
 
@@ -6947,7 +6979,7 @@ In [section 18(b)](../2010/115-private-security-personnel-and-private-investigat
 
 <a id="DLM3340090"></a>
 
-#### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+#### Public Audit Act 2001 (2001 No 10)
 
 [Schedule 1](../2001/10-public-audit-act-2001.md#DLM88974): omit “Part 9A of the Sale of Liquor Act 1989” and substitute “Part 3 of the Sale and Supply of Alcohol Act 2012”.
 
@@ -6957,7 +6989,7 @@ Item relating to licensing trusts in Schedule 1: omit and substitute:
 
 <a id="DLM3340091"></a>
 
-#### [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) (2003 No 3)
+#### Racing Act 2003 (2003 No 3)
 
 Definition of **evidence of age document** in [section 63(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md): repeal and substitute:
 
@@ -6965,7 +6997,7 @@ Definition of **evidence of age document** in [section 63(6)](https://github.com
 
 <a id="DLM3340094"></a>
 
-#### [Referenda (Postal Voting) Act 2000](../2000/48-referenda-postal-voting-act-2000.md#DLM73880) (2000 No 48)
+#### Referenda (Postal Voting) Act 2000 (2000 No 48)
 
 [Section 72(3)](../2000/48-referenda-postal-voting-act-2000.md#DLM74666): omit “liquor” in the first place where it appears and substitute “alcohol”.
 
@@ -6973,19 +7005,19 @@ Definition of **evidence of age document** in [section 63(6)](https://github.com
 
 <a id="DLM3340095"></a>
 
-#### [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) (1977 No 66)
+#### Reserves Act 1977 (1977 No 66)
 
 [Section 106(1)(f)](../1977/66-reserves-act-1977.md#DLM445028): omit “intoxicating liquor” and substitute “alcohol (within the meaning of section 5(1) of the Sale and Supply of Alcohol Act 2012)”.
 
 <a id="DLM3340096"></a>
 
-#### [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) (1986 No 120)
+#### Residential Tenancies Act 1986 (1986 No 120)
 
 [Section 5(j)](../1986/120-residential-tenancies-act-1986.md#DLM95000): omit “Sale of Liquor Act 1989” and substitute “Sale and Supply of Alcohol Act 2012”.
 
 <a id="DLM4925363"></a>
 
-#### [Search and Surveillance Act 2012](24-search-and-surveillance-act-2012.md#DLM2136500) (2012 No 24)
+#### Search and Surveillance Act 2012 (2012 No 24)
 
 Replace the item in the [Schedule](24-search-and-surveillance-act-2012.md#DLM4356950) relating to the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) with:
 
@@ -6995,7 +7027,7 @@ Replace the item in the [Schedule](24-search-and-surveillance-act-2012.md#DLM435
 
 <a id="DLM3340097"></a>
 
-#### [Shop Trading Hours Act Repeal Act 1990](../1990/57-shop-trading-hours-act-repeal-act-1990.md#DLM212350) (1990 No 57)
+#### Shop Trading Hours Act Repeal Act 1990 (1990 No 57)
 
 Definition of **goods** in section 2: omit and substitute:
 
@@ -7005,7 +7037,7 @@ Definition of **goods** in section 2: omit and substitute:
 
 <a id="DLM3340100"></a>
 
-#### [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190) (1990 No 108)
+#### Smoke-free Environments Act 1990 (1990 No 108)
 
 Definition of **licensed premises** in [section 2(1](../1990/108-smoke-free-environments-act-1990.md#DLM223196)): omit and substitute:
 
@@ -7025,6 +7057,12 @@ Definition of **licensed premises** in [section 2(1](../1990/108-smoke-free-envi
 
 [Section 36A(4)](../1990/108-smoke-free-environments-act-1990.md#DLM224391): omit “(within the meaning of section 2A of the Sale of Liquor Act 1989)”.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
+
 <a id="DLM3340105"></a>
 
 ## Schedule 3 Consequential amendments to regulations
@@ -7033,7 +7071,7 @@ Definition of **licensed premises** in [section 2(1](../1990/108-smoke-free-envi
 
 <a id="DLM3340106"></a>
 
-#### [Amusement Devices Regulations 1978](../../../secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md#DLM64224) (SR 1978/294)
+#### Amusement Devices Regulations 1978 (SR 1978/294)
 
 [Regulation 21](../../../secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md#DLM64263): omit paragraph (c) and substitute the following:
 
@@ -7043,25 +7081,25 @@ Definition of **licensed premises** in [section 2(1](../1990/108-smoke-free-envi
 
 <a id="DLM3340107"></a>
 
-#### [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) (SR 1974/169)
+#### Food Hygiene Regulations 1974 (SR 1974/169)
 
-[Regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md): omit the definition of **Liquor** and substitute:
+[Regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md): omit the definition of **liquor** and substitute:
 
 > **liquor** means alcohol (within the meaning of section 5 of the Sale and Supply of Alcohol Act 2012
 
 .
 
-Definition of **Wine** in [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md): omit “section 2 of the Sale of Liquor Act 1989” and substitute “section 5 of the Sale and Supply of Alcohol Act 2012”.
+Definition of **wine** in [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md): omit “section 2 of the Sale of Liquor Act 1989” and substitute “section 5 of the Sale and Supply of Alcohol Act 2012”.
 
 [Regulation 4(4)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md): omit “section 2 of the Sale of Liquor Act 1962” and substitute “section 5 of the Sale and Supply of Alcohol Act 2012”.
 
-Definition of **Licensed premises** in [regulation 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md): omit “section 2 of the Sale of Liquor Act 1962” and substitute “section 5 of the Sale and Supply of Alcohol Act 2012”.
+Definition of **licensed premises** in [regulation 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md): omit “section 2 of the Sale of Liquor Act 1962” and substitute “section 5 of the Sale and Supply of Alcohol Act 2012”.
 
-Definition of **Occupier** in [regulation 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md): omit “Sale of Liquor Act 1962” and substitute “Sale and Supply of Alcohol Act 2012”.
+Definition of **occupier** in [regulation 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md): omit “Sale of Liquor Act 1962” and substitute “Sale and Supply of Alcohol Act 2012”.
 
 <a id="DLM3340110"></a>
 
-#### [Gambling (Prohibited Property) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/299-gambling-prohibited-property-regulations-2005.md#DLM359433) (SR 2005/299)
+#### Gambling (Prohibited Property) Regulations 2005 (SR 2005/299)
 
 [Regulation 4(b)](../../../secondary-legislation/pco-drafted/2005/299-gambling-prohibited-property-regulations-2005.md#DLM359440): revoke and substitute:
 
@@ -7071,7 +7109,7 @@ Definition of **Occupier** in [regulation 28](https://github.com/joshmcarthur/nz
 
 <a id="DLM3340111"></a>
 
-#### [New Zealand Railways Corporation (Staff) Regulations 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md) (SR 1982/46)
+#### New Zealand Railways Corporation (Staff) Regulations 1982 (SR 1982/46)
 
 [Regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md): insert in its appropriate alphabetical order:
 
@@ -7085,16 +7123,24 @@ Definition of **Occupier** in [regulation 28](https://github.com/joshmcarthur/nz
 
 <a id="DLM3340114"></a>
 
-#### [Ticketing (Public Bar) Notice 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/180-ticketing-public-bar-notice-1982.md) (SR 1982/180)
+#### Ticketing (Public Bar) Notice 1982 (SR 1982/180)
 
 [Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/180-ticketing-public-bar-notice-1982.md): omit “Sale of Liquor Act 1962” and substitute “Sale and Supply of Alcohol Act 2012”.
 
-**Legislative history**
+**Reprints notes**
 
-2012-12-06 Divided from Alcohol Reform Bill by committee of the whole House as Bill 236–3A
+### 1 General
 
-2012-12-11 Third reading
+This is a reprint of the Sale and Supply of Alcohol Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-12-18 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
