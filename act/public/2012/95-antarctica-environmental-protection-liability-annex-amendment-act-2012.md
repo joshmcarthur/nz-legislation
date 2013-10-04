@@ -9,11 +9,19 @@ assent: "2012-12-11"
 
 # Antarctica (Environmental Protection: Liability Annex) Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/95-antarctica-environmental-protection-liability-annex-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/95-antarctica-environmental-protection-liability-annex-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/95-antarctica-environmental-protection-liability-annex-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/95/en/2012-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/95-antarctica-environmental-protection-liability-annex-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/95-antarctica-environmental-protection-liability-annex-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/95-antarctica-environmental-protection-liability-annex-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/95/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 October 2013
 
 **Assent:** 11 December 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -123,7 +131,7 @@ OIC
 >
 > (1) A New Zealand operator whose activities give rise to an environmental emergency, or who discovers an environmental emergency, must immediately notify the Ministry of the emergency.
 >
-> (2) A New Zealand operator who, knowing that the operator's activities have given rise to an environmental emergency, fails to comply with subsection (1) commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 12 months, a fine not exceeding $100,000, or both.
+> (2) A New Zealand operator who, knowing that the operator's activities have given rise to an environmental emergency, fails to comply with subsection (1) commits an offence and is liable on conviction to imprisonment for a term not exceeding 12 months, a fine not exceeding $100,000, or both.
 >
 > (3) For the purposes of this section,—
 >
@@ -136,7 +144,7 @@ OIC
 >
 > (1) A New Zealand operator whose activities give rise to an environmental emergency must take prompt and effective response action.
 >
-> (2) A New Zealand operator who, knowing that, or being reckless as to whether, the operator's activities have given rise to an environmental emergency, fails to take prompt and effective response action commits an offence and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years, a fine not exceeding $200,000, or both.
+> (2) A New Zealand operator who, knowing that, or being reckless as to whether, the operator's activities have given rise to an environmental emergency, fails to take prompt and effective response action commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years, a fine not exceeding $200,000, or both.
 >
 > (3) However, a New Zealand operator is not liable to conviction under this section if the environmental emergency, or the failure to take prompt and effective response action, was a result of any of the circumstances described in section 37G(1)(a) to (d).
 >
@@ -230,6 +238,12 @@ OIC
 .
 
 (2) Schedule 2, which sets out the Protocol on Environmental Protection to the Antarctic Treaty, is amended by adding Annex VI, as set out in the [Schedule](#DLM2051657).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM2051657"></a>
 
@@ -429,16 +443,20 @@ A Party shall not be liable for the failure of an operator, other than its State
 - (2.) In the case of a Measure pursuant to Article 9(4), and in any other case unless the Measure in question specifies otherwise, the amendment or modification shall be deemed to have been approved, and shall become effective, one year after the close of the Antarctic Treaty Consultative Meeting at which it was adopted, unless one or more Antarctic Treaty Consultative Parties notifies the Depositary, within that time period, that it wishes any extension of that period or that it is unable to approve the Measure.
 - (3.) Any amendment or modification of this Annex which becomes effective in accordance with paragraph 1 or 2 above shall thereafter become effective as to any other Party when notice of approval by it has been received by the Depositary.
 
-**Legislative history**
+**Reprints notes**
 
-2009-06-24 Introduction (Bill 37–1)
+### 1 General
 
-2009-08-20 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is a reprint of the Antarctica (Environmental Protection: Liability Annex) Amendment Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2009-11-26 Reported from Foreign Affairs, Defence and Trade Committee
+### 2 Legal status
 
-2012-12-04 Second reading, third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2012-12-11 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry of Foreign Affairs and Trade.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
