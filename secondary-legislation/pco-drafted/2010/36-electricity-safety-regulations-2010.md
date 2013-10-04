@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 4 October 2013
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 1st day of March 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -476,7 +476,7 @@ In New Zealand, the ambient temperature is deemed to be—
 - (c) maintaining:
 - (d) testing, certifying, or inspecting.
 
-(5) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+(5) A person commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) does work on any works or installation and fails to comply with subclause (1); or
 - (b) does work on any fittings or appliances and fails to comply with subclause (2); or
@@ -486,6 +486,7 @@ SR 1997/60 [r 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 13(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -496,12 +497,13 @@ SR 1997/60 [r 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) A person who designs, or supervises the design of, works, installations, fittings, or appliances must ensure that, if the finished design were constructed, installed, or manufactured as designed, the finished works, installations, fittings, or appliances would be electrically safe.
 
-(2) A person who designs, or supervises the design of, works, installations, fittings, or appliances commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (1).
+(2) A person who designs, or supervises the design of, works, installations, fittings, or appliances commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with subclause (1).
 
 SR 1997/60 [r 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 14(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 14(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -522,11 +524,12 @@ SR 1997/60 [r 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (3) A person who does any prescribed electrical work involving a fitting or appliance to which manufacturer's instructions apply is entitled (if acting in good faith) to rely on the manufacturer's instructions as complying with subclause (2).
 
-(4) A manufacturer or importer who supplies a fitting or appliance to which manufacturer's instructions apply commits an offence and is liable on summary conviction to a level 2 penalty if the manufacturer's instructions do not comply with subclause (2).
+(4) A manufacturer or importer who supplies a fitting or appliance to which manufacturer's instructions apply commits an offence and is liable on conviction to a level 2 penalty if the manufacturer's instructions do not comply with subclause (2).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14A: inserted, on 1 July 2013, by [regulation 9](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747053) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 14A(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -538,15 +541,17 @@ SR 1997/60 [r 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) A person who uses, or supervises the use of, associated equipment must ensure that the associated equipment is not used in a manner that renders the associated equipment a danger to persons or property.
 
-(3) A person who owns or operates works, installations, fittings, or appliances commits an offence and is liable on summary conviction to a level 2 penalty if he or she uses, or allows another person to use, the works, installations, fittings, or appliances, knowing that, or being reckless as to whether, the works, installations, fittings, or appliances are electrically unsafe.
+(3) A person who owns or operates works, installations, fittings, or appliances commits an offence and is liable on conviction to a level 2 penalty if he or she uses, or allows another person to use, the works, installations, fittings, or appliances, knowing that, or being reckless as to whether, the works, installations, fittings, or appliances are electrically unsafe.
 
-(4) A person who uses, or supervises the use of, associated equipment commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (2).
+(4) A person who uses, or supervises the use of, associated equipment commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with subclause (2).
 
 SR 1997/60 [rr 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [100(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 15(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 15(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 15(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 15(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -560,12 +565,13 @@ SR 1997/60 [rr 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) any live exposed conductive parts of the works, installations, fittings, appliances, or associated equipment; and
 - (b) any person or animal, or any thing being worn or carried by a person or animal.
 
-(2) A person to whom subclause (1) applies commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with that subclause.
+(2) A person to whom subclause (1) applies commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with that subclause.
 
 SR 1997/60 [r 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 16(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 16(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -590,20 +596,22 @@ SR 1997/60 [r 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
   - (iv) in the case of a fibre optic cable erected on poles or other supports, the design and installation of the fibre optic cable is in accordance with AS/NZS 7000; and
 - (b) a person who carries out work upgrading or altering an electric line that was in existence immediately before 1 April 2010 must comply with ECP 34 only in relation to those parts of the line that are being upgraded or altered.
 
-(3) Each of the following persons commits an offence and is liable on summary conviction to a level 2 penalty if safe distances are not maintained as required by subclause (1):
+(3) Each of the following persons commits an offence and is liable on conviction to a level 2 penalty if safe distances are not maintained as required by subclause (1):
 
 - (a) a person who carries out the work described in subclause (1):
 - (b) a person who controls the work described in subclause (1):
 - (c) a person who owns or controls any line, works, fittings, building, structures, equipment, or machinery that is the subject of, or involved in, the work described in subclause (1).
 
-(4) A person commits an offence and is liable on summary conviction to a level 2 penalty if the person places thermal insulating material on or around fittings in an installation in such a way that the safety of the installation is compromised.
+(4) A person commits an offence and is liable on conviction to a level 2 penalty if the person places thermal insulating material on or around fittings in an installation in such a way that the safety of the installation is compromised.
 
 SR 1997/60 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 17: substituted, on 10 November 2011, by [regulation 7](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070424) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 17(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 17(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 17(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 17(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -617,12 +625,13 @@ SR 1997/60 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) all premises where electricity is, or is to be, used at high voltage; and
 - (b) all premises where electricity is generated, or from which it is transmitted, at high voltage.
 
-(2) A person who owns premises referred to in subclause (1) commits an offence and is liable on summary conviction to a level 1 penalty if he or she fails to ensure that the notices required by that subclause are installed and maintained as required.
+(2) A person who owns premises referred to in subclause (1) commits an offence and is liable on conviction to a level 1 penalty if he or she fails to ensure that the notices required by that subclause are installed and maintained as required.
 
 SR 1997/60 [r 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 18(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 18(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -635,11 +644,12 @@ SR 1997/60 [r 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) The Secretary must give notice in the *Gazette* of the sign that is required for the purposes of subclause (1).
 
-(3) A person who carries out prescribed electrical work on an installation commits an offence and is liable on summary conviction to a level 1 penalty if he or she fails to comply with subclause (1).
+(3) A person who carries out prescribed electrical work on an installation commits an offence and is liable on conviction to a level 1 penalty if he or she fails to comply with subclause (1).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 18A: inserted, on 1 July 2013, by [regulation 10](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747055) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 18A(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -658,12 +668,13 @@ SR 1997/60 [r 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (a) the owner or occupier of the property where the danger exists:
 - (b) the Secretary.
 
-(3) A person commits an offence and is liable on summary conviction to a level 2 penalty if a person to whom this regulation applies has reasonable grounds to believe that any works, installation, fitting, or appliance presents an immediate danger to life or property and fails to comply with subclause (2).
+(3) A person commits an offence and is liable on conviction to a level 2 penalty if a person to whom this regulation applies has reasonable grounds to believe that any works, installation, fitting, or appliance presents an immediate danger to life or property and fails to comply with subclause (2).
 
 SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 19(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 19(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -871,12 +882,13 @@ SR 1997/60 [r 76](../../../act/public/1997/60-trans-tasman-mutual-recognition-ac
 - (a) the installation must have at least 1 MEN switchboard; and
 - (b) the switchboard located electrically closest to the point of supply must be a MEN switchboard.
 
-(5) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she connects an installation to a supply of electricity otherwise than in accordance with this regulation.
+(5) A person commits an offence and is liable on conviction to a level 2 penalty if he or she connects an installation to a supply of electricity otherwise than in accordance with this regulation.
 
 SR 1997/60 [rr 52(1), (2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 27(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 27(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -895,12 +907,13 @@ SR 1997/60 [rr 52(1), (2), (4)](https://github.com/joshmcarthur/nz-legislation/b
 - (a) must be at a voltage agreed between the electricity retailer and the customer; and
 - (b) unless otherwise agreed between the electricity retailer and the customer, and except for momentary fluctuations, must be maintained within 6% of the agreed supply voltage.
 
-(3) A person who supplies electricity commits an offence and is liable on summary conviction to a level 2 penalty if he or she supplies electricity to an installation in breach of this regulation.
+(3) A person who supplies electricity commits an offence and is liable on conviction to a level 2 penalty if he or she supplies electricity to an installation in breach of this regulation.
 
 SR 1997/60 [rr 53(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 28(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 28(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -913,13 +926,14 @@ SR 1997/60 [rr 53(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 (2) The requirement in subclause (1) may be varied for supplies at other than standard low voltage if the supplier and the person receiving the supply agree.
 
-(3) A person who supplies electricity commits an offence and is liable on summary conviction to a level 2 penalty if he or she supplies it otherwise than in accordance with this regulation.
+(3) A person who supplies electricity commits an offence and is liable on conviction to a level 2 penalty if he or she supplies it otherwise than in accordance with this regulation.
 
 SR 1997/60 [rr 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 29(2): substituted, on 10 November 2011, by [regulation 14](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070434) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 29(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 29(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -933,7 +947,7 @@ SR 1997/60 [rr 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the electrical characteristics of the supply system must not be altered in a way that may cause danger to persons or property; and
 - (b) reasonable steps must be taken to ensure that the maximum prospective fault currents on the supply system are limited to reasonable levels.
 
-(2) A person who supplies electricity or line function services commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+(2) A person who supplies electricity or line function services commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) alters the electrical characteristics of the supply system in breach of subclause (1)(a); or
 - (b) fails to take reasonable steps to ensure that the maximum prospective fault currents on the supply system are limited to reasonable levels.
@@ -942,6 +956,7 @@ SR 1997/60 [r 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 30(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 30(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -965,7 +980,7 @@ SR 1997/60 [r 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) IEC/TS 61000–3–5:
 - (c) IEC 61000–3–11.
 
-(4) A person commits an offence and is liable on summary conviction to a level 1 penalty if the person, knowingly or recklessly,—
+(4) A person commits an offence and is liable on conviction to a level 1 penalty if the person, knowingly or recklessly,—
 
 - (a) uses a fitting or appliance that breaches, or results in the breach of, subclause (1); or
 - (b) sells or offers to sell a fitting or appliance that breaches, or results in the breach of, subclause (1).
@@ -975,6 +990,7 @@ SR 1997/60 [r 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 31(4): substituted, on 10 November 2011, by [regulation 15](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070435) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 31(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 31(4): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -985,12 +1001,13 @@ SR 1997/60 [r 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A person who supplies line function services to a consumer must, in respect of that consumer, provide a service protective fitting (being a fitting that can interrupt the supply of electricity to an installation) of appropriate rating for protection against short-circuits or earth faults on mains.
 
-(2) A person who supplies line function services commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (1).
+(2) A person who supplies line function services commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with subclause (1).
 
 SR 1997/60 [rr 62(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 32(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 32(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1027,7 +1044,7 @@ SR 1997/60 [rr 62(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (6) In this regulation, **telecommunications equipment** means any telecommunications line (as defined in the Act), structure, device, or thing designed or intended for use for telecommunications purposes.
 
-(7) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+(7) A person commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) constructs telecommunications equipment in the vicinity of works or installations and fails to comply with subclause (1); or
 - (b) constructs works or installations in the vicinity of telecommunications equipment and fails to comply with subclause (2).
@@ -1037,6 +1054,7 @@ SR 1997/60 [r 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 33(5): revoked, on 10 November 2011, by [regulation 16](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070436) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 33(7): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 33(7): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1099,15 +1117,17 @@ where—
 
 (3) The owner or operator of works that contain fittings referred to in subclause (2) must ensure that the fittings are set to achieve the maximum practicable sensitivity and minimum practicable operating times, within the limits necessary to achieve discrimination, in relation to the characteristics of the circuits or other fittings that those fittings protect.
 
-(4) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (1) or (2).
+(4) A person who owns works commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with subclause (1) or (2).
 
-(5) A person who owns or operates works commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (3).
+(5) A person who owns or operates works commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with subclause (3).
 
 SR 1997/60 [rr 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 34(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 34(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 34(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 34(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1122,12 +1142,13 @@ SR 1997/60 [rr 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) the person is authorised by an enactment; or
 - (c) an emergency requires it.
 
-(2) A person commits an offence and is liable on summary conviction to a level 1 penalty if he or she breaches subclause (1).
+(2) A person commits an offence and is liable on conviction to a level 1 penalty if he or she breaches subclause (1).
 
 SR 1997/60 [r 93A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 35(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 35(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1138,12 +1159,13 @@ SR 1997/60 [r 93A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) All electricity generating facilities of works and installations, and all substations, must be secured against access by unauthorised persons.
 
-(2) An owner or operator of a generating facility or substation commits an offence and is liable on summary conviction to a level 1 penalty if he or she fails to secure the facility or substation against access by unauthorised persons.
+(2) An owner or operator of a generating facility or substation commits an offence and is liable on conviction to a level 1 penalty if he or she fails to secure the facility or substation against access by unauthorised persons.
 
 SR 1997/60 [r 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 36(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 36(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1190,12 +1212,13 @@ If works are constructed that comply with the requirements of a low voltage inst
 
 (3) If the person who connects the works to a power supply has not done the testing referred to in subclause (2) personally, he or she must sight documentation, signed by the person who did the testing, that sets out what tests were carried out and what the results were.
 
-(4) A person who connects works to a power supply commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (1), (2), or (3).
+(4) A person who connects works to a power supply commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with subclause (1), (2), or (3).
 
 SR 1997/60 [r 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 38(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 38(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1222,12 +1245,12 @@ SR 1997/60 [r 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
   - (ii) by a person who is suitably qualified and has the necessary competencies and experience to carry out the check; and
 - (c) require records to be kept of the results of every periodic check.
 
-(3) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+(3) A person who owns works commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) fails to comply with subclause (1); or
 - (b) fails to carry out the checks required by a system established and implemented in accordance with this regulation.
 
-(4) A person who operates works commits an offence and is liable on summary conviction to a level 2 penalty if the works have not been checked as required by a system established for the purposes of this regulation, and the person knows that the works have not been checked, or is reckless as to whether the works have been checked.
+(4) A person who operates works commits an offence and is liable on conviction to a level 2 penalty if the works have not been checked as required by a system established for the purposes of this regulation, and the person knows that the works have not been checked, or is reckless as to whether the works have been checked.
 
 SR 1997/60 [rr 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(f), (j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
@@ -1235,7 +1258,9 @@ SR 1997/60 [rr 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 - Regulation 40(1): amended, on 10 November 2011, by [regulation 19(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070452) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 40(2)(b): substituted, on 10 November 2011, by [regulation 19(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070452) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 40(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 40(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 40(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 40(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1261,7 +1286,7 @@ SR 1997/60 [rr 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) mark them; and
 - (b) repair or replace them not later than 3 months after the finding of the risk of failure.
 
-(5) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if the person—
+(5) A person who owns works commits an offence and is liable on conviction to a level 2 penalty if the person—
 
 - (a) constructs or maintains works, or requires works to be designed, in such a way that the works are inconsistent with the requirements set out in subclause (1); or
 - (b) fails to comply with any of the obligations in subclauses (2) to (4).
@@ -1270,6 +1295,7 @@ SR 1997/60 [r 66(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <details><summary>Amendment history</summary>
 
+- Regulation 41(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 41(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1286,12 +1312,13 @@ SR 1997/60 [r 66(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 (2) An earthing system is deemed to comply with subclause (1)(c) if it complies with ECP 35 or, in the case of a railway electrification system, IEC 62128–1.
 
-(3) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if the person fails to comply with subclause (1).
+(3) A person who owns works commits an offence and is liable on conviction to a level 2 penalty if the person fails to comply with subclause (1).
 
 SR 1997/60 [rr 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 42(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 42(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1304,13 +1331,14 @@ SR 1997/60 [rr 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (2) If the works comprise separate parts, the owner must also ensure that each part has an isolation fitting to isolate that part from its supply of electricity.
 
-(3) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (1) or (2).
+(3) A person who owns works commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with subclause (1) or (2).
 
 SR 1997/60 [r 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 43(2): amended, on 10 November 2011, by [regulation 20](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070453) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 43(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 43(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1323,7 +1351,7 @@ SR 1997/60 [r 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) Short-circuit and earth fault protective fittings of the auto-closing type must operate for not more than 3 consecutive closures during a period not longer than 60 seconds, and must not be capable of further reclosures unless manually reset.
 
-(3) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+(3) A person who owns works commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) fails to comply with subclause (1); or
 - (b) owns works that do not comply with subclause (2).
@@ -1332,6 +1360,7 @@ SR 1997/60 [r 62(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <details><summary>Amendment history</summary>
 
+- Regulation 44(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 44(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1342,12 +1371,13 @@ SR 1997/60 [r 62(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (1) The owner of works must ensure that conspicuous and durable notices reading “Danger Live Wires”, or some equivalent warning, are affixed, and maintained in a legible condition, on all poles or other supports that carry uninsulated conductors and that may be climbed without the use of equipment.
 
-(2) A person who owns works commits an offence and is liable on summary conviction to a level 2 penalty if the person fails to comply with subclause (1).
+(2) A person who owns works commits an offence and is liable on conviction to a level 2 penalty if the person fails to comply with subclause (1).
 
 SR 1997/60 [rr 66(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [67(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 45(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 45(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1358,12 +1388,13 @@ SR 1997/60 [rr 66(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (1) The owner of works must keep such records and plans of those works as will enable the owner, if required, to readily locate any fittings of the works.
 
-(2) A person who owns works commits an offence and is liable on summary conviction to a level 1 penalty if the person fails to comply with subclause (1).
+(2) A person who owns works commits an offence and is liable on conviction to a level 1 penalty if the person fails to comply with subclause (1).
 
 SR 1997/60 [r 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 46(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 46(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -1478,7 +1509,7 @@ Every safety management system must provide for the following:
 
 #### 56 Offences by accredited auditors
 
-An accredited auditor commits an offence and is liable on summary conviction to a level 2 penalty if that auditor—
+An accredited auditor commits an offence and is liable on conviction to a level 2 penalty if that auditor—
 
 - (a) issues an audit certificate under [regulation 52](#DLM2763682) without being satisfied of the matters in [regulation 51(1)(a) to (c)](#DLM2763681); or
 - (b) fails to cancel an audit certificate in the circumstances in [regulation 54(1)](#DLM2763684); or
@@ -1486,6 +1517,7 @@ An accredited auditor commits an offence and is liable on summary conviction to 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 56: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 56: amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 56: amended, on 10 November 2011, by [regulation 22](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070455) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 
@@ -1561,7 +1593,7 @@ An accredited auditor commits an offence and is liable on summary conviction to 
 
 (3) A person who installs, tests, inspects, or connects an installation or part installation to which a certified design relates is entitled (if acting in good faith) to rely on the design as ensuring that, if the installation or part installation is installed, tested, inspected, and connected in accordance with the design, the resulting installation or part installation will comply with subclause (2).
 
-(4) A person commits an offence and is liable on summary conviction to a level 2 penalty if the person—
+(4) A person commits an offence and is liable on conviction to a level 2 penalty if the person—
 
 - (a) falsely certifies a design for an installation or part installation; or
 - (b) certifies a design that does not comply with subclause (2).
@@ -1569,6 +1601,7 @@ An accredited auditor commits an offence and is liable on summary conviction to 
 <details><summary>Amendment history</summary>
 
 - Regulation 58: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 58(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1684,11 +1717,12 @@ An accredited auditor commits an offence and is liable on summary conviction to 
 
 (2) This regulation applies despite anything in Part 1 or Part 2 of AS/NZS 3000 or in these regulations.
 
-(3) A person who installs a socket-outlet referred to in subclause (1) otherwise than in accordance with that subclause commits an offence and is liable on summary conviction to a level 2 penalty.
+(3) A person who installs a socket-outlet referred to in subclause (1) otherwise than in accordance with that subclause commits an offence and is liable on conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 61A: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 61A(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1735,11 +1769,12 @@ An accredited auditor commits an offence and is liable on summary conviction to 
 
 (2) However, subclause (1) does not apply if the prescribed electrical work is done by a person acting under the exemption in [section 79](../../../act/public/1992/122-electricity-act-1992.md#DLM282872) of the Act (exemption for domestic electrical wiring work) unless, in order to comply with [regulation 57](#DLM2763688), the work is required to be tested.
 
-(3) A person who fails to test prescribed electrical work as required by this regulation commits an offence and is liable on summary conviction to a level 2 penalty.
+(3) A person who fails to test prescribed electrical work as required by this regulation commits an offence and is liable on conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 63: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 63(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1752,11 +1787,12 @@ An accredited auditor commits an offence and is liable on summary conviction to 
 - (a) references in that regulation to works were references to the installation; and
 - (b) the reference to documentation were a reference to a certificate of compliance, record of inspection, and any other documentation recording tests and test results.
 
-(2) A person who fails to test prescribed electrical work on a high voltage installation as required by this regulation commits an offence and is liable on summary conviction to a level 2 penalty.
+(2) A person who fails to test prescribed electrical work on a high voltage installation as required by this regulation commits an offence and is liable on conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 64: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 64(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1877,7 +1913,7 @@ A person may issue a certificate of compliance only if—
 
 #### 69 Offences relating to certificates of compliance
 
-A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+A person commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) falsely certifies any prescribed electrical work; or
 - (b) purports to certify prescribed electrical work when the certificate of compliance does not comply with the requirements of [regulation 66(1)](#DLM2763698); or
@@ -1887,6 +1923,7 @@ A person commits an offence and is liable on summary conviction to a level 2 pen
 <details><summary>Amendment history</summary>
 
 - Regulation 69: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 69: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1966,7 +2003,7 @@ A person commits an offence and is liable on summary conviction to a level 2 pen
 
 #### 73 Offences relating to inspection
 
-A person who inspects prescribed electrical work commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+A person who inspects prescribed electrical work commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) fails to inspect the work sufficiently to be satisfied of the matters in [regulation 70(3)](#DLM2763703); or
 - (b) gives a written record of inspection that is false in a material respect.
@@ -1974,6 +2011,7 @@ A person who inspects prescribed electrical work commits an offence and is liabl
 <details><summary>Amendment history</summary>
 
 - Regulation 73: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 73: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -2019,11 +2057,12 @@ A person who inspects prescribed electrical work commits an offence and is liabl
 
 #### 73B Offence relating to connection
 
-A person who connects an installation or part installation to a power supply in breach of any requirement of [regulation 73A](#DLM5344613) commits an offence and is liable on summary conviction to a level 2 penalty.
+A person who connects an installation or part installation to a power supply in breach of any requirement of [regulation 73A](#DLM5344613) commits an offence and is liable on conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 73B: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 73B: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -2052,11 +2091,12 @@ A person who connects an installation or part installation to a power supply in 
 
 (3) A person reconnecting or restoring supply to an installation or part installation is entitled (if acting in good faith) to rely on a written confirmation by the owner of the installation or part installation that no general or high-risk prescribed electrical work has been done on it since it was last disconnected or isolated.
 
-(4) A person who reconnects or restores supply to an installation or part installation commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with subclause (2).
+(4) A person who reconnects or restores supply to an installation or part installation commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with subclause (2).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 74: replaced, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -2130,7 +2170,7 @@ A person who issues an electrical safety certificate for an installation or part
 
 #### 74D Offences relating to electrical safety certificates
 
-A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+A person commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) issues an electrical safety certificate when not satisfied as required by [regulation 74A(1)](#DLM5341136); or
 - (b) issues an electrical safety certificate that does not comply with [regulation 74A(3)](#DLM5341136); or
@@ -2139,6 +2179,7 @@ A person commits an offence and is liable on summary conviction to a level 2 pen
 <details><summary>Amendment history</summary>
 
 - Regulation 74D: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74D: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -2244,11 +2285,12 @@ A person commits an offence and is liable on summary conviction to a level 2 pen
 
 #### 74H Offences relating to record-keeping
 
-A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with any of the requirements of [regulations 74E to 74G](#DLM5341141).
+A person commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with any of the requirements of [regulations 74E to 74G](#DLM5341141).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 74H: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74H: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -2305,15 +2347,15 @@ For the purpose of identifying on a certified design, certificate of compliance,
 - (b) give the record of the inspection to the person requesting the inspection; and
 - (c) keep a copy of that record for at least 3 years, or send a copy to the Secretary.
 
-(5) A person who owns and retains in service an installation that is required by this regulation to be periodically inspected commits an offence and is liable on summary conviction to a level 1 penalty if the installation is not inspected in accordance with subclause (1).
+(5) A person who owns and retains in service an installation that is required by this regulation to be periodically inspected commits an offence and is liable on conviction to a level 1 penalty if the installation is not inspected in accordance with subclause (1).
 
-(6) A person who does an inspection under this regulation commits an offence and is liable on summary conviction to a level 2 penalty if he or she,—
+(6) A person who does an inspection under this regulation commits an offence and is liable on conviction to a level 2 penalty if he or she,—
 
 - (a) in the case of an inspection referred to in subclause (1)(a) to (c), is not authorised to inspect that kind of installation in that location; or
 - (b) in the case of an inspection referred to in subclause (1)(d) to (f), does not have the appropriate competencies; or
 - (c) fails to comply with subclause (4).
 
-(7) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she uses an installation that is required by this regulation to be periodically inspected knowing that subclause (6) applies to the person who did the inspection.
+(7) A person commits an offence and is liable on conviction to a level 2 penalty if he or she uses an installation that is required by this regulation to be periodically inspected knowing that subclause (6) applies to the person who did the inspection.
 
 SR 1997/60 [r 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
@@ -2321,8 +2363,11 @@ SR 1997/60 [r 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Regulation 75(1)(e): amended, on 10 November 2011, by [regulation 31(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070466) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 75(1)(f)(ii): amended, on 10 November 2011, by [regulation 31(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070466) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 75(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 75(5): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 75(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 75(6): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 75(7): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 75(7): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2335,12 +2380,13 @@ SR 1997/60 [r 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) Before permitting or authorising a connection for the supply of electricity to a connectable installation in a vehicle, relocatable building, or pleasure vessel, the person supplying electricity must verify that the connectable installation has a current warrant of electrical fitness.
 
-(2) A person who supplies electricity commits an offence and is liable on summary conviction to a level 1 penalty if he or she fails to comply with subclause (1).
+(2) A person who supplies electricity commits an offence and is liable on conviction to a level 1 penalty if he or she fails to comply with subclause (1).
 
 SR 1997/60 [r 98(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 76(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 76(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2351,12 +2397,13 @@ SR 1997/60 [r 98(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) A person must not hire or lease out, or offer to hire or lease out, a vehicle, relocatable building, or pleasure vessel that contains a connectable installation unless the connectable installation has a current warrant of electrical fitness.
 
-(2) A person who hires or leases out, or offers to hire or lease out, a vehicle, relocatable building, or pleasure vessel commits an offence and is liable on summary conviction to a level 1 penalty if he or she fails to comply with subclause (1).
+(2) A person who hires or leases out, or offers to hire or lease out, a vehicle, relocatable building, or pleasure vessel commits an offence and is liable on conviction to a level 1 penalty if he or she fails to comply with subclause (1).
 
 SR 1997/60 [r 97(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 77(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 77(2): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2396,7 +2443,7 @@ SR 1997/60 [r 97(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (6) If the Secretary charges a fee to supply forms of warrants of electrical fitness, the fee must be the fee set out in [Schedule 5](#DLM2763792).
 
-(7) A person commits an offence and is liable on summary conviction to a level 1 penalty if he or she—
+(7) A person commits an offence and is liable on conviction to a level 1 penalty if he or she—
 
 - (a) issues a warrant of electrical fitness otherwise than in accordance with this regulation; or
 - (b) issues a warrant of electrical fitness for a connectable installation that is electrically unsafe; or
@@ -2408,6 +2455,7 @@ SR 1997/60 [r 97(3), (5)–(7)](https://github.com/joshmcarthur/nz-legislation/b
 
 - Regulation 78(2)(b): amended, on 10 November 2011, by [regulation 32](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070467) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 78(2)(c): added, on 10 November 2011, by [regulation 32](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070467) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 78(7): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 78(7): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2445,12 +2493,13 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) it has been disabled and marked in accordance with AS/NZS 4701; or
 - (c) in the case of a used electrical medical device, it is tested and marked in accordance with AS/NZ 3551.
 
-(4) A person who sells or offers for sale a new or used fitting or appliance, knowing that, or being reckless as to whether, the fitting or appliance is electrically unsafe, commits an offence and is liable on summary conviction to a level 2 penalty.
+(4) A person who sells or offers for sale a new or used fitting or appliance, knowing that, or being reckless as to whether, the fitting or appliance is electrically unsafe, commits an offence and is liable on conviction to a level 2 penalty.
 
 1197/60 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 80(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 80(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2484,9 +2533,9 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 82 Offences relating to false or incorrect marking
 
-(1) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she tags or marks a fitting or appliance with a false or incorrect tag or marking relating to electrical safety.
+(1) A person commits an offence and is liable on conviction to a level 2 penalty if he or she tags or marks a fitting or appliance with a false or incorrect tag or marking relating to electrical safety.
 
-(2) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she sells or offers for sale a fitting or appliance that bears CCC marks, but the marks—
+(2) A person commits an offence and is liable on conviction to a level 2 penalty if he or she sells or offers for sale a fitting or appliance that bears CCC marks, but the marks—
 
 - (a) were applied otherwise than in accordance with the Conformity Cooperation Agreement; or
 - (b) do not comply with that Agreement.
@@ -2495,7 +2544,9 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 82(1): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 82(1): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 82(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 82(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2520,7 +2571,7 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3A) For the purposes of issuing a certificate of compliance for prescribed electrical work done on an installation or part installation, or for issuing an electrical safety certificate for an installation or part installation, the person issuing the certificate is entitled (if acting in good faith) to rely on the veracity of any supplier declaration of conformity relating to any articles used in or incorporated into the installation.
 
-(4) A person who sells or offers for sale a declared medium risk article commits an offence and is liable on summary conviction to a level 2 penalty—
+(4) A person who sells or offers for sale a declared medium risk article commits an offence and is liable on conviction to a level 2 penalty—
 
 - (a) if, at the time of sale or offer to sell, a supplier declaration of conformity for the article has not been made; or
 - (b) if, within 10 days after being asked by the Secretary to provide a test report or other document that shows how the article complies with the relevant standard, the person fails to provide a copy of that report or document; or
@@ -2534,6 +2585,7 @@ SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Regulation 83(3)(c): revoked, on 10 November 2011, by [regulation 34(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 83(3A): inserted, on 1 July 2013, by [regulation 12](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747110) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 83(4): substituted, on 10 November 2011, by [regulation 34(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 83(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 83(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2549,7 +2601,7 @@ SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) it is approved for sale by the Secretary under [regulation 85](#DLM2763726) and all conditions of the approval are complied with; or
 - (b) it is deemed, under [regulation 86](#DLM2763727), to be approved by the Secretary, and all relevant terms and conditions of the deemed approval are complied with.
 
-(3) A person who sells or offers for sale a declared high risk article commits an offence and is liable on summary conviction to a level 2 penalty if—
+(3) A person who sells or offers for sale a declared high risk article commits an offence and is liable on conviction to a level 2 penalty if—
 
 - (a) the article is not approved for sale under [regulation 85](#DLM2763726); or
 - (b) the article is approved for sale under [regulation 85](#DLM2763726), or deemed to be approved under [regulation 86](#DLM2763727), but all relevant terms and conditions of the approval or deemed approval are not complied with.
@@ -2559,6 +2611,7 @@ SR 1997/60 [r 101(1), (9)](https://github.com/joshmcarthur/nz-legislation/blob/g
 <details><summary>Amendment history</summary>
 
 - Regulation 84(1): amended, on 10 November 2011, by [regulation 35](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070470) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 84(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 84(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2623,12 +2676,13 @@ SR 1997/60 [r 101(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (5) A prohibition made under this regulation may be varied or revoked in the same way that it may be made.
 
-(6) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she manufactures, imports, sells (including offering to sell), or uses (including installs) any fitting or appliance contrary to a prohibition made under this regulation.
+(6) A person commits an offence and is liable on conviction to a level 2 penalty if he or she manufactures, imports, sells (including offering to sell), or uses (including installs) any fitting or appliance contrary to a prohibition made under this regulation.
 
 SR 1997/60 [r 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 87(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 87(6): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2645,12 +2699,13 @@ SR 1997/60 [r 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) The voltage of electricity supplied to a hand-held appliance must not exceed 250 AC volts to earth.
 
-(3) A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she installs or uses a hand-held appliance when either subclause (1) or (2) is not complied with.
+(3) A person commits an offence and is liable on conviction to a level 2 penalty if he or she installs or uses a hand-held appliance when either subclause (1) or (2) is not complied with.
 
 SR 1997/60 [rr 77(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 88(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 88(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2675,7 +2730,7 @@ SR 1997/60 [rr 77(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (f) supplied with electricity from a source isolated from earth with a voltage between conductors not exceeding 250 AC volts; or
 - (g) double-insulated.
 
-(3) A person commits an offence and is liable on summary conviction to a level 2 penalty if the person—
+(3) A person commits an offence and is liable on conviction to a level 2 penalty if the person—
 
 - (a) uses a hand-held appliance in breach of subclause (1) or (2); or
 - (b) allows another person to use a hand-held appliance in a manner that breaches subclause (1) or (2); or
@@ -2688,6 +2743,7 @@ SR 1997/60 [r 77(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 - Regulation 89(2)(c): amended, on 10 November 2011, by [regulation 36(1)(a)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070471) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 89(2)(c): amended, on 10 November 2011, by [regulation 36(1)(b)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070471) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 89(3): substituted, on 10 November 2011, by [regulation 36(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070471) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 89(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 89(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2713,13 +2769,14 @@ SR 1997/60 [r 77(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (3) A person is deemed to comply with subclause (2)(b) if he or she disables and marks the appliance in accordance with AS/NZS 4701.
 
-(4) A person who fails to comply with subclause (2) commits an offence and is liable on summary conviction to a level 2 penalty.
+(4) A person who fails to comply with subclause (2) commits an offence and is liable on conviction to a level 2 penalty.
 
 SR 1997/60 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 90(2)(a): amended, on 10 November 2011, by [regulation 37](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070472) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 90(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 90(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -2739,15 +2796,17 @@ SR 1997/60 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) give the record of the inspection to the person requesting the inspection; and
 - (b) keep a copy of it for at least 3 years, or send a copy to the Secretary.
 
-(4) A person who owns an electrical medical device commits an offence and is liable on summary conviction to a level 1 penalty if the device is not inspected in accordance with subclause (1).
+(4) A person who owns an electrical medical device commits an offence and is liable on conviction to a level 1 penalty if the device is not inspected in accordance with subclause (1).
 
-(5) A person who owns or operates an electrical medical device commits an offence and is liable on summary conviction to a level 1 penalty if the person uses, or allows another person to use, the electrical medical device knowing that it has not been inspected as required by this regulation, unless, because of an emergency, use of the device is justified in the circumstances.
+(5) A person who owns or operates an electrical medical device commits an offence and is liable on conviction to a level 1 penalty if the person uses, or allows another person to use, the electrical medical device knowing that it has not been inspected as required by this regulation, unless, because of an emergency, use of the device is justified in the circumstances.
 
 SR 1997/60 [r 46(2)(c), (d), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 91(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 91(4): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 91(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 91(5): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -3017,12 +3076,13 @@ SR 1997/60 [r 34(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 107 Offences relating to Part 8
 
-A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to take all practicable steps to comply with the requirements of any of [regulations 100 to 106](#DLM2763749).
+A person commits an offence and is liable on conviction to a level 2 penalty if he or she fails to take all practicable steps to comply with the requirements of any of [regulations 100 to 106](#DLM2763749).
 
 SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 107: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 107: amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -3101,12 +3161,13 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) The Secretary may amend or revoke any instruction, order, or requirement in the same way in which it was originally issued.
 
-(5) A person who fails to comply with an instruction, order, or requirement issued under this regulation commits an offence and is liable on summary conviction to a level 2 penalty.
+(5) A person who fails to comply with an instruction, order, or requirement issued under this regulation commits an offence and is liable on conviction to a level 2 penalty.
 
 1997/60 [r 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 110(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 110(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -3161,7 +3222,7 @@ The authentication mark required by [regulations 66](#DLM2763698) and [74A](#DLM
 
 #### 111C Offences relating to application of authentication mark
 
-A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she includes in or on a document a mark in the form illustrated in [Schedule 7](#DLM5343667) and the document—
+A person commits an offence and is liable on conviction to a level 2 penalty if he or she includes in or on a document a mark in the form illustrated in [Schedule 7](#DLM5343667) and the document—
 
 - (a) is not, but could reasonably be mistaken for being, a certificate of compliance or an electrical safety certificate; or
 - (b) is, or could reasonably be mistaken for being, advertising material.
@@ -3169,6 +3230,7 @@ A person commits an offence and is liable on summary conviction to a level 2 pen
 <details><summary>Amendment history</summary>
 
 - Regulation 111C: inserted, on 1 July 2013, by [regulation 15](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747115) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 111C: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -4477,50 +4539,23 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 27 September 2012.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Electricity (Safety) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity (Safety) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 [Electricity (Safety) Amendment Regulations 2012](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747000) (SR 2012/279)
 
