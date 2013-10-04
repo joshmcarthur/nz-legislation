@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 4 October 2013
 
 **Assent:** 18 November 2002
 
@@ -10674,7 +10674,7 @@ The EPA may appoint 1 or more enforcement officers under [section 93](#DLM166265
 
 (1) A person who is an importer commits an offence against this Act if the person, without reasonable excuse, fails to comply with [section 248(1)](#DLM4974109) (requirement to collect data or other information and keep records).
 
-(2) Every person who is convicted of an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who is convicted of an offence against subsection (1) is liable on conviction,—
 
 - (a) the first time the person is convicted of that offence, to a fine not exceeding $8,000:
 - (b) the second time the person is convicted of that offence, to a fine not exceeding $16,000:
@@ -10683,6 +10683,7 @@ The EPA may appoint 1 or more enforcement officers under [section 93](#DLM166265
 <details><summary>Amendment history</summary>
 
 - Section 259: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 259(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -10695,7 +10696,7 @@ The EPA may appoint 1 or more enforcement officers under [section 93](#DLM166265
 - (a) fails to provide information to the EPA or an enforcement officer when required to do so under [section 253](#DLM4974116); or
 - (b) fails to appear before the EPA or an enforcement officer, or fails to produce any document or documents, when required to do so under [section 254](#DLM4974117).
 
-(2) Every person who is convicted of an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who is convicted of an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $12,000:
 - (b) in the case of a body corporate, to a fine not exceeding $24,000.
@@ -10703,6 +10704,7 @@ The EPA may appoint 1 or more enforcement officers under [section 93](#DLM166265
 <details><summary>Amendment history</summary>
 
 - Section 260: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 260(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -10721,7 +10723,7 @@ The EPA may appoint 1 or more enforcement officers under [section 93](#DLM166265
   - (ii) the New Zealand Customs Service, a Customs officer, or a Customs Appeal Authority in relation to a power conferred on that person under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in relation to the goods levy; or
   - (iii) the Registrar of Motor Vehicles in relation to a power conferred on him or her under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to the motor vehicle levy.
 
-(2) Every person who is convicted of an offence against subsection (1) is liable on summary conviction,—
+(2) Every person who is convicted of an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $25,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -10729,6 +10731,7 @@ The EPA may appoint 1 or more enforcement officers under [section 93](#DLM166265
 <details><summary>Amendment history</summary>
 
 - Section 261: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 261(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -10736,7 +10739,7 @@ The EPA may appoint 1 or more enforcement officers under [section 93](#DLM166265
 
 #### 262 Offence for breach of confidentiality
 
-A person who knowingly contravenes [section 256](#DLM4974119) commits an offence and is liable on summary conviction to either or both of—
+A person who knowingly contravenes [section 256](#DLM4974119) commits an offence and is liable on conviction to either or both of—
 
 - (a) imprisonment for a term not exceeding 6 months:
 - (b) a fine not exceeding $15,000.
@@ -10744,6 +10747,7 @@ A person who knowingly contravenes [section 256](#DLM4974119) commits an offence
 <details><summary>Amendment history</summary>
 
 - Section 262: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 262: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -10760,7 +10764,7 @@ A person who knowingly contravenes [section 256](#DLM4974119) commits an offence
   - (iii) the Registrar of Motor Vehicles when required to do so under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to the motor vehicle levy; or
 - (c) provides altered, false, incomplete, or misleading information to the Minister or the EPA or any other person in respect of a matter in this Part.
 
-(2) Every person who is convicted of an offence against subsection (1) is liable on conviction on indictment to either or both of—
+(2) Every person who is convicted of an offence against subsection (1) is liable on conviction to either or both of—
 
 - (a) imprisonment for a term not exceeding 5 years:
 - (b) a fine not exceeding $50,000.
@@ -10768,6 +10772,7 @@ A person who knowingly contravenes [section 256](#DLM4974119) commits an offence
 <details><summary>Amendment history</summary>
 
 - Section 263: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 263(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -10787,7 +10792,7 @@ A person who knowingly contravenes [section 256](#DLM4974119) commits an offence
 
 (2) The activities are installing, operating, servicing, modifying, dismantling, or disposing of any electrical switchgear, refrigeration or air-conditioning equipment, or other heat-transfer medium.
 
-(3) A person who is convicted of an offence against subsection (1) is liable on summary conviction,—
+(3) A person who is convicted of an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $25,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -10795,6 +10800,7 @@ A person who knowingly contravenes [section 256](#DLM4974119) commits an offence
 <details><summary>Amendment history</summary>
 
 - Section 264: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 264(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -10822,14 +10828,17 @@ The circumstances in which a person described in [section 264(1)](#DLM4974130) m
 
 #### 266 Limitation period for commencement of proceedings
 
-Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence against—
+Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period for an offence against—
 
-- (a) [section 260](#DLM4974125) or [261(1)(a), (b), or (e)](#DLM4974126) may be laid at any time within 2 years from the time when the matter of the information arose:
-- (b) [section 259](#DLM4974124) or [261(1)(c) or (d)](#DLM4974126) may be commenced at any time within 7 years from the time when the matter of the information arose.
+- (a) [section 260](#DLM4974125) or [261(1)(a), (b), or (e)](#DLM4974126) ends on the date that is 2 years from the date on which the offence was committed:
+- (b) [section 259](#DLM4974124) or [261(1)(c) or (d)](#DLM4974126) ends on the date that is 7 years from the date on which the offence was committed.
 
 <details><summary>Amendment history</summary>
 
 - Section 266: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 266: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 266(a): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 266(b): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -12310,6 +12319,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
