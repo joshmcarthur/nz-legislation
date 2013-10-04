@@ -9,15 +9,15 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 4 October 2013
 
 **Assent:** 12 November 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -4850,7 +4850,7 @@ If a regional council declines to register an exempt service or record in the re
 
 #### 146 Operating unregistered exempt services
 
-(1) A person who, without reasonable excuse, operates, in a region, an exempt service that is not registered under [section 136](#DLM5285441) in that region commits an offence and is liable on summary conviction to a fine not exceeding—
+(1) A person who, without reasonable excuse, operates, in a region, an exempt service that is not registered under [section 136](#DLM5285441) in that region commits an offence and is liable on conviction to a fine not exceeding—
 
 - (a) $30,000, in the case of a first offence against this section; and
 - (b) $60,000, in the case of a second or subsequent offence against this section.
@@ -4860,6 +4860,7 @@ If a regional council declines to register an exempt service or record in the re
 <details><summary>Amendment history</summary>
 
 - Section 146: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 146(1): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -4867,7 +4868,7 @@ If a regional council declines to register an exempt service or record in the re
 
 #### 147 Operating public transport services that are not exempt or contracted
 
-(1) A person who, without reasonable excuse, operates, in a region, a public transport service that is not an exempt service and is not provided as a unit or part of a unit under contract with the regional council commits an offence and is liable on summary conviction to a fine not exceeding—
+(1) A person who, without reasonable excuse, operates, in a region, a public transport service that is not an exempt service and is not provided as a unit or part of a unit under contract with the regional council commits an offence and is liable on conviction to a fine not exceeding—
 
 - (a) $30,000, in the case of a first offence against this section; and
 - (b) $60,000, in the case of a second or subsequent offence against this section.
@@ -4880,6 +4881,7 @@ If a regional council declines to register an exempt service or record in the re
 <details><summary>Amendment history</summary>
 
 - Section 147: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 147(1): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -4887,7 +4889,7 @@ If a regional council declines to register an exempt service or record in the re
 
 #### 148 Varying registered exempt services without giving notice required by section 133
 
-A person who, without reasonable excuse, operates, in a region, a registered exempt service and varies the route or routes, timetables, or stops, stations, or terminals of the registered exempt service without giving the notice required under [section 133](#DLM5285436) commits an offence and is liable on summary conviction to a fine not exceeding—
+A person who, without reasonable excuse, operates, in a region, a registered exempt service and varies the route or routes, timetables, or stops, stations, or terminals of the registered exempt service without giving the notice required under [section 133](#DLM5285436) commits an offence and is liable on conviction to a fine not exceeding—
 
 - (a) $30,000, in the case of a first offence against this section; and
 - (b) $60,000, in the case of a second or subsequent offence against this section.
@@ -4895,6 +4897,7 @@ A person who, without reasonable excuse, operates, in a region, a registered exe
 <details><summary>Amendment history</summary>
 
 - Section 148: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 148: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -5295,13 +5298,19 @@ This Act comes into force on 1 August 2008.
 
 #### 47 Consequences of establishment of New Zealand Transport Agency
 
-(1) On 1 July 2008,—
+(1) On 1 August 2008,—
 
 - (a) Land Transport New Zealand and Transit New Zealand are dissolved; and
 - (b) the office of the Director of Land Transport ceases to exist; and
 - (c) the Transit New Zealand Act 1989 is called the Government Roading Powers Act 1989.
 
 (2) Schedule 2 applies to this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1): amended, on 26 March 2015, by [section 4](../2015/18-land-transport-management-amendment-act-2008-amendment-act-2015.md#DLM6402948) of the Land Transport Management Amendment Act 2008 Amendment Act 2015 (2015 No 18).
+
+</details>
 
 #### 48 Transitional and savings provisions
 
@@ -5543,13 +5552,15 @@ This is a reprint of the Land Transport Management Act 2003 that incorporates al
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
@@ -5573,7 +5584,7 @@ Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-
 
 Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
 
-Policing Act 2008 (2008 No 72): [sections 130(4)](../2008/72-policing-act-2008.md#DLM1102383), [116(a)(vii), (d)](../2008/72-policing-act-2008.md#DLM1102349)
+Policing Act 2008 (2008 No 72): [sections 116(a)(vii), (d)](../2008/72-policing-act-2008.md#DLM1102349), [130(4)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Land Transport Management Amendment Act 2008](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313300) (2008 No 47)
 
