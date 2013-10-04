@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 4 October 2013
 
 **Assent:** 26 September 2001
 
@@ -2639,11 +2639,12 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 
 (2) The notice must be accompanied by the evidence relied upon by new co-op for asserting that subsection (1) applies.
 
-(3) If new co-op contravenes this section, it commits an offence and is liable on summary conviction to a fine not exceeding $200,000 and a fine of $10,000 for every day that the offence continues.
+(3) If new co-op contravenes this section, it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for every day that the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 109F: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109F(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -2735,11 +2736,12 @@ For the purposes of [section 109D(1)(c)](#DLM4639268), the notice given by new c
 - (a) verifying the matter in question; or
 - (b) if it is unable to verify it, stating that it is unable to do so.
 
-(4) If new co-op contravenes subsection (3), it commits an offence and is liable on summary conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
+(4) If new co-op contravenes subsection (3), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 109J: inserted, on 27 July 2012, by [section 7](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371956) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109J(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -3697,11 +3699,12 @@ It does not detract from the achievement of the purpose set out in [section 150A
 
 (5) New co-op must make the terms of reference of the panel publicly available, including any amendments to those terms of reference.
 
-(6) If new co-op contravenes subsection (1), (2), or (5), it commits an offence and is liable on summary conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
+(6) If new co-op contravenes subsection (1), (2), or (5), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 150D: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150D(6): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -3713,11 +3716,12 @@ It does not detract from the achievement of the purpose set out in [section 150A
 
 (2) New co-op must ensure that at all times the chair and a majority of the members (including the chair) are independent.
 
-(3) If, without reasonable excuse, new co-op contravenes subsection (2), it commits an offence and is liable on summary conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
+(3) If, without reasonable excuse, new co-op contravenes subsection (2), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 150E: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150E(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -3737,11 +3741,12 @@ It does not detract from the achievement of the purpose set out in [section 150A
 
 (2) New co-op must make the manual publicly available, including any amendments to the manual.
 
-(3) If new co-op contravenes subsection (1) or (2), it commits an offence and is liable on summary conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
+(3) If new co-op contravenes subsection (1) or (2), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 150F: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150F(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -3765,11 +3770,12 @@ It does not detract from the achievement of the purpose set out in [section 150A
   - (ii) new co-op's reasons for amending the milk price manual contrary to that recommendation:
 - (c) if subsection (1)(c) applies, make publicly available a statement of new co-op's reasons for amending the milk price manual without having received a recommendation by the panel for the amendment.
 
-(3) If new co-op contravenes subsection (2), it commits an offence and is liable on summary conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
+(3) If new co-op contravenes subsection (2), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 150G: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150G(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -3910,11 +3916,12 @@ New co-op must, not later than 1 August in each year,—
   - (ii) a statement of new co-op's reasons for setting the base milk price other than in accordance with that recommendation:
 - (b) if subsection (1)(b) applies, make publicly available a statement of new co-op's reasons for setting the base milk price without having received a recommendation by the panel for the base milk price.
 
-(3) If new co-op contravenes subsection (2), it commits an offence and is liable on summary conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
+(3) If new co-op contravenes subsection (2), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 150N: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150N(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -3978,11 +3985,12 @@ The Commission must finalise its report under [section 150P](#DLM4640171) and ma
 - (a) the new base milk price; and
 - (b) a statement of new co-op's reasons for the change.
 
-(3) If new co-op contravenes subsection (2), it commits an offence and is liable on summary conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
+(3) If new co-op contravenes subsection (2), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
 
 <details><summary>Amendment history</summary>
 
 - Section 150R: inserted, on 27 July 2012, by [section 14](../2012/51-dairy-industry-restructuring-amendment-act-2012.md#DLM4371974) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 150R(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -5258,6 +5266,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
