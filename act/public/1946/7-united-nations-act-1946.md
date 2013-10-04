@@ -9,9 +9,9 @@ assent: "1946-09-16"
 
 # United Nations Act 1946
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/7-united-nations-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/7-united-nations-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/7-united-nations-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/7/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/7-united-nations-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/7-united-nations-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/7-united-nations-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/7/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 4 October 2013
 
 **Assent:** 16 September 1946
 
@@ -69,7 +69,7 @@ This Act may be cited as the United Nations Act 1946.
 
 (1) Every person who commits, or attempts to commit, or does any act with intent to commit, or counsels, procures, aids, abets, or incites any other person to commit, or conspires with any other person (whether in New Zealand or elsewhere) to commit any offence against any regulations made under this Act shall be liable on conviction, in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000, or, in the case of a company or other corporation, to a fine not exceeding $100,000.
 
-(2) The publication in the *Gazette* or in accordance with the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of any regulations made under this Act or of any Order in Council, Proclamation, order, notice, warrant, licence, or other act of authority under this Act or under the regulations must be treated for all purposes as being notice of the act of authority to all persons concerned, and in any prosecution the liability of the accused must be determined accordingly.
+(2) The publication in the *Gazette* or in accordance with the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of any regulations made under this Act or of any Order in Council, Proclamation, order, notice, warrant, licence, or other act of authority under this Act or under the regulations must be treated for all purposes as being notice of the act of authority to all persons concerned, and in any prosecution the liability of the defendant must be determined accordingly.
 
 (3) Nothing in this Act or in any regulations made under this Act shall be so construed or shall so operate as to take away or restrict the liability of any person for any offence punishable independently of this Act, but no person shall be punished twice for the same offence.
 
@@ -79,6 +79,7 @@ This Act may be cited as the United Nations Act 1946.
 - Section 3(1): amended, on 31 August 1990, by section 2(a) of the United Nations Amendment Act 1990 (1990 No 124).
 - Section 3(1): amended, on 31 August 1990, by section 2(b) of the United Nations Amendment Act 1990 (1990 No 124).
 - Section 3(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 3(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -120,6 +121,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
