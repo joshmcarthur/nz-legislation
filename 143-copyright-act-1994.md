@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2013-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2013
+**Version as at:** 4 October 2013
 
 **Assent:** 15 December 1994
 
@@ -4774,11 +4774,12 @@ The chief executive may appoint enforcement officers, on a permanent or temporar
 
 (4) A person who ceases to be an enforcement officer must return the person’s warrant of appointment.
 
-(5) A person who fails to comply with subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+(5) A person who fails to comply with subsection (4) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 134B: inserted, on 7 October 2011, by [section 6](../2011/72-copyright-amendment-act-2011.md#DLM3987420) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 134B(5): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -5420,7 +5421,7 @@ An enforcement officer to whom any document is produced for inspection under an 
 
 (1) No person may, without reasonable excuse, fail to comply with an order under [section 134Y](#DLM4127239).
 
-(2) Every person who breaches subsection (1) commits an offence and is liable on summary conviction,—
+(2) Every person who breaches subsection (1) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or a fine not exceeding $10,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -5428,6 +5429,7 @@ An enforcement officer to whom any document is produced for inspection under an 
 <details><summary>Amendment history</summary>
 
 - Section 134ZA: inserted, on 7 October 2011, by [section 6](../2011/72-copyright-amendment-act-2011.md#DLM3987420) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 134ZA(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -6112,7 +6114,7 @@ A Customs officer to whom any document is produced for inspection under an order
 
 (3) No person may, without reasonable excuse, refuse or fail to comply with an order made under [section 144D](#DLM4127268).
 
-(4) Every person who breaches any of subsections (1) to (3) commits an offence and is liable on summary conviction,—
+(4) Every person who breaches any of subsections (1) to (3) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
@@ -6120,6 +6122,7 @@ A Customs officer to whom any document is produced for inspection under an order
 <details><summary>Amendment history</summary>
 
 - Section 144I: inserted, on 7 October 2011, by [section 10](../2011/72-copyright-amendment-act-2011.md#DLM3987481) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 144I(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -9240,6 +9243,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 [Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/336-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2013.md) (SR 2013/336)
 
