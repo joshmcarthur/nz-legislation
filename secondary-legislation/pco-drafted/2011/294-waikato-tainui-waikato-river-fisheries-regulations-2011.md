@@ -10,7 +10,9 @@ gazetted: "2011-08-25"
 
 # Waikato-Tainui (Waikato River Fisheries) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/294/en/2011-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/294/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 October 2013
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 22nd day of August 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Fisheries.
 
 Pursuant to [section 186](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) of the Fisheries Act 1996 and [section 93](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630170) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -673,12 +681,19 @@ A whakaaetanga kohikohia issued by the Trust for the purpose in [regulation 7(4)
 
 #### 27 Penalties
 
-(1) A person who commits an offence under any of [regulation 25(1)](#DLM3930972) to (3) is liable on summary conviction to a fine not exceeding $20,000.
+(1) A person who commits an offence under any of [regulation 25(1)](#DLM3930972) to (3) is liable on conviction to a fine not exceeding $20,000.
 
-(2) A person who commits an offence under any of [regulation 25(4)](#DLM3930972) to (7) is liable on summary conviction,—
+(2) A person who commits an offence under any of [regulation 25(4)](#DLM3930972) to (7) is liable on conviction,—
 
 - (a) on the first conviction, to a fine not exceeding $10,000; and
 - (b) on each subsequent conviction on any of the offences, to a fine not exceeding $20,000 on each offence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(1): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Regulation 27(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 ### Administrative matters
 
@@ -706,28 +721,24 @@ The Trust—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3931056"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations provide for Waikato-Tainui to manage customary fishing on the Waikato River through the issuing of customary fishing authorisations to fisheries managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191). They do not derogate from requirements for authorisations in Acts of Parliament.
-
-The regulations also provide for Waikato-Tainui to recommend to the Minister of Fisheries and Aquaculture the making of bylaws restricting or prohibiting fishing on the Waikato River of fisheries managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
-
-Terms used in these regulations that are defined in the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) or the [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) have the meanings given to them in the Acts. That rule does not apply if it is clear from the context that the defined term is inappropriate—for example, in the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) “approved” means approved by the chief executive while in these regulations it means approved by the Minister.
-
-The relevant definitions from the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) are “chief executive”, “commercial fishing”, “effect”, “fisheries resources”, “fishery officer”, “fishing”, “fishing permit”, “Ministry”, “possession”, “sports fish”, “taking”, “vessel”, “working day”, and any defined terms used in the definitions.
-
-The relevant definitions from the [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) are “2009 deed”, “Trust”, “Waikato-Tainui”, and any other defined terms used in the definitions.
-
-As with all legislation, the rules and definitions in the Interpretation Act 1999 apply to these regulations as provided in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
-
-The regulations come into force 28 days after they are notified in the *Gazette*.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 25 August 2011.
 
-These regulations are administered by the Ministry of Fisheries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Waikato-Tainui (Waikato River Fisheries) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
