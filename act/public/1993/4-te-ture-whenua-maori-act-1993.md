@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 4 October 2013
 
 **Other title:** Maori Land Act 1993
 
@@ -6857,7 +6857,7 @@ Members of the committee of management of a Maori incorporation shall be entitle
 - (e) give such directions as it thinks fit for the conduct of the business of the incorporation:
 - (f) suspend for such period as the court thinks fit all or any of the provisions of the constitution of the incorporation:
 - (g) order the winding up of the incorporation:
-- (h) refer any matter to the Attorney-General to consider whether any information should be laid or any prosecution commenced against any person or persons.
+- (h) refer any matter to the Attorney-General to consider whether any charging document should be filed or any prosecution commenced against any person or persons.
 
 (8) The court may, before appointing an examining officer in respect of a Maori incorporation, require security for the cost of the examination, to be given by the applicant; and may, on completion of the investigation or at any stage of it, make such order as it thinks fit for the payment, by the incorporation or by a shareholder or any other person, of a reasonable sum to defray the costs of the examination and of any inquiry before the court.
 
@@ -6877,6 +6877,7 @@ Members of the committee of management of a Maori incorporation shall be entitle
 
 - Section 280(3)(b): amended, on 1 July 2002, by [section 41(a)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144326) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 280(3)(c): repealed, on 1 July 2002, by [section 41(b)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144326) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 280(7)(h): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -9004,6 +9005,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
