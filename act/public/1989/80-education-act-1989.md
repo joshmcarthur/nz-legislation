@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 4 October 2013
 
 **Assent:** 29 September 1989
 
@@ -173,13 +173,13 @@ An Act to reform the administration of education
 
 - Section 2(1) **assisted student**: repealed, on 30 August 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) **composite school**: inserted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1) **correspondence school**: substituted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **correspondence school**: replaced, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **crime involving dishonesty**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **criteria for registration**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) **doctor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) **domestic student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 2(1) **doctor**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **domestic student**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) **domestic student** paragraph (c): amended, on 30 August 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 2(1) **enrolment scheme**: substituted, on 19 December 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 2(1) **enrolment scheme**: replaced, on 19 December 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 2(1) **enrolment scheme**: amended, on 8 July 2000, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 2(1) **exempt student**: repealed, on 30 August 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) **foreign student**: repealed, on 30 August 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -191,32 +191,32 @@ An Act to reform the administration of education
 - Section 2(1) **international student**: inserted, on 30 August 2011, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) **lead provider**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **managers of a private school**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) **Minister**: substituted, on 1 January 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 2(1) **Ministry**: substituted, on 1 January 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 2(1) **Minister**: replaced, on 1 January 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 2(1) **Ministry**: replaced, on 1 January 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 2(1) **overcrowding**: inserted, on 20 June 1991, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
 - Section 2(1) **participating student**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **partnership school contract**: inserted, on 13 June 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **partnership school kura hourua**: inserted, on 13 June 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **primary partnership school kura hourua**: inserted, on 13 June 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 2(1) **primary school**: substituted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **primary school**: replaced, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **principal**: replaced, on 13 June 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **provider group**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **registered establishment**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **registered school**: replaced, on 13 June 2013, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **review officer**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **secondary component**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) **secondary school**: substituted, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **secondary school**: replaced, on 1 January 1990, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) **secondary-tertiary programme**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **serious criminal activity**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) **sponsor**: inserted, on 13 June 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **State school**: amended, on 20 May 2010, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(1) **tertiary component**: inserted, on 21 December 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(2): substituted, on 20 May 2010, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 2(2): replaced, on 20 May 2010, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(3): repealed, on 30 August 2011, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 2(4): added, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(4): inserted, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 2(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 2(5): added, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 2(6): added, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(5): inserted, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(6): inserted, on 1 January 2003, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 </details>
 
@@ -279,18 +279,18 @@ Except as provided in this Act or the [Private Schools Conditional Integration A
 - (a) without the consent of the board; and
 - (b) without paying the amount required by [section 4B](#DLM177453);—
 
-but in that case the student shall not be counted for the purpose of calculating or ascertaining the schools entitlement to teachers or funding.
+but in that case the student shall not be counted for the purpose of calculating or ascertaining the school's entitlement to teachers or funding.
 
 <details><summary>Amendment history</summary>
 
-- Section 4: substituted, on 1 January 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 4: replaced, on 1 January 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 4 heading: amended, on 30 August 2011, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(1): amended, on 30 August 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(1)(b): amended, on 20 May 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 4(2): amended, on 30 August 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 4(3): substituted, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 4(4): substituted, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 4(5): substituted, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(3): replaced, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(4): replaced, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(5): replaced, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(6): repealed, on 30 August 2011, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(7): amended, on 30 August 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(8): amended, on 30 August 2011, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -314,7 +314,7 @@ an international student of a kind or description for the time being specified i
 
 <details><summary>Amendment history</summary>
 
-- Section 4A: substituted, on 1 January 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 4A: replaced, on 1 January 1992, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 4A heading: amended, on 30 August 2011, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4A(1): amended, on 30 August 2011, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4A(3): amended, on 30 August 2011, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -460,8 +460,8 @@ shall in any year be or continue to be enrolled at a primary school, or in a cla
 
 <details><summary>Amendment history</summary>
 
-- Section 5(4): added, on 23 July 1990, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 5(5): added, on 23 July 1990, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 5(4): inserted, on 23 July 1990, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 5(5): inserted, on 23 July 1990, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -528,7 +528,7 @@ shall be or continue to be enrolled in a course, class, or programme at a corres
 
 - Section 7A: inserted, on 1 January 1990, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 7A heading: amended, on 23 July 1990, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 7A(1)(a): substituted, on 23 July 1990, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 7A(1)(a): replaced, on 23 July 1990, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 7A(1)(a): amended, on 1 January 1993, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 7A(1)(ab): replaced, on 13 June 2013, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
@@ -586,7 +586,7 @@ unless there have been paid to the board the fees (if any) prescribed by the boa
   - (i) has not completed the work of form 2; and
   - (ii) has not completed work equivalent to the work of form 2,—
 
-may be or continue to be enrolled at a secondary school, or in a class above form 2 at a composite school; and
+  may be or continue to be enrolled at a secondary school, or in a class above form 2 at a composite school; and
 
 - (d) a person under 21 may be or continue to be enrolled at a secondary school, or in a class above form 2 at a composite school, on or after 1 January after the person's 19th birthday,—
 
@@ -722,7 +722,7 @@ the direction shall forthwith take effect, and [section 9(2)](#DLM177471) shall 
 
 <details><summary>Amendment history</summary>
 
-- Section 11A: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11A: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -753,7 +753,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11B: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11B: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -771,7 +771,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11C: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11C: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -792,9 +792,9 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11D: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11D: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 11D(2)(b): amended, on 25 October 2001, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 11D(2)(c): added, on 25 October 2001, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 11D(2)(c): inserted, on 25 October 2001, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -812,7 +812,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11E: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11E: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 11E(2)(c): amended, on 20 May 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -847,14 +847,14 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11F: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 11F(1)(d): substituted, on 21 December 2010, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 11F(1)(e): substituted, on 21 December 2010, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 11F(1)(f): added, on 21 December 2010, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 11F: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11F(1)(d): replaced, on 21 December 2010, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 11F(1)(e): replaced, on 21 December 2010, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 11F(1)(f): inserted, on 21 December 2010, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 11F(2): amended, on 21 December 2010, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 11F(3)(b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 11F(3)(c): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 11F(3)(d): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 11F(3)(d): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -885,8 +885,8 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11G: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 11G(3): substituted, on 25 October 2001, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 11G: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11G(3): replaced, on 25 October 2001, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -915,7 +915,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11H: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11H: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -938,7 +938,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11I: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11I: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -966,7 +966,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11J: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11J: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -984,7 +984,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11K: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11K: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -1005,7 +1005,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11L: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11L: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -1023,7 +1023,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11M: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11M: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 11M(3): amended, on 20 May 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -1075,7 +1075,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11N: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11N: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -1103,11 +1103,11 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11O: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11O: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 11O heading: amended, on 25 October 2001, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 11O(1A): inserted, on 25 October 2001, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 11O(4): substituted, on 25 October 2001, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 11O(5): substituted, on 25 October 2001, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 11O(4): replaced, on 25 October 2001, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 11O(5): replaced, on 25 October 2001, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -1156,7 +1156,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11P: substituted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11P: replaced, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -1218,7 +1218,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 11Q: substituted, on 19 December 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 11Q: replaced, on 19 December 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 11Q(1): amended, on 20 May 2010, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 11Q(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 11Q(2): amended, on 8 July 2000, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
@@ -1232,30 +1232,6 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 12: repealed, on 20 June 1991, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM177875"></a>
-
-#### 12A Out-of-zone applicants for certain language courses
-
-<details><summary>Amendment history</summary>
-
-- Section 12A: repealed, on 20 June 1991, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM177878"></a>
-
-#### 12B Exemptions from enrolment schemes in exceptional cases
-
-<details><summary>Amendment history</summary>
-
-- Section 12B: repealed, on 19 December 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -1281,7 +1257,7 @@ The purpose of the provisions of this Act concerning the standing-down, suspensi
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 13: replaced, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -1309,7 +1285,7 @@ The purpose of the provisions of this Act concerning the standing-down, suspensi
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 14: replaced, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 14(1)(b): amended, on 17 May 2006, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
@@ -1339,7 +1315,7 @@ The purpose of the provisions of this Act concerning the standing-down, suspensi
 
 <details><summary>Amendment history</summary>
 
-- Section 15: substituted, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 15: replaced, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -1369,7 +1345,7 @@ The purpose of the provisions of this Act concerning the standing-down, suspensi
 
 <details><summary>Amendment history</summary>
 
-- Section 16: substituted, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 16: replaced, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 16(1)(ba): inserted, on 13 June 2013, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 16(2A): inserted, on 13 June 2013, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 16(5): inserted, on 13 June 2013, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
@@ -1397,7 +1373,7 @@ The purpose of the provisions of this Act concerning the standing-down, suspensi
 
 <details><summary>Amendment history</summary>
 
-- Section 17: substituted, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 17: replaced, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -1508,7 +1484,7 @@ If a student has been suspended, the student, the student's parents, and their r
 
 <details><summary>Amendment history</summary>
 
-- Section 18: substituted, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 18: replaced, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -1559,9 +1535,9 @@ If a student has been suspended, the student, the student's parents, and their r
 
 <details><summary>Amendment history</summary>
 
-- Section 18A: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 18A: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 18A(1): amended, on 8 July 2000, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 18A(3): substituted, on 8 July 2000, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 18A(3): replaced, on 8 July 2000, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -1690,7 +1666,7 @@ and may be revoked under this section accordingly.
 - Section 21(2): amended, on 19 December 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 21(6): amended, on 23 July 1990, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 21(8A): inserted, on 19 December 1998, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 21(9): added, on 1 January 1990, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 21(9): inserted, on 1 January 1990, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 21 compare note: repealed, on 20 May 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -1747,7 +1723,7 @@ and may be revoked under this section accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Section 22A: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 22A: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
 
@@ -1815,7 +1791,7 @@ For so long as a certificate under [section 21](#DLM178227) or [section 22](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 25(2): amended, on 13 June 2013, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 25(4): substituted, on 21 December 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 25(4): replaced, on 21 December 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 25(5): inserted, on 13 June 2013, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 25(6): inserted, on 13 June 2013, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 25(7): inserted, on 13 June 2013, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
@@ -1854,11 +1830,11 @@ that it is inappropriate to do so.
 <details><summary>Amendment history</summary>
 
 - Section 25A: inserted, on 1 January 1992, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 25A(1): substituted, on 25 October 2001, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 25A(1): replaced, on 25 October 2001, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 25A(1A): inserted, on 25 October 2001, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 25A(1B): inserted, on 25 October 2001, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 25A(2)(a): amended, on 25 October 2001, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 25A(3): substituted, on 25 October 2001, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 25A(3): replaced, on 25 October 2001, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -2091,7 +2067,7 @@ commits an offence, and is liable on conviction to a fine not exceeding $1,000.
 - Section 31(7): amended, on 13 June 2013, by [section 10(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 31(7): amended, on 17 December 2008, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
 - Section 31(8A): inserted, on 13 June 2013, by [section 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 31(9): added, on 21 December 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 31(9): inserted, on 21 December 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 31(10): inserted, on 13 June 2013, by [section 10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
@@ -2413,7 +2389,7 @@ Every fine recovered under this Part shall be paid to the board on whose behalf 
 
 <details><summary>Amendment history</summary>
 
-- Section 35A: substituted, on 21 December 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35A: replaced, on 21 December 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 
 </details>
 
@@ -2437,7 +2413,7 @@ The Secretary may require the managers of a school that is not registered under 
 
 <details><summary>Amendment history</summary>
 
-- Section 35B: substituted, on 21 December 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35B: replaced, on 21 December 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 
 </details>
 
@@ -2465,7 +2441,7 @@ The criteria for registration as a private school under [section 35A](#DLM178265
 
 <details><summary>Amendment history</summary>
 
-- Section 35C: substituted, on 21 December 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35C: replaced, on 21 December 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 
 </details>
 
@@ -2905,114 +2881,6 @@ As soon as practicable after the end of each financial year during which a schoo
 
 *\[Repealed\]*
 
-<a id="DLM178296"></a>
-
-#### 39A Minister may require Board to negotiate document of accountability
-
-<details><summary>Amendment history</summary>
-
-- Section 39A: repealed, on 28 February 2002, by [section 86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178299"></a>
-
-#### 39B Minister may prepare document where no agreement reached
-
-<details><summary>Amendment history</summary>
-
-- Section 39B: repealed, on 28 February 2002, by [section 86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178702"></a>
-
-#### 39C Contents of documents
-
-<details><summary>Amendment history</summary>
-
-- Section 39C: repealed, on 28 February 2002, by [section 86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178705"></a>
-
-#### 39D Amendments to documents
-
-<details><summary>Amendment history</summary>
-
-- Section 39D: repealed, on 28 February 2002, by [section 86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178708"></a>
-
-#### 39E Revocation of documents
-
-<details><summary>Amendment history</summary>
-
-- Section 39E: repealed, on 28 February 2002, by [section 86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178711"></a>
-
-#### 39F Board to comply with document of accountability
-
-<details><summary>Amendment history</summary>
-
-- Section 39F: repealed, on 28 February 2002, by [section 86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178714"></a>
-
-#### 39G Non-compliance with document
-
-<details><summary>Amendment history</summary>
-
-- Section 39G: repealed, on 28 February 2002, by [section 86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178717"></a>
-
-#### 39H Minister may dismiss Board where non-compliance not rectified
-
-<details><summary>Amendment history</summary>
-
-- Section 39H: repealed, on 28 February 2002, by [section 86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178720"></a>
-
-#### 39I Minister to publish certain documents and directions
-
-<details><summary>Amendment history</summary>
-
-- Section 39I: repealed, on 28 February 2002, by [section 86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-
-</details>
-
-*\[Repealed\]*
-
 <a id="DLM178723"></a>
 
 #### 40 Board responsible to Minister
@@ -3090,114 +2958,6 @@ As soon as practicable after the end of each financial year during which a schoo
 <details><summary>Amendment history</summary>
 
 - Section 45: repealed, on 6 April 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178746"></a>
-
-#### 45A Minister may require Board to negotiate document of accountability
-
-<details><summary>Amendment history</summary>
-
-- Section 45A: repealed, on 6 April 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178749"></a>
-
-#### 45B Minister may prepare document where no agreement reached
-
-<details><summary>Amendment history</summary>
-
-- Section 45B: repealed, on 6 April 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178752"></a>
-
-#### 45C Contents of documents
-
-<details><summary>Amendment history</summary>
-
-- Section 45C: repealed, on 6 April 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178755"></a>
-
-#### 45D Amendments to documents
-
-<details><summary>Amendment history</summary>
-
-- Section 45D: repealed, on 6 April 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178758"></a>
-
-#### 45E Revocation of documents
-
-<details><summary>Amendment history</summary>
-
-- Section 45E: repealed, on 6 April 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178761"></a>
-
-#### 45F Board to comply with document of accountability
-
-<details><summary>Amendment history</summary>
-
-- Section 45F: repealed, on 6 April 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178764"></a>
-
-#### 45G Non-compliance with document
-
-<details><summary>Amendment history</summary>
-
-- Section 45G: repealed, on 6 April 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178767"></a>
-
-#### 45H Minister may dismiss Board where non-compliance not rectified
-
-<details><summary>Amendment history</summary>
-
-- Section 45H: repealed, on 6 April 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM178770"></a>
-
-#### 45I Minister to publish certain documents and directions
-
-<details><summary>Amendment history</summary>
-
-- Section 45I: repealed, on 6 April 2004, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
 
 </details>
 
@@ -3434,20 +3194,20 @@ In this Part, [Part 7A](#DLM180100), and [Part 8](#DLM180130), unless the contex
 - Section 60 **assisted student**: repealed, on 30 August 2011, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 **board** paragraph (a): amended, on 20 May 2010, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 60 **Chief Review Officer**: inserted, on 23 July 1990, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 60 **domestic student**: substituted, on 30 August 2011, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 60 **domestic student**: replaced, on 30 August 2011, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 **exempt student**: repealed, on 30 August 2011, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 **foreign student**: repealed, on 30 August 2011, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 **international student**: inserted, on 30 August 2011, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 **Minister**: inserted, on 1 January 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 **Ministry**: inserted, on 1 January 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 **national curriculum objective**: repealed, on 1 January 1992, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 60 **national education guidelines**: substituted, on 1 January 1992, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 60 **national education guidelines**: replaced, on 1 January 1992, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 **national education guidelines**: amended, on 17 December 2008, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
 - Section 60 **national education guidelines**: amended, on 19 December 1998, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 60 **review officer**: inserted, on 23 July 1990, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 60 **Secretary**: added, on 1 January 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 60 **Teachers Council**: added, on 20 May 2010, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 60 **unsupervised access to students**: added, on 20 May 2010, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 60 **Secretary**: inserted, on 1 January 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 60 **Teachers Council**: inserted, on 20 May 2010, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 60 **unsupervised access to students**: inserted, on 20 May 2010, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -3491,12 +3251,12 @@ In this Part, [Part 7A](#DLM180100), and [Part 8](#DLM180130), unless the contex
 
 - Section 60A: inserted, on 1 January 1992, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60A(1): amended, on 25 June 1993, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 60A(1)(a): substituted, on 25 October 2001, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 60A(1)(a): replaced, on 25 October 2001, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 60A(1)(aa): inserted, on 19 December 1998, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 60A(1)(ba): inserted, on 17 December 2008, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
-- Section 60A(1)(c): substituted, on 25 October 2001, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 60A(1)(c): replaced, on 25 October 2001, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 60A(1)(c)(i): amended, on 25 October 2001, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 60A(2): added, on 19 December 1998, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 60A(2): inserted, on 19 December 1998, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -3569,7 +3329,7 @@ In this Part, [Part 7A](#DLM180100), and [Part 8](#DLM180130), unless the contex
 
 <details><summary>Amendment history</summary>
 
-- Section 61: substituted, on 25 October 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 61: replaced, on 25 October 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 61(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 61(4)(a): amended, on 17 December 2008, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/108-education-national-standards-amendment-act-2008.md) of the Education (National Standards) Amendment Act 2008 (2008 No 108).
 
@@ -3587,10 +3347,10 @@ In this Part, [Part 7A](#DLM180100), and [Part 8](#DLM180130), unless the contex
 
 <details><summary>Amendment history</summary>
 
-- Section 62: substituted, on 25 October 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 62: replaced, on 25 October 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 62(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 62(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 62(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 62(3): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3605,7 +3365,7 @@ A school charter has effect as an undertaking by the board to the Minister to ta
 
 <details><summary>Amendment history</summary>
 
-- Section 63: substituted, on 25 October 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 63: replaced, on 25 October 2001, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 63(a): amended, on 17 May 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
@@ -3677,7 +3437,7 @@ Subject to [Part 8A](#DLM180186) and [section 120A](#DLM181143), a board may fro
 
 <details><summary>Amendment history</summary>
 
-- Section 65: substituted, on 1 January 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 65: replaced, on 1 January 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 
 </details>
 
@@ -3774,12 +3534,12 @@ Subject to [Part 8A](#DLM180186) and [section 120A](#DLM181143), a board may fro
 <details><summary>Amendment history</summary>
 
 - Section 65D: inserted, on 23 July 1990, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 65D(3): added, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 65D(3): inserted, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 65D(3): amended, on 20 May 2010, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 65D(4): added, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 65D(5): added, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 65D(4): inserted, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 65D(5): inserted, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 65D(5): amended, on 20 May 2010, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 65D(6): added, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 65D(6): inserted, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -3848,7 +3608,7 @@ Subject to [Part 8A](#DLM180186) and [section 120A](#DLM181143), a board may fro
 
 <details><summary>Amendment history</summary>
 
-- Section 65G: substituted, on 1 January 1992, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 65G: replaced, on 1 January 1992, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 
 </details>
 
@@ -3924,7 +3684,7 @@ Subject to [Part 8A](#DLM180186) and [section 120A](#DLM181143), a board may fro
 
 <details><summary>Amendment history</summary>
 
-- Section 66: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 66: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 66(8): amended, on 17 May 2006, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
@@ -3937,7 +3697,7 @@ The governing board of a board must not delegate any power to borrow money that 
 
 <details><summary>Amendment history</summary>
 
-- Section 66A: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 66A: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3969,7 +3729,7 @@ The governing board of a board must not delegate any power to borrow money that 
 
 <details><summary>Amendment history</summary>
 
-- Section 67: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 67: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3987,7 +3747,7 @@ The governing board of a board must not delegate any power to borrow money that 
 
 <details><summary>Amendment history</summary>
 
-- Section 67A: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 67A: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -4005,7 +3765,7 @@ The governing board of a board must not delegate any power to borrow money that 
 
 <details><summary>Amendment history</summary>
 
-- Section 67B: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 67B: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -4029,8 +3789,8 @@ The governing board of a board must not delegate any power to borrow money that 
 
 <details><summary>Amendment history</summary>
 
-- Section 68 heading: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 68(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 68 heading: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 68(1): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(1A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(1B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -4069,11 +3829,11 @@ Except as provided in [section 68](#DLM179542), a board shall not acquire an int
 
 <details><summary>Amendment history</summary>
 
-- Section 70 heading: substituted, on 19 December 1998, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 70(1): substituted, on 19 December 1998, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 70 heading: replaced, on 19 December 1998, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 70(1): replaced, on 19 December 1998, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 70(1A): inserted, on 19 December 1998, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 70(5): substituted, on 19 December 1998, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 70(6): added, on 19 December 1998, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 70(5): replaced, on 19 December 1998, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 70(6): inserted, on 19 December 1998, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -4155,6 +3915,8 @@ Except as provided in [section 68](#DLM179542), a board shall not acquire an int
 
 (7) In relation to an integrated school, this section applies subject to the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) and to any integration agreement in force between the Minister and the proprietors of the school.
 
+1949 No 24 [s 6D](../1949/24-education-lands-act-1949.md#DLM258242)
+
 <details><summary>Amendment history</summary>
 
 - Section 70C: inserted, on 17 May 2006, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
@@ -4217,7 +3979,7 @@ Subject to any enactment, the general law of New Zealand, and the school's chart
 
 <details><summary>Amendment history</summary>
 
-- Section 73: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 73: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 73(2)(c)(ii): amended, on 20 May 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -4351,10 +4113,10 @@ The principal of a State school shall take all reasonable steps to ensure that�
 
 <details><summary>Amendment history</summary>
 
-- Section 78A: substituted, on 23 July 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 78A(1): substituted, on 19 December 1998, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 78A: replaced, on 23 July 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 78A(1): replaced, on 19 December 1998, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 78A(1A): inserted, on 19 December 1998, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 78A(2): substituted, on 19 December 1998, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 78A(2): replaced, on 19 December 1998, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 78A(4): amended, on 19 December 1998, by [section 24(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 78A(4): amended, on 19 December 1998, by [section 24(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
@@ -4406,7 +4168,7 @@ The board of a State school, or the management of a school registered under [sec
 
 <details><summary>Amendment history</summary>
 
-- Section 78C: substituted, on 20 May 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 78C: replaced, on 20 May 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -4420,7 +4182,7 @@ The board of a State school, or the management of a school registered under [sec
 
 <details><summary>Amendment history</summary>
 
-- Section 78CA: substituted, on 20 May 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 78CA: replaced, on 20 May 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -4434,7 +4196,7 @@ The board of a State school, or the management of a school registered under [sec
 
 <details><summary>Amendment history</summary>
 
-- Section 78CB: substituted, on 20 May 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 78CB: replaced, on 20 May 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -4731,7 +4493,7 @@ The purpose of this Part is to provide for a range of interventions that may be 
 
 (2) On publication of a notice under subsection (1), the Secretary must, by notice in the *Gazette*, appoint a commissioner for the school, and state the date on which the appointment takes effect.
 
-(3) The Secretary may, by notice in the *Gazette*, dissolve the board of a school and appoint a commissioner it its place, as from a specified date, if any of the following applies:
+(3) The Secretary may, by notice in the *Gazette*, dissolve the board of a school and appoint a commissioner in its place, as from a specified date, if any of the following applies:
 
 - (a) the board has not held a meeting during the previous 3 months:
 - (b) so many casual vacancies have arisen that there is no longer any member of the board who is eligible to preside at meetings of the board:
@@ -4747,7 +4509,7 @@ The purpose of this Part is to provide for a range of interventions that may be 
 <details><summary>Amendment history</summary>
 
 - Section 78N: inserted, on 25 October 2001, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 78N(4): added, on 20 May 2010, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 78N(4): inserted, on 20 May 2010, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -4872,9 +4634,9 @@ Within 1 year of the date of a notice under any of [sections 78J(1)](#DLM180106)
 
 <details><summary>Amendment history</summary>
 
-- Section 79: substituted, on 8 August 1991, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/90-education-amendment-act-no-2-1991.md) of the Education Amendment Act (No 2) 1991 (1991 No 90).
+- Section 79: replaced, on 8 August 1991, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/90-education-amendment-act-no-2-1991.md) of the Education Amendment Act (No 2) 1991 (1991 No 90).
 - Section 79(1): amended, on 25 October 2001, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 79(3): added, on 25 October 2001, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 79(3): inserted, on 25 October 2001, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -5041,20 +4803,20 @@ Notwithstanding [sections 79 to 81](#DLM180131),—
 <details><summary>Amendment history</summary>
 
 - Section 87(1): amended, on 25 October 2001, by [section 23(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(2): added, on 8 July 2000, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 87(2): inserted, on 8 July 2000, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 87(2)(b): amended, on 25 October 2001, by [section 23(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(2)(c): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(2)(c): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 87(2)(ca): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(2)(d): added, on 25 October 2001, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(2)(e): added, on 25 October 2001, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(3): added, on 25 October 2001, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(2)(d): inserted, on 25 October 2001, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(2)(e): inserted, on 25 October 2001, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(3): inserted, on 25 October 2001, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 87(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 87(3A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(4): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(7): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(8): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(4): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(5): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(6): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(7): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(8): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -5341,7 +5103,7 @@ No board shall pay all or any part of the salary of a regular teacher in respect
 
 - Section 91H: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
 - Section 91H(1): amended, on 8 July 2000, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 91H(2): substituted, on 8 July 2000, by section [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 91H(2): replaced, on 8 July 2000, by section [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -5552,17 +5314,17 @@ has no immediate caregiver.
 
 - Section 92(1) **board**: amended, on 20 May 2010, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 92(1) **composite school**: inserted, on 1 January 1990, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 92(1) **correspondence school**: substituted, on 1 January 1990, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 92(1) **correspondence school**: replaced, on 1 January 1990, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 92(1) **immediate caregiver** paragraph (a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 92(1) **immediate caregiver** paragraph (b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 92(1) **intermediate school**: substituted, on 1 January 1990, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 92(1) **Minister**: substituted, on 1 January 1992, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 92(1) **intermediate school**: replaced, on 1 January 1990, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 92(1) **Minister**: replaced, on 1 January 1992, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 92(1) **Ministry**: inserted, on 1 January 1992, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 92(1) **partner**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 92(1) **primary school**: inserted, on 1 January 1990, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 92(1) **principal**: amended, on 20 May 2010, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 92(1) **secondary school**: inserted, on 1 January 1990, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 92(1) **Secretary**: substituted, on 1 January 1992, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 92(1) **Secretary**: replaced, on 1 January 1992, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 92(1) **special institution** paragraph (c): amended, on 20 May 2010, by [section 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 92(1) **special institution** paragraph (c): amended, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 92(1) **special institution** paragraph (c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -5608,8 +5370,8 @@ has no immediate caregiver.
 
 <details><summary>Amendment history</summary>
 
-- Section 94: substituted, on 1 January 1992, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 94(1)(b): substituted, on 8 July 2000, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 94: replaced, on 1 January 1992, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 94(1)(b): replaced, on 8 July 2000, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 
 </details>
 
@@ -5727,7 +5489,7 @@ if the effect of the appointment of the maximum number of trustees under such ap
 - Section 94C(1): repealed, on 17 May 2006, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 94C(2): amended, on 17 May 2006, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 94C(3): amended, on 17 May 2006, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 94C(4): added, on 17 May 2006, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 94C(4): inserted, on 17 May 2006, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -5845,7 +5607,7 @@ if the effect of the appointment of the maximum number of trustees under such ap
 
 <details><summary>Amendment history</summary>
 
-- Section 99(1): substituted, on 1 January 1992, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 99(1): replaced, on 1 January 1992, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 
 </details>
 
@@ -5860,7 +5622,7 @@ At the same time as a board gives the Secretary the annual report as required by
 
 <details><summary>Amendment history</summary>
 
-- Section 100: substituted, on 17 May 2006, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 100: replaced, on 17 May 2006, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -5911,16 +5673,16 @@ no person may both stand or vote in one of the elections and stand or vote in th
 
 <details><summary>Amendment history</summary>
 
-- Section 101(1): substituted, on 8 July 2000, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 101(2): substituted, on 8 July 2000, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 101(4): substituted, on 17 May 2006, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 101(4)(a): substituted, on 20 May 2010, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 101(1): replaced, on 8 July 2000, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 101(2): replaced, on 8 July 2000, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 101(4): replaced, on 17 May 2006, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 101(4)(a): replaced, on 20 May 2010, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 101(4A): inserted, on 20 May 2010, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 101(5)(b): amended, on 25 October 2001, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 101(6): amended, on 25 October 2001, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 101(7): amended, on 13 June 2013, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 101(8A): inserted, on 13 June 2013, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 101(10): added, on 8 July 2000, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 101(10): inserted, on 8 July 2000, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 101(10): amended, on 20 May 2010, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -6027,7 +5789,7 @@ are held in an election year before 1 May, no trustee shall go out of office und
 
 <details><summary>Amendment history</summary>
 
-- Section 102(1): substituted, on 17 May 2006, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 102(1): replaced, on 17 May 2006, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 102(2): amended, on 20 May 2010, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 102(3): repealed, on 17 May 2006, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 102(6): amended, on 8 July 2000, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
@@ -6084,18 +5846,18 @@ may not become an elected, appointed, or co-opted trustee.
 
 - Section 103(1)(a): repealed, on 8 July 2000, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 103(1)(b): repealed, on 10 September 2008, by [section 4(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 103(1)(c): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 103(1)(d): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 103(1)(c): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 103(1)(d): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 103(1)(da): repealed, on 17 May 2006, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 103(1)(db): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 103(1)(db): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)(dc): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)(dd): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)(de): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 103(1)(e): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 103(1)(e): replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 103(2): repealed, on 8 July 2000, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 103(2A): repealed, on 17 May 2006, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 103(3): substituted, on 17 May 2006, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 103(4): substituted, on 17 May 2006, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 103(3): replaced, on 17 May 2006, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 103(4): replaced, on 17 May 2006, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -6238,14 +6000,14 @@ every unfilled vacancy is a casual vacancy, and shall be deemed to have arisen o
 - Section 105(1): amended, on 17 May 2006, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 105(2): amended, on 25 October 2001, by [section 82(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 105(3): amended, on 15 December 1994, by section 3(3) of the Education Amendment Act 1994 (1994 No 148).
-- Section 105(4): substituted, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 105(4): replaced, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 105(4A): repealed, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 105(5): substituted, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 105(6): substituted, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 105(7): substituted, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 105(8): substituted, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 105(9): added, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 105(10): added, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 105(5): replaced, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 105(6): replaced, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 105(7): replaced, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 105(8): replaced, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 105(9): inserted, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 105(10): inserted, on 17 May 2006, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -6737,17 +6499,17 @@ satisfactorily completed by the person during the 5 years before that time
 - Section 120 **authorisation**: inserted, on 1 January 1997, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 120 **authorisation**: amended, on 21 December 2010, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 120 **early childhood education and care service**: inserted, on 1 February 2002, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **early childhood education and care service** paragraph (a): substituted, on 17 May 2006, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 120 **early childhood education and care service** paragraph (b): substituted, on 17 May 2006, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 120 **early childhood service**: substituted, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 120 **early childhood education and care service** paragraph (a): replaced, on 17 May 2006, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 120 **early childhood education and care service** paragraph (b): replaced, on 17 May 2006, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 120 **early childhood service**: replaced, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 **employer**: inserted, on 1 February 2002, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **employer** paragraph (ab): inserted, on 13 June 2013, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 120 **employer** paragraph (c): substituted, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 120 **employer** paragraph (c): replaced, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 **free kindergarten**: inserted, on 1 February 2002, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **free kindergarten**: amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 120 **general education system**: substituted, on 1 February 2002, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 120 **general education system**: replaced, on 1 February 2002, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **list of authorised people**: inserted, on 1 January 1997, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 120 **Minister**: substituted, on 1 January 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 120 **Minister**: replaced, on 1 January 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 120 **partnership school kura hourua**: inserted, on 13 June 2013, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120 **practising certificate**: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **professional leader**: inserted, on 1 February 2002, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
@@ -6763,9 +6525,9 @@ satisfactorily completed by the person during the 5 years before that time
 - Section 120 **sponsor**: inserted, on 13 June 2013, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120 **State school**: repealed, on 1 February 2002, by [section 25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 **Teachers Council**: inserted, on 1 February 2002, by [section 25(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **teaching position**: added, on 1 January 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 120 **teaching position** paragraph (b): substituted, on 1 February 2002, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **teaching position** paragraph (c): added, on 1 February 2002, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 120 **teaching position**: inserted, on 1 January 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 120 **teaching position** paragraph (b): replaced, on 1 February 2002, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 120 **teaching position** paragraph (c): inserted, on 1 February 2002, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -6799,7 +6561,7 @@ satisfactorily completed by the person during the 5 years before that time
 <details><summary>Amendment history</summary>
 
 - Section 120A: inserted, on 1 January 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 120A(1): substituted, on 21 December 2010, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 120A(1): replaced, on 21 December 2010, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 120A(2): amended, on 13 June 2013, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120A(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120A(3): repealed, on 1 February 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
@@ -6843,7 +6605,7 @@ each being a half-day on which the school or early childhood education and care 
 <details><summary>Amendment history</summary>
 
 - Section 120B: inserted, on 1 January 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 120B(1): substituted, on 21 December 2010, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 120B(1): replaced, on 21 December 2010, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 120B(2): amended, on 13 June 2013, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 120B(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 120B(3): amended, on 13 June 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
@@ -6915,8 +6677,8 @@ The Teachers Council shall register an applicant under [section 121](#DLM181157)
 <details><summary>Amendment history</summary>
 
 - Section 122: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 122(c): substituted, on 23 July 1990, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 122(d): substituted, on 1 January 1997, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 122(c): replaced, on 23 July 1990, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 122(d): replaced, on 1 January 1997, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 122 compare note: repealed, on 20 May 2010, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -6943,9 +6705,9 @@ The Teachers Council shall register an applicant under [section 121](#DLM181157)
 <details><summary>Amendment history</summary>
 
 - Section 123(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 123(1)(c): substituted, on 23 July 1990, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 123(1)(c): replaced, on 23 July 1990, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 123(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 123(3): substituted, on 1 January 1997, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 123(3): replaced, on 1 January 1997, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 123(3): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 123(4): repealed, on 25 June 1993, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 
@@ -6985,7 +6747,7 @@ the Teachers Council shall confirm the registration, and amend the entry in the 
 <details><summary>Amendment history</summary>
 
 - Section 124(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 124(1)(c): substituted, on 23 July 1990, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 124(1)(c): replaced, on 23 July 1990, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 124(1)(e)(ii): amended, on 23 July 1990, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 124(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 124(3): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
@@ -7046,9 +6808,9 @@ the Teachers Council shall confirm the registration, and amend the entry in the 
 
 <details><summary>Amendment history</summary>
 
-- Section 125: substituted, on 1 January 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 125: replaced, on 1 January 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 125(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 125(2): substituted, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 125(2): replaced, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -7077,7 +6839,6 @@ the Teachers Council shall confirm the registration, and amend the entry in the 
 - Section 126(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 126(1): amended, on 1 January 1997, by [section 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 126(1): amended, on 1 January 1997, by [section 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 126(1): amended, on 1 January 1997, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 126(2): repealed, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 - Section 126(3): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 126(4): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
@@ -7107,7 +6868,7 @@ the Teachers Council shall confirm the registration, and amend the entry in the 
 
 <details><summary>Amendment history</summary>
 
-- Section 127: substituted, on 17 May 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 127: replaced, on 17 May 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -7140,7 +6901,7 @@ the Teachers Council shall confirm the registration, and amend the entry in the 
 
 - Section 128 heading: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 128(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 128(2): added, on 17 May 2006, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 128(2): inserted, on 17 May 2006, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 128 compare note: repealed, on 20 May 2010, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -7224,7 +6985,7 @@ the Teachers Council shall confirm the registration, and amend the entry in the 
 
 <details><summary>Amendment history</summary>
 
-- Section 129: substituted, on 17 May 2006, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 129: replaced, on 17 May 2006, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 129(1)(d): amended, on 21 December 2010, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 129(4): amended, on 21 December 2010, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 
@@ -7290,11 +7051,11 @@ the Teachers Council shall confirm the registration, and amend the entry in the 
 
 <details><summary>Amendment history</summary>
 
-- Section 130(1): substituted, on 1 February 2002, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 130(1): replaced, on 1 February 2002, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 130(1A): inserted, on 1 February 2002, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130(6): added, on 1 February 2002, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130(7): added, on 21 December 2010, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 130(8): added, on 21 December 2010, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 130(6): inserted, on 1 February 2002, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 130(7): inserted, on 21 December 2010, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 130(8): inserted, on 21 December 2010, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 
 </details>
 
@@ -7367,10 +7128,10 @@ the Teachers Council shall take into account and give due weight to—
 
 - Section 130C: inserted, on 1 January 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 130C(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130C(1)(e): substituted, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130C(1)(f): substituted, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Sections 130C(2): added, on 1 February 2002, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Sections 130C(3): added, on 1 February 2002, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 130C(1)(e): replaced, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 130C(1)(f): replaced, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Sections 130C(2): inserted, on 1 February 2002, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Sections 130C(3): inserted, on 1 February 2002, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -7400,7 +7161,7 @@ the Teachers Council shall take into account and give due weight to—
 <details><summary>Amendment history</summary>
 
 - Section 130E: inserted, on 1 January 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 130E heading: substituted, on 17 May 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 130E heading: replaced, on 17 May 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 130E(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
@@ -7601,30 +7362,30 @@ The management of any registered early childhood centre that is not an early chi
 - Section 137(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 137(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(a): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(d): substituted, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(e): substituted, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(f): substituted, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 137(1)(d): replaced, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 137(1)(e): replaced, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 137(1)(f): replaced, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 137(1)(f): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(fa): inserted, on 21 December 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 137(1)(fb): inserted, on 21 December 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 137(1)(fb): amended, on 13 June 2013, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 137(1)(fc): inserted, on 21 December 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 137(1)(g): repealed, on 1 February 2002, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(h): added, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 137(1)(h): inserted, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 137(1)(h): amended, on 13 June 2013, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 137(1)(h): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(h)(i): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(h)(ii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(h)(iii): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 137(1)(h)(iii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(i): added, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 137(1)(i): inserted, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
 - Section 137(1)(i): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 137(1)(i): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(i)(i): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 137(1)(i)(ii): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 137(1)(i)(ii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(i)(iii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(2): added, on 1 February 2002, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(2): inserted, on 1 February 2002, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 137 compare note: repealed, on 20 May 2010, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
@@ -7747,7 +7508,7 @@ The purpose of this Part is to provide professional leadership in teaching, enha
 <details><summary>Amendment history</summary>
 
 - Section 139AB: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AB(1) **authorised person**: substituted, on 21 December 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139AB(1) **authorised person**: replaced, on 21 December 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 139AB(1) **authority**: inserted, on 21 December 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 
 </details>
@@ -7776,7 +7537,7 @@ The purpose of this Part is to provide professional leadership in teaching, enha
 
 <details><summary>Amendment history</summary>
 
-- Section 139AC: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AC: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -7815,9 +7576,9 @@ The purpose of this Part is to provide professional leadership in teaching, enha
 - Section 139AD: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 139AD(1)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 139AD(1A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AD(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AD(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AD(7): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AD(5): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AD(6): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AD(7): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -7844,7 +7605,7 @@ The functions of the Teachers Council are as follows:
 <details><summary>Amendment history</summary>
 
 - Section 139AE: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AE(g): substituted, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 139AE(g): replaced, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 139AE(k): amended, on 20 May 2010, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 139AE(m): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -7874,7 +7635,7 @@ The functions of the Teachers Council are as follows:
 - Section 139AF: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 139AF(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 139AF(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AF(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AF(3): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -7895,8 +7656,8 @@ The functions of the Teachers Council are as follows:
 <details><summary>Amendment history</summary>
 
 - Section 139AG: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AG(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AG(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AG(1): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AG(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 139AG(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 139AG(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 139AG(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -8040,7 +7801,7 @@ The Council must from time to time appoint a chief executive, on terms and condi
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Heading: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -8193,8 +7954,8 @@ The Council must from time to time appoint a chief executive, on terms and condi
 <details><summary>Amendment history</summary>
 
 - Section 139AQ: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AQ(2): substituted, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AQ(3): substituted, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AQ(2): replaced, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AQ(3): replaced, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139AQ(3A): inserted, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139AQ(3B): inserted, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139AQ(3C): inserted, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
@@ -8279,10 +8040,10 @@ The Council must from time to time appoint a chief executive, on terms and condi
 
 - Section 139AT: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 139AT(2): amended, on 17 May 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AT(2)(c): substituted, on 20 May 2010, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 139AT(2)(d): substituted, on 17 May 2006, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AT(4): substituted, on 17 May 2006, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139(5): added, on 17 May 2006, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AT(2)(c): replaced, on 20 May 2010, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 139AT(2)(d): replaced, on 17 May 2006, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AT(4): replaced, on 17 May 2006, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139(5): inserted, on 17 May 2006, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -8301,9 +8062,9 @@ The Council must from time to time appoint a chief executive, on terms and condi
 - Section 139AU: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 139AU heading: amended, on 21 December 2010, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 139AU heading: amended, on 20 May 2010, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 139AU(1): substituted, on 21 December 2010, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139AU(1): replaced, on 21 December 2010, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 139AU(1A): repealed, on 21 December 2010, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 139AU(2): substituted, on 20 May 2010, by [section 39(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 139AU(2): replaced, on 20 May 2010, by [section 39(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 139AU(2): amended, on 21 December 2010, by [section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 
 </details>
@@ -8371,8 +8132,8 @@ The Council must from time to time appoint a chief executive, on terms and condi
 
 - Section 139AV: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 139AV heading: amended, on 17 May 2006, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AV(2): substituted, on 17 May 2006, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AV(2)(c): substituted, on 20 May 2010, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 139AV(2): replaced, on 17 May 2006, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AV(2)(c): replaced, on 20 May 2010, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -8399,7 +8160,7 @@ The Council must from time to time appoint a chief executive, on terms and condi
 <details><summary>Amendment history</summary>
 
 - Section 139AW: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AW(1)(g): substituted, on 17 May 2006, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AW(1)(g): replaced, on 17 May 2006, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -8461,7 +8222,7 @@ The Council must from time to time appoint a chief executive, on terms and condi
 - Section 139AZ: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 139AZ heading: amended, on 17 May 2006, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139AZ(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 139AZ(2): added, on 17 May 2006, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AZ(2): inserted, on 17 May 2006, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139AZ(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -8504,7 +8265,7 @@ The Council must from time to time appoint a chief executive, on terms and condi
 <details><summary>Amendment history</summary>
 
 - Section 139AZB: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AZB(1): substituted, on 17 May 2006, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AZB(1): replaced, on 17 May 2006, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139AZB(1): amended, on 21 December 2010, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 139AZB(1A): inserted, on 17 May 2006, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
@@ -8620,7 +8381,7 @@ Following an investigation of a complaint under [section 139AZC](#DLM182014), or
 <details><summary>Amendment history</summary>
 
 - Section 139AZD: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AZD(1): substituted, on 20 May 2010, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 139AZD(1): replaced, on 20 May 2010, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 139AZD(3): repealed, on 20 May 2010, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 139AZD(4): amended, on 20 May 2010, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
@@ -8661,12 +8422,12 @@ shall use force, by way of correction or punishment, towards the student or chil
 - Section 139A(1): amended, on 21 June 2007, by [section 6(2)](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407673) of the Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18).
 - Section 139A(1)(b): amended, on 21 December 2010, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 139A(1)(ba): inserted, on 13 June 2013, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 139A(1)(c): substituted, on 1 December 2008, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139A(1)(d): substituted, on 1 December 2008, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139A(1)(c): replaced, on 1 December 2008, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139A(1)(d): replaced, on 1 December 2008, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139A(2): amended, on 21 June 2007, by [section 6(2)](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407673) of the Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18).
 - Section 139A(2)(b): amended, on 21 December 2010, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 139A(2)(ba): inserted, on 13 June 2013, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 139A(2)(c): substituted, on 1 December 2008, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139A(2)(c): replaced, on 1 December 2008, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -8809,7 +8570,7 @@ unincumbered, or subject to any incumbrance.
 <details><summary>Amendment history</summary>
 
 - Section 143(3): repealed, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
-- Section 143(5): added, on 23 July 1990, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 143(5): inserted, on 23 July 1990, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -8858,10 +8619,10 @@ require the board, sponsor, service provider, or managers to give the Secretary,
 - Section 144A(1): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 144A(1): amended, on 25 October 2001, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 144A(1)(ab): inserted, on 13 June 2013, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 144A(1)(b): substituted, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 144A(1)(b): replaced, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 144A(1)(c): amended, on 21 December 2010, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 144A(1A): inserted, on 25 October 2001, by [section 38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 144A(2): substituted, on 21 December 2010, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 144A(2): replaced, on 21 December 2010, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 
 </details>
 
@@ -8971,7 +8732,7 @@ The purpose of [sections 144C to 144E](#DLM182056) is to help ensure the safety 
 
 <details><summary>Amendment history</summary>
 
-- Part 12: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Part 12: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -9026,11 +8787,11 @@ The purpose of [sections 144C to 144E](#DLM182056) is to help ensure the safety 
 
 <details><summary>Amendment history</summary>
 
-- Section 145: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 145: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 145(1) **community education convener**: repealed, on 20 June 1991, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
 - Section 145(1) **correspondence school**: inserted, on 19 December 1998, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 145(1) **Minister**: substituted, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 145(1) **Ministry**: substituted, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 145(1) **Minister**: replaced, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 145(1) **Ministry**: replaced, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 145(1) **single sex school**: inserted, on 25 October 2001, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 145(2)(aa): inserted, on 20 June 1991, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
 
@@ -9056,10 +8817,10 @@ establish a new school.
 
 <details><summary>Amendment history</summary>
 
-- Section 146: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 146: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 146(1)(ab): inserted, on 20 June 1991, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
-- Section 146(3): added, on 19 December 1998, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 146(4): added, on 19 December 1998, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 146(3): inserted, on 19 December 1998, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 146(4): inserted, on 19 December 1998, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -9082,8 +8843,8 @@ establish a new school.
 
 - Section 146A: inserted, on 20 June 1991, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
 - Section 146A(1): amended, on 17 May 2006, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 146A(3): added, on 25 October 2001, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 146A(4): added, on 25 October 2001, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 146A(3): inserted, on 25 October 2001, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 146A(4): inserted, on 25 October 2001, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -9103,7 +8864,7 @@ establish a new school.
 
 <details><summary>Amendment history</summary>
 
-- Section 147: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 147: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 147(5): amended, on 1 January 1992, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 
 </details>
@@ -9128,7 +8889,7 @@ establish a new school.
 
 <details><summary>Amendment history</summary>
 
-- Section 148: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 148: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 148(1)(a): amended, on 19 December 1998, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 148(1)(b): amended, on 19 December 1998, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
@@ -9149,7 +8910,7 @@ Subject to [section 157](#DLM182482), the Minister may, by notice in the *Gazett
 
 <details><summary>Amendment history</summary>
 
-- Section 149: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 149: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -9178,11 +8939,11 @@ Subject to [section 157](#DLM182482), the Minister may, by notice in the *Gazett
 
 <details><summary>Amendment history</summary>
 
-- Section 150: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 150: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 150(1): amended, on 20 June 1991, by [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
 - Section 150(2): amended, on 20 June 1991, by [section 10(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
-- Section 150(6): added, on 19 December 1998, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 150(7): added, on 19 December 1998, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 150(6): inserted, on 19 December 1998, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 150(7): inserted, on 19 December 1998, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -9194,7 +8955,7 @@ Subject to [section 157](#DLM182482), and to [section 33](https://github.com/jos
 
 <details><summary>Amendment history</summary>
 
-- Section 151: substituted, on 19 December 1998, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 151: replaced, on 19 December 1998, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -9222,7 +8983,7 @@ Subject to [section 157](#DLM182482), and to [section 33](https://github.com/jos
 
 <details><summary>Amendment history</summary>
 
-- Section 152: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 152: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 
 </details>
 
@@ -9247,7 +9008,7 @@ Subject to [section 157](#DLM182482), and to [section 33](https://github.com/jos
 
 <details><summary>Amendment history</summary>
 
-- Section 153: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 153: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 153(1A): inserted, on 19 December 1998, by [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 153(4): amended, on 17 May 2006, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
@@ -9277,7 +9038,7 @@ Subject to [section 157](#DLM182482), and to [section 33](https://github.com/jos
 
 <details><summary>Amendment history</summary>
 
-- Section 154: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 154: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 154(2A): inserted, on 19 December 1998, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 154(3A): inserted, on 19 December 1998, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 154(3A)(a): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -9362,7 +9123,7 @@ Subject to [section 157](#DLM182482), and to [section 33](https://github.com/jos
 
 <details><summary>Amendment history</summary>
 
-- Section 155: substituted, on 17 July 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/79-education-te-aho-matua-amendment-act-1999.md) of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).
+- Section 155: replaced, on 17 July 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/79-education-te-aho-matua-amendment-act-1999.md) of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).
 - Section 155(3A): inserted, on 17 May 2006, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
@@ -9508,8 +9269,8 @@ After the commencement of the [Education (Te Aho Matua) Amendment Act 1999](http
 
 <details><summary>Amendment history</summary>
 
-- Section 156: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 156(7): substituted, on 19 December 1998, by [section 6(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 156: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 156(7): replaced, on 19 December 1998, by [section 6(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 156(8): amended, on 8 July 2000, by [section 26(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 156(8): amended, on 19 December 1998, by [section 6(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
@@ -9615,7 +9376,7 @@ After the commencement of the [Education (Te Aho Matua) Amendment Act 1999](http
 
 <details><summary>Amendment history</summary>
 
-- Section 156B: substituted, on 17 July 1999, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/79-education-te-aho-matua-amendment-act-1999.md) of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).
+- Section 156B: replaced, on 17 July 1999, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/79-education-te-aho-matua-amendment-act-1999.md) of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).
 
 </details>
 
@@ -9707,16 +9468,16 @@ without first consulting the boards of all State schools whose rolls might, in t
 
 <details><summary>Amendment history</summary>
 
-- Section 157: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 157: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 157(1): repealed, on 20 June 1991, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
 - Section 157(2)(aa): inserted, on 20 June 1991, by [section 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
 - Section 157(2)(ab): inserted, on 25 October 2001, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 157(2)(e): amended, on 20 June 1991, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
 - Section 157(3)(aa): inserted, on 20 June 1991, by [section 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
-- Section 157(3)(c): substituted, on 20 June 1991, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
-- Section 157(3)(f): substituted, on 1 January 1992, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 157(3)(c): replaced, on 20 June 1991, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
+- Section 157(3)(f): replaced, on 1 January 1992, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 157(3)(fa): inserted, on 17 May 2006, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 157(3)(g): added, on 1 January 1992, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 157(3)(g): inserted, on 1 January 1992, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 157(4): repealed, on 20 June 1991, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/43-education-amendment-act-1991.md) of the Education Amendment Act 1991 (1991 No 43).
 
 </details>
@@ -9761,7 +9522,7 @@ and in that case the Minister may refuse to consider whether or not to take the 
 
 <details><summary>Amendment history</summary>
 
-- Section 158: added, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 158: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
 - Section 158(4): repealed, on 19 December 1998, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
@@ -10386,8 +10147,8 @@ The [Official Information Act 1982](../1982/156-official-information-act-1982.md
 
 <details><summary>Amendment history</summary>
 
-- Part 13: added, on 23 July 1990, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Part 13 heading: substituted, on 1 January 2003, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Part 13: inserted, on 23 July 1990, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Part 13 heading: replaced, on 1 January 2003, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 </details>
 
@@ -10443,7 +10204,7 @@ The [Official Information Act 1982](../1982/156-official-information-act-1982.md
 
 **Commission** means the Tertiary Education Commission established under [section 159C](#DLM183168)
 
-**constitutents**, in relation to an institution, means the people who (by virtue of [section 163](#DLM183674)) constitute it
+**constituents**, in relation to an institution, means the people who (by virtue of [section 163](#DLM183674)) constitute it
 
 **council**, in relation to an institution, means the body that governs the institution in accordance with [section 165](#DLM183687)
 
@@ -10493,7 +10254,7 @@ The [Official Information Act 1982](../1982/156-official-information-act-1982.md
 
 - (a) a college of education; or
 - (b) a polytechnic; or
-- (ba) specialist college; or
+- (ba) a specialist college; or
 - (c) a university; or
 - (d) a wananga
 
@@ -10592,9 +10353,9 @@ is, for the purposes of the definitions of assisted student and exempt student i
 
 <details><summary>Amendment history</summary>
 
-- Section 159: added, on 23 July 1990, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 159: inserted, on 23 July 1990, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 159(1): amended, on 1 January 2003, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159(1) **accreditation**: substituted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **accreditation**: replaced, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **approval**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **approved nationally recognised course**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **approved programme**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -10603,27 +10364,27 @@ is, for the purposes of the definitions of assisted student and exempt student i
 - Section 159(1) **assisted student**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **association**: repealed, on 1 January 2003, by [section 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **association of students**: repealed, on 8 July 2000, by [section 26(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 159(1) **award**: substituted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) **award**: replaced, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **charter**: repealed, on 1 January 2008, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **Chief Review Officer**: repealed, on 25 June 1993, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 159(1) **combined council**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **Commission**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159(1) **constitutents**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 159(1) **constituents**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) **course of study or training**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **designated polytechnic**: inserted, on 18 December 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
-- Section 159(1) **domestic student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 159(1) **domestic student**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 159(1) **domestic student**: amended, on 30 August 2011, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **exempt student**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **foreign student**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **funding approval**: inserted, on 1 January 2008, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) **give public notice**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159(1) **government training establishment**: substituted, on 25 June 1993, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 159(1) **government training establishment**: replaced, on 25 June 1993, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 159(1) **government training establishment** paragraph (a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 159(1) **industry training organisation**: inserted, on 1 January 2003, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **institution** paragraph (ba): inserted, on 1 January 2003, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) **international student**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 159(1) **Minister**: substituted, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act No (4) 1991 (1991 No 136).
-- Section 159(1) **Ministry**: substituted, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act No (4) 1991 (1991 No 136).
+- Section 159(1) **Minister**: replaced, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act No (4) 1991 (1991 No 136).
+- Section 159(1) **Ministry**: replaced, on 1 January 1992, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act No (4) 1991 (1991 No 136).
 - Section 159(1) **nationally recognised award**: repealed, on 30 August 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) **New Zealand apprenticeship committee**: repealed, on 20 May 2010, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 159(1) **plan**: inserted, on 1 January 2008, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
@@ -10641,10 +10402,10 @@ is, for the purposes of the definitions of assisted student and exempt student i
 - Section 159(1) **training scheme**: inserted, on 30 August 2011, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(2)(a): amended, on 1 July 1993, pursuant to [section 9(2)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302528) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 159(3): amended, on 1 January 2003, by [section 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159(4): added, on 1 January 2003, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(4): inserted, on 1 January 2003, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 159(5): added, on 1 January 2003, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159(6): added, on 1 January 2003, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(5): inserted, on 1 January 2003, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(6): inserted, on 1 January 2003, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 </details>
 
@@ -10673,7 +10434,7 @@ is, for the purposes of the definitions of assisted student and exempt student i
 
 <details><summary>Amendment history</summary>
 
-- Section 159AA: substituted, on 1 January 2008, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159AA: replaced, on 1 January 2008, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -10707,7 +10468,7 @@ In exercising their functions under this Act or any other enactment, the Commiss
 
 <details><summary>Amendment history</summary>
 
-- Section 159AC: substituted, on 1 January 2008, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159AC: replaced, on 1 January 2008, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -10724,7 +10485,7 @@ In exercising their functions under this Act or any other enactment, the Commiss
 <details><summary>Amendment history</summary>
 
 - Section 159AD: inserted, on 1 January 2003, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159AD(1): substituted, on 21 December 2010, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 159AD(1): replaced, on 21 December 2010, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 
 </details>
 
@@ -10795,7 +10556,7 @@ The purpose of this Part is to establish—
 
 <details><summary>Amendment history</summary>
 
-- Section 159A: substituted, on 1 January 2008, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159A: replaced, on 1 January 2008, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -10872,7 +10633,7 @@ The purpose of this Part is to establish—
 
 <details><summary>Amendment history</summary>
 
-- Section 159C: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 159C: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -10895,8 +10656,8 @@ The purpose of this Part is to establish—
 - Section 159D: inserted, on 1 January 2003, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159D(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 159D(2): amended, on 1 January 2008, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 159D(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 159D(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 159D(4): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 159D(5): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -10908,7 +10669,7 @@ The Commission may not charge a commercial rate for any goods and services that 
 
 <details><summary>Amendment history</summary>
 
-- Section 159E: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 159E: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -10950,12 +10711,12 @@ The Commission may not charge a commercial rate for any goods and services that 
 <details><summary>Amendment history</summary>
 
 - Section 159F: inserted, on 1 January 2003, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159F(1)(a): substituted, on 1 January 2008, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 159F(1)(b): substituted, on 21 December 2010, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 159F(1)(a): replaced, on 1 January 2008, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159F(1)(b): replaced, on 21 December 2010, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 159F(1)(ba): inserted, on 1 January 2008, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(bb): inserted, on 1 January 2008, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 159F(1)(c): substituted, on 21 December 2010, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 159F(1)(d): substituted, on 1 January 2008, by [section 14(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159F(1)(c): replaced, on 21 December 2010, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 159F(1)(d): replaced, on 1 January 2008, by [section 14(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(da): inserted, on 1 January 2008, by [section 14(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(e): amended, on 1 January 2008, by [section 14(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(g): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -11015,7 +10776,7 @@ In performing its functions, the Commission must, in addition to complying with 
 <details><summary>Amendment history</summary>
 
 - Section 159I: inserted, on 1 January 2003, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159I(1): substituted, on 1 January 2008, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159I(1): replaced, on 1 January 2008, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11047,7 +10808,7 @@ In performing its functions, the Commission must, in addition to complying with 
 - Section 159J(4): amended, on 1 January 2008, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159J(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 159J(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 159J(6): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 159J(6): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -11210,7 +10971,7 @@ The chief executive of the Commission—
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Heading: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11238,7 +10999,7 @@ The chief executive of the Commission—
 
 <details><summary>Amendment history</summary>
 
-- Section 159L: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159L: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11257,7 +11018,7 @@ In determining a design for a funding mechanism under [section 159L](#DLM183614)
 
 <details><summary>Amendment history</summary>
 
-- Section 159M: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159M: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11269,7 +11030,7 @@ Every funding mechanism must be consistent with the principle that receiving pub
 
 <details><summary>Amendment history</summary>
 
-- Section 159N: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159N: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11284,7 +11045,7 @@ The Commission must—
 
 <details><summary>Amendment history</summary>
 
-- Section 159O: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159O: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11313,7 +11074,7 @@ A proposed plan must—
 
 <details><summary>Amendment history</summary>
 
-- Section 159P: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159P: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11336,7 +11097,7 @@ A proposed plan must—
 
 <details><summary>Amendment history</summary>
 
-- Section 159Q: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159Q: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11364,7 +11125,7 @@ A proposed plan must—
 
 <details><summary>Amendment history</summary>
 
-- Section 159R: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159R: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11376,7 +11137,7 @@ The Commission may, by notice in writing, exempt an organisation from complying 
 
 <details><summary>Amendment history</summary>
 
-- Section 159S: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159S: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11398,7 +11159,7 @@ The Commission may, by notice in writing, exempt an organisation from complying 
 
 <details><summary>Amendment history</summary>
 
-- Section 159T: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159T: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11414,7 +11175,7 @@ The Commission may, by notice in writing, exempt an organisation from complying 
 
 <details><summary>Amendment history</summary>
 
-- Section 159U: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159U: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11429,7 +11190,7 @@ An organisation that is required to submit a proposed plan must submit a propose
 
 <details><summary>Amendment history</summary>
 
-- Section 159V: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159V: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11441,7 +11202,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 
 <details><summary>Amendment history</summary>
 
-- Section 159W: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159W: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11470,7 +11231,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 
 <details><summary>Amendment history</summary>
 
-- Section 159X: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159X: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11506,7 +11267,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 
 <details><summary>Amendment history</summary>
 
-- Section 159Y: substituted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159Y: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11944,7 +11705,7 @@ A significant amendment made to a plan under [section 159YM](#DLM1150104)—
 
 <details><summary>Amendment history</summary>
 
-- Section 159ZC: substituted, on 1 January 2008, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159ZC: replaced, on 1 January 2008, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -11965,7 +11726,7 @@ A significant amendment made to a plan under [section 159YM](#DLM1150104)—
 
 <details><summary>Amendment history</summary>
 
-- Section 159ZD: substituted, on 1 January 2008, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159ZD: replaced, on 1 January 2008, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -12001,7 +11762,7 @@ A significant amendment made to a plan under [section 159YM](#DLM1150104)—
 
 <details><summary>Amendment history</summary>
 
-- Section 159ZE: substituted, on 1 January 2008, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159ZE: replaced, on 1 January 2008, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -12028,7 +11789,7 @@ A significant amendment made to a plan under [section 159YM](#DLM1150104)—
 
 <details><summary>Amendment history</summary>
 
-- Section 159ZF: substituted, on 1 January 2008, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159ZF: replaced, on 1 January 2008, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -12078,7 +11839,7 @@ A significant amendment made to a plan under [section 159YM](#DLM1150104)—
 
 <details><summary>Amendment history</summary>
 
-- Part 14: added, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Part 14: inserted, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12090,7 +11851,7 @@ The object of the provisions of this Act relating to institutions is to give the
 
 <details><summary>Amendment history</summary>
 
-- Section 160: added, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 160: inserted, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12117,7 +11878,7 @@ The object of the provisions of this Act relating to institutions is to give the
 
 <details><summary>Amendment history</summary>
 
-- Section 161: added, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 161: inserted, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12160,7 +11921,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 162: added, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 162: inserted, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 162(2): amended, on 1 January 2003, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 162(3)(ab): inserted, on 1 January 2003, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 162(4): amended, on 1 January 2003, by[section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
@@ -12178,7 +11939,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 163: added, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 163: inserted, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12213,10 +11974,10 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 164: added, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 164: inserted, on 23 July 1990, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 164(2): amended, on 25 October 2001, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 164(3)(ab): inserted, on 1 January 2003, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 164(4): substituted, on 23 May 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
+- Section 164(4): replaced, on 23 May 1998, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 - Section 164(5): amended, on 23 May 1998, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 - Section 164(6): amended, on 23 May 1998, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 
@@ -12228,7 +11989,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Part 15: added, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Part 15: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12236,7 +11997,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Heading: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12258,7 +12019,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 165: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 165: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 165(1A): inserted, on 1 March 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
 </details>
@@ -12277,7 +12038,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 166: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 166: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 166(1): amended, on 1 January 2003, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 </details>
@@ -12314,7 +12075,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 167: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 167: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12322,7 +12083,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Heading: inserted, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12352,8 +12113,8 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 169: added, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 169(4): added, on 1 March 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 169: inserted, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 169(4): inserted, on 1 March 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
 </details>
 
@@ -12367,8 +12128,8 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 170: added, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 170(2): added, on 1 March 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 170: inserted, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 170(2): inserted, on 1 March 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
 </details>
 
@@ -12440,15 +12201,15 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 171: added, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 171: inserted, on 23 July 1990, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 171(2)(e): replaced, on 1 January 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
 - Section 171(2)(ea): repealed, on 8 July 2000, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 171(6)(a): repealed, on 25 October 2001, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 171(6)(b): substituted, on 10 September 2008, by [section 4(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 171(6)(b): replaced, on 10 September 2008, by [section 4(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 171(6)(ba): inserted, on 10 September 2008, by [section 4(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 171(8): repealed, on 8 July 2000, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 171(8A): repealed, on 8 July 2000, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-- Section 171(12): added, on 1 March 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 171(12): inserted, on 1 March 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
 </details>
 
@@ -12490,8 +12251,8 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 173: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 173(8): added, on 1 March 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 173: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 173(8): inserted, on 1 March 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
 </details>
 
@@ -12535,11 +12296,11 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 174: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 174: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 174(1): amended, on 1 March 2010, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 174(1A): inserted, on 1 March 2010, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 174(2A): inserted, on 1 March 2010, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
-- Section 174(3)(b): substituted, on 10 September 2008, by [section 4(5)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 174(3)(b): replaced, on 10 September 2008, by [section 4(5)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3)(ba): inserted, on 10 September 2008, by [section 4(5)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3A): inserted, on 10 September 2008, by [section 4(6)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3B): inserted, on 10 September 2008, by [section 4(6)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404030) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
@@ -12562,7 +12323,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 175: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 175: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12582,7 +12343,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 176: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 176: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12616,8 +12377,8 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 177: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 177(9): added, on 1 March 2010, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 177: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 177(9): inserted, on 1 March 2010, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
 </details>
 
@@ -12649,7 +12410,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 178: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 178: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12665,7 +12426,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 179: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 179: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -12673,7 +12434,7 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Heading: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12695,12 +12456,12 @@ and a reference in any other Act to an institution established under this Act sh
 
 <details><summary>Amendment history</summary>
 
-- Section 180: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 180: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 180(1)(a): amended, on 25 October 2001, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 180(1)(b): substituted, on 1 January 2008, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 180(1)(c): substituted, on 1 January 2008, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 180(1)(d): substituted, on 1 January 2008, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 180(1)(e): substituted, on 1 January 2008, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 180(1)(b): replaced, on 1 January 2008, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 180(1)(c): replaced, on 1 January 2008, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 180(1)(d): replaced, on 1 January 2008, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 180(1)(e): replaced, on 1 January 2008, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 180(2): repealed, on 1 January 2008, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
@@ -12724,8 +12485,8 @@ It is the duty of the council of an institution, in the performance of its funct
 
 <details><summary>Amendment history</summary>
 
-- Section 181: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 181(e): substituted, on 25 October 2001, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 181: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 181(e): replaced, on 25 October 2001, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
 
@@ -12748,7 +12509,7 @@ It is the duty of the council of an institution, in the performance of its funct
 
 <details><summary>Amendment history</summary>
 
-- Section 182: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 182: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12763,7 +12524,7 @@ No member of the council of an institution is personally liable for any act done
 
 <details><summary>Amendment history</summary>
 
-- Section 183: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 183: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12907,7 +12668,7 @@ No member of the council of an institution is personally liable for any act done
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Heading: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -12965,7 +12726,7 @@ No member of the council of an institution is personally liable for any act done
 
 <details><summary>Amendment history</summary>
 
-- Section 192: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 192: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 192(2)(aa): inserted, on 23 May 1998, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 - Section 192(2)(b)(ii): amended, on 23 May 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 - Section 192(5)(b): amended, on 1 January 2008, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
@@ -12997,8 +12758,8 @@ No member of the council of an institution is personally liable for any act done
 
 <details><summary>Amendment history</summary>
 
-- Section 193: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 193(2)(e): substituted, on 23 May 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
+- Section 193: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 193(2)(e): replaced, on 23 May 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 - Section 193(2)(ea): inserted, on 23 May 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 
 </details>
@@ -13026,7 +12787,7 @@ No member of the council of an institution is personally liable for any act done
 
 <details><summary>Amendment history</summary>
 
-- Section 194: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 194: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13038,7 +12799,7 @@ Notwithstanding anything contained in this Act or any other enactment relating t
 
 <details><summary>Amendment history</summary>
 
-- Section 195: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 195: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13073,7 +12834,7 @@ Notwithstanding anything contained in this Act or any other enactment relating t
 <details><summary>Amendment history</summary>
 
 - Section 195A: inserted, on 25 October 2001, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 195A(1): substituted, on 18 December 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 195A(1): replaced, on 18 December 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 195A(1A): inserted, on 18 December 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 195A(1B): inserted, on 18 December 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/70-education-polytechnics-amendment-act-2009.md) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 
@@ -13103,7 +12864,7 @@ Notwithstanding anything contained in this Act or any other enactment relating t
 - Section 195B(2): amended, on 1 January 2008, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 195B(3): amended, on 1 January 2008, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 195B(4): amended, on 1 January 2008, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 195B(5): substituted, on 1 January 2008, by [section 25(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 195B(5): replaced, on 1 January 2008, by [section 25(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -13256,7 +13017,7 @@ No later than 5 years from the date on which [sections 195A to 195F](#DLM184189)
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Heading: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13272,7 +13033,7 @@ No later than 5 years from the date on which [sections 195A to 195F](#DLM184189)
 
 <details><summary>Amendment history</summary>
 
-- Section 196: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 196: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13303,7 +13064,7 @@ No later than 5 years from the date on which [sections 195A to 195F](#DLM184189)
 
 <details><summary>Amendment history</summary>
 
-- Section 197: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 197: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13319,7 +13080,7 @@ No later than 5 years from the date on which [sections 195A to 195F](#DLM184189)
 
 <details><summary>Amendment history</summary>
 
-- Section 198: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 198: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 198(2): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 198(3): amended, on 2 October 2000, pursuant to [section 241](../2000/24-employment-relations-act-2000.md#DLM61488) of the Employment Relations Act 2000 (2000 No 24).
 
@@ -13349,7 +13110,7 @@ No later than 5 years from the date on which [sections 195A to 195F](#DLM184189)
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Heading: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13365,7 +13126,7 @@ No later than 5 years from the date on which [sections 195A to 195F](#DLM184189)
 
 <details><summary>Amendment history</summary>
 
-- Section 200: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 200: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 200(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -13378,7 +13139,7 @@ No later than 5 years from the date on which [sections 195A to 195F](#DLM184189)
 
 <details><summary>Amendment history</summary>
 
-- Section 201: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 201: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -13398,7 +13159,7 @@ No later than 5 years from the date on which [sections 195A to 195F](#DLM184189)
 <details><summary>Amendment history</summary>
 
 - Section 201A: inserted, on 1 January 2004, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 201A(1)(a): substituted, on 1 January 2008, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 201A(1)(a): replaced, on 1 January 2008, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
 
@@ -13430,7 +13191,7 @@ The money of an institution shall be applied only—
 
 <details><summary>Amendment history</summary>
 
-- Section 202: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 202: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 202(b): repealed, on 1 January 2003, by [section 45(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 202(c): repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 
@@ -13446,7 +13207,7 @@ The money of an institution shall be applied only—
 
 (3) The provisions of that Act set out in [Schedule 4](../2004/115-crown-entities-act-2004.md#DLM331129) of that Act and [Schedule 13A](#DLM187979) of this Act apply to tertiary education institutions and their Crown entity subsidiaries (within the meaning of that Act).
 
-(4) [Section 65I(1)](44-public-finance-act-1989.md#DLM162921) and (2) of the Public Finance Act 1989 applies, with all necessary modifications, to tertiary education institutions and, accordingly, every institution must invest in the same manner that Treasury invests money under that section.
+(4) [Section 65I(1) and (2)](44-public-finance-act-1989.md#DLM162921)of the Public Finance Act 1989 applies, with all necessary modifications, to tertiary education institutions and, accordingly, every institution must invest in the same manner that Treasury invests money under that section.
 
 (5) No instruction issued by the Minister of Finance under [section 80A](44-public-finance-act-1989.md#DLM163153) of the Public Finance Act 1989 applies to an institution.
 
@@ -13456,7 +13217,7 @@ The money of an institution shall be applied only—
 
 <details><summary>Amendment history</summary>
 
-- Section 203: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 203: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -13464,7 +13225,7 @@ The money of an institution shall be applied only—
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Heading: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13494,7 +13255,7 @@ The money of an institution shall be applied only—
 
 <details><summary>Amendment history</summary>
 
-- Section 204: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 204: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13502,7 +13263,7 @@ The money of an institution shall be applied only—
 
 #### 205 Taxes and duties in relation to property of existing institutions
 
-(1) For the purposes of the Acts specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Act Administration Act 1994 and any other enactment that imposes, or provides for the collection of, a tax, duty, levy, or other charge—
+(1) For the purposes of the Acts specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994 and any other enactment that imposes, or provides for the collection of, a tax, duty, levy, or other charge—
 
 - (a) the previous governing body of each existing non-university institution, and that existing non-university institution, shall be deemed to be the same person with effect on and from the date on which the real and personal property of the previous governing body vests in that institution pursuant to [section 204(1)](#DLM184639); and
 - (b) in respect of the liability under any such enactment for, and the assessment, determination, or imposition of, taxes, duties, levies, or other charges accruing on and from the day on which the real and personal property of the previous governing body of that institution so vests in that institution, all transactions entered into by, and acts of, the previous governing body before the vesting effected by [section 204(1)](#DLM184639) shall be deemed to have been entered into by, or to be those of, that institution and to have been entered into or performed by that institution at the time when they were entered into or performed by the previous governing body.
@@ -13521,14 +13282,14 @@ shares held by the previous governing body of an existing non-university institu
 
 <details><summary>Amendment history</summary>
 
-- Section 205: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 205: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 205(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 205(2)(a): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 205(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 205(2)(b): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 205(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 205(2)(c): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 205(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 205(2)(a): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 205(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 205(2)(b): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 205(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 205(2)(c): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 205(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -13576,7 +13337,7 @@ then, whether or not the Act is repealed, such of the terms and conditions set o
 
 <details><summary>Amendment history</summary>
 
-- Section 206: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 206: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 206(2): amended, on 1 January 2008, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 206(8): repealed, on 23 July 1993, by section 2 of the Education Amendment Act (No 2) 1993 (1993 No 77).
 - Section 206(9): repealed, on 23 July 1993, by section 2 of the Education Amendment Act (No 2) 1993 (1993 No 77).
@@ -13617,9 +13378,9 @@ shall be transferred to an institution pursuant to [section 206(1)](#DLM184646) 
 
 <details><summary>Amendment history</summary>
 
-- Section 207: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 207(5)(f): added, on 20 May 2010, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 207(5)(g): added, on 20 May 2010, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 207: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 207(5)(f): inserted, on 20 May 2010, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 207(5)(g): inserted, on 20 May 2010, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -13642,7 +13403,7 @@ shall be transferred to an institution pursuant to [section 206(1)](#DLM184646) 
 
 <details><summary>Amendment history</summary>
 
-- Section 208: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 208: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13656,7 +13417,7 @@ shall be transferred to an institution pursuant to [section 206(1)](#DLM184646) 
 
 <details><summary>Amendment history</summary>
 
-- Section 209: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 209: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 209(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 209(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 
@@ -13673,7 +13434,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 210: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 210: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13687,7 +13448,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 211: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 211: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13706,7 +13467,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 212: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 212: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13722,7 +13483,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 213: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 213: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13751,8 +13512,8 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 214: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 214(5): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 214: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 214(5): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -13775,7 +13536,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 215: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 215: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13822,7 +13583,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 216: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 216: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -13874,7 +13635,7 @@ shall give to the council of the disestablished institution any assistance that 
 
 <details><summary>Amendment history</summary>
 
-- Section 217: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 217: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 217(4): amended, on 30 August 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 217(10): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
@@ -13903,14 +13664,14 @@ shares held by a disestablished institution in any company (whether directly or 
 
 <details><summary>Amendment history</summary>
 
-- Section 218: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 218: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 218(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 218(2)(a): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 218(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 218(2)(b): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 218(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 218(2)(c): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 218(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 218(2)(a): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 218(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 218(2)(b): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 218(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 218(2)(c): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 218(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 218(3): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
@@ -13938,14 +13699,14 @@ shares held by a disestablished institution in any company (whether directly or 
 
 <details><summary>Amendment history</summary>
 
-- Section 219: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 219: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 219(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 219(2)(a): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 219(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 219(2)(b): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 219(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 219(2)(c): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 219(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 219(2)(a): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 219(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 219(2)(b): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 219(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 219(2)(c): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 219(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 219(3): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
@@ -13982,14 +13743,14 @@ shares held by a disestablished institution in any company (whether directly or 
 
 <details><summary>Amendment history</summary>
 
-- Section 220: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 220(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 220: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 220(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 220(2AA): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 220(2A): inserted, on 25 June 1993, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 220(2A)(e)(ii): amended, on 20 May 2010, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 220(2A)(f): substituted, on 1 January 2008, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 220(2A)(f): replaced, on 1 January 2008, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 220(2B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 220(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 220(3): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -14001,7 +13762,7 @@ The council of an institution shall ensure that copies of its annual report are 
 
 <details><summary>Amendment history</summary>
 
-- Section 221: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 221: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -14047,7 +13808,7 @@ and until it is revoked continues in force according to its tenor.
 
 <details><summary>Amendment history</summary>
 
-- Section 222: added, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 222: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -14702,7 +14463,7 @@ If a polytechnic council requests the Minister or chief executive of the Tertiar
 
 <details><summary>Amendment history</summary>
 
-- Part 16: added, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Part 16: inserted, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Part 16 heading: amended, on 30 August 2011, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
@@ -14721,8 +14482,8 @@ If a polytechnic council requests the Minister or chief executive of the Tertiar
 
 <details><summary>Amendment history</summary>
 
-- Section 223: added, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 223 heading: substituted, on 30 August 2011, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 223: inserted, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 223 heading: replaced, on 30 August 2011, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 223(1): amended, on 30 August 2011, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 223(2): amended, on 30 August 2011, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 223(3): amended, on 30 August 2011, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -14792,7 +14553,7 @@ the council may, in the selection of the students to be enrolled, give preferenc
 
 <details><summary>Amendment history</summary>
 
-- Section 224: substituted, on 30 August 2011, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 224: replaced, on 30 August 2011, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -14809,7 +14570,7 @@ the council may, in the selection of the students to be enrolled, give preferenc
 
 <details><summary>Amendment history</summary>
 
-- Section 225: added, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 225: inserted, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 225(1)(a): amended, on 30 August 2011, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 225(1)(b): amended, on 30 August 2011, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
@@ -14823,7 +14584,7 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 <details><summary>Amendment history</summary>
 
-- Section 226: added, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 226: inserted, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -14886,7 +14647,7 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 <details><summary>Amendment history</summary>
 
-- Section 226A: substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 226A: replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 226A(1) **allowance**: amended, on 17 May 2006, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 226A(1) **benefit**: amended, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 226A(1) **benefit**: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -14897,11 +14658,11 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 - Section 226A(2)(b): amended, on 1 November 1999, by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)(a): amended, on 1 November 1999, by [section 2(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)(b): amended, on 1 November 1999, by [section 2(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
-- Section 226A(6)(c): substituted, on 30 August 2011, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 226A(6)(c): replaced, on 30 August 2011, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(6)(d): amended, on 30 August 2011, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(6)(d): amended, on 1 November 1999, by [section 2(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(6)(e): amended, on 30 August 2011, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 226A(6)(h): added, on 1 November 1999, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(6)(h): inserted, on 1 November 1999, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(6)(h): amended, on 30 August 2011, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(9): amended, on 20 May 2010, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
@@ -14913,7 +14674,7 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 (1) Any institution that intentionally fails or refuses to comply with [section 226A(7)](#DLM185127) commits an offence and is liable on conviction to the penalty specified in subsection (2).
 
-(1A) An institution commits an offence and is liable on summary conviction to a penalty specified in subsection (2) if, in response to any requirement to supply information under [section 226A](#DLM185127), the institution intentionally—
+(1A) An institution commits an offence and is liable on conviction to a penalty specified in subsection (2) if, in response to any requirement to supply information under [section 226A](#DLM185127), the institution intentionally—
 
 - (a) makes a false or misleading statement; or
 - (b) makes a statement from which any material matter has been omitted; or
@@ -14927,6 +14688,7 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 - Section 226B: inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 226B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 226B(1A): inserted, on 30 August 2011, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 226B(1A): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Section 226B(2): amended, on 30 August 2011, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
@@ -14963,7 +14725,7 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 <details><summary>Amendment history</summary>
 
-- Section 227: substituted, on 1 January 1992, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 227: replaced, on 1 January 1992, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 227(1): amended, on 30 August 2011, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 227(1A): inserted, on 1 January 2003, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 227(1A): amended, on 1 January 2008, by [section 31(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
@@ -15078,10 +14840,10 @@ out of the general revenue of the council (not being funds provided under [secti
 
 <details><summary>Amendment history</summary>
 
-- Section 228: added, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 228: inserted, on 1 January 1991, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 228 heading: amended, on 30 August 2011, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(1): amended, on 30 August 2011, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 228(2): substituted, on 1 January 1992, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(2): replaced, on 1 January 1992, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 228(2): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2): amended, on 30 August 2011, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(2)(a)(i): amended, on 30 August 2011, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -15107,8 +14869,8 @@ out of the general revenue of the council (not being funds provided under [secti
 - Section 228(7)(a): amended, on 30 August 2011, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(7)(b): amended, on 30 August 2011, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228(7)(c): amended, on 30 August 2011, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 228(8): added, on 1 January 1992, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 228(9): added, on 1 January 1992, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(8): inserted, on 1 January 1992, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(9): inserted, on 1 January 1992, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 
 </details>
 
@@ -15128,7 +14890,7 @@ An institution (as defined in [section 159(1)](#DLM182904)) must ensure that pro
 - Section 228A(a): amended, on 30 August 2011, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228A(b): amended, on 30 August 2011, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 228A(b): amended, on 30 August 2011, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 228A(c): added, on 30 August 2011, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 228A(c): inserted, on 30 August 2011, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -15150,7 +14912,7 @@ An institution (as defined in [section 159(1)](#DLM182904)) must ensure that pro
 
 <details><summary>Amendment history</summary>
 
-- Part 16A heading: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Part 16A: inserted, on 11 August 1998, by section 5 of the Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90).
 
 </details>
 
@@ -15258,187 +15020,11 @@ A person must not exert undue influence on any student or prospective student wi
 
 <details><summary>Amendment history</summary>
 
-- Section 229D: substituted, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 229D: replaced, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
 - Section 229D heading: amended, on 1 January 2012, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
 - Section 229D: amended, on 1 January 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/80-education-freedom-of-association-amendment-act-2011.md) of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
 
 </details>
-
-<a id="DLM185182"></a>
-
-#### 229E Councils to conduct referenda
-
-<details><summary>Amendment history</summary>
-
-- Section 229E: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185185"></a>
-
-#### 229F Voting slip
-
-<details><summary>Amendment history</summary>
-
-- Section 229F: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185188"></a>
-
-#### 229G Disclosure, refund, and fixing of compulsory fees
-
-<details><summary>Amendment history</summary>
-
-- Section 229G: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185191"></a>
-
-#### 229H Close, and declaration of result, of referendum
-
-<details><summary>Amendment history</summary>
-
-- Section 229H: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185194"></a>
-
-#### 229I Campaign funding to be equalised
-
-<details><summary>Amendment history</summary>
-
-- Section 229I: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185197"></a>
-
-#### 229J Association to disclose value of resources used for campaign
-
-<details><summary>Amendment history</summary>
-
-- Section 229J: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185700"></a>
-
-#### 229K Group receiving equalisation money to account for its use
-
-<details><summary>Amendment history</summary>
-
-- Section 229K: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185703"></a>
-
-#### 229L Undue influence
-
-<details><summary>Amendment history</summary>
-
-- Section 229L: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185706"></a>
-
-#### 229M Complaints
-
-<details><summary>Amendment history</summary>
-
-- Section 229M: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185709"></a>
-
-#### 229N Provisions applying when membership of association of students is voluntary
-
-<details><summary>Amendment history</summary>
-
-- Section 229N: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185712"></a>
-
-#### 229O Association of students may prescribe fee for membership, and council may collect it
-
-<details><summary>Amendment history</summary>
-
-- Section 229O: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185715"></a>
-
-#### 229P Provisions applying when membership of association of students is compulsory
-
-<details><summary>Amendment history</summary>
-
-- Section 229P: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-<a id="DLM185718"></a>
-
-#### 229Q Association of students may prescribe fee for membership, and Council may collect it
-
-<details><summary>Amendment history</summary>
-
-- Section 229Q: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
-
-### Part to apply to private training establishments
-
-<details><summary>Amendment history</summary>
-
-- Heading: repealed, on 20 May 2010, pursuant to [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-
-</details>
-
-<a id="DLM185722"></a>
-
-#### 229R Application to private training establishments
-
-<details><summary>Amendment history</summary>
-
-- Section 229R: repealed, on 8 July 2000, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
-
-</details>
-
-*\[Repealed\]*
 
 <a id="DLM185725"></a>
 
@@ -15480,7 +15066,7 @@ A person must not exert undue influence on any student or prospective student wi
 
 <details><summary>Amendment history</summary>
 
-- Part 18: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Part 18: replaced, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -15518,7 +15104,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 232: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 232: replaced, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -15695,7 +15281,7 @@ A private training establishment must be registered before it can provide an app
 
 <details><summary>Amendment history</summary>
 
-- Section 233: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 233: replaced, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -15869,7 +15455,7 @@ Every registered private training establishment must pay the Authority an annual
 
 <details><summary>Amendment history</summary>
 
-- Section 234: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 234: replaced, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -16019,7 +15605,7 @@ Every private training establishment must—
 
 <details><summary>Amendment history</summary>
 
-- Section 235: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 235: replaced, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -16233,9 +15819,9 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 #### 236 Offences concerning information requests
 
-(1) A private training establishment that intentionally fails or refuses to comply with [section 235F(7)](#DLM3983137) commits an offence and is liable on summary conviction to the penalty specified in subsection (3).
+(1) A private training establishment that intentionally fails or refuses to comply with [section 235F(7)](#DLM3983137) commits an offence and is liable on conviction to the penalty specified in subsection (3).
 
-(2) A private training establishment commits an offence and is liable on summary conviction to the penalty specified in subsection (3) if, in response to any requirement to supply information under [section 235F(7)](#DLM3983137), the establishment intentionally—
+(2) A private training establishment commits an offence and is liable on conviction to the penalty specified in subsection (3) if, in response to any requirement to supply information under [section 235F(7)](#DLM3983137), the establishment intentionally—
 
 - (a) makes a false or misleading statement; or
 - (b) makes a statement from which any material matter has been omitted; or
@@ -16248,7 +15834,9 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 <details><summary>Amendment history</summary>
 
-- Section 236: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 236: replaced, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 236(1): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 236(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -16292,7 +15880,7 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 <details><summary>Amendment history</summary>
 
-- Section 236A: substituted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 236A: replaced, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -16434,9 +16022,9 @@ In this Part, unless the context otherwise requires,—
 
 - Section 238D: inserted, on 25 October 2001, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 238D **international student** paragraph (a): repealed, on 12 December 2002, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 238D **international student** paragraph (c): substituted, on 30 August 2011, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 238D **international student** paragraph (c): replaced, on 30 August 2011, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 238D **provider** paragraph (c): amended, on 17 May 2006, by [section 46(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 238D **provider** paragraph (d): added, on 17 May 2006, by [section 46(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 238D **provider** paragraph (d): inserted, on 17 May 2006, by [section 46(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 238D **provider** paragraph (d): amended, on 1 January 2008, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 </details>
@@ -16460,7 +16048,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 238E: inserted, on 25 October 2001, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 238E(4): added, on 12 December 2002, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 238E(4): inserted, on 12 December 2002, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 </details>
 
@@ -16561,7 +16149,7 @@ A provider must enrol a person as an international student if the person is not 
 
 <details><summary>Amendment history</summary>
 
-- Section 238H: substituted, on 12 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 238H: replaced, on 12 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 238H(2)(b): amended, on 30 August 2011, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 238H(2)(d): amended, on 20 May 2010, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 238H(2)(e): repealed, on 31 August 2004, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
@@ -16630,7 +16218,7 @@ A provider must enrol a person as an international student if the person is not 
 
 <details><summary>Amendment history</summary>
 
-- Part 19: added, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Part 19: inserted, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -16646,7 +16234,7 @@ In this Part and [Schedule 14](#DLM187984), unless the context otherwise require
 
 <details><summary>Amendment history</summary>
 
-- Section 239: added, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 239: inserted, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -16674,8 +16262,8 @@ In this Part and [Schedule 14](#DLM187984), unless the context otherwise require
 
 <details><summary>Amendment history</summary>
 
-- Section 240: added, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 240(6): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 240: inserted, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 240(6): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -16701,8 +16289,8 @@ The functions of the Committee are—
 
 <details><summary>Amendment history</summary>
 
-- Section 241: added, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 241(b): substituted, on 30 August 2011, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 241: inserted, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 241(b): replaced, on 30 August 2011, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 241(ba): inserted, on 30 August 2011, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
@@ -16718,7 +16306,7 @@ The Committee has—
 
 <details><summary>Amendment history</summary>
 
-- Section 242: added, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 242: inserted, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -16738,7 +16326,7 @@ The Committee has—
 
 <details><summary>Amendment history</summary>
 
-- Section 243: added, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 243: inserted, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 243(5): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
@@ -16766,14 +16354,14 @@ shares held by the University Grants Committee in any company (whether directly 
 
 <details><summary>Amendment history</summary>
 
-- Section 244: added, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 244: inserted, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 244(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 244(2)(a): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 244(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 244(2)(b): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 244(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 244(2)(c): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 244(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 244(2)(a): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 244(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 244(2)(b): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 244(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 244(2)(c): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 244(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -16785,7 +16373,7 @@ All statutes, regulations, rulings, and decisions, and all other acts of authori
 
 <details><summary>Amendment history</summary>
 
-- Section 245: added, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 245: inserted, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -16795,7 +16383,7 @@ All statutes, regulations, rulings, and decisions, and all other acts of authori
 
 <details><summary>Amendment history</summary>
 
-- Part 20: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Part 20: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -16831,7 +16419,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 246: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 246: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 246 **relevant school** paragraph (ba): inserted, on 13 June 2013, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
@@ -16901,7 +16489,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 247: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 247: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -16936,7 +16524,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 248: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 248: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -17035,7 +16623,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 249: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 249: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -17102,7 +16690,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 250: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 250: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -17210,7 +16798,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 251: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 251: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -17303,7 +16891,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 252: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 252: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -17408,7 +16996,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 253: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 253: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -17563,7 +17151,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 254: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 254: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -17592,7 +17180,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 254A: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 254A: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -17691,7 +17279,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 255: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 255: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -17725,7 +17313,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 255A: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 255A: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -17747,7 +17335,7 @@ The Authority has power to carry out any research activities that it considers r
 
 <details><summary>Amendment history</summary>
 
-- Section 256: substituted, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 256: replaced, on 30 August 2011, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18058,7 +17646,7 @@ A member may be paid any allowances in respect of child care that the Authority 
 
 <details><summary>Amendment history</summary>
 
-- Part 21: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Part 21: replaced, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18074,7 +17662,7 @@ A member may be paid any allowances in respect of child care that the Authority 
 
 <details><summary>Amendment history</summary>
 
-- Section 269: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 269: replaced, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18116,7 +17704,7 @@ In this Part, unless the context otherwise requires, **board** means the board o
 
 <details><summary>Amendment history</summary>
 
-- Section 270: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 270: replaced, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18133,7 +17721,7 @@ In this Part, unless the context otherwise requires, **board** means the board o
 
 <details><summary>Amendment history</summary>
 
-- Section 271: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 271: replaced, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18150,7 +17738,7 @@ In this Part, unless the context otherwise requires, **board** means the board o
 
 <details><summary>Amendment history</summary>
 
-- Section 272: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 272: replaced, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18221,7 +17809,7 @@ In this Part, unless the context otherwise requires, **board** means the board o
 
 <details><summary>Amendment history</summary>
 
-- Section 273: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 273: replaced, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18236,7 +17824,7 @@ The chief executive is responsible for—
 
 <details><summary>Amendment history</summary>
 
-- Section 273A: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 273A: replaced, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18254,7 +17842,7 @@ The chief executive is responsible for—
 
 <details><summary>Amendment history</summary>
 
-- Section 273B: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 273B: replaced, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18352,7 +17940,7 @@ The chief executive is responsible for—
 
 <details><summary>Amendment history</summary>
 
-- Section 274: substituted, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 274: replaced, on 30 August 2011, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18449,7 +18037,8 @@ The chief executive is responsible for—
 
 <details><summary>Amendment history</summary>
 
-- Part 22 heading: substituted, on 30 August 2011, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Part 22: inserted, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Part 22 heading: replaced, on 30 August 2011, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18467,10 +18056,10 @@ In this Part and [Schedule 17](#DLM188313), unless the context otherwise require
 
 <details><summary>Amendment history</summary>
 
-- Section 278: added, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 278 heading: substituted, on 19 December 1998, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 278: inserted, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 278 heading: replaced, on 19 December 1998, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 278 **document of accountability**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 278 **Service**: substituted, on 19 December 1998, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 278 **Service**: replaced, on 19 December 1998, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -18492,16 +18081,16 @@ In this Part and [Schedule 17](#DLM188313), unless the context otherwise require
 
 <details><summary>Amendment history</summary>
 
-- Section 279: substituted, on 19 December 1998, by [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 279 heading: substituted, on 1 January 2008, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 279: replaced, on 19 December 1998, by [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 279 heading: replaced, on 1 January 2008, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 279 heading: amended, on 30 August 2011, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 279(1): amended, on 30 August 2011, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 279(1): amended, on 1 January 2008, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 279(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 279(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 279(4): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 279(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 279(3): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 279(4): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 279(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 279(6): substituted, on 30 August 2011, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 279(6): replaced, on 30 August 2011, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 
 </details>
 
@@ -18527,11 +18116,11 @@ In this Part and [Schedule 17](#DLM188313), unless the context otherwise require
 
 <details><summary>Amendment history</summary>
 
-- Section 280: added, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 280: inserted, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 280(1)(a): amended, on 1 January 2008, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 280(2): added, on 25 June 1993, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 280(2): inserted, on 25 June 1993, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 280(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 280(3): added, on 25 June 1993, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 280(3): inserted, on 25 June 1993, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 280(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -18556,7 +18145,7 @@ In this Part and [Schedule 17](#DLM188313), unless the context otherwise require
 
 <details><summary>Amendment history</summary>
 
-- Section 281: substituted, on 19 December 1998, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 281: replaced, on 19 December 1998, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 281(2)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 281(2)(b): amended, on 20 May 2010, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 281(2)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -18581,7 +18170,7 @@ It is the duty of the Board in managing the affairs of the Service—
 
 <details><summary>Amendment history</summary>
 
-- Section 282: added, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 282: inserted, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 282(a): amended, on 1 January 2008, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 282(d): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -18634,7 +18223,7 @@ In addition to the information required under [section 141](../2004/115-crown-en
 
 <details><summary>Amendment history</summary>
 
-- Section 283C: substituted, on 20 May 2010, by [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 283C: replaced, on 20 May 2010, by [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -18705,11 +18294,11 @@ In addition to the information required under [section 141](../2004/115-crown-en
 <details><summary>Amendment history</summary>
 
 - Section 283H: inserted, on 25 June 1993, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 283H(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 283H(1): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 283H(3)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 283H(3)(b)(i): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 283H(3)(b)(ii): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 283H(3)(c): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 283H(3)(c): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -18759,7 +18348,7 @@ In addition to the information required under [section 141](../2004/115-crown-en
 
 <details><summary>Amendment history</summary>
 
-- Section 286: added, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 286: inserted, on 23 July 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 286(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -18943,7 +18532,7 @@ A delegation to the member who is the general manager continues to have effect,�
 
 <details><summary>Amendment history</summary>
 
-- Part 24: added, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Part 24: inserted, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -18977,13 +18566,14 @@ A delegation to the member who is the general manager continues to have effect,�
 
 (3) A person commits an offence who, without the consent of the Qualifications Authority, grants or purports to grant an award which, or the name or description of which, includes the word national or the words New Zealand.
 
-(4) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+(4) A person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
 
 1989 No 80 [s 292](#DLM186686)
 
 <details><summary>Amendment history</summary>
 
-- Section 292: substituted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 292: replaced, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 292(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -19007,11 +18597,12 @@ A delegation to the member who is the general manager continues to have effect,�
 - (j) a standard is on the Directory of Assessment Standards; or
 - (k) the person is an agent of an institution (as that term is defined in [section 249(1)](#DLM185986)) when the person is not.
 
-(2) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+(2) A person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 292A: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 292A(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -19058,11 +18649,12 @@ is deemed to have been engaged in also by the body corporate.
 - (a) who enters or changes results on a student's record of achievement, knowing that the results or changes have the effect of falsifying the student's record:
 - (b) who, without reasonable excuse or lawful authority, causes entries or changes to be made on a student's record that have the effect of falsifying the student's record.
 
-(4) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+(4) A person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 292C: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 292C(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -19072,11 +18664,12 @@ is deemed to have been engaged in also by the body corporate.
 
 (1) A private training establishment commits an offence that fails, without reasonable excuse, to comply with the requirements of [section 236A](#DLM185759).
 
-(2) A private training establishment that commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+(2) A private training establishment that commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 292D: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 292D(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -19097,7 +18690,7 @@ is deemed to have been engaged in also by the body corporate.
 - (c) providing or arranging the provision of answers for an examination that a student is required to sit as part of a programme or training scheme:
 - (d) sitting an examination that a student is required to sit as part of a programme or training scheme or providing another person to sit the exam in place of the student.
 
-(5) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
+(5) A person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
 
 (6) In this section,—
 
@@ -19110,6 +18703,7 @@ is deemed to have been engaged in also by the body corporate.
 <details><summary>Amendment history</summary>
 
 - Section 292E: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 292E(5): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -19121,11 +18715,12 @@ is deemed to have been engaged in also by the body corporate.
 
 (2) A private training establishment that contravenes [section 232A(1)](#DLM3988817), 232A(2), or [232C](#DLM3988819) commits an offence.
 
-(3) A body that commits an offence against this section is liable, on summary conviction, to a fine not exceeding $10,000.
+(3) A body that commits an offence against this section is liable, on conviction, to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 292F: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 292F(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -19137,11 +18732,12 @@ is deemed to have been engaged in also by the body corporate.
 
 (2) A person who contravenes [section 234E(2)](#DLM3983127) commits an offence.
 
-(3) A private training establishment or person that commits an offence against this section is liable, on summary conviction, to a fine not exceeding $10,000.
+(3) A private training establishment or person that commits an offence against this section is liable, on conviction, to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 292G: inserted, on 30 August 2011, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 292G(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -19177,7 +18773,7 @@ is deemed to have been engaged in also by the body corporate.
 
 <details><summary>Amendment history</summary>
 
-- Section 293: added, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 293: inserted, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -19204,14 +18800,14 @@ shares held by the National Council in any company (whether directly or through 
 
 <details><summary>Amendment history</summary>
 
-- Section 294: added, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 294: inserted, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 294(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 294(2)(a): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 294(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 294(2)(b): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 294(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 294(2)(c): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 294(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 294(2)(a): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 294(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 294(2)(b): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 294(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 294(2)(c): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 294(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -19250,7 +18846,7 @@ shares held by the National Council in any company (whether directly or through 
 
 <details><summary>Amendment history</summary>
 
-- Section 295: added, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 295: inserted, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -19277,14 +18873,14 @@ shares held by the Board in any company (whether directly or through any 1 or mo
 
 <details><summary>Amendment history</summary>
 
-- Section 296: added, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 296: inserted, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 296(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 296(2)(a): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 296(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 296(2)(b): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 296(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 296(2)(c): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 296(2)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 296(2)(a): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 296(2)(a): amended, on 1 April 2005 (effective for 2005–06 income year and later income years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 296(2)(b): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 296(2)(b): amended, on 1 April 2005 (effective for 2005–06 income year and later income years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 296(2)(c): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 296(2)(c): amended, on 1 April 2005 (effective for 2005–06 income year and later income years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -19339,7 +18935,7 @@ the Chairperson of the Vice-Chancellors Committee is, by force of this subsectio
 
 <details><summary>Amendment history</summary>
 
-- Section 297: added, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 297: inserted, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 297(11): repealed, on 1 January 2003, by [section 45(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 </details>
@@ -19367,14 +18963,14 @@ shares held by the University Grants Committee in any company (whether directly 
 
 <details><summary>Amendment history</summary>
 
-- Section 298: added, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 298: inserted, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 298(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 298(2)(a): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 298(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 298(2)(b): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 298(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 298(2)(c): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 298(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 298(2)(a): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 298(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 298(2)(b): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 298(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 298(2)(c): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 298(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -19408,7 +19004,7 @@ shares held by the University Grants Committee in any company (whether directly 
 
 <details><summary>Amendment history</summary>
 
-- Section 299: added, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 299: inserted, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -19435,14 +19031,14 @@ shares held by the previous Authority in any company (whether directly or throug
 
 <details><summary>Amendment history</summary>
 
-- Section 300: added, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 300: inserted, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 300(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 300(2)(a): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 300(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 300(2)(b): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 300(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 300(2)(c): substituted, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 300(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 300(2)(a): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 300(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 300(2)(b): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 300(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 300(2)(c): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 300(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -19454,7 +19050,7 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 <details><summary>Amendment history</summary>
 
-- Section 301: added, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 301: inserted, on 23 July 1990, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -19481,7 +19077,7 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 <details><summary>Amendment history</summary>
 
-- Part 25: added, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Part 25: inserted, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Part 25 heading: amended, on 1 November 1999, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 
 </details>
@@ -19510,12 +19106,12 @@ In this Part of this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 302: added, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 302 **Minister**: added, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 302 **Ministry**: added, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 302 **Secretary**: added, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 302: inserted, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 302 **Minister**: inserted, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 302 **Ministry**: inserted, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 302 **Secretary**: inserted, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 **student loan**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 302 **student loan information**: added, on 1 November 1999, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 302 **student loan information**: inserted, on 1 November 1999, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 302 **student loan information**: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
@@ -19567,9 +19163,11 @@ In this Part of this Act, unless the context otherwise requires,—
 
 (5) Until regulations under this section set out the value of allowances established by the regulations, the allowances have the annual or other value prescribed by the Minister by notice in the *Gazette*.
 
+1964 No 135 s 203(2)
+
 <details><summary>Amendment history</summary>
 
-- Section 303: added, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 303: inserted, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 303(2)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 303(3A): inserted, on 17 May 2006, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 303(3B): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
@@ -19578,10 +19176,10 @@ In this Part of this Act, unless the context otherwise requires,—
 - Section 303(3D): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3E): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3F): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
-- Section 303(4): added, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 303(4): inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 303(4)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 303(4)(b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 303(5): added, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 303(4)(b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 303(5): inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
 
@@ -19610,7 +19208,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 304: added, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 304: inserted, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 304(2A): inserted, on 17 May 2006, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 304(3): amended, on 25 October 2001, by [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
@@ -19656,7 +19254,7 @@ and the confirmation or decision shall have effect as if it were the decision of
 
 <details><summary>Amendment history</summary>
 
-- Section 305: added, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 305: inserted, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 305(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 305(2A): inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 305(3)(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -19679,7 +19277,7 @@ and the confirmation or decision shall have effect as if it were the decision of
 
 <details><summary>Amendment history</summary>
 
-- Section 306: added, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 306: inserted, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 306(3): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
 </details>
@@ -19757,7 +19355,7 @@ The provisions of [section 226A](#DLM185127) apply to any secondary school as if
 
 <details><summary>Amendment history</summary>
 
-- Section 307: substituted, on 19 December 1998, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 307: replaced, on 19 December 1998, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 307 heading: amended, on 20 May 2010, by [section 64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307 heading: amended, on 1 November 1999, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(1): amended, on 20 May 2010, by [section 64(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
@@ -19770,9 +19368,9 @@ The provisions of [section 226A](#DLM185127) apply to any secondary school as if
 - Section 307(3)(c)(ii): amended, on 1 November 1999, by [section 6(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(4)(a): amended, on 1 November 1999, by [section 6(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(4)(b): amended, on 1 November 1999, by [section 6(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307(5): substituted, on 1 November 1999, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307(5): replaced, on 1 November 1999, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(5): amended, on 20 May 2010, by [section 64(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 307(6): substituted, on 20 May 2010, by [section 64(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307(6): replaced, on 20 May 2010, by [section 64(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307(6A): repealed, on 20 May 2010, by [section 64(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307(7): repealed, on 20 May 2010, by [section 64(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
@@ -19826,9 +19424,9 @@ The provisions of [section 226A](#DLM185127) apply to any secondary school as if
 - Section 307AA heading: amended, on 1 November 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307AA(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 307AA(1): amended, on 20 May 2010, by [section 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 307AA(2): substituted, on 20 May 2010, by [section 66(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307AA(2): replaced, on 20 May 2010, by [section 66(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307AA(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 307AA(2A): substituted, on 20 May 2010, by [section 66(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 307AA(2A): replaced, on 20 May 2010, by [section 66(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307AA(2A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 307AA(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -19847,7 +19445,7 @@ The provisions of [section 226A](#DLM185127) apply to any secondary school as if
 
 <details><summary>Amendment history</summary>
 
-- Section 307AB: substituted, on 20 September 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
+- Section 307AB: replaced, on 20 September 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
 
 </details>
 
@@ -19862,7 +19460,7 @@ The provisions of [section 226A](#DLM185127) apply to any secondary school as if
 <details><summary>Amendment history</summary>
 
 - Section 307AC: inserted, on 17 May 2006, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 307AC(1): substituted, on 20 September 2007, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
+- Section 307AC(1): replaced, on 20 September 2007, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
 - Section 307AC(2): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 307AC(2): amended, on 20 September 2007, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) of the Education Amendment Act 2007 (2007 No 52).
 
@@ -19913,10 +19511,10 @@ in respect of the payment to that person of an allowance or benefit, or the paym
 
 <details><summary>Amendment history</summary>
 
-- Section 307A: substituted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 307A: replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 307A(1) **allowance**: amended, on 17 May 2006, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 307A(1) **benefit** paragraph (b): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
-- Section 307A(1) **tax file number**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 307A(1) **tax file number**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 307A(2)(a): amended, on 1 November 1999, by [section 8(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307A(2)(b): amended, on 1 November 1999, by [section 8(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307A(2)(c)(i): amended, on 1 November 1999, by [section 8(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
@@ -19952,8 +19550,8 @@ in respect of the payment to that person of an allowance or benefit, or the paym
 <details><summary>Amendment history</summary>
 
 - Section 307B: inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 307B(1): substituted, on 1 November 1999, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307B(2)(a): substituted, on 1 November 1999, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(1): replaced, on 1 November 1999, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)(a): replaced, on 1 November 1999, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307B(2)(aa): inserted, on 1 November 1999, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307B(2)(ab): inserted, on 1 November 1999, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307B(2)(ab): amended, on 20 August 2012, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
@@ -19995,7 +19593,7 @@ in respect of the payment to that person of an allowance or benefit, or the paym
 
 <details><summary>Amendment history</summary>
 
-- Part 26: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Part 26: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -20022,7 +19620,7 @@ This Part—
 
 <details><summary>Amendment history</summary>
 
-- Section 308: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 308: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -20081,10 +19679,10 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 309: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 309 **hospital-based education and care service**: substituted, on 20 May 2010, by [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 309 **playgroup**: substituted, on 20 May 2010, by [section 68(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 309 **unsupervised access to children**: added, on 20 May 2010, by [section 68(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 309: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 309 **hospital-based education and care service**: replaced, on 20 May 2010, by [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 309 **playgroup**: replaced, on 20 May 2010, by [section 68(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 309 **unsupervised access to children**: inserted, on 20 May 2010, by [section 68(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -20125,7 +19723,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 310: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 310: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 310(2)(ha): inserted, on 21 December 2010, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 310(3)(a): amended, on 21 December 2010, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 310(3)(b)(i): amended, on 21 December 2010, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
@@ -20179,7 +19777,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 311: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 311: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -20215,7 +19813,7 @@ The Minister may, on any terms and conditions the Minister considers appropriate
 
 <details><summary>Amendment history</summary>
 
-- Section 312: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 312: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -20241,7 +19839,7 @@ The service provider for every licensed early childhood service must keep, and m
 
 <details><summary>Amendment history</summary>
 
-- Section 313: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 313: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -20271,8 +19869,8 @@ The service provider for every licensed early childhood service must keep, and m
 
 <details><summary>Amendment history</summary>
 
-- Section 314: substituted, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 314(5): added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 314: replaced, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 314(5): inserted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -20305,7 +19903,7 @@ The service provider for every licensed early childhood service must keep, and m
 
 <details><summary>Amendment history</summary>
 
-- Section 315: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 315: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 315(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -20354,7 +19952,7 @@ A service provider for a home-based education and care service or a hospital-bas
 
 <details><summary>Amendment history</summary>
 
-- Section 316: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 316: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -20399,7 +19997,7 @@ A service provider for a home-based education and care service or a hospital-bas
 
 <details><summary>Amendment history</summary>
 
-- Section 317: substituted, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 317: replaced, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 317(2)(j): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 317(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
@@ -20413,7 +20011,7 @@ A service provider who operates a playgroup may, but need not, apply for a certi
 
 <details><summary>Amendment history</summary>
 
-- Section 318: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 318: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -20446,7 +20044,7 @@ A service provider who operates a playgroup may, but need not, apply for a certi
 
 <details><summary>Amendment history</summary>
 
-- Section 319: substituted, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 319: replaced, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 319(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -20583,7 +20181,7 @@ The service provider of a licensed early childhood service must obtain a Police 
 
 <details><summary>Amendment history</summary>
 
-- Section 319D: substituted, on 20 May 2010, by [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 319D: replaced, on 20 May 2010, by [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -20597,7 +20195,7 @@ The service provider of a licensed early childhood service must obtain a Police 
 
 <details><summary>Amendment history</summary>
 
-- Section 319E: substituted, on 20 May 2010, by [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 319E: replaced, on 20 May 2010, by [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -20611,7 +20209,7 @@ The service provider of a licensed early childhood service must obtain a Police 
 
 <details><summary>Amendment history</summary>
 
-- Section 319F: substituted, on 20 May 2010, by [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 319F: replaced, on 20 May 2010, by [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
 
@@ -20957,7 +20555,7 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 <details><summary>Amendment history</summary>
 
-- Part 27: added, on 1 January 1992, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Part 27: inserted, on 1 January 1992, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 
 </details>
 
@@ -20982,7 +20580,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 320: added, on 1 January 1992, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 320: inserted, on 1 January 1992, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 320 **educational body**, or **body**: inserted, on 1 January 2003, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 </details>
@@ -21007,10 +20605,10 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 321: added, on 1 January 1992, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 321: inserted, on 1 January 1992, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 321 heading: amended, on 1 January 2003, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 321(1): substituted, on 1 January 2003, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 321(2): substituted, on 1 January 2003, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 321(1): replaced, on 1 January 2003, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 321(2): replaced, on 1 January 2003, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 </details>
 
@@ -21037,9 +20635,9 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 322: added, on 1 January 1992, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 322: inserted, on 1 January 1992, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 322 heading: amended, on 1 January 2003, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 322(2): substituted, on 1 January 2003, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 322(2): replaced, on 1 January 2003, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 322(3): repealed, on 1 January 2003, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 322(4): repealed, on 1 January 2003, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
@@ -21051,7 +20649,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Part 28: added, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Part 28: inserted, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 
 </details>
 
@@ -21081,7 +20679,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 323: added, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 323: inserted, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 323 **applicable service**: amended, on 19 December 1998, by [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 323 **hostel**: inserted, on 25 October 2001, by [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 323 **parent**: inserted, on 19 December 1998, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
@@ -21106,8 +20704,8 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 324: added, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 324(2): added, on 19 December 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 324: inserted, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 324(2): inserted, on 19 December 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
 
@@ -21128,7 +20726,7 @@ The Chief Review Officer shall—
 
 <details><summary>Amendment history</summary>
 
-- Section 325: added, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 325: inserted, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 
 </details>
 
@@ -21140,7 +20738,7 @@ The Chief Review Officer may designate any suitably qualified person (whether or
 
 <details><summary>Amendment history</summary>
 
-- Section 326: added, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 326: inserted, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 
 </details>
 
@@ -21168,7 +20766,7 @@ For the purposes of enabling any functions of the Chief Review Officer to be per
 
 <details><summary>Amendment history</summary>
 
-- Section 327: added, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 327: inserted, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 
 </details>
 
@@ -21180,7 +20778,7 @@ Every review officer who enters any place under the authority of [section 327](#
 
 <details><summary>Amendment history</summary>
 
-- Section 328: added, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 328: inserted, on 25 June 1993, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 
 </details>
 
@@ -21340,7 +20938,7 @@ Every review officer who exercises any power under [section 328G](#DLM187540) mu
 
 <details><summary>Amendment history</summary>
 
-- Part 29: added, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Part 29: inserted, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 
 </details>
 
@@ -21363,8 +20961,8 @@ the **shareholding Ministers** means—
 
 <details><summary>Amendment history</summary>
 
-- Section 329: added, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 329 **company**: substituted, on 25 January 2005, by [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- Section 329: inserted, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 329 **company**: replaced, on 25 January 2005, by [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 - Section 329 the **Minister**: repealed, on 25 January 2005, by [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 
 </details>
@@ -21391,7 +20989,7 @@ the **shareholding Ministers** means—
 
 <details><summary>Amendment history</summary>
 
-- Section 331: substituted, on 25 January 2005, by [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- Section 331: replaced, on 25 January 2005, by [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 
 </details>
 
@@ -21415,7 +21013,7 @@ the **shareholding Ministers** means—
 
 <details><summary>Amendment history</summary>
 
-- Section 333: added, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 333: inserted, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 
 </details>
 
@@ -21509,7 +21107,7 @@ the **shareholding Ministers** means—
 
 <details><summary>Amendment history</summary>
 
-- Section 340: added, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 340: inserted, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 
 </details>
 
@@ -21519,7 +21117,7 @@ the **shareholding Ministers** means—
 
 <details><summary>Amendment history</summary>
 
-- Part 30: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Part 30: inserted, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -21531,7 +21129,7 @@ The purpose of this Part is to authorise the use by authorised users of national
 
 <details><summary>Amendment history</summary>
 
-- Section 341: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 341: inserted, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -21564,7 +21162,7 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
-- Section 342: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 342: inserted, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 342 **early childhood service**: inserted, on 13 June 2013, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 342 **education provider** paragraph (a): amended, on 13 June 2013, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
@@ -21588,7 +21186,7 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
-- Section 343: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 343: inserted, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 343(1A): inserted, on 13 June 2013, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
@@ -21621,7 +21219,7 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
-- Section 344: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 344: inserted, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 344(2)(ab): inserted, on 13 June 2013, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
 </details>
@@ -21634,7 +21232,7 @@ Despite anything in this Part, a person may use or disclose his or her own natio
 
 <details><summary>Amendment history</summary>
 
-- Section 345: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 345: inserted, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 345 heading: amended, on 13 June 2013, by [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 345: amended, on 13 June 2013, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
@@ -21650,7 +21248,7 @@ Despite anything in this Part, a person may use or disclose his or her own natio
 
 <details><summary>Amendment history</summary>
 
-- Section 346: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 346: inserted, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 346(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 346(2): replaced, on 13 June 2013, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 
@@ -21666,7 +21264,7 @@ Despite anything in this Part, a person may use or disclose his or her own natio
 
 <details><summary>Amendment history</summary>
 
-- Section 347: added, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 347: inserted, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -21828,7 +21426,7 @@ Waimokoia School, Auckland
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 clause 1: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 6 clause 1: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -22059,7 +21657,7 @@ The powers of a board are not affected by—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 clause 7: substituted, on 17 May 2006, by [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Schedule 6 clause 7: replaced, on 17 May 2006, by [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -22118,7 +21716,7 @@ The powers of a board are not affected by—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 clause 8(3): substituted, on 20 May 2010, by [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Schedule 6 clause 8(3): replaced, on 20 May 2010, by [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Schedule 6 clause 8(8): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 6 clause 8(11A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 6 clause 8(11B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -22158,7 +21756,7 @@ the Minister may, by notice in the *Gazette*, validate the lateness, omission, o
 <details><summary>Amendment history</summary>
 
 - Schedule 6 clause 9 heading: amended, on 19 December 1998, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Schedule 6 clause 9(3): substituted, on 19 December 1998, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Schedule 6 clause 9(3): replaced, on 19 December 1998, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Schedule 6 clause 9(3A): inserted, on 19 December 1998, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
@@ -22199,7 +21797,7 @@ s [142(1)](#DLM182043)
 
 <a id="DLM1898626"></a>
 
-#### Civil Defence Act 1983
+#### Civil Defence Act 1983 (1983 No 46)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -22207,7 +21805,7 @@ s [142(1)](#DLM182043)
 
 #### Education Lands Act 1949 (1949 No 24)
 
-*Amendment(s) incorporated in the [Act(s)](../1949/24-education-lands-act-1949.md#DLM257454)*
+*Amendment(s) incorporated in the [Act(s)](../1949/24-education-lands-act-1949.md#DLM257454)*.
 
 <a id="DLM1898628"></a>
 
@@ -22248,6 +21846,12 @@ s [142(1)](#DLM182043)
 ## Schedule 11 Consequential repeals
 
 [s 142(3)](#DLM182043)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 heading: amended, on 23 July 1990, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+
+</details>
 
 <a id="DLM1898633"></a>
 
@@ -22493,7 +22097,7 @@ s [142(1)](#DLM182043)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 13: added, on 23 July 1990, by section 47 of the Education Amendment Act 1990 (1990 No 60).
+- Schedule 13: inserted, on 23 July 1990, by section 47 of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -22539,7 +22143,7 @@ Wellington College of Education
 
 <details><summary>Amendment history</summary>
 
-- Schedule 13A: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 13A: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 13A heading: amended, on 20 May 2010, by [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -22582,7 +22186,7 @@ Wellington College of Education
 
 <details><summary>Amendment history</summary>
 
-- Schedule 14: added, on 23 July 1990, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Schedule 14: inserted, on 23 July 1990, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
@@ -22721,8 +22325,8 @@ Subject to any other enactment, the Committee may invest any of its money in any
 
 <details><summary>Amendment history</summary>
 
-- Schedule 14 clause 10(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 14 clause 10(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 14 clause 10(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 14 clause 10(3): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -22771,490 +22375,6 @@ Subject to any other enactment, the Committee may invest any of its money in any
 <details><summary>Amendment history</summary>
 
 - Schedule 18: repealed, on 1 January 2003, by [section 45(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-
-</details>
-
-**Education Act 1964**
-
-1964-12-04
-
-see section 1(2)
-
-An Act to consolidate and amend certain enactments of the Parliament of New Zealand relating to the education of the people of New Zealand
-
-<details><summary>Amendment history</summary>
-
-- Title: amended, on 1 January 1987, pursuant to [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
-
-</details>
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md).
-
-(2) This Act shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Proclamation.
-
-<details><summary>Amendment history</summary>
-
-- Section 1(2): Education Act 1964 brought into force, on 15 October 1965, by the [Education Act Commencement Order 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/174-education-act-commencement-order-1965.md) (SR 1965/174).
-
-</details>
-
-#### 2 Interpretation
-
-(1) In this Act, unless the context otherwise requires,—
-
-**board** means a board of trustees constituted under Part 9 of the Education Act 1989
-
-**Chief Review Officer** means the chief executive of the Education Review Office
-
-**community college** means an educational institution established under Part 3 to provide continuing education and related advisory and guidance services, and other educational services designed to meet the particular circumstances of the local community
-
-**composite school** means a State school that provides primary education and secondary education
-
-**continuing education** means education, including vocational education, provided for persons who are no longer required to attend school under the provisions of this Act, and who are not, unless otherwise expressly provided for by this Act, enrolled as pupils in any secondary school or department; but does not include education at a university or university college of agriculture or teachers college
-
-**contributing school** means a State primary school that is for the time being established under this Act without provision for classes for pupils of forms 1 and 2 or either of those forms
-
-**correspondence school** or **correspondence classes** means any school or institution, or any classes, established by the Minister to provide instruction by correspondence
-
-**Department** means the Ministry of Education
-
-**Director-General** means the chief executive of the Ministry of Education
-
-**Disciplinary Board** means the Teachers' Disciplinary Board established by section 158A
-
-**disciplinary offence** means a disciplinary offence specified in section 158(1)
-
-**domestic student**, at any time, means a person who is then—
-
-- (a) a New Zealand citizen; or
-- (b) the holder of a residence class visa granted under the Immigration Act 2009; or
-- (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
-
-**education authority** means a body that is an education board, the governing body of a secondary school, technical institute, or community college, a secondary schools council, a teachers college council, or a body declared to be an education authority by the Governor-General by Order in Council
-
-**education centre** means an education centre established under section 107A(1)
-
-**education centre council** means an education centre council constituted under section 107B(2)
-
-**employing authority**, in relation to any teacher, means the education board, board of governors, or other body or person, that controls the kindergarten, school, institute, or college, in which the teacher is employed
-
-**foreign student**, at any time, means a person who is not then a domestic student
-
-**former Education Act** means the Education Act 1914 and its amendments, or any Act thereby repealed, or any Act or Ordinance repealed by any such last-mentioned Act or by any former Education Act
-
-**intermediate department** means a department or division, attached to a secondary school or a district high school, to which are admitted, from 1 or more State primary schools, pupils who belong to the senior division
-
-**intermediate school** means a State primary school to which are admitted, from 1 or more other State primary schools, pupils who belong to the senior division
-
-**kindergarten** means a school or institution providing pre-school education and recognised as a kindergarten in accordance with regulations made under this Act
-
-**kindergarten teacher** means any person engaged in teaching in a kindergarten
-
-**kindergarten trainee** means any person attending a kindergarten training centre for the purpose of being trained as a kindergarten teacher
-
-**Minister** means the Minister of Education
-
-**parent**, in relation to any child, includes the child's guardian, and the householder in whose family the child resides
-
-**playcentre** means a school or institution providing pre-school education and recognised as a playcentre in accordance with regulations made under this Act
-
-**pre-school education** means education for children under the age of 5 years
-
-**prescribed** means prescribed by this Act or by regulations made under this Act
-
-**primary education** means education for pupils in a primary or intermediate school or department
-
-**primary school** means a school providing a 6-year course, or an 8-year course, for pupils entering the school between the ages of 5 and 7 years; and includes such a school which in special circumstances approved by the Director-General also provides continuing education
-
-**property** means real and personal property of every description
-
-**public conveyance** includes any transport approved by the Director-General, whether by railway, bus, ferry, or other means of conveyance, available to children for the purpose of attending school
-
-**public notice** means a notice published in some newspaper circulating in the district, and **publicly notified** means notified by means of a public notice
-
-**registered school** means a school established under Part 3, or a school registered in accordance with section 186
-
-**review officer** means an employee of the Education Review Office, and includes the Chief Review Officer
-
-**salary order** means any decision fixing any salary or salaries in the education service
-
-**school age**, in relation to any child, means any age between the age of 5 years and the age of 15 years or any earlier age at which the child ceases to be required to have his name enrolled on the register of a school in accordance with Part 4; or, in the case of any child who is deemed by the Director-General (after special examination by a medical officer or other officer appointed for the purpose) to require special tuition, between such ages as the Director-General may from time to time determine, but in no case shall any person who has attained the age of 21 years be deemed to be of school age
-
-**school year** means the period of 12 months ending with 27 January in any year
-
-**secondary education** means full-time education for pupils in a secondary school or department or in a secondary private school registered under section 35A of the Education Act 1989
-
-**secondary school or department** means a school or department established, or deemed to have been established, as a secondary school under Part 3, and providing full-time and part-time courses beyond the primary school course, and also, in circumstances approved by the Director-General, continuing education and related guidance services
-
-**secondary teacher** means a teacher classified in accordance with regulations made under this Act as a secondary teacher
-
-**senior division**, in relation to a State primary school, includes such classes or forms therein as may from time to time be prescribed by regulations
-
-**Senior Inspector** or **District Senior Inspector** means an Inspector of Schools appointed under section 7 to discharge the duties of the Senior Inspector of Primary Schools for an education district; and where appropriate, includes an Inspector of Schools so appointed to discharge the duties of the Senior Inspector of Secondary Schools for an area specified by the Director-General
-
-**special education** means education for children who, because of physical or mental handicap or of some educational difficulty, require educational treatment beyond that normally obtained in an ordinary class in a school providing primary, secondary, or continuing education
-
-**State primary school** means any school providing primary education established under Part 3 by an education board; and includes any intermediate school or district high school subject to the control and management of an education board; and also includes a school established under this Act or a former Education Act as a Chatham Islands School
-
-**teacher** means a schoolmaster or schoolmistress, or an assistant schoolmaster or assistant schoolmistress, engaged in teaching or eligible for appointment to a teaching position in any State primary school or correspondence school, or in a teachers college, or in a secondary school, or technical institute or community college, or in an intermediate department, or engaged or eligible to be engaged as a teacher of a special subject (including manual training), or in any specialist training service; and, in sections 157 to 161B, includes a kindergarten teacher, but does not include a probationary assistant, a junior assistant in a Maori school, or a student at a teachers college
-
-**teacher appointed by the Director-General** means a teacher placed under the control of the Director-General by an Order in Council made under section 164
-
-**technical institute** means an educational institution established, or deemed to have been established, as a technical institute under Part 3, and providing continuing education and related advisory and guidance services; and includes any correspondence school so far as it is deemed to be a technical institute within the meaning of that Part
-
-**working day** means a working day within the meaning of the Public Works Act 1981.
-
-(1A) Except as provided in subsection (1), in this Act, unless the context otherwise requires, words and expressions defined in the Private Schools Conditional Integration Act 1975 shall have the meanings so defined.
-
-(2) Unless the context otherwise requires, every reference in any other enactment or document existing at the commencement of this Act to—
-
-- (a) the Director of Education shall be read as a reference to the Director-General of Education:
-- (b) a public school shall be read as a reference to a State primary school subject to the control and management of an education board:
-- (c) a technical school, technical high school, or combined school shall be read as a reference to a secondary school:
-- (d) a teachers training college shall be read as a reference to a teachers college.
-
-1914 No 56 s 2; 1919 No 29 s 2; 1936 No 44 s 2; 1955 No 87 s 2; 1963 No 27 s 2
-
-<details><summary>Amendment history</summary>
-
-- Section 2(1) **appointments committee**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **board**: inserted, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **board** or **education board**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **bylaws**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **Central Advisory Committee**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **Chief Review Officer**: inserted, on 1 January 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1): **committee** or **school committee**: repealed, on 18 May 1989, by section 24(1) of the School Trustees Act 1989 (1989 No 3).
-- Section 2(1) **community college**: inserted, on 8 November 1974, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **composite school**: inserted, on 1 November 1976, by section 2(1) of the Education Amendment Act 1976 (1976 No 42).
-- Section 2(1) **continuation education**: repealed, on 8 November 1974, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **continuing education**: inserted, on 8 November 1974, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **correspondence school** or **correspondence classes**: amended, on 16 December 1982, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/155-education-amendment-act-no-2-1982.md) of the Education Amendment Act (No 2) 1982 (1982 No 155).
-- Section 2(1) **Department**: substituted, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **Director-General**: substituted, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **Disciplinary Board**: inserted, on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
-- Section 2(1) **disciplinary offence**: inserted on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
-- Section 2(1) **district** or **education district**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **district high school**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **domestic student**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 2(1) **education authority**: inserted, on 23 October 1981, by section 7(2) of the Education Amendment Act 1981 (1981 No 124).
-- Section 2(1) **education centre**: inserted, on 20 July 1987, by section 9(2) of the Education Amendment Act (No 2) 1987 (1987 No 177).
-- Section 2(1) **education centre council**: inserted, on 20 July 1987, by section 9(2) of the Education Amendment Act (No 2) 1987 (1987 No 177).
-- Section 2(1) **employing authority**: inserted, on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
-- Section 2(1) **foreign student**: substituted, on 23 July 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1) **further education**: repealed, on 8 November 1974, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **householder**: repealed, on 18 May 1989, by section 24(1) of the School Trustees Act 1989 (1989 No 3).
-- Section 2(1) **Maori**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **Maori school**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **playcentre**: inserted, on 8 November 1974, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **primary school**: substituted, on 8 November 1974, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **private primary school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) **private school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) **private secondary school**: repealed, on 21 December 2010, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) **review officer**: inserted, on 1 January 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(1) **salary order**: substituted, on 1 April 1988, by [section 81(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
-- Section 2(1) **school district**: repealed, on 1 October 1989, by [section 142(1)](#DLM182043) of the Education Act 1989 (1989 No 80).
-- Section 2(1) **school year**: amended, on 6 December 1983, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) of the Education Amendment Act 1983 (1983 No 57).
-- Section 2(1) **secondary education**: amended, on 21 December 2010, by [section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) **secondary education**: amended, on 24 November 1967, by section 2 of the Education Amendment Act 1967 (1967 No 136).
-- Section 2(1) **secondary school or department**: substituted, on 8 November 1974, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **special education**: amended, on 8 November 1974, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **State primary school**: amended, on 3 September 1979, by section 2(2)(b) of the Education Amendment Act 1977 (1977 No 91).
-- Section 2(1) **teacher**: amended, on 20 July 1987, by section 26(2) of the Education Amendment Act (No 2) 1987 (1987 No 177).
-- Section 2(1) **teacher**: amended, on 8 November 1974, by [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **teacher appointed by the Director-General**: substituted, on 1 April 1988, by [section 81(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
-- Section 2(1) **Teachers Register**: repealed, on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
-- Section 2(1) **technical education**: repealed, on 8 November 1974, by [section 2(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **technical institute**: substituted, on 8 November 1974, by [section 2(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **working day**: added, on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
-- Section 2(1A): inserted, on 16 August 1976, by [section 83(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975 (1975 No 129).
-
-</details>
-
-## Part 3 Establishment of schools
-
-### Primary education
-
-#### 77 State primary schools to be kept open at certain times
-
-Except to the extent that—
-
-- (a) a school term commences on any day other than a Monday or ends with any day other than a Friday; or
-- (b) a school is lawfully closed pursuant to section 129C,—
-
-every State primary school shall be kept open 5 days in each week for at least 4 hours each day, of which hours 2 in the morning and 2 in the afternoon shall be; and the teaching shall be entirely of a secular character.
-
-1914 No 56 s 56(4)
-
-<details><summary>Amendment history</summary>
-
-- Section 77: amended, on 25 June 1993, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 77: amended, on 16 December 1982, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/155-education-amendment-act-no-2-1982.md) of the Education Amendment Act (No 2) 1982 (1982 No 155).
-
-</details>
-
-#### 78 Religious instruction and observances in State primary schools
-
-Notwithstanding anything to the contrary in section 77, if the school's board for the school district in which the school is situated, after consultation with the principal, so determines, any class or classes at the school, or the school as a whole, may be closed at any time or times of the school day for any period or periods exceeding in the aggregate neither 60 minutes in any week nor 20 hours in any school year, for any class, for the purposes of religious instruction given by voluntary instructors approved by the school's board and of religious observances conducted in a manner approved by the school's board or for either of those purposes; and the school buildings may be used for those purposes or for either of them.
-
-1962 No 129 s 2
-
-<details><summary>Amendment history</summary>
-
-- Section 78: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
-- Section 78: amended, on 6 December 1983, by [section 11(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) of the Education Amendment Act 1983 (1983 No 57).
-- Section 78: amended, on 6 December 1983, by [section 11(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) of the Education Amendment Act 1983 (1983 No 57).
-- Section 78: amended, on 1 November 1976, by section 11 of the Education Amendment Act 1976 (1976 No 42).
-
-</details>
-
-#### 78A
-
-Notwithstanding anything in sections 77 and 78, in any case where the Minister is satisfied that the majority of the parents of pupils attending a school wish their children to receive religious instruction additional to that specified in the said section 78 and he is satisfied that such additional religious instruction will not be to the detriment of the normal curriculum of the school, he shall generally or in any special case, after consultation with the school's board, authorise the additional religious instruction up to such an amount and subject to such conditions as he thinks fit.
-
-<details><summary>Amendment history</summary>
-
-- Section 78A: inserted, on 16 August 1976, by [section 83(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975 (1975 No 129).
-- Section 78A: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
-
-</details>
-
-#### 79 Attendance at religious instruction or observances not compulsory
-
-(1) No pupil enrolled at a State primary school shall be required to attend or take part in any such instruction or observances if any parent or guardian of the pupil does not wish the pupil to take part therein and makes his or her wishes known in writing to the head teacher of the school.
-
-(2) Any parent or guardian who has given such an indication of wishes may at any time withdraw it.
-
-1962 No 129 s 3
-
-#### 80 Teachers may be freed from duties to take part in religious instruction or observances
-
-Any teacher at a State primary school shall, if the school's board for the school district in which the school is situated so approves, at his request be freed from school duties for up to 30 minutes a week to allow him to take part in his own school in religious instruction and religious observances or either, but no person shall directly or indirectly bring any pressure to bear on a teacher to induce the teacher to take any such part, and the position of any teacher and his opportunities for appointments and for promotion shall not be adversely affected because he does not take part in religious instruction and religious observances or either.
-
-1962 No 129 s 4
-
-<details><summary>Amendment history</summary>
-
-- Section 80: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
-
-</details>
-
-#### 81 Schools other than public schools not affected
-
-Nothing in this Act shall affect religious instruction or religious observances in schools other than State primary schools.
-
-1962 No 129 s 5
-
-### Composite schools
-
-#### 87 Regulations relating to composite schools
-
-(1) Without limiting the generality of any provision of this Act, where any provisions of this Act empower the making of regulations relating to both State primary schools and secondary schools, or to State primary schools or secondary schools only, or to the staff or students of both State primary schools and secondary schools or to the staff or students of State primary schools or secondary schools only, any regulations made under those provisions may be limited in their application to composite schools or composite schools of any specified class or classes or, as the case may be, to staff or students of composite schools or composite schools of any specified class or classes.
-
-(2) Subject to any regulations to which subsection (1) applies, this Act shall apply to every composite school as if—
-
-- (a) every reference in this Act to a State primary school were a reference to those classes and courses in that composite school providing primary education; and
-- (b) every reference in this Act to a secondary school were a reference to those classes and courses in the composite school providing secondary education.
-
-<details><summary>Amendment history</summary>
-
-- Section 87: substituted, on 20 July 1987, by section 8(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
-
-</details>
-
-### Further education—technical and continuation
-
-#### 89 Saving of technical institutes already established
-
-Every school established as a technical institute under any former Education Act and existing at the commencement of this Act shall be deemed to have been established as a technical institute under this Act.
-
-#### 91 Recognition of classes or courses in continuing education
-
-(1) The Director-General may recognise classes or courses in continuing education in secondary schools, in secondary departments of district high schools, in technical institutes, and in community colleges, in such manner and subject to compliance with such conditions as may be prescribed.
-
-(2) Where a controlling authority proposes to provide a class or course in continuing education providing instruction not previously provided by that authority, it shall consult the Director-General before making any arrangements for the establishment of the class or course.
-
-<details><summary>Amendment history</summary>
-
-- Section 91: substituted, on 8 November 1974, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-
-</details>
-
-#### 92 Revocation of recognition of classes or courses
-
-(1) The Director-General may revoke the recognition granted to any class or course in continuing education if he considers that more economical or effective or appropriate provision for the instruction being given in the class or course is being, or will shortly be, otherwise provided, or if he is dissatisfied with the manner in which the class or course is being conducted or is of the opinion that the needs in response to which the class was provided no longer exist or have diminished to an extent no longer warranting the continuance of the class:
-
-provided that, where the Director-General intends to revoke recognition of any class or course in continuing education on any grounds other than his dissatisfaction with the manner in which the class or course is being conducted, he shall, if the controlling authority of the class or course so requires, give 6 months' notice of his intention to cancel the recognition.
-
-(2) Notwithstanding anything to the contrary in this section, the Governor-General may, by Order in Council, make regulations prescribing the conditions under which the recognition of classes or courses in continuing education may be revoked.
-
-1914 No 56 s 112
-
-<details><summary>Amendment history</summary>
-
-- Section 92(1): amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 92(1) proviso: amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 92(2): amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-
-</details>
-
-#### 95 Report on continuing education
-
-Within 4 months after the date of the close of the instruction in any year, the controlling authority shall forward to the Director-General such details of the work and attendance, and of the receipts and expenditure, of classes in continuing education under its control as are prescribed by such regulations as may be made by the Governor-General from time to time by Order in Council under this Act, or (if no such details are so prescribed) as the Minister may determine.
-
-<details><summary>Amendment history</summary>
-
-- Section 95: substituted, on 8 November 1974, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-
-</details>
-
-#### 96 Correspondence schools and classes for continuing education
-
-Having regard to the provision of continuing education, the Minister may establish any school or classes to provide instruction by correspondence for that purpose; and any school or class so established shall be controlled in such manner, and shall charge such fees for the instruction provided, as the Minister may determine.
-
-<details><summary>Amendment history</summary>
-
-- Section 96: substituted, on 8 November 1974, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-
-</details>
-
-#### 97A Continuing education organisations
-
-(1) The Minister may, by notice in the *Gazette*, declare any continuing education organisation that is a body corporate to be a recognised continuing education organisation, and may similarly declare any recognised continuing education organisation so declared to cease to be a recognised continuing education organisation.
-
-(2) There may from time to time be paid to any recognised continuing education organisation so declared, out of money appropriated by Parliament for the purpose and subject to such conditions (if any) as the Minister may impose, such sum or sums towards the payment of staff salaries and other expenses incurred by it in the conduct of its activities as the Minister may, with the concurrence of the Minister of Finance, approve.
-
-<details><summary>Amendment history</summary>
-
-- Section 97A: inserted, on 1 November 1976, by section 13 of the Education Amendment Act 1976 (1976 No 42).
-
-</details>
-
-### Special education
-
-#### 98 Special schools and classes
-
-(1) Having regard to the provision of special education in any locality or localities, the Minister may—
-
-- (a) establish any special school:
-- (b) establish, or authorise the establishment of, any special class, clinic, or service, either as a separate unit or in connection with any State primary school, secondary school, technical institute, community college or integrated school, or in connection with any public institution approved for the purpose by him:
-- (c) make provision for special educational facilities to be provided by any correspondence school established under section 105:
-
-provided that any special school established under paragraph (a) may be placed under the control of the education board of the district and shall, where so placed, be deemed to be a State primary school, save that it may, on the recommendation of the education board and with the approval of the Minister, be placed under the control of any person or persons appointed by the education board for the purpose instead of a school's board.
-
-(2) The Minister may likewise disestablish any special school, class, clinic, or service established under subsection (1), if he is dissatisfied with the manner in which the school, class, clinic, or service is being conducted, or if he considers that sufficient provision is made by another similarly established special school, class, clinic, or service, or by any other school or class in or reasonably near to the same locality:
-
-provided that in the last-mentioned case he shall, if the controlling authority of the school, class, clinic, or service so requires, give 3 months' notice of his intention to disestablish the same.
-
-1914 No 56 s 56; 1921–22 No 27 s 6
-
-<details><summary>Amendment history</summary>
-
-- Section 98(1)(b): amended, on 16 August 1976, by section 83(9) of the Private Conditional Integration Act 1975 (1975 No 129).
-- Section 98(1)(b): amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 98(1) proviso: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
-
-</details>
-
-## Part 5 Appointment and employment of teachers
-
-### Appointment and employment of teachers: General
-
-#### 162 Teachers to take oath of allegiance
-
-(1) No person shall be employed or shall continue to be employed, or shall act as a teacher, in any State primary school, secondary school, technical institute, community college, teachers college, endowed school, or private school or in any teaching position under the control of the Ministry of Education or under an education board unless, in the case of a New Zealand citizen, he has made and subscribed an oath or affirmation of allegiance, and, in any other case, he has made and subscribed such an oath or affirmation or has made and subscribed in the prescribed form an oath or affirmation that he will not, directly or indirectly, use words or be concerned in any act which would be disloyal to Her Majesty if those words were spoken or written, or that act was committed, by a New Zealand citizen.
-
-(2) Any oath or affirmation required to be made under this section may be made and subscribed before a Justice of the Peace, or a solicitor of the High Court, or the chairman of an education board or of the governing body or controlling authority of a secondary school, technical institute, community college, or teachers college, or of a school's board, and every such Justice, solicitor, and chairman shall have authority to administer and receive any such oath or affirmation.
-
-(3) If any person is employed or continues to be employed, or acts, in a private school in contravention of this section, the managers of that private school commit an offence, and shall be jointly and severally liable on conviction to a fine not exceeding $100.
-
-1921–22 No 27 s 11
-
-<details><summary>Amendment history</summary>
-
-- Section 162(1): amended, on 1 October 1989, pursuant to [section 144(2)](#DLM182047) of the Education Act 1989 (1989 No 80).
-- Section 162(1): amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 162(1): amended, on 20 October 1972, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/34-education-amendment-act-1972.md) of the Education Amendment Act 1972 (1972 No 34).
-- Section 162(2): amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
-- Section 162(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 162(2): amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 162(2): amended, on 20 October 1972, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/34-education-amendment-act-1972.md) of the Education Amendment Act 1972 (1972 No 34).
-- Section 162(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-
-</details>
-
-## Part 8 General provisions
-
-#### 187 Exemptions from taxation
-
-(1) Every education board and secondary schools council, and every governing body of a secondary school, teachers college, technical institute, or community college, being a school, college, or institute established or deemed to have been established under Part 3, and every education centre council, shall be deemed to be the agent of the Crown in respect of its property and the exercise of its functions, and shall be entitled accordingly to all the privileges which the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
-
-(2) Nothing in subsection (1) exempts an education board, a secondary schools council, the governing body of a secondary school, teachers college, technical institute, or community college, or an education centre council, from—
-
-- (a) the payment of goods and services tax under the Goods and Services Tax Act 1985; or
-- (b) any obligation imposed by that Act.
-
-1934 No 31 s 29
-
-<details><summary>Amendment history</summary>
-
-- Section 187(1): amended, on 20 July 1987, by section 26(3) of the Education Amendment Act (No 2) 1987 (1987 No 177).
-- Section 187(1): amended (with effect on 15 October 1965), on 6 December 1983, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/57-education-amendment-act-1983.md) of the Education Amendment Act 1983 (1983 No 57).
-- Section 187(1): amended, on 8 November 1974, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 187(1): amended, on 9 December 1971, by section 14 of the Education Amendment Act 1971 (1971 No 145).
-- Section 187(2): added, on 11 March 1989, by section 18(2) of the School Trustees Act 1989 (1989 No 3).
-
-</details>
-
-**Education Amendment Act 1989**
-
-1989-12-20
-
-see section 1(2)
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the Education Amendment Act 1989.
-
-(2) This Act shall come into force on 1 January 1990.
-
-## Part 2 Amendments to Education Act 1964
-
-#### 16 Part to be read with Education Act 1964
-
-This Part shall be read together with and deemed part of the Education Act 1964 (in this Part referred to as “the principal Act”).
-
-#### 23 Bulk funding of early childhood educational institutions
-
-(1) The Minister may from time to time—
-
-- (a) recognise for the purposes of funding out of money appropriated by Parliament institutions providing educational and developmental facilities and services for the benefit of children who have not yet enrolled at a State primary school:
-- (b) withdraw the recognition under paragraph (a) of any institution.
-
-(2) The governing body of an institution for the time being recognised under subsection (1) may be paid grants out of money appropriated by Parliament for the purpose.
-
-(3) The amount of every grant paid under subsection (2) shall be determined by the Minister.
-
-(4) Before a grant is paid under subsection (2), the Minister may give the governing body concerned written notice that the grant, or a part or parts of the grant (specified as a particular sum or as a proportion of the total grant), is not to be used except for purposes specified in the notice.
-
-(5) A governing body that has been given notice under subsection (4) shall ensure that no part of the grant to which the notice relates is used for purposes other than those specified for it in the notice.
-
-(6) Subject to subsection (5), a governing body to which a grant is paid under subsection (2) shall apply the grant in doing whatever it thinks will best achieve the purposes the institution or institutions concerned were established for.
-
-(7) Every institution that was, immediately before the commencement of this Part, recognised pursuant to regulations made under section 70(1)(b) of the principal Act shall be deemed on that commencement to have been recognised under paragraph (a) of subsection (1); and paragraph (b) of that subsection shall apply accordingly.
-
-(8) *\[Repealed\]*
-
-(9) *\[Repealed\]*
-
-(10) *\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- Section 23(8): repealed, on 1 January 1992, by [section 35(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 23(9): repealed, on 1 January 1992, by [section 35(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 23(10): repealed, on 1 January 1992, by [section 35(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 
 </details>
 
@@ -23349,6 +22469,20 @@ see section 2
 
 (2) The provisions of old national administration guidelines continue to have effect until replaced or superseded by new national administration guidelines.
 
+<a id="DLM5823900"></a>
+
+#### 66 Transition to new annual reporting requirements
+
+(1) In this section,—
+
+**new section 87** means section 87 of the principal Act as amended by section 23
+
+**old section 87** means section 87 of the principal Act as it read immediately before the commencement of section 23.
+
+(2) A Board must make its first annual report under new section 87 in relation to the 2003 school year.
+
+(3) Until a Board's first annual report has to be made under new section 87, it must make its annual reports in accordance with old section 87.
+
 ### Transitional provision relating to intervention in poorly performing schools
 
 #### 67 Transitional arrangements for financial managers
@@ -23385,7 +22519,7 @@ see section 2
 <details><summary>Amendment history</summary>
 
 - Section 69(2): amended, on 17 May 2006, by [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 69(2)(b)(ii): substituted, on 17 May 2006, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 69(2)(b)(ii): replaced, on 17 May 2006, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 69(2)(c): amended, on 17 May 2006, by [section 56(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
@@ -23412,6 +22546,21 @@ In this section and sections 71 to 76,—
 (3) On and from the date of commencement of this section, every reference in an enactment (other than this Act), or in any instrument or register, to the Teacher Registration Board (or Registration Board) must, if the context requires, be construed as a reference to the Teachers Council.
 
 (4) An application for teacher registration, a practising certificate, or a limited authority to teach that was properly made before this section commences must be treated as if it were properly made under Part 10 of the principal Act as amended by this Act.
+
+<a id="DLM5823912"></a>
+
+#### 72 Final annual report and final accounts
+
+(1) As soon as practicable after the commencement of this section, the Teachers Council must, unless the Teacher Registration Board has already done so, prepare and forward to the Minister an annual report on the operations of the Teacher Registration Board for the year ended 30 June 2001.
+
+(2) The annual report must include—
+
+- (a) financial statements prepared in accordance with Part 5 of the Public Finance Act 1989; and
+- (b) the audit report and the statement of responsibility relating to those financial statements.
+
+(3) The Minister must present a copy of the annual report to the House of Representatives.
+
+(4) As soon as practicable after the commencement of this section, the Teachers Council must prepare and forward to the Auditor-General financial statements of the Teacher Registration Board to the end of the month preceeding the commencement of this section.
 
 #### 73 Transfer of employees
 
@@ -23472,6 +22621,213 @@ A transferred employee is not entitled to receive any compensation for redundanc
 
 - (a) the Teachers Council must continue and complete the inquiry in the manner described in subsection (2); or
 - (b) with the agreement in writing (which is not revocable) of the teacher or authorised person concerned, the matter may be continued and completed by the disciplinary bodies in accordance with the relevant rules, as if the matter arose under the relevant equivalent provision specified in subsection (3).
+
+### Transitional provision relating to pastoral care of international students
+
+<a id="DLM5823915"></a>
+
+#### 78 Transitional provisions relating to code
+
+(1) This section applies to providers that enrol international students.
+
+(2) Until the close of 6 months after the date the code takes effect, a provider may enrol persons as international students and continue to have international students enrolled even though the provider is not a signatory to the code.
+
+(3) At the close of the period stated in subsection (2), the authority conferred by subsection (2) lapses.
+
+(4) This section applies despite the provisions of section 238E of the principal Act.
+
+(5) Terms used in this section and defined in section 238D of the principal Act have the same meanings as in that section.
+
+### Validation
+
+<a id="DLM5823919"></a>
+
+#### 84 Validation of accommodation grant payments to Te Kohanga Reo National Trust Board
+
+(1) This section applies to the payments made by the Crown to Te Kohanga Reo National Trust Board that—
+
+- (a) were capital accommodation grants under section 309(1)(a)(ii) of the principal Act for the period beginning on 1 July 1996 and ending with the close of 30 June 2000; and
+- (b) were advanced to the constituent kohanga reo by way of loans.
+
+(2) The payments to which this section applies are validated and are to be treated for all purposes as if they were capital accommodation grants made in accordance with section 309 of the principal Act.
+
+### Specialist Education Services
+
+<a id="DLM5823921"></a>
+
+#### 85 Interpretation
+
+(1) In sections 86 to 97, unless the context otherwise requires,—
+
+**assets** has the same meaning as in section 216 of the principal Act
+
+**collective agreement** means an employment agreement that is binding on 1 or more employers and 2 or more employees
+
+**effective date** means 28 February 2002, unless an earlier date is appointed as the effective date by the Governor-General by Order in Council under subsection (2)
+
+**employment agreement**, in relation to a transferred employee,—
+
+- (a) has the same meaning as in section 5 of the Employment Relations Act 2000; and
+- (b) to avoid doubt, includes an employment contract that took effect before the commencement of that Act and covers the transferred employee's employment with the Specialist Education Services Board
+
+**liabilities** has the same meaning as in section 216 of the principal Act
+
+**Ministry** means the Ministry of Education
+
+**rights** has the same meaning as in section 216 of the principal Act
+
+**Secretary** means the chief executive of the Ministry
+
+**transferred employee** means an employee of the Specialist Education Services Board who transfers to the Ministry under section 88 before or on the effective date.
+
+(2) The Governor-General may, by Order in Council, appoint an effective date for the purposes of this section and sections 86 to 97 that is earlier than 28 February 2002.
+
+<a id="DLM5823940"></a>
+
+#### 86 Specialist Education Services Board abolished and undertaking transferred on effective date
+
+(1) On the effective date,—
+
+- (a) the Specialist Education Services Board ceases to exist; and
+- (b) all assets, liabilities, and rights of the Specialist Education Services Board, by virtue of this section, become those of the Crown.
+
+(2) On the effective date, Part 4 and Schedule 2 of the principal Act are consequentially repealed.
+
+(3) On the effective date, the following enactments are consequentially repealed:
+
+- (a) section 13(1) of the Education Amendment Act 1990:
+- (b) sections 3 and 4 of the Education Amendment Act 1993:
+- (c) sections 14 and 15 and the heading above section 14 of the Education Amendment Act (No 2) 1998.
+
+<a id="DLM5823941"></a>
+
+#### 87 Effect of reorganisation on employees
+
+Despite section 95, the abolition of the Specialist Education Services Board and the transfer of its undertaking and functions to the Crown does not transfer the chief executive or an employee of the Specialist Education Services Board.
+
+<a id="DLM5823942"></a>
+
+#### 88 Transfer of employees
+
+(1) An employee of the Specialist Education Services Board transfers to the Ministry under this section if—
+
+- (a) his or her position ceases to exist as a result of the transfer of the functions of the Board to the Ministry; and
+- (b) the Secretary agrees to his or her transfer under this section; and
+- (c) he or she is appointed to a position in the Ministry, whether before or on the effective date.
+
+(2) Nothing in sections 60, 61, and 65 of the State Sector Act 1988 applies to that appointment.
+
+(3) The transfer of the employee under this section is subject to any relevant provisions of the employee's employment agreement (but this subsection does not limit the operation of sections 89 to 92).
+
+<a id="DLM5823943"></a>
+
+#### 89 Application of employment agreements of transferred employees
+
+(1) Unless a transferred employee's employment agreement otherwise provides, and subject to subsection (2), the transferred employee's employment agreement continues to apply to that employee, on and from the date that the employee transfers to the Ministry, on the same terms and conditions (including the period of the agreement)—
+
+- (a) as if it were an agreement that had been made in respect of the Ministry; and
+- (b) as if it were binding on both that employee and on the Secretary, and on any other party to that agreement.
+
+(2) If there is a change to an employee's duties or location arising out of his or her transfer to the Ministry, the conditions of employment of that employee may be varied by agreement to reflect that change, but the conditions of employment (as so varied) must be no less favourable than those that the employee was entitled to receive under the employment agreement that applied to the employee at the date of the transfer.
+
+(3) Subsections (1) and (2) continue to apply to the conditions of employment of each transferred employee to whom this section applies until the time that any of the conditions of employment that apply under the employment agreement applying to that employee at the date of the transfer are subsequently varied (otherwise than for the purpose referred to in subsection (2)).
+
+(4) The conditions of employment of each such transferred employee must, on and from the date of any subsequent variation to which subsection (3) applies, be determined in accordance with the employment agreement that applies to that employee in the Ministry.
+
+(5) Nothing in subsection (1) or subsection (2) continues to apply to any transferred employee who receives any subsequent appointment, whether within the Ministry or any other department.
+
+<a id="DLM5823944"></a>
+
+#### 90 Application of collective agreements of transferred employees
+
+(1) This section limits the employees who may be bound by a collective agreement that binds the chief executive of the Specialist Education Services Board before the effective date and, as a consequence of sections 86 and 95, binds the Secretary and transferred employees after the effective date.
+
+(2) After the effective date, the only employees of the Ministry who are entitled to be bound by or enforce that collective agreement are transferred employees who are appointed to a position in the Ministry that has been established (whether or not previously existing in the Ministry) to enable the Ministry to perform the functions of the Specialist Education Services Board.
+
+(3) Subsection (2) does not bind an employee to a collective agreement, or entitle an employee to be bound by or enforce a collective agreement, if the employee would not otherwise be bound by, or be entitled to be bound by or enforce, that agreement.
+
+(4) Sections 62 and 64 of the Employment Relations Act 2000 do not apply to a transferred employee in relation to the transfer.
+
+(5) This section limits the employees who may be bound by a collective agreement and the coverage of that agreement under Part 6 of the State Sector Act 1988 and sections 56(1), 57, 63(3), and 243 of the Employment Relations Act 2000.
+
+(6) This section does not apply to a collective agreement to the extent that the parties agree otherwise.
+
+<a id="DLM5823945"></a>
+
+#### 91 Employment of transferred employees continuous
+
+For the purposes of any provisions of a transferred employee's employment agreement relating to continuity of service, that employee's transfer from the Specialist Education Services Board to the Ministry is insufficient by itself to break his or her employment.
+
+<a id="DLM5823946"></a>
+
+#### 92 Restriction of compensation for technical redundancy for transferred employees
+
+An employee of the Specialist Education Services Board who transfers to the Ministry under section 88 is not entitled to receive any payment or other benefit on the ground that his or her position in the Specialist Education Services Board has ceased to exist.
+
+<a id="DLM5823947"></a>
+
+#### 93 Restriction of compensation for technical redundancy for other employees
+
+(1) This section applies to an employee of the Specialist Education Services Board who is not transferred to the Ministry under section 88.
+
+(2) An employee is not entitled to receive any payment or other benefit on the ground that his or her position in the Specialist Education Services Board has ceased to exist if—
+
+- (a) the position ceases to exist as a result of the transfer of the functions of the Board to the Ministry; and
+- (b) in connection with that transfer of functions,—
+  - (i) the employee is offered equivalent employment in the Ministry (whether or not the employee accepts the offer); or
+  - (ii) the employee is offered, and accepts, other employment in the Ministry.
+
+(3) **Equivalent employment** to the employee's employment in the Specialist Education Services Board is employment in the Ministry—
+
+- (a) in substantially the same position; and
+- (b) in the same general locality; and
+- (c) on terms and conditions of employment that are no less favourable than those that apply to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions); and
+- (d) on terms that treat the period of service with the Specialist Education Services Board (or any other period of service recognised by that Board as continuous service) as if it were continuous service with the Ministry.
+
+<a id="DLM5823949"></a>
+
+#### 94 Consequential amendments to other enactments
+
+On the effective date,—
+
+- (a) Schedule 1 of the Official Information Act 1982 is consequentially amended by omitting the item relating to the Specialist Education Services Board; and
+- (b) Schedule 1 of the Ombudsmen Act 1975 is consequentially amended by omitting from Part 2 the item relating to the Specialist Education Services Board; and
+- (c) Schedules 4, 5, 6, and 7 of the Public Finance Act 1989 are amended by omitting the item relating to the Specialist Education Services Board; and
+- (d) the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117) is consequentially amended by revoking clause 3(4) and so much of the Schedule as relates to the Specialist Education Services Board.
+
+<a id="DLM5823950"></a>
+
+#### 95 Consequential changes to other references
+
+(1) If any other enactment or other thing refers to the Specialist Education Services Board (or to the Special Education Service Board) and that reference is no longer appropriate because the Board has been abolished, the reference must be read as a reference to the Ministry.
+
+(2) If any other enactment or other thing refers to the chief executive of the Specialist Education Services Board (or of the Special Education Service Board) and that reference is no longer appropriate because the Board has been abolished, the reference must be read as a reference to the Secretary.
+
+<a id="DLM5823951"></a>
+
+#### 96 Application of consequential changes to references
+
+(1) Section 95—
+
+- (a) applies to things that are in force or existing on the effective date (whether coming into force, entered into, or created before or after the commencement of this section); and
+- (b) applies to references in anything, including (without limitation) deeds, agreements, proceedings, instruments, documents, and notices.
+
+(2) Section 95 applies to an employment agreement only in accordance with sections 87 and 89.
+
+<a id="DLM5823952"></a>
+
+#### 97 Effect of reorganisation
+
+(1) On and from the effective date, anything done or omitted to be done by, or in relation to, the Specialist Education Services Board must be treated as having been done or omitted by, or in relation to, the Crown.
+
+(2) The abolition of the Specialist Education Services Board and the transfer of its undertaking and functions to the Crown does not affect—
+
+- (a) the assets, liabilities, or rights of the Crown or the Board (other than by transferring them); or
+- (b) the commencement or continuation of proceedings by or against the Board; those proceedings may instead be commenced or continued by or against the Crown.
+
+(3) If a transfer of an asset or liability under section 86 is registrable, the person responsible for keeping the register must register the transfer immediately after written notice of the transfer is received by him or her from any person authorised for this purpose by the Minister.
+
+(4) Subsection (2) does not limit sections 86 to 96.
 
 **Education (Tertiary Reform) Amendment Act 2002**
 
@@ -23617,6 +22973,137 @@ For the purpose of any provisions of a transferred employee's employment agreeme
 #### 58 Chief executive may be called general manager
 
 For the first 3 years after the Tertiary Education Commission is established, the person appointed as its chief executive officer under clause 36 of Schedule 13A of the principal Act (as inserted by section 47 of this Act) may be called the general manager.
+
+**Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004**
+
+2004-04-05
+
+see section 2
+
+<a id="DLM5824000"></a>
+
+#### 1 Title
+
+(1) This Act is the [Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md).
+
+(2) In this Act, the Education Act 1989 is called “the principal Act”.
+
+<a id="DLM5824001"></a>
+
+## Part 1 Preliminary provisions
+
+<a id="DLM5824002"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM5824003"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is—
+
+- (a) to provide for the Early Childhood Development Board, a Crown entity continued under Part 5 of the principal Act, to be disestablished and for its functions, assets, liabilities, and rights to be transferred to the Ministry of Education; and
+- (b) to provide for other matters related to the reorganisation, such as a new funding mechanism for certain early childhood centres to enable grants to be paid by the Ministry rather than through the Early Childhood Development Board.
+
+<a id="DLM5824004"></a>
+
+#### 4 Interpretation
+
+In this Act, unless the context otherwise requires,—
+
+**assets** has the same meaning as in section 216(1) of the principal Act
+
+**Board** means the Early Childhood Development Board
+
+**collective agreement** means an employment agreement that is binding on 1 or more employers and 2 or more employees
+
+**effective date** means the date on which this Act comes into force (as set out in section [2](#DLM5824002))
+
+**employment agreement**, in relation to an employee,—
+
+- (a) has the same meaning as in section 5 of the Employment Relations Act 2000; and
+- (b) to avoid doubt, includes an employment contract that took effect before the commencement of that Act and covers the employee's employment with the Board
+
+**liabilities** has the same meaning as in section 216(1) of the principal Act
+
+**Ministry** means the Ministry of Education
+
+**rights** has the same meaning as in section 216(1) of the principal Act
+
+**Secretary** means the chief executive of the Ministry.
+
+<a id="DLM5824023"></a>
+
+## Part 2 Disestablishment of Board and associated matters
+
+<a id="DLM5824024"></a>
+
+#### 5 Early Childhood Development Board disestablished and functions, assets, etc, transferred to Ministry on effective date
+
+(1) On the effective date,—
+
+- (a) the Board ceases to exist; and
+- (b) all functions, assets, liabilities, and rights of the Board, by virtue of this section, become those of the Crown.
+
+(2) On the effective date, Part 5 and Schedule 3 of the principal Act are consequentially repealed.
+
+(3) On the effective date, the following enactments are consequentially repealed:
+
+- (a) section 13(2) of the Education Amendment Act 1990; and
+- (b) sections 5 and 6 of the Education Amendment Act 1993; and
+- (c) sections 16 and 17 and the heading above section 16 of the Education Amendment Act (No 2) 1998.
+
+<a id="DLM5824029"></a>
+
+#### 8 Consequential changes to other references
+
+(1) If any other enactment or other thing refers to the Board and that reference is no longer appropriate because the Board has been disestablished, the reference must be read as a reference to the Ministry.
+
+(2) If any other enactment or other thing refers to the chief executive of the Board and that reference is no longer appropriate because the Board has been disestablished, the reference must be read as a reference to the Secretary.
+
+<a id="DLM5824030"></a>
+
+#### 9 Application of consequential changes to references
+
+Section 8—
+
+- (a) applies to things that are in force or existing on the effective date (whether coming into force, entered into, or created before or after the commencement of this section); and
+- (b) applies to references in anything, including (without limitation) deeds, agreements, proceedings, instruments, documents, and notices; and
+- (c) does not apply to collective employment agreements (if any); and
+- (d) does not apply to individual employment agreements (if any).
+
+<a id="DLM5824031"></a>
+
+#### 10 Effect of reorganisation
+
+(1) On and from the effective date, anything done or omitted to be done by, or in relation to, the Board must be treated as having been done or omitted by, or in relation to, the Crown.
+
+(2) The disestablishment of the Board, and the transfer of its functions, assets, liabilities, and rights to the Crown, does not affect—
+
+- (a) the assets, liabilities, or rights of the Crown or the Board (other than by transferring them); or
+- (b) the commencement or continuation of proceedings by or against the Board; those proceedings may instead be commenced or continued by or against the Crown.
+
+(3) If the transfer of an asset or liability under section [5](#DLM5824024) is registrable, the person responsible for keeping the register must register the transfer immediately after written notice of the transfer is received by him or her from any person authorised for this purpose by the Minister.
+
+(4) Subsection (2) does not limit sections 5 to 9.
+
+<a id="DLM5824032"></a>
+
+#### 11 Final report and accounts
+
+(1) As soon as reasonably practicable after the commencement of this Act, the Ministry must arrange for the final report of the Board to be delivered to the Minister.
+
+(2) The report must—
+
+- (a) describe the Board's operations for the period beginning on 1 July 2003 and ending immediately before the effective date; and
+- (b) if the Board has not already prepared and forwarded to the Minister an annual report on the operations of the Board for the year ended 30 June 2003 under Part 5 of the Public Finance Act 1989, describe the Board's operations for that year; and
+- (c) include—
+  - (i) financial statements of the Board prepared, in accordance with Part 5 of the Public Finance Act 1989, for that period and, if paragraph (b) applies, that year; and
+  - (ii) an audit report prepared by the Auditor-General.
+
+(3) The Minister must present a copy of the report to the House of Representatives under section 44A of the Public Finance Act 1989.
 
 **Education (Tertiary Reforms) Amendment Act 2007**
 
@@ -23989,6 +23476,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
+
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
 [Education Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) (2013 No 34)
@@ -24081,13 +23570,9 @@ Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](.
 
 Education Standards Act 2001 (2001 No 88)
 
-Social Security Amendment Act 2001 (2001 No 1): [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md)
-
-Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-relations-act-2000.md#DLM61487)
+Employment Relations Act 2000 (2000 No 24): [sections 240](../2000/24-employment-relations-act-2000.md#DLM61487), [241](../2000/24-employment-relations-act-2000.md#DLM61488)
 
 [Education Amendment Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) (2000 No 21)
-
-[Education (Change of Name of Education Entities) Order 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) (SR 2000/117)
 
 [Education (Specified Institutions) Order 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/44-education-specified-institutions-order-2000.md) (SR 2000/44)
 
@@ -24103,7 +23588,7 @@ Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-ab
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
 
-Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90): sections 4, 6
+Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90)
 
 [Education Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) (1998 No 21)
 
