@@ -10,7 +10,21 @@ gazetted: "2012-12-13"
 
 # Corrections (Whanganui Prison) Notice 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/360-corrections-whanganui-prison-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/360-corrections-whanganui-prison-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/360-corrections-whanganui-prison-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/360/en/2012-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/360-corrections-whanganui-prison-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/360-corrections-whanganui-prison-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/360-corrections-whanganui-prison-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/360/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 October 2013
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Department of Corrections.
+
+<details><summary>Amendment history</summary>
+
+- Corrections (Whanganui Prison) Notice 2012: revoked, on 4 October 2013, by [clause 4](../2013/428-corrections-whanganui-prison-notice-2013.md#DLM5628214) of the Corrections (Whanganui Prison) Notice 2013 (SR 2013/428).
+
+</details>
 
 Pursuant to [section 32](../../../act/public/2004/50-corrections-act-2004.md#DLM295436) of the Corrections Act 2004, the Minister of Corrections gives the following notice.
 
@@ -76,4 +90,20 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 13 December 2012.
 
-This notice is administered by the Department of Corrections.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Corrections (Whanganui Prison) Notice 2012 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Corrections (Whanganui Prison) Notice 2013 (SR 2013/428): [clause 4](../2013/428-corrections-whanganui-prison-notice-2013.md#DLM5628214)
