@@ -10,7 +10,9 @@ gazetted: "2011-10-06"
 
 # Engine Fuel Specifications Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/352/en/2011-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/352/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 October 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 3rd day of October 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 35](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM195052) of the Energy (Fuels, Levies, and References) Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -317,13 +325,7 @@ Biodiesel must have properties that conform to the limits specified in [Schedule
   |  |  |
   | --- | --- |
   |  | n<br>Σ(A<sub>i</sub> × V<sub>i</sub>)<br>i = 1 |
-  | monthly average = | |  |
-| --- |
-| <br>n<br>Σ(V<sub>i</sub>)<br>i = 1 | |
-
-  |  |
-  | --- |
-  | <br>n<br>Σ(V<sub>i</sub>)<br>i = 1 |
+  | monthly average = | n<br>Σ(V<sub>i</sub>)<br>i = 1 |
 
   where—
 
@@ -383,10 +385,16 @@ A person authorised by the Secretary to take samples or to conduct testing of en
 
 #### 22 Offences
 
-A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who—
+A person commits an offence and is liable on conviction to a fine not exceeding $10,000 who—
 
 - (a) supplies, or makes available for supply, any engine fuel other than in accordance with [regulations 7 to 19](#DLM4044757); or
 - (b) fails to comply with a request made under [regulation 20(5)](#DLM4044779).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM4044782"></a>
 
@@ -418,7 +426,7 @@ The [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthu
 | End point (°C) | 210 maximum | ASTM D86 |
 | Residue (% volume) | 2 maximum | ASTM D86 |
 | Flexible volatility index (footnote: For regular and premium grade petrol blended with more than 1% and not more than 10% volume ethanol, the flexible volatility index maximum allowed is: 115.0 summer; 120.0 autumn and spring; 130.0 winter. Petrol that complies with the previous season's quality, and that is stored in a filling-station tank to which fewer than 3 deliveries of petrol have been made since 6 weeks before the beginning of the season, is regarded as complying with this specification for up to 6 weeks after the beginning of the season.) \[VP (kPa) + (0.7 × E70)\] | 115.0 maximum | ASTM D86 and ASTM D5191 |
-| Vapour Pressure (footnote: For regular and premium grade petrol blended with more than 1% and not more than 10% volume ethanol, the maximum vapour pressure allowed is: Auckland and Northland: 72 kPa summer; 87 kPa autumn and spring; 97 kPa winter; rest of North Island: 77 kPa summer; 87 kPa autumn and spring; 97 kPa winter; South Island: 82 kPa summer; 92 kPa autumn and spring; 102 kPa winter. Petrol that complies with the previous season's quality, and that is stored in a filling-station tank to which fewer than 3 deliveries of petrol have been made since 6 weeks before the beginning of the season, is regarded as complying with this specification for up to 6 weeks after the beginning of the season.) (VP) (kPa) | Maxima: Auckland and Northland: 65 kPa summer; 80 kPa autumn and spring; 90 kPa winter; rest of North Island: 70 kPa summer; 80 kPa autumn and spring; 90 kPa winter; South Island: 75 kPa summer; 85 kPa autumn and spring; 95 kPa winter<br>Minimum: 45 kPa all year | ASTM D5191 |
+| Vapour Pressure (footnote: For regular and premium grade petrol blended with more than 1% and not more than 10% volume ethanol, the maximum vapour pressure allowed is: Auckland and Northland: 72 kPa summer; 87 kPa autumn and spring; 97 kPa winter; rest of North Island: 77 kPa summer; 87 kPa autumn and spring; 97 kPa winter; South Island: 82 kPa summer; 92 kPa autumn and spring; 102 kPa winter. Petrol that complies with the previous season's quality, and that is stored in a filling-station tank to which fewer than 3 deliveries of petrol have been made since 6 weeks before the beginning of the season, is regarded as complying with this specification for up to 6 weeks after the beginning of the season.) (VP) (kPa) | Maxima: Auckland and Northland: 65 kPa summer; 80 kPa autumn and spring; 90 kPa winter; rest of North Island: 70 kPa summer; 80 kPa autumn and spring; 90 kPa winter; South Island: 75 kPa summer; 85 kPa autumn and spring; 95 kPa winter Minimum: 45 kPa all year | ASTM D5191 |
 | Copper strip corrosion (3 hours at 50°C) | Class 1 maximum | ASTM D130 |
 | Sulphur (mg/kg) | 50 maximum | IP 497 or ASTM D5453 |
 | Existent gum (solvent washed) (mg/100 ml) | 5 maximum | ASTM D381 |
@@ -517,24 +525,24 @@ The [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthu
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM4044807"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 December 2011, replace the [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/138-engine-fuel-specifications-regulations-2008.md).
-
-These regulations make various changes, including—
-
-- to some of the specifications in respect of petrol, diesel, biodiesel, and ethanol:
-- to some of the test methods:
-- to the types of engine fuels to which the regulations apply. These regulations now apply to both refined petroleum distillates and other liquid hydrocarbon fuels that are used as engine fuels.
-
-The changes to the regulations follow a discussion document released by the Ministry of Economic Development in December 2010 titled *Reviewing Aspects of the Engine Fuel Specifications Regulations 2008*. The changes are referred to in greater detail in that discussion document.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 October 2011.
 
-These regulations are administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Engine Fuel Specifications Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
