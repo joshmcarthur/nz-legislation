@@ -10,9 +10,9 @@ gazetted: "2010-04-01"
 
 # Gas (Safety and Measurement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 4 October 2013
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 29th day of March 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -414,7 +414,7 @@ In these regulations, unless the context otherwise requires,—
 
 (5) A person who owns, supplies, sells, hires, or operates a distribution system, a gas installation, fitting, or a gas appliance must not use, and must not allow any other person to use, the part of the distribution system, gas installation, fitting, or gas appliance if the part of the distribution system, gas installation, fitting, or gas appliance is unsafe.
 
-(6) Every person commits an offence and is liable on summary conviction to a level 2 penalty who—
+(6) Every person commits an offence and is liable on conviction to a level 2 penalty who—
 
 - (a) fails to comply with subclause (1) or (2); or
 - (b) fails to comply with subclause (4) or (5) knowing that, or being reckless as to whether, the distribution system, gas installation, fitting, or gas appliance is unsafe.
@@ -426,6 +426,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 9(3): amended, on 1 July 2013, by [regulation 10(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751386) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 9(4): amended, on 1 July 2013, by [regulation 10(3)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751386) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 9(5): amended, on 1 July 2013, by [regulation 10(4)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751386) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 9(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 9(6): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 9(6)(b): replaced, on 1 July 2013, by [regulation 10(5)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751386) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -442,12 +443,13 @@ In these regulations, unless the context otherwise requires,—
 
 (2) A person giving advice under subclause (1)(a) must also advise the owner or occupier to inform the gas retailer or gas wholesaler of the danger.
 
-(3) A person commits an offence and is liable on summary conviction to a level 2 penalty if the person has reasonable grounds to believe that any gas installation or gas appliance presents an immediate danger to life or property and the person fails to comply with subclause (1).
+(3) A person commits an offence and is liable on conviction to a level 2 penalty if the person has reasonable grounds to believe that any gas installation or gas appliance presents an immediate danger to life or property and the person fails to comply with subclause (1).
 
 SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 10(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -545,11 +547,12 @@ A supply of gas is deemed to be unsafe if it is at a pressure or has a character
 
 (3) A person who does any gasfitting work involving a gas appliance or fitting to which manufacturer's instructions apply is entitled (if acting in good faith) to rely on the manufacturer's instructions as complying with subclause (2).
 
-(4) A manufacturer or importer who supplies a gas appliance or fitting with manufacturer's instructions to which this regulation applies commits an offence and is liable on summary conviction to a level 2 penalty if the manufacturer's instructions do not comply with subclause (2).
+(4) A manufacturer or importer who supplies a gas appliance or fitting with manufacturer's instructions to which this regulation applies commits an offence and is liable on conviction to a level 2 penalty if the manufacturer's instructions do not comply with subclause (2).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 14A: inserted, on 1 July 2013, by [regulation 12](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751388) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 14A(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -565,12 +568,13 @@ A supply of gas is deemed to be unsafe if it is at a pressure or has a character
 - (b) the person is authorised by an enactment; or
 - (c) an emergency requires it.
 
-(2) A person commits an offence and is liable on summary conviction to a level 1 penalty if the person fails to comply with subclause (1).
+(2) A person commits an offence and is liable on conviction to a level 1 penalty if the person fails to comply with subclause (1).
 
 SR 1993/76 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md); SR 1997/60 [rr 93A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [100(d)(vi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 15(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 15(2): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -602,7 +606,7 @@ SR 1993/76 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
     - (B) ignition of any released gas is prevented; and
   - (iii) has asked the gas supplier to supply non-odorised gas in accordance with a written agreement.
 
-(4) Every person commits an offence and is liable on summary conviction to a level 2 penalty who supplies gas that does not conform to the requirements of this regulation.
+(4) Every person commits an offence and is liable on conviction to a level 2 penalty who supplies gas that does not conform to the requirements of this regulation.
 
 SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
@@ -612,6 +616,7 @@ SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - Regulation 16(1)(b): amended, on 10 November 2011, by [regulation 7(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981418) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 16(3)(b)(i): substituted, on 10 November 2011, by [regulation 7(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981418) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 16(3)(b)(ii): substituted, on 10 November 2011, by [regulation 7(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981418) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 16(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 16(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -631,10 +636,11 @@ SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
   - (ii) if there is no gas wholesaler in respect of the gas, the gas retailer:
 - (c) for gas imported into New Zealand in canisters, the person who imports the gas into New Zealand.
 
-(2) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with this regulation.
+(2) Every person commits an offence and is liable on conviction to a level 2 penalty who fails to comply with this regulation.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 17(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 17(2): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -645,10 +651,11 @@ SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (1) Every person who odorises gas, or is responsible for the odorisation of gas, must use only odorants that do not damage the integrity of any distribution system, gas installation, fittings, or gas appliance.
 
-(2) Every person commits an offence and is liable on summary conviction to a level 1 penalty who fails to comply with this regulation.
+(2) Every person commits an offence and is liable on conviction to a level 1 penalty who fails to comply with this regulation.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 18(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 18(2): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -666,10 +673,11 @@ SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (2) Every other person who is responsible for odorisation of gas under [regulation 17](#DLM2359588) must have documentation that demonstrates that the person has complied with [regulations 16](#DLM2359587) and [18](#DLM2359589).
 
-(3) Every person commits an offence and is liable on summary conviction to a level 1 penalty who fails to comply with this regulation.
+(3) Every person commits an offence and is liable on conviction to a level 1 penalty who fails to comply with this regulation.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 19(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 19(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -702,12 +710,13 @@ SR 1993/76 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (4) Compliance with NZS 5259 is deemed to be compliance with subclauses (2) and (3).
 
-(5) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with this regulation.
+(5) Every person commits an offence and is liable on conviction to a level 2 penalty who fails to comply with this regulation.
 
 SR 1993/76 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 21(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 21(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -726,18 +735,21 @@ SR 1993/76 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (5) If a test has been carried out in accordance with subclause (2) and the gas measurement system has been transported before being put into service, the person owning the gas measurement system must ensure that the calibration of the system is unaffected by that transportation before putting that system into service.
 
-(6) Every person commits an offence and is liable on summary conviction to a level 2 penalty who installs or uses a gas measurement system contrary to the requirements of this regulation.
+(6) Every person commits an offence and is liable on conviction to a level 2 penalty who installs or uses a gas measurement system contrary to the requirements of this regulation.
 
-(7) Every competent organisation commits an offence and is liable on summary conviction to a level 2 penalty that seals a gas measurement system contrary to the requirements in respect of sealing in this regulation.
+(7) Every competent organisation commits an offence and is liable on conviction to a level 2 penalty that seals a gas measurement system contrary to the requirements in respect of sealing in this regulation.
 
-(8) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, not being a competent organisation, breaks the seal of any gas measurement system to which this regulation applies.
+(8) Every person commits an offence and is liable on conviction to a level 1 penalty who, not being a competent organisation, breaks the seal of any gas measurement system to which this regulation applies.
 
 SR 1993/76 [r 10(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 22(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 22(6): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 22(7): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 22(7): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 22(8): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 22(8): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -753,12 +765,13 @@ SR 1993/76 [r 10(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/b
 
 (2) The records kept by the operator of a gas measurement system pursuant to subclause (1)(b) must be retained by that operator for the period of that operator's operation of that gas measurement system.
 
-(3) Every operator of a gas measurement system commits an offence and is liable on summary conviction to a level 1 penalty if the operator fails to keep any of the records required by subclause (1).
+(3) Every operator of a gas measurement system commits an offence and is liable on conviction to a level 1 penalty if the operator fails to keep any of the records required by subclause (1).
 
 SR 1993/76 [r 10(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 23(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 23(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -779,12 +792,13 @@ SR 1993/76 [r 10(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (2) Compliance with either Part 3 of NZS 5258 (to the extent that that Part relates to records or plans of distribution systems), or Part 1 of AS/NZS 4645, in relation to that system or part of a system, is deemed to be compliance with subclause (1).
 
-(3) Every person commits an offence and is liable on summary conviction to a level 1 penalty who fails to keep records and plans in accordance with this regulation.
+(3) Every person commits an offence and is liable on conviction to a level 1 penalty who fails to keep records and plans in accordance with this regulation.
 
 SR 1993/76 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 25(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 25(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -799,12 +813,13 @@ SR 1993/76 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (3) Compliance with Part 2 (steel pipe systems) and Part 3 (plastic pipe systems) of AS/NZS 4645 is also deemed to be compliance with subclause (1).
 
-(4) Every person commits an offence and is liable on summary conviction to a level 2 penalty who, being the owner or operator of a distribution system or of a part of a distribution system, fails to take all practicable steps to ensure that the distribution system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety.
+(4) Every person commits an offence and is liable on conviction to a level 2 penalty who, being the owner or operator of a distribution system or of a part of a distribution system, fails to take all practicable steps to ensure that the distribution system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety.
 
 SR 1993/76 [r 7(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 26(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Section 26(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -822,12 +837,13 @@ SR 1993/76 [r 7(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (3) This regulation does not limit [regulation 26](#DLM2359674).
 
-(4) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with this regulation.
+(4) Every person commits an offence and is liable on conviction to a level 2 penalty who fails to comply with this regulation.
 
 SR 1993/76 [r 7(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 27(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 27(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -846,18 +862,20 @@ SR 1993/76 [r 7(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 - (a) provide for periodic inspection at reasonable intervals of the distribution system; and
 - (b) require records to be kept of the results of every periodic inspection.
 
-(3) A person who owns a distribution system to which this regulation applies commits an offence and is liable on summary conviction to a level 2 penalty if the person—
+(3) A person who owns a distribution system to which this regulation applies commits an offence and is liable on conviction to a level 2 penalty if the person—
 
 - (a) fails to comply with this regulation; or
 - (b) fails to carry out the inspections required by a safety inspection system established, implemented, and maintained in accordance with this regulation.
 
-(4) A person who operates a distribution system to which this regulation applies commits an offence and is liable on summary conviction to a level 2 penalty if the distribution system has not been inspected as required by a safety inspection system established for the purposes of this regulation, and the person knows, or is reckless as to whether, the distribution system has not been inspected.
+(4) A person who operates a distribution system to which this regulation applies commits an offence and is liable on conviction to a level 2 penalty if the distribution system has not been inspected as required by a safety inspection system established for the purposes of this regulation, and the person knows, or is reckless as to whether, the distribution system has not been inspected.
 
 SR 1997/60 [rr 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md), [66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 28(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 28(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 28(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 28(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -995,7 +1013,7 @@ Every safety management system must provide for the following:
 
 #### 40 Offences by accredited auditors
 
-An accredited auditor commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+An accredited auditor commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) issues an audit certificate under [regulation 36](#DLM2359666) without being satisfied of the matters in [regulation 35(1)](#DLM2359665); or
 - (b) fails to cancel an audit certificate in the circumstances described in [regulation 38(1)](#DLM2359667); or
@@ -1003,6 +1021,7 @@ An accredited auditor commits an offence and is liable on summary conviction to 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 40: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 40: amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -1023,12 +1042,13 @@ An accredited auditor commits an offence and is liable on summary conviction to 
 
 (4) Every gas retailer and every gas wholesaler must ensure that the gas that it supplies at a consumer's point of supply complies with this regulation.
 
-(5) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with subclause (4).
+(5) Every person commits an offence and is liable on conviction to a level 2 penalty who fails to comply with subclause (4).
 
 SR 1993/76 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 41(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 41(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -1041,12 +1061,13 @@ SR 1993/76 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (2) Every gas retailer and every gas wholesaler must ensure that the gas that it supplies at a consumer's point of supply complies with this regulation.
 
-(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with subclause (2).
+(3) Every person commits an offence and is liable on conviction to a level 2 penalty who fails to comply with subclause (2).
 
 SR 1993/76 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 42(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 42(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -1086,7 +1107,7 @@ SR 1993/76 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (3) A person who installs, tests, or connects a gas installation or part installation to which a certified design relates is entitled (if acting in good faith) to rely on the design as ensuring that, if the gas installation or part installation is installed, tested, and connected in accordance with the design, the resulting gas installation or part installation will comply with subclause (2).
 
-(4) Every person commits an offence and is liable on summary conviction to a level 2 penalty if the person—
+(4) Every person commits an offence and is liable on conviction to a level 2 penalty if the person—
 
 - (a) falsely certifies a design for a gas installation or part installation; or
 - (b) certifies a design that does not comply with subclause (2).
@@ -1094,6 +1115,7 @@ SR 1993/76 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 <details><summary>Amendment history</summary>
 
 - Regulation 43: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 43(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1130,11 +1152,12 @@ SR 1993/76 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
   - (ii) a gas installation that has a design capacity to consume 60 000 megajoules or more of gas per hour need not meet the requirements of paragraph 8 of clause 2.6.2, or paragraph 7 of clause 2.6.6, of AS/NZS 5601.1; and
 - (b) despite anything to the contrary in AS/NZS 5601.2, a gas installation does not fail to be a gas installation to which AS/NZS 5601.2 applies by reason only that it receives gas at a supply pressure of more than 3 kilopascals.
 
-(6) Every person who breaches the requirements of subclause (1), (2), or (3) is liable on summary conviction to a level 2 penalty.
+(6) Every person who breaches the requirements of subclause (1), (2), or (3) is liable on conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 44: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 44(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1157,11 +1180,12 @@ SR 1993/76 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (c) as required by [regulation 44](#DLM2359624); and
 - (d) in the case of a gas installation or part installation that does not comply with sections 3 to 6 of AS/NZS 5601 or sections 3 to 9 of AS/NZS 5601.2 (as applicable), in accordance with the verification or testing process set out in the certified design for the gas installation or part installation.
 
-(2) Every person who fails to test gasfitting work as required by this regulation commits an offence and is liable on summary conviction to a level 2 penalty.
+(2) Every person who fails to test gasfitting work as required by this regulation commits an offence and is liable on conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 45: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 45(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1287,7 +1311,7 @@ A person may issue a certificate of compliance for particular gasfitting work on
 
 #### 50 Offences relating to certificates of compliance
 
-Every person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+Every person commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) falsely certifies any gasfitting work; or
 - (b) purports to certify gasfitting work when the certificate of compliance does not comply with the requirements of [regulation 48](#DLM2359626); or
@@ -1297,6 +1321,7 @@ Every person commits an offence and is liable on summary conviction to a level 2
 <details><summary>Amendment history</summary>
 
 - Regulation 50: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 50: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1338,11 +1363,12 @@ Every person commits an offence and is liable on summary conviction to a level 2
 
 #### 52 Offence relating to connection
 
-Every person who connects a gas installation or part installation to a gas supply in breach of any requirement of [regulation 51](#DLM2659019) commits an offence and is liable on summary conviction to a level 2 penalty.
+Every person who connects a gas installation or part installation to a gas supply in breach of any requirement of [regulation 51](#DLM2659019) commits an offence and is liable on conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 52: replaced, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1376,7 +1402,7 @@ Every person who connects a gas installation or part installation to a gas suppl
 
 (5) If the person is not satisfied that the gas installation or part installation is operating in a safe manner, the person must immediately disconnect the gas installation or part installation from the gas supply.
 
-(6) Every person commits an offence and is liable on summary conviction to a level 2 penalty who—
+(6) Every person commits an offence and is liable on conviction to a level 2 penalty who—
 
 - (a) connects or restores gas supply to an installation or part installation without first complying with subclause (2); or
 - (b) fails to comply with subclause (4) or (5).
@@ -1384,6 +1410,7 @@ Every person who connects a gas installation or part installation to a gas suppl
 <details><summary>Amendment history</summary>
 
 - Regulation 52A: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52A(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1433,11 +1460,12 @@ Every person who connects a gas installation or part installation to a gas suppl
 
 (1) If a person who proposes to issue a gas safety certificate in respect of the installation or part installation cannot do so because he or she is not satisfied of either or both the matters set out in [regulation 52B(1)](#DLM5389971), the person must immediately disconnect the installation or part installation from the gas supply.
 
-(2) Every person who fails to comply with subclause (1) commits an offence and is liable on summary conviction to a level 2 penalty.
+(2) Every person who fails to comply with subclause (1) commits an offence and is liable on conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 52C: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52C(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1472,7 +1500,7 @@ A person who issues a gas safety certificate for a gas installation or part inst
 
 #### 52F Offences relating to gas safety certificates
 
-Every person commits an offence and is liable on summary conviction to a level 2 penalty if he or she—
+Every person commits an offence and is liable on conviction to a level 2 penalty if he or she—
 
 - (a) issues a gas safety certificate when not satisfied as required by [regulation 52B(1)](#DLM5389971); or
 - (b) issues a gas safety certificate when the certificate does not comply with [regulation 52B(3)](#DLM5389971); or
@@ -1481,6 +1509,7 @@ Every person commits an offence and is liable on summary conviction to a level 2
 <details><summary>Amendment history</summary>
 
 - Regulation 52F: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52F: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1583,11 +1612,12 @@ Every person commits an offence and is liable on summary conviction to a level 2
 
 #### 52J Offences relating to record-keeping
 
-Every person commits an offence and is liable on summary conviction to a level 2 penalty if he or she fails to comply with any of the requirements of [regulations 52G to 52I](#DLM5389977).
+Every person commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with any of the requirements of [regulations 52G to 52I](#DLM5389977).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 52J: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52J: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -1633,11 +1663,12 @@ For the purpose of identifying on a certified design, certificate of compliance,
 
 (3) In subclause (2), a **gas appliance or fittings** includes a gas appliance and fittings that are imported as part of an installation (for example, as part of an imported caravan).
 
-(4) A person who fails to comply with subclause (2) commits an offence and is liable on summary conviction to a level 2 penalty.
+(4) A person who fails to comply with subclause (2) commits an offence and is liable on conviction to a level 2 penalty.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 53: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 53(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 53(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -1658,9 +1689,9 @@ For the purpose of identifying on a certified design, certificate of compliance,
 
 (3) The importer or manufacturer of the gas appliance or specified fittings must ensure that, before the appliance or fittings are sold or offered for sale in New Zealand, the appliance or fittings are certified in accordance with [regulation 55](#DLM2659020).
 
-(4) An importer or manufacturer that fails to comply with subclause (3) commits an offence and is liable on summary conviction to a level 2 penalty.
+(4) An importer or manufacturer that fails to comply with subclause (3) commits an offence and is liable on conviction to a level 2 penalty.
 
-(5) A person who sells or offers to sell a gas appliance or specified fittings to which this regulation applies commits an offence and is liable on summary conviction to a level 2 penalty if the person—
+(5) A person who sells or offers to sell a gas appliance or specified fittings to which this regulation applies commits an offence and is liable on conviction to a level 2 penalty if the person—
 
 - (a) knows that the appliance or fittings are not certified as required by subclause (3), or is reckless as to that matter; or
 - (b) knows that any purported certification of the appliance or fittings is false, or is reckless as to that matter.
@@ -1668,7 +1699,9 @@ For the purpose of identifying on a certified design, certificate of compliance,
 <details><summary>Amendment history</summary>
 
 - Regulation 54: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 54(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 54(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 54(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 54(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -1695,11 +1728,12 @@ For the purpose of identifying on a certified design, certificate of compliance,
 
 #### 56 Offence by certification body
 
-A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence and is liable on summary conviction to a level 2 penalty if the body certifies a gas appliance or specified fittings, knowing that the appliance or fittings do not meet the certification requirements set out in [Schedule 2A](#DLM4169213), or being reckless as to that matter.
+A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence and is liable on conviction to a level 2 penalty if the body certifies a gas appliance or specified fittings, knowing that the appliance or fittings do not meet the certification requirements set out in [Schedule 2A](#DLM4169213), or being reckless as to that matter.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 56: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 56: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 56: amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -1750,18 +1784,21 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
 
 #### 58 Offences in relation to endorsement regime
 
-(1) Every person commits an offence and is liable on summary conviction to a level 2 penalty who issues an endorsement under [regulation 57](#DLM2659021) when that person is not an approved practitioner.
+(1) Every person commits an offence and is liable on conviction to a level 2 penalty who issues an endorsement under [regulation 57](#DLM2659021) when that person is not an approved practitioner.
 
-(2) Every person commits an offence and is liable on summary conviction to a level 1 penalty who issues an endorsement under [regulation 57](#DLM2659021) knowing that the gas appliance or specified fittings endorsed do not meet the requirements of that regulation, or being reckless as to that matter.
+(2) Every person commits an offence and is liable on conviction to a level 1 penalty who issues an endorsement under [regulation 57](#DLM2659021) knowing that the gas appliance or specified fittings endorsed do not meet the requirements of that regulation, or being reckless as to that matter.
 
-(3) Every person commits an offence and is liable on summary conviction to a level 1 penalty who installs or connects a gas appliance or fittings that have an endorsement under [regulation 57](#DLM2659021) while knowing that the gas appliance or fittings do not meet the requirements for endorsement under regulation 57, or being reckless as to that matter.
+(3) Every person commits an offence and is liable on conviction to a level 1 penalty who installs or connects a gas appliance or fittings that have an endorsement under [regulation 57](#DLM2659021) while knowing that the gas appliance or fittings do not meet the requirements for endorsement under regulation 57, or being reckless as to that matter.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 58 heading: amended, on 10 November 2011, by [regulation 15(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981433) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 58(1): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 58(1): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 58(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 58(2): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 58(2): amended, on 10 November 2011, by [regulation 15(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981433) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 58(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 58(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 58(3): amended, on 10 November 2011, by [regulation 15(3)(a)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981433) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 58(3): amended, on 10 November 2011, by [regulation 15(3)(b)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981433) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
@@ -1787,13 +1824,14 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
 
 (4) The Secretary must publish and maintain a list of approved practitioners on the Internet site at all reasonable times.
 
-(5) Every person commits an offence and is liable on summary conviction to a level 2 penalty if that person issues an endorsement other than in accordance with the terms and conditions of the grant of approval by the Secretary under this regulation.
+(5) Every person commits an offence and is liable on conviction to a level 2 penalty if that person issues an endorsement other than in accordance with the terms and conditions of the grant of approval by the Secretary under this regulation.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 59(2)(c): amended, on 10 November 2011, by [regulation 16(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078180) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 59(2)(c)(ii): substituted, on 10 November 2011, by [regulation 16(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078180) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 59(2)(d): revoked, on 10 November 2011, by [regulation 16(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078180) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 59(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 59(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -1811,7 +1849,7 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
 - (a) it is approved for sale by the Secretary under [regulation 61](#DLM2695404) and all conditions of the approval are complied with; or
 - (b) it is deemed, under [regulation 62](#DLM2695405), to be approved by the Secretary, and all conditions of the approval are complied with.
 
-(3) A person who offers a declared article for sale in New Zealand commits an offence and is liable on summary conviction to a level 2 penalty if—
+(3) A person who offers a declared article for sale in New Zealand commits an offence and is liable on conviction to a level 2 penalty if—
 
 - (a) the article is not approved under [regulation 61](#DLM2695404) or deemed to be approved under [regulation 62](#DLM2695405); or
 - (b) the article is approved under [regulation 61](#DLM2695404), or deemed to be approved under [regulation 62](#DLM2695405), but all conditions of the approval or deemed approval are not complied with.
@@ -1820,6 +1858,7 @@ SR 1993/76 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 60(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 60(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -1887,12 +1926,13 @@ SR 1993/76 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (5) A notice under this regulation may be varied or revoked in the same manner as it was made.
 
-(6) A person commits an offence and is liable on summary conviction to a level 2 penalty if the person manufactures, imports, sells, installs, or uses any gas appliance or fittings contrary to a prohibition or control under this regulation.
+(6) A person commits an offence and is liable on conviction to a level 2 penalty if the person manufactures, imports, sells, installs, or uses any gas appliance or fittings contrary to a prohibition or control under this regulation.
 
 SR 1993/76 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 63(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 63(6): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -1958,12 +1998,13 @@ SR 1993/76 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) make a supplier declaration that relates to the appliance or fittings; and
 - (b) publish the declaration on the Internet site.
 
-(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who, being a manufacturer or importer, supplies a gas appliance or fittings referred to in [regulation 65](#DLM2359600) without complying with this regulation.
+(3) Every person commits an offence and is liable on conviction to a level 2 penalty who, being a manufacturer or importer, supplies a gas appliance or fittings referred to in [regulation 65](#DLM2359600) without complying with this regulation.
 
 SR 1993/76 [r 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 66(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 66(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -1997,10 +2038,11 @@ SR 1993/76 [r 15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 68 Offence committed by manufacturers and importers relating to supplier declarations
 
-Every person commits an offence and is liable on summary conviction to a level 1 penalty who, being a manufacturer or importer, publishes on the Internet site, or gives to the person to whom a gas appliance or fittings are supplied, a supplier declaration that is false or misleading in a material respect.
+Every person commits an offence and is liable on conviction to a level 1 penalty who, being a manufacturer or importer, publishes on the Internet site, or gives to the person to whom a gas appliance or fittings are supplied, a supplier declaration that is false or misleading in a material respect.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 68: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 68: amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2036,7 +2078,7 @@ SR 1993/76 [r 15C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) Every person who installs a declared article in relation to which a supplier declaration is required to be published on the Internet site must, before installing the declared article, ensure that a supplier declaration relating to the declared article is published.
 
-(5) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, being a person to whom this regulation applies, fails to comply with this regulation.
+(5) Every person commits an offence and is liable on conviction to a level 1 penalty who, being a person to whom this regulation applies, fails to comply with this regulation.
 
 SR 1993/76 [r 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
@@ -2045,6 +2087,7 @@ SR 1993/76 [r 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - Regulation 70 heading: amended, on 10 November 2011, by [regulation 20(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981438) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 70(1): revoked, on 10 November 2011, by [regulation 20(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981438) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 70(3): revoked, on 10 November 2011, by [regulation 20(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981438) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 70(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 70(5): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2066,7 +2109,7 @@ SR 1993/76 [r 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) However, liquified petroleum gas appliances connected to disposable canisters and simple burners of less than 1 kilowatt rating (for example, Bunsen burners and ring burners) do not have to be marked with the information specified in subclause (1)(c) and (d).
 
-(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who sells or offers for sale a gas appliance that is not marked in accordance with this regulation.
+(3) Every person commits an offence and is liable on conviction to a level 2 penalty who sells or offers for sale a gas appliance that is not marked in accordance with this regulation.
 
 (4) This regulation does not apply to a gas appliance that has the design capacity to consume 60 000 megajoules or more of gas energy per hour.
 
@@ -2080,6 +2123,7 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 71(1)(b): amended, on 10 November 2011, by [regulation 21(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981439) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 71(1)(e): substituted, on 10 November 2011, by [regulation 21(4)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981439) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 71(1)(f): substituted, on 10 November 2011, by [regulation 21(4)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981439) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 71(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 71(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2099,12 +2143,12 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (e) must be reproduced in either red and black, or grey and black, as shown in [Schedule 6](#DLM4169231) (except that variations that replace the grey tone with white outlined with black are acceptable where grey is not practicable); and
 - (f) may also be placed on promotional material associated with the product.
 
-(3) Every person commits an offence and is liable on summary conviction to a level 1 penalty who—
+(3) Every person commits an offence and is liable on conviction to a level 1 penalty who—
 
 - (a) affixes a label to a gas appliance or fittings that do not meet the requirements of [regulations 53 to 70](#DLM2359598); or
 - (b) installs or supplies a gas appliance or fittings that do not, if required by this regulation to have a label, have a label that complies with this regulation.
 
-(4) Every person commits an offence and is liable on summary conviction to a level 2 penalty who—
+(4) Every person commits an offence and is liable on conviction to a level 2 penalty who—
 
 - (a) marks or labels a gas appliance or fitting with a false or incorrect marking or label relating to the safety of the appliance or fitting; or
 - (b) sells or offers to sell a fitting or appliance with a false or incorrect marking or label relating to the safety of that appliance or fitting, knowing, or being reckless as to whether, the marking or label is false or incorrect.
@@ -2116,8 +2160,10 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Regulation 72(1): amended, on 10 November 2011, by [regulation 22(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 72(2)(a): substituted, on 10 November 2011, by [regulation 22(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 72(2)(b): revoked, on 10 November 2011, by [regulation 22(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 72(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 72(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 72(3)(b): amended, on 10 November 2011, by [regulation 22(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 72(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 72(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 72(4)(b): amended, on 10 November 2011, by [regulation 22(4)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981440) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
@@ -2136,12 +2182,13 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) The manufacturer or importer must supply, with any document that is supplied, an accurate English translation of the whole or any part of that document if the document or that part is in a language other than English.
 
-(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who, being a manufacturer or importer, fails to supply a document or documents to the Secretary in accordance with this regulation.
+(3) Every person commits an offence and is liable on conviction to a level 2 penalty who, being a manufacturer or importer, fails to supply a document or documents to the Secretary in accordance with this regulation.
 
 SR 1993/76 [r 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 73(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 73(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2162,13 +2209,14 @@ SR 1993/76 [r 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) Despite subclause (2)(a), minute leakages from some fittings are permissible under relevant testing procedures.
 
-(4) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, having repaired, modified, or made adjustments to a gas appliance or fittings, returns that gas appliance or fittings to service before taking all practicable steps to ensure that the gas appliance or fittings are safe (including complying with subclause (1)(b)) in all reasonably foreseeable circumstances in accordance with this regulation.
+(4) Every person commits an offence and is liable on conviction to a level 1 penalty who, having repaired, modified, or made adjustments to a gas appliance or fittings, returns that gas appliance or fittings to service before taking all practicable steps to ensure that the gas appliance or fittings are safe (including complying with subclause (1)(b)) in all reasonably foreseeable circumstances in accordance with this regulation.
 
 SR 1993/76 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 74(1)(b): amended, on 10 November 2011, by [regulation 23(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981441) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 74(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 74(4): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 74(4): amended, on 10 November 2011, by [regulation 23(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981441) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
@@ -2183,13 +2231,14 @@ SR 1993/76 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) the appliance, fittings, or installation are in a safe condition and are complete with any safety accessory (for example, a fireguard); and
 - (b) any instructions to ensure the safe use of the appliance, fittings, or installation are provided and are practical and suitable for the safe use of the appliance, fittings, or installation.
 
-(2) Every person commits an offence and is liable on summary conviction to a level 2 penalty who hires or leases out, or offers to hire or lease out, any gas appliance, fittings, or gas installation knowing that this regulation has not been complied with, or being reckless as to that matter.
+(2) Every person commits an offence and is liable on conviction to a level 2 penalty who hires or leases out, or offers to hire or lease out, any gas appliance, fittings, or gas installation knowing that this regulation has not been complied with, or being reckless as to that matter.
 
 SR 1993/76 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 75(1): amended, on 10 November 2011, by [regulation 24(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981442) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 75(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 75(2): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 75(2): amended, on 10 November 2011, by [regulation 24(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981442) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
@@ -2223,12 +2272,13 @@ SR 1993/76 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (5) Compliance with NZS 5259 is deemed to be compliance with subclause (4).
 
-(6) Every person commits an offence and is liable on summary conviction to a level 2 penalty who sells gas otherwise than in accordance with this regulation.
+(6) Every person commits an offence and is liable on conviction to a level 2 penalty who sells gas otherwise than in accordance with this regulation.
 
 SR 1993/76 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 76(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 76(6): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2252,12 +2302,13 @@ SR 1993/76 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (6) The records kept by the operator of a gas measurement system under subclause (5)(b) must be retained by that operator for the period of that operator's right to operate that gas measurement system, and must be kept at the site where the system is located.
 
-(7) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with this regulation.
+(7) Every person commits an offence and is liable on conviction to a level 2 penalty who fails to comply with this regulation.
 
 SR 1993/76 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 77(7): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 77(7): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2286,12 +2337,13 @@ SR 1993/76 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (7) Subclauses (5) and (6) are subject to subclause (4).
 
-(8) Every person commits an offence and is liable on summary conviction to a level 1 penalty who owns or installs a CNG station without complying with this regulation.
+(8) Every person commits an offence and is liable on conviction to a level 1 penalty who owns or installs a CNG station without complying with this regulation.
 
 SR 1993/76 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 78(8): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 78(8): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2304,15 +2356,17 @@ SR 1993/76 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) Only competent organisations or the Secretary may make or break the seal or adjust those fittings.
 
-(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who owns or installs a CNG station without complying with subclause (1).
+(3) Every person commits an offence and is liable on conviction to a level 2 penalty who owns or installs a CNG station without complying with subclause (1).
 
-(4) Every person, being a person other than the Secretary or a competent organisation, commits an offence and is liable on summary conviction to a level 1 penalty who fails to comply with subclause (2).
+(4) Every person, being a person other than the Secretary or a competent organisation, commits an offence and is liable on conviction to a level 1 penalty who fails to comply with subclause (2).
 
 SR 1993/76 [r 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 79(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 79(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 79(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 79(4): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2328,12 +2382,13 @@ SR 1993/76 [r 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) Compliance with GCP 2 is deemed to be compliance with this regulation.
 
-(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who owns or operates a CNG station without complying with this regulation.
+(3) Every person commits an offence and is liable on conviction to a level 2 penalty who owns or operates a CNG station without complying with this regulation.
 
 SR 1993/76 [r 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 80(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 80(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2346,12 +2401,13 @@ SR 1993/76 [r 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) However, for trickle-fill CNG gas installations the maximum fill pressure is 16.5 megapascals (gauge).
 
-(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who owns or operates a CNG dispenser that operates at above a maximum fill pressure specified in this regulation.
+(3) Every person commits an offence and is liable on conviction to a level 2 penalty who owns or operates a CNG dispenser that operates at above a maximum fill pressure specified in this regulation.
 
 SR 1993/76 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 81(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 81(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2364,12 +2420,13 @@ SR 1993/76 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) The Secretary may exempt a particular CNG station from the requirements of this regulation if the Secretary is satisfied that alternative safety procedures or fittings are in place in the CNG station so as to render compliance with those requirements unnecessary in the particular case.
 
-(3) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, being an owner or operator of a CNG station, fails to ensure that personnel filling or being present for the filling of vehicles with CNG have received the training required by this regulation.
+(3) Every person commits an offence and is liable on conviction to a level 1 penalty who, being an owner or operator of a CNG station, fails to ensure that personnel filling or being present for the filling of vehicles with CNG have received the training required by this regulation.
 
 SR 1993/76 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 82(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 82(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2384,15 +2441,17 @@ SR 1993/76 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) Compliance with GCP 2 is deemed to be compliance with subclause (1).
 
-(4) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, being an owner or operator of a CNG station, fails to have the installation certified in accordance with this regulation.
+(4) Every person commits an offence and is liable on conviction to a level 1 penalty who, being an owner or operator of a CNG station, fails to have the installation certified in accordance with this regulation.
 
-(5) Every competent organisation commits an offence and is liable on summary conviction to a level 2 penalty that provides a certificate under this regulation if any fittings of the CNG station are not safe.
+(5) Every competent organisation commits an offence and is liable on conviction to a level 2 penalty that provides a certificate under this regulation if any fittings of the CNG station are not safe.
 
 SR 1993/76 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 83(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 83(4): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 83(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 83(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2419,12 +2478,13 @@ SR 1993/76 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) in the case of operators of CNG stations, be retained for the operational life of the installation:
 - (b) in the case of a competent organisation, be retained for 7 years from the date of the last entry in the particular record, or until the organisation ceases business, whichever occurs first.
 
-(5) Every person commits an offence and is liable on summary conviction to a level 1 penalty who, being an operator of a CNG station, fails to maintain the records required by this regulation.
+(5) Every person commits an offence and is liable on conviction to a level 1 penalty who, being an operator of a CNG station, fails to maintain the records required by this regulation.
 
 SR 1993/76 [r 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 84(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 84(5): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2534,7 +2594,7 @@ The authentication mark required by [regulations 47](#DLM2659015) and [52B](#DLM
 
 #### 85C Offences relating to application of authentication mark
 
-A person commits an offence and is liable on summary conviction to a level 2 penalty if he or she includes in or on a document a mark in the form illustrated in [Schedule 6](#DLM4169231) and the document—
+A person commits an offence and is liable on conviction to a level 2 penalty if he or she includes in or on a document a mark in the form illustrated in [Schedule 6](#DLM4169231) and the document—
 
 - (a) is not, but could reasonably be mistaken for being, a certificate of compliance or a gas safety certificate; or
 - (b) is, or could reasonably be mistaken for being, advertising material.
@@ -2542,6 +2602,7 @@ A person commits an offence and is liable on summary conviction to a level 2 pen
 <details><summary>Amendment history</summary>
 
 - Regulation 85C: inserted, on 1 July 2013, by [regulation 14](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751528) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 85C: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
@@ -2601,12 +2662,13 @@ The Secretary must ensure that there is included on an Internet site, maintained
 
 (4) The Secretary may amend or revoke an instruction, order, or requirement in the same manner as it was made.
 
-(5) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with any instruction, order, or requirement issued under this regulation.
+(5) Every person commits an offence and is liable on conviction to a level 2 penalty who fails to comply with any instruction, order, or requirement issued under this regulation.
 
 SR 1993/76 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 86(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 86(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2637,12 +2699,13 @@ SR 1993/76 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A competent organisation intending to carry out work under [regulation 22](#DLM2359593) or [79](#DLM2359617) must, before carrying out the work, supply to the Secretary a copy of the seal that the competent organisation will use in respect of that work.
 
-(2) Every competent organisation commits an offence and is liable on summary conviction to a level 1 penalty that fails to provide a copy of a seal in accordance with this regulation.
+(2) Every competent organisation commits an offence and is liable on conviction to a level 1 penalty that fails to provide a copy of a seal in accordance with this regulation.
 
 SR 1993/76 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 88(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 88(2): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2651,12 +2714,13 @@ SR 1993/76 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 89 Offence for competent organisations to fail to keep records
 
-Every competent organisation commits an offence and is liable on summary conviction to a level 1 penalty that fails to keep any of the records required by these regulations to be kept by competent organisations.
+Every competent organisation commits an offence and is liable on conviction to a level 1 penalty that fails to keep any of the records required by these regulations to be kept by competent organisations.
 
 SR 1993/76 [r 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 89: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 89: amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2763,11 +2827,12 @@ Gas Regulations 1993
 - (a) [regulation 54](#DLM2816539); or
 - (b) NZS 5262 and [regulations 13 to 15F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) of the Gas Regulations 1993 as in force immediately before their revocation by these regulations.
 
-(3) Every person commits an offence and is liable on summary conviction to a level 2 penalty who fails to comply with subclause (2).
+(3) Every person commits an offence and is liable on conviction to a level 2 penalty who fails to comply with subclause (2).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 96: substituted, on 10 November 2011, by [regulation 29](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981447) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 96(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 96(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -3499,50 +3564,23 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 27 September 2012.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Gas (Safety and Measurement) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Gas (Safety and Measurement) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 [Gas (Safety and Measurement) Amendment Regulations 2012](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751329) (SR 2012/280)
 
