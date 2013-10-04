@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 4 October 2013
 
 **Assent:** 20 February 2012
 
@@ -2002,7 +2002,13 @@ If a person to whom a seized or produced thing is released or who is given acces
 
 (6) The NAIT officer may, if requested to do so by person A, order livestock to be held in the manner that the NAIT officer thinks appropriate until the application is dealt with or the expiration of 7 days, whichever is the earlier.
 
-(7) If person B refuses or fails to comply with a notice given under subclause (2) or an order given under subclause (6), person B commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+(7) If person B refuses or fails to comply with a notice given under subclause (2) or an order given under subclause (6), person B commits an offence and is liable on conviction to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12(7): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3748453"></a>
 
@@ -2027,7 +2033,13 @@ If a person to whom a seized or produced thing is released or who is given acces
 - (e) human health or enjoyment of the recreational value of the natural environment:
 - (f) the relationship of Māori and their culture and traditions with their ancestral lands, waters, sites, wāhi tapu, and taonga.
 
-(4) If person B refuses or fails to comply with a notice given under this clause, that person commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+(4) If person B refuses or fails to comply with a notice given under this clause, that person commits an offence and is liable on conviction to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 13(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3752712"></a>
 
@@ -2398,7 +2410,13 @@ A search warrant is executed when the person executing the warrant and any perso
 - (a) if, having regard to the information contained in the application, the grounds or conditions for lawful issue of a warrant set out in [clause 34(1)](#DLM3748485) were not satisfied at the time that the search warrant was issued:
 - (b) if the warrant contains a defect, irregularity, omission, or want of form that is likely to mislead anyone executing or affected by the warrant as to its purpose or scope.
 
-(2) If a warrant is invalid under this clause, [section 204](../1957/87-summary-proceedings-act-1957.md#DLM314078) of the Summary Proceedings Act 1957 (which provides that a warrant is not invalid by reason only of a defect, irregularity, omission, or want of form) does not apply to that warrant.
+(2) If a warrant is invalid under this clause, [section 204](../1957/87-summary-proceedings-act-1957.md#DLM314078) of the Summary Proceedings Act 1957 and [section 379](../2011/81-criminal-procedure-act-2011.md#DLM3360596) of the Criminal Procedure Act 2011 (which provide that a warrant is not invalid by reason only of a defect, irregularity, omission, or want of form) do not apply to that warrant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 39(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 ### Carrying out search powers
 
@@ -2988,15 +3006,27 @@ Every annual report prepared by the Director-General for the purposes of [sectio
 - (a) fails to comply with a requirement of a NAIT officer under [clause 53](#DLM3748509); and
 - (b) knows or ought reasonably to know that the person imposing the requirement is a NAIT officer.
 
-(3) Every person who commits an offence against subclause (1) or (2) is liable on summary conviction to a term of imprisonment not exceeding 3 months.
+(3) Every person who commits an offence against subclause (1) or (2) is liable on conviction to a term of imprisonment not exceeding 3 months.
 
 (4) Any constable may arrest without warrant any person who the constable has reasonable grounds to suspect has committed an offence against subclause (1) or (2).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 75(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3748541"></a>
 
 #### 76 Offence of failing to carry out obligations in relation to computer system search
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months who fails, without reasonable excuse, to assist a person exercising a search power when requested to do so under [clause 56](#DLM3748514).
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months who fails, without reasonable excuse, to assist a person exercising a search power when requested to do so under [clause 56](#DLM3748514).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 76: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3748542"></a>
 
@@ -3007,10 +3037,16 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 - (a) threatens, assaults, obstructs, or hinders a person in the exercise of a power or the performance of a function or duty prescribed by or under this Act:
 - (b) impersonates or falsely represents himself or herself as a NAIT officer or a NAIT authorised person.
 
-(2) Every person who commits an offence against this clause is liable on summary conviction,—
+(2) Every person who commits an offence against this clause is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or a fine not exceeding $25,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 77(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3748543"></a>
 
@@ -3041,10 +3077,16 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 - (a) the action is carried out knowingly and without the prior written approval of the NAIT organisation:
 - (b) the action is carried out in a manner that misleads a person or misleadingly suggests that it was carried out with the approval of the NAIT organisation.
 
-(6) Every person who commits an offence against this clause is liable on summary conviction,—
+(6) Every person who commits an offence against this clause is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or a fine not exceeding $25,000:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 78(6): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3748544"></a>
 
@@ -3060,10 +3102,16 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 - (d) as provided for, by, or under this Act; or
 - (e) in connection with an investigation or inquiry concerning proceedings for an offence against this Act.
 
-(3) A person who contravenes subclause (2) commits an offence and is liable on summary conviction,—
+(3) A person who contravenes subclause (2) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months:
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 79(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3748545"></a>
 
@@ -3071,16 +3119,28 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 (1) Every person commits an offence if he or she fails to comply with a production order made under [clause 16](#DLM3748461).
 
-(2) Every person who commits an offence against subclause (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subclause (1) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 1 year:
 - (b) in the case of a body corporate, to a fine not exceeding $40,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 80(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3748546"></a>
 
 #### 81 False application for production order or search warrant
 
-Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 1 year who makes an application for a production order or search warrant that contains any assertion or other statement known by the person to be false.
+Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year who makes an application for a production order or search warrant that contains any assertion or other statement known by the person to be false.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 81: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3748547"></a>
 
@@ -3097,12 +3157,12 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 - (b) to comply with [section 31](#DLM3430345) in relation to a NAIT animal consigned for transport or droving from a NAIT location registered by the PICA:
 - (c) to comply with [section 32](#DLM3430351) in relation to a NAIT animal that dies, is lost, or is exported live.
 
-(3) Every person who commits an offence against subclause (1) is liable on summary conviction,—
+(3) Every person who commits an offence against subclause (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000:
 - (b) in the case of a body corporate, to a fine not exceeding $20,000.
 
-(4) Every person who commits an offence against subclause (2) is liable on summary conviction,—
+(4) Every person who commits an offence against subclause (2) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine—
   - (i) not exceeding $10,000; or
@@ -3110,6 +3170,13 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 - (b) in the case of a body corporate, to a fine—
   - (i) not exceeding $20,000; or
   - (ii) not exceeding $2,000 for each animal to which the offence relates, up to a maximum of $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 82(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Schedule 2 clause 82(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3748548"></a>
 
@@ -3126,7 +3193,7 @@ Every person commits an offence and is liable on summary conviction to imprisonm
   - (i) return the animal to the PICA who consigned the animal to the location; or
   - (ii) fit a replacement device on the animal and reregister it in the manner, and within the time, specified in regulations made under this Act.
 
-(2) Every person who commits an offence against subclause (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subclause (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine—
   - (i) not exceeding $10,000; or
@@ -3134,6 +3201,12 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 - (b) in the case of a body corporate, to a fine—
   - (i) not exceeding $20,000; or
   - (ii) not exceeding $2,000 for each device to which the offence relates, up to a maximum of $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 83(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3748549"></a>
 
@@ -3148,7 +3221,7 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 - (e) without the prior written approval of the NAIT organisation, sells or trades a NAIT device supplied by a manufacturer or importer of NAIT devices:
 - (f) without the prior written approval of the NAIT organisation, reuses, sells, or trades a radio frequency identification device component extracted from a NAIT device.
 
-(2) Every person who commits an offence against subclause (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subclause (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine—
   - (i) not exceeding $10,000; or
@@ -3159,6 +3232,12 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 (3) There is no offence under subclause (1)(b) in the case of removal of a NAIT device at, or immediately before, slaughter.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 84(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
+
 <a id="DLM3748550"></a>
 
 #### 85 Offence of failing to comply with directions
@@ -3168,10 +3247,16 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 - (a) [clause 2](#DLM3748437); or
 - (b) [clause 5](#DLM3748441).
 
-(2) Every person who commits an offence against subclause (1) is liable on summary conviction,—
+(2) Every person who commits an offence against subclause (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 85(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 ### Infringement offences
 
@@ -3256,9 +3341,16 @@ All infringement fees paid for infringement offences must be paid to the Ministr
 
 <a id="DLM3748561"></a>
 
-#### 90 Period within which information must be laid
+#### 90 Time for filing charging document
 
-An information for any offence against this Act must be laid within 2 years after the time when the matter giving rise to the information first became known, or should have become known, to the Ministry or the NAIT organisation.
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document for any offence against this Act must be filed within 2 years after the date on which the matter giving rise to the charge first became known, or should have become known, to the Ministry or the NAIT organisation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 90 heading: replaced, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Schedule 2 clause 90: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
 
 <a id="DLM3748562"></a>
 
@@ -3454,7 +3546,7 @@ If a body corporate is convicted of an offence against this Act, a director or m
 
 <a id="DLM3430576"></a>
 
-#### [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) (1999 No 93)
+#### Animal Products Act 1999 (1999 No 93)
 
 [Section 161(5)(a)(viiia)](../1999/93-animal-products-act-1999.md#DLM36101): repeal and substitute:
 
@@ -3464,7 +3556,7 @@ If a body corporate is convicted of an offence against this Act, a director or m
 
 <a id="DLM3430577"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 [Part 2 of Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431744): insert the following in its appropriate alphabetical order:
 
@@ -3474,7 +3566,7 @@ If a body corporate is convicted of an offence against this Act, a director or m
 
 <a id="DLM3430578"></a>
 
-#### [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) (1977 No 111)
+#### Wild Animal Control Act 1977 (1977 No 111)
 
 [Section 2(1)](../1977/111-wild-animal-control-act-1977.md#DLM16628): definition of **wild animal**: omit “an identification system registered under section 3 of the Animal Identification Act 1993” from paragraph (a)(iii)(B) and substitute “an animal identification device approved under the National Animal Identification and Tracing Act 2012”.
 
@@ -3505,6 +3597,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
