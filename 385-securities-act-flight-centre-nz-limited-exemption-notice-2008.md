@@ -10,9 +10,23 @@ gazetted: "2008-10-09"
 
 # Securities Act (Flight Centre (NZ) Limited) Exemption Notice 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/385-securities-act-flight-centre-nz-limited-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/385-securities-act-flight-centre-nz-limited-exemption-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/385-securities-act-flight-centre-nz-limited-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/385/en/2008-10-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/385-securities-act-flight-centre-nz-limited-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/385-securities-act-flight-centre-nz-limited-exemption-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/385-securities-act-flight-centre-nz-limited-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/385/en/2013-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to the Securities Act 1978, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+**Version as at:** 10 October 2013
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Flight Centre (NZ) Limited) Exemption Notice 2008: expired, on 10 October 2013, by [clause 3](#DLM1657206).
+
+</details>
+
+Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
 **Notice**
 
@@ -40,7 +54,7 @@ This notice expires on the close of 9 October 2013.
 
 (1) In this notice, unless the context otherwise requires,—
 
-**Act** means the Securities Act 1978
+**Act** means the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 **business unit** means a shop, group of shops, or other division or department of Flight Centre or any of its subsidiaries
 
@@ -74,7 +88,7 @@ Flight Centre and every person acting on its behalf are exempted from the follow
 
 - (a) [section 37A(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act; and
 - (b) [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations, in relation to advertisements containing information personal to a person to whom the advertisement is distributed; and
-- (c) [clauses 1(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) to 11, [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) to 32, and [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) to 36 of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations; and
+- (c) [clauses 1(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), [5 to 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), [15 to 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), and [34 to 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of Schedule 2 of the Regulations; and
 - (d) [clause 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of Schedule 2 of the Regulations, to the extent that it requires the registered prospectus to contain the dates, time periods, and price terms relevant to the particular offer under the employee note scheme and information personal to the person to whom the registered prospectus is distributed.
 
 <a id="DLM1657229"></a>
@@ -89,11 +103,11 @@ The exemptions in [clause 5](#DLM1657228) are subject to the condition that the 
 
 The exemptions in [clause 5](#DLM1657228) are subject to the condition that, before an eligible person subscribes for the notes, Flight Centre provides that person with the following:
 
-- (a) a copy of the most recent audited consolidated financial statements of the borrowing group that comply with the Financial Reporting Act 1993; and
+- (a) a copy of the most recent audited consolidated financial statements of the borrowing group that comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); and
 - (b) if the notes are offered more than 9 months after the date of the most recent audited consolidated financial statements of the borrowing group, a copy of interim financial statements for the most recently completed financial half-year of the borrowing group that complies with FRS-24 or NZ IAS 34; and
 - (c) Flight Centre's most recent annual report, which includes or is accompanied by a statement setting out the following matters:
   - (i) particulars of entries in the interests register concerning directors of Flight Centre made during the accounting period to which the report relates; and
-  - (ii) the date of, names of the parties to, and general nature of any material contract (excluding a contract entered into in the ordinary course of business) entered into by a member of the borrowing group at any time in the 2 years preceding a date not more than 20 working days before the date the annual report is made available to shareholders of Flight Centre in accordance with section 209 of the Companies Act 1993; and
+  - (ii) the date of, names of the parties to, and general nature of any material contract (excluding a contract entered into in the ordinary course of business) entered into by a member of the borrowing group at any time in the 2 years preceding a date not more than 20 working days before the date the annual report is made available to shareholders of Flight Centre in accordance with [section 209](../../../act/public/1993/105-companies-act-1993.md#DLM321107) of the Companies Act 1993; and
   - (iii) a brief description of any legal proceedings or arbitrations concerning the borrowing group that are pending at a date not more than 20 working days before the date the annual report is made available to shareholders of Flight Centre in accordance with [section 209](../../../act/public/1993/105-companies-act-1993.md#DLM321107) of the Companies Act 1993 and that might have a material adverse effect on the borrowing group; and
   - (iv) a statement by 2 directors of Flight Centre as to whether, after inquiry by them in relation to the period between the date of the latest statement of financial position attached to, or contained in, the annual report and a date not more than 20 working days before the date the annual report is made available to shareholders of Flight Centre in accordance with section 209 of the Companies Act 1993, there have, in their opinion, arisen any circumstances that materially adversely affect the borrowing group's—
     - (A) trading or profitability; or
@@ -146,7 +160,7 @@ The exemption in [clause 5(c)](#DLM1657228) from [clause 1(4)](https://github.co
 
 The exemption in [clause 5(d)](#DLM1657228) from [clause 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of Schedule 2 is subject to the following further conditions:
 
-- (a) Flight Centre gives to every eligible person to whom the offer is made a document that contains the information that, but for the exemption under clause 5(d), would be required by clause 14(1) of Schedule 2 of the Regulations to be contained in the registered prospectus; and
+- (a) Flight Centre gives to every eligible person to whom the offer is made a document that contains the information that, but for the exemption under [clause 5(d)](#DLM1657228), would be required by [clause 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of Schedule 2 of the Regulations to be contained in the registered prospectus; and
 - (b) the registered prospectus contains all terms of the offer and of the notes except—
   - (i) those implied by law; or
   - (ii) those set out in a document that is registered with a public official, is available for inspection, and is referred to in the registered prospectus.
@@ -177,4 +191,20 @@ Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 9 October 2008.
 
-This notice is administered by the Securities Commission.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Securities Act (Flight Centre (NZ) Limited) Exemption Notice 2008 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Securities Act (Flight Centre (NZ) Limited) Exemption Notice 2008 (SR 2008/385): [clause 3](#DLM1657206)
