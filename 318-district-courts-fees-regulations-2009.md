@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2013-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 September 2013
+**Version as at:** 11 October 2013
 
 Anand Satyanand, Governor-General
 
@@ -369,14 +369,15 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 
 | **Category** |  | **Item** | **Matter for which fee is payable** |  | **Fee ($)** |
 | --- | --- | --- | --- | --- | --- |
-| *Documents initiating proceedings* |  | 1 | Filing an initiating document (as defined in regulation 3A), unless a different filing fee is prescribed for that document elsewhere in the fees table |  | 200 |
-|  | 2 |  | Filing a claim, an objection, an application, or other proceedings under section 21 of the Land Valuation Proceedings Act 1948 |  | 50 |
+| *Documents initiating proceedings* |  | 1 | Filing an initiating document (as defined in [regulation 3A](#DLM5455661)), unless a different filing fee is prescribed for that document elsewhere in the fees table |  | 200 |
+|  | 2 |  | Filing a claim, an objection, an application, or other proceedings under [section 21](../../../act/public/1948/50-land-valuation-court-act-1948.md#DLM249290) of the Land Valuation Proceedings Act 1948 |  | 50 |
 |  |  |  |  |  |  |
-| *Interlocutory applications* |  | 3 | Filing an interlocutory application (including an application for summary judgment and a review of a Registrar's decision),— |  |  |
-|  |  |  | - (a) in the case of an application made under rule 5.41 of the High Court Rules (as applied by DCR 3.37.6) |  | no fee |
-|  |  |  | - (b) in the case of an application to vary, discharge, or suspend an attachment order made under section 84M of the District Courts Act 1947 |  | no fee |
+| *Interlocutory applications* |  | 3 | Filing an interlocutory application (including an application for summary judgment and a review of a Registrar's decision unless a different filing fee is prescribed for that application elsewhere in the fees table—*see* items 19A and 19B),— |  |  |
+|  |  |  | - (a) in the case of an application made under [rule 5.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules (as applied by [DCR 3.37.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)) |  | no fee |
+|  |  |  | - (b) in the case of an application to vary, discharge, or suspend an attachment order made under [section 84M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 |  | no fee |
+|  |  |  | - (ba) in the case of an application under [rule 16](../2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500331) (review of Registrar's decision on application to register Australian judgment) of the Trans-Tasman Proceedings Regulations and Rules 2013 |  | no fee |
 |  |  |  | - (c) in any other case |  | 250 |
-|  |  | 4 | Filing an application under DCR 3.24 for an order that a witness be examined otherwise than at the time and place appointed for the hearing of the proceeding |  | 180 |
+|  |  | 4 | Filing an application under [DCR 3.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) for an order that a witness be examined otherwise than at the time and place appointed for the hearing of the proceeding |  | 180 |
 |  |  |  |  |  |  |
 | *Statements of defence and other documents in response* |  | 5 | Filing— |  |  |
 |  |  |  | - (a) a statement of defence |  | 75 |
@@ -388,17 +389,17 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 |  |  | 7 | Filing the first affidavit filed by a party in answer to an affidavit filed in support of an interlocutory application for summary judgment |  | 90 |
 |  |  |  |  |  |  |
 | *Other filing fees* |  | 8 | Filing— |  |  |
-|  |  |  | - (a) a notice of pursuit of claim in form 6 of the District Courts Rules under DCR 2.17 |  | 900 |
-|  |  |  | - (b) a notice of pursuit of counterclaim in form 6CC of the District Courts Rules under DCR 2.27 |  | 900 |
-|  |  |  | **Note:** The fee for item 8 includes the claim allocation process and the short trial (DCR 2.40) or the judicial settlement conference (DCR 2.47) |  |  |
+|  |  |  | - (a) a notice of pursuit of claim in [form 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules under [DCR 2.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) |  | 900 |
+|  |  |  | - (b) a notice of pursuit of counterclaim in [form 6CC](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules under [DCR 2.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) |  | 900 |
+|  |  |  | **Note:** The fee for item 8 includes the claim allocation process and the short trial ([DCR 2.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)) or the judicial settlement conference ([DCR 2.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)) |  |  |
 |  |  | 9 | Filing— |  |  |
-|  |  |  | - (a) an application for judgment in form 6A of the District Courts Rules (the fee for this item also covers sealing of the judgment) |  | 90 |
-|  |  |  | - (b) an application for judgment (for counterclaim) in form 6CCA of the District Courts Rules (the fee for this item also covers sealing of the judgment) |  | 90 |
+|  |  |  | - (a) an application for judgment in [form 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules (the fee for this item also covers sealing of the judgment) |  | 90 |
+|  |  |  | - (b) an application for judgment (for counterclaim) in [form 6CCA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules (the fee for this item also covers sealing of the judgment) |  | 90 |
 |  |  |  |  |  |  |
 | *Scheduling* |  | 10 | For scheduling the hearing date for an application or a proceeding,— |  |  |
 |  |  |  | - (a) in the case of an interlocutory application |  | no fee |
 |  |  |  | - (b) in the case of an appeal to the District Court |  | no fee |
-|  |  |  | - (c) in the case of a limited licence application under section 103 of the Land Transport Act 1998 |  | no fee |
+|  |  |  | - (c) in the case of a limited licence application under [section 103](../../../act/public/1998/110-land-transport-act-1998.md#DLM435075) of the Land Transport Act 1998 |  | no fee |
 |  |  |  | - (d) in any other case |  | 900 |
 |  |  |  |  |  |  |
 | *Hearings (see regulation 4A)* |  | 11 | Hearing fee for each half-day or part of a half-day after the first half-day |  | 900 |
@@ -406,12 +407,17 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 | *Attendance before Registrar* |  | 12 | Attendance before a Registrar in an inquiry or a reference |  | 400 |
 |  | 13 |  | Examination of witnesses by Registrar under an order of the court |  | 400 |
 |  |  |  |  |  |  |
-| *Enforcing judgments* |  | 14 | Filing an application under DCR 15.3 for an order that any party be examined, for each party |  | 180 |
+| *Enforcing judgments* |  | 14 | Filing an application under [DCR 15.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) for an order that any party be examined, for each party |  | 180 |
 |  |  | 15 | Filing an application for an interim charging order or a final charging order |  | 250 |
 |  |  | 16 | Filing an affidavit in support of garnishee summons |  | 250 |
 |  |  | 17 | For expenses of execution of any warrant of committal or writ of arrest<br>**Note:** For the purposes of this item, **actual expenses** means the actual expenses incurred by the bailiff or constable, including the costs of conveyance and lodging in prison of the person arrested |  | actual expenses |
 |  |  | 18 | For storage, cartage, and removal of goods, advertising goods for sale, or auctioning or otherwise disposing of goods |  | actual and reasonable disbursements |
-|  |  | 19 | For each person left in possession of any premises<br>**Note:** For the purposes of this item, **fees, allowances, and expenses** means fees, allowances, and expenses as allowed to a witness in accordance with the Witnesses and Interpreters Fees Regulations 1974 |  | fees, allowances, and expenses |
+|  |  | 19 | For each person left in possession of any premises<br>**Note:** For the purposes of this item, **fees, allowances, and expenses** means fees, allowances, and expenses as allowed to a witness in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) |  | fees, allowances, and expenses |
+|  |  |  |  |  |  |
+| *Applications under Trans-Tasman Proceedings Act 2010* |  | 19A | Filing an application under [section 56](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576389) of the Trans-Tasman Proceedings Act 2010 to register in the court under [subpart 5](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of that Act a registrable Australian judgment |  | 100 |
+|  | 19B |  | Filing either of the following applications: |  | 250 |
+|  |  |  | - (a) an application to set aside registration of an Australian judgment (under [section 61](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576397) of the Trans-Tasman Proceedings Act 2010): |  |  |
+|  |  |  | - (b) an application for a stay of enforcement of a registered Australian judgment (under [section 65](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576401) of the Trans-Tasman Proceedings Act 2010) |  |  |
 |  |  |  |  |  |  |
 | *Administrative fees* |  | 20 | Sealing the original copy of any document |  | 50 |
 |  | 21 |  | Issuing a certificate of judgment or order |  | 50 |
@@ -425,18 +431,22 @@ The fees fixed by these regulations are inclusive of goods and services tax.
 |  |  |  | - (a) for the first copy provided to a party to the proceeding or that party's counsel |  | no fee |
 |  |  |  | - (b) where paragraph (a) does not apply |  | 10 |
 |  |  |  |  |  |  |
-| *Searching and accessing court records* |  | 24 | Searching or inspecting the formal court record kept in an office of a court (DCR 3.13)— |  |  |
+| *Searching and accessing court records* |  | 24 | Searching or inspecting the formal court record kept in an office of a court ([DCR 3.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md))— |  |  |
 |  |  |  | - (a) for the first name or case searched |  | 30 |
 |  |  |  | - (b) for each additional name or case searched |  | 5 |
-|  |  | 25 | Requesting access to a document under DCR 3.15.4, or applying under DCR 3.19 for permission to access documents, a court file, or the formal court record,— |  |  |
+|  |  | 25 | Requesting access to a document under [DCR 3.15.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), or applying under [DCR 3.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) for permission to access documents, a court file, or the formal court record,— |  |  |
 |  |  |  | - (a) if a fee has been paid under item 24 in respect of the document, court file, or formal court record |  | no fee |
 |  |  |  | - (b) in any other case |  | 30 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule item 3: amended, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
+- Schedule item 3(ba): inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
 - Schedule item 10(b): replaced, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
 - Schedule item 10(c): inserted, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
 - Schedule item 10(d): inserted, on 16 September 2013, by [regulation 5](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569016) of the District Courts Fees Amendment Regulations (No 2) 2013 (SR 2013/387).
+- Schedule item 19A: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
+- Schedule item 19B: inserted, on 11 October 2013, by [regulation 4](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499805) of the District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/348).
 
 </details>
 
@@ -461,6 +471,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013](../2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md#DLM5499810) (SR 2013/348)
 
 [District Courts Fees Amendment Regulations (No 2) 2013](../2013/387-district-courts-fees-amendment-regulations-no-2-2013.md#DLM5569006) (SR 2013/387)
 
