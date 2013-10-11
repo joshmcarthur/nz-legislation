@@ -10,9 +10,9 @@ gazetted: "2009-09-03"
 
 # District Courts Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/257/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 11 October 2013
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 31st day of August 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the Ministry of Justice.
 
@@ -142,7 +142,7 @@ In these rules, unless the context otherwise requires,—
 
 **Act** means, except in [Parts 7 to 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the District Courts Act 1947
 
-**address for service**, in relation to a party, means the address of a place in New Zealand at which a document may be left for that party, or to which it may be sent by post to that party, under these rules
+**address for service**, in relation to a party, means the address of a place in New Zealand at which a document may be left for that party, or to which it may be sent by post to that party, under these rules or, if the party is a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the address of a place in New Zealand or Australia that, under [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant's address for service for the proceeding
 
 **allocate**, in relation to a mode of trial, means to decide to proceed by way of that mode of trial
 
@@ -249,6 +249,12 @@ In these rules, unless the context otherwise requires,—
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 SR 1992/109 [r 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.8 **address for service**: amended, on 11 October 2013, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+
+</details>
 
 <a id="DLM2300197"></a>
 
@@ -2711,6 +2717,8 @@ SR 1992/109 [rr 195–202](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 (3.37.1) [HCR 5.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—authority to file documents.
 
+(3.37.1A) [HCR 5.36A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—authority of certain Australian solicitors in certain trans-Tasman proceedings.
+
 (3.37.2) [HCR 5.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—solicitor’s warranty as to authorisation to file documents.
 
 (3.37.3) [HCR 5.38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—solicitor on record.
@@ -2728,6 +2736,12 @@ SR 1992/109 [rr 195–202](https://github.com/joshmcarthur/nz-legislation/blob/g
 (3.37.9) [HCR 5.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—memorandum at end of first document filed by party. First documents filed under rule 2.17 are taken to comply with this rule so long as they are in the form set out in Schedule 1 or authorised under rule 1.24.2.
 
 SR 1992/109 [rr 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [40–44B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.37.1A: inserted, on 11 October 2013, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+
+</details>
 
 ### Appearances
 
@@ -2794,13 +2808,20 @@ SR 1992/109 [r 134](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (d) if the solicitor for the party or person has, under [rule 1.32](#DLM2300229), specified a post office box address, document exchange box number, fax number, or email address,—
   - (i) by posting the document to that post office box address; or
   - (ii) by leaving the document at a document exchange for direction to that document exchange box number; or
-  - (iii) by transmitting the document electronically to that fax number or email address.
+  - (iii) by transmitting the document electronically to that fax number or email address:
+- (e) if a defendant has been served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 with an initiating document for the proceeding, by posting the document to an address for service of the party or person to be served.
 
 (3.42.2) In any case not provided for by these rules, service must be effected by the method and at the place the court or Registrar directs.
 
 (3.42.3) This rule does not apply if an Act, a rule, or a form set out in [Schedule 1](#DLM2300896) requires or specifies a special and exclusive method of service.
 
 SR 1992/109 [r 214](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.42.1(e): inserted, on 11 October 2013, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+
+</details>
 
 <a id="DLM2300411"></a>
 
@@ -2832,7 +2853,7 @@ SR 1992/109 [r 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3.44.6) [HCR 6.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—service at address for service.
 
-(3.44.7) [HCR 6.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—service by means of post office box, document exchange, fax, or email. The reference in HCR 6.6 to HCR 6.1 is to be read as a reference to [rule 3.42](#DLM2300410) of these rules.
+(3.44.7) [HCR 6.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—service by means of post office box, document exchange, fax, or email. References in [HCR 6.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) to provisions of [HCR 6.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) are to be read as references to the corresponding provisions of [rule 3.42](#DLM2300410) of these rules.
 
 (3.44.8) [HCR 6.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—service under agreement.
 
@@ -2845,6 +2866,10 @@ SR 1992/109 [r 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (3.44.12) [HCR 6.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on New Zealand corporations.
 
 (3.44.13) [HCR 6.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service in New Zealand on foreign corporations.
+
+(3.44.13A) [HCR 6.13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on Australian corporations, partnerships, and attorneys.
+
+(3.44.13B) [HCR 6.13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service in Australia on foreign corporations.
 
 (3.44.14) [HCR 6.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on unincorporated societies.
 
@@ -2878,12 +2903,18 @@ SR 1992/109 [r 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3.44.29) [HCR 6.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—time for filing defence.
 
+(3.44.29A) [HCR 6.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—subpart does not apply to service in Australia of documents for or in certain trans-Tasman proceedings.
+
 (3.44.30) [HCR 15.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—overseas service cases.
 
 SR 1992/109 [rr 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [132](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [215–219](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md),[223–227](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [231–236](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [241–244](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [246](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [247](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Rule 3.44.7: amended, on 11 October 2013, by [rule 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+- Rule 3.44.13A: inserted, on 11 October 2013, by [rule 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+- Rule 3.44.13B: inserted, on 11 October 2013, by [rule 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+- Rule 3.44.29A: inserted, on 11 October 2013, by [rule 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
 - Rule 3.44.30: replaced, on 4 February 2013, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/406-district-courts-case-management-amendment-rules-2012.md) of the District Courts (Case Management) Amendment Rules 2012 (SR 2012/406).
 
 </details>
@@ -4247,7 +4278,7 @@ SR 1992/109 [r 461B](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 This Part must be construed so as to—
 
 - (a) ensure that the object of the Act (as set out in [section 6](../../../act/public/1997/92-harassment-act-1997.md#DLM417729)) is attained; and
-- (b) secure the just, speedy, simple, and inexpensive determination of proceedings under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077).
+- (b) secure the just, speedy, simple, and inexpensive determination of proceedings under the Act.
 
 SR 1992/109 [r 461C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -4255,9 +4286,9 @@ SR 1992/109 [r 461C](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 7.4 Procedure and practice
 
-(7.4.1) This Part prevails over any inconsistent practice in any proceeding under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077).
+(7.4.1) This Part prevails over any inconsistent practice in any proceeding under the Act.
 
-(7.4.2) When a Judge hears or determines a proceeding under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077), the Judge may from time to time give directions that are not inconsistent with the Act or this Part and that the Judge thinks proper for regulating the business of the court over which he or she presides.
+(7.4.2) When a Judge hears or determines a proceeding under the Act, the Judge may from time to time give directions that are not inconsistent with the Act or this Part and that the Judge thinks proper for regulating the business of the court over which he or she presides.
 
 SR 1992/109 [r 461D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -4265,7 +4296,7 @@ SR 1992/109 [r 461D](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 7.5 Application of rules in other Parts
 
-(7.5.1) The following rules do not apply to proceedings under the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077):
+(7.5.1) The following rules do not apply to proceedings under the Act:
 
 - (a) the following provisions of these rules:
   - (i) [rule 1.4(b)](#DLM2300108) (courts to apply objective):
@@ -4277,7 +4308,7 @@ SR 1992/109 [r 461D](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
   - (vii) [rules 2.40 and 2.41](#DLM2300304) (allocation of mode of trial):
   - (viii) [rules 2.47 and 2.48](#DLM2300316) (conferences):
   - (ix) [rules 3.1 to 3.3](#DLM2300334) (proper court and transfers):
-- (b) the following [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md):
+- (b) the following High Court Rules:
   - (i) HCR 4.34 (court may set aside step in proceeding):
   - (ii) HCR 4.48 (procedure when minor attains full age):
   - (iii) HCR 4.56 (striking out and adding parties):
@@ -4296,7 +4327,7 @@ SR 1992/109 [r 461D](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (7.5.3) The court must apply rule 7.5.2 and the provisions of a rule to which rule 7.5.2 applies in the manner the court thinks best calculated to—
 
-- (a) ensure that the object of the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) (as set out in [section 6](../../../act/public/1997/92-harassment-act-1997.md#DLM417729)) is attained; and
+- (a) ensure that the object of the Act (as set out in [section 6](../../../act/public/1997/92-harassment-act-1997.md#DLM417729)) is attained; and
 - (b) promote the ends of justice.
 
 SR 1992/109 [r 461E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
@@ -4307,12 +4338,12 @@ SR 1992/109 [r 461E](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (7.6.1) The court may give directions with respect to the procedure and practice to be followed in a particular case if the court is satisfied, in the circumstances of the particular case,—
 
-- (a) that the provisions of the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077), or of these rules, or the practice of the court, do not make adequate provision for procedure or practice; or
+- (a) that the provisions of the Act, or of these rules, or the practice of the court, do not make adequate provision for procedure or practice; or
 - (b) that difficulties have arisen or doubt exists as to the appropriate procedure or practice.
 
 (7.6.2) The directions must in the opinion of the court be necessary to—
 
-- (a) ensure that the object of the [Act](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) (as set out in [section 6](../../../act/public/1997/92-harassment-act-1997.md#DLM417729)) is attained; and
+- (a) ensure that the object of the Act (as set out in [section 6](../../../act/public/1997/92-harassment-act-1997.md#DLM417729)) is attained; and
 - (b) promote the ends of justice.
 
 SR 1992/109 [r 461F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 1996/148 [r 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
@@ -5579,15 +5610,34 @@ SR 1992/109 [r 498](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (12.4.2) HCR 9.59(1), (2)—issue of subpoenas for service in Australia. An order for a subpoena may be obtained in the same manner and subject to the same conditions as a witness summons under [rule 12.2](#DLM2300660) of these rules.
 
+(12.4.2A) HCR 9.60—leave to serve New Zealand subpoena on witness in Australia.
+
 (12.4.3) HCR 9.61—service of subpoena on witness in Australia.
+
+(12.4.3A) HCR 9.62—application to set aside New Zealand subpoena.
+
+(12.4.3B) HCR 9.63—service of documents on applicant.
+
+(12.4.3C) HCR 9.64—hearing of application.
 
 (12.4.4) HCR 9.65—failure to comply with subpoena.
 
-(12.4.5) HCR 9.67—evidence and submissions by video link and telephone conference.
+(12.4.5) HCR 9.67—evidence and submissions by remote appearance medium from Australia.
 
-(12.4.6) Leave to issue a subpoena for service in Australia must be obtained from the High Court ([section 154](../../../act/public/2006/69-evidence-act-2006.md#DLM394243) of the Evidence Act 2006 and HCR 9.60).
+(12.4.6) Leave to issue a subpoena for service in Australia must be obtained from the relevant court as defined in [section 150](../../../act/public/2006/69-evidence-act-2006.md#DLM394211) of the Evidence Act 2006 ([section 154](../../../act/public/2006/69-evidence-act-2006.md#DLM394243) of the Evidence Act 2006 and HCR 9.60).
 
 SR 1992/109 [rr 500A–500E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 12.4.2A: inserted, on 11 October 2013, by [rule 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+- Rule 12.4.3A: inserted, on 11 October 2013, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+- Rule 12.4.3B: inserted, on 11 October 2013, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+- Rule 12.4.3C: inserted, on 11 October 2013, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+- Rule 12.4.5: amended, on 11 October 2013, by [rule 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+- Rule 12.4.6: amended, on 11 October 2013, by [rule 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) of the District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/352).
+
+</details>
 
 ### Procedure for giving evidence by affidavit
 
@@ -18710,50 +18760,23 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 22 April 2010.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the District Courts Rules 2009. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the District Courts Rules 2009 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) (SR 2013/352)
 
 [District Courts (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/195-district-courts-cultural-property-protection-in-armed-conflict-act-2012.md) (SR 2013/195)
 
