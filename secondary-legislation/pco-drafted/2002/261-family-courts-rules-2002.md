@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 11 October 2013
 
 Silvia Cartwright, Governor-General
 
@@ -172,7 +172,7 @@ As well as [rule 239](#DLM147519) (which gives an overview of the Part), [Part 5
 
 In these rules, unless the context otherwise requires,—
 
-**address for service**, in relation to any party, means the address of a place in New Zealand at which any document may be left for, or sent to, that party in accordance with these rules
+**address for service**, in relation to any party, means the address of a place in New Zealand at which any document may be left for, or sent to, that party in accordance with these rules or, if the party is a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the address of a place in New Zealand or Australia that, under [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant's address for service for the proceeding
 
 **application** means an application (other than an interlocutory application) under a family law Act
 
@@ -267,6 +267,7 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Rule 8 **address for service**: amended, on 11 October 2013, by [rule 4](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499138) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Rule 8 **DCRs**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8 **HCRs** or **High Court Rules**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8 **incapacitated person**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
@@ -917,7 +918,18 @@ A notice of defence or notice of intention to appear must be filed and served by
 - (a) extend the time within which the respondent may file and serve a notice of defence; and
 - (b) give any directions that may appear necessary regarding any further steps in the proceedings.
 
+(8) To the extent that an application under this rule relates to service of process effected outside New Zealand under [HCR 6.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or [HCR 6.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by [rule 130(2)(a) or (b)](#DLM145652)), it must be determined under [HCR 6.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by rule 130(2)(ba)).
+
+(9) But both this rule and [HCR 6.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as applied by [rule 130(2)(ba)](#DLM145652)) are subject to [section 27(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576349) of the Trans-Tasman Proceedings Act 2010, which provides that a New Zealand court cannot stay a civil proceeding before it on forum grounds connected with Australia otherwise than in accordance with [subpart 2](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576342) of Part 2 of that Act.
+
 SR 1992/109 [r 139](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 43(8): inserted, on 11 October 2013, by [rule 5](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499140) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 43(9): inserted, on 11 October 2013, by [rule 5](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499140) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+
+</details>
 
 <a id="DLM144711"></a>
 
@@ -1616,13 +1628,14 @@ SR 1992/109 [r 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) The lawyer whose name is stated in the memorandum must, for the purposes of these rules, be treated as the lawyer on the record for that party.
 
-(3) Nothing in subclause (2) limits [rule 87](#DLM144780).
+(3) Nothing in subclause (2) limits [rule 83A](#DLM5678719) or [87](#DLM144780).
 
 SR 1992/109 [rr 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 82(1)(e): replaced, on 17 November 2011, by [rule 4](../2011/349-family-courts-amendment-rules-2011.md#DLM4046840) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 82(3): amended, on 11 October 2013, by [rule 6](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499141) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
 
@@ -1639,6 +1652,18 @@ A lawyer must not file a document on behalf of a party unless—
 - (e) the party is Public Trust and the lawyer is employed by that party as its office solicitor (as defined in [section 4](../../../act/public/2001/100-public-trust-act-2001.md#DLM123406) of the Public Trust Act 2001), or is a lawyer of the kind described in paragraph (a) or paragraph (b).
 
 SR 1992/109 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<a id="DLM5678719"></a>
+
+#### 83A Authority of certain Australian solicitors in certain trans-Tasman proceedings: District Courts Rules 2009 apply
+
+[DCR 3.37.1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which applies [HCR 5.36A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to authority of certain Australian solicitors in certain trans-Tasman proceedings) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 83A: inserted, on 11 October 2013, by [rule 7](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499142) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+
+</details>
 
 <a id="DLM144777"></a>
 
@@ -2047,6 +2072,7 @@ SR 1981/261 [r 39](../1981/261-family-proceedings-rules-1981.md#DLM76347)
 - (a) by personal service on the person (*see* [rules 105 to 113](#DLM145608)); or
 - (b) by service on a lawyer on behalf of the person (*see* [rule 114](#DLM145628)); or
 - (c) by service at the person's address for service (*see* [rules 115 to 121](#DLM145630)); or
+- (ca) if a defendant has been served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 with an initiating document for the proceeding, by posting the document to an address for service of the person to be served; or
 - (d) by service on the person in the manner specified in an agreement (*see* [rule 122](#DLM145639)); or
 - (e) if a representative or manager has been appointed or is acting for the person, by service on the person's representative or manager (*see* [rule 123](#DLM145641)); or
 - (f) if the person to be served is an incapacitated person, by service in the manner directed by the court or a Registrar (*see* [rule 124](#DLM145643)); or
@@ -2058,6 +2084,7 @@ SR 1992/109 [rr 214(1)(a)–(c), (2)](https://github.com/joshmcarthur/nz-legisla
 
 <details><summary>Amendment history</summary>
 
+- Rule 102(2)(ca): inserted, on 11 October 2013, by [rule 8](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499144) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Rule 102(2)(f): amended, on 7 August 2008, by [rule 14](../2008/207-family-courts-amendment-rules-2008.md#DLM1425822) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
@@ -2248,6 +2275,8 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 - (a) [3.44.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on New Zealand corporations:
 - (b) [3.44.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service in New Zealand on foreign corporations:
+- (ba) [3.44.13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on Australian corporations, partnerships, and attorneys:
+- (bb) [3.44.13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service in Australia on foreign corporations:
 - (c) [3.44.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on unincorporated societies:
 - (d) [3.44.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on partnership or apparent partnership:
 - (e) [3.44.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—personal service on attorney or agent of absentee.
@@ -2255,6 +2284,8 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 <details><summary>Amendment history</summary>
 
 - Rule 113: replaced, on 1 November 2009, by [rule 9](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374325) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 113(ba): inserted, on 11 October 2013, by [rule 9](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499145) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 113(bb): inserted, on 11 October 2013, by [rule 9](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499145) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
 
@@ -2356,6 +2387,8 @@ If an address for service given by a party under these rules is the office of a 
 - (a) before 5 pm on a day must be treated as having been served on that day unless the contrary is proved:
 - (b) on or after 5 pm on a day must be treated as having been served on the first working day after the day on which it was received unless the contrary is proved.
 
+(3A) Despite subclause (3), when a document is, under [rule 118(c) or (d)](#DLM145634), transmitted electronically to the fax number or email address of a solicitor in a State or Territory of Australia at a time later than 5 pm in that State or Territory, it is to be treated as having been served on the first subsequent working day.
+
 (4) A document transmitted under [rule 118(c) or (d)](#DLM145634) must be treated as having been received in a complete and legible form unless—
 
 - (a) the contrary is proved; or
@@ -2366,6 +2399,7 @@ SR 1992/109 [r 233(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob
 <details><summary>Amendment history</summary>
 
 - Rule 119(3): amended, on 17 November 2011, by [rule 6(1)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046856) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Rule 119(3A): inserted, on 11 October 2013, by [rule 10](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499146) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Rule 119(4): amended, on 17 November 2011, by [rule 6(2)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046856) of the Family Courts Amendment Rules 2011 (SR 2011/349).
 
 </details>
@@ -2404,6 +2438,49 @@ SR 1992/109 [r 233(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob
 (3) Subclause (2) does not apply in respect of a document that must be served personally on the party.
 
 SR 1992/109 [r 44B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+### Service: by post in trans-Tasman proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 11 October 2013, by [rule 11](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499147) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+
+</details>
+
+<a id="DLM5678741"></a>
+
+#### 121A When and how documents under rule 102(2)(ca) to be treated as served
+
+(1) Subclauses (2) to (5) apply to a document to be served in a proceeding if—
+
+- (a) the proceeding is one an initiating document for which is to be or has been served on a defendant in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010; and
+- (b) the document is one to be served—
+  - (i) by a party in New Zealand and on a party in Australia; or
+  - (ii) by a party in Australia and on a party in New Zealand.
+
+(2) When a document is served in accordance with [rule 102(2)(ca)](#DLM145602) or [118(a) or (b)](#DLM145634), it is to be treated as served on the earlier of—
+
+- (a) the sixth working day after the day on which it was posted or left at a document exchange; and
+- (b) the day on which it was received.
+
+(3) Subclause (4) applies to a document that is—
+
+- (a) a document in response to a requirement of or under these rules; and
+- (b) served in accordance with [rule 102(2)(ca)](#DLM145602) or [118(a) or (b)](#DLM145634).
+
+(4) The party serving the document is entitled to an extra 5 working days within which to comply with that requirement.
+
+(5) Despite subclause (3), subclause (4) does not apply when a rule requires a document to be served a prescribed number of days before a hearing or other specified event.
+
+(6) This rule does not limit or affect [rule 119(3A)](#DLM145635) (which relates to when a document is transmitted electronically to the fax number or email address of a solicitor in a State or Territory of Australia under [rule 118(c) or (d)](#DLM145634)).
+
+1908 No 89 Schedule 2 [r 6.6(6)–(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.44.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 121A: inserted, on 11 October 2013, by [rule 11](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499147) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+
+</details>
 
 ### Service: In manner specified in agreement
 
@@ -2584,7 +2661,11 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 - (a) [3.44.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—when (service out of New Zealand) allowed without leave:
 - (b) [3.44.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—when (service out of New Zealand) allowed with leave:
+- (ba) [3.44.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—court's discretion whether to assume jurisdiction:
 - (c) [3.44.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—notice to defendant served outside New Zealand.
+- (d) [3.44.29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 6.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—subpart does not apply to service in Australia of documents for or in certain trans-Tasman proceedings.
+
+(2A) Without limiting subclause (1), the necessary modifications to [HCR 6.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) include that the references in it to [HCR 5.49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) are to be read as references to [rule 43](#DLM144710) of these rules (*see*, in particular, rule 43(8) and (9)).
 
 (3) The Acts referred to in subclause (1) are—
 
@@ -2609,6 +2690,9 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 <details><summary>Amendment history</summary>
 
 - Rule 130: replaced, on 1 November 2009, by [rule 10](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374327) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 130(2)(ba): inserted, on 11 October 2013, by [rule 12(1)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499150) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 130(2)(d): inserted, on 11 October 2013, by [rule 12(2)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499150) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 130(2A): inserted, on 11 October 2013, by [rule 12(3)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499150) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
 
@@ -3435,13 +3519,13 @@ In [rules 173A to 173E](#DLM2524725), unless the context otherwise requires, ter
 
 <a id="DLM2524725"></a>
 
-#### 173A Leave to serve New Zealand subpoena on witness in Australia
+#### 173A Leave to serve New Zealand subpoena on witness in Australia: District Courts Rules 2009 apply
 
-Leave to issue a subpoena for service on a witness in Australia must be obtained from the High Court ([section 154](../../../act/public/2006/69-evidence-act-2006.md#DLM394243) of the Evidence Act 2006 and [HCR 9.60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)).
+[DCR 12.4.2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which applies [HCR 9.60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to leave to serve a New Zealand subpoena on a witness in Australia) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
 
 <details><summary>Amendment history</summary>
 
-- Rule 173A: inserted, on 1 November 2009, by [rule 17](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374340) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 173A: replaced, on 11 October 2013, by [rule 13](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499153) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
 
@@ -3473,6 +3557,22 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 
 </details>
 
+<a id="DLM5678760"></a>
+
+#### 173CA Application to set aside New Zealand subpoena
+
+The following DCRs apply, so far as applicable and with all necessary modifications:
+
+- (a) [12.4.3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—application to set aside a New Zealand subpoena:
+- (b) [12.4.3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—service of documents on applicant:
+- (c) [12.4.3C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), which applies [HCR 9.64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—hearing of application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 173CA: inserted, on 11 October 2013, by [rule 14](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499153) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+
+</details>
+
 <a id="DLM2524728"></a>
 
 #### 173D Failure to comply with subpoena
@@ -3487,13 +3587,13 @@ A certificate under [section 161](../../../act/public/2006/69-evidence-act-2006.
 
 <a id="DLM2524729"></a>
 
-#### 173E Evidence and submissions by video link and telephone conference: District Courts Rules 2009 apply
+#### 173E Evidence and submissions by remote appearance medium from Australia: District Courts Rules 2009 apply
 
-[DCR 12.4.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which applies [HCR 9.67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to evidence and submissions by video link and telephone conference) applies, so far as applicable with all necessary modifications, to proceedings in a court.
+[DCR 12.4.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (which applies [HCR 9.67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to evidence and submissions by remote appearance medium from Australia) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
 
 <details><summary>Amendment history</summary>
 
-- Rule 173E: inserted, on 1 November 2009, by [rule 17](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374340) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 173E: replaced, on 11 October 2013, by [rule 15](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499155) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
 
@@ -9197,11 +9297,13 @@ Signature:
 
   You are ordered to bring with you and produce at the same time and place \[*details of documents to be produced*\].
 
-- (3) This order of subpoena is issued by \[*full name*\], the party/lawyer for the party\*, with the leave of the Honourable Justice \[*name*\].
+- (3) This order of subpoena is issued by \[*full name*\], the party/lawyer for the party\*.
 
   |  |
   | --- |
   | \*Select one. |
+
+**Note**: [Section 156(2)](../../../act/public/2006/69-evidence-act-2006.md#DLM394245) of the Evidence Act 2006 of New Zealand allows this order of subpoena to be served in Australia only if it is accompanied by a copy of the order granting leave to serve it, and a statement in the prescribed form (namely, [form G 27](#DLM2526905) of Schedule 1 of the Family Courts Rules 2002) of the rights and obligations of the person served.
 
 Date:
 
@@ -9224,6 +9326,8 @@ Sealed: \[*date*\]
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 25: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 25: amended, on 11 October 2013, by [rule 16(1)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499157) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 25: amended, on 11 October 2013, by [rule 16(2)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499157) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
 
@@ -9238,16 +9342,18 @@ Sealed: \[*date*\]
 **To** \[*name, place of residence, occupation*\]
 
 - (1) You are ordered to produce this subpoena and the documents or things set out in the list below at the Family Court at \[*place, date, time*\].
-- (2) You will comply with this subpoena if you produce the documents and things at a registry of an Australian court that is authorised by the law of the Commonwealth of Australia to receive those documents and things, no later than 7 working days before that date.
-- (3) This order of subpoena is issued by \[*full name*\], the party/lawyer for the party\*, with the leave of the Honourable Justice \[*name*\].
+- (2) You will comply with this subpoena if you produce the documents or things at a registry of an Australian court that is authorised by the law of the Commonwealth of Australia to receive those documents or things, no later than 7 working days before that date.
+- (3) This order of subpoena is issued by \[*full name*\], the party/lawyer for the party\*.
 
   |  |
   | --- |
   | \*Select one. |
 
-###### List of documents and things
+**Note**: [Section 156(2)](../../../act/public/2006/69-evidence-act-2006.md#DLM394245) of the Evidence Act 2006 of New Zealand allows this order of subpoena to be served in Australia only if it is accompanied by a copy of the order granting leave to serve it, and a statement in the prescribed form (namely, [form G 27](#DLM2526905) of Schedule 1 of the Family Courts Rules 2002) of the rights and obligations of the person served.
 
-\[*List documents and things.*\]
+###### List of documents or things
+
+\[*List documents or things.*\]
 
 Date:
 
@@ -9270,6 +9376,10 @@ Sealed: \[*date*\]
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 26: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 26: amended, on 11 October 2013, by [rule 17(1)(a)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499158) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 26: amended, on 11 October 2013, by [rule 17(1)(b)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499158) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 26: amended, on 11 October 2013, by [rule 17(2)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499158) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 26: amended, on 11 October 2013, by [rule 17(3)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499158) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
 
@@ -9294,9 +9404,9 @@ This statement sets out your rights and obligations relating to the subpoena.
 - (1) At the time you are served with this subpoena, or at some other reasonable time before the hearing, you are entitled to be paid allowances and travelling expenses, or given vouchers in respect of those allowances and expenses, that cover your reasonable expenses in complying with this subpoena.
 - (2) You are not required to comply with this subpoena unless those allowances and travelling expenses or vouchers are tendered to you.
 - (3) You are also entitled to be paid for your reasonable expenses in complying with the subpoena in addition to any payment or vouchers tendered to you. You may apply to the Family Court at \[*place*\] in New Zealand for an order specifying that amount.
-- (4) You may apply to the High Court of New Zealand to have the subpoena set aside. If you want to have the subpoena set aside, you should get legal advice as soon as possible.
+- (4) You may apply to the Family Court at \[*place*\] in New Zealand to have the subpoena set aside. If you want to have the subpoena set aside, you should get legal advice as soon as possible.
 - (5) An application to set the subpoena aside can be made and determined without having to go to New Zealand. You are entitled to have Australian solicitors act for you.
-- (6) The High Court of New Zealand may determine the application without a hearing if neither you nor the party who requested the issue of the subpoena requires a hearing. The court may hold a hearing by video link or telephone conference if the court thinks fit. If a party applies to the court for a direction to hear the application by video link or telephone conference, the court is required to hear it by video link or telephone conference.
+- (6) The Family Court at \[*place*\] in New Zealand may determine the application without a hearing if neither you nor the party who requested the issue of the subpoena requires a hearing. The court may hold a hearing by audio link or audiovisual link if the court thinks fit. If a party applies to the court for a direction to hear the application by audio link or audiovisual link, the court is required to hear it by audio link or audiovisual link.
 
 **Note**: *See* “setting subpoena aside” for details of the grounds on which a subpoena may be set aside and the procedure that must be followed.
 
@@ -9304,11 +9414,11 @@ This statement sets out your rights and obligations relating to the subpoena.
 
 - (7) If the subpoena is not set aside, you must comply with it if—
   - (a) when you were served with the subpoena, or at some reasonable time before the time specified for you to comply, you have been paid or tendered allowances and travelling expenses, or offered vouchers in respect of those allowances and expenses, that are sufficient to cover reasonable expenses incurred in complying with this subpoena; and
-  - (b) a copy of the order of the Judge of the High Court of New Zealand granting leave to serve the subpoena was served on you with the subpoena; and
-  - (c) you were served with the subpoena not later than the date specified by the Judge of the High Court who granted leave to serve the subpoena; and
+  - (b) a copy of the order of the Judge of the Family Court at \[*place*\] in New Zealand granting leave to serve the subpoena was served on you with the subpoena; and
+  - (c) you were served with the subpoena not later than the date specified by the Judge of the Family Court who granted leave to serve the subpoena; and
   - (d) any other conditions relating to the service of the subpoena have been complied with; and
   - (e) you are 18 years of age or older.
-- (8) If the subpoena only requires you to produce documents and things, you may comply with the subpoena by producing the documents or things at any registry of an Australian court that is authorised by the law of the Commonwealth of Australia to receive them, not later than 7 working days before the date specified in the subpoena for producing them in the Family Court at \[*place*\] in New Zealand. If you produce the documents or things at a registry of an Australian court, you will be required to produce the subpoena and to pay the cost of sending the documents or things to the Family Court. You are entitled to have the costs of producing the documents and things, and of sending them to the Family Court, paid or tendered to you before you are required to comply with the subpoena.
+- (8) If the subpoena only requires you to produce documents or things, you may comply with the subpoena by producing the documents or things at any registry of an Australian court that is authorised by the law of the Commonwealth of Australia to receive them, not later than 10 days before the date specified in the subpoena for producing them in the Family Court at \[*place*\] in New Zealand. If you produce the documents or things at a registry of an Australian court, you will be required to produce the subpoena and to pay the cost of sending the documents or things to the Family Court. You are entitled to have the costs of producing the documents or things, and of sending them to the Family Court, paid or tendered to you before you are required to comply with the subpoena.
 
 ###### Failure to comply with subpoena
 
@@ -9316,28 +9426,37 @@ This statement sets out your rights and obligations relating to the subpoena.
 
 ###### Setting subpoena aside
 
-- (10) You may apply to the High Court of New Zealand to have this subpoena set aside under [section 160](../../../act/public/2006/69-evidence-act-2006.md#DLM394251) of the Evidence Act 2006 of New Zealand. Section 160 provides that the High Court must set the subpoena aside if—
-  - (a) the subpoena requires the witness to attend at a sitting of a court and the High Court is satisfied that—
+- (10) You may apply to the Family Court at \[*place*\] in New Zealand to have this subpoena set aside under [section 160](../../../act/public/2006/69-evidence-act-2006.md#DLM394251) of the Evidence Act 2006 of New Zealand. Section 160 provides that the Family Court must set the subpoena aside if—
+  - (a) the subpoena requires the witness to attend at a sitting of a court and the Family Court is satisfied that—
     - (i) the witness does not have, and cannot by the exercise of reasonable diligence within the time required for compliance obtain, the necessary travel documents; or
     - (ii) the witness is liable to be detained in New Zealand for the purpose of serving a sentence; or
     - (iii) the witness is liable to prosecution for an offence, or is being prosecuted for an offence, in New Zealand; or
     - (iv) the witness is liable to the imposition of a civil penalty in civil proceedings in New Zealand, not being proceedings for a pecuniary penalty under the [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md#DLM87622); or
   - (b) the witness is subject to a restriction on his or her movements, imposed by law or by order of a court, that would prevent the witness complying with the subpoena.
-- (11) [Section 160](../../../act/public/2006/69-evidence-act-2006.md#DLM394251) further provides that the High Court may set a subpoena aside if it is satisfied that—
+- (11) [Section 160](../../../act/public/2006/69-evidence-act-2006.md#DLM394251) further provides that the Family Court may set a subpoena aside if it is satisfied that—
   - (a) the evidence of the witness could be obtained satisfactorily without significantly greater expense by other means; or
   - (b) compliance with the subpoena would cause hardship or serious inconvenience to the witness; or
   - (c) in the case of a subpoena that requires a witness to produce documents or things, whether or not it also requires the witness to give oral evidence,—
     - (i) the documents or things should not be taken out of Australia; and
     - (ii) satisfactory evidence of the contents of the documents or evidence of the things can be given by other means.
-- (12) An application to set the subpoena aside must be filed in the registry of the High Court of New Zealand in which leave to serve the subpoena was given, together with any affidavit setting out the facts on which you rely.
-- (13) The application and the affidavit may be sent by fax. The fax number of the registry of the court is \[*fax number*\].
-- (14) The application must contain an address for service in New Zealand or Australia and may also state a fax number in New Zealand or Australia to which documents relating to the application may be sent.
-- (15) The Registrar of the High Court of New Zealand will arrange for service of the application and any affidavit.
-- (16) The High Court of New Zealand can decide the application without a hearing if neither you nor the party who requested the issue of the subpoena states that a hearing is required. If there is to be a hearing, the hearing may, if the court thinks fit, be by video link or telephone conference. You may, however, either in your application to set the subpoena aside or within a reasonable time after filing the application, request that the court direct that the hearing be by video link or telephone conference. If you make such a request, the court will direct that the hearing be by video link or telephone conference.
+- (12) An application to set the subpoena aside must be filed in the registry of the Family Court at \[*place*\] in New Zealand, together with any affidavit setting out the facts on which you rely.
+- (13) The application and the affidavit may be sent by fax or email. The fax number and email address of the registry of the court are \[*fax number and email address*\].
+- (14) The application must contain an address for service in New Zealand or Australia and may also state a fax number in New Zealand or Australia or email address to which documents relating to the application may be sent.
+- (15) The Registrar of the Family Court at \[*place*\] in New Zealand will arrange for service of the application and any affidavit.
+- (16) The Family Court at \[*place*\] in New Zealand can decide the application without a hearing if neither you (for example, in the application) nor the party who requested the issue of the subpoena (for example, in a document filed in response to the application) states that a hearing is required. If there is to be a hearing, the hearing may, if the court thinks fit, be by audio link or audiovisual link. You may, however, either in your application to set the subpoena aside or within a reasonable time after filing the application, request that the court direct that the hearing be by audio link or audiovisual link. If you make such a request, the court will direct that the hearing be by audio link or audiovisual link.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 27: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(a)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(b)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(c)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(d)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(e)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(f)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(g)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(h)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Schedule 1 form G 27: amended, on 11 October 2013, by [rule 18(i)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499159) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
 
@@ -9351,7 +9470,7 @@ This statement sets out your rights and obligations relating to the subpoena.
 
 **To** the Federal Court of Australia at \[*place*\]
 
-The Family Court at \[*place*\] in New Zealand certifies that on \[*date*\] the Honourable Justice \[*name*\] gave leave to serve a subpoena, being a subpoena to which [Part 4](../../../act/public/2006/69-evidence-act-2006.md#DLM394208) of the Evidence Act 2006 of New Zealand applies, on \[*name of person subpoenaed*\], and that \[*name of person subpoenaed*\] has failed to comply with the subpoena in that \[*particulars of failure to comply*\].
+The Family Court at \[*place*\] in New Zealand certifies that on \[*date*\] Family Court Judge \[*name*\] gave leave to serve a subpoena, being a subpoena to which [Part 4](../../../act/public/2006/69-evidence-act-2006.md#DLM394208) of the Evidence Act 2006 of New Zealand applies, on \[*name of person subpoenaed*\], and that \[*name of person subpoenaed*\] has failed to comply with the subpoena in that \[*particulars of failure to comply*\].
 
 Date:
 
@@ -9366,6 +9485,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 28: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 28: amended, on 11 October 2013, by [rule 19](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499160) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
 </details>
 
@@ -9373,7 +9493,7 @@ Signature:
 
 ## Schedule 2 Forms for proceedings under Adoption Act 1955
 
-rr 62(2), 241(1)
+rr [62(2)](#DLM144748), [241(1)](#DLM147527)
 
 <a id="DLM2512500"></a>
 
@@ -16058,11 +16178,24 @@ If you wish to marry or enter into a civil union in a country outside New Zealan
 
 If you need help, consult a lawyer in the place where you are immediately. If you intend to employ a lawyer in New Zealand, you should ask about your eligibility for legal aid in this country.
 
+<a id="DLM5499162"></a>
+
+###### Respondents served in Australia under Trans-Tasman Proceedings Act 2010
+
+If you are served in Australia and under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 of New Zealand, this notice is affected by that Act and the information that [section 15](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576335) of that Act requires to be served on you. By virtue of that Act you may, for example,—
+
+- respond to the application by taking steps yourself or by using an Australian lawyer (rather than by instructing a New Zealand lawyer to act for you); and
+- respond within a period that is at least 30 working days after the day on which you were served; and
+- give an address for service that is an address of a place in Australia or New Zealand.
+
+**Note:** An initiating document for a civil proceeding that relates wholly or partly to a matter that, under [sections 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) and [12(2)(a)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576332) of the Trans-Tasman Proceedings Act 2010, is an excluded matter (for example, the dissolution of a marriage) cannot be served in Australia and under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act.
+
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 17 heading: amended, on 1 July 2005, by [rule 37(9)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 17: amended, on 11 October 2013, by [rule 20](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499161) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Schedule 6 form FP 17: amended, on 3 August 2009, by [rule 15(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167032) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Schedule 6 form FP 17: amended, on 1 July 2005, by [rule 37(9)(b)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Schedule 6 form FP 17: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -17894,7 +18027,23 @@ If you need help, consult a lawyer in the place where you are immediately.
 
 If you intend to employ a lawyer in New Zealand, ask about your eligibility for legal aid in this country.
 
+<a id="DLM5499164"></a>
+
+###### Respondents served in Australia under Trans-Tasman Proceedings Act 2010
+
+If you are served in Australia and under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 of New Zealand, this notice is affected by that Act and the information that [section 15](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576335) of that Act requires to be served on you. By virtue of that Act you may, for example,—
+
+- respond to the application by taking steps yourself or by using an Australian lawyer (rather than by instructing a New Zealand lawyer to act for you); and
+- respond within a period that is at least 30 working days after the day on which you were served; and
+- give an address for service that is an address of a place in Australia or New Zealand.
+
 \_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 form FP and TP 2: amended, on 11 October 2013, by [rule 21](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499163) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+
+</details>
 
 <a id="DLM152563"></a>
 
@@ -20431,6 +20580,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499130) (SR 2013/347)
 
 [Family Courts Amendment Rules (No 2) 2013](../2013/300-family-courts-amendment-rules-no-2-2013.md#DLM5350800) (SR 2013/300)
 
