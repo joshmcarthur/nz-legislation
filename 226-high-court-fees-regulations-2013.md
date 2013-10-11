@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # High Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2013-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 September 2013
+**Version as at:** 11 October 2013
 
 Jerry Mateparae, Governor-General
 
@@ -481,6 +481,7 @@ The following regulations are revoked:
 | Searching and accessing court records | Items 55 and 56 |
 | Matters conducted by Registrar | Items 57 and 58 |
 | Law practitioners | Items 59 to 64 |
+| Applications under [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200) | Items 64A and 64B |
 | Matters under [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393) | Items 65 and 66 |
 | Mortgagee sales under [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961) | Item 67 |
 | Admiralty | Items 68 to 70 |
@@ -496,7 +497,7 @@ The following regulations are revoked:
 |  |  |  |  |  |  |
 | *Interlocutory applications* |  | 7 | Filing an exempt interlocutory application (as defined in [regulation 4](#DLM5196107)) |  | no fee |
 |  | 8 |  | Filing an application on notice for summary judgment ([HCR 12.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | no fee |
-|  | 9 |  | Filing any other interlocutory application (unless a different filing fee is prescribed for that application elsewhere in the fees table—*see* items 35(b) and 47) as follows: |  |  |
+|  | 9 |  | Filing any other interlocutory application (unless a different filing fee is prescribed for that application elsewhere in the fees table—*see* items 35(b), 47, 64A, and 64B as follows: |  |  |
 |  |  |  | - (a) application without notice |  | 200 |
 |  |  |  | - (b) application on notice relating to a proceeding to which item 2 or 3 applies |  | 200 |
 |  |  |  | - (c) any other application on notice |  | 500 |
@@ -598,6 +599,11 @@ The following regulations are revoked:
 |  |  | 63 | Filing an application for registration, in respect of admission as a barrister and solicitor, under [section 19](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411300) of the Trans-Tasman Mutual Recognition Act 1997 |  | 120 |
 |  |  | 64 | Issuing a Registrar’s certificate following notice under [section 19](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411300) of the Trans-Tasman Mutual Recognition Act 1997 |  | 50 |
 |  |  |  |  |  |  |
+| *Applications under [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200)* |  | 64A | Filing an application under [section 56](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576389) of the Trans-Tasman Proceedings Act 2010 to register in the court under [subpart 5](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of that Act a registrable Australian judgment |  | 100 |
+|  | 64B |  | Filing either of the following applications: |  | 250 |
+|  |  |  | - (a) an application to set aside registration of an Australian judgment (under[section 61](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576397) of the Trans-Tasman Proceedings Act 2010): |  |  |
+|  |  |  | - (b) an application for a stay of enforcement of a registered Australian judgment (under [section 65](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576401) of the Trans-Tasman Proceedings Act 2010) |  |  |
+|  |  |  |  |  |  |
 | *Matters under [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393)* |  | 65 | Filing an application to enforce a judgment for rates under [section 67](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132727) of the Local Government (Rating) Act 2002 |  | 300 |
 |  | 66 |  | Selling or leasing a rating unit under [section 70](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132731) of the Local Government (Rating) Act 2002 |  | 800 |
 |  |  |  |  |  |  |
@@ -609,8 +615,12 @@ The following regulations are revoked:
 
 <details><summary>Amendment history</summary>
 
+- Schedule note: amended, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
+- Schedule item 9: amended, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
 - Schedule item 17(c): amended, on 16 September 2013, by [regulation 5(1)](388-high-court-fees-amendment-regulations-2013.md#DLM5569218) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
 - Schedule item 19: amended, on 16 September 2013, by [regulation 5(2)](388-high-court-fees-amendment-regulations-2013.md#DLM5569218) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
+- Schedule item 64A: inserted, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
+- Schedule item 64B: inserted, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
 
 </details>
 
@@ -637,3 +647,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [High Court Fees Amendment Regulations 2013](388-high-court-fees-amendment-regulations-2013.md#DLM5569208) (SR 2013/388)
+
+[High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500114) (SR 2013/349)
