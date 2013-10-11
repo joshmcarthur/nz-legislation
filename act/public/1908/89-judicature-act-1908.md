@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2013
+**Version as at:** 11 October 2013
 
 **Assent:** 4 August 1908
 
@@ -2284,6 +2284,32 @@ whether or not any other matter arises for determination; and includes an interl
 
 </details>
 
+<a id="DLM5676353"></a>
+
+#### 56DB Trans-Tasman Proceedings Act 2010 does not affect this Part
+
+This Part is not limited or affected by the [Trans-Tasman Proceedings Act 2010](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200).
+
+<details><summary>Amendment history</summary>
+
+- Section 56DB: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
+<a id="DLM5676354"></a>
+
+#### 56DC Courts (Remote Participation) Act 2010 does not apply to remote appearances under this Part
+
+Nothing in the [Courts (Remote Participation) Act 2010](../2010/94-courts-remote-participation-act-2010.md#DLM2600700) applies to any appearance by video link or telephone conference in accordance with this Part.
+
+2010 No 108 [s 36](../2010/108-trans-tasman-proceedings-act-2010.md#DLM3121611)
+
+<details><summary>Amendment history</summary>
+
+- Section 56DC: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
 <a id="DLM146696"></a>
 
 #### 56E High Court may order New Zealand proceedings to be heard in Australia
@@ -2549,9 +2575,17 @@ has all the privileges and immunities of a witness in the High Court.
 
 has all the privileges and immunities of counsel in the High Court.
 
+(4) A person appearing as a party in an Australian proceeding—
+
+- (a) at a sitting in New Zealand of the Federal Court; or
+- (b) by video link or telephone conference at a sitting in Australia of the Federal Court—
+
+has all the privileges and immunities of a party in a proceeding in the High Court.
+
 <details><summary>Amendment history</summary>
 
 - Section 56Q: inserted, on 1 July 1990, by section 3 of the Judicature Amendment Act 1990 (1990 No 44).
+- Section 56Q(4): inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 
 </details>
 
@@ -3935,7 +3969,7 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 
 **Act** means the [Judicature Act 1908](#DLM144692)
 
-**address for service**, in relation to a party, means the address of a place in New Zealand at which a document may be left for that party, or to which it may be sent by post to that party, under these rules
+**address for service**, in relation to a party, means the address of a place in New Zealand at which a document may be left for that party, or to which it may be sent by post to that party, under these rules or, if the party is a defendant as defined in [section 4(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the address of a place in New Zealand or Australia that, under [section 18](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant's address for service for the proceeding
 
 **appearance** means a document that states a person’s address for service, and is either—
 
@@ -4054,6 +4088,7 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 1.3(1) **address for service**: amended, on 11 October 2013, by [rule 4](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501493) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 rule 1.3(1) **case management conference**: amended, on 4 February 2013, by [rule 4](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894884) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
 
 </details>
@@ -5219,9 +5254,17 @@ A defendant must, within 25 working days after the date of the filing of the thi
 
 (1) A statement of defence by a third party must be filed and served within 25 working days after the date of service of the third party notice.
 
+(1A) Subclause (1) is subject to [rule 6.35](#DLM1818855) (which, unless the court otherwise orders, requires a defendant who has been served out of New Zealand to file a statement of defence within 30 working days from the date of service).
+
 (2) A third party must serve a copy of the third party’s statement of defence on the plaintiff and the defendant.
 
 1908 No 89 Schedule 2 r 158
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 4.14(1A): inserted, on 11 October 2013, by [rule 5](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501495) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1818627"></a>
 
@@ -6294,11 +6337,18 @@ Despite [rule 5.22](#DLM1818729), a notice of proceeding need not be filed, unle
 - (a) an unopposed application under [Part 27](#DLM1819889):
 - (b) an appeal under [Part 20](#DLM1819505):
 - (c) a proceeding commenced by originating application under [Part 18](#DLM1819465), [19](#DLM1819485), or [26](#DLM1819847):
-- (d) an application under [Part 31](#DLM1820005).
+- (d) an application under [Part 31](#DLM1820005):
+- (e) a proceeding, commenced in accordance with the [Trans-Tasman Proceedings Regulations and Rules 2013](../../../secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500300), to register under [subpart 5](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of the Trans-Tasman Proceedings Act 2010 a registrable Australian judgment.
 
 (3) Despite subclause (1), the statement of claim may be filed in any registry of the court if the parties agree, by endorsement on the statement of claim, to the filing of the statement of claim in that registry.
 
 1908 No 89 Schedule 2 r 106
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 5.25(2)(e): inserted, on 11 October 2013, by [rule 6](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501497) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1818734"></a>
 
@@ -6401,12 +6451,61 @@ A party to a proceeding who sues or is sued in a representative capacity must sh
 
 #### 5.36 Authority to file documents
 
-No solicitor may file a document on behalf of a party unless the solicitor is—
+(1) No solicitor may file a document on behalf of a party unless the solicitor is—
 
 - (a) authorised by, or on behalf of, the party to file the document; and
 - (b) the holder of a current practising certificate as a solicitor or as a barrister and solicitor issued under [section 39](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365751) of the Lawyers and Conveyancers Act 2006.
 
+(2) Subclause (1) does not prevent a person from filing a document on behalf of a party if the person is authorised by, or on behalf of, the party to file the document, and—
+
+- (a) is not the holder of a current practising certificate as a barrister or as a barrister and solicitor issued under [section 39(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365751) of the Lawyers and Conveyancers Act 2006; but
+- (b) is allowed to appear for, or to represent, the party, in connection with the proceedings, under [section 27(1)(b)(i) or (ii)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365736) of the Lawyers and Conveyancers Act 2006.
+
+(3) The following rules allow certain Australian solicitors to represent a party by filing certain documents:
+
+- (a) [rule 5.36A](#DLM5675813) (documents in certain trans-Tasman proceedings):
+- (b) [rule 9.62(1)(b)](#DLM1819089) (application to set aside New Zealand subpoena served on witness in Australia).
+
 1908 No 89 Schedule 2 r 41
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 5.36(2): inserted, on 11 October 2013, by [rule 7](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501499) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 5.36(3): inserted, on 11 October 2013, by [rule 7](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501499) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
+
+<a id="DLM5675813"></a>
+
+#### 5.36A Authority of certain Australian solicitors in certain trans-Tasman proceedings
+
+(1) This rule applies to a defendant and a solicitor if the defendant is served with an initiating document in Australia under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 and the solicitor is—
+
+- (a) entitled to practise as a solicitor of a Supreme Court of a State or Territory of Australia; and
+- (b) authorised by, or on behalf of, the defendant to file a document for the defendant in respect of, or in, the proceeding to which the initiating document relates.
+
+(2) The solicitor may file the document if the court has under [section 38](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576364) of the Trans-Tasman Proceedings Act 2010 given the solicitor leave or, as the case requires, he or she is entitled under [section 23(4)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576344) of that Act, to appear remotely in 1 or more hearings relating to the proceeding.
+
+(3) The solicitor may file the document even though the solicitor has neither sought, nor been given, leave under [section 38](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576364) of the Trans-Tasman Proceedings Act 2010 or, as the case requires, he or she has neither made, nor had accepted, a request under [section 23(4)(c)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576344) of that Act, if the document is—
+
+- (a) an appearance or response document (as defined in [section 17(2)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576337) of that Act); or
+- (b) an application under [section 22](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576343) of that Act for a stay of the proceeding; or
+- (c) a request under [section 23(4)(c)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576344) of that Act to appear remotely in a hearing to determine an application under [section 22](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576343) of that Act; or
+- (d) an application for leave under [section 38](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576364) of that Act; or
+- (e) a document related to a document, application, or request in any of paragraphs (a) to (d).
+
+(4) A solicitor who files a document under subclause (3) may, even if not the holder of a current practising certificate as a barrister or as a barrister and solicitor issued under [section 39(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365751) of the Lawyers and Conveyancers Act 2006, be the solicitor on the record under [rule 5.38](#DLM1818711) until—
+
+- (a) the court declines an application by the solicitor for leave under [section 38](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576364) of that Act; or
+- (b) a document to which subclause (3) does not apply is filed in the proceeding by or on behalf of the defendant and, when that document is filed, the court has not given the solicitor leave under [section 38](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576364) of that Act.
+
+(5) Subclause (4) does not enable the solicitor to appear remotely in a hearing relating to the proceeding without leave under [section 38](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576364) of that Act or, as the case requires, without being entitled to do so under [section 23(4)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576344) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 5.36A: inserted, on 11 October 2013, by [rule 8](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502001) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1818746"></a>
 
@@ -6422,9 +6521,15 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 
 (1) The solicitor on the record for a party to a proceeding is the solicitor whose name appears on the memorandum located at the end of the first document filed by the party in accordance with [rule 5.44](#DLM1818754).
 
-(2) This rule is subject to [rule 5.42](#DLM1818751).
+(2) This rule is subject to [rules 5.36A(4)](#DLM5675813) and [5.42](#DLM1818751).
 
 1908 No 89 Schedule 2 r 42
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 5.38(2): amended, on 11 October 2013, by [rule 9](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502003) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1818748"></a>
 
@@ -6604,7 +6709,15 @@ A party’s solicitor may not be accepted as surety for a security that the part
 - (a) the place for filing the statement of defence must be the registry of the court in which the statement of claim was filed or into which it has been transferred:
 - (b) the time within which the statement of defence is required to be filed is 25 working days after the day on which the statement of claim and notice of proceeding are served on the defendant.
 
+(3) Subclause (2)(b) is subject to [rule 6.35](#DLM1818855) (which, unless the court otherwise orders, requires a defendant who has been served out of New Zealand to file a statement of defence within 30 working days from the date of service).
+
 1908 No 89 Schedule 2 rr 122, 129
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 5.47(3): inserted, on 11 October 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502005) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1818762"></a>
 
@@ -6646,6 +6759,8 @@ A party’s solicitor may not be accepted as surety for a security that the part
 
 (7) To the extent that an application under this rule relates to service of process effected outside New Zealand under [rule 6.27](#DLM1818846) or [6.28](#DLM1818848), it must be determined under [rule 6.29](#DLM1818849).
 
+(7A) But both this rule and [rule 6.29](#DLM1818849) are subject to [section 27(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576349) of the Trans-Tasman Proceedings Act 2010, which provides that a New Zealand court cannot stay a civil proceeding before it on forum grounds connected with Australia otherwise than in accordance with [subpart 2](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576342) of Part 2 of that Act.
+
 (8) The court, in exercising its powers under this rule, may do so on any terms and conditions the court thinks just and, in particular, on setting aside the appearance it may extend the time within which the defendant may file and serve a statement of defence and may give any directions that appear necessary regarding any further steps in the proceeding in all respects as though the application were an application for directions under [rule 7.9](#DLM1818866).
 
 (9) If the appearance set aside has been filed in relation to a proceeding in which the plaintiff has applied for judgment under [rule 12.2](#DLM1819197) or [12.3](#DLM1819198), the court—
@@ -6656,6 +6771,12 @@ A party’s solicitor may not be accepted as surety for a security that the part
 - (b) may, under subclause (8), give any other directions that appear necessary regarding any further steps in the proceeding.
 
 1908 No 89 Schedule 2 r 131
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 5.49(7A): inserted, on 11 October 2013, by [rule 11](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502007) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1818764"></a>
 
@@ -6977,7 +7098,8 @@ If no statement of defence has been filed in the District Court, a statement of 
 - (d) if the solicitor for the party or person has, under [rule 5.44(1)(e)](#DLM1818754), specified a post office box address, document exchange box number, fax number, or email address,—
   - (i) by posting the document to that post office box address; or
   - (ii) by leaving the document at a document exchange for direction to that document exchange box number; or
-  - (iii) by transmitting the document electronically to that fax number or email address.
+  - (iii) by transmitting the document electronically to that fax number or email address:
+- (e) if a defendant has been served in Australia under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 with an initiating document for the proceeding, by posting the document to an address for service of the party or person to be served.
 
 (2) In any case not provided for by these rules, service must be effected by the method and at the place the court directs.
 
@@ -6988,6 +7110,7 @@ If no statement of defence has been filed in the District Court, a statement of 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 6.1(1)(d): amended, on 15 May 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933007) of the High Court Amendment Rules 2009 (SR 2009/75).
+- Schedule 2 rule 6.1(1)(e): inserted, on 11 October 2013, by [rule 12](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502009) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -7039,7 +7162,7 @@ A document may be served at an address for service by leaving the document at th
 
 #### 6.6 Service by means of post office box, document exchange, fax, or email
 
-(1) When a document is served on a party or person in accordance with [rule 6.1(d)(i) or (ii)](#DLM1818814), that document must,—
+(1) When a document is served on a party or person in accordance with [rule 6.1(1)(d)(i) or (ii)](#DLM1818814), that document must,—
 
 - (a) if posted to a post office box address, be treated as served on the earlier of—
   - (i) the third working day after the day on which it was posted; or
@@ -7048,7 +7171,7 @@ A document may be served at an address for service by leaving the document at th
   - (i) the second working day after the day on which it was left; or
   - (ii) the day on which it was received.
 
-(2) A document served on a party or person in accordance with [rule 6.1(d)(iii)](#DLM1818814) must—
+(2) A document served on a party or person in accordance with [rule 6.1(1)(d)(iii)](#DLM1818814) must—
 
 - (a) be treated as dispatched at the time the electronic communication first enters an information system outside the control of its originator; and
 - (b) be treated as received,—
@@ -7064,7 +7187,43 @@ A document may be served at an address for service by leaving the document at th
 
 (5) In this rule, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
 
+(6) Subclauses (7) to (11) apply to a document to be served in a proceeding if—
+
+- (a) the proceeding is one an initiating document for which is to be or has been served on a defendant in Australia under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010; and
+- (b) the document is one to be served—
+  - (i) by a party in New Zealand and on a party in Australia; or
+  - (ii) by a party in Australia and on a party in New Zealand.
+
+(7) Despite subclause (1), when a document is served in accordance with [rule 6.1(1)(d)(i) or (ii) or (e)](#DLM1818814), it is to be treated as served on the earlier of—
+
+- (a) the sixth working day after the day on which it was posted; and
+- (b) the day on which it was received.
+
+(8) Subclause (9) applies to a document that is—
+
+- (a) a document in response to a requirement of or under these rules; and
+- (b) served in accordance with [rule 6.1(1)(d)(i) or (ii) or (e)](#DLM1818814).
+
+(9) The party serving the document is entitled to an extra 5 working days within which to comply with that requirement.
+
+(10) Despite subclause (8), subclause (9) does not apply when a rule requires a document to be served a prescribed number of days before a hearing or other specified event.
+
+(11) Despite subclause (3), when a document is, under [rule 6.1(1)(d)(iii)](#DLM1818814), transmitted electronically to the fax number or email address of a solicitor in a State or Territory of Australia at a time later than 5 pm in that State or Territory, it is to be treated as having been served on the first subsequent working day.
+
 1908 No 89 Schedule 2 r 206A
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 6.6(1): amended, on 11 October 2013, by [rule 13(1)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 6.6(2): amended, on 11 October 2013, by [rule 13(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 6.6(6): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 6.6(7): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 6.6(8): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 6.6(9): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 6.6(10): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 6.6(11): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1818821"></a>
 
@@ -7156,6 +7315,56 @@ A document may be personally served by leaving the document with the person to b
 - (b) has a place or places of business in New Zealand.
 
 1908 No 89 Schedule 2 r 199
+
+<a id="DLM5675877"></a>
+
+#### 6.13A Personal service on Australian corporations, partnerships, and attorneys
+
+A document in a proceeding in which an initiating document is to be or has been served on a defendant under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 may be served in Australia—
+
+- (a) on a company registered in Australia under the Corporations Act 2001 (Aust) in the same way as if it were a company to which [section 387](../1993/105-companies-act-1993.md#DLM323270) of the Companies Act 1993 applies:
+- (b) on a corporation incorporated in Australia (other than a company specified in paragraph (a)) in the same way as if it were a corporation to which [rule 6.12(2)](#DLM1818827) applies:
+- (c) on a partnership, or on a person carrying on business in the name of a firm apparently consisting of more than 1 person, by serving it in accordance with [rule 6.11](#DLM1818825) either on any partner or on that person, or—
+  - (i) on any person appearing to have control of the business of the partnership or apparent partnership; and
+  - (ii) at the principal place in Australia of the business of the partnership or apparent partnership:
+- (d) on a person who is out of Australia and New Zealand by serving, in accordance with [rule 6.11](#DLM1818825), an attorney or agent of that person in Australia if the attorney or agent is authorised—
+  - (i) to transact that person's affairs generally and to defend proceedings; or
+  - (ii) to transact the person's affairs in respect of the subject matter of the proceeding and to defend the particular proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 6.13A: inserted, on 11 October 2013, by [rule 14](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502013) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
+
+<a id="DLM5675878"></a>
+
+#### 6.13B Personal service in Australia on foreign corporations
+
+(1) A document in a proceeding in which an initiating document is to be or has been served on a defendant under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 may be served in Australia—
+
+- (a) on a foreign company registered under section 601CE of the Corporations Act 2001 (Aust) as follows:
+  - (i) by delivery to a person named in the register kept for the purposes of Division 2 of Part 5B.2 of that Act as a director of the foreign company and who is resident in Australia; or
+  - (ii) by delivery to a person named in that register as being authorised to accept service in Australia of documents on behalf of the foreign company; or
+  - (iii) by delivery to an employee of the foreign company at the foreign company's place of business in Australia or, if the foreign company has more than 1 place of business in Australia, at the foreign company's principal place of business in Australia; or
+  - (iv) by serving it in accordance with any directions as to service given by the court having jurisdiction in the proceeding; or
+  - (v) in accordance with an agreement made with the foreign company:
+- (b) on a foreign corporation of the kind specified in subclause (2) by serving it in accordance with [rule 6.11](#DLM1818825)—
+  - (i) on a person appearing to have control of the business of that corporation; and
+  - (ii) at the principal place of business of that corporation in Australia.
+
+(2) Subclause (1)(b) applies to a foreign corporation that—
+
+- (a) is not a foreign company registered under section 601CE of the Corporations Act 2001 (Aust); and
+- (b) is incorporated but not in Australia and not in New Zealand; and
+- (c) has a place of business in Australia; and
+- (d) does not have a place of business in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 6.13B: inserted, on 11 October 2013, by [rule 14](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502013) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1818829"></a>
 
@@ -7483,6 +7692,18 @@ If a defendant is to be served out of New Zealand, the memorandum required by [r
 Except when the court otherwise orders, a defendant who has been served out of New Zealand must file a statement of defence or appearance within 30 working days from the date of service.
 
 1908 No 89 Schedule 2 r 225
+
+<a id="DLM5675890"></a>
+
+#### 6.36 Subpart does not apply to service in Australia of documents for or in certain trans-Tasman proceedings
+
+This subpart (which contains rules on service out of New Zealand) does not apply to service in Australia of an initiating document for, or of any other document to be served in or for, a proceeding an initiating document for which may be served in Australia under [subpart 1](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576331) of Part 2 of the Trans-Tasman Proceedings Act 2010.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 6.36: inserted, on 11 October 2013, by [rule 15](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502015) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1818856"></a>
 
@@ -8906,6 +9127,14 @@ When an application is made under [rule 7.69](#DLM1818935), a Judge may give any
 (4) Before making an order under this rule, the court must be satisfied that there is a real connecting link between the subject matter of the interim relief and the territorial jurisdiction of the court.
 
 (5) An order under subclause (1) must not be inconsistent with interim relief granted in the overseas proceedings by the court outside New Zealand.
+
+(6) This rule does not apply to a civil proceeding commenced or to be commenced in an Australian court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 7.81(6): inserted, on 11 October 2013, by [rule 16](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502017) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1818953"></a>
 
@@ -10828,7 +11057,7 @@ In [rules 9.59 to 9.67](#DLM1819086), unless the context otherwise requires, ter
 
 - (a) the name, occupation, and residential address of the witness:
 - (b) proof that the witness has attained the age of 18 years:
-- (c) if the subpoena requires the witness to testify and to attend at the New Zealand court, whether consideration has been given to requiring the witness to testify from Australia by video link or telephone conference and the reason it is not considered appropriate that the witness do so:
+- (c) if the subpoena requires the witness to testify and to attend at the New Zealand court, whether consideration has been given to requiring the witness to testify from Australia by remote appearance medium and the reason it is not considered appropriate that the witness do so:
 - (d) the latest date proposed for service of the subpoena:
 - (e) if the subpoena requires the witness to attend at the New Zealand court or at any other place,—
   - (i) the availability of suitable means of transport to enable the witness to comply with the subpoena:
@@ -10847,6 +11076,7 @@ In [rules 9.59 to 9.67](#DLM1819086), unless the context otherwise requires, ter
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 rule 9.60(2)(c): amended, on 11 October 2013, by [rule 17](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502019) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 rule 9.60(5): amended, on 12 June 2009, by [rule 5](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034214) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
@@ -10866,9 +11096,12 @@ Every statement that, in accordance with [section 156](../2006/69-evidence-act-2
 (1) An application to set aside a New Zealand subpoena served on a witness in Australia may be filed by—
 
 - (a) a person who is entitled to file documents under these rules; or
-- (b) a person who is entitled to practise as a solicitor of a Supreme Court of a State or Territory of Australia and who is in practice on his or her own account or as a principal in a firm of solicitors.
+- (b) a person who is entitled to practise as a solicitor of a Supreme Court of a State or Territory of Australia.
 
-(2) The application may be filed by sending it by fax to the registry of the High Court in which leave to serve the subpoena was given.
+(2) The application—
+
+- (a) may state (for the purposes of [rule 9.64(1)](#DLM1819091)) that a hearing is required to determine the application; and
+- (b) may be filed by sending it by fax or email to the registry of the relevant court in which leave to serve the subpoena was given.
 
 (3) Every application must be made by way of interlocutory application.
 
@@ -10879,12 +11112,20 @@ Every statement that, in accordance with [section 156](../2006/69-evidence-act-2
 - (a) must state an address in New Zealand or Australia that is the applicant’s address for service:
 - (b) may state a fax number in New Zealand or Australia to which documents relating to the application may be sent to the applicant.
 
-(6) If the application is filed by fax, the Registrar—
+(6) If the application is filed by fax or email, the Registrar—
 
-- (a) must send by fax to the applicant or the applicant’s solicitor, as the case may be, an acknowledgement that the application has been received:
-- (b) may, if the application is not clear or legible, require the applicant or the applicant’s solicitor, as the case may be, to transmit the application by fax again.
+- (a) must send by fax or email to the applicant or the applicant’s solicitor, as the case may be, an acknowledgement that the application has been received:
+- (b) may, if the application is not clear or legible, require the applicant or the applicant’s solicitor, as the case may be, to transmit the application by fax or email again.
 
 1908 No 89 Schedule 2 r 502E
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 9.62(1)(b): amended, on 11 October 2013, by [rule 18(1)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502048) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 9.62(2): replaced, on 11 October 2013, by [rule 18(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502048) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 9.62(6): replaced, on 11 October 2013, by [rule 18(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502048) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1819090"></a>
 
@@ -10892,8 +11133,13 @@ Every statement that, in accordance with [section 156](../2006/69-evidence-act-2
 
 (1) A document relating to an application to set aside a New Zealand subpoena may be served on the applicant by—
 
-- (a) leaving it at the address for service of the applicant stated in the application; or
+- (a) leaving it at, or posting it to, the address for service of the applicant stated in the application; or
 - (b) if a fax number is stated in the application, sending it by fax to that number.
+
+(1A) If a document relating to the application is served on the applicant by post in accordance with subclause (1)(a), it is to be treated as having been served on the earlier of—
+
+- (a) the sixth working day after the day on which it was posted; and
+- (b) the day on which it was received.
 
 (2) If a document relating to the application is served on the applicant by fax, the document must, subject to subclauses (3) and (4), be treated as having been served on the day on which it was sent.
 
@@ -10903,17 +11149,31 @@ Every statement that, in accordance with [section 156](../2006/69-evidence-act-2
 
 1908 No 89 Schedule 2 r 502F
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 9.63(1)(a): amended, on 11 October 2013, by [rule 19(1)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502049) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 9.63(1A): inserted, on 11 October 2013, by [rule 19(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502049) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
+
 <a id="DLM1819091"></a>
 
 #### 9.64 Hearing of application
 
 (1) Despite any other rule, if neither the applicant for an order to set aside a New Zealand subpoena nor the person at whose request the subpoena was issued states that a hearing is required, the court may determine an application to set the subpoena aside without a hearing.
 
-(2) For the purposes of determining an application, the court may, if it thinks fit, hold a hearing by video link or telephone conference under [section 168](../2006/69-evidence-act-2006.md#DLM394263) of the Evidence Act 2006.
+(2) For the purposes of determining an application, the court may, if it thinks fit, hold a hearing by remote appearance medium under [section 168](../2006/69-evidence-act-2006.md#DLM394263) of the Evidence Act 2006.
 
-(3) Subject to the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462), the court must hold a hearing by video link or telephone conference if the applicant requests, either in the application or within a reasonable time after the filing of the application, that a hearing be held by video link or telephone conference.
+(3) Subject to the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462), the court must hold a hearing by remote appearance medium if the applicant requests, either in the application or within a reasonable time after the filing of the application, that a hearing be held by remote appearance medium.
 
 1908 No 89 Schedule 2 r 502G
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 9.64(2): amended, on 11 October 2013, by [rule 20](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502050) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 9.64(3): amended, on 11 October 2013, by [rule 20](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502050) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1819092"></a>
 
@@ -10939,15 +11199,15 @@ A certificate under [section 161](../2006/69-evidence-act-2006.md#DLM394252) of 
 
 <a id="DLM1819094"></a>
 
-#### 9.67 Evidence and submissions by video link and telephone conference
+#### 9.67 Evidence and submissions by remote appearance medium from Australia
 
-(1) An application under [section 168](../2006/69-evidence-act-2006.md#DLM394263) of the Evidence Act 2006 for a direction that evidence be given from Australia or submissions be made from Australia by video link or telephone conference may be made without notice. Except in the case of an application under [section 160](../2006/69-evidence-act-2006.md#DLM394251) of that Act, the application must be accompanied by an affidavit containing the following matters:
+(1) An application under [section 168](../2006/69-evidence-act-2006.md#DLM394263) of the Evidence Act 2006 for a direction that evidence be given from Australia or submissions be made from Australia by remote appearance medium may be made without notice. Except in the case of an application under [section 160](../2006/69-evidence-act-2006.md#DLM394251) of that Act, the application must be accompanied by an affidavit stating—
 
 - (a) the nature of the evidence or the submissions:
 - (b) the place in Australia from which the evidence is to be given or the submissions are to be made:
-- (c) if it is proposed that evidence be given or submissions be made by video link, particulars of the video link facilities available at the courtroom or other place where the court is to sit in New Zealand and at the place where the evidence is to be given or the submissions are to be made in Australia:
-- (d) if it is proposed that evidence be given or submissions be made by telephone conference, particulars of the telephone conference facilities available at the courtroom or other place where the court is to sit in New Zealand and at the place where the evidence is to be given or the submissions are to be made in Australia:
-- (e) in a case where evidence is proposed to be given, an estimate of the time the examination of the witness will take:
+- (c) if it is proposed that evidence be given or submissions be made by audiovisual link, particulars of the audiovisual link facilities available at the courtroom or other place where the court is to sit in New Zealand and at the place where the evidence is to be given or the submissions are to be made in Australia:
+- (d) if it is proposed that evidence be given or submissions be made by audio link, particulars of the audio link facilities available at the courtroom or other place where the court is to sit in New Zealand and at the place where the evidence is to be given or the submissions are to be made in Australia:
+- (e) in a case where evidence is proposed to be given, an estimate of the time the evidence will take:
 - (f) whether issues of character or credibility are likely to be raised:
 - (g) in a case in which submissions are proposed to be made, an estimate of the time required to make the submissions.
 
@@ -10955,13 +11215,19 @@ A certificate under [section 161](../2006/69-evidence-act-2006.md#DLM394252) of 
 
 (3) Without limiting subclause (2), the court may—
 
-- (a) direct that the evidence be given or the submissions be made at an Australian Court or at another place in Australia:
-- (b) request that an officer of an Australian Court or other person approved by the Judge be present to assist in the transmission of evidence or submissions, and in particular to—
-  - (i) introduce witnesses giving evidence or a barrister or solicitor, or both, making submissions:
+- (a) direct that the evidence be given or the submissions be made at an Australian court or at another place in Australia:
+- (b) request that an officer of an Australian court or other person approved by the Judge be present to assist in the transmission of evidence or submissions, and in particular to—
+  - (i) introduce witnesses giving evidence or a barrister or solicitor (or both) making submissions:
   - (ii) assist with the administration of oaths:
   - (iii) assist with the implementation of any directions or requests given or made by the Judge hearing the evidence or submissions.
 
-1908 No 89 Schedule 2 r 502J
+(4) In this rule, **evidence** includes the related examination of a person giving evidence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 9.67: replaced, on 11 October 2013, by [rule 21](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502051) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1819095"></a>
 
@@ -12107,6 +12373,8 @@ The court may give judgment on the issue of liability, and direct a trial of the
 
 (2) An application by a plaintiff may be made either at the time the statement of claim is served on the defendant, or later with the leave of the court.
 
+(2A) If an application by a plaintiff is made at the time that the statement of claim is served on the defendant in Australia under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010, the hearing date allocated (under [rule 7.33](#DLM1818892)) for the application must be after the period (under [section 17(1)(a) or (b)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576337) of that Act) within which the defendant may file an appearance or response document.
+
 (3) An application by a defendant may be made either at the time the statement of defence is served on the plaintiff, or later with the leave of the court.
 
 (4) The party making the application must file and serve on the other party the following documents:
@@ -12125,6 +12393,12 @@ The court may give judgment on the issue of liability, and direct a trial of the
 - (c) if given by or on behalf of the defendant, must show why none of the causes of action in the plaintiff’s statement of claim can succeed.
 
 1908 No 89 Schedule 2 r 138
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 12.4(2A): inserted, on 11 October 2013, by [rule 22](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502023) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1819200"></a>
 
@@ -16970,178 +17244,163 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 ### Subpart 3 Enforcement of certain judgments and orders of Federal Court of Australia
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 23 subpart 3: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
+
 <a id="DLM1819668"></a>
 
 #### 23.26 Interpretation
 
-(1) In this subpart, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**Act** means the [Reciprocal Enforcement of Judgments Act 1934](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216422)
+- Schedule 2 rule 23.26: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
-**Federal Court** means the Federal Court of Australia
-
-**general rules** means all the rules in these rules except this subpart
-
-**judgment creditor** means the person in whose favour a judgment, order, or injunction was given, made, or granted in a specified proceeding; and includes any person in whom the rights under it have become vested by succession, assignment, or otherwise
-
-**judgment debtor** means the person against whom a judgment, order, or injunction was given, made, or granted in a specified proceeding; and includes any person against whom it is enforceable under the law of the Commonwealth of Australia or any State or Territory of Australia.
-
-(2) In this subpart, unless the context otherwise requires, expressions not defined in this subpart but defined in [Part 1A](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216492) of the Act have the meanings so defined.
-
-1908 No 89 Schedule 2 r 751
+</details>
 
 <a id="DLM1819679"></a>
 
 #### 23.27 Scope
 
-This subpart applies to judgments, orders, and injunctions given, made, or granted in specified proceedings.
+<details><summary>Amendment history</summary>
 
-1908 No 89 Schedule 2 r 752
+- Schedule 2 rule 23.27: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1819680"></a>
 
 #### 23.28 Application of other Parts
 
-The general rules, except [subpart 1](#DLM1819632) of this Part, apply unless those rules are modified by or are inconsistent with this subpart.
+<details><summary>Amendment history</summary>
 
-1908 No 89 Schedule 2 r 753
+- Schedule 2 rule 23.28: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1819681"></a>
 
 #### 23.29 Method of application
 
-(1) An application for an order that a judgment, order, or injunction to which this Part applies be registered under [section 8D](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216706) of the Act must be made by originating application under [Part 19](#DLM1819485), and the provisions of Part 19 apply unless they are modified by or inconsistent with this subpart.
+<details><summary>Amendment history</summary>
 
-(2) Every application under subclause (1) must be accompanied by a copy of the judgment, order, or injunction certified by the Federal Court to be a true copy or by a legible facsimile of that certified copy.
+- Schedule 2 rule 23.29: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
-(3) An application under subclause (1) may be made without notice.
+</details>
 
-(4) If a facsimile of a certified copy of a judgment, order, or injunction to which this subpart applies accompanies the application, the application must be supported by an affidavit of the judgment creditor, if that person is present in New Zealand, or, if not, by that person’s solicitor in New Zealand.
-
-(5) The affidavit must state that the person making it has been advised by—
-
-- (a) the Federal Court; or
-- (b) a barrister or solicitor, or both, being a person entitled to practise in Australia before the Federal Court in all proceedings in respect of which that court has jurisdiction and who also practised in relation to the proceeding in which the judgment or order or injunction appears to have been made or given or granted,—
-
-that the Federal Court gave the judgment, issued the order, or granted the injunction.
-
-1908 No 89 Schedule 2 r 754
+*\[Repealed\]*
 
 <a id="DLM1819682"></a>
 
 #### 23.30 Title of proceeding
 
-The heading to an application under [rule 23.29](#DLM1819681) must include a reference to [Part 1A](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216492) of the Act and include—
+<details><summary>Amendment history</summary>
 
-- (a) a reference to the judgment, order, or injunction; and
-- (b) the names of the judgment creditor and the judgment debtor.
+- Schedule 2 rule 23.30: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
-1908 No 89 Schedule 2 r 755
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1819683"></a>
 
 #### 23.31 Place of filing
 
-Every application for an order that a judgment, order, or injunction to which this subpart applies be registered must be filed in the registry of the court determined as follows:
+<details><summary>Amendment history</summary>
 
-- (a) if the judgment debtor is resident or the judgment debtor’s principal place of business is in New Zealand, whichever of the registries of the court at Auckland, Wellington, or Christchurch is nearest to the residence or principal place of business of the judgment debtor (or, if there are 2 or more judgment debtors, the first named of them):
-- (b) if no judgment debtor is resident or no judgment debtor’s principal place of business is in New Zealand, whichever of those registries the plaintiff selects:
-- (c) despite paragraphs (a) and (b), if the Crown is the judgment debtor, the court at Wellington.
+- Schedule 2 rule 23.31: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
-1908 No 89 Schedule 2 r 756
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1819684"></a>
 
 #### 23.32 Evidence of exchange rates and interest
 
-If a judgment or order for the payment of a sum of money in Australian currency is to be registered, the application must be supported by an affidavit stating,—
+<details><summary>Amendment history</summary>
 
-- (a) if the application does not state that the judgment creditor wishes the judgment to be registered in Australian currency,—
-  - (i) the rate of exchange prevailing on the day of the application between New Zealand currency and Australian currency:
-  - (ii) the amount that the sum payable under the judgment or order represents in New Zealand currency so calculated:
-- (b) the rate of interest (if any) carried by the judgment or order:
-- (c) the amount of interest that, under Australian law, will have become due and payable under the judgment or order up to the time of the application, expressed,—
-  - (i) if the application does not state that the judgment creditor wishes the judgment to be registered in Australian currency, in New Zealand currency calculated under paragraph (a)(i):
-  - (ii) if the application states that the judgment is to be registered in Australian currency, in Australian currency.
+- Schedule 2 rule 23.32: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
-1908 No 89 Schedule 2 r 757
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1819685"></a>
 
 #### 23.33 Method of registration
 
-(1) The registration under [section 8D](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216706) of the Act of every judgment, order, or injunction to which this subpart applies must be effected by entry of particulars in an appropriate record book kept by the Registrar.
+<details><summary>Amendment history</summary>
 
-(2) The record book must contain—
+- Schedule 2 rule 23.33: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
-- (a) the date of the order for registration:
-- (b) the name, title, and trade or business of the judgment creditor and the judgment debtor respectively:
-- (c) the usual or last known place of abode or business of the judgment creditor and judgment debtor respectively:
-- (d) in any case where a sum of money is payable under a judgment or order,—
-  - (i) the sum payable under the judgment or order, expressed,—
-    - (A) if the application states that the judgment creditor so wishes, in Australian currency; or
-    - (B) in any other case, as if it were for an equivalent amount in New Zealand currency based on the rate of exchange prevailing on the day of the application for registration; and
-  - (ii) the interest, if any, up to the time of registration, for which the judgment or order is registered:
-- (e) in the case of an order or injunction, the terms of the order or injunction:
-- (f) the costs allowed of and incidental to registration:
-- (g) in the case of a judgment or order, the particulars of any enforcement issued.
+</details>
 
-1908 No 89 Schedule 2 r 758
+*\[Repealed\]*
 
 <a id="DLM1819686"></a>
 
 #### 23.34 Notice of registration
 
-(1) Notice in writing of the registration of a judgment, order, or injunction to which this subpart applies must be served on the judgment debtor.
+<details><summary>Amendment history</summary>
 
-(2) The notice must be served personally in accordance with the general rules unless some other method of service is ordered by the court.
+- Schedule 2 rule 23.34: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
-(3) If the judgment debtor is out of New Zealand, the notice may, notwithstanding [rule 6.28](#DLM1818848), be served on the judgment debtor without the leave of the court.
+</details>
 
-1908 No 89 Schedule 2 r 759
+*\[Repealed\]*
 
 <a id="DLM1819687"></a>
 
 #### 23.35 Contents of notice of registration
 
-The notice of registration must state—
+<details><summary>Amendment history</summary>
 
-- (a) full particulars of—
-  - (i) the judgment, order, or injunction; and
-  - (ii) the order for registration; and
-- (b) whether the notice is issued by the judgment creditor or by a solicitor on behalf of that person; and
-- (c) an address for service; and
-- (d) the right of the judgment debtor to apply to the court under [section 8E](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216710) of the Act on the grounds set out in that section to have the registration set aside or to apply to the court under [section 8G](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216714) of the Act on the grounds set out in that section for a stay of execution.
+- Schedule 2 rule 23.35: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
-1908 No 89 Schedule 2 r 760
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1819688"></a>
 
 #### 23.36 Service of copy of judgment, order, or injunction
 
-When a judgment, order, or injunction to which this subpart applies is registered, a copy of the judgment, order, or injunction, or a legible facsimile or electronic version of it, or a legible copy of that facsimile or electronic version, must be served on the judgment debtor either with the notice of registration or separately.
+<details><summary>Amendment history</summary>
 
-1908 No 89 Schedule 2 r 761
+- Schedule 2 rule 23.36: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1819689"></a>
 
 #### 23.37 Copy of judgment, order, or injunction to be filed if facsimile produced
 
-(1) If a judgment, order, or injunction to which this subpart applies has been registered on the production of a facsimile or electronic version of it, the applicant must file the copy from which the facsimile or electronic version was made not later than 5 working days after the making of the order.
+<details><summary>Amendment history</summary>
 
-(2) Except with the leave of the court, no proceedings for the enforcement of the judgment or the order or injunction may be commenced before the copy is filed.
+- Schedule 2 rule 23.37: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
-1908 No 89 Schedule 2 r 762
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1819690"></a>
 
 #### 23.38 Application to set aside registration or for stay of enforcement
 
-(1) An application to set aside the registration of a judgment, order, or injunction to which this subpart applies or an application for a stay of enforcement of such a judgment, order, or injunction must be made by interlocutory application.
+<details><summary>Amendment history</summary>
 
-(2) The court may direct that an issue between the judgment creditor and the judgment debtor be stated and tried and may give such directions in relation to the trial as are necessary.
+- Schedule 2 rule 23.38: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
-1908 No 89 Schedule 2 r 763
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1819691"></a>
 
@@ -20390,9 +20649,15 @@ The Registrar at the registry at which a document or thing is produced in compli
 (3) A copy of the judgment, order, or injunction must be—
 
 - (a) sealed with the seal of the court; and
-- (b) certified to be a true copy of a judgment, order, or injunction given, made, or issued in a New Zealand proceeding within the meaning of [section 56D](#DLM146688) of the Act and section 32B of the Federal Court of Australia Act 1976.
+- (b) certified to be a true copy of a judgment, order, or injunction given, made, or issued in a New Zealand proceeding within the meaning of [section 56D](#DLM146688) of the Act or an NZ market proceeding within the meaning of section 4 of the Trans-Tasman Proceedings Act 2010 (Aust).
 
 1908 No 89 Schedule 2 r 446ZB
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 28.11(3)(b): amended, on 11 October 2013, by [rule 24](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502027) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1819973"></a>
 
@@ -21743,9 +22008,13 @@ And \[*full name, place of residence, occupation*\]
 | --- |
 | \*Select one. |
 
-**This document notifies you that** you must file in this registry of the court a statement of defence to the plaintiff's claim (a copy of which is served with this notice). You must do this within 25 working days after the date on which you have been served with this notice. If you do not, the plaintiff may at once proceed to judgment on the plaintiff's claim, and judgment may be given in your absence.
+**This document notifies you that** you must file in this registry of the court a statement of defence to the plaintiff's claim (a copy of which is served with this notice). You must do this within 25\* working days after the date on which you have been served with this notice. If you do not, the plaintiff may at once proceed to judgment on the plaintiff's claim, and judgment may be given in your absence.
 
 If a trial of the proceeding is necessary, it will be held in this court at \[*place*\] at a time to be fixed by the court.
+
+|  |
+| --- |
+| *\*Substitute “30”, in accordance with [rules 5.47(3)](#DLM1818761) and [6.35](#DLM1818855), if this notice is served out of New Zealand.* |
 
 Date:
 
@@ -21786,6 +22055,8 @@ Date:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Schedule 1 form G 2: replaced, on 4 February 2013, by [rule 18](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894859) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 Schedule 1 form G 2: amended, on 11 October 2013, by [rule 25(1)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502053) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 2: amended, on 11 October 2013, by [rule 25(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502053) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -22383,7 +22654,7 @@ Signature:
 | --- |
 | \*Select one. |
 
-*Add the following notice if the defendant is to be served overseas.*
+*Add the following notice if the defendant is to be served overseas (other than in Australia and under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010). If the defendant is to be served in Australia and under section 13 of the Trans-Tasman Proceedings Act 2010, do not use the following notice, but use instead the information that [section 15](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576335) of that Act requires to be served on the defendant (see [form 1](../../../secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500338) of the Schedule of the Trans-Tasman Regulations and Rules 2013).*
 
 ###### Notice to defendant served overseas
 
@@ -22411,6 +22682,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Schedule 1 form G 13: amended, on 11 October 2013, by [rule 26](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502029) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 Schedule 1 form G 13: amended, on 1 July 2013, pursuant to [rule 8](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192055) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 
 </details>
@@ -22443,9 +22715,13 @@ Signature:
 
 ###### Can I dispute the claims made against the defendant and me?
 
-- (3) Yes. If you want to dispute the plaintiff’s claim against the defendant or the defendant’s claim against you, you must, within 25 working days after the day on which you are served with this notice,—
+- (3) Yes. If you want to dispute the plaintiff’s claim against the defendant or the defendant’s claim against you, you must, within 25\* working days after the day on which you are served with this notice,—
   - (a) file in the registry of this court at \[*place*\] a statement of your defence to the plaintiff’s claim or the defendant’s claim, or both, as the case may be; and
   - (b) serve a copy of that statement of defence on the plaintiff and the defendant and on the other parties to the proceeding.
+
+  |  |
+  | --- |
+  | *\*Substitute “30”, in accordance with [rules 4.14(1A)](#DLM1818626) and [6.35](#DLM1818855), if this notice is served out of New Zealand.* |
 
 ###### What if I fail to dispute the claims?
 
@@ -22476,7 +22752,8 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form G 14: amended, on 1 July 2013, by [rule 9](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192056) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+- Schedule 2 Schedule 1 form G 14: amended, on 11 October 2013, by [rule 27(1)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502055) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 14: amended, on 11 October 2013, by [rule 27(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502055) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -22968,11 +23245,13 @@ Signature:
 - (1) You are ordered to attend \[*place of court or, if witness is required to attend at a place other than the High Court, that other place*\] on \[*date, time*\] and on each subsequent day until you are discharged from attendance to give evidence on behalf of the \[*party*\] in this proceeding.
 - (2) *Omit this paragraph if it does not apply.*
 - You are ordered to bring with you and produce at the same time and place \[*details of documents and things to be produced*\].
-- (3) This order of subpoena is issued by \[*full name*\], the party/solicitor for the party\*, with the leave of the Honourable Justice \[*name*\].
+- (3) This order of subpoena is issued by \[*full name*\], the party/solicitor for the party\*.
 
   |  |
   | --- |
   | \*Select one. |
+
+**Note**: [Section 156(2)](../2006/69-evidence-act-2006.md#DLM394245) of the Evidence Act 2006 of New Zealand allows this order of subpoena to be served in Australia only if it is accompanied by a copy of the order granting leave to serve it, and a statement in the prescribed form of the rights and obligations of the person served.
 
 Date:
 
@@ -22992,6 +23271,8 @@ Fax:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Schedule 1 form G 26: amended, on 11 October 2013, by [rule 28(1)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502021) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 26: amended, on 11 October 2013, by [rule 28(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502021) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 Schedule 1 form G 26: amended, on 1 July 2013, by [rule 14](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192061) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 
 </details>
@@ -23004,17 +23285,19 @@ Fax:
 
 **To** \[*name, place of residence, occupation*\]
 
-- (1) You are ordered to produce this subpoena and the documents and things set out in the list below at the High Court of New Zealand at \[*place, date, time*\].
-- (2) You will comply with this subpoena if you produce the documents and things at a registry of an Australian court that is authorised by the law of the Commonwealth of Australia to receive those documents and things, no later than 7 working days before that date.
-- (3) This order of subpoena is issued by \[*full name*\], the party/solicitor for the party\*, with the leave of the Honourable Justice \[*name*\].
+- (1) You are ordered to produce this subpoena and the documents or things set out in the list below at the High Court of New Zealand at \[*place, date, time*\].
+- (2) You will comply with this subpoena if you produce the documents or things at a registry of an Australian court that is authorised by the law of the Commonwealth of Australia to receive those documents or things, no later than 7 working days before that date.
+- (3) This order of subpoena is issued by \[*full name*\], the party/solicitor for the party\*.
 
   |  |
   | --- |
   | \*Select one. |
 
-###### List of documents and things
+**Note**: [Section 156(2)](../2006/69-evidence-act-2006.md#DLM394245) of the Evidence Act 2006 of New Zealand allows this order of subpoena to be served in Australia only if it is accompanied by a copy of the order granting leave to serve it, and a statement in the prescribed form of the rights and obligations of the person served.
 
-\[*List documents and things.*\]
+###### List of documents or things
+
+\[*List documents or things.*\]
 
 Date:
 
@@ -23034,6 +23317,9 @@ Fax:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Schedule 1 form G 27: amended, on 11 October 2013, by [rule 29(1)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502057) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 27: amended, on 11 October 2013, by [rule 29(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502057) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 27: amended, on 11 October 2013, by [rule 29(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502057) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 Schedule 1 form G 27: amended, on 1 July 2013, by [rule 15](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192062) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 
 </details>
@@ -23046,7 +23332,7 @@ Fax:
 
 **Important**: This statement is important. Please read the statement and the attached document carefully. If you are in any doubt about this statement or the attached documents, you should get legal advice immediately.
 
-Attached to this statement is a subpoena issued by the High Court of New Zealand. A subpoena is a summons to a witness to give evidence or produce documents. The subpoena attached to this statement requires you to \[*specify whether witness is required to attend the High Court or some other place to give evidence, give evidence and produce documents and things, or only produce documents*\].
+Attached to this statement is a subpoena issued by the High Court of New Zealand. A subpoena is a summons to a witness to give evidence or produce documents. The subpoena attached to this statement requires you to \[*specify whether witness is required to attend the High Court or some other place to give evidence, give evidence and produce documents or things, or only produce documents or things*\].
 
 The subpoena may be served in Australia under [section 156](../2006/69-evidence-act-2006.md#DLM394245) of the Evidence Act 2006 of New Zealand.
 
@@ -23059,7 +23345,7 @@ This statement sets out your rights and obligations relating to the subpoena.
 - (3) You are also entitled to be paid for your reasonable expenses in complying with the subpoena in addition to any payment or vouchers tendered to you. You may apply to the High Court of New Zealand for an order specifying that amount.
 - (4) You may apply to the High Court of New Zealand to have the subpoena set aside. If you want to have the subpoena set aside, you should get legal advice as soon as possible.
 - (5) An application to set the subpoena aside can be made and determined without having to go to New Zealand. You are entitled to have Australian solicitors act for you.
-- (6) The High Court of New Zealand may determine the application without a hearing if neither you nor the party who requested the issue of the subpoena requires a hearing. The court may hold a hearing by video link or telephone conference if the court thinks fit. If a party applies to the court for a direction to hear the application by video link or telephone conference, the court is required to hear it by video link or telephone conference.
+- (6) The High Court of New Zealand may determine the application without a hearing if neither you nor the party who requested the issue of the subpoena requires a hearing. The court may hold a hearing by audio link or audiovisual link if the court thinks fit. If a party applies to the court for a direction to hear the application by audio link or audiovisual link, the court is required to hear it by audio link or audiovisual link.
 
 **Note**: *See* “setting subpoena aside” for details of the grounds on which a subpoena may be set aside and the procedure that must be followed.
 
@@ -23070,8 +23356,8 @@ This statement sets out your rights and obligations relating to the subpoena.
   - (b) a copy of the order of the Judge of the High Court of New Zealand granting leave to serve the subpoena was served on you with the subpoena; and
   - (c) you were served with the subpoena not later than the date specified by the Judge of the High Court who granted leave to serve the subpoena; and
   - (d) any other conditions relating to the service of the subpoena have been complied with; and
-  - (e) you are 18 years of age.
-- (8) If the subpoena only requires you to produce documents and things, you may comply with the subpoena by producing the documents or things at any registry of an Australian court that is authorised by the law of the Commonwealth of Australia to receive them, not later than 7 working days before the date specified in the subpoena for producing them in the High Court of New Zealand. If you produce the documents or things at a registry of an Australian court, you will be required to produce the subpoena and to pay the cost of sending the documents or things to the High Court. You are entitled to have the costs of producing the documents and things, and of sending them to the High Court, paid or tendered to you before you are required to comply with the subpoena.
+  - (e) you have attained the age of 18 years.
+- (8) If the subpoena only requires you to produce documents or things, you may comply with the subpoena by producing the documents or things at any registry of an Australian court that is authorised by the law of the Commonwealth of Australia to receive them, not later than 10 days before the date specified in the subpoena for producing them in the High Court of New Zealand. If you produce the documents or things at a registry of an Australian court, you will be required to produce the subpoena and to pay the cost of sending the documents or things to the High Court. You are entitled to have the costs of producing the documents or things, and of sending them to the High Court, paid or tendered to you before you are required to comply with the subpoena.
 
 ###### Failure to comply with subpoena
 
@@ -23093,10 +23379,23 @@ This statement sets out your rights and obligations relating to the subpoena.
     - (i) the documents or things should not be taken out of Australia; and
     - (ii) satisfactory evidence of the contents of the documents or evidence of the things can be given by other means.
 - (12) An application to set the subpoena aside must be filed in the registry of the High Court of New Zealand in which leave to serve the subpoena was given, together with any affidavit setting out the facts on which you rely.
-- (13) The application and the affidavit may be sent by fax. The fax number of the registry of the court is \[*fax number*\].
-- (14) The application must contain an address for service in New Zealand or Australia and may also state a fax number in New Zealand or Australia to which documents relating to the application may be sent.
+- (13) The application and the affidavit may be sent by fax or email. The fax number and email address of the registry of the court are \[*fax number and email address*\].
+- (14) The application must contain an address for service in New Zealand or Australia and may also state a fax number in New Zealand or Australia or email address to which documents relating to the application may be sent.
 - (15) The Registrar of the High Court of New Zealand will arrange for service of the application and any affidavit.
-- (16) The High Court of New Zealand can decide the application without a hearing if neither you nor the party who requested the issue of the subpoena states that a hearing is required. If there is to be a hearing, the hearing may, if the court thinks fit, be by video link or telephone conference. You may, however, either in your application to set the subpoena aside or within a reasonable time after filing the application, request that the court direct that the hearing be by video link or telephone conference. If you make such a request, the court will direct that the hearing be by video link or telephone conference.
+- (16) The High Court of New Zealand can decide the application without a hearing if neither you (for example, in the application) nor the party who requested the issue of the subpoena (for example, in a document filed in response to the application) states that a hearing is required. If there is to be a hearing, the hearing may, if the court thinks fit, be by audio link or audiovisual link. You may, however, either in your application to set the subpoena aside or within a reasonable time after filing the application, request that the court direct that the hearing be by audio link or audiovisual link. If you make such a request, the court will direct that the hearing be by audio link or audiovisual link.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 28: amended, on 11 October 2013, by [rule 30(1)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502058) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 28: amended, on 11 October 2013, by [rule 30(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502058) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 28: amended, on 11 October 2013, by [rule 30(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502058) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 28: amended, on 11 October 2013, by [rule 30(4)(a)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502058) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 28: amended, on 11 October 2013, by [rule 30(4)(b)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502058) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 28: amended, on 11 October 2013, by [rule 30(5)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502058) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 28: amended, on 11 October 2013, by [rule 30(6)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502058) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 28: amended, on 11 October 2013, by [rule 30(7)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502058) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1817639"></a>
 
@@ -23114,9 +23413,24 @@ Signature:
 
 (Registrar/Deputy Registrar\*)
 
+Postal address of registry:
+
+Telephone:
+
+Fax:
+
 |  |
 | --- |
 | \*Select one. |
+
+Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 29: amended, on 11 October 2013, by [rule 31(1)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502031) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Schedule 1 form G 29: amended, on 11 October 2013, by [rule 31(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502031) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1817640"></a>
 
@@ -28425,11 +28739,19 @@ Deputy Registrar
 | 56 | Preparation of written submissions | 1 | 3 | 6 |
 | 57 | Appearance at hearing for sole or principal counsel | The time occupied by the hearing measured in quarter days |  |  |
 | 58 | Second and subsequent counsel if allowed by court | 50% of allowance for appearance for principal counsel |  |  |
+|  | *Australian judgment proceedings* |  |  |  |
+| 58A | Preparing and filing an application under [section 56](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576389) of the Trans-Tasman Proceedings Act 2010 to register in the court an Australian judgment | 0.3 | 0.3 | 0.3 |
 |  | *Enforcement of judgment or order* |  |  |  |
 | 59 | Charging order without application | 0.3 | 0.3 | 1 |
 | 60 | Charging order with application, including any unopposed order | 0.5 | 0.5 | 1.4 |
 | 61 | Sale order, including sale of seized property | 0.5 | 0.5 | 0.7 |
 | 62 | Other enforcement process | 0.5 | 0.5 | 0.7 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 3: amended, on 11 October 2013, by [rule 32](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502033) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+
+</details>
 
 <a id="DLM1817947"></a>
 
@@ -29562,6 +29884,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502035) (SR 2013/351)
+
 [High Court Amendment Rules (No 2) 2013](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192044) (SR 2013/214)
 
 [High Court (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013](../../../secondary-legislation/pco-drafted/2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md#DLM5193605) (SR 2013/196)
@@ -29591,6 +29915,8 @@ Judicature (Prescribed Rate of Interest) Order 2011 (SR 2011/177): [clause 4](ht
 Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 [High Court Amendment Rules (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329016) (SR 2010/394)
+
+Trans-Tasman Proceedings Act 2010 (2010 No 108): [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329)
 
 [Judicature (Judicial Matters) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md) (2010 No 7)
 
