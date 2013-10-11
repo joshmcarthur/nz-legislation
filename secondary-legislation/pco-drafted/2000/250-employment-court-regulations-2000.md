@@ -10,9 +10,9 @@ gazetted: "2000-11-23"
 
 # Employment Court Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 11 October 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 20th day of November 2000
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -52,7 +52,7 @@ These regulations come into force on 27 November 2000.
 
 **Act** means the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316)
 
-**address for service**, in relation to any party, means the address from time to time given by or on behalf of that party in accordance with [regulation 27](#DLM2034765)
+**address for service**, in relation to any party, means the address from time to time given by or on behalf of that party in accordance with [regulation 27](#DLM2034765) or, if the party is a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the address of a place in New Zealand or Australia that, under [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant's address for service for the proceeding
 
 **Authority** means the Employment Relations Authority established by [section 156](../../../act/public/2000/24-employment-relations-act-2000.md#DLM60932) of the Act
 
@@ -82,6 +82,7 @@ SR 1991/226 r 2
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1)  **address for service**: amended, on 11 October 2013, by [regulation 4](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498808) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
 - Regulation 3(1) **overseas company**: inserted, on 10 December 2004, by [regulation 3](../2004/422-employment-court-amendment-regulations-2004.md#DLM301298) of the Employment Court Amendment Regulations 2004 (SR 2004/422).
 - Regulation 3(1) **overseas party**: inserted, on 10 December 2004, by [regulation 3](../2004/422-employment-court-amendment-regulations-2004.md#DLM301298) of the Employment Court Amendment Regulations 2004 (SR 2004/422).
 
@@ -116,7 +117,14 @@ SR 1991/226 r 3
 - (a) as nearly as may be practicable in accordance with—
   - (i) the provisions of the Act or the regulations or rules affecting any similar case; or
   - (ii) the provisions of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) affecting any similar case; or
+  - (iii) the provisions of the rules (other than those on registrable Australian judgments) in the [Trans-Tasman Proceedings Regulations and Rules 2013](../2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500300), but only insofar as the case is or involves a proceeding in which an initiating document is to be or has been served on a defendant in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010; or
 - (b) if there are no such provisions, then in such manner as the court considers will best promote the object of the Act and the ends of justice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2)(a)(iii): inserted, on 11 October 2013, by [regulation 5](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498809) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
+
+</details>
 
 <a id="DLM3662902"></a>
 
@@ -513,6 +521,8 @@ SR 1991/226 r 31
 - (a) a place in New Zealand; or
 - (b) a postal box provided in New Zealand by New Zealand Post Limited or some other provider of a postal service.
 
+(4A) Subclause (4) is subject to [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of the Trans-Tasman Procedings Act 2010 in the case of a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of that Act who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for the proceeding.
+
 (5) Every memorandum or notice may, in addition to giving the full postal address required by subclause (4), give—
 
 - (a) a facsimile number for service; and
@@ -521,6 +531,12 @@ SR 1991/226 r 31
 - (d) a telephone number of the person by whom or on whose behalf the document is filed.
 
 SR 1991/226 r 32
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(4A): inserted, on 11 October 2013, by [regulation 6](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498810) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
+
+</details>
 
 <a id="DLM2034766"></a>
 
@@ -581,6 +597,46 @@ A document that must be served in legal proceedings under the Act on an overseas
 
 </details>
 
+<a id="DLM5675114"></a>
+
+#### 29B Service in Australia on corporations
+
+(1) A document in a proceeding in which an initiating document is to be or has been served on a defendant under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 may be served in Australia—
+
+- (a) on a company registered in Australia under the Corporations Act 2001 (Aust), by sending the document by registered post to—
+  - (i) the registered office of that company; or
+  - (ii) a postal box held in Australia by that company and provided by an Australian postal operator (as defined in subclause (2)):
+- (b) on a corporation incorporated in Australia (other than a company specified in paragraph (a)) in the same way as if it were a corporation to which [regulation 29](#DLM2034767) applies:
+- (c) on a foreign company registered under section 601CE of the Corporations Act 2001 (Aust) as follows:
+  - (i) by delivery to a person named in the register kept for the purposes of Division 2 of Part 5B.2 of that Act as a director of the foreign company and who is resident in Australia; or
+  - (ii) by delivery to a person named in that register as being authorised to accept service in Australia of documents on behalf of the foreign company; or
+  - (iii) by delivery to an employee of the foreign company at the foreign company's place of business in Australia or, if the foreign company has more than 1 place of business in Australia, at the foreign company's principal place of business in Australia; or
+  - (iv) by serving it in accordance with any directions as to service given by the court having jurisdiction in the proceeding; or
+  - (v) in accordance with an agreement made with the foreign company:
+- (d) on a foreign corporation of the kind specified in subclause (3) by serving it in accordance with [regulation 28(2)(a)(i)](#DLM2034766)—
+  - (i) on a person appearing to have control of the business of that corporation; and
+  - (ii) at the principal or only place of business of that corporation in Australia.
+
+(2) **Australian postal operator**, in subclause (1)(a)(ii), means—
+
+- (a) a corporation that is, or is a successor to, the corporation that on 11 October 2013 was the Australian Postal Corporation (and was also known as Australia Post) continued in existence by the Australian Postal Corporation Act 1989 (Aust); or
+- (b) a PPO (that is to say, a private postal operator) that is a registered PPO as defined in section 3(1) of the Ombudsman Act 1976 (Aust).
+
+(3) Subclause (1)(d) applies to a foreign corporation that—
+
+- (a) is not a foreign company registered under section 601CE of the Corporations Act 2001 (Aust); and
+- (b) is incorporated but not in Australia and not in New Zealand; and
+- (c) has a place of business in Australia; and
+- (d) does not have a place of business in New Zealand.
+
+(4) Subclause (1) does not affect service on a party in accordance with [regulation 28(2)(b)](#DLM2034766) if the party has given, or is to be treated as having given, an address for service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29B: inserted, on 11 October 2013, by [regulation 7](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498811) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
+
+</details>
+
 <a id="DLM2034770"></a>
 
 #### 30 Service on unincorporated societies
@@ -604,11 +660,32 @@ SR 1991/226 r 36
 
 SR 1991/226 r 37
 
+<a id="DLM5675122"></a>
+
+#### 31AA Service in Australia on partnerships and attorneys
+
+(1) A document in a proceeding in which an initiating document is to be or has been served on a defendant under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 may be served in Australia—
+
+- (a) on a partnership, or on a person carrying on business in the name of a firm apparently consisting of more than 1 person, by serving it in accordance with [regulation 28(2)(a)(i)](#DLM2034766)—
+  - (i) on any partner or on that person; or
+  - (ii) at the principal place in Australia of the business of the partnership or apparent partnership, on any person appearing to have control of the business there:
+- (b) on a person who is out of Australia and New Zealand by serving, in accordance with [regulation 28(2)(a)(i)](#DLM2034766), an attorney or agent of that person in Australia if the attorney or agent is authorised—
+  - (i) to transact that person's affairs generally and to defend proceedings; or
+  - (ii) to transact the person's affairs in respect of the subject matter of the proceeding and to defend the particular proceeding.
+
+(2) Subclause (1) does not affect service on a party in accordance with [regulation 28(2)(b)](#DLM2034766) if the party has given, or is to be treated as having given, an address for service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31AA: inserted, on 11 October 2013, by [regulation 8](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498814) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
+
+</details>
+
 <a id="DLM2034772"></a>
 
 #### 31A Leave to serve statement of claim on overseas party
 
-(1) This regulation applies when a plaintiff seeks the leave of the court under [clause 5A(a)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM62201) of Schedule 3 of the Act to serve a statement of claim on an overseas party.
+(1) This regulation applies when a plaintiff seeks the leave of the court under [clause 5A(a)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM62201) of Schedule 3 of the Act to serve a statement of claim on an overseas party (because that party is not a defendant in Australia on whom, or on which, the statement of claim may under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010 be served without the court's leave).
 
 (2) An application for leave must be made on notice to every party to the proceedings other than the overseas party.
 
@@ -644,6 +721,7 @@ SR 1991/226 r 37
 <details><summary>Amendment history</summary>
 
 - Regulation 31A: inserted, on 10 December 2004, by [regulation 9](../2004/422-employment-court-amendment-regulations-2004.md#DLM302110) of the Employment Court Amendment Regulations 2004 (SR 2004/422).
+- Regulation 31A(1): amended, on 11 October 2013, by [regulation 9](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498816) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
 
 </details>
 
@@ -747,9 +825,12 @@ SR 1991/226 r 37
 
 (2) The objection must be made in [form 2D](#DLM2034864).
 
+(3) This regulation is subject to [section 27(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576349) of the Trans-Tasman Proceedings Act 2010, which provides that a New Zealand court cannot stay a civil proceeding before it on forum grounds connected with Australia otherwise than in accordance with [subpart 2](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576342) of Part 2 of that Act.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 31D: inserted, on 10 December 2004, by [regulation 9](../2004/422-employment-court-amendment-regulations-2004.md#DLM302110) of the Employment Court Amendment Regulations 2004 (SR 2004/422).
+- Regulation 31D(3): inserted, on 11 October 2013, by [regulation 10](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498817) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
 
 </details>
 
@@ -761,7 +842,7 @@ SR 1991/226 r 37
 
 (2) The overseas party must file within one of the following times:
 
-- (a) for a party served within the Commonwealth of Australia, 30 clear days after the date of service on the party; or
+- (a) for a party served within the Commonwealth of Australia, 30 clear days after the date of service on the party or, if the party is served under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010, the applicable period specified in [section 17(1)(a) or (b)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576337) of that Act; or
 - (b) for a party served elsewhere, 50 clear days after the date of service on the party; or
 - (c) wherever the party is served, the time specified by the court in an order made under subclause (3).
 
@@ -770,6 +851,7 @@ SR 1991/226 r 37
 <details><summary>Amendment history</summary>
 
 - Regulation 31E: inserted, on 10 December 2004, by [regulation 9](../2004/422-employment-court-amendment-regulations-2004.md#DLM302110) of the Employment Court Amendment Regulations 2004 (SR 2004/422).
+- Regulation 31E(2)(a): amended, on 11 October 2013, by [regulation 11](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498818) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
 
 </details>
 
@@ -796,11 +878,12 @@ SR 1991/226 r 37
 - (c) the plaintiff will receive proper justice in the place; and
 - (d) the defendant will suffer unfair disadvantage if the proceedings are heard in New Zealand.
 
-(2) This regulation does not limit any rule of law.
+(2) This regulation does not limit any rule of law, but is subject to [section 27(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576349) of the Trans-Tasman Proceedings Act 2010 (under which a New Zealand court is prevented from staying a proceeding before it on forum grounds connected with Australia otherwise than in accordance with [subpart 2](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576342) of Part 2 of that Act).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 31G: inserted, on 10 December 2004, by [regulation 9](../2004/422-employment-court-amendment-regulations-2004.md#DLM302110) of the Employment Court Amendment Regulations 2004 (SR 2004/422).
+- Regulation 31G(2): amended, on 11 October 2013, by [regulation 12](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498819) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
 
 </details>
 
@@ -3131,50 +3214,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 23 November 2000.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Employment Court Regulations 2000. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Employment Court Regulations 2000 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498800) (SR 2013/346)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
