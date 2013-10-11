@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 11 October 2013
 
 **Assent:** 17 November 1994
 
@@ -7255,11 +7255,17 @@ is alleged to have incurred liability under any of [sections 344](#DLM338108), [
 
 #### 369 Reciprocal enforcement of judgments
 
-(1) [Part 1](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216464) of the Reciprocal Enforcement of Judgments Act 1934 shall apply to any judgment, given by a court in a country in respect of which the CLC Convention is in force, to enforce a claim in respect of liability incurred under any provision corresponding to [section 345](#DLM338112).
+(1) [Part 1](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216464) (except for [section 6(3) and (4)](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216486)) of the Reciprocal Enforcement of Judgments Act 1934 applies to a judgment given by a court in a country (other than Australia) in respect of which the CLC Convention is in force and to enforce a claim in respect of liability incurred under any provision corresponding to [section 345](#DLM338112) of this Act.
 
-(2) Subsections (3) and (4) of [section 6](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216486) of the Reciprocal Enforcement of Judgments Act 1934 shall have no effect in the case of any such judgment.
+(2) A judgment given by a court in Australia to enforce a claim in respect of liability incurred under Part II of the Protection of the Sea (Civil Liability) Act 1981 (Aust) (or any later Australian enactments corresponding to [section 345](#DLM338112) of this Act) must be treated as a registrable Australian judgment for the purposes of [subpart 5](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of the Trans-Tasman Proceedings Act 2010.
 
 1974 No 14 s 44
+
+<details><summary>Amendment history</summary>
+
+- Section 369: replaced, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM338171"></a>
 
@@ -11358,6 +11364,8 @@ Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcart
 Search and Surveillance Act 2012 (2012 No 24): [sections 279](../2012/24-search-and-surveillance-act-2012.md#DLM2137031), [280](../2012/24-search-and-surveillance-act-2012.md#DLM2137032)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+Trans-Tasman Proceedings Act 2010 (2010 No 108): [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii), (vii), (d)](../2008/72-policing-act-2008.md#DLM1102349)
 
