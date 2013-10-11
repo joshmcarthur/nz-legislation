@@ -9,9 +9,9 @@ assent: "2010-08-31"
 
 # Trans-Tasman Proceedings <br>Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/108/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/108/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 11 October 2013
 
 **Assent:** 31 August 2010
 
@@ -38,6 +38,12 @@ This Act is the Trans-Tasman Proceedings Act 2010.
 (1) [Parts 1](#DLM2576228) and [2](#DLM2576330) and [Schedules 1](#DLM2576415) and [2](#DLM2576440) come into force on a date appointed by the Governor-General by Order in Council.
 
 (2) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): Parts 1 and 2 and Schedules 1 and 2 brought into force, on 11 October 2013, by the [Trans-Tasman Proceedings Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/342-trans-tasman-proceedings-act-commencement-order-2013.md#DLM5500500) (SR 2013/342).
+
+</details>
 
 <a id="DLM2576228"></a>
 
@@ -1915,6 +1921,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Trans-Tasman Proceedings Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/342-trans-tasman-proceedings-act-commencement-order-2013.md#DLM5500500) (SR 2013/342)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
