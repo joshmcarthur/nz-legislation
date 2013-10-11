@@ -9,17 +9,17 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 11 October 2013
 
 **Assent:** 4 December 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -102,7 +102,7 @@ This Act binds the Crown.
 **document** means—
 
 - (a) any material, whether or not it is signed or otherwise authenticated, that bears symbols (including words and figures), images, or sounds or from which symbols, images, or sounds can be derived, and includes—
-  - (i) a label, marking, or other writing which identifies or describes a thing of which it forms part, or to which it is attached:
+  - (i) a label, marking, or other writing that identifies or describes a thing of which it forms part, or to which it is attached:
   - (ii) a book, map, plan, graph, or drawing:
   - (iii) a photograph, film, or negative; and
 - (b) information electronically recorded or stored, and information derived from that information
@@ -209,7 +209,7 @@ This Act binds the Crown.
 
 **witness** means a person who gives evidence and is able to be cross-examined in a proceeding.
 
-(2) A hearing commences for the purposes of this Act when at the substantive hearing of the issues that are the subject of proceedings the party having the right to begin commences to state that party’s case or, having waived the right to make an opening address, calls that party’s first witness.
+(2) A hearing commences for the purposes of this Act when, at the substantive hearing of the issues that are the subject of proceedings, the party having the right to begin commences to state that party’s case or, having waived the right to make an opening address, calls that party’s first witness.
 
 <a id="DLM393564"></a>
 
@@ -340,7 +340,7 @@ If a question arises concerning the relevance of a document, the Judge may exami
 
 #### 14 Provisional admission of evidence
 
-If a question arises concerning the admissibility of any evidence, the Judge may admit that evidence subject to evidence being later offered which establishes its admissibility.
+If a question arises concerning the admissibility of any evidence, the Judge may admit that evidence subject to evidence being later offered that establishes its admissibility.
 
 <a id="DLM393578"></a>
 
@@ -441,7 +441,7 @@ A hearsay statement is not admissible except—
 
 (2) In a civil proceeding, a hearsay statement in a document by which documents are discovered or interrogatories are answered is admissible in that proceeding if, and to the extent that, the applicable rules of court require or permit the making of a statement of that kind.
 
-1908 No 89 Schedule 2 [rr 138(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [248](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [249](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [283(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 rr 138(5), 248, 249, 283(2)(a)
 
 <a id="DLM393595"></a>
 
@@ -525,7 +525,7 @@ A witness may state an opinion in evidence in a proceeding if that opinion is ne
 
 (2) The expert evidence of an expert who has not complied with rules of court of the kind specified in subsection (1) may be given only with the permission of the Judge.
 
-1908 No 89 Schedule 2 [r 330A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 r 330A
 
 <a id="DLM393602"></a>
 
@@ -627,7 +627,7 @@ A witness may state an opinion in evidence in a proceeding if that opinion is ne
 - (c) the nature and quality of the improperly obtained evidence:
 - (d) the seriousness of the offence with which the defendant is charged:
 - (e) whether there were any other investigatory techniques not involving any breach of the rights that were known to be available but were not used:
-- (f) whether there are alternative remedies to exclusion of the evidence which can adequately provide redress to the defendant:
+- (f) whether there are alternative remedies to exclusion of the evidence that can adequately provide redress to the defendant:
 - (g) whether the impropriety was necessary to avoid apprehended physical danger to the Police or others:
 - (h) whether there was any urgency in obtaining the improperly obtained evidence.
 
@@ -849,12 +849,12 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 (3) When assessing the probative value of propensity evidence, the Judge may consider, among other matters, the following:
 
-- (a) the frequency with which the acts, omissions, events, or circumstances which are the subject of the evidence have occurred:
-- (b) the connection in time between the acts, omissions, events, or circumstances which are the subject of the evidence and the acts, omissions, events, or circumstances which constitute the offence for which the defendant is being tried:
-- (c) the extent of the similarity between the acts, omissions, events, or circumstances which are the subject of the evidence and the acts, omissions, events, or circumstances which constitute the offence for which the defendant is being tried:
+- (a) the frequency with which the acts, omissions, events, or circumstances that are the subject of the evidence have occurred:
+- (b) the connection in time between the acts, omissions, events, or circumstances that are the subject of the evidence and the acts, omissions, events, or circumstances which constitute the offence for which the defendant is being tried:
+- (c) the extent of the similarity between the acts, omissions, events, or circumstances that are the subject of the evidence and the acts, omissions, events, or circumstances which constitute the offence for which the defendant is being tried:
 - (d) the number of persons making allegations against the defendant that are the same as, or are similar to, the subject of the offence for which the defendant is being tried:
 - (e) whether the allegations described in paragraph (d) may be the result of collusion or suggestibility:
-- (f) the extent to which the acts, omissions, events, or circumstances which are the subject of the evidence and the acts, omissions, events, or circumstances which constitute the offence for which the defendant is being tried are unusual.
+- (f) the extent to which the acts, omissions, events, or circumstances that are the subject of the evidence and the acts, omissions, events, or circumstances which constitute the offence for which the defendant is being tried are unusual.
 
 (4) When assessing the prejudicial effect of evidence on the defendant, the Judge must consider, among any other matters,—
 
@@ -1048,7 +1048,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (3) An application under subsection (1) or (2) may be made at any time either before or after any relevant proceeding is commenced.
 
-(4) A Judge may give any directions that are necessary to protect the confidentiality of, or limit the use which may be made of,—
+(4) A Judge may give any directions that are necessary to protect the confidentiality of, or limit the use that may be made of,—
 
 - (a) any privileged communication, information, opinion, or document that is disclosed to a Judge or other body or person in compliance with a judicial or administrative order; or
 - (b) any communication or information that is the subject of a direction under [section 69](#DLM393690) (confidential information) or [section 70](#DLM393692) (matters of State) but is disclosed to a Judge or other body or person in compliance with a judicial or administrative order.
@@ -1098,7 +1098,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (e) geographical indications:
 - (f) patents, plant varieties, registered designs, registered and unregistered trade marks, service marks, commercial names and designations, and industrial designs:
 - (g) protection against unfair competition:
-- (h) circuit layouts and semi-conductor chip products:
+- (h) circuit layouts and semiconductor chip products:
 - (i) confidential information:
 - (j) all other rights resulting from intellectual activity in the industrial, scientific, literary, or artistic fields.
 
@@ -1153,7 +1153,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
   - (i) is expressly stated to be without prejudice except as to costs; and
   - (ii) relates to an issue in the proceeding.
 
-1908 No 89 Schedule 2 [r 48G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 r 48G
 
 <a id="DLM393665"></a>
 
@@ -1184,7 +1184,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (4) A person has a privilege in a criminal proceeding in respect of information consisting of a prescription, or notes of a prescription, for treatment prescribed by a medical practitioner or clinical psychologist as a result of consulting with or examining the person to enable the medical practitioner or clinical psychologist to treat or care for the person for drug dependency or any other condition or behaviour that may manifest itself in criminal conduct.
 
-(5) A reference in this section to a communication to or information obtained by a medical practitioner or a clinical psychologist is to be taken to include a reference to a communication to or information obtained by a person acting in a professional capacity on behalf of a medical practitioner or clinical psychologist in the course of the examination or treatment of, or care for, the person by that medical practitioner or clinical psychologist.
+(5) A reference in this section to a communication to, or information obtained by, a medical practitioner or a clinical psychologist is to be taken to include a reference to a communication to, or information obtained by, a person acting in a professional capacity on behalf of a medical practitioner or clinical psychologist in the course of the examination or treatment of, or care for, the person by that medical practitioner or clinical psychologist.
 
 (6) In this section,—
 
@@ -1527,7 +1527,7 @@ None of the following persons is compellable to give evidence:
 
 - (a) to whom either of those subsections applies may give evidence without taking an oath, or making an affirmation, or making a promise to tell the truth, with the permission of the Judge; and
 - (b) if the Judge gives permission under paragraph (a), must be informed by the Judge of the importance of telling the truth and not telling lies, before the witness gives evidence; and
-- (c) after being given the information referred to in paragraph (b), may give evidence which must be treated in the same manner as if that evidence had been given on oath.
+- (c) after being given the information referred to in paragraph (b), may give evidence that must be treated in the same manner as if that evidence had been given on oath.
 
 <a id="DLM393906"></a>
 
@@ -2146,11 +2146,11 @@ If an application for directions is made under [section 103](#DLM393936), before
 - (e) whether it is practical for the witness to be protected prior to the trial by any other means; and
 - (f) whether there is other evidence that corroborates the witness’s evidence.
 
-(6) A pre-trial witness anonymity order may be made by—
+(6) A pre-trial witness anonymity order may be made—
 
-- (a) a District Court Judge who holds a warrant under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) to conduct jury trials:
-- (b) if the preliminary hearing is held in a Youth Court, a Judge referred to in [section 274(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153420) of the Children, Young Persons, and Their Families Act 1989:
-- (c) a High Court Judge.
+- (a) by a District Court Judge who holds a warrant under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) to conduct jury trials:
+- (b) if the preliminary hearing is held in a Youth Court, by a Judge referred to in [section 274(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153420) of the Children, Young Persons, and Their Families Act 1989:
+- (c) by a High Court Judge.
 
 1908 No 56 [s 13B(1)–(5), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
@@ -2311,7 +2311,7 @@ If a witness anonymity order is made under [section 112](#DLM393949),—
 - Section 116(1): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 116(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 116(3)(a): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
-- Section 116(3)(b): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 116(3)(b): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -2368,7 +2368,7 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 (3) This section overrides any contrary provision in this Act or any other enactment.
 
-1957 No 87 [s 178A](../1957/87-summary-proceedings-act-1957.md#DLM313599)
+1957 No 87 s 178A
 
 <a id="DLM393959"></a>
 
@@ -2583,7 +2583,7 @@ In a civil proceeding, wherever a party is permitted under rules of court to ins
 - (b) the procedure to be adopted by a party seeking to require proof of the authenticity of the document is that set out in those rules; and
 - (c) the production of secondary evidence to prove the authenticity of the document may be permitted in circumstances described in those rules.
 
-1908 No 89 Schedule 2 [r 314](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 r 314
 
 <a id="DLM393977"></a>
 
@@ -2898,18 +2898,22 @@ A copy of, or an extract from, an Australian document that is, by reason of its 
 
 In this subpart, unless the context otherwise requires,—
 
+**audio link** means facilities (for example, telephone facilities) that enable audio communication between people in different places
+
+**audiovisual link** means facilities that enable audio and visual communication between people in different places
+
 **Australian court** includes a tribunal declared by the Minister of Justice under [section 152](#DLM394240) to be an Australian court
 
 **Australian subpoena** means a subpoena issued by an Australian court in a proceeding other than a specified proceeding
 
 **document** has the meaning given to it by [section 4](#DLM393471)
 
+**examination** of a person giving evidence means the examination-in-chief, cross-examination, or re-examination of the person
+
 **expenses**, in relation to a subpoena, includes the reasonable costs, necessary for the purposes of complying with the subpoena, of—
 
 - (a) travel to and from, and accommodation at, the place at which compliance with the subpoena is required; and
-- (b) finding, collating, and producing a document or thing—
-
-necessary for the purposes of complying with the subpoena
+- (b) finding, collating, and producing a document or thing
 
 **Federal Court** means the Federal Court of Australia
 
@@ -2922,6 +2926,24 @@ necessary for the purposes of complying with the subpoena
 **New Zealand subpoena** means a subpoena issued by a New Zealand court in a proceeding other than a specified proceeding
 
 **prescribed** means prescribed by rules or regulations made under [section 199](#DLM394528) or [200](#DLM394529)
+
+**relevant court**, in relation to leave to serve a New Zealand subpoena on a witness in Australia, or an application under [section 154](#DLM394243) for leave of that kind, means—
+
+- (a) a District Court, if the New Zealand subpoena is issued by a tribunal declared by the Minister of Justice under [section 152](#DLM394240) to be a New Zealand court; and
+- (b) the New Zealand court that issued the subpoena, in every other case
+
+**remote appearance medium** means—
+
+- (a) an audio link; or
+- (b) an audiovisual link
+
+**remote evidence** means evidence given or to be given under [section 168](#DLM394263) or [173](#DLM394269)
+
+**submissions** does not include submissions that are not—
+
+- (a) submissions on whether, and if so in what way or ways, remote evidence may or must be given; or
+- (b) submissions on whether remote evidence is admitted or admissible; or
+- (c) other submissions in relation to remote evidence
 
 **subpoena**—
 
@@ -2939,15 +2961,35 @@ necessary for the purposes of complying with the subpoena
 
 1994 No 31 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 150 **audio link**: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 150 **audiovisual link**: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 150 **examination**: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 150 **expenses**: amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 150 **expenses** paragraph (b): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 150 **relevant court**: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 150 **remote appearance medium**: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 150 **remote evidence**: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 150 **submissions**: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
 <a id="DLM394238"></a>
 
 #### 151 Meaning of specified proceeding
 
 In this subpart, **specified proceeding** means a proceeding—
 
-- (a) in respect of which a person is seeking an order under the Convention on the Civil Aspects of International Child Abduction signed at the Hague on 25 October 1980; or
-- (b) relating to the status or property of a person under a disability; or
-- (c) that is a criminal proceeding.
+- (a) in respect of which a person is seeking an order under the Convention on the Civil Aspects of International Child Abduction signed at The Hague on 25 October 1980; or
+- (b) relating to the guardianship or care of a person who is incapable of managing his or her personal affairs; or
+- (c) relating to the management of the property of a person who is incapable of managing that property.
+
+<details><summary>Amendment history</summary>
+
+- Section 151: replaced, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394240"></a>
 
@@ -2968,13 +3010,41 @@ Nothing in this subpart applies in relation to any proceedings to which [Part 1A
 
 1994 No 31 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
+<a id="DLM5675500"></a>
+
+#### 153A Courts (Remote Participation) Act 2010 does not apply to remote appearances under this subpart
+
+Nothing in the [Courts (Remote Participation) Act 2010](../2010/94-courts-remote-participation-act-2010.md#DLM2600700) applies to the giving or taking of evidence, examination of a person giving evidence, or making or receipt of examination or submissions, by audio link or audiovisual link in accordance with [sections 168 to 172](#DLM394263) or [173 to 180](#DLM394269).
+
+2010 No 108 [s 36](../2010/108-trans-tasman-proceedings-act-2010.md#DLM3121611)
+
+<details><summary>Amendment history</summary>
+
+- Section 153A: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
+<a id="DLM5675501"></a>
+
+#### 153B Mutual Assistance in Criminal Matters Act 1992 operates in parallel with this subpart
+
+This subpart is not subject to, and does not override, the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056).
+
+Trans-Tasman Proceedings Act 2010 s 108 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 153B: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
 ### Service of and compliance with New Zealand subpoenas in Australia
 
 <a id="DLM394243"></a>
 
 #### 154 Service of New Zealand subpoenas in Australia
 
-(1) A New Zealand subpoena may, with the leave of a Judge of the High Court, be served on a witness in Australia.
+(1) A New Zealand subpoena may, with the leave of a Judge of the relevant court, be served on a witness in Australia.
 
 (2) In determining whether to grant leave the Judge must, in addition to any other matter that the Judge considers relevant, have regard to—
 
@@ -2990,6 +3060,12 @@ Nothing in this subpart applies in relation to any proceedings to which [Part 1A
 (6) This section is subject to the applicable rules of court.
 
 1994 No 31 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 154(1): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394244"></a>
 
@@ -3063,18 +3139,18 @@ A New Zealand subpoena served on a witness in Australia may require the witness 
 
 #### 160 Setting aside of subpoena served in Australia
 
-(1) A witness on whom a New Zealand subpoena is served in Australia may apply to the High Court to set the subpoena aside.
+(1) A witness on whom a New Zealand subpoena is served in Australia may apply to the relevant court to set the subpoena aside.
 
-(2) The High Court must set the subpoena aside if—
+(2) The relevant court must set the subpoena aside if—
 
-- (a) the subpoena requires the witness to attend at a sitting of a New Zealand court and the High Court is satisfied that—
+- (a) the subpoena requires the witness to attend at a sitting of a New Zealand court and the relevant court is satisfied that—
   - (i) the witness does not have, and cannot by the exercise of reasonable diligence within the time required for compliance obtain, the necessary travel documents; or
   - (ii) the witness is liable to be detained in New Zealand for the purpose of serving a sentence; or
   - (iii) the witness is liable to prosecution for an offence, or is being prosecuted for an offence, in New Zealand; or
   - (iv) the witness is liable to the imposition of a civil penalty in civil proceedings in New Zealand, not being proceedings for a pecuniary penalty under the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622); or
 - (b) the witness is subject to a restriction on his or her movements, imposed by law or by order of a court, that would prevent the witness complying with the subpoena.
 
-(3) Without limiting subsection (1), the High Court may set the subpoena aside if it is satisfied that—
+(3) Without limiting subsection (1), the relevant court may set the subpoena aside if it is satisfied that—
 
 - (a) the evidence of the witness could be obtained satisfactorily without significantly greater expense by other means; or
 - (b) compliance with the subpoena would cause hardship or serious inconvenience to the witness; or
@@ -3082,11 +3158,22 @@ A New Zealand subpoena served on a witness in Australia may require the witness 
   - (i) the documents or things should not be taken out of Australia; and
   - (ii) satisfactory evidence of the contents of the documents or evidence of the things can be given by other means.
 
-(4) An application to set aside a subpoena under subsection (1) must be filed in the office of the High Court in which leave to serve the subpoena was given, together with any affidavit setting out facts on which the applicant relies.
+(4) An application to set aside a subpoena under subsection (1) must be filed in the office of the relevant court in which leave to serve the subpoena was given, together with any affidavit setting out facts on which the applicant relies.
 
-(5) The Registrar of the High Court in which the application is filed must ensure that a copy of the application and any affidavit setting out facts on which the applicant relies is served on the solicitor on the record for the person who obtained leave to serve the subpoena, or if there is no solicitor on the record, on that person.
+(5) The Registrar of the relevant court in which the application is filed must ensure that a copy of the application and any affidavit setting out facts on which the applicant relies is served on the solicitor on the record for the person who obtained leave to serve the subpoena, or if there is no solicitor on the record, on that person.
 
 1994 No 31 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 160(1): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 160(2): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 160(2)(a): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 160(3): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 160(4): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 160(5): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394252"></a>
 
@@ -3094,10 +3181,16 @@ A New Zealand subpoena served on a witness in Australia may require the witness 
 
 If a witness fails to comply with a New Zealand subpoena served in Australia, the court which issued the subpoena may, on the application of a party to the proceedings in which the subpoena was obtained, or of its own motion, give a certificate in the prescribed form stating that—
 
-- (a) a Judge of the High Court has given leave to serve the subpoena issued by the court giving the certificate; and
+- (a) a Judge of the relevant court has given leave to serve the subpoena issued by the court giving the certificate; and
 - (b) the witness failed to comply with the subpoena.
 
 1994 No 31 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 161(a): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394253"></a>
 
@@ -3117,10 +3210,16 @@ Nothing in [sections 154 to 161](#DLM394243) limits or affects any other powers 
 
 (2) The subpoena must be accompanied by—
 
-- (a) a copy of the order of the Judge of the Federal Court, or of the order of the Judge of the Family Court of Australia, or the order of the Judge of a Supreme Court of a State or a territory of Australia, as the case may be, by whom leave was granted to serve the subpoena in New Zealand; and
+- (a) a copy of the order of the Judge of the court of judicature within Australia by whom leave was granted to serve the subpoena in New Zealand; and
 - (b) a statement setting out the rights and obligations of the witness, including information about the way in which an application may be made to the appropriate Australian court to have the subpoena set aside.
 
 1994 No 31 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 163(2)(a): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394256"></a>
 
@@ -3128,13 +3227,13 @@ Nothing in [sections 154 to 161](#DLM394243) limits or affects any other powers 
 
 (1) A witness served with an Australian subpoena must comply with the subpoena.
 
-(2) Despite subsection (1) a witness served with an Australian subpoena is not required to comply with the subpoena if—
+(2) Despite subsection (1), a witness served with an Australian subpoena is not required to comply with the subpoena if—
 
 - (a) the subpoena is not served on the witness in accordance with [section 163](#DLM394255) and the law and rules that apply to the issue and service of the subpoena in the Australian court that issued it; or
 - (b) allowances and travelling expenses or vouchers in substitution for allowances and travelling expenses sufficient to meet the witness’s reasonable expenses of complying with the subpoena are not given or paid to the witness at the appropriate time; or
 - (c) the witness is under the age of 18 years.
 
-(3) In this section the **appropriate time** means the time of service of the subpoena or at some other reasonable time before the witness is required to comply with it.
+(3) In this section, the **appropriate time** means the time of service of the subpoena or at some other reasonable time before the witness is required to comply with it.
 
 1994 No 31 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
@@ -3148,21 +3247,28 @@ Nothing in [sections 154 to 161](#DLM394243) limits or affects any other powers 
 
 (3) In determining whether the failure to comply with the subpoena should be excused, the High Court may have regard to—
 
-- (a) any matters that were not brought to the attention of the Australian court which granted leave to serve the subpoena, if the High Court is satisfied that—
+- (a) any matters that were not brought to the attention of the Australian court that granted leave to serve the subpoena, if the High Court is satisfied that—
   - (i) the Australian court would have been likely to have set aside the subpoena if those matters had been brought to the attention of that court; and
   - (ii) the failure to bring those matters to the attention of the Australian court was not due to any fault on the part of the witness or was due to an omission of the witness that should be excused; and
 - (b) any matters to which the High Court would have regard if the subpoena had been issued by the High Court.
 
 (4) For the purposes of this section, a certificate under the seal of an Australian court stating—
 
-- (a) that leave to serve the subpoena was granted by a Judge of the Federal Court or a Judge of the Family Court of Australia or a Judge of a Supreme Court of an Australian State or a territory; and
+- (a) that leave to serve the subpoena was granted by a Judge of a court of judicature within Australia; and
 - (b) that the witness failed to comply with the subpoena—
 
 is sufficient evidence of the matters stated in it unless the witness establishes to the satisfaction of the High Court that the witness did in fact comply with the subpoena.
 
-(5) Without limiting subsection (3), no finding of fact made by the Federal Court or by the Family Court of Australia or by a Supreme Court of an Australian State or a territory on an application to have the subpoena set aside may be challenged by any person alleged to have failed to comply with the subpoena unless the court was deliberately misled in making those findings of fact.
+(5) Without limiting subsection (3), no finding of fact made by the court of judicature within Australia referred to in subsection (4)(a) on an application to have the subpoena set aside may be challenged by any person alleged to have failed to comply with the subpoena unless the court was deliberately misled in making those findings of fact.
 
 1994 No 31 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 165(4)(a): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 165(5): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394259"></a>
 
@@ -3173,7 +3279,7 @@ is sufficient evidence of the matters stated in it unless the witness establishe
 - (a) as soon as practicable, inform the Registrar of the Australian court that issued the subpoena, by facsimile or similar means of communication, that the document or thing has been produced; and
 - (b) send the document or thing, without delay, to the Australian court before the date on which it is required to be produced to that court.
 
-(2) In this section **the appropriate sum** in relation to a document or thing required to be produced in compliance with an Australian subpoena means a sum that is sufficient to send the document or thing to the Australian court that issued the subpoena by a means that will ensure it is received by the court before the date on which it is required to be produced.
+(2) In this section, **the appropriate sum** in relation to a document or thing required to be produced in compliance with an Australian subpoena, means a sum that is sufficient to send the document or thing to the Australian court that issued the subpoena by a means that will ensure it is received by the court before the date on which it is required to be produced.
 
 1994 No 31 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
@@ -3185,85 +3291,179 @@ Nothing in this Act limits or affects any right or power conferred by or under a
 
 1994 No 31 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
-### Video link and telephone conferences in New Zealand proceedings
+### Audio links and audiovisual links in New Zealand proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394263"></a>
 
-#### 168 New Zealand court may receive evidence and submissions by video link and telephone conference from Australia
+#### 168 New Zealand court may receive evidence, and related examination and submissions, by audio link and audiovisual link from Australia
 
-(1) On the application of a party to a proceeding before a New Zealand court, the court may, if it is satisfied that the necessary facilities and equipment are available, or can reasonably be made available, and that evidence or submissions in the proceeding could more conveniently be given or made from Australia, direct that evidence be given from Australia, or submissions be made from Australia, by video link or telephone conference.
+(1) A New Zealand court may, on application by a party to a proceeding before it, direct that all or any of the following be done by remote appearance medium from Australia:
 
-(2) Unless the New Zealand court otherwise orders, the costs incurred in giving evidence or making submissions by video link or telephone conference and transmitting the evidence or submissions, in accordance with a direction given under subsection (1), must be paid by the applicant.
+- (a) the giving of evidence:
+- (b) the examination of a person giving evidence under paragraph (a):
+- (c) the making of submissions.
 
-(3) The New Zealand court may make an order specifying the amount payable by a party under subsection (2), and requiring the party to pay that amount.
+(2) The remote appearance medium used must be—
 
-(4) An order made under subsection (3) by a court which does not have the power to enforce its orders may be filed in any District Court and, when filed, is enforceable as a judgment of the District Court.
+- (a) the remote appearance medium specified by the court; or
+- (b) if the court does not specify a remote appearance medium—either remote appearance medium.
 
-1994 No 31 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+(3) The court must not give the direction unless it is satisfied that—
+
+- (a) the evidence, examination, or submission can more conveniently be given or made from Australia; and
+- (b) if the court intends to specify a remote appearance medium—that remote appearance medium is, or can reasonably be made, available; and
+- (c) if the court does not intend to specify a remote appearance medium—both remote appearance mediums are, or can reasonably be made, available; and
+- (d) it is appropriate to give the direction.
+
+1994 No 31 [s 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 168: replaced, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
+<a id="DLM5676998"></a>
+
+#### 168A Costs of giving evidence, and making examination and submissions, from Australia
+
+(1) Unless the New Zealand court otherwise orders, the costs incurred in giving evidence, or making an examination or submissions, by audio link or audiovisual link, and transmitting the evidence, examination, or submissions, under a direction under [section 168(1)](#DLM394263), must be paid by the applicant.
+
+(2) The New Zealand court may make an order specifying the amount payable by a party under subsection (1), and requiring the party to pay that amount.
+
+(3) An order made under subsection (2) by a New Zealand court that does not have the power to enforce its orders—
+
+- (a) may be filed in any District Court; and
+- (b) when so filed, is enforceable as a judgment of that District Court.
+
+1994 No 31 [s 19(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 168A: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394264"></a>
 
 #### 169 Powers of New Zealand court in Australia
 
-For the purposes of the taking of evidence or the receiving of submissions by video link or telephone conference from Australia under [section 168](#DLM394263), the New Zealand court may exercise in Australia all its powers which it is permitted to exercise in Australia under Australian law.
+For the purposes of the taking of evidence or the receiving of examination or submissions by audio link or audiovisual link from Australia under [section 168](#DLM394263), the New Zealand court may exercise in Australia all its powers that it is permitted to exercise in Australia under Australian law.
 
 1994 No 31 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 169: amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
 <a id="DLM394265"></a>
 
-#### 170 Evidence and submissions by video link
+#### 170 Evidence, examination, and submissions by audiovisual link
 
-Evidence must not be given or submissions made by video link from Australia unless the courtroom or other place where the New Zealand court is sitting in New Zealand and the place where the evidence is to be given or the submissions are to be made in Australia are equipped with video facilities that—
+Evidence must not be given, or examination or submissions made, by audiovisual link from Australia unless the courtroom or other place where the New Zealand court is sitting in New Zealand and the place where the evidence is to be given, or the examination is to be made, or the submissions are to be made, in Australia are equipped with facilities that—
 
-- (a) enable persons present at the place where the court is sitting in New Zealand to see and hear the person giving evidence or making the submissions in Australia; and
-- (b) enable persons present at the place where the evidence is given or the submissions are made in Australia to see and hear persons at the place where the court is sitting in New Zealand.
+- (a) enable persons present at the place where the court is sitting in New Zealand to see and hear the person giving evidence or making the examination or submissions in Australia; and
+- (b) enable persons present at the place where the evidence is given, the examination is made, or the submissions are made, in Australia to see and hear persons at the place where the court is sitting in New Zealand.
 
 1994 No 31 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 170 heading: amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 170: amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 170(a): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 170(b): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
 <a id="DLM394266"></a>
 
-#### 171 Evidence and submissions by telephone
+#### 171 Evidence, examination, and submissions by audio link
 
-Evidence must not be given or submissions made by telephone conference from Australia unless the courtroom or other place where the New Zealand court is sitting in New Zealand and the place where the evidence is to be given or the submissions are to be made in Australia are equipped with telephone conference facilities that—
+Evidence must not be given, or examination or submissions made, by audio link from Australia unless the courtroom or other place where the New Zealand court is sitting in New Zealand and the place where the evidence is to be given, or the examination is to be made, or the submissions are to be made, in Australia are equipped with facilities that—
 
-- (a) enable persons present at the place where the court is sitting in New Zealand to hear the person giving evidence or making the submissions in Australia; and
-- (b) enable persons present at the place where the evidence is given or the submissions are made in Australia to hear persons at the place where the court is sitting in New Zealand.
+- (a) enable persons present at the place where the court is sitting in New Zealand to hear the person giving evidence or making the examination or submissions in Australia; and
+- (b) enable persons present at the place where the evidence is given, the examination is made, or the submissions are made, in Australia to hear persons at the place where the court is sitting in New Zealand.
 
 1994 No 31 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 171 heading: amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 171: amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 171(a): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 171(b): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394267"></a>
 
 #### 172 Rights of Australian counsel
 
-A person who is entitled to practise as a barrister, or a solicitor, or both in a Supreme Court of a State or a territory of Australia from which evidence is to be given or submissions made by video link or telephone conference to a New Zealand court, is entitled to practise as a barrister, or solicitor, or both in relation to—
+(1) This section applies to a person who—
 
-- (a) the examination, cross-examination, or re-examination of a witness in Australia whose evidence is being given by video link or telephone conference in the proceeding before the New Zealand court; and
-- (b) the making of submissions by video link or telephone conference from Australia in the proceeding before the New Zealand court.
+- (a) is entitled to practise as a barrister, or a solicitor, or both in a Supreme Court of a State or a territory of Australia from which evidence is to be given or examination or submissions made under a direction under [section 168](#DLM394263); but
+- (b) is not entitled otherwise than under this section to appear before the New Zealand court to examine a person giving evidence, or to make submissions, under that direction.
+
+(2) The person is entitled to practise as a barrister, a solicitor, or both in relation to each appearance for the examination or submissions to which the direction relates, and each appearance of that kind is for the purposes of [section 27(1)(b)(i)](1-lawyers-and-conveyancers-act-2006.md#DLM365736) of the Lawyers and Conveyancers Act 2006 an appearance allowed by this Act.
 
 1994 No 31 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
-### Video link and telephone conferences in Australian proceedings
+<details><summary>Amendment history</summary>
+
+- Section 172: replaced, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
+### Audio links and audiovisual links in Australian proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394269"></a>
 
-#### 173 Australian court may take evidence and receive submissions by video link or telephone conference in New Zealand
+#### 173 Australian court may take evidence, and receive related examination and submissions, by audio link or audiovisual link from New Zealand
 
-An Australian court may take evidence or receive submissions from a person in New Zealand by video link or telephone conference for the purposes of a proceeding before that court.
+The taking of evidence, or receipt of an examination or submissions, from New Zealand in a proceeding in an Australian court is authorised if it is in accordance with the Trans-Tasman Proceedings Act 2010 (Aust).
 
 1994 No 31 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 173: replaced, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394270"></a>
 
 #### 174 Powers of Australian court
 
-(1) For the purposes of taking evidence from a witness in New Zealand or hearing submissions from a person in New Zealand, an Australian court may exercise in New Zealand any of its powers, except its powers to—
+(1) For the purposes of taking evidence from a witness in New Zealand or hearing examination or submissions from a person in New Zealand, an Australian court may exercise in New Zealand any of its powers, except its powers to—
 
 - (a) punish for contempt; and
 - (b) enforce or execute its judgments or process.
 
-(2) Subject to subsection (1), the Australian law that applies to the proceeding in Australia also applies to the practice and procedure of the Australian court in taking evidence or receiving submissions from a person in New Zealand.
+(2) Subject to subsection (1), the Australian law that applies to the proceeding in Australia also applies to the practice and procedure of the Australian court in taking evidence or receiving examination or submissions from a person in New Zealand.
 
 1994 No 31 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 174(1): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 174(2): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394271"></a>
 
@@ -3272,48 +3472,75 @@ An Australian court may take evidence or receive submissions from a person in Ne
 (1) Without limiting [section 174](#DLM394270), the Australian court may, by order,—
 
 - (a) direct that the hearing or any part of the hearing be held in private; or
-- (b) require any person to leave the place where the evidence is or is to be given or the submissions are or are to be made; or
+- (b) require any person to leave the place where the evidence is or is to be given, the examination is or is to be made, or the submissions are or are to be made; or
 - (c) prohibit or restrict the publication of evidence or the name of any party or of any witness.
 
 (2) An order made under subsection (1) may be enforced by a Judge of the High Court who, for that purpose, has and may exercise the powers, including the power to punish for contempt, that would have been available to enforce the order if it had been made by that Judge.
 
 1994 No 31 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 175(1)(b): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
 <a id="DLM394272"></a>
 
-#### 176 Place where evidence given part of Australian court
+#### 176 Place where evidence given or examination or submissions made part of Australian court
 
-For the purposes of [sections 174](#DLM394270) and [175](#DLM394271), the place in New Zealand where the evidence is given or the submissions are made in a proceeding before an Australian court are deemed to be part of that court.
+For the purposes of [sections 174](#DLM394270) and [175](#DLM394271), the place in New Zealand where the evidence is given, the examination is made, or the submissions are made in a proceeding before an Australian court are deemed to be part of that court.
 
 1994 No 31 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 176 heading: amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 176: amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394273"></a>
 
 #### 177 Privileges, protections, and immunities of Judges, counsel, and witnesses in Australian proceedings
 
-(1) A Judge of an Australian court has, in relation to the taking of evidence or the making of submissions by video link or telephone conference from a person in New Zealand, all the privileges, protections, and immunities of a Judge of the High Court.
+(1) A Judge of an Australian court has, in relation to the taking of evidence or the making of an examination or submissions by audio link or audiovisual link from a person in New Zealand, all the privileges, protections, and immunities of a Judge of the High Court.
 
-(2) A person appearing as a barrister, a solicitor, or both has, in relation to the taking of the evidence or the making of the submissions, all the privileges and immunities of counsel in the High Court.
+(2) A person appearing as a barrister, a solicitor, or both has, in relation to the taking of the evidence or the making of the examination or submissions, all the privileges and immunities of counsel in the High Court.
 
-(3) Every witness who gives evidence in a proceeding before an Australian court by video link or telephone conference from New Zealand has all the privileges and immunities of a witness in the High Court.
+(3) Every witness who gives evidence in a proceeding before an Australian court by audio link or audiovisual link from New Zealand has all the privileges and immunities of a witness in the High Court.
 
 1994 No 31 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 177(1): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 177(2): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 177(3): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394274"></a>
 
 #### 178 Power of Australian court to administer oaths in New Zealand
 
-(1) An Australian court may, for the purpose of obtaining the evidence of a person in New Zealand by video link or telephone conference, administer an oath or affirmation in accordance with the practice and procedure of that court.
+(1) An Australian court may, for the purpose of obtaining the evidence of a person in New Zealand by audio link or audiovisual link, administer an oath or affirmation in accordance with the practice and procedure of that court.
 
 (2) Evidence given by a person on oath or affirmation administered by the Australian court under subsection (1) is, for the purposes of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury), deemed to have been given as evidence in a judicial proceeding on oath.
 
 1994 No 31 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 178(1): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
 <a id="DLM394275"></a>
 
 #### 179 Contempt of Australian court
 
-(1) Every person commits an offence who, in New Zealand, at a place where evidence is being given or submissions are being made by video link or telephone conference in a proceeding before an Australian court,—
+(1) Every person commits an offence who, in New Zealand, at a place where evidence is being given, an examination is being made, or submissions are being made by audio link or audiovisual link in a proceeding before an Australian court,—
 
 - (a) assaults—
   - (i) a person appearing as a barrister, or solicitor, or both in the proceeding; or
@@ -3333,6 +3560,7 @@ For the purposes of [sections 174](#DLM394270) and [175](#DLM394271), the place 
 
 <details><summary>Amendment history</summary>
 
+- Section 179(1): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 - Section 179(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 
 </details>
@@ -3343,31 +3571,37 @@ For the purposes of [sections 174](#DLM394270) and [175](#DLM394271), the place 
 
 An officer of a New Zealand court may, at the request of an Australian court,—
 
-- (a) attend at the place in New Zealand where evidence is being or will be given or submissions are being or will be made by video link or telephone conference in a proceeding before the Australian court; and
+- (a) attend at the place in New Zealand where evidence is being or will be given, an examination is being or will be made, or submissions are being or will be made by audio link or audiovisual link in a proceeding before the Australian court; and
 - (b) take any action that the Australian court directs to facilitate the proceeding; and
 - (c) assist with the administering by the Australian court of an oath or affirmation.
 
 1994 No 31 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 180(a): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
+
 ### Enforcement of Australian orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394278"></a>
 
 #### 181 Enforcement of certain orders made by Australian court
 
-(1) Subsection (2) applies to an order made by an Australian Court under the Evidence and Procedure (New Zealand) Act 1994 of the Commonwealth of Australia for—
+<details><summary>Amendment history</summary>
 
-- (a) the payment of expenses incurred by a witness in complying with an Australian subpoena served on the witness in New Zealand; or
-- (b) the payment of expenses incurred by a person in connection with the taking of evidence or the making of submissions from New Zealand by video link or telephone, as the case may be.
+- Section 181: repealed, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 
-(2) For the purposes of the [Reciprocal Enforcement of Judgments Act 1934](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216422), an order to which this subsection applies is deemed,—
+</details>
 
-- (a) if the order was made by an Australian court that is a superior court, to be a money judgment of a superior court that had jurisdiction to make the order; or
-- (b) if the order was made by an Australian court that is not a superior court, to be a money judgment of a specified inferior court that had jurisdiction to make the order.
-
-(3) Nothing in [section 6](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216486) (except paragraphs (a), and (d) to (f) of subsection (1)) of the Reciprocal Enforcement of Judgments Act 1934 applies to an order referred to in subsection (1) of this section.
-
-1994 No 31 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+*\[Repealed\]*
 
 <a id="DLM394279"></a>
 
@@ -3427,7 +3661,7 @@ The High Court or a Judge may exercise the powers conferred by [section 185(1)](
 - (e) for the medical examination of any person:
 - (f) without limiting paragraph (e), for the taking and testing of samples of blood from any person.
 
-(3) An order under subsection (1) may not require any particular steps to be taken unless they are steps which can be required to be taken by way of obtaining evidence for the purposes of civil proceedings in the High Court (whether or not proceedings of the same description as those to which the application for the order relates).
+(3) An order under subsection (1) may not require any particular steps to be taken unless they are steps that can be required to be taken by way of obtaining evidence for the purposes of civil proceedings in the High Court (whether or not proceedings of the same description as those to which the application for the order relates).
 
 (4) Subsection (3) does not preclude the making of an order requiring a person to give evidence (either orally or in writing) otherwise than on oath if this is asked for by the requesting court.
 
@@ -3444,7 +3678,7 @@ The High Court or a Judge may exercise the powers conferred by [section 185(1)](
 
 #### 186 Privileges of witnesses
 
-(1) A person may not be compelled by an order under [section 185(1)](#DLM394296) to give any evidence which the person could not be compelled to give—
+(1) A person may not be compelled by an order under [section 185(1)](#DLM394296) to give any evidence that the person could not be compelled to give—
 
 - (a) in civil proceedings in New Zealand; or
 - (b) in civil proceedings in the country or territory in which the requesting court exercises jurisdiction.
@@ -3461,7 +3695,7 @@ The High Court or a Judge may exercise the powers conferred by [section 185(1)](
 
 (4) A person may not be compelled by an order under [section 185(1)](#DLM394296) to give any evidence if the giving of that evidence would be prejudicial to the security of New Zealand and a certificate signed by the Attorney-General to the effect that it would be so prejudicial for that person to do so is conclusive evidence of that fact.
 
-(5) In this section **giving evidence** includes—
+(5) In this section, **giving evidence** includes—
 
 - (a) answering any question:
 - (b) producing any document.
@@ -3511,15 +3745,16 @@ No order may be made under this subpart that is binding on the Crown or on any p
 
 #### 189 False statements
 
-(1) Every person commits an offence who, being required under [subsection 185(1)](#DLM394296) to give evidence (either orally or in writing) otherwise than on oath, makes a statement—
+(1) Every person commits an offence who, being required under [section 185(1)](#DLM394296) to give evidence (either orally or in writing) otherwise than on oath, makes a statement—
 
-- (a) which he or she knows to be false in a material particular; or
-- (b) which is false in a material particular and which he or she does not believe to be true.
+- (a) that he or she knows to be false in a material particular; or
+- (b) that is false in a material particular and that he or she does not believe to be true.
 
 (2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 3 years.
 
 <details><summary>Amendment history</summary>
 
+- Section 189(1): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 - Section 189(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 
 </details>
@@ -3532,7 +3767,7 @@ No order may be made under this subpart that is binding on the Crown or on any p
 
 #### 190 Interpretation
 
-In this subpart—
+In this subpart,—
 
 **High Court** means the High Court of New Zealand
 
@@ -3601,7 +3836,7 @@ This subpart does not affect the application or operation of [subpart 1](#DLM394
 - (c) the certificate of an overseas representative given under subsection (3); or
 - (d) any other process that the High Court or a Judge may accept.
 
-(2) Any letter of request or other document purporting to be sealed with the seal of any overseas court or signed by a Judge or other judicial officer or by a Registrar or other officer of the court must for the purpose of this section and [section 192](#DLM394515) be received in evidence without proof of—
+(2) Any letter of request or other document purporting to be sealed with the seal of any overseas court or signed by a Judge or other judicial officer or by a Registrar or other officer of the court must, for the purpose of this section and [section 192](#DLM394515), be received in evidence without proof of—
 
 - (a) the seal of the court; or
 - (b) the signature of the Judge or other person; or
@@ -3620,11 +3855,11 @@ This subpart does not affect the application or operation of [subpart 1](#DLM394
 
 #### 195 Protection of witnesses
 
-(1) A person may not be compelled by an order under [section 192](#DLM394515) to give evidence which the person could not be compelled to give in criminal proceedings in New Zealand.
+(1) A person may not be compelled by an order under [section 192](#DLM394515) to give evidence that the person could not be compelled to give in criminal proceedings in New Zealand.
 
 (2) A person may not be compelled by an order under [section 192](#DLM394515) to give any evidence if the giving of that evidence would infringe the jurisdiction of New Zealand or would otherwise be prejudicial to the security or sovereignty of New Zealand or would be likely to be prejudicial to the trading, commercial, or economic interests of New Zealand; and a certificate signed by the Attorney-General to the effect that it would be or, as the case requires, is likely to be so prejudicial for that person to do so is conclusive evidence of that fact.
 
-(3) In this section **giving evidence** includes—
+(3) In this section, **giving evidence** includes—
 
 - (a) answering any question:
 - (b) producing any document.
@@ -3662,7 +3897,7 @@ Every witness required to attend for examination by an order made under [section
 
 (5) If a certificate is given under subsection (3)(b), the jurat or attestation of the affidavit or declaration must state the name and official designation of the overseas representative on whose certificate the affidavit or declaration has been taken.
 
-(6) In this section—
+(6) In this section,—
 
 **affidavit** means any affidavit or affirmation made before a solicitor of the High Court
 
@@ -3694,12 +3929,18 @@ Every witness required to attend for examination by an order made under [section
 - (b) the hearing or disposal of applications for orders under any specified provisions in this Part:
 - (c) the lodging of documents or things with an Australian court in compliance with a New Zealand subpoena that requires only the production of documents or things by a witness:
 - (d) the transmission of documents or things lodged with a New Zealand court in compliance with an Australian subpoena to the Australian court that issued the subpoena:
-- (e) the giving of evidence and the making of submissions by video link or telephone conference in connection with proceedings before a New Zealand court or an Australian court:
+- (e) the giving of evidence and the making of examinations and submissions by audio link or audiovisual link in connection with proceedings before a New Zealand court or an Australian court:
 - (f) the receiving of facsimiles of documents or things:
 - (g) the form of New Zealand subpoenas and other documents:
 - (h) such other matters as are contemplated by or necessary for giving full effect to [subpart 1](#DLM394209) of this Part.
 
 (2) In the case of any other New Zealand court, rules or, as the case may be, regulations may be made under the authority of any enactment that provides for the making of rules or regulations governing the practice and procedure of the court that make provision for or relate to any of the matters referred to in paragraphs (a), (c), and (e) to (h) of subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 199(1)(e): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+
+</details>
 
 <a id="DLM394529"></a>
 
@@ -3831,7 +4072,7 @@ A party may make an application for directions under [section 103(1)](#DLM393936
 
 #### 211 Transitional provision concerning giving of evidence by child complainants
 
-The prosecution may make an application for directions under [section 107(1)](#DLM393941) before the commencement of that provision, for the purpose of ensuring that the application required under that section in respect of the giving of evidence in chief by the complainant and his or her cross-examination after the commencement of that provision, is made as early as practicable before the case is to be tried.
+The prosecution may make an application for directions under [section 107(1)](#DLM393941), before the commencement of that provision, for the purpose of ensuring that the application required under that section in respect of the giving of evidence in chief by the complainant and his or her cross-examination after the commencement of that provision, is made as early as practicable before the case is to be tried.
 
 <a id="DLM394547"></a>
 
@@ -3853,11 +4094,11 @@ A party may give notice under [section 135(1)](#DLM393977) or 135(3) of the tran
 
 If, under any of [sections 203 to 213](#DLM394536), any person is empowered to apply to a Judge under any provision before its commencement for any order or directions, the Judge also has power, before the commencement of the provision, to exercise any of the powers conferred by that provision on a Judge.
 
-### Repeal and amendments
+### Repeals and amendments
 
 <a id="DLM394551"></a>
 
-#### 215 Repeal
+#### 215 Repeals
 
 The enactments specified in [Schedule 1](#DLM394553) are repealed.
 
@@ -3893,7 +4134,7 @@ The enactments specified in [Schedule 2](#DLM394558) are amended in the manner s
 
 #### Summary Proceedings Act 1957 (1957 No 87)
 
-[Sections 3(1)(k)](../1957/87-summary-proceedings-act-1957.md#DLM311134), [60](../1957/87-summary-proceedings-act-1957.md#DLM311772), and [178A](../1957/87-summary-proceedings-act-1957.md#DLM313599).
+[Sections 3(1)(k)](../1957/87-summary-proceedings-act-1957.md#DLM311134), [60](../1957/87-summary-proceedings-act-1957.md#DLM311772), and 178A.
 
 <a id="DLM394558"></a>
 
@@ -4178,9 +4419,9 @@ Omit from [sections 157(1A)](../1957/87-summary-proceedings-act-1957.md#DLM31318
 
 [Section 168AA(5)](../1957/87-summary-proceedings-act-1957.md#DLM313538): omit “section 13C of the Evidence Act 1908” and substitute “section 112 of the Evidence Act 2006”.
 
-[Section 178A(1)](../1957/87-summary-proceedings-act-1957.md#DLM313599): omit “section 13A(2) of the Evidence Act 1908” and substitute “section 108(5) of the Evidence Act 2006”.
+Section 178A(1): omit “section 13A(2) of the Evidence Act 1908” and substitute “section 108(5) of the Evidence Act 2006”.
 
-[Section 178A(2)](../1957/87-summary-proceedings-act-1957.md#DLM313599): omit “section 13B or section 13C of the Evidence Act 1908” and substitute “sections 110 to 112 of the Evidence Act 2006”.
+Section 178A(2): omit “section 13B or section 13C of the Evidence Act 1908” and substitute “sections 110 to 112 of the Evidence Act 2006”.
 
 [Section 182(1)](../1957/87-summary-proceedings-act-1957.md#DLM313715): omit “section 13A(2) of the Evidence Act 1908” and substitute “section 108(2) of the Evidence Act 2006”.
 
@@ -4263,56 +4504,29 @@ Repeal [section 3(5)](../1996/69-united-nations-convention-on-the-law-of-the-sea
 
 [Regulation 143(1)(a)](../../../secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md#DLM7688): omit “prescribed by the Justices of the Peace Act 1927 or by the Evidence Act 1908, as the case may be” and substitute “required by the Oaths and Declarations Act 1957”.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Evidence Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Evidence Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 [Evidence Amendment Act 2013](../2013/29-evidence-amendment-act-2013.md#DLM5189082) (2013 No 29)
 
 [Evidence Amendment Act 2011](../2011/89-evidence-amendment-act-2011.md#DLM4058400) (2011 No 89)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
+
+Trans-Tasman Proceedings Act 2010 (2010 No 108): [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329)
 
 Courts (Remote Participation) Act 2010 (2010 No 94): [section 19](../2010/94-courts-remote-participation-act-2010.md#DLM2600770)
 
