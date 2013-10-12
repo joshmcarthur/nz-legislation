@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2013-10-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 12 October 2013
 
 **Assent:** 24 December 2002
 
@@ -1290,6 +1290,47 @@ A local authority must act in accordance with the following principles in relati
 (5) An employee of a local authority who is elected to be a member of the local authority's governing body must resign from his or her position as an employee of the local authority before taking up his or her position as a member of the local authority.
 
 1974 No 66 [ss 101C](../1974/66-local-government-act-1974.md#DLM417660), [101CA](../1974/66-local-government-act-1974.md#DLM417664), [101N](../1974/66-local-government-act-1974.md#DLM417811), [101T](../1974/66-local-government-act-1974.md#DLM417831)
+
+<a id="DLM5679200"></a>
+
+#### 41A Role and powers of mayors
+
+(1) The role of a mayor is to provide leadership to—
+
+- (a) the other members of the territorial authority; and
+- (b) the people in the district of the territorial authority.
+
+(2) Without limiting subsection (1), it is the role of a mayor to lead the development of the territorial authority's plans (including the long-term plan and the annual plan), policies, and budgets for consideration by the members of the territorial authority.
+
+(3) For the purposes of subsections (1) and (2), a mayor has the following powers:
+
+- (a) to appoint the deputy mayor:
+- (b) to establish committees of the territorial authority:
+- (c) to appoint the chairperson of each committee established under paragraph (b), and, for that purpose, a mayor—
+  - (i) may make the appointment before the other members of the committee are determined; and
+  - (ii) may appoint himself or herself.
+
+(4) However, nothing in subsection (3) limits or prevents a territorial authority from—
+
+- (a) removing, in accordance with [clause 18](#DLM175672) of Schedule 7, a deputy mayor appointed by the mayor under subsection (3)(a); or
+- (b) discharging or reconstituting, in accordance with [clause 30](#DLM175699) of Schedule 7, a committee established by the mayor under subsection (3)(b); or
+- (c) appointing, in accordance with [clause 30](#DLM175699) of Schedule 7, 1 or more committees in addition to any established by the mayor under subsection (3)(b); or
+- (d) discharging, in accordance with[clause 31](#DLM176002) of Schedule 7, a chairperson appointed by the mayor under subsection (3)(c).
+
+(5) A mayor is a member of each committee of a territorial authority.
+
+(6) To avoid doubt, a mayor must not delegate any of his or her powers under subsection (3).
+
+(7) To avoid doubt,—
+
+- (a) [clause 17(1)](#DLM175671) of Schedule 7 does not apply to the election of a deputy mayor of a territorial authority unless the mayor of the territorial authority declines to exercise the power in subsection (3)(a):
+- (b) [clauses 25](#DLM175686) and [26(3)](#DLM175691) of Schedule 7 do not apply to the appointment of the chairperson of a committee of a territorial authority established under subsection (3)(b) unless the mayor of the territorial authority declines to exercise the power in subsection (3)(c) in respect of that committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 41A: inserted, on 12 October 2013, by [section 21](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499240) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+
+</details>
 
 <a id="DLM171859"></a>
 
