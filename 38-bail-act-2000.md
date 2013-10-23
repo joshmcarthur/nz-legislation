@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 23 October 2013
 
 **Assent:** 10 October 2000
 
@@ -64,7 +64,7 @@ In this Act, unless the context otherwise requires,—
 
 **judicial officer** has the same meaning as in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011
 
-**Police bail** means bail granted by a Police employee under [section 21(1)](#DLM68384)
+**Police bail** means bail granted by a Police employee under [section 21(1)](#DLM68931)
 
 **Police employee** has the same meaning as in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
@@ -347,7 +347,7 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 
 #### 14 Exercise of discretion when considering bail pending appeal
 
-(1) If a person is in custody under a conviction and is appealing the conviction or sentence, or both, the court must not grant bail unless it is satisfied on the balance of probabilities that it would be in the interests of justice in the particular case to do so.
+(1) If a person is in custody or subject to a sentence of home detention under a conviction and is appealing the conviction or sentence, or both, the court must not grant bail unless it is satisfied on the balance of probabilities that it would be in the interests of justice in the particular case to do so.
 
 (2) The onus is on the appellant to show cause why bail should be granted.
 
@@ -358,6 +358,12 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 - (c) the likely length of time that will pass before the appeal is heard:
 - (d) the personal circumstances of the appellant and the appellant's immediate family:
 - (e) any other consideration that the court considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 23 October 2013, by [section 4](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088215) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
 
 ### Special provision as to bail of young persons remanded
 
@@ -527,7 +533,7 @@ A court may, having regard to the interests of the defendant or any other person
 
 (1) Any Police employee may, if he or she considers it prudent to do so, grant bail (**Police bail**) to a defendant who is charged with an offence and has been arrested without a warrant.
 
-(2) Subsection (1) does not apply in any case to which any of [section 9](#DLM68906), [9A](#DLM5595084), [10](#DLM68907), [12](#DLM68911), [16](../2013/66-bail-amendment-act-2013.md#DLM5565506), or [17A](../2013/66-bail-amendment-act-2013.md#DLM4454149) applies.
+(2) Subsection (1) does not apply in any case to which any of [section 9](#DLM68906), [9A](#DLM5595084), [10](#DLM68907), [12](#DLM68911), [16](#DLM68923), or [17A](#DLM5598942) applies.
 
 (3) In determining whether it is prudent to grant Police bail to a defendant charged with an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, the Police employee must make the need to protect the victim of the alleged offence the paramount consideration.
 
@@ -1219,7 +1225,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 - (b) an order varying or revoking any existing authorisation of absence from the EM address:
 - (c) an order varying the EM address.
 
-(1B) If the court makes an order under subsection (1) in relation to an EM condition, [sections 30A to 30S](#DLM5595371) apply to the extent necessary and with the necessary modifications.
+(1B) If the court makes an order under subsection (1) in relation to an EM condition, [sections 30A to 30S](#DLM5595322) apply to the extent necessary and with the necessary modifications.
 
 (2) If the proceedings for the offence with which the defendant is charged are transferred to the High Court, any application for an order varying or revoking any condition of bail or substituting or imposing any other condition of bail must be made to the court to which the proceedings have been transferred.
 
@@ -1925,49 +1931,63 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 <a id="DLM68994"></a>
 
-#### 53 Granting of bail to appellant in custody pending appeal to District Court presided over by District Court Judge
+#### 53 Granting of bail to appellant in custody or on home detention pending appeal to District Court presided over by District Court Judge
 
-(1) This section applies if a person is in custody under a conviction and is appealing the conviction or sentence, or both, to a District Court presided over by a District Court Judge.
+(1) This section applies if a person—
 
-(2) If the appellant is in custody only under the conviction to which the appeal relates, the appellant is bailable, at any time before the hearing of the appeal,—
+- (a) is in custody under a conviction or sentence, or is subject to a sentence of home detention; and
+- (b) is appealing the conviction or sentence, or both, to a District Court presided over by a District Court Judge.
+
+(2) If the appellant is in custody, or is subject to a sentence of home detention, only under the conviction to which the appeal relates, the appellant is bailable, at any time before the hearing of the appeal,—
 
 - (a) at the discretion of the Justice or Justices or a Community Magistrate or Community Magistrates who presided over the District Court whose determination is appealed against; or
 - (b) if that Justice or those Justices or that Community Magistrate or those Community Magistrates are not available, at the discretion of a District Court Judge or some other Justice or Community Magistrate.
 
 (3) Subject to the provisions of [section 31](#DLM68947) (as applied by subsection (4)), if an appellant is granted bail, the appellant must be released on condition that the appellant attend personally at the District Court dealing with the appeal on the day on which the appeal is to be heard and on any day to which the hearing may from time to time be adjourned.
 
-(4) If an appellant is granted bail under this section, the provisions of [sections 30 to 33](#DLM68944), [34](#DLM68956), [37](#DLM68959), [38](#DLM68962), [39](#DLM68964), and [51](#DLM68991), as far as they are applicable and with any necessary modifications, apply as if the appellant were a defendant remanded in custody who had been granted bail.
+(4) If an appellant is granted bail under this section, the provisions of [sections 30 to 33](#DLM68944), [35](#DLM68957), [37](#DLM68959), [38](#DLM68962), [39](#DLM68964), and [51](#DLM68991), as far as they are applicable and with any necessary modifications, apply as if the appellant were a defendant remanded in custody who had been granted bail.
 
 (5) If an appellant is granted or refused bail under this section, or any decision is made under [section 33(1)](#DLM68953) (as applied by subsection (4)) in respect of any appellant, the provisions of [sections 41](#DLM68973) and [42](#DLM68975), as far as they are applicable and with any necessary modifications, apply as if the appellant were a defendant who had been granted or, as the case may be, refused bail.
 
-(6) [Section 54(6)](#DLM68995) applies for the purpose of this section.
+(6) For the purposes of this section,—
+
+- (a) an appellant is not deemed to be in custody only under the conviction to which the appeal relates if a direction has been given under [section 83](../2002/9-sentencing-act-2002.md#DLM136445) of the Sentencing Act 2002 that another sentence or term of imprisonment is to follow the sentence imposed on that conviction, and the appellant has not appealed against the conviction in respect of which that other sentence or term was imposed; and
+- (b) an appellant is not deemed to be subject to a sentence of home detention only under the conviction to which the appeal relates if a direction has been given under [section 80B](../2002/9-sentencing-act-2002.md#DLM136402) of the Sentencing Act 2002 that another sentence of home detention is to follow the sentence imposed on that conviction, and the appellant has not appealed against the conviction in respect of which that other sentence was imposed.
 
 (7) If an appeal is filed on a question of law under [subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 and the appeal relates to a person's conviction, this section applies to the convicted person as it does to the appellant.
 
 <details><summary>Amendment history</summary>
 
 - Section 53: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 53 heading: amended, on 23 October 2013, by [section 6(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 53(1): replaced, on 23 October 2013, by [section 6(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 53(2): amended, on 23 October 2013, by [section 6(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 53(4): amended, on 23 October 2013, by [section 6(4)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 53(6): replaced, on 23 October 2013, by [section 6(5)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
 <a id="DLM68995"></a>
 
-#### 54 Granting of bail to appellant in custody pending appeal to High Court
+#### 54 Granting of bail to appellant in custody or on home detention pending appeal to High Court
 
-(1) This section applies if a person is in custody under a conviction and is appealing the conviction or sentence, or both, to the High Court.
+(1) This section applies if a person—
 
-(2) If the appellant is in custody only under the conviction to which the appeal relates, the appellant is bailable at any time before the hearing of the appeal—
+- (a) is in custody under a conviction or is subject to a sentence of home detention; and
+- (b) is appealing the conviction or sentence, or both, to the High Court.
+
+(2) If the appellant is in custody, or is subject to a sentence of home detention, only under the conviction to which the appeal relates, the appellant is bailable at any time before the hearing of the appeal—
 
 - (a) at the discretion of the District Court Judge who presided over the District Court whose determination is appealed against; or
 - (b) if that District Court Judge is not available, at the discretion of some other District Court Judge.
 
 (3) Subject to the provisions of [section 31](#DLM68947) (as applied by subsection (4)), if an appellant is granted bail, the appellant must be released on condition that the appellant attend personally at the High Court on the day on which the appeal is to be heard and on any day to which the hearing may from time to time be adjourned.
 
-(4) If an appellant is granted bail under this section, the provisions of [sections 30 to 33](#DLM68944), [35 to 39](../2013/66-bail-amendment-act-2013.md#DLM4869214), and [52](#DLM68993), as far as they are applicable and with any necessary modifications, apply as if the appellant were a defendant remanded in custody who had been granted bail.
+(4) If an appellant is granted bail under this section, the provisions of [sections 30 to 33](#DLM68944), [35 to 39](#DLM68957), and [52](#DLM68993), as far as they are applicable and with any necessary modifications, apply as if the appellant were a defendant remanded in custody who had been granted bail.
 
 (5) If an appellant is granted or refused bail under this section, or any decision is made under [section 33(1)](#DLM68953) (as applied by subsection (4)) in respect of any appellant, the provisions of [sections 44](#DLM68977) and [45](#DLM68979), as far as they are applicable and with all necessary modifications, apply as if the appellant were a defendant who had been granted or, as the case may be, refused bail.
 
-(6) For the purposes of this section, an appellant is not deemed to be in custody only under the conviction to which the appeal relates if a direction has been given under [section 83](../2002/9-sentencing-act-2002.md#DLM136445) of the Sentencing Act 2002 that another sentence or term of imprisonment is to follow the sentence imposed on that conviction, and the appellant has not appealed against the conviction in respect of which that other sentence or term was imposed.
+(6) [Section 53(6)](#DLM68994) applies for the purposes of this section.
 
 (7) If an appeal is filed on a question of law under [subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 and the appeal relates to a person's conviction, this section applies to the convicted person as it does to the appellant.
 
@@ -1976,25 +1996,36 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 <details><summary>Amendment history</summary>
 
 - Section 54: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 54 heading: amended, on 23 October 2013, by [section 7(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342105) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 54(1): replaced, on 23 October 2013, by [section 7(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342105) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 54(2): amended, on 23 October 2013, by [section 7(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342105) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 54(4): amended, on 4 September 2013, by [section 38](../2013/66-bail-amendment-act-2013.md#DLM4869219) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 54(6): replaced, on 23 October 2013, by [section 7(4)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342105) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
 <a id="DLM68996"></a>
 
-#### 55 Granting of bail to appellant in custody pending appeal to Court of Appeal or Supreme Court
+#### 55 Granting of bail to appellant in custody or on home detention pending appeal to Court of Appeal or Supreme Court
 
-(1) This section applies if a person is in custody under a conviction and is appealing the conviction or sentence, or both, to the Court of Appeal or the Supreme Court.
+(1) This section applies if a person—
 
-(2) The Court of Appeal or the Supreme Court (as the case may be) or the Judge who presided at the trial in the court below may, if it or the Judge thinks fit, on the application of an appellant and on such terms and subject to such conditions as the court or Judge thinks fit, grant bail to the appellant pending the determination of the appeal, if the appellant is in custody only under the conviction to which the appeal relates.
+- (a) is in custody under a conviction or is subject to a sentence of home detention; and
+- (b) is appealing the conviction or sentence, or both, to the Court of Appeal or the Supreme Court.
+
+(2) The Court of Appeal or the Supreme Court (as the case may be) or the Judge who presided at the trial in the court below may, if it or the Judge thinks fit, on the application of an appellant and on such terms and subject to such conditions as the court or Judge thinks fit, grant bail to the appellant pending the determination of the appeal, if the appellant is in custody, or is subject to a sentence of home detention, only under the conviction to which the appeal relates.
 
 (3) If an appeal is filed on a question of law under [subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 and the appeal relates to a person's conviction, this section applies to the convicted person as it does to the appellant.
 
-(4) For the purposes of this section, an appellant is not deemed to be in custody only under the conviction to which the appeal relates if a direction has been given under [section 83](../2002/9-sentencing-act-2002.md#DLM136445) of the Sentencing Act 2002 that another sentence or term of imprisonment is to follow the sentence imposed on that conviction, and the appellant has not appealed against the conviction in respect of which that other sentence or term was imposed.
+(4) [Section 53(6)](#DLM68994) applies for the purposes of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 55: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 55 heading: amended, on 23 October 2013, by [section 8(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342106) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 55(1): replaced, on 23 October 2013, by [section 8(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342106) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 55(2): amended, on 23 October 2013, by [section 8(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342106) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 55(4): replaced, on 23 October 2013, by [section 8(4)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342106) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -2036,26 +2067,60 @@ If under [section 302(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360490) 
 
 #### 58 Time on bail pending appeal not to be taken as time served
 
-[Section 95](../2002/10-parole-act-2002.md#DLM139375) of the Parole Act 2002 applies if an appellant is released on bail pending an appeal.
+(1) [Section 95](../2002/10-parole-act-2002.md#DLM139375) of the Parole Act 2002 applies if an appellant is released on bail pending an appeal.
+
+(2) For the purpose of calculating how much time an offender who is subject to a sentence of home detention has served, time ceases to run on the sentence during any period in which the offender is released on bail pending an appeal.
 
 <details><summary>Amendment history</summary>
 
-- Section 58: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 58: replaced, on 23 October 2013, by [section 9](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342107) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
 <a id="DLM69603"></a>
 
-#### 59 Surrender of appellant released on bail
+#### 59 Surrender of appellant released on bail from sentence of imprisonment
 
-(1) An appellant who has been released from custody on bail pending the hearing of the appeal may surrender himself or herself and apply to a judicial officer of the court that released the defendant on bail for the discharge of bail.
+(1) An appellant who has been released from custody on bail pending the hearing of the appeal may surrender himself or herself and apply to a judicial officer of the court that released the appellant on bail for the discharge of bail.
 
-(2) A judicial officer who discharges the bail of a defendant may then issue a warrant for the arrest of the appellant and for his or her committal to a prison for the unexpired term of the sentence originally imposed.
+(2) A judicial officer who discharges the bail of an appellant may then issue a warrant for the arrest of the appellant and for his or her committal to a prison for the unexpired term of the sentence originally imposed.
 
 <details><summary>Amendment history</summary>
 
 - Section 59: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 59 heading: amended, on 23 October 2013, by [section 10(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342109) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 59(1): amended, on 23 October 2013, by [section 10(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342109) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 59(2): amended, on 23 October 2013, by [section 10(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342109) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 59(2): amended, on 4 September 2013, by [section 39](../2013/66-bail-amendment-act-2013.md#DLM4869220) of the Bail Amendment Act 2013 (2013 No 66).
+
+</details>
+
+<a id="DLM5693442"></a>
+
+#### 60 Surrender of appellant released on bail from sentence of home detention
+
+(1) An appellant who has been released from a sentence of home detention on bail pending the hearing of an appeal may surrender himself or herself and apply to a District Court Judge for the discharge of bail, and the District Court Judge may order that the appellant resume serving the sentence of home detention.
+
+(2) If an appellant applies for the discharge of bail under subsection (1), the District Court Judge may,—
+
+- (a) if the appellant has been on bail for longer than 2 months, adjourn the matter to enable a probation officer to obtain the information required under subsection (3); and
+- (b) either—
+  - (i) remand the appellant in custody; or
+  - (ii) grant the appellant bail for the period of the adjournment.
+
+(3) Before ordering that an appellant resume serving a sentence of home detention under subsection (1), the District Court Judge must, if the appellant has been on bail for longer than 2 months, consider information from a probation officer on—
+
+- (a) whether the home detention residence is still available and suitable; and
+- (b) whether every relevant occupant (as defined in [section 26A(4)(a)](../2002/9-sentencing-act-2002.md#DLM135582) of the Sentencing Act 2002) of the home detention residence consents, in accordance with section 26A(3)(d) of the Sentencing Act 2002, to the appellant resuming the sentence at the home detention residence.
+
+(4) If a District Court Judge orders that the appellant resume serving the sentence of home detention,—
+
+- (a) the appellant must go to and remain at the home detention residence unless absent in accordance with [section 80C(3)(a) or (b)](../2002/9-sentencing-act-2002.md#DLM136403) of the Sentencing Act 2002; and
+- (b) the sentence of home detention resumes when the appellant has arrived at the home detention residence under paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 60: inserted, on 23 October 2013, by [section 11](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342110) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -2387,6 +2452,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Administration of Community Sentences and Orders Act 2013 (2013 No 88): [Parts 1](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088213), [2](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342102)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
