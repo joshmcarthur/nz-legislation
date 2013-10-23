@@ -10,9 +10,9 @@ gazetted: "2004-06-03"
 
 # Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/140/en/2013-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/140/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2013
+**Version as at:** 23 October 2013
 
 Silvia Cartwright, Governor-General
 
@@ -67,11 +67,11 @@ In these regulations, unless the context otherwise requires,—
 
 **Crown facility** means a maritime facility that is owned by the Crown or administered by the Secretary
 
-**enforcement officer** means a person appointed to be an enforcement officer for the lake under [section 650I(3)](../../../act/public/1974/66-local-government-act-1974.md#DLM423547) of the Local Government Act 1974
+**enforcement officer** means a person appointed to be an enforcement officer for the lake under Part 3A of the Maritime Transport Act 1994
 
 **fee** means the fee for the relevant permit set out in [Schedule 1](#DLM259537)
 
-**harbourmaster** means a person appointed to be a harbourmaster for the lake under [section 650I(3)](../../../act/public/1974/66-local-government-act-1974.md#DLM423547) of the Local Government Act 1974
+**harbourmaster** means a person appointed to be a harbourmaster for the lake under Part 3A of the Maritime Transport Act 1994
 
 **hovercraft** means a machine designed to be supported in the atmosphere, wholly or partly by air expelled from the machine that forms a cushion extending beneath the machine to the surface of the ground, water, or other portion of the earth's surface
 
@@ -97,6 +97,13 @@ In these regulations, unless the context otherwise requires,—
 - (b) available to be let on hire or for reward
 
 **Secretary** means the Secretary for Local Government.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **enforcement officer**: amended, on 23 October 2013, by [section 90](../../../act/public/2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Regulation 3 **harbourmaster**: amended, on 23 October 2013, by [section 90](../../../act/public/2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM259525"></a>
 
@@ -453,6 +460,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../../../act/public/2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
 [Lake Taupo (Crown Facilities, Permits and Fees) Amendment Regulations 2013](../2013/393-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2013.md#DLM5559310) (SR 2013/393)
 
