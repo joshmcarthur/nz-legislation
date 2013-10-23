@@ -9,17 +9,17 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 23 October 2013
 
 **Assent:** 8 November 1974
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -18920,7 +18920,7 @@ and each of those expressions includes all necessary approaches and means of ent
 
 <details><summary>Amendment history</summary>
 
-- Part 39A: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541)of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Part 39A: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -18928,238 +18928,127 @@ and each of those expressions includes all necessary approaches and means of ent
 
 #### 650A Councils may carry out harbour works
 
-(1) For the purposes of this Part,—
-
-- (a) a regional council may—
-  - (i) erect and maintain navigation aids:
-  - (ii) remove obstructions and impediments to navigation, and execute and maintain works which in the opinion of the council tend to improve navigation:
-- (b) a territorial authority may—
-  - (i) erect and maintain quays, docks, piers, wharves, jetties, launching ramps, and any other works for the improvement, protection, management, or utilisation of waters within its district:
-  - (ii) erect and maintain protective works (other than works undertaken under the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364)) to prevent the encroachment of waters within its district:
-  - (iii) carry out such other navigation or harbour-related functions and responsibilities as it may have under a local government reorganisation scheme under this Act.
-
-(2) All wharves, jetties, and other works constructed by a council under the authority of this section belong to the council.
-
-(3) A council or other local authority may not construct wharves or other works, or levy any tolls, on land owned by some other person, without that person's consent.
-
-(4) The powers conferred by this section are subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
-
 <details><summary>Amendment history</summary>
 
-- Section 650A: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650A: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423531"></a>
 
 #### 650B Appointment of harbourmasters, enforcement officers, and honorary officers
 
-(1) A regional council may appoint such harbourmasters and enforcement officers (including honorary enforcement officers) as it thinks necessary for the purposes of this Part.
-
-(2) An honorary enforcement officer of a council has only such powers of enforcement officers under this Part as the council specifies in the instrument appointing the person to be an honorary enforcement officer.
-
-(3) Harbourmasters appointed under subsection (1) must have such qualifications as may be required by maritime rules.
-
 <details><summary>Amendment history</summary>
 
-- Section 650B: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650B: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423533"></a>
 
 #### 650C General powers of harbourmasters and enforcement officers
 
-(1) A harbourmaster or enforcement officer of a regional council may at any time, for the purposes of carrying out his or her duty, enter and remain on any ship in waters within the council's region.
-
-(2) A harbourmaster or an enforcement officer (together with such assistants and equipment as are considered necessary) may enter and remain on any maritime facility, or on any land or property of a port company or other operator of a port facility, within the region of the council that appointed the harbourmaster for the purposes of carrying out his or her functions.
-
-(3) For the purpose of ensuring navigation safety, a harbourmaster or enforcement officer may give directions regulating—
-
-- (a) the time and manner in which any ship may enter into, depart from, lie, or navigate in those waters:
-- (b) the position, mooring, unmooring, placing, removing, securing, or unsecuring of any ship within those waters:
-- (c) the manner in which any ship within those waters, or at any maritime facility, may take in or discharge its cargo or any part of its cargo, and the manner in which cargo is secured or is being handled on a ship where there is a risk of cargo falling overboard and becoming a hazard to navigation.
-
 <details><summary>Amendment history</summary>
 
-- Section 650C: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650C: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423535"></a>
 
 #### 650D Harbourmaster may remove ships
 
-(1) For the purposes of ensuring navigation safety or enforcing navigation bylaws, a harbourmaster of a regional council may—
-
-- (a) direct the master of any ship in waters within the region of the council, or lying at any maritime facility, to moor, unmoor, anchor, weigh anchor, secure, unsecure, place, or move his or her ship; and
-- (b) cause the ship to be moored or unmoored or to be anchored or to weigh anchor or to be secured or unsecured or to be placed or removed according to the harbourmaster's directions, and employ a sufficient number of persons for the purpose.
-
-(2) A harbourmaster of a regional council may, in relation to any floating, submerged, or stranded object (other than one to which [section 650K](#DLM423558) applies) that the harbourmaster considers is a hazard to navigation, do or cause to be done anything referred to in subsection (1)(b) (as if the object were a ship).
-
-(3) The expenses incurred by a harbourmaster under subsection (1) or subsection (2) are payable by the master and the owner of the ship, or by the owner of the object (as the case may be), and are recoverable as a debt due to the council.
-
 <details><summary>Amendment history</summary>
 
-- Section 650D: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650D: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423537"></a>
 
 #### 650E Harbourmasters and others may regulate some navigation activities
 
-(1) A harbourmaster of a regional council may, in the interests of navigation safety, do all or any of the following things in relation to any waters within the council's region:
-
-- (a) require the person appearing to be in charge of any ship or seaplane to stop, and to give his or her name and address, on being requested to do so by the harbourmaster:
-- (b) require any person found committing an offence against the council's navigation bylaws to give his or her name and address:
-- (c) on informing the owner of a ship or seaplane of an alleged offence against the council's navigation bylaws, and on requesting the owner to do so, require the owner to give all information in the owner's possession or obtainable by the owner which may lead to the identification of the person by whom the offence is alleged to have been committed:
-- (d) regulate and control the traffic and navigation, and provide specially for the direct and personal control of that traffic, on any day or occasion of unusual or extraordinary traffic.
-
-(2) A person authorised by the council, or any constable acting on the request of the harbourmaster or such an authorised person, who—
-
-- (a) has received a complaint that there has been a breach of any of the council's navigation bylaws; and
-- (b) on investigation of the complaint, is of the opinion that there has been a breach of the council's navigation bylaws,—
-
-may exercise any power under subsection (1)(a) to (c).
-
-(3) If a harbourmaster or enforcement officer of a regional council believes on reasonable grounds that a person has committed a breach of maritime rules involving navigation safety, the harbourmaster or enforcement officer may exercise any power under subsection (1)(a) to (c), and those provisions apply with any necessary modifications.
-
-(4) No honorary enforcement officer may exercise any power under subsection (1)(c) or (d).
-
 <details><summary>Amendment history</summary>
 
-- Section 650E: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 650E(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 650E: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423539"></a>
 
 #### 650F Application of section 710 and other requirements
 
-(1) [Section 710](#DLM425245) applies in respect of every harbourmaster, enforcement officer, and honorary enforcement officer.
-
-(2) In addition to complying with [section 710](#DLM425245), before entering a place in the exercise of any power under any of [sections 650C to 650E](#DLM423533), a harbourmaster, enforcement officer, or honorary enforcement officer must produce the person's written warrant under section 710 to any person appearing to be in charge of the place entered—
-
-- (a) on entering the place (if such a person is then present); and
-- (b) at any reasonable time thereafter, if asked to do so by the person.
-
-(3) If there is no person appearing to be in charge of the place at any time between the time of entry and the time the harbourmaster, enforcement officer, or honorary enforcement officer leaves the place, the harbourmaster or officer must, as soon as is practicable upon leaving the place, give an occupier or person in charge of the place written notice stating that the place has been entered, and specifying the following matters:
-
-- (a) the time and date of entry:
-- (b) the circumstances and purpose of entry:
-- (c) the name, office or position, and employer of every person entering:
-- (d) every thing that has been seized, or that nothing has been seized, and every action taken, or that no action has been taken.
-
-(4) This section applies to a constable who exercises any power under [section 650E](#DLM423537) as if his or her warrant card or other evidence of appointment were a warrant under [section 710](#DLM425245).
-
 <details><summary>Amendment history</summary>
 
-- Section 650F: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 650F(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 650F: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423541"></a>
 
 #### 650G Offence
 
-A person commits an offence against this Act who fails without reasonable cause to comply with a direction or requirement given or made under [section 650C](#DLM423533) or [section 650D](#DLM423535) or [section 650E](#DLM423537).
-
 <details><summary>Amendment history</summary>
 
-- Section 650G: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650G: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423543"></a>
 
 #### 650H Freedom of passage for officers of Customs, etc
 
-Officers of Customs, officers of the Ministry of Agriculture and Forestry, officers of the Ministry of Fisheries, officers of Maritime New Zealand, and persons acting under the authority of the Authority or the Director of Maritime New Zealand, acting in the execution of their duty, have at all times free ingress, passage, and egress, into, through, and out of waters within the region of a regional council, by land or water, and with ships or otherwise, and over any wharf.
-
 <details><summary>Amendment history</summary>
 
-- Section 650H: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 650H: amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 650H: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423547"></a>
 
 #### 650I Crown harbours and facilities
 
-(1) This section applies to waters, maritime facilities, and maritime works that—
-
-- (a) are owned or operated by the Crown; and
-- (b) are not subject to the jurisdiction of a local authority.
-
-(2) Where this section applies, the Crown may—
-
-- (a) regulate and lease, and charge for, the use of maritime facilities and maritime works:
-- (b) exercise navigation safety control over any area:
-- (c) do any other thing that a regional council or other local authority may do in relation to waters, maritime facilities, or maritime works under this Part or under any of the provisions of [sections 684B to 684F](#DLM423833) and [sections 699A to 699D](#DLM424275).
-
-(3) The responsible Minister may appoint such harbourmasters and enforcement officers for the purposes of this section as he or she thinks fit; and such harbourmasters and enforcement officers have the powers of a harbourmaster or enforcement officer (as the case may be) under this Part.
-
-(4) For the purposes of this section, the responsible Minister is,—
-
-- (a) in the case of facilities or works under the control or management of the Department of Conservation, the Minister of Conservation:
-- (b) in the case of waters, facilities, or works under the control or management of the New Zealand Defence Force, the Minister of Defence:
-- (c) in the case of the harbour to which the Milford Sound Harbour Regulations 1983 (SR 1983/103) apply, and any Crown-owned or operated facilities or works associated with that harbour, the Minister of Transport:
-- (d) in any other case, the Minister of Local Government.
-
-(5) The Governor-General may, by Order in Council, make regulations relating the use of maritime facilities and maritime works to which this section applies.
-
-(6) Regulations made under subsection (5) may provide for the leasing, or the making of charges for the use of, maritime facilities and maritime works to which this section applies:
-
-(7) For the purposes of subsection (5), [section 723](#DLM425404) is to continue to have effect as if it had not been repealed by the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
-
 <details><summary>Amendment history</summary>
 
-- Section 650I: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 650I(2)(c): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 650I(5): inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 650I(6): inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 650I(7): inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 650I: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423551"></a>
 
 #### 650J Delegation or transfer of council's functions, duties, or powers under this Part
 
-(1) A council may, in accordance with this section,—
-
-- (a) transfer to another public authority any of its functions, duties, or powers (other than this power of transfer) under this Part:
-- (b) delegate to a port operator any functions, duties, or powers (other than a power to make bylaws) under this Part that relate to navigation safety.
-
-(2) A transferee under subsection (1)(a) may delegate to a port operator any of the functions, duties, and powers transferred under that provision to the transferee that relate to navigation safety.
-
-(3) If any functions, duties, or powers delegated under subsection (1)(b) are exercisable or required to be performed by a harbourmaster, those functions, duties, and powers may be exercised or performed by employees of the port operator, subject to any conditions set out in the instrument of delegation.
-
-(4) [Section 37SC](#DLM416606), with any necessary modifications, applies to transfers under subsection (1)(a), but nothing in this section limits any provision of that section that provides for any matter not provided for in this section.
-
-(5) [Section 715](#DLM425266), with any necessary modifications, applies to delegations under subsection (1)(b) or subsection (2), but nothing in this section limits any provision of section 715 that provides for any matter not provided for in this section.
-
-(6) In this section,—
-
-**port operator** includes a port company under the [Port Companies Act 1988](../1988/91-port-companies-act-1988.md#DLM131682) and any other operator of facilities for the loading or unloading of cargo or passengers carried by sea
-
-**public authority** includes any local authority, iwi authority, government department, or statutory authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 650J: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650J: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 ### Wreck
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Heading: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -19167,32 +19056,13 @@ Officers of Customs, officers of the Ministry of Agriculture and Forestry, offic
 
 #### 650K Removal of wreck
 
-(1) In this section, **wreck** includes—
-
-- (a) any ship or aircraft which is abandoned, stranded, or in distress, or any equipment or cargo or other articles belonging to or separated from any such ship or aircraft; and
-- (b) any derelict ship; and
-- (c) shipping containers and property lost overboard or similarly separated from a ship, other than cargo lost in the course of its unloading or discharge from the ship while the ship is in a port.
-
-(2) If a wreck on or in any land or waters within the region of a regional council is a hazard to navigation, the council may take steps to remove and deal with the wreck in accordance with the following provisions:
-
-- (a) the council must, by a written request addressed to the owner of the wreck, or to an agent of the owner, ask the owner to either—
-  - (i) remove the wreck within the time specified in the request and in a manner satisfactory to the council; or
-  - (ii) undertake, under a security satisfactory to the council, to remove the whole of the wreck within a time fixed by and in a manner satisfactory to the council:
-- (b) if the owner or agent cannot be found, or fails within the time specified in the written request to remove the whole of the wreck in a way satisfactory to the council, or to enter into such an undertaking to remove the wreck, or having undertaken to remove the wreck, fails to remove it in accordance with that undertaking, the council may, if the council has made reasonable inquiries to find the owner or agent, remove the wreck, and may recover from the owner, in any court of competent jurisdiction, the expenses incurred in removing it (the **expenses of removal**):
-- (c) the council may, for the purpose of removal, destroy the wreck or any part of it, and may remove and take possession of the wreck or any part of it, and may sell the wreck or any part of it; and may, out of the proceeds (if any) of the sale, without any reference to the part of the wreck from the sale of which those proceeds may accrue, reimburse itself for the whole of the expenses of removal, and must after reimbursing itself pay over the surplus (if any) to the owner:
-- (d) if the proceeds of the sale are insufficient to pay the whole expenses of removal, the council may recover the balance from the owner of the wreck:
-- (e) the council does not have to retain any unsaleable wreck and may dispose of or destroy it as it thinks fit:
-- (f) if the council fails, within 14 days after notice in writing from the Director to remove or to take steps to cause the owner of the wreck, to remove the wreck, the Director may take steps to remove the wreck, and for that purpose has all the powers of a regional council under this section.
-
-(3) For the purposes of this section, **owner** includes not only the owner of the wreck at the time of the sinking, stranding, or abandonment, but also includes any purchaser of any such wreck, or the materials of which the wreck may be or may have been composed, so long as the same remains sunk, stranded, or abandoned.
-
-(4) Nothing in this section affects or limits anything in [section 110](../1994/104-maritime-transport-act-1994.md#DLM336291) of the Maritime Transport Act 1994.
-
 <details><summary>Amendment history</summary>
 
-- Section 650K: inserted, on 29 April 1999, by [section 6(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23541) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 650K: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423562"></a>
 
@@ -19622,7 +19492,7 @@ Officers of Customs, officers of the Ministry of Agriculture and Forestry, offic
 
 <details><summary>Amendment history</summary>
 
-- Part 43: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
+- Part 43: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -19690,15 +19560,13 @@ Officers of Customs, officers of the Ministry of Agriculture and Forestry, offic
 
 #### 684AA Certain provisions of Local Government Act 2002 to apply to bylaws made under this Act
 
-(1) Despite anything to the contrary in the Local Government Act 2002, [sections 150](../2002/84-local-government-act-2002.md#DLM172990), [151](../2002/84-local-government-act-2002.md#DLM172992), [155](../2002/84-local-government-act-2002.md#DLM173401), and [156](../2002/84-local-government-act-2002.md#DLM173404) of that Act apply, with all necessary modifications, to any bylaw made under this Act.
-
-(2) This section does not limit any other provisions of that Act that apply to a bylaw made under this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 684AA: inserted, on 28 June 2006, by [section 30](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373970) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 684AA: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423807"></a>
 
@@ -19728,7 +19596,7 @@ Officers of Customs, officers of the Ministry of Agriculture and Forestry, offic
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 29 April 1999, by [section 7](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23542) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Heading: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -19736,101 +19604,61 @@ Officers of Customs, officers of the Ministry of Agriculture and Forestry, offic
 
 #### 684B Bylaws relating to navigation and related activities
 
-A regional council may from time to time, by bylaw under this Act, do all or any of the following things in relation to waters within its region:
-
-- (a) generally regulate and control, for the purposes of navigation and safety, the use or management of ships (including the mode and place of their mooring, anchoring, position, unmooring, and removal):
-- (b) regulate the placing and maintenance of moorings and maritime facilities (which bylaws may not be inconsistent with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)):
-- (c) regulate and control, and prevent nuisances arising from,—
-  - (a) the speed, use, anchoring, mooring, and management of ships and seaplanes:
-  - (b) the towing of any thing or person:
-- (d) if the council is satisfied that such action is necessary in the interests of navigation safety,—
-  - (i) reserve any specified waters for use by any specified kind of ship or seaplane, or by any persons:
-  - (ii) regulate or prohibit the use of those waters by other ships or persons:
-  - (iii) on the occasion of boat races, yacht races, launch races, or swimming races, or similar events,—
-    - (A) provide for the prohibition or regulation of the use of specified classes of ships:
-    - (B) regulate admission to specified areas or authorise the organisers of the event to regulate admission to specified areas:
-- (e) regulate and control the use of any anchorage:
-- (f) put in place ship traffic separation schemes and ship traffic management schemes:
-- (g) specify requirements (which may not be inconsistent with maritime rules) for—
-  - (i) the provision of life jackets and buoyancy aids on pleasure craft:
-  - (ii) the wearing of life jackets and buoyancy aids by persons on pleasure craft:
-  - (iii) the marking and identification of personal water craft; and, for the purposes of this subparagraph, a personal water craft is a power driven ship that—
-    - (A) has a fully enclosed hull; and
-    - (B) does not take on water if capsized; and
-    - (C) is designed to be operated by a person standing, sitting astride, or kneeling on it, but not seated within it:
-- (h) fix fees and charges in respect of the use of any land, building, equipment, or other property, that is owned by the council and operated for navigation-related purposes, and in respect of navigation-related activities the council undertakes, including (without limitation) bylaws—
-  - (i) fixing fees and charges for any function, duty, power, or service carried out or exercised or provided by the council in respect of any ship, maritime facility, offshore installation, pipeline, oil transfer site, navigational aid, or marine farm, or in respect of navigation generally:
-  - (ii) fixing such fees and charges on the basis of the nature of the facility, the location and use of the facility, the size of the vessel, or on any other differential basis:
-  - (iii) specifying the persons who are liable to pay such fees and charges:
-- (i) exempting specified classes of persons from compliance with any provision of the bylaws or providing for the council to exempt any person from compliance with any provision of the bylaws; and providing for the council to suspend the operation of any provision of the bylaws, in any class of case or in any particular case, in circumstances specified in the bylaws.
-
 <details><summary>Amendment history</summary>
 
-- Section 684B: inserted, on 29 April 1999, by [section 7](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23542) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 684B: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423835"></a>
 
 #### 684C Navigation bylaws not to affect port operations
 
-Bylaws made under [section 684B](#DLM423833) may not limit or affect the ability of a port company or an operator of a port facility to manage its operations within areas owned or controlled by it, except to the extent the council considers necessary in the interests of navigation safety.
-
 <details><summary>Amendment history</summary>
 
-- Section 684C: inserted, on 29 April 1999, by [section 7](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23542) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 684C: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423837"></a>
 
 #### 684D No marine pollution charges
 
-(1) Nothing in [section 684B](#DLM423833) permits a council to make any navigation bylaw imposing any charges in respect of its responsibilities in relation to oil pollution.
-
-(2) Any navigation bylaw in force immediately before the commencement of this section ceases to have effect to the extent that it imposes any charges in respect of a council's responsibilities in relation to oil pollution.
-
-(3) In this section, **oil** has the same meaning as in [section 222(1)](../1994/104-maritime-transport-act-1994.md#DLM336955) of the Maritime Transport Act 1994.
-
 <details><summary>Amendment history</summary>
 
-- Section 684D: inserted, on 29 April 1999, by [section 7](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23542) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 684D: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423840"></a>
 
 #### 684E General provisions relating to navigation bylaws
 
-(1) Navigation bylaws may apply—
-
-- (a) generally to navigation or associated activities in or on waters under the control, and within the region, of a regional council; or
-- (b) to navigation or associated activities in or on specified waters within the region of a regional council or specified parts of such specified waters.
-
-(2) Despite [section 682(c)](#DLM423698), navigation bylaws may not impose licensing requirements in respect of any aspect of commercial shipping operations that is subject to any requirement contained in any maritime rule, but nothing in this subsection prevents navigation bylaws imposing licensing requirements in respect of other aspects of commercial shipping operations.
-
-(3) No navigation bylaw concerning any ship traffic separation scheme or ship traffic management scheme may come into force unless the Director has approved the content of the bylaw.
-
-(4) Except as otherwise expressly provided in this Part, navigation bylaws may not be inconsistent with the [Lakes District Waterways Authority (Shotover River) Empowering Act 1985](../../local/1985/2-lakes-district-waterways-authority-shotover-river-empowering-act-1985.md#DLM76199), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the [Northland Regional Council and Far North District Council Vesting and Empowering Act 1992](../../local/1992/2-northland-regional-council-and-far-north-district-council-vesting-and.md#DLM80171), or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
-
 <details><summary>Amendment history</summary>
 
-- Section 684E: inserted, on 29 April 1999, by [section 7](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23542) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 684E: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423842"></a>
 
 #### 684F Council must consult Director
 
-Before making a navigation bylaw concerning a matter for which a maritime rule may be made, a regional council must consult the Director of Maritime New Zealand about the proposed bylaw.
-
 <details><summary>Amendment history</summary>
 
-- Section 684F: inserted, on 29 April 1999, by [section 7](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23542) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 684F: amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 684F: repealed, on 23 October 2013, by [section 85(2)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM423845"></a>
 
@@ -20617,65 +20445,33 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 699A Infringement offences relating to navigation bylaws
 
-(1) In [sections 699B to 699D](#DLM424281),—
-
-**infringement fee**, in relation to an infringement offence, means the infringement fee prescribed for that offence by regulations made under subsection (2)
-
-**infringement offence** means a breach of a navigation bylaw that is specified in regulations made under subsection (2) as an infringement offence for the purposes of this section.
-
-(2) The Governor-General may from time to time, by Order in Council, make regulations—
-
-- (a) prescribing the infringement fee payable in respect of each infringement offence, which fee may not exceed $1,000:
-- (b) specifying which breaches of navigation bylaws are infringement offences for the purposes of this section:
-- (c) prescribing the form of infringement notices for infringement offences.
-
 <details><summary>Amendment history</summary>
 
-- Section 699A: inserted, on 29 April 1999, by [section 8](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23543) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 699A: repealed, on 23 October 2013, by [section 85(2)(b)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM424281"></a>
 
 #### 699B Commission of infringement offence
 
-If any person is alleged to have committed an infringement offence, that person may either—
-
-- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
-- (b) be served with an infringement notice as provided for in [section 699C](#DLM424283).
-
 <details><summary>Amendment history</summary>
 
-- Section 699B: inserted, on 29 April 1999, by [section 8](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23543) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 699B(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 699B: repealed, on 23 October 2013, by [section 85(2)(b)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM424283"></a>
 
 #### 699C Infringement notices
 
-(1) If a harbourmaster or an enforcement officer observes a person committing an infringement offence, or has reasonable cause to believe such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be served on that person.
-
-(2) Any harbourmaster or enforcement officer (not necessarily the person who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence or business; and, in that case it (or the copy) is to be treated as having been served on that person when it was posted.
-
-(3) Every infringement notice must be in the prescribed form and must contain the following particulars:
-
-- (a) such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence; and
-- (b) the amount of the infringement fee specified for that offence; and
-- (c) the address of the place at which the infringement fee may be paid; and
-- (d) the time within which the infringement fee must be paid; and
-- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
-- (f) a statement that the person served with the notice has a right to request a hearing; and
-- (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
-- (h) such other particulars as are prescribed.
-
-(4) If an infringement notice has been issued under this section, proceedings in respect of the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and, in that case, the provisions of that section apply with the necessary modifications.
-
 <details><summary>Amendment history</summary>
 
-- Section 699C: inserted, on 29 April 1999, by [section 8](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23543) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 699C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 699C: repealed, on 23 October 2013, by [section 85(2)(b)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -20683,13 +20479,13 @@ If any person is alleged to have committed an infringement offence, that person 
 
 #### 699D Entitlement to infringement fees
 
-A regional council is entitled to retain all infringement fees received by it in respect of infringement offences where the infringement notice was issued by an enforcement officer of that council.
-
 <details><summary>Amendment history</summary>
 
-- Section 699D: inserted, on 29 April 1999, by [section 8](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23543) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 699D: repealed, on 23 October 2013, by [section 85(2)(b)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 ### Legal proceedings
 
@@ -25306,50 +25102,23 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 To avoid doubt, the amendments made by this Act are intended to apply prospectively only and do not apply to or affect any notice given, request made, condition proposed or agreed to, or any other thing done before this Act comes into force.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Local Government Act 1974. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 1974 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Maritime Transport Amendment Act 2013 (2013 No 84): [section 85](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698966)
 
 [Local Government Act 1974 Amendment Act 2012](../2012/106-local-government-act-1974-amendment-act-2012.md#DLM4990083) (2012 No 106)
 
@@ -25378,8 +25147,6 @@ Local Government Act 1974 Amendment Act 2008 (2008 No 63)
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Local Government Act 1974 Amendment Act 2006 (2006 No 27)
-
-Local Government Act 2002 Amendment Act 2006 (2006 No 26): [section 30](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373970)
 
 Public Records Act 2005 (2005 No 40): [section 66(b)](../2005/40-public-records-act-2005.md#DLM346104)
 
