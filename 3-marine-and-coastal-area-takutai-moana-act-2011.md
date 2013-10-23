@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 23 October 2013
 
 **Assent:** 31 March 2011
 
@@ -878,9 +878,15 @@ Nothing in this Act limits or affects—
 (2) The persons are the following:
 
 - (a) any port company (as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988):
-- (b) any port operator (as defined in [section 650J(6)](../1974/66-local-government-act-1974.md#DLM423551) of the Local Government Act 1974):
+- (b) any port operator (as defined in Part 3A of the Maritime Transport Act 1994):
 - (c) the company (as defined in [section 2](../1987/195-auckland-airport-act-1987.md#DLM125376) of the Auckland Airport Act 1987) that operates Auckland International Airport (including any entity that operates all or part of the airport and that is a subsidiary of, or successor to, that company):
 - (d) the company (as defined in [section 2](../1990/56-wellington-airport-act-1990.md#DLM211896) of the Wellington Airport Act 1990) that operates Wellington International Airport (including any entity that operates all or part of the airport and that is a subsidiary of, or successor to, that company).
+
+<details><summary>Amendment history</summary>
+
+- Section 37(2)(b): replaced, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM3213337"></a>
 
@@ -1455,7 +1461,7 @@ In this section and in sections 64 and 65,—
   - (iii) a network utility operator (within the meaning of [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991):
   - (iv) an electricity generator (as defined in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992):
   - (v) a port company (as defined in [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988):
-  - (vi) a port operator (as defined in [section 650J(6)](../1974/66-local-government-act-1974.md#DLM423551) of the Local Government Act 1974); and
+  - (vi) a port operator (as defined in Part 3A of the Maritime Transport Act 1994):
 - (c) reasonably necessary to—
   - (i) the national social or economic well-being; or
   - (ii) the social or economic well-being of the region in which the infrastructure is located
@@ -1490,6 +1496,12 @@ In this section and in sections 64 and 65,—
   - (vi) emergency works described in [section 330](../1991/69-resource-management-act-1991.md#DLM239003) of the Resource Management Act 1991
 
 **existing**, in relation to an activity, means an activity for which, before the effective date, any necessary resource consents have been granted, whether or not any or all of them have been given effect to before the effective date.
+
+<details><summary>Amendment history</summary>
+
+- Section 63 **accommodated infrastructure** paragraph (b)(vi): replaced, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM3597268"></a>
 
@@ -3873,6 +3885,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
