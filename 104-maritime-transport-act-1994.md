@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 October 2013
+**Version as at:** 23 October 2013
 
 **Assent:** 17 November 1994
 
@@ -25,17 +25,23 @@ This Act is administered by the Ministry of Transport.
 
 An Act—
 
-- (a) to continue the Maritime Safety Authority of New Zealand; and
+- (a) to continue Maritime New Zealand; and
 - (b) to enable the implementation of New Zealand’s obligations under international maritime agreements; and
 - (c) to ensure that participants in the maritime transport system are responsible for their actions; and
 - (d) to consolidate and amend maritime transport law; and
 - (e) *\[Repealed\]*
 - (f) to protect the marine environment; and
-- (g) to continue, or enable, the implementation of obligations on New Zealand under various international conventions relating to pollution of the marine environment
+- (g) to continue, or enable, the implementation of obligations on New Zealand under various international conventions relating to pollution of the marine environment; and
+- (h) **to regulate maritime activities in New Zealand and New Zealand waters; and**
+- (i) **to regulate maritime activities and the marine environment in the exclusive economic zone and on the continental shelf as permitted under international law**
 
 <details><summary>Amendment history</summary>
 
+- Title paragraph (a): amended, on 23 October 2013, by [section 4(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698459) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Title paragraph (e): repealed, on 5 May 2003, by [section 35(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Title paragraph (g): amended, on 23 October 2013, by [section 4(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698459) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Title paragraph (h): inserted, on 23 October 2013, by [section 4(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698459) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Title paragraph (i): inserted, on 23 October 2013, by [section 4(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698459) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -127,6 +133,13 @@ An Act—
 
 **gross tonnage** or **gross tons**, in relation to a ship, means the gross tonnage of that ship determined or recognised in accordance with the provisions of this Act or any maritime rules
 
+**harbour**—
+
+- (a) means any natural or artificial harbour; and
+- (b) includes any place in or at which ships can or do obtain shelter
+
+**harbourmaster**, in relation to a port, a harbour, or other waters in a region, means any person appointed as a harbourmaster of that port or harbour, or those waters, under [Part 3A](#DLM5689750)
+
 **harm** means illness, injury, or both; and **to harm** and **harmed** have corresponding meanings
 
 **hazard** means an activity, arrangement, circumstance, event, occurrence, phenomenon, process, situation, or substance (whether or not arising or caused on board a ship) that is an actual or potential cause or source of harm; and **hazardous** has a corresponding meaning
@@ -167,6 +180,8 @@ An Act—
 
 **nautical instruments and publications** means those instruments and publications (including computerised or electronic instruments and publications) used or intended to be used in the navigation of a ship
 
+**navigation bylaws** means bylaws made (or deemed to have been made) under [Part 3A](#DLM5689750)
+
 **navigational aid** includes—
 
 - (a) any lightship and any floating or other light exhibited for the guidance of ships:
@@ -199,7 +214,7 @@ An Act—
 
 - (a) in relation to a ship registered in New Zealand under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026), means the registered owner of the ship:
 - (b) in relation to a ship registered in any place outside New Zealand, means the registered owner of the ship:
-- (c) in relation to a fishing ship, other than one to which paragraph (a) or paragraph (b) applies, means the person registered as the owner under [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983:
+- (c) in relation to a fishing ship, other than one to which paragraph (a) or paragraph (b) applies, means the person registered as the owner in the Fishing Vessel Register kept under [section 98](../1996/88-fisheries-act-1996.md#DLM396955) of the Fisheries Act 1996:
 - (d) in relation to a ship to which paragraph (a) or paragraph (b) or paragraph (c) applies, where, by virtue of any charter or demise or for any other reason, the registered owner is not responsible for the management of the ship, includes the charterer or other person who is for the time being so responsible:
 - (e) in relation to an unregistered ship or a registered ship that does not have a registered owner, means the person who is for the time being responsible for the management of the ship
 
@@ -216,13 +231,28 @@ An Act—
 - (a) appliance, equipment, fitting, furniture, implement, machine, machinery, tool, and vehicle:
 - (b) part of any plant, the controls of any plant, and anything connected to any plant
 
-**pleasure craft** means a ship that is used exclusively for the owner’s pleasure or as the owner’s residence, and is not offered or used for hire or reward; but does not include—
+**pleasure craft**—
 
-- (a) a ship that is provided for transport or sport or recreation by or on behalf of any institution, hotel, motel, place of entertainment, or other establishment or business:
-- (b) a ship that is used on any voyage for pleasure if it is normally used or intended to be normally used as a fishing ship or for the carriage of passengers or cargo for hire or reward:
-- (c) a ship that is operated or provided by any club, incorporated society, trust, or business
+- (a) means a ship that is not offered or used for hire or reward, and is used exclusively for—
+  - (i) the owner's pleasure or as the owner's residence; or
+  - (ii) recreational purposes by—
+    - (A) the members of a club that owns the ship:
+    - (B) the beneficiaries of a trust that owns the ship:
+    - (C) the members of an incorporated society that owns the ship; but
+- (b) excludes a ship that is—
+  - (i) provided for transport, sport, or recreation by, or on behalf of, an institution, hotel, motel, place of entertainment, or other establishment or business:
+  - (ii) used on a voyage for pleasure if the ship is normally used, or intended to be normally used, as a fishing ship or for the carriage of passengers or cargo for hire or reward:
+  - (iii) operated or provided by—
+    - (A) a club, incorporated society, or trust for non-recreational purposes; or
+    - (B) a business
 
-**port** includes place and harbour
+**port**—
+
+- (a) means an area of land and water intended or designed to be used either wholly or partly for the berthing, departure, movement, and servicing of ships; and
+- (b) includes any place in or at which ships can or do—
+  - (i) load or unload goods:
+  - (ii) embark or disembark passengers; and
+- (c) also includes a harbour
 
 **prescribed** means prescribed by this Act or by regulations or rules made under this Act
 
@@ -236,9 +266,13 @@ and includes a consular officer of New Zealand in any other country
 **reward**,—
 
 - (a) in the definition of the term employer and in the definition of the term seafarer, and in [section 125(1)](#DLM336426), means any remuneration, recompense, or other payment for service (whether of money or money’s worth):
-- (b) in the definition of the term pleasure craft,—
-  - (i) includes the payment (whether of money or money’s worth and whether directly or indirectly), to or for the benefit of the owner or master of a ship, of a contribution towards the expenses of a voyage by or on behalf of persons, or the owners of cargo, carried on board the ship during the voyage; but
-  - (ii) does not include the payment of any such contributions exclusively by part owners of the ship or by persons engaged as bona fide crew members
+- (b) in the definition of pleasure craft,—
+  - (i) includes the payment (whether of money or money's worth and whether directly or indirectly) of a contribution towards the expenses of a voyage—
+    - (A) to, or for the benefit of, the owner or master of a ship:
+    - (B) by or on behalf of persons carried, or the owners of cargo carried, on board the ship during the voyage; but
+  - (ii) does not include the payment of contributions for the use of a ship exclusively for recreational purposes by—
+    - (A) an owner of the ship; or
+    - (B) a member of a club, an incorporated society, or a trust that owns the ship
 
 **rules** includes maritime rules and marine protection rules
 
@@ -303,12 +337,18 @@ and **seriously harmed** has a corresponding meaning
 - Section 2(1) **Authority**: substituted, on 1 July 2005, by [section 11(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **demise charter**: inserted, on 15 December 2005, by [section 3](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362221) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 2(1) **Director**: amended, on 1 July 2005, by [section 11(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 2(1) **harbour**: repealed, on 9 June 1999, by [section 2](../1999/68-maritime-transport-amendment-act-1999.md#DLM30545) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 2(1) **harbour**: inserted, on 23 October 2013, by [section 5(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) **harbourmaster**: inserted, on 23 October 2013, by [section 5(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) **internal waters of New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **Minister**: substituted, on 1 December 2004, by [section 3(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322183) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **Ministry**: substituted, on 1 December 2004, by [section 3(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322183) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) **navigation bylaws**: inserted, on 23 October 2013, by [section 5(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) **New Zealand-based operator**: inserted, on 15 December 2005, by [section 3](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362221) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 2(1) **New Zealand national**: inserted, on 15 December 2005, by [section 3](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362221) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
+- Section 2(1) **owner** paragraph (c): amended, on 23 October 2013, by [section 5(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) **pleasure craft**: replaced, on 23 October 2013, by [section 5(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) **port**: replaced, on 23 October 2013, by [section 5(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 2(1) **reward** paragraph (b): replaced, on 23 October 2013, by [section 5(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) **Secretary**: inserted, on 1 December 2004, by [section 3(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322183) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **significant hazard**: repealed, on 5 May 2003, by [section 35(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) **territorial sea of New Zealand** or **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
@@ -343,6 +383,14 @@ Except as provided in [section 4](#DLM335618), this Act shall bind the Crown.
 
 - (a) any person may apply to the High Court for a declaration that the Crown has contravened that provision; and
 - (b) if satisfied beyond reasonable doubt that the Crown has contravened that provision, the court may make a declaration to that effect.
+
+(4) Except where the context otherwise requires, where this Act applies to ships, it applies to New Zealand ships wherever they may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(4): inserted, on 23 October 2013, by [section 6](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644502) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM335619"></a>
 
@@ -897,6 +945,772 @@ shall, where required to do so under maritime rules, notify the accident, incide
 
 </details>
 
+<a id="DLM5689750"></a>
+
+## Part 3A Local regulation of maritime activity
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691092"></a>
+
+#### 33A Application of this Part
+
+This Part applies to—
+
+- (a) New Zealand waters; and
+- (b) maritime-related activities anywhere in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 33A: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691094"></a>
+
+#### 33B Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**commercial port**—
+
+- (a) means—
+  - (i) a port operated by a port company; or
+  - (ii) any other port that services commercial ships (whether or not it also services ships that are not commercial ships); and
+- (b) includes the buildings, installations, other structures, or equipment on or adjacent to a port and used in connection with the port's operation or administration
+
+**maritime-related activities** means any activity (including the use of land, buildings, equipment, or other property) that affects or is likely to affect maritime safety
+
+**oil** has the same meaning as in [section 222(1)](#DLM336955)
+
+**owner**, in relation to a wreck, includes a purchaser of the wreck, or the materials of which the wreck was composed, if the wreck remains derelict, in distress, sunk, separated, stranded, or abandoned
+
+**personal water craft** means a power-driven ship that—
+
+- (a) has a fully enclosed hull; and
+- (b) does not take on water if capsized; and
+- (c) is designed to be operated by a person standing, sitting astride, or kneeling on it, but not seated within it
+
+**port company** means a port company within the meaning of [section 2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the Port Companies Act 1988
+
+**port operator**—
+
+- (a) means any person who operates a commercial port; and
+- (b) includes a port company
+
+**public authority** means—
+
+- (a) a Minister of the Crown:
+- (b) a government department:
+- (c) a statutory body:
+- (d) a local authority:
+- (e) an iwi authority
+
+**region** has the meaning given to it in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**regional council**—
+
+- (a) means a regional council within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; and
+- (b) includes any unitary authority within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of that Act
+
+**territorial authority** has the meaning given to it in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**wreck** includes—
+
+- (a) a ship or an aircraft that is abandoned, stranded, or in distress, or any equipment, cargo, or other articles belonging to or separated from such a ship or aircraft:
+- (b) shipping containers and property lost overboard or similarly separated from a ship other than cargo lost in the course of unloading or discharge from the ship while the ship is in a port:
+- (c) a derelict ship.
+
+<details><summary>Amendment history</summary>
+
+- Section 33B: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691096"></a>
+
+#### 33C Functions of regional councils
+
+For the purpose of ensuring maritime safety in their regions, regional councils may regulate—
+
+- (a) the ports, harbours, and waters in their regions; and
+- (b) maritime-related activities in their regions.
+
+<details><summary>Amendment history</summary>
+
+- Section 33C: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+### Harbourmasters
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691700"></a>
+
+#### 33D Regional councils to appoint harbourmasters
+
+(1) A regional council may appoint a harbourmaster for any port, harbour, or waters in its region.
+
+(2) Despite subsection (1), a regional council must appoint a harbourmaster for any port, harbour, or waters in its region if the Minister directs it to do so.
+
+(3) A direction under subsection (2) must be in writing.
+
+(4) If maritime rules do not prescribe qualifications for harbourmasters, the regional council must satisfy itself that a person appointed as harbourmaster is suitably qualified to perform the functions of harbourmaster in respect of the relevant port, harbour, or waters.
+
+1974 No 66 [s 650B](../1974/66-local-government-act-1974.md#DLM423531)
+
+<details><summary>Amendment history</summary>
+
+- Section 33D: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691702"></a>
+
+#### 33E Functions of harbourmasters
+
+A harbourmaster may exercise the powers and perform the duties conferred by this Act or any other enactment for the purpose of ensuring maritime safety in relation to the ports, harbours, or waters for which he or she has been appointed as a harbourmaster by the regional council.
+
+<details><summary>Amendment history</summary>
+
+- Section 33E: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689793"></a>
+
+#### 33F Harbourmasters' general powers
+
+(1) For the purposes of ensuring maritime safety, or enforcing navigation bylaws or regulations and rules made under this Act relating to maritime safety, a harbourmaster may, in relation to the areas for which he or she has been appointed as a harbourmaster by the regional council,—
+
+- (a) enter and remain on any ship in waters within the region:
+- (b) enter and remain on any maritime facility, or on any land or property of a port company or a port operator, within the region:
+- (c) give directions regarding—
+  - (i) the time and manner in which ships may enter into, depart from, lie in, or navigate waters within the region:
+  - (ii) the position, mooring, unmooring, placing, removing, securing, or unsecuring of ships:
+  - (iii) the manner in which ships may take in or discharge cargo:
+  - (iv) the manner in which cargo is secured or handled on a ship if there is a risk of cargo falling overboard or becoming a hazard to navigation:
+- (d) direct the master of any ship to—
+  - (i) weigh anchor; or
+  - (ii) moor, unmoor, anchor, secure, unsecure, place, or move the ship:
+- (e) cause a ship to be moored, unmoored, anchored, secured, unsecured, placed, or removed, or to weigh anchor:
+- (f) cause any floating, submerged, or stranded object that the harbourmaster considers to be a hazard to navigation to be moored, unmoored, anchored, secured, unsecured, placed, or removed:
+- (g) require any person appearing to be in charge of any ship or seaplane to stop, and to give his or her name and address:
+- (h) require any person found committing an offence against this Act (or any regulations, rules, or navigation bylaws made under this Act) to give his or her name and address:
+- (i) on informing the owner of a ship or seaplane of an alleged offence against this Act (or any regulations, rules, or navigation bylaws made under this Act) involving that ship or seaplane, require the owner to give all information in the owner's possession or obtainable by the owner that may lead to the identification of the person (not being the owner) who it is alleged committed the offence:
+- (j) regulate and control traffic and navigation on the occasion of unusual or extraordinary maritime traffic.
+
+(2) A harbourmaster may exercise the powers under subsection (1) with the assistance of any persons and equipment the harbourmaster reasonably considers necessary in the circumstances.
+
+(3) A harbourmaster exercising a power under subsection (1)(a) or (b) must—
+
+- (a) announce his or her intention to enter and search the ship or place; and
+- (b) identify himself or herself by name; and
+- (c) produce evidence of his or her identity.
+
+(4) However, a harbourmaster is not required to comply with subsection (3) if he or she has reasonable grounds to believe that—
+
+- (a) no person is lawfully present in the ship or place to be entered; or
+- (b) compliance with subsection (3) would—
+  - (i) endanger the safety of any person; or
+  - (ii) prejudice the successful exercise of the power of entry.
+
+(5) The expenses incurred by a harbourmaster under subsection (1)(e) or (f) are—
+
+- (a) payable by,—
+  - (i) in the case of subsection (1)(e), the master and the owner of the ship:
+  - (ii) in the case of subsection (1)(f), the owner of the object; and
+- (b) recoverable as a debt owed to the council.
+
+(6) Every person who, without reasonable excuse, fails to comply with a direction or requirement given or imposed under subsection (1) commits an offence and is liable,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $100,000:
+- (c) in any case, to an additional penalty under [section 409](#DLM338367).
+
+(7) Any person affected by a direction given under subsection (1)(c) may appeal against that direction to a District Court under [section 424](#DLM338389).
+
+1974 No 66 [ss 650C](../1974/66-local-government-act-1974.md#DLM423533), [650D](../1974/66-local-government-act-1974.md#DLM423535), [650E](../1974/66-local-government-act-1974.md#DLM423537), [650G](../1974/66-local-government-act-1974.md#DLM423541); 2012 No 24 [s 131(1), (2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838)
+
+<details><summary>Amendment history</summary>
+
+- Section 33F: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+### Enforcement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691707"></a>
+
+#### 33G Enforcement officers, Police, and authorised regional council officials
+
+For the purpose of ensuring maritime safety or enforcing navigation bylaws, and regulations and rules made under this Act relating to maritime safety,—
+
+- (a) the regional council may appoint enforcement officers and honorary enforcement officers:
+- (b) enforcement officers, and constables, may exercise the powers of a harbourmaster set out in [section 33F(1)(a), (b), (g), (h), and (i)](#DLM5689793):
+- (c) enforcement officers, and constables, may exercise the powers set out in [section 33F(1)(c)](#DLM5689793) if authorised to do so by the regional council:
+- (d) honorary enforcement officers may exercise the powers set out in [section 33F(1)(g) and (h)](#DLM5689793):
+- (e) other persons authorised by the regional council may exercise the powers set out in [section 33F(1)(g), (h), and (i)](#DLM5689793).
+
+1974 No 66 [ss 650C](../1974/66-local-government-act-1974.md#DLM423533), [650D](../1974/66-local-government-act-1974.md#DLM423535), [650E](../1974/66-local-government-act-1974.md#DLM423537)
+
+<details><summary>Amendment history</summary>
+
+- Section 33G: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691709"></a>
+
+#### 33H Powers of entry
+
+For the purposes of carrying out his or her duties under this Part, a harbourmaster or enforcement officer is to be taken in [sections 453 to 456](#DLM338876) to be a person duly authorised by the Director in relation to any ship, building, or place within the region.
+
+<details><summary>Amendment history</summary>
+
+- Section 33H: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+### Councils may carry out harbour works
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691061"></a>
+
+#### 33I Councils may carry out harbour works
+
+(1) For the purpose of ensuring maritime safety,—
+
+- (a) a regional council may—
+  - (i) erect, place, and maintain navigational aids in accordance with maritime rules (if any):
+  - (ii) remove obstructions and impediments to navigation:
+  - (iii) execute and maintain works that it considers likely to improve navigation:
+- (b) a territorial authority may—
+  - (i) erect and maintain quays, docks, piers, wharves, jetties, and launching ramps:
+  - (ii) carry out other works for improving, protecting, managing, or utilising the waters within its district:
+  - (iii) carry out works to prevent the encroachment of waters within its district.
+
+(2) Works constructed by a regional council or territorial authority under this section are the property of the council or authority.
+
+(3) A regional council or territorial authority may not construct works, or levy tolls, on private land without the owner's consent.
+
+(4) This section is subject to—
+
+- (a) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (b) anything to the contrary in the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102).
+
+1974 No 66 [s 650A](../1974/66-local-government-act-1974.md#DLM423529); 1994 No 104 [s 200](#DLM336900)
+
+<details><summary>Amendment history</summary>
+
+- Section 33I: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+### Wrecks
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689813"></a>
+
+#### 33J Removal of wrecks by regional council
+
+(1) A regional council may take steps in accordance with this section to remove and deal with any wreck within its region that is a hazard to navigation.
+
+(2) The regional council may—
+
+- (a) require the owner of the wreck, or an agent of the owner, to remove the wreck within a time and in a manner satisfactory to the regional council:
+- (b) destroy, dispose of, remove, take possession of, or sell a wreck (or any part of it) if—
+  - (i) the regional council has made reasonable efforts to find the owner or agent; and
+  - (ii) the owner or agent cannot be found or fails to remove the whole of the wreck within the time specified or in a manner satisfactory to the regional council.
+
+(3) The regional council may reimburse itself from the proceeds of any sale of the wreck for any actual expenses incurred in removing the wreck (but must pay any balance owing to the owner of the wreck).
+
+(4) The regional council may recover the expenses incurred in removing a wreck as a debt owed by the owner of the wreck in any court of competent jurisdiction.
+
+1974 No 66 [s 650K](../1974/66-local-government-act-1974.md#DLM423558)
+
+<details><summary>Amendment history</summary>
+
+- Section 33J: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689818"></a>
+
+#### 33K Removal of wrecks by Director
+
+(1) This section applies to any wreck in a regional council's region that is a hazard to navigation.
+
+(2) The Director may require the regional council to—
+
+- (a) remove or deal with the wreck; or
+- (b) cause the owner (of the wreck), or an agent of the owner, to remove the wreck.
+
+(3) If the regional council fails to remove or cause the owner, or an agent of the owner, to remove the wreck within 14 days of the Director requiring it to do so under subsection (2), the Director may take steps to remove the wreck, and for that purpose has all the powers of a regional council under [section 33J](#DLM5689813).
+
+1974 No 66 [s 650K(2)(f)](../1974/66-local-government-act-1974.md#DLM423558)
+
+<details><summary>Amendment history</summary>
+
+- Section 33K: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691718"></a>
+
+#### 33L Removal of abandoned ships
+
+(1) This section applies where any ship (including a ship that is anchored or moored)—
+
+- (a) is in waters within the region of a regional council; and
+- (b) appears to have been abandoned by its owner.
+
+(2) The regional council may remove, store, sell, or otherwise dispose of the ship in accordance with this section.
+
+(3) The regional council may remove and store the ship (pending sale or other disposal) if—
+
+- (a) the council has notified the New Zealand Police of the proposal to remove the ship; and
+- (b) more than 1 month has elapsed since the council affixed a notice to the ship advising the owner that the ship may be removed, and sold or otherwise disposed of, in accordance with this section.
+
+(4) The regional council must make reasonable efforts to—
+
+- (a) identify the owner and the ship's port of registry (if any) by reference to any of the following particulars if they are on or in the ship:
+  - (i) the ship's name:
+  - (ii) any distinctive number or letters:
+  - (iii) the ship's IMO ship identification number:
+  - (iv) the ship's port of registry:
+  - (v) the ship's registration certificate:
+  - (vi) any other certificate issued in respect of the ship in accordance with an international maritime convention:
+  - (vii) if the ship is moored, any mooring or berthing contracts; and
+- (b) give notice to the owner of the ship of the council's intention to sell or otherwise dispose of the ship.
+
+(5) The regional council must notify its intention to sell or otherwise dispose of the ship in 2 issues of a daily newspaper circulating in the region in which the ship is situated.
+
+(6) Any notice under this section must contain—
+
+- (a) the name of the ship (if known); and
+- (b) a reasonable description of the ship, including its length and any distinctive numbers or letters; and
+- (c) the ship's IMO ship identification number (if known); and
+- (d) if applicable, the place from which the ship was removed under subsection (3); and
+- (e) if the ship is currently registered under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026), the name of the owner.
+
+(7) If, after a search of the relevant ship register, the ship is found to be subject to a security interest, the regional council must, before selling or otherwise disposing of the ship, notify the holder of that interest of its intention to sell or otherwise dispose of the ship.
+
+(8) The regional council may sell or otherwise dispose of a ship if—
+
+- (a) it has complied with subsections (4) to (7); and
+- (b) more than 1 month has elapsed since the date of the second notice under subsection (5).
+
+(9) A person to whom a ship is sold or disposed of under subsection (8) becomes the lawful owner of the ship.
+
+(10) The regional council may reimburse itself from the proceeds of any sale under subsection (8) for any actual expenses incurred in removing, storing, and selling the ship (but must pay any balance owing to the owner of the ship).
+
+(11) If any ship is removed, sold, or otherwise disposed of, under this section, the owner must reimburse the regional council for any actual expenses incurred by the council in removing, storing, selling, or otherwise disposing of the ship, and, if the ship is claimed by the owner before it is sold or otherwise disposed of under this section, those expenses are payable before the owner takes delivery of the ship.
+
+(12) The regional council may recover any actual expenses incurred in removing, storing, selling, or otherwise disposing of a ship under this section as a debt owed by the owner in any court of competent jurisdiction.
+
+(13) This section is subject to [sections 33J](#DLM5689813) and [33K](#DLM5689818).
+
+1974 No 66 [s 356](../1974/66-local-government-act-1974.md#DLM420702)
+
+<details><summary>Amendment history</summary>
+
+- Section 33L: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+### Navigation bylaws
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689848"></a>
+
+#### 33M Navigation bylaws
+
+(1) For the purpose of ensuring maritime safety in its region, a regional council may, in consultation with the Director, make bylaws to—
+
+- (a) regulate and control the use or management of ships:
+- (b) regulate the placing and maintenance of moorings and maritime facilities:
+- (c) prevent nuisances arising from the use of ships and seaplanes:
+- (d) prevent nuisances arising from the actions of persons and things on or in the water:
+- (e) reserve the use of any waters for specified persons, ships, or seaplanes:
+- (f) in relation to boat races, swimming races, or similar events,—
+  - (i) prohibit or regulate the use of ships:
+  - (ii) regulate, or authorise the organisers of an event to regulate, the admission of persons to specified areas:
+- (g) regulate and control the use of anchorages:
+- (h) prescribe ship traffic separation and management schemes:
+- (i) specify requirements for the carriage and use of personal flotation devices and buoyancy aids on pleasure craft:
+- (j) require the marking and identification of personal water craft.
+
+(2) Navigation bylaws made under subsection (1) may not—
+
+- (a) limit or affect the ability of a port company or an operator of a commercial port to manage its operations within areas owned or controlled by it, except to the extent the regional council considers necessary in the interests of maritime safety:
+- (b) impose any charge in respect of the regional council’s responsibilities in relation to oil pollution:
+- (c) impose licensing requirements in respect of any aspect of commercial shipping operations that is subject to any requirement contained in any maritime rule:
+- (d) be inconsistent with—
+  - (i) regulations or rules made under this Act; or
+  - (ii) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+  - (iii) the [Lakes District Waterways Authority (Shotover River) Empowering Act 1985](../../local/1985/2-lakes-district-waterways-authority-shotover-river-empowering-act-1985.md#DLM76199); or
+  - (iv) the [Northland Regional Council and Far North District Council Vesting and Empowering Act 1992](../../local/1992/2-northland-regional-council-and-far-north-district-council-vesting-and.md#DLM80171).
+
+(3) Navigation bylaws may specify the boundaries of any port, harbour, or waters to which the bylaws relate.
+
+1974 No 66 [ss 684B](../1974/66-local-government-act-1974.md#DLM423833), [684C](../1974/66-local-government-act-1974.md#DLM423835), [684D](../1974/66-local-government-act-1974.md#DLM423837), [684E](../1974/66-local-government-act-1974.md#DLM423837), [684F](../1974/66-local-government-act-1974.md#DLM423842)
+
+<details><summary>Amendment history</summary>
+
+- Section 33M: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691723"></a>
+
+#### 33N Offences relating to navigation bylaws
+
+(1) Every person who breaches a navigation bylaw commits an offence against this Act punishable on conviction.
+
+(2) The Governor-General may, by Order in Council, make regulations prescribing a fine not exceeding $2,500 for any offence under subsection (1).
+
+(3) Every person who commits an offence under subsection (1) for which no penalty is provided for under subsection (2) is liable to a fine not exceeding $500.
+
+(4) Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document for an offence against subsection (1) may be filed within 12 months of the time when the matter to which the charging document relates arose.
+
+1974 No 66 [ss 683](../1974/66-local-government-act-1974.md#DLM423801), [698](../1974/66-local-government-act-1974.md#DLM423858), [699](../1974/66-local-government-act-1974.md#DLM424273)
+
+<details><summary>Amendment history</summary>
+
+- Section 33N: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689838"></a>
+
+#### 33O Infringement offences relating to navigation bylaws
+
+(1) The Governor-General may, by Order in Council, make regulations—
+
+- (a) specifying which breaches of navigation bylaws are infringement offences:
+- (b) prescribing an infringement fee, not exceeding $1,000, for any infringement offence specified under paragraph (a):
+- (c) prescribing the form of infringement notices for infringement offences.
+
+(2) A person who is alleged to have committed an infringement offence may be—
+
+- (a) proceeded against for the offence under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (b) served with an infringement notice.
+
+1974 No 66 [ss 699A](../1974/66-local-government-act-1974.md#DLM424275), [699B](../1974/66-local-government-act-1974.md#DLM424281)
+
+<details><summary>Amendment history</summary>
+
+- Section 33O: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691726"></a>
+
+#### 33P Infringement notices
+
+(1) A harbourmaster, an enforcement officer, or a constable may serve an infringement notice on any person that he or she—
+
+- (a) observes committing an infringement offence; or
+- (b) has reasonable cause to believe—
+  - (i) is committing an infringement offence; or
+  - (ii) has committed an infringement offence.
+
+(2) An infringement notice—
+
+- (a) is served if the notice or a copy of it is delivered personally to the person alleged to have committed the offence:
+- (b) is to be treated as served for the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) if the notice or a copy of it has been posted to the last known place of residence or business of the person alleged to have committed the offence.
+
+(3) Every infringement notice must be in the prescribed form and must contain the following:
+
+- (a) such details of the alleged infringement offence as are sufficient to fairly inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee specified for that offence; and
+- (c) the address of the place at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
+- (h) any other prescribed particulars.
+
+(4) If an infringement notice has been issued under this section, proceedings may be commenced in respect of the offence to which the notice relates in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and the provisions of that section apply with all necessary modifications.
+
+1974 No 66 [s 699C](../1974/66-local-government-act-1974.md#DLM424283)
+
+<details><summary>Amendment history</summary>
+
+- Section 33P: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691728"></a>
+
+#### 33Q Entitlement to infringement fees
+
+A regional council is entitled to retain all infringement fees received by it in respect of infringement offences under [section 33O](#DLM5689838) if the infringement notice was issued by a harbourmaster or an enforcement officer of that council.
+
+1974 No 66 [s 699D](../1974/66-local-government-act-1974.md#DLM424285)
+
+<details><summary>Amendment history</summary>
+
+- Section 33Q: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+### Fees and charges
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691732"></a>
+
+#### 33R Fees and charges
+
+(1) A regional council may, in accordance with [section 150(3) to (6)](../2002/84-local-government-act-2002.md#DLM172990) of the Local Government Act 2002, prescribe fees and charges—
+
+- (a) in respect of any land, building, equipment, or other property that is owned by the council and operated for maritime-related purposes; or
+- (b) for any function, duty, power, or service performed, exercised, or provided by the council in respect of any ship, maritime facility, offshore installation, pipeline, oil transfer site, navigational aid, or marine farm; or
+- (c) for any maritime-related activities the council undertakes; or
+- (d) in respect of navigation generally.
+
+(2) The regional council may fix such fees and charges on any differential basis (for example, on the size of a ship, or on the basis of the nature, the location, and use of a facility).
+
+1974 No 66 [s 684B](../1974/66-local-government-act-1974.md#DLM423833)
+
+<details><summary>Amendment history</summary>
+
+- Section 33R: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+### Port operations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691736"></a>
+
+#### 33S Responsibilities of port operators for maritime safety
+
+Port operators must not operate, maintain, or service a port, or cause or permit a port to be operated, maintained, or serviced, in a manner that causes unnecessary danger or risk to—
+
+- (a) any ship; or
+- (b) any person or property that is on a ship or at sea.
+
+<details><summary>Amendment history</summary>
+
+- Section 33S: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691738"></a>
+
+#### 33T Inspections and audits of port operations
+
+(1) The Director may require that any port company, port operator, or other person who operates, maintains, or services a commercial port, or who does any other act in respect of a commercial port, undergo or carry out inspections and audits that the Director considers necessary in the interests of ensuring maritime safety or preventing marine pollution.
+
+(2) The Director may require that person to—
+
+- (a) provide any information the Director considers relevant to the inspection or audit:
+- (b) demonstrate his or her familiarity, or the familiarity of port personnel, with procedures essential for ensuring maritime safety or preventing marine pollution:
+- (c) demonstrate that any operational, maintenance, or servicing procedure that may affect maritime safety or the marine environment is capable of being carried out in a competent manner.
+
+(3) Every person commits an offence who, without reasonable excuse, fails to comply with any requirement of the Director under this section.
+
+(4) A person who commits an offence against subsection (3) is liable,—
+
+- (a) in the case of an individual, to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence is continued:
+- (b) in the case of a body corporate, to a fine not exceeding $100,000 and, if the offence is a continuing one, to a further fine not exceeding $20,000 for every day or part of a day during which the offence is continued:
+- (c) in any case, to an additional penalty under [section 409](#DLM338367).
+
+1994 No 104 [ss 54](#DLM335733), [70](#DLM335768)
+
+<details><summary>Amendment history</summary>
+
+- Section 33T: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691740"></a>
+
+#### 33U Prohibition or conditions on use or operation of port facilities
+
+(1) The Director may prohibit or impose conditions on the use or operation of any commercial port if the Director reasonably believes that—
+
+- (a) the operation or use of that port, or any activity or operational, maintenance, or servicing procedure at that port, is likely to cause, has caused, or is likely to have caused an accident:
+- (b) port personnel are not familiar with procedures essential for ensuring maritime safety or preventing marine pollution:
+- (c) conditions previously imposed under this subsection are not being met.
+
+(2) A prohibition or condition imposed under subsection (1) may be maintained only for so long as is necessary in the interests of—
+
+- (a) ensuring maritime safety:
+- (b) protecting the health or safety of any person on a ship or at sea:
+- (c) preventing marine pollution.
+
+(3) Despite subsection (2), any document, information, or object that is required for evidence in any prosecution under this Act may be retained by the Director for any period that the Director considers necessary for that purpose.
+
+(4) The Director must—
+
+- (a) notify the prohibitions or conditions made under this section to the persons he or she considers necessary in the manner the Director considers appropriate in the circumstances:
+- (b) provide the owner or the person for the time being in charge of the port with the reasons, in writing, for the prohibition or conditions.
+
+(5) A person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+
+(6) Every person who, without reasonable excuse, acts in contravention of or fails to comply with any prohibition or condition imposed under this section commits an offence and is liable,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $100,000.
+
+1994 No 104 [s 55](#DLM335734)
+
+<details><summary>Amendment history</summary>
+
+- Section 33U: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691742"></a>
+
+#### 33V Dangerous activity at commercial port
+
+(1) Every person commits an offence who operates, maintains, or services a commercial port, or who does any other act in respect of a commercial port, in a manner that causes unnecessary danger or risk to any ship, or any person or property on a ship or at sea, irrespective of whether any injury or damage occurs.
+
+(2) Every person commits an offence who causes or permits a commercial port to be operated, maintained, or serviced, or who causes or permits any other act to be done in respect of a commercial port, in a manner that causes unnecessary danger or risk to any ship, or any person or property on a ship or at sea, irrespective of whether any injury or damage occurs.
+
+(3) Every person commits an offence who fails to comply with a requirement of this Act in respect of a commercial port and that failure causes unnecessary danger or risk to any ship, or any person or property on a ship or at sea, irrespective of whether any injury or damage occurs.
+
+(4) Every person commits an offence who omits to act, or who causes or permits another person to omit to act, in respect of a commercial port, knowing or being reckless as to whether danger or risk is caused to any ship or any person or property on a ship or at sea, and the omission causes unnecessary danger or risk to any ship, or any person or property on a ship or at sea.
+
+(5) Every person who commits an offence against this section is liable,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $100,000:
+- (c) in either case, to an additional penalty under [section 409](#DLM338367).
+
+1994 No 104 [s 65](#DLM335758)
+
+<details><summary>Amendment history</summary>
+
+- Section 33V: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691746"></a>
+
+#### 33W Crown harbours and facilities
+
+(1) This section applies to waters (including inland waters), maritime facilities, and maritime works that are—
+
+- (a) owned or operated by the Crown; and
+- (b) not subject to the jurisdiction of a local authority.
+
+(2) The Crown may—
+
+- (a) regulate, lease, and charge for the use of maritime facilities and maritime works:
+- (b) exercise maritime safety control over any area:
+- (c) do any other thing that a regional council or other local authority may do under this Part.
+
+(3) For the purposes of this section, the responsible Minister is,—
+
+- (a) in the case of facilities or works under the control or management of the Department of Conservation, the Minister of Conservation:
+- (b) in the case of waters, facilities, or works under the control or management of the New Zealand Defence Force, the Minister of Defence:
+- (c) in any other case, the Minister of Local Government.
+
+(4) The responsible Minister may, in consultation with the Director, make bylaws in accordance with [section 33M](#DLM5689848).
+
+(5) The Governor-General may, by Order in Council, make regulations relating to the use of the waters, maritime facilities, and maritime works to which this section applies that—
+
+- (a) provide for leasing, or charging for the use of, maritime facilities and maritime works:
+- (b) facilitate proof of any document or matter:
+- (c) extend periods of time and cure irregularities:
+- (d) prescribe forms and fees:
+- (e) prescribe fines not exceeding $500 for breaches of the regulations:
+- (f) in the case of continuing offences, prescribe further fines not exceeding $50 for every day that the offence continues:
+- (g) provide for such other matters as are contemplated by or necessary for giving full effect to the provisions of this section.
+
+(6) In this section, **maritime facilities** includes—
+
+- (a) moorings, wharves, docks, quays, marinas, areas, or other places where ships are maintained; and
+- (b) launching ramps; and
+- (c) other launching facilities.
+
+1974 No 66 [s 650I](../1974/66-local-government-act-1974.md#DLM423547)
+
+<details><summary>Amendment history</summary>
+
+- Section 33W: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5691748"></a>
+
+#### 33X Delegation or transfer of council's responsibilities
+
+(1) A regional council may transfer to a council-controlled organisation or a port operator any of its responsibilities under this Part except—
+
+- (a) the power to transfer responsibilities under this section; and
+- (b) the power to appoint harbourmasters; and
+- (c) the power to make bylaws.
+
+(2) A regional council may transfer any of its responsibilities under this Part to another public authority except the power to transfer responsibilities under this section.
+
+(3) A public authority may delegate any of the responsibilities transferred to it under subsection (2) to a port operator except any power to make bylaws.
+
+(4) [Section 17(3) to (6)](../2002/84-local-government-act-2002.md#DLM171822) of the Local Government Act 2002 apply to transfers of responsibilities under this section to another regional council or territorial authority.
+
+(5) In this section, **council-controlled organisation** has the meaning given to it in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002.
+
+1974 No 66 [s 650J](../1974/66-local-government-act-1974.md#DLM423551); 2002 No 84 [s 161](../2002/84-local-government-act-2002.md#DLM173419)
+
+<details><summary>Amendment history</summary>
+
+- Section 33X: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 <a id="DLM335683"></a>
 
 ## Part 4 Further regulation of maritime activity
@@ -921,7 +1735,7 @@ shall, where required to do so under maritime rules, notify the accident, incide
 - (g) shipping operations and management:
 - (h) shipping containers:
 - (i) navigational aid installations:
-- (j) such other persons, ships, maritime products, maritime related services, facilities, and equipment as may be operated or engaged or used in New Zealand waters or in support of the maritime system.
+- (j) such other persons, ships, maritime products, maritime-related services, facilities, and equipment as may be operated or engaged or used in New Zealand waters or in support of the maritime system.
 
 (2) The requirements, standards, and application procedure for each maritime document, and the maximum period for which each document may be issued or recognised, as the case may be, shall be prescribed by maritime rules.
 
@@ -934,6 +1748,7 @@ shall, where required to do so under maritime rules, notify the accident, incide
 <details><summary>Amendment history</summary>
 
 - Section 34(1)(b): amended, on 9 June 1999, by [section 3(a)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30547) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 34(1)(j): amended, on 23 October 2013, by [section 8](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698721) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 34(1)(j): amended, on 9 June 1999, by [section 3(b)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30547) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
 </details>
@@ -982,6 +1797,8 @@ shall, where required to do so under maritime rules, notify the accident, incide
 - (t) prescribing standards and requirements for maritime products (including safety equipment), and prescribing the maritime products to be carried on any ship:
 - (ta) prescribing standards and requirements for navigational aids:
 - (tb) regulating the conduct of ships in New Zealand waters or the conduct of ships in any defined part of New Zealand waters, for the purpose of securing safe navigation in those waters:
+- (tc) prescribing standards and requirements for port and harbour safety:
+- (td) prescribing ship traffic separation and management schemes:
 - (u) prescribing or providing for such matters as may be necessary—
   - (i) to enable New Zealand to become a party to any international convention, protocol, or agreement relating to maritime transport:
   - (ii) to implement such international practices or standards relating to maritime transport as may, from time to time, be recommended by the International Maritime Organisation:
@@ -998,7 +1815,12 @@ shall, where required to do so under maritime rules, notify the accident, incide
   - (v) the Director’s functions under [section 439](#DLM338836):
 - (zb) any other matter contemplated by a provision of this Act.
 
-(2) Without limiting anything in subsection (1), rules under this section may apply to river rafts and other manually-powered water craft and to their operators, crew, and passengers.
+(2) Without limiting anything in subsection (1), rules made under this section may apply to—
+
+- (a) river rafts:
+- (b) other manually powered water craft:
+- (c) water craft solely powered by sail:
+- (d) the operators, crew, and passengers of river rafts, other manually powered water craft, and water craft solely powered by sail.
 
 1990 No 98 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
@@ -1009,6 +1831,8 @@ shall, where required to do so under maritime rules, notify the accident, incide
 - Section 36(1)(t): substituted, on 9 June 1999, by [section 4(3)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30548) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 36(1)(ta): inserted, on 9 June 1999, by [section 4(3)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30548) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 36(1)(tb): inserted, on 9 June 1999, by [section 4(3)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30548) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)(tc): inserted, on 23 October 2013, by [section 9(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698722) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 36(1)(td): inserted, on 23 October 2013, by [section 9(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698722) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 36(1)(v): substituted, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(w): added, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(x): added, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
@@ -1016,7 +1840,29 @@ shall, where required to do so under maritime rules, notify the accident, incide
 - Section 36(1)(z): added, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(za): added, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)(zb): added, on 1 December 2004, by [section 5](../2004/98-maritime-transport-amendment-act-2004.md#DLM322193) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 36(2): added, on 9 June 1999, by [section 4(4)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30548) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(2): replaced, on 23 October 2013, by [section 9(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698722) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689900"></a>
+
+#### 36A Power of Governor-General to make maritime rules
+
+(1) The Governor-General may, by Order in Council, on the recommendation of the Minister, make maritime rules for any purpose for which the Minister may make maritime rules under this Part.
+
+(2) An Order in Council made under subsection (1)—
+
+- (a) is a regulation or an instrument for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); but
+- (b) is not a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+(3) To avoid doubt,—
+
+- (a) the Governor-General may amend or revoke any maritime rule made by the Minister (as if the Governor-General had made the rule):
+- (b) the Minister may amend or revoke any maritime rule made by the Governor-General (as if the Minister had made the rule).
+
+<details><summary>Amendment history</summary>
+
+- Section 36A: inserted, on 23 October 2013, by [section 10](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698723) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -1058,9 +1904,9 @@ shall, where required to do so under maritime rules, notify the accident, incide
 
 #### 39 Matters to be taken into account in making maritime rules
 
-(1) The maritime rules made by the Minister and the emergency maritime rules made by the Director shall not be inconsistent with international standards relating to maritime safety, and the health and welfare of seafarers, to the extent adopted by New Zealand.
+(1) Maritime rules and emergency maritime rules shall not be inconsistent with international standards relating to maritime safety, and the health and welfare of seafarers, to the extent adopted by New Zealand.
 
-(2) In making any maritime rule, the Minister or the Director, as the case may be, shall have regard to, and shall give such weight as he or she considers appropriate in each case to, the following:
+(2) In making any maritime rule, the Minister, the Governor-General, or the Director, as the case may be, shall have regard to, and shall give such weight as he or she considers appropriate in each case to, the following:
 
 - (a) the recommended international practices relating to maritime safety and to the health and welfare of seafarers:
 - (b) the level of risk existing to maritime safety in each proposed activity or service:
@@ -1074,15 +1920,18 @@ shall, where required to do so under maritime rules, notify the accident, incide
   - (iv) ensures environmental sustainability:
 - (fa) the costs of implementing measures for which the rule is being proposed:
 - (g) the international circumstances in respect of maritime safety:
-- (h) such other matters as the Minister or the Director, as the case may be, considers appropriate in the circumstances.
+- (h) such other matters as the Minister, the Governor-General, or the Director, as the case may be, considers appropriate in the circumstances.
 
 1990 No 98 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1): amended, on 23 October 2013, by [section 11(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698725) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 39(2): amended, on 23 October 2013, by [section 11(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698725) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 39(2)(e): substituted, on 1 December 2004, by [section 6](../2004/98-maritime-transport-amendment-act-2004.md#DLM322194) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 39(2)(f): substituted, on 1 December 2004, by [section 6](../2004/98-maritime-transport-amendment-act-2004.md#DLM322194) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 39(2)(fa): inserted, on 1 December 2004, by [section 6](../2004/98-maritime-transport-amendment-act-2004.md#DLM322194) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 39(2)(h): amended, on 23 October 2013, by [section 11(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698725) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -1091,6 +1940,692 @@ shall, where required to do so under maritime rules, notify the accident, incide
 #### 40 Further provisions relating to rules
 
 The provisions of [sections 446 to 452](#DLM338864) apply in relation to rules made under this Part.
+
+<a id="DLM5691757"></a>
+
+## Part 4A Regulation of alcohol consumption by seafarers
+
+<details><summary>Amendment history</summary>
+
+- Part 4A: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689906"></a>
+
+#### 40A Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**accompany**, in relation to the accompanying of an enforcement officer to a place, includes remaining with an enforcement officer at a place, whether or not a journey is involved
+
+**approved analyst** means—
+
+- (a) a person who is designated by the Science Minister, by notice in the *Gazette*, as the analyst in charge of an approved laboratory; or
+- (b) a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an approved analyst, either generally or in a particular case
+
+**approved laboratory** means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Part or [Part 6](../1998/110-land-transport-act-1998.md#DLM434690) of the Land Transport Act 1998
+
+**blood specimen** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**blood specimen collecting instrument** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**blood specimen collecting kit** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**blood specimen collecting procedure** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**blood test** means the analysis of a blood specimen
+
+**blood test fee** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**breath screening device** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**breath screening test** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**Commissioner** means the Commissioner of Police
+
+**court** means a District Court
+
+**designated safety, security, or marine environmental duties** means, in relation to a ship, the duties identified as safety, security, or marine environmental duties in any of the following documents:
+
+- (a) a document outlining the safety management system of the ship:
+- (b) a document outlining the shipboard procedures for the ship:
+- (c) the employment contract for an individual seafarer
+
+**doctor's surgery** means a medical practitioner's surgery or any other place where a medical examination or medical care or treatment is carried out or given, including (but not limited to) a place on board a ship
+
+**enforcement officer** means—
+
+- (a) a constable:
+- (b) a Police employee (other than a constable) who is authorised for the purpose by the Commissioner
+
+**evidential breath test** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**evidential breath-testing device** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**hospital** means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
+
+**lawyer** has the same meaning as in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
+
+**medical expenses** means the expenses incurred by a medical practitioner or medical officer in taking a blood specimen
+
+**medical officer** means—
+
+- (a) a person acting in a hospital and who, in the normal course of the person's duties, takes blood specimens; or
+- (b) a nurse; or
+- (c) a medical laboratory technologist
+
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+
+**passive breath-testing device** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**positive**, in relation to an evidential breath test, means an evidential breath test that indicates that the proportion of alcohol in the breath of the seafarer who underwent the test exceeds 250 micrograms of alcohol per litre of breath
+
+**private analyst** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**Science Minister** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**seafarer** means a master, an officer, a member of the watch personnel, or a crew member of a vessel, who is subject to the STCW Convention
+
+**STCW Convention** means the International Convention on Standards of Training, Certification and Watchkeeping for Seafarers done at London on 7 July 1978 (as amended on 7 July 1995 and 25 June 2010).
+
+<details><summary>Amendment history</summary>
+
+- Section 40A: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689965"></a>
+
+#### 40B Seafarers not to exceed specified alcohol limits
+
+A seafarer may not perform, or attempt to perform, designated safety, security, or marine environmental duties on a ship while—
+
+- (a) the proportion of alcohol in the seafarer’s breath, as ascertained by an evidential breath test subsequently undergone by the seafarer under [section 40I](#DLM5689972), exceeds 250 micrograms of alcohol per litre of breath; or
+- (b) the proportion of alcohol in the seafarer’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the seafarer under [section 40L](#DLM5689975) or [40M](#DLM5689976), exceeds 50 milligrams of alcohol per 100 millilitres of blood.
+
+1998 No 110 [s 11](../1998/110-land-transport-act-1998.md#DLM434521)
+
+<details><summary>Amendment history</summary>
+
+- Section 40B: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689966"></a>
+
+#### 40C Contravention of specified breath or blood-alcohol limit
+
+(1) A seafarer commits an offence if the seafarer performs, or attempts to perform, designated safety, security, or marine environmental duties while the proportion of alcohol in the seafarer’s breath, as ascertained by an evidential breath test subsequently undergone by the seafarer under [section 40I](#DLM5689972), exceeds 250 micrograms of alcohol per litre of breath.
+
+(2) A seafarer commits an offence if the seafarer performs, or attempts to perform, designated safety, security, or marine environmental duties while the proportion of alcohol in the seafarer’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the seafarer under [section 40L](#DLM5689975) or [40M](#DLM5689976), exceeds 50 milligrams of alcohol per 100 millilitres of blood.
+
+(3) If a seafarer is convicted of an offence against subsection (1) or (2), the maximum penalty is imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000.
+
+1998 No 110 [s 56](../1998/110-land-transport-act-1998.md#DLM434692)
+
+<details><summary>Amendment history</summary>
+
+- Section 40C: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689967"></a>
+
+#### 40D Failure or refusal to remain at specified place or to accompany enforcement officer
+
+(1) A seafarer commits an offence if the seafarer—
+
+- (a) fails or refuses to remain at the place where the seafarer underwent a breath screening test under [section 40H](#DLM5689971) until after the result of the test is ascertained; or
+- (b) fails or refuses to accompany without delay an enforcement officer to a place when required to do so under [section 40I](#DLM5689972) or [40L](#DLM5689975); or
+- (c) having accompanied an enforcement officer to a place under a requirement under [section 40I](#DLM5689972) or [40L](#DLM5689975),—
+  - (i) fails or refuses to remain at that place until the seafarer is required to undergo an evidential breath test or a blood test; or
+  - (ii) fails or refuses to accompany an enforcement officer to another place under any of those sections; or
+- (d) having undergone an evidential breath test under a requirement under [section 40I](#DLM5689972), fails or refuses to remain at the place where the seafarer underwent the test until after the result of the test is ascertained.
+
+(2) If a seafarer is convicted of an offence against subsection (1), the maximum penalty is a term of imprisonment not exceeding 12 months or a fine not exceeding $10,000.
+
+1998 No 110 [s 59](../1998/110-land-transport-act-1998.md#DLM434801)
+
+<details><summary>Amendment history</summary>
+
+- Section 40D: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689968"></a>
+
+#### 40E Failure or refusal to permit blood specimen to be taken
+
+(1) A seafarer commits an offence if the seafarer—
+
+- (a) fails or refuses to permit a blood specimen to be taken after having been required to do so under [section 40L](#DLM5689975) by an enforcement officer; or
+- (b) fails or refuses to permit a blood specimen to be taken without delay after having been requested to do so under [section 40L](#DLM5689975) by a medical practitioner or medical officer; or
+- (c) is a person from whom a medical practitioner or medical officer may take a blood specimen under [section 40M](#DLM5689976) and refuses or fails to permit a medical practitioner or medical officer to take a blood specimen.
+
+(2) If a seafarer is convicted of an offence against subsection (1), the maximum penalty is imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000.
+
+1998 No 110 [s 60](../1998/110-land-transport-act-1998.md#DLM434802)
+
+<details><summary>Amendment history</summary>
+
+- Section 40E: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689969"></a>
+
+#### 40F Defences
+
+(1) It is a defence to proceedings for an offence against [section 40E](#DLM5689968) if the court is satisfied, on the evidence of a medical practitioner, that the taking of a blood specimen from the defendant would have been prejudicial to the defendant's health.
+
+(2) It is no defence to proceedings for an offence against this Part that a provision forming part of [sections 40H to 40P](#DLM5689971) and [40R](#DLM5689981) has not been strictly complied with or has not been complied with at all, provided there has been reasonable compliance with such of those provisions as apply.
+
+(3) It is no defence to proceedings for an offence against [section 40E](#DLM5689968) that—
+
+- (a) there was or may have been an error in the result of the breath screening test or evidential breath test; or
+- (b) the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require an evidential breath test or a blood test.
+
+(4) It is no defence to proceedings for an offence against this Part in respect of the proportion of alcohol in a defendant's breath that—
+
+- (a) there was or may have been an error in the result of the breath screening test or evidential breath test; or
+- (b) the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require an evidential breath test.
+
+(5) It is no defence to proceedings for an offence against this Part in respect of the proportion of alcohol in a defendant's blood that—
+
+- (a) there was or may have been an error in the result of the breath screening test or evidential breath test; or
+- (b) the occurrence or likely occurrence of any such error did not entitle or empower a person to request or require an evidential breath test or a blood test.
+
+1998 No 110 [s 64](../1998/110-land-transport-act-1998.md#DLM434814)
+
+<details><summary>Amendment history</summary>
+
+- Section 40F: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689970"></a>
+
+#### 40G Blood test fee
+
+(1) A seafarer who, having undergone a blood test, is convicted of an offence against [section 40C(2)](#DLM5689966) is liable to pay the blood test fee that applied on the day on which the offence was committed and any associated medical expenses; and the blood test fee and any associated medical expenses are deemed to be a fine imposed on the conviction of the seafarer for the offence.
+
+(2) The medical expenses referred to in subsection (1) may not exceed the actual and reasonable medical expenses associated with the taking of a blood specimen.
+
+1998 No 110 [s 67](../1998/110-land-transport-act-1998.md#DLM434825)
+
+<details><summary>Amendment history</summary>
+
+- Section 40G: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689971"></a>
+
+#### 40H Who must undergo breath screening test
+
+(1) An enforcement officer may require a seafarer to undergo a breath screening test without delay if—
+
+- (a) the officer has good cause to suspect that the seafarer has recently committed an offence against [section 40C](#DLM5689966); or
+- (b) a safety, security, or marine environmental incident involving the use of the ship has occurred while the seafarer was performing designated safety, security, or marine environmental duties and the officer has good cause to suspect that alcohol was a contributing factor.
+
+(2) An enforcement officer may not require a seafarer who is in a hospital or doctor's surgery as a result of a safety, security, or marine environmental incident involving the use of a ship to undergo a breath screening test.
+
+(3) A seafarer who has undergone a breath screening test under this section must remain at the place where the seafarer underwent the test until after the result of the test is ascertained, and an enforcement officer may arrest the seafarer without warrant if the seafarer refuses or fails to remain at that place.
+
+(4) If an enforcement officer may require a seafarer to undergo a breath screening test, the enforcement officer may also require that seafarer to undergo a test using a passive breath-testing device by holding a passive breath-testing device near the seafarer's mouth for the purpose of ascertaining whether or not there is any alcohol in the seafarer's breath.
+
+(5) The use or non-use of a passive breath-testing device does not of itself affect the validity of a breath screening test.
+
+1998 No 110 [s 68](../1998/110-land-transport-act-1998.md#DLM434827)
+
+<details><summary>Amendment history</summary>
+
+- Section 40H: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689972"></a>
+
+#### 40I Who must undergo evidential breath test
+
+(1) An enforcement officer may require a seafarer to accompany an enforcement officer to a place where it is likely that the seafarer can undergo an evidential breath test or a blood test (or both) when required to do so by the officer if—
+
+- (a) the seafarer has undergone a breath screening test under [section 40H](#DLM5689971) and it appears to the officer that the proportion of alcohol in the breath of the seafarer who underwent the test exceeds 250 micrograms of alcohol per litre of breath; or
+- (b) the seafarer fails or refuses to undergo a breath screening test without delay after having been required to do so by the officer under [section 40H](#DLM5689971); or
+- (c) the officer has good cause to suspect that the seafarer has consumed alcohol and the seafarer could be required to undergo a breath screening test without delay under [section 40H](#DLM5689971) but the seafarer cannot be tested because—
+  - (i) a breath screening device is not readily available; or
+  - (ii) a breath screening test cannot, for any reason, be carried out then.
+
+(2) If it is not practicable for a seafarer to undergo an evidential breath test at a place to which the seafarer has accompanied an enforcement officer under subsection (1), an enforcement officer may require the seafarer to accompany the officer to any other place where it is likely that the seafarer can undergo an evidential breath test or a blood test (or both).
+
+(3) An enforcement officer may require a seafarer to accompany the officer to a place under subsection (1) if—
+
+- (a) it is likely that the seafarer can undergo an evidential breath test at that place, whether or not it is likely that the seafarer can undergo a blood test at that place; or
+- (b) it is likely that the seafarer can undergo a blood test at that place, whether or not it is likely that the seafarer can undergo an evidential breath test at that place.
+
+(4) An enforcement officer may require a seafarer to undergo without delay at that place an evidential breath test (whether or not the seafarer has already undergone a breath screening test) if the seafarer—
+
+- (a) has accompanied the enforcement officer; or
+- (b) has been arrested under subsection (6) and taken to or detained at a place.
+
+(5) A seafarer must—
+
+- (a) accompany the officer to a place when required to do so under this section:
+- (b) if the seafarer has accompanied an enforcement officer to a place under this section, remain at that place until the seafarer is required either to undergo an evidential breath test or a blood test under this Part, or to accompany an enforcement officer to another place under this section:
+- (c) if the seafarer has undergone an evidential breath test under this section, remain at the place where the seafarer underwent the test until after the result of the test is ascertained.
+
+(6) An enforcement officer may arrest without warrant a seafarer who contravenes subsection (5).
+
+(7) An enforcement officer may not require a seafarer who is in a hospital or doctor's surgery as a result of a safety, security, or marine environmental incident involving the use of a ship to undergo an evidential breath test.
+
+1998 No 110 [s 69](../1998/110-land-transport-act-1998.md#DLM434828)
+
+<details><summary>Amendment history</summary>
+
+- Section 40I: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689973"></a>
+
+#### 40J Seafarer may be required to undergo further evidential breath test if initial test fails to produce result
+
+(1) If for any reason an evidential breath test carried out under [section 40I](#DLM5689972) fails to produce a result, the enforcement officer may, at his or her discretion, either require the seafarer to undergo without delay a further evidential breath test or proceed as if [section 40L(1)(c)](#DLM5689975) applies.
+
+(2) A requirement made under subsection (1) is deemed to be a requirement under [section 40I(4)](#DLM5689972).
+
+1998 No 110 [s 70](../1998/110-land-transport-act-1998.md#DLM434829)
+
+<details><summary>Amendment history</summary>
+
+- Section 40J: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689974"></a>
+
+#### 40K Right to elect blood test
+
+If the result of a seafarer's evidential breath test appears to be positive, the seafarer has the right, within 10 minutes of being advised by an enforcement officer of the matters specified in [section 40R(3)(a)](#DLM5689981), to elect to have a blood test to assess the proportion of alcohol in his or her blood.
+
+1998 No 110 [s 70A](../1998/110-land-transport-act-1998.md#DLM434830)
+
+<details><summary>Amendment history</summary>
+
+- Section 40K: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689975"></a>
+
+#### 40L Who must give blood specimen at places other than hospital or surgery
+
+(1) A seafarer must permit a medical practitioner or medical officer to take a blood specimen from the seafarer when required to do so by an enforcement officer if—
+
+- (a) the seafarer fails or refuses to undergo without delay an evidential breath test after having been required to do so by an enforcement officer under [section 40I](#DLM5689972); or
+- (b) the seafarer has undergone an evidential breath test under [section 40I(4)](#DLM5689972), and—
+  - (i) it appears to the officer that the test is positive; and
+  - (ii) within 10 minutes of being advised by an enforcement officer of the matters specified in [section 40R(3)(a)](#DLM5689981), the seafarer advises the officer that the seafarer wishes to undergo a blood test; or
+- (c) an evidential breath testing device is not readily available at the place to which the seafarer has accompanied an enforcement officer under [section 40I](#DLM5689972) (whether or not at the time the requirement was made it was likely that the seafarer could undergo an evidential breath test at that place) or to which the seafarer has been taken under arrest (as the case may be), or for any reason an evidential breath test cannot then be carried out at that place; or
+- (d) the officer has arrested the seafarer under [section 40U](#DLM5689984) and has good cause to suspect that the seafarer has committed an offence against any of [sections 40C to 40E](#DLM5689966), and—
+  - (i) a medical practitioner has examined the seafarer and believes that the seafarer may be under the influence of alcohol; or
+  - (ii) the seafarer has refused to be examined by a medical practitioner for the purposes of this paragraph.
+
+(2) An enforcement officer may exercise the powers in subsection (1) in addition to any breath screening tests under [section 40H](#DLM5689971) or evidential breath tests under [section 40I](#DLM5689972).
+
+(3) A seafarer who has been required by an enforcement officer under subsection (1) to permit the taking of a blood specimen must, without delay after being requested to do so by a medical practitioner or medical officer, permit that medical practitioner or medical officer to take a blood specimen from the seafarer.
+
+(4) If it is not practicable for a blood specimen to be taken from a seafarer by a medical practitioner or medical officer at a place where the seafarer has been required under this section to permit the taking of a blood specimen, the seafarer must accompany an enforcement officer to any other place where it is likely that a blood specimen can be taken from the seafarer by a medical practitioner or medical officer if the officer requires the seafarer to do so.
+
+(5) If a blood specimen taken under this section is insufficient for the purposes of the relevant blood specimen collecting procedure,—
+
+- (a) the seafarer from whom the specimen was taken must permit a medical practitioner or medical officer to take a further blood specimen immediately after being requested to do so by the medical practitioner or medical officer; and
+- (b) a further blood specimen so taken is to be treated as part of the original blood specimen taken from the seafarer.
+
+(6) An enforcement officer may arrest a seafarer without warrant if the seafarer—
+
+- (a) fails or refuses to accompany an enforcement officer to a place when required to do so under this section; or
+- (b) having accompanied an enforcement officer to a place under this section, fails or refuses to remain at that place until requested by a medical practitioner or medical officer to permit a blood specimen to be taken under this section.
+
+1998 No 110 [s 72](../1998/110-land-transport-act-1998.md#DLM434833)
+
+<details><summary>Amendment history</summary>
+
+- Section 40L: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689976"></a>
+
+#### 40M Who must give blood specimen in hospital or surgery
+
+(1) A person who is under examination, care, or treatment in a hospital or doctor's surgery must permit a blood specimen to be taken from the person by—
+
+- (a) the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
+- (b) another medical practitioner or a medical officer.
+
+(2) If a person under examination, care, or treatment in a hospital or doctor's surgery is unconscious, a blood specimen may be taken from the person under this section by—
+
+- (a) the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
+- (b) another medical practitioner or a medical officer.
+
+(3) Whether or not a person has consented to the taking of the specimen and whether or not the person is capable of giving consent, the medical practitioner who is in immediate charge of the examination, care, or treatment of the person in a hospital or doctor's surgery—
+
+- (a) may take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer; and
+- (b) must either take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer, if an enforcement officer requests him or her to do so.
+
+(4) If the specimen originally taken is insufficient for the purposes of the relevant blood specimen collecting procedure, the medical practitioner who is in immediate charge of the examination, care, or treatment of the person may take or cause to be taken by another medical practitioner or a medical officer a further blood specimen (which further specimen is for the purposes of this Part to be treated as a part of the original blood specimen taken from the person), whether or not the person has consented to the taking of the specimen and whether or not the person is capable of giving consent.
+
+(5) Despite subsections (1) to (4), a blood specimen may be taken from a person under any provision of this section only if the medical practitioner or medical officer—
+
+- (a) has reasonable grounds to suspect that the person—
+  - (i) is a seafarer; and
+  - (ii) is in the hospital or doctor's surgery as a result of—
+    - (A) an accident or incident involving the use of a ship:
+    - (B) an injury or a medical condition arising subsequent to an accident or incident involving the use of a ship; and
+- (b) has examined the person and is satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
+- (c) tells the person (unless the person is unconscious) that the blood specimen is being or was taken under this section for evidential purposes.
+
+(6) If a blood specimen is taken under this section from a person who is unconscious, the medical practitioner or medical officer who took the specimen must notify the person in writing as soon as practicable that the specimen was taken under this section for evidential purposes.
+
+(7) No civil or criminal proceedings may be taken against the Crown, a district health board, or any other person in respect of the taking of a blood specimen under this section, or in respect of the sending of a blood specimen to an approved laboratory, on the ground of lack of consent of a person whose consent to the taking of the blood specimen would have been otherwise required by law if this section had not been enacted.
+
+(8) Nothing in subsection (7) applies to any proceeding on the ground of any negligent act or omission in the taking of a blood specimen.
+
+1998 No 110 [s 73](../1998/110-land-transport-act-1998.md#DLM434836)
+
+<details><summary>Amendment history</summary>
+
+- Section 40M: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689977"></a>
+
+#### 40N Procedure for dealing with blood specimens
+
+(1) A blood specimen taken under [section 40L](#DLM5689975) or [40M](#DLM5689976) must be dealt with in accordance with the relevant blood specimen collecting procedure.
+
+(2) In the case of a blood specimen taken under [section 40L](#DLM5689975), an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post by registered post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure.
+
+(3) In the case of a blood specimen taken under [section 40M](#DLM5689976), the medical practitioner or medical officer by whom the specimen was taken must,—
+
+- (a) within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure; and
+- (b) if, at the time the blood specimen is taken, there is more than 1 approved laboratory, give the Commissioner written notification of—
+  - (i) the approved laboratory to which the blood specimen was (or is being) delivered or posted; and
+  - (ii) the seafarer from whom the blood specimen was taken.
+
+(4) If a seafarer from whom a blood specimen was taken wishes to have the specimen analysed by a private analyst,—
+
+- (a) the seafarer (or the seafarer's lawyer) may apply to the Commissioner in accordance with subsection (6); and
+- (b) if the application complies with subsection (6),—
+  - (i) the Commissioner, or a person authorised for the purpose by the Commissioner, must forward a copy of the application to the approved laboratory to which the blood specimen taken from the seafarer was delivered or posted under subsection (2) or (3); and
+  - (ii) that laboratory must send by registered post, personal delivery, or delivery by courier the blood specimen, held for the purpose, to the private analyst specified in the application.
+
+(5) If an application under subsection (4) does not comply with subsection (6), the Commissioner or authorised person may refuse to forward a copy of the application to the approved laboratory.
+
+(6) An application under subsection (4)(a) must—
+
+- (a) be made in writing to the Commissioner not later than 28 days after—
+  - (i) the date on which a summons in respect of an offence against this Part (which offence is an offence arising out of the circumstances in respect of which the blood specimen was taken) is served on the defendant; or
+  - (ii) if the defendant is arrested under a warrant under [section 34](../2011/81-criminal-procedure-act-2011.md#DLM3360077) of the Criminal Procedure Act 2011 in respect of any such offence, the date on which the defendant is arrested; or
+  - (iii) in any case to which subparagraph (i) or (ii) does not apply, the date on which the defendant is first charged in court with any such offence; and
+- (b) state the full name, address, and occupation of the defendant and the date of the alleged offence; and
+- (c) identify the private analyst to whom the part of the blood specimen is to be sent and the address of the private analyst.
+
+(7) A blood specimen sent to an approved laboratory under subsection (2) or (3) may be destroyed at any time later than 1 year after the date the specimen was so sent.
+
+1998 No 110 [s 74](../1998/110-land-transport-act-1998.md#DLM434841)
+
+<details><summary>Amendment history</summary>
+
+- Section 40N: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689978"></a>
+
+#### 40O Certificates in proceedings
+
+(1) Except as provided in [section 40S](#DLM5689982), production of a certificate to which this section applies in proceedings for an offence against this Part is sufficient evidence, in the absence of proof to the contrary, of the matters that are stated in the certificate and of the sufficiency of the authority and qualifications of the person by whom the certificate is made and, in the case of a certificate referred to in subsection (5), of the person who carried out the analysis.
+
+(2) This section applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying that—
+
+- (a) a specimen of venous blood was taken by the medical practitioner or medical officer in accordance with the blood specimen collecting procedure specified in the certificate from a person named in the certificate; and
+- (b) for the purposes of the specified blood specimen collecting procedure,—
+  - (i) the specimen was sufficient; or
+  - (ii) the specimen was insufficient and the medical practitioner or medical officer took a further specimen; and
+- (c) in accordance with the specified blood specimen collecting procedure, the medical practitioner or medical officer kept the specimen in the appropriate container or containers (as applicable); and
+- (d) each container was received by the medical practitioner or medical officer in a sealed blood specimen collecting kit; and
+- (e) the medical practitioner or medical officer handed each container to an enforcement officer named in the certificate.
+
+(3) This section also applies to a certificate purporting to be signed by a medical practitioner and certifying that—
+
+- (a) the person named in the certificate was in a hospital or doctor's surgery; and
+- (b) the medical practitioner, being a medical practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other medical practitioner or any medical officer from the person under [section 40M](#DLM5689976); and
+- (c) the medical practitioner has reasonable grounds to suspect that the person—
+  - (i) is a seafarer; and
+  - (ii) was in the hospital or doctor's surgery as a result of—
+    - (A) an accident or incident involving a ship:
+    - (B) an injury or a medical condition arising subsequent to an accident or incident involving the use of a ship; and
+- (d) before taking the blood specimen or causing the blood specimen to be taken from the person, the medical practitioner examined the person and was satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
+- (e) the medical practitioner—
+  - (i) told the person that the blood specimen was being or had been taken under [section 40M](#DLM5689976) for evidential purposes; or
+  - (ii) if the person was unconscious when the specimen was taken, notified the person in writing as soon as practicable that the blood specimen was taken under [section 40M](#DLM5689976) for evidential purposes.
+
+(4) This section also applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying—
+
+- (a) all the matters referred to in subsection (2)(a) to (d); and
+- (b) that the medical practitioner or medical officer sent or caused to be sent by registered post, personal delivery, or delivery by courier, on a specified date, the specimen to a specified approved laboratory in accordance with [section 40N](#DLM5689977); and
+- (c) that, if at the time the blood specimen was taken more than 1 approved laboratory existed, the medical practitioner or medical officer had notified the Commissioner in writing of the approved laboratory to which the specimen was delivered or posted.
+
+(5) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that—
+
+- (a) a blood specimen in a sealed container was, on a specified date, delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) for analysis, and was delivered by registered post or personal delivery or delivery by courier; and
+- (b) on analysis of the blood specimen by an analyst specified in the certificate, the presence or a specified proportion of alcohol was found in the specimen; and
+- (c) no such deterioration or congealing of the specimen was found as would prevent a proper analysis.
+
+(6) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under [section 40N](#DLM5689977), a blood specimen was posted to a specified private analyst by registered post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
+
+(7) For the purposes of this section, it is not necessary for the person making a certificate to specify his or her entitlement to give the certificate if the certificate indicates that the person belongs to the general category of persons who may make the certificate.
+
+1998 No 110 [s 75](../1998/110-land-transport-act-1998.md#DLM434844)
+
+<details><summary>Amendment history</summary>
+
+- Section 40O: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689979"></a>
+
+#### 40P Certificates of compliance for evidential breath-testing devices
+
+(1) An evidential breath-testing device must be supported by a certificate of compliance given under this section or [section 75A](../1998/110-land-transport-act-1998.md#DLM434846) of the Land Transport Act 1998 by a person authorised for the purpose by the Science Minister.
+
+(2) At any trial or defended hearing for an offence involving excess breath alcohol recorded by the device (being an offence committed on or after the commencement of this section), the prosecution must produce to the court a certified copy of the certificate of compliance, and the certificate must be provided by a person authorised for the purpose by the Commissioner and must state that the copy is a true copy of the original certificate.
+
+(3) Subject to subsection (4), a certificate of compliance or a certified copy of it that is produced under subsection (2) is for all purposes conclusive evidence of the matters stated in the certificate, and neither the matters stated in the certificate nor the manufacturer's specifications for the device concerned may be challenged, called into question, or put in issue in any proceedings in respect of an offence involving excess breath alcohol recorded by the device.
+
+(4) In the absence of proof to the contrary, a document purporting to be a certificate of compliance or a certified copy of a certificate of compliance—
+
+- (a) must be treated as such a certificate or certified copy; and
+- (b) is conclusive evidence of the sufficiency of the authority of the person who signed the document.
+
+(5) After consultation with the Minister and the Minister of Justice, the Minister of Police must, by notice in the *Gazette*, specify for each kind of evidential breath-testing device the matters that are required to be stated in a certificate of compliance.
+
+(6) Without limiting subsection (5), the notice given under subsection (5) must—
+
+- (a) be, in the case of any kind of evidential breath-testing device approved after the commencement of this section, given in conjunction with the notice approving that kind of device:
+- (b) specify the maximum period of service for the relevant kind of device, and must require a certificate of compliance to specify the date on which that period began or begins:
+- (c) specify the maximum period permitted between the date on which a certificate of compliance is issued and the date by which a test result must be obtained, and must require a certificate of compliance to specify the date on which the certificate of compliance was issued:
+- (d) require a certificate of compliance to include a statement to the effect that the device is being maintained in accordance with the manufacturer's specifications.
+
+1998 No 110 [s 75A](../1998/110-land-transport-act-1998.md#DLM434846)
+
+<details><summary>Amendment history</summary>
+
+- Section 40P: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689980"></a>
+
+#### 40Q Presumptions relating to blood specimens
+
+(1) In proceedings for an offence against this Part, it is to be presumed, in the absence of proof to the contrary, that,—
+
+- (a) if a certificate referred to in [section 40P](#DLM5689979) names a person having the same name, address, and occupation as the defendant as the person from whom the specimen of blood was taken, the specimen was taken from the defendant:
+- (b) every approved analyst who signed a certificate referred to in [section 40O(5)](#DLM5689978) was duly authorised to sign it:
+- (c) if the container in which a blood specimen (or part of a blood specimen) was placed was received by a medical practitioner or medical officer in a sealed blood specimen collecting kit, the container contained a substance (whether or not a combination or mixture of 2 or more substances) and that substance was a preservative and anti-coagulant.
+
+(2) On the request of a person from whom a blood specimen has been taken under [section 40L](#DLM5689975) or [40M](#DLM5689976), or of the person's lawyer, copies of any certificates referred to in subsection (1) that relate to that blood specimen must be supplied by the prosecutor to the person making the request.
+
+1998 No 110 [s 76](../1998/110-land-transport-act-1998.md#DLM434848)
+
+<details><summary>Amendment history</summary>
+
+- Section 40Q: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689981"></a>
+
+#### 40R Presumptions relating to alcohol-testing
+
+(1) For the purposes of proceedings for an offence against this Part arising out of the circumstances in which an evidential breath test was undergone by the defendant, it is to be conclusively presumed that the proportion of alcohol in the defendant's breath at the time of the alleged offence was the same as the proportion of alcohol in the defendant's breath indicated by the test.
+
+(2) For the purposes of proceedings for an offence against this Part arising out of the circumstances in which a blood specimen was taken from the defendant under [section 40L](#DLM5689975) or [40M](#DLM5689976), it is to be conclusively presumed that the proportion of alcohol in the defendant's blood at the time of the alleged offence was the same as the proportion of alcohol in the blood specimen taken from the defendant.
+
+(3) Except as provided in subsection (4), the result of a positive evidential breath test is not admissible in evidence in proceedings for an offence against any of [sections 40C to 40E](#DLM5689966) if—
+
+- (a) the seafarer who underwent the test is not advised by an enforcement officer, without delay after the result of the test is ascertained, that the test was positive and that, if the seafarer does not request a blood test within 10 minutes, in the case of a positive test that indicates that the proportion of alcohol in the seafarer's breath exceeds 250 micrograms of alcohol per litre of breath, the test could of itself be conclusive evidence to lead to that seafarer's conviction for an offence against this Part; or
+- (b) the seafarer who underwent the test—
+  - (i) advises an enforcement officer, within 10 minutes of being advised of the matters specified in paragraph (a), that the seafarer wishes to undergo a blood test; and
+  - (ii) complies with [section 40L(3)](#DLM5689975).
+
+(4) Subsection (3)(a) does not apply if the seafarer who underwent the test fails or refuses to remain at the place where the seafarer underwent the test until the seafarer can be advised of the result of the test.
+
+(5) If it is proved in proceedings for an offence against [section 40E](#DLM5689968) that the defendant failed or refused, without reasonable cause, to comply with [section 40H](#DLM5689971), [40I](#DLM5689972), [40J](#DLM5689973), [40L](#DLM5689975), or [40M](#DLM5689976), or any lawful requirement, direction, or request made by an enforcement officer under any of those sections, or any lawful requirement or request made by a medical practitioner or medical officer under section 40L or 40M, the failure or refusal may be treated as supporting any evidence given on behalf of the prosecution, or as rebutting any evidence given on behalf of the defendant, concerning the defendant's condition at the time of the alleged offence.
+
+1998 No 110 [s 77](../1998/110-land-transport-act-1998.md#DLM434850)
+
+<details><summary>Amendment history</summary>
+
+- Section 40R: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689982"></a>
+
+#### 40S Circumstances in which certificate not admissible in proceedings
+
+(1) A certificate referred to in [section 40O(2), (3), or (4)](#DLM5689978) is not admissible in evidence in proceedings for an offence against this Part if the court, on application made by the defendant not less than 14 days before the hearing, orders that the medical practitioner or medical officer who gave the certificate must appear as a witness at the hearing.
+
+(2) No certificate referred to in [section 40O(5)](#DLM5689978) is admissible in evidence in proceedings for an offence against this Part if—
+
+- (a) an application has been made in accordance with [section 40N](#DLM5689977) for the blood specimen to be sent to a private analyst; and
+- (b) the specimen has not been sent to the private analyst in compliance with the application.
+
+(3) However, subsection (2) does not apply in respect of a specimen destroyed under the authority of [section 40N(7)](#DLM5689977) before the date of the application.
+
+(4) No certificate referred to in [section 40O(5) or (6)](#DLM5689978) is admissible in evidence in proceedings for an offence against this Part if the court, on application made by the defendant not less than 14 days before the hearing, orders that,—
+
+- (a) in the case of a certificate referred to in [section 40O(5)](#DLM5689978), the person who made the analysis or the approved analyst who gave the certificate ought to appear as a witness at the hearing; or
+- (b) in the case of a certificate referred to in [section 40O(6)](#DLM5689978), the person who posted or delivered the specimen, or the person who gave the specimen to the courier, or the approved analyst who gave the certificate ought to appear as a witness at the hearing.
+
+(5) The court may not make an order under subsection (4) unless the application made by the defendant under that subsection is accompanied by an affidavit, sworn by the private analyst who is specified in the defendant's application under [section 40N](#DLM5689977), to the effect that,—
+
+- (a) since the date given to the private analyst as the date on which application was made under [section 40N](#DLM5689977) for the sending to the analyst of a blood specimen relating to the defendant, the analyst has not received any such specimen; or
+- (b) the blood specimen received by the private analyst relating to the defendant—
+  - (i) was not suitable for analysis; or
+  - (ii) was suitable for analysis but, for specified reasons, that analysis was not carried out; or
+  - (iii) was suitable for analysis and that analysis was carried out but, for specified reasons, the results of the analysis are not available; or
+- (c) the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain not more than 50 milligrams of alcohol per 100 millilitres of blood; or
+- (d) the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain 20 milligrams or more of alcohol per 100 millilitres of blood more or less than the proportion of alcohol per 100 millilitres of blood specified in the certificate referred to in [section 40O(5)](#DLM5689978).
+
+(6) If a blood specimen is destroyed in accordance with [section 40N(7)](#DLM5689977), that act does not affect the admissibility in proceedings of a certificate given in respect of the specimen by an approved analyst for the purposes of this Part.
+
+1998 No 110 [s 79](../1998/110-land-transport-act-1998.md#DLM434855)
+
+<details><summary>Amendment history</summary>
+
+- Section 40S: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689983"></a>
+
+#### 40T Power to stop and board ships
+
+(1) An enforcement officer who is in uniform, or wearing a distinctive cap, hat, or helmet with a badge of authority affixed to it, may signal or request the master or an officer of a ship to stop and bring the ship to for boarding as soon as is reasonably practicable if—
+
+- (a) the enforcement officer has good cause to suspect that a seafarer on board the ship has recently committed an offence against [section 40C](#DLM5689966); or
+- (b) a safety, security, or environmental incident has occurred involving the use of the ship while the seafarer was performing designated safety, security, or marine environmental duties and the enforcement officer has good cause to suspect that alcohol was a contributing factor.
+
+(2) A ship that is stopped by an enforcement officer under subsection (1) must remain stopped for as long as is reasonably necessary for the enforcement officer to complete the exercise of any powers conferred, or duties imposed, on an enforcement officer by this Part.
+
+1998 No 110 [s 114](../1998/110-land-transport-act-1998.md#DLM435105)
+
+<details><summary>Amendment history</summary>
+
+- Section 40T: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689984"></a>
+
+#### 40U Arrest of seafarers for alcohol-related offences
+
+An enforcement officer may arrest a seafarer without warrant if the officer has good cause to suspect that the seafarer has committed an offence against [section 40D](#DLM5689967) or [40E](#DLM5689968).
+
+1998 No 110 [s 120](../1998/110-land-transport-act-1998.md#DLM435115)
+
+<details><summary>Amendment history</summary>
+
+- Section 40U: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689985"></a>
+
+#### 40V Enforcement officer may prevent seafarers from returning to duty
+
+(1) An enforcement officer may exercise all or any of the powers conferred by subsection (2) if he or she believes on reasonable grounds that—
+
+- (a) a seafarer, because of his or her physical or mental condition (however arising), is incapable of carrying out his or her duties properly; and
+- (b) in all the circumstances, the direction or prohibition or action is necessary in the interests of the seafarer or of any other person or of the public.
+
+(2) The enforcement officer may—
+
+- (a) forbid the seafarer to carry out his or her duties for such period as the enforcement officer specifies:
+- (b) direct the seafarer to a specified place where the seafarer may rest:
+- (c) take any steps that may be necessary to detain the ship or to remove it to a place where it does not constitute a hazard.
+
+(3) An enforcement officer may arrest without warrant any person who fails to comply with a direction given under this section or does or attempts to do any act that is for the time being forbidden under this section.
+
+1998 No 110 [s 121](../1998/110-land-transport-act-1998.md#DLM435116)
+
+<details><summary>Amendment history</summary>
+
+- Section 40V: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5689986"></a>
+
+#### 40W Evidential status of certain muster lists, or other official records, from ships
+
+(1) For the purposes of this Part, a muster list, or other official record, from a ship, that is certified by the ship's master or operator and that indicates that a seafarer was performing designated safety, security, or marine environmental duties at the time of an alleged offence against [section 40C](#DLM5689966) is sufficient evidence, in the absence of proof to the contrary, of those matters.
+
+(2) No muster list or other official record referred to in subsection (1) is admissible as evidence in proceedings for an offence against this Part if the court, on application made by the defendant not less than 14 days before the hearing, orders that the master or operator appear as a witness at the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 40W: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM335703"></a>
 
@@ -1177,18 +2712,18 @@ if he or she considers such action necessary in the interests of maritime safety
 
 (2) Without limiting the general provisions of subsection (1), the Director may suspend any maritime document, or the recognition of any document as a maritime document, relating to the use of any ship, or maritime product, or impose conditions in respect of any such document, if he or she considers that there is reasonable doubt as to the seaworthiness of the ship or as to the quality or safety of the maritime product to which the document relates.
 
-(3) Unless the suspension or the imposition of conditions is extended under subsection (4) or remains in force by virtue of subsection (5A), the suspension of a maritime document, the suspension of recognition of a document as a maritime document, or the imposition of conditions under this section remains in force until—
+(3) A suspension, or imposition of conditions, under subsection (1) or (2) remains in force until the earliest of the following:
 
-- (a) the close of the 14th day after the date of the imposition of the suspension or conditions; or
-- (b) the Director decides what action (if any) under subsection (4) or [section 51](#DLM335720) is to be taken,—
+- (a) the Director makes an adverse decision under [section 51](#DLM335720):
+- (b) in the case of the imposition of conditions, the conditions no longer apply:
+- (c) in the case of the absence of conditions, the close of the 14th day after the date of the suspension.
 
-whichever happens first.
+(4) On the grounds set out in subsection (1), the Director may,—
 
-(4) Before the expiry of the 14-day period referred to in subsection (3)(a), the Director may, on the grounds set out in subsection (1) for action the Director may take under that subsection, do 1 or more of the following:
-
-- (a) extend the period of a suspension, or the period during which conditions apply, by a specified further period:
-- (b) impose, vary, or lift conditions:
-- (c) suspend the maritime document, or recognition of the document as a maritime document, for a specified period.
+- (a) despite subsection (3)(b) and before the period for a condition expires,—
+  - (i) impose, vary, or lift the condition; or
+  - (ii) extend the period during which the condition applies for a further specified period:
+- (b) despite subsection (3)(c) and before the 14-day period expires, extend the period of the suspension for a further specified period.
 
 (5) When a maritime document or recognition of a document as a maritime document is suspended or a maritime document is made subject to conditions under this section, the holder of the document or recognition must immediately produce the maritime document or the document of recognition to the Director, and—
 
@@ -1205,8 +2740,8 @@ whichever happens first.
 
 <details><summary>Amendment history</summary>
 
-- Section 43(3): substituted, on 9 June 1999, by [section 5](../1999/68-maritime-transport-amendment-act-1999.md#DLM30550) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 43(4): substituted, on 9 June 1999, by [section 5](../1999/68-maritime-transport-amendment-act-1999.md#DLM30550) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 43(3): replaced, on 23 October 2013, by [section 13](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698809) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 43(4): replaced, on 23 October 2013, by [section 13](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698809) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 43(5): substituted, on 9 June 1999, by [section 5](../1999/68-maritime-transport-amendment-act-1999.md#DLM30550) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 43(5A): inserted, on 9 June 1999, by [section 5](../1999/68-maritime-transport-amendment-act-1999.md#DLM30550) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
@@ -1292,6 +2827,7 @@ whichever happens first.
   - (ii) the action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
   - (iii) the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
   - (iv) events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case; and
+- (ba) the risk of harm to the marine environment will not be significantly increased by the granting of the exemption; and
 - (c) the risk to safety will not be significantly increased by the granting of the exemption.
 
 (3) The number and nature of any exemptions granted under subsection (1) shall be notified as soon as practicable in the *Gazette*.
@@ -1299,6 +2835,12 @@ whichever happens first.
 (4) Nothing in this section shall apply in any case where any maritime rule specifically provides that no exemptions are to be granted.
 
 1990 No 98 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 47(2)(ba): inserted, on 23 October 2013, by [section 14](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698810) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM335715"></a>
 
@@ -1457,13 +2999,19 @@ For the purposes of granting or renewing maritime documents in respect of person
 
 1990 No 98 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
 
-### Suspension of seafarers from employment
+### Suspension of persons from work
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 23 October 2013, by [section 15](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698811) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM335730"></a>
 
-#### 52 Suspension from employment
+#### 52 Suspension from work
 
-(1) The Director may suspend from employment on a New Zealand ship any person who is not required by this Act or regulations or rules made under this Act to be in possession of a maritime document, where—
+(1) The Director may suspend from work on a New Zealand ship any person who is not required by this Act or regulations or rules made under this Act to be in possession of a maritime document, where—
 
 - (a) the Director considers such action necessary in the interests of maritime safety; and
 - (b) either—
@@ -1475,24 +3023,45 @@ For the purposes of granting or renewing maritime documents in respect of person
 
   - (ii) the person has been dismissed from employment, which dismissal is related to violence, alcohol, or the use, supply, or possession of controlled drugs (as defined in the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)) or the misuse of any prescription medicine (as defined in the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789)).
 
-(2) Where the Director proposes to suspend any person under this section, the Director shall give the person notice in accordance with, and shall adopt the procedure set out in, [section 51](#DLM335720), which shall apply as if—
+(2) If the Director suspends any person under subsection (1), the suspension remains in force until the earlier of—
 
-- (a) the proposed suspension was a proposed adverse decision under this Act; and
-- (b) the reference to the person’s right of appeal under [section 424](#DLM338389) were a reference to the person’s right of appeal to the Maritime Appeal Authority continued by [section 82](#DLM335787).
+- (a) the close of the 14th day after the date of the imposition of the suspension; and
+- (b) the date the Director notifies the person in accordance with subsection (2A) or [section 51(2)](#DLM335720).
 
-(3) The Director may suspend a person under this section for any period the Director thinks fit and may impose such conditions on the re-employment of that person as the Director thinks fit.
+(2A) Before the expiry of the 14-day period referred to in subsection (2), the Director may—
+
+- (a) lift the suspension, with or without conditions, or extend the period of the suspension by a specified further period:
+- (b) allow the person to return to work, subject to any conditions imposed by the Director, during the suspension or specified further period of suspension.
+
+(2B) If the Director proposes to suspend any person under subsection (1), the Director must give the person notice in accordance with [section 51](#DLM335720), which applies as if—
+
+- (a) the proposed suspension were a proposed adverse decision under this Act; and
+- (b) the reference to the person's right of appeal under [section 424](#DLM338389) were a reference to the person's right of appeal to the Maritime Appeal Authority continued by [section 82](#DLM335787).
+
+(3) The Director may suspend a person under this section for any period the Director thinks fit and may impose such conditions on that person's return to work as the Director thinks fit.
 
 (4) The Director shall maintain a list of persons suspended under this section, and employers of seafarers or potential employers of seafarers may ask the Director to ascertain whether a particular person is a suspended person and the Director shall advise that employer or potential employer accordingly.
 
 (5) Any person in respect of whom any decision is taken under this section may appeal against that decision to the Maritime Appeal Authority continued by [section 82](#DLM335787).
 
+<details><summary>Amendment history</summary>
+
+- Section 52 heading: amended, on 23 October 2013, by [section 16(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698813) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 52(1): amended, on 23 October 2013, by [section 16(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698813) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 52(2): replaced, on 23 October 2013, by [section 16(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698813) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 52(2A): inserted, on 23 October 2013, by [section 16(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698813) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 52(2B): inserted, on 23 October 2013, by [section 16(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698813) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 52(3): amended, on 23 October 2013, by [section 16(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698813) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 <a id="DLM335731"></a>
 
-#### 53 Suspended persons not to be employed
+#### 53 Suspended persons not to work or be employed
 
-(1) No person shall employ on board a New Zealand ship, or any ship involved in coastal shipping under [section 198](#DLM336787), a person who has been suspended under [section 52](#DLM335730).
+(1) No person shall employ or engage on board a New Zealand ship, or any ship involved in coastal shipping under [section 198](#DLM336787), a person who has been suspended under [section 52](#DLM335730).
 
-(2) No person who has been suspended under [section 52](#DLM335730) shall offer himself or herself for employment on board a New Zealand ship, or any ship involved in coastal shipping under [section 198](#DLM336787).
+(2) No person who has been suspended under [section 52](#DLM335730) shall offer himself or herself for work or employment on board a New Zealand ship, or any ship involved in coastal shipping under [section 198](#DLM336787).
 
 (3) Every person commits an offence who, without reasonable excuse, contravenes this section.
 
@@ -1503,11 +3072,20 @@ For the purposes of granting or renewing maritime documents in respect of person
 
 <details><summary>Amendment history</summary>
 
+- Section 53 heading: amended, on 23 October 2013, by [section 17(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698814) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 53(1): amended, on 23 October 2013, by [section 17(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698814) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 53(2): amended, on 23 October 2013, by [section 17(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698814) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 53(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
-### Inspection, detention, and rectification
+### Inspection, investigation, detention, and rectification
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 23 October 2013, by [section 18](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698815) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM335733"></a>
 
@@ -1529,6 +3107,34 @@ to undergo or carry out such inspections and such audits as the Director conside
 - (c) require that person to demonstrate to the Director that any operational, maintenance, or servicing procedure in respect of a ship or a maritime product is capable of being carried out in a competent manner.
 
 1990 No 98 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<a id="DLM5690343"></a>
+
+#### 54A Power of Director to investigate holder of maritime document
+
+(1) The Director may, in writing, require any holder of a maritime document to undergo an investigation if the Director—
+
+- (a) has reasonable grounds to believe that an investigation is necessary in the interests of maritime safety; and
+- (b) either—
+  - (i) believes that the maritime document holder has failed to comply with any conditions of a maritime document; or
+  - (ii) considers that the privileges or duties for which the maritime document has been granted are being carried out by the maritime document holder in a careless or incompetent manner.
+
+(2) If the Director requires a maritime document holder to undergo an investigation under subsection (1), the Director must—
+
+- (a) conclude the investigation as soon as practicable; and
+- (b) inform the maritime document holder, in writing, of—
+  - (i) the date on which the investigation will begin; and
+  - (ii) the results of the investigation, including—
+    - (A) any recommendations arising out of the investigation; and
+    - (B) the grounds for those recommendations.
+
+1990 No 98 [s 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 54A: inserted, on 23 October 2013, by [section 19](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698816) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM335734"></a>
 
@@ -1877,6 +3483,55 @@ in a manner which causes unnecessary danger or risk to any other person or to an
 
 </details>
 
+<a id="DLM5690346"></a>
+
+#### 67A Offence for submerged load lines
+
+(1) Every person commits an offence who allows a ship's load lines to be submerged—
+
+- (a) when the ship proceeds to sea; or
+- (b) during a voyage; or
+- (c) on the ship's arrival into port.
+
+(2) A ship's load lines are **submerged** if—
+
+- (a) the ship is in salt water and has no list and the appropriate load line on each side of the ship, as prescribed by the maritime rules, is submerged:
+- (b) the appropriate load line on each side of the ship, as prescribed by maritime rules, would be submerged if the ship were in salt water and had no list.
+
+(3) Every person who commits an offence against subsection (1) is liable,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $100,000:
+- (c) in either case, to an additional penalty under [section 409](#DLM338367).
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: inserted, on 23 October 2013, by [section 20](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698818) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5690348"></a>
+
+#### 67B Other offences
+
+(1) Subject to an exemption given under [section 47](#DLM335714), every person commits an offence who—
+
+- (a) operates a ship without the prescribed number of seafarers or qualified personnel:
+- (b) operates a ship outside its prescribed operating limits:
+- (c) knowingly breaches any requirement specified in this Act or in regulations or rules made under this Act for the carriage of dangerous goods.
+
+(2) Every person who commits an offence against subsection (1)(a), (b), or (c) is liable,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $100,000:
+- (c) in either case, to an additional penalty under [section 409](#DLM338367).
+
+<details><summary>Amendment history</summary>
+
+- Section 67B: inserted, on 23 October 2013, by [section 20](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698818) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 ### Offences in relation to maritime document
 
 <a id="DLM335764"></a>
@@ -1935,6 +3590,42 @@ and the court may order the person to be disqualified from holding or obtaining 
 <details><summary>Amendment history</summary>
 
 - Section 69(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM5690354"></a>
+
+#### 69A Acting in breach of maritime documents
+
+(1) Every person who operates, maintains, or services a ship, or does any other act in respect of a ship commits an offence if the provisions and conditions of the appropriate maritime document are not complied with.
+
+(2) Every person who commits an offence against subsection (1) is liable,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $100,000:
+- (c) in either case, to an additional penalty under [section 409](#DLM338367).
+
+<details><summary>Amendment history</summary>
+
+- Section 69A: inserted, on 23 October 2013, by [section 21](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698821) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5690355"></a>
+
+#### 69B Knowingly employing seafarers without maritime documents
+
+(1) Every person commits an offence who knowingly employs a seafarer who does not hold the appropriate maritime document.
+
+(2) Every person who commits an offence against subsection (1) is liable,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $100,000:
+- (c) in either case, to an additional penalty under [section 409](#DLM338367).
+
+<details><summary>Amendment history</summary>
+
+- Section 69B: inserted, on 23 October 2013, by [section 21](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698821) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -2150,7 +3841,13 @@ Where a court makes an order under [section 73](#DLM335774) or [section 77](#DLM
 
 <a id="DLM335788"></a>
 
-## Part 7 Liability of ship owners and others
+## Part 7 Limitation of liability for maritime claims
+
+<details><summary>Amendment history</summary>
+
+- Part 7 heading: replaced, on 23 October 2013, by [section 22](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698824) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM335789"></a>
 
@@ -2164,89 +3861,78 @@ This Part applies to every ship (whether registered or not and whether a New Zea
 
 #### 84 Interpretation
 
-In this Part, unless the context otherwise requires,—
+(1) In this Part,—
 
-**limitation of liability** means limitation of the aggregate amount of liability of any 1 or more persons in accordance with this Part
+**LLMC Convention** means the Convention on the Limitation of Liability for Maritime Claims done at London on 19 November 1976, a copy of the English text of which is set out in [Schedule 8](#DLM5693344)
 
-**owner**, in relation to a ship,—
+**LLMC Protocol** means the Protocol of 1996 to amend the LLMC Convention done at London on 2 May 1996, a copy of the English text of which is set out in [Schedule 9](#DLM5693375).
 
-- (a) means every person who owns the ship or has any interest in the ownership of the ship:
-- (b) in any case where the ship has been chartered, means the charterer:
-- (c) in any case where the owner or charterer is not responsible for the navigation and management of the ship, includes every person who is responsible for the navigation and management of the ship
+(2) In the LLMC Convention and LLMC Protocol, **ship** or **seagoing ship**—
 
-**salvage** includes all expenses properly incurred by the salvor in the performance of the salvage services
+- (a) means every description of vessel (including barges, lighters, and like vessels) used or intended to be used in navigation, however propelled; and
+- (b) includes any structure (whether completed or not) launched and intended for use as a ship or part of a ship; and
+- (c) includes any ship used by or set aside for the New Zealand Defence Force.
 
-**salvage operations** or **salvage services** includes—
+<details><summary>Amendment history</summary>
 
-- (a) operations in respect of the raising, removal, destruction, or rendering harmless of a ship which is sunk, wrecked, stranded, or abandoned, or of anything that is or has been on board such a ship:
-- (b) operations in respect of the removal, destruction, or rendering harmless of the cargo of a ship:
-- (c) measures taken in order to avert or minimise any loss or injury or damage in respect of which liability may be limited in accordance with this Part
+- Section 84: replaced, on 23 October 2013, by [section 23](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698826) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
-**salvor**, in relation to a ship, means every person rendering services directly connected with salvage operations carried out in relation to that ship
+</details>
 
-**ship** means every description of vessel (including barges, lighters, and like vessels) used or intended to be used in navigation, however propelled; and includes any structure (whether completed or not) launched and intended for use as a ship or part of a ship; and also includes any ship used by or set aside for the New Zealand Defence Force.
+<a id="DLM5690367"></a>
 
-1952 No 49 s 459; 1987 No 184 s 22(1)
+#### 84A LLMC Convention as amended by LLMC Protocol to have force of law
+
+The provisions of the LLMC Convention as amended by the LLMC Protocol have the force of law in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 84A: inserted, on 23 October 2013, by [section 24](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698834) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM336204"></a>
 
 #### 85 Persons entitled to limitation of liability under this Part
 
-(1) Subject to subsection (2), the following persons are entitled to limit their liability in accordance with this Part:
+<details><summary>Amendment history</summary>
 
-- (a) owners of ships, and any master, seafarer, or other person for whose act, omission, neglect, or default the owner of the ship is responsible:
-- (b) salvors, and any employee of a salvor or other person for whose act, omission, neglect, or default the salvor is responsible:
-- (c) insurers of liability for claims subject to limitation of liability, to the extent that the person assured is entitled to such limitation.
+- Section 85: repealed, on 23 October 2013, by [section 25](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698836) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
-(2) No person shall be entitled to limitation of liability in respect of claims for loss or injury or damage resulting from that person’s personal act or omission where the act or omission was committed, or omitted, with intent to cause such loss or injury or damage, or recklessly and with knowledge that such loss or injury or damage would probably result.
+</details>
 
-1952 No 49 s 460; 1987 No 184 s 22(1)
+*\[Repealed\]*
 
 <a id="DLM336205"></a>
 
 #### 86 Claims subject to limitation of liability
 
-(1) No person who is entitled to limitation of liability shall be liable for an amount greater than the relevant limit calculated in accordance with [section 87](#DLM336209) in respect of claims for loss or injury or damage arising on any distinct occasion, being, in relation to any ship,—
+(1) *\[Repealed\]*
 
-- (a) claims in respect of—
-  - (i) loss of life or personal injury; or
-  - (ii) loss of or damage to property (including damage to harbour works, basins and waterways, and aids to navigation),—
+(2) *\[Repealed\]*
 
-  where the loss or injury or damage occurs on board the ship or is directly connected with the operation of the ship or with salvage operations, or is consequential upon any such loss or injury or damage; or
+(3) The limitation of liability under the LLMC Convention also—
 
-- (b) claims in respect of loss or damage resulting from delay in the carriage by sea of cargo, passengers, or luggage; or
-- (c) claims in respect of loss or damage resulting from infringement of rights other than contractual rights, where the loss or damage is directly connected with the operation of the ship or salvage operations; or
-- (d) claims in respect of the raising, removal, destruction, or rendering harmless of a ship which is sunk, wrecked, stranded, or abandoned, or of anything that is or has been on board such a ship; or
-- (e) claims in respect of the removal, destruction, or rendering harmless of the cargo of a ship; or
-- (f) claims of a person (other than the person liable) in respect of measures taken in order to avert or minimise any loss or injury or damage for which the person liable is entitled to limitation of liability, including claims for further loss or injury or damage caused by the taking of such measures.
-
-(2) Notwithstanding anything in subsection (1),—
-
-- (a) the following claims shall not be subject to limitation of liability:
-  - (i) claims for salvage or contribution in general average:
-  - (ii) claims for pollution damage with respect to CLC ships that are subject to [Part 25](#DLM337863):
-  - (iii) claims in respect of nuclear damage; and
-- (b) claims in respect of the matters specified in paragraphs (d), (e), and (f) of that subsection shall not be subject to limitation of liability to the extent that they relate to remuneration under a contract with the person liable.
-
-(3) The limitation of liability under this Part—
-
-- (a) applies to the aggregate of relevant claims arising on any distinct occasion—
-  - (i) against the owner of the ship, and any seafarer or other person for whose act, omission, neglect, or default the owner is responsible; or
-  - (ii) against the owner of a ship rendering salvage services, and the salvor operating from that ship, and any employee of the salvor or other person for whose act, omission, neglect, or default that owner or salvor is responsible; or
-  - (iii) against a salvor who is not operating from a ship, or is operating solely on the ship to or in respect of which the salvage services are rendered, and any employee of the salvor or other person for whose act, omission, neglect, or default the salvor is responsible; and
-- (b) relates to all relevant claims for loss or injury or damage arising on any distinct occasion, whether or not the loss or injury or damage is sustained by more than 1 person; and
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
 - (c) applies in respect of each distinct occasion, without regard to any liability arising on any other distinct occasion; and
 - (d) applies, subject to subsection (4), whether the liability arises at common law or under any other enactment, and notwithstanding anything in any other enactment.
 
-(4) This section shall not limit or affect [section 110](#DLM336291) of this Act, or [section 650K](../1974/66-local-government-act-1974.md#DLM423558) of the Local Government Act 1974, or anything in the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or [Parts 18 to 26](#DLM336953) of this Act or the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md).
+(4) This Part and Articles 2, 3, and 9 of the LLMC Convention do not limit or affect—
+
+- (a) section [33J](#DLM5689813), [33K](#DLM5689818), or [110](#DLM336291) of this Act; or
+- (b) anything in the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), [Parts 18 to 26A](#DLM336953) of this Act, or the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md).
 
 1952 No 49 s 461; 1987 No 184 s 22(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 86(2)(a)(ii): amended, on 17 May 2005, by [section 3](../2005/59-maritime-transport-amendment-act-2005.md#DLM348422) of the Maritime Transport Amendment Act 2005 (2005 No 59).
-- Section 86(4): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 86(4): amended, on 29 April 1999, pursuant to [section 10](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23547) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
+- Section 86(1): repealed, on 23 October 2013, by [section 26(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 86(2): repealed, on 23 October 2013, by [section 26(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 86(3): amended, on 23 October 2013, by [section 26(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 86(3)(a): repealed, on 23 October 2013, by [section 26(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 86(3)(b): repealed, on 23 October 2013, by [section 26(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 86(4): replaced, on 23 October 2013, by [section 26(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -2254,101 +3940,112 @@ In this Part, unless the context otherwise requires,—
 
 #### 87 Calculation of limits of liability
 
-(1) Subject to subsection (4), the limit of liability for the purposes of this Part in respect of claims for loss of life or personal injury (other than claims specified in subsection (2)) shall be as follows:
+(1) *\[Repealed\]*
 
-- (a) in the case of a ship of not more than 300 gross tons, 166 677 units of account:
-- (b) in the case of a ship of more than 300 gross tons, but not more than 500 gross tons, 333 000 units of account:
-- (c) in the case of a ship of more than 500 gross tons, 333 000 units of account plus a further number of units of account calculated as follows:
-  - (i) for each gross ton of the ship from 501 to 3 000 tons, 500 units of account; and
-  - (ii) for each gross ton of the ship from 3 001 to 30 000 tons, 333 units of account; and
-  - (iii) for each gross ton of the ship from 30 001 to 70 000 tons, 250 units of account; and
-  - (iv) for each gross ton of the ship in excess of 70 000 tons, 167 units of account.
+(2) *\[Repealed\]*
 
-(2) The limit of liability of the owner of a ship (including any person for whom that owner is responsible) in respect of claims for the loss of life of, or injury to, passengers of that ship, shall be 46 666 units of account multiplied by the number of passengers which the ship is authorised to carry, up to a maximum limit of 25 000 000 units of account.
+(3) *\[Repealed\]*
 
-(3) The limit of liability in respect of any claim other than a claim for which a limit is set under subsection (1) or subsection (2) shall be—
+(4) *\[Repealed\]*
 
-- (a) in the case of a ship of not more than 300 gross tons, 83 333 units of account:
-- (b) in the case of a ship of more than 300 gross tons, but not more than 500 gross tons, 167 000 units of account:
-- (c) in the case of a ship of more than 500 gross tons, 167 000 units of account plus a further number of units of account calculated as follows:
-  - (i) for each gross ton of the ship from 501 to 30 000 tons, 167 units of account; and
-  - (ii) for each gross ton of the ship from 30 001 to 70 000 tons, 125 units of account; and
-  - (iii) for each gross ton of the ship in excess of 70 000 tons, 83 units of account.
+(5) For the purposes of Articles 6 and 7 of the LLMC Convention,—
 
-(4) Where the amount available under the limit of liability calculated in accordance with subsection (1) is insufficient to pay all relevant claims under that subsection in full,—
-
-- (a) the amount available under the limit calculated in accordance with subsection (3) shall also be available for payment of the unpaid balance of any such claims; and
-- (b) that unpaid balance shall rank rateably with claims under subsection (3).
-
-(5) For the purposes of this section,—
-
-- (a) the limits of liability for any salvor not operating from any ship, or for any salvor operating solely on the ship to or in respect of which the salvor is rendering salvage services, shall be calculated as if the salvor were operating from a ship of 1 500 gross tons:
-- (b) the tonnage of a ship shall be the gross tonnage calculated in accordance with the tonnage measurement rules contained in Annex I of the International Convention on Tonnage Measurement of Ships 1969, and regulations and maritime rules made under this Act:
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
 - (c) where the gross tonnage of a ship is unable to be ascertained,—
   - (i) the Director, on receiving from or by the direction of the court hearing the case in which the tonnage of the ship is in question such evidence of the dimensions of the ship as is available, shall estimate what the gross tonnage of the ship would have been if the ship had been duly measured in accordance with the relevant tonnage measurement rules, and give a certificate of the tonnage as estimated by the Director; and
-  - (ii) the tonnage so estimated shall be taken to be the gross tonnage of the ship:
-- (d) the reference in subsection (2) to claims for the loss of life of, or personal injury to, passengers of a ship refers to claims brought by, through, or on behalf of any person carried in that ship—
-  - (i) under a contract of passenger carriage; or
-  - (ii) who, with the consent of the carrier, was accompanying a vehicle or live animals carried under a contract for the carriage of goods.
+  - (ii) the tonnage so estimated shall be taken to be the gross tonnage of the ship.
+- (d) *\[Repealed\]*
 
 1952 No 49 s 462; 1987 No 184 s 22(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 87(1): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(2): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(3): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(4): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(5): amended, on 23 October 2013, by [section 27(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(5)(a): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(5)(b): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(5)(d): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5690388"></a>
+
+#### 87A Governor-General may notify amended limits
+
+(1) If the limits of liability specified in Article 6, 7, or 8 of the LLMC Convention (as amended by the LLMC Protocol) are amended in accordance with Article 8 of the LLMC Protocol, the Governor-General, may, by Order in Council, notify—
+
+- (a) the new limits; and
+- (b) the date from which those limits take effect in accordance with Article 8 of the LLMC Protocol.
+
+(2) The limits notified in accordance with subsection (1), may, in the absence of proof to the contrary, be taken in any proceedings to be the current limits.
+
+<details><summary>Amendment history</summary>
+
+- Section 87A: inserted, on 23 October 2013, by [section 28](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698839) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM336210"></a>
 
 #### 88 Units of account
 
-(1) For the purposes of determining the monetary value of the number of units of account calculated in any case to be the relevant limit of liability under this Act,—
+(1) *\[Repealed\]*
 
-- (a) the units of account shall be converted to their monetary value according to the value of the New Zealand currency at the date on which the limitation fund is constituted, or payment is made on the claims, or satisfactory security for any such payment is given; and
-- (b) the value of the New Zealand currency in terms of the special drawing right shall be treated as equal to such a sum in New Zealand currency as is fixed by the International Monetary Fund as being the equivalent of 1 special drawing right for—
-  - (i) the relevant date; or
-  - (ii) if no sum has been fixed for that date, the last preceding date for which a sum has been so fixed.
-
-(2) For the purposes of subsection (1)(b), a certificate given by or on behalf of the Secretary to the Treasury stating—
+(2) For the purposes of paragraph 1 of Article 8 of the LLMC Convention, a certificate given by or on behalf of the Secretary to the Treasury stating—
 
 - (a) that a particular sum in New Zealand currency has been fixed as the equivalent of 1 special drawing right for a particular date; or
 - (b) that no sum has been fixed for that date, and that a particular sum has been so fixed for the date most recently preceding a particular date,—
 
-shall, in any proceedings, be received in evidence and, in the absence of proof to the contrary, be sufficient evidence of the value of the New Zealand currency for the purposes of subsection (1)(b).
+shall, in any proceedings, be received in evidence and, in the absence of proof to the contrary, be sufficient evidence of the value of the New Zealand currency for the purposes of paragraph 1 of Article 8 of the LLMC Convention.
 
 1952 No 49 s 463; 1987 No 184 s 22(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 88(1): repealed, on 23 October 2013, by [section 29(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698841) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 88(2): amended, on 23 October 2013, by [section 29(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698841) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM336211"></a>
 
 #### 89 Court may consolidate claims
 
-(1) Where 2 or more claims are made or expected against any person who is alleged to have incurred liability in respect of any claim of a kind referred to in [section 86(2)](#DLM336205), that person may apply to the High Court to have the claims consolidated.
+<details><summary>Amendment history</summary>
 
-(2) On any such application, the court may—
+- Section 89: repealed, on 23 October 2013, by [section 30](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698842) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
-- (a) determine the amount of the applicant’s liability, and distribute that amount rateably among the several claimants; and
-- (b) stay any other proceedings pending in the same or any other court in relation to the same matter; and
-- (c) proceed in such manner and give such directions relating to the joining or excluding of interested persons as parties, the giving of security, the payments of costs, or otherwise, as the court thinks just.
+</details>
 
-1952 No 49 s 464; 1987 No 184 s 22(1)
+*\[Repealed\]*
 
 <a id="DLM336212"></a>
 
 #### 90 Part owners to account in respect of damages
 
-All sums paid for or on account of any loss or damage in respect of which the liability of owners is limited under this Part, and all costs incurred in relation to that loss or damage, may be brought into account among those part owners of the same ship who are jointly and severally liable in the same manner as money disbursed for the use of that ship.
+<details><summary>Amendment history</summary>
 
-1952 No 49 s 465; 1987 No 184 s 22(1)
+- Section 90: repealed, on 23 October 2013, by [section 30](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698842) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM336213"></a>
 
 #### 91 Release of ship where security given
 
-(1) Where any ship or other property is arrested or seized in respect of a claim that appears to be one for which liability is limited by this Part, or security has been given to prevent or obtain release from any such arrest or seizure, the High Court may, on the application of the owner of the ship or other property or any other person having an interest in the ownership of the ship or other property, order the release of the ship, property, or security if the conditions specified in subsection (2) are met.
+<details><summary>Amendment history</summary>
 
-(2) The conditions for the making of an order under subsection (1) are as follows:
+- Section 91: repealed, on 23 October 2013, by [section 30](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698842) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
-- (a) that security of a kind that, in the opinion of the court, is satisfactory (in this section referred to as the guarantee) has previously been given, whether in New Zealand or elsewhere, in respect of the claim; and
-- (b) that the court is satisfied—
-  - (i) that if the claim is established the amount of the guarantee will in fact be available to the claimant; and
-  - (ii) that the amount, either by itself or together with any further security that the court may require to be given, is at least equal to the maximum amount that may be allowed to the claimant in accordance with the provisions of [sections 86](#DLM336205) and [87](#DLM336209).
+</details>
 
-1952 No 49 s 466; 1987 No 184 s 22(1)
+*\[Repealed\]*
 
 <a id="DLM336214"></a>
 
@@ -2447,13 +4144,14 @@ within the period specified by subsection (1) or (as the case may require) subse
 
 (6) Subsection (3) shall not apply to any ships of the Crown.
 
-(7) This section shall not limit or affect [section 110](#DLM336291), or anything in the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or [Parts 18 to 26](#DLM336953) of this Act or the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md).
+(7) This section shall not limit or affect [section 110](#DLM336291), or anything in the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or [Parts 18 to 26A](#DLM336953) of this Act or the [Carriage of Goods Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md).
 
 1952 No 49 s 471A; 1987 No 184 s 23
 
 <details><summary>Amendment history</summary>
 
 - Section 97(1): substituted, on 16 October 2003, by [section 11(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30560) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 97(7): amended, on 23 October 2013, by [section 31](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698843) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 97(7): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97(7): amended, on 9 June 1999, by [section 11(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30560) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
@@ -2534,8 +4232,8 @@ In this Part, unless the context otherwise requires,—
 
 (4) Every person commits an offence who—
 
-- (a) wilfully disobeys the lawful direction of a Director; or
-- (b) refuses without reasonable cause to comply with any lawful requisition or demand made by a Director under this section.
+- (a) wilfully disobeys the lawful direction of the Director; or
+- (b) refuses without reasonable cause to comply with any lawful requisition or demand made by the Director under this section.
 
 (5) No power conferred by this section shall be exercised so as to conflict with the exercise of a power, or any lawful directions given, by—
 
@@ -2560,8 +4258,8 @@ In this Part, unless the context otherwise requires,—
 - Section 100(2): repealed, on 9 June 1999, by [section 14(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30565) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 100(3): amended, on 9 June 1999, by [section 14(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30565) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 100(3)(a): amended, on 9 June 1999, by [section 14(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30565) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 100(4)(a): amended, on 9 June 1999, by [section 14(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30565) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 100(4)(b): amended, on 9 June 1999, by [section 14(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30565) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 100(4)(a): amended, on 23 October 2013, by [section 32](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698844) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 100(4)(b): amended, on 23 October 2013, by [section 32](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698844) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 100(5)(c): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 100(5)(d): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 100(5)(e): repealed, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
@@ -2654,8 +4352,8 @@ In this Part, unless the context otherwise requires,—
 
 (1) If a person finds or takes possession of any wreck within the limits of New Zealand, or takes possession of and brings within the limits of New Zealand any wreck found outside those limits, the following provisions apply:
 
-- (a) the person must notify the Director that the person has found or taken possession of the wreck:
-- (b) if the person is not the owner of the wreck, the person must either deliver it to the Police or allow the Police to take possession of it.
+- (a) the person must, as soon as is reasonably practicable after finding or taking possession of the wreck, notify the Director that the person has found or taken possession of the wreck:
+- (b) if the person is not the owner of the wreck, the person must, as soon as is reasonably practicable after finding or taking possession of the wreck, either deliver it to the Police or allow the Police to take possession of it.
 
 (1A) The Director may transmit to such persons and agencies as the Director thinks appropriate any information received by him or her under subsection (1).
 
@@ -2668,6 +4366,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 105(1): substituted, on 9 June 1999, by [section 17(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30568) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 105(1)(a): amended, on 23 October 2013, by [section 33](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698845) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 105(1)(b): amended, on 23 October 2013, by [section 33](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698845) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 105(1A): inserted, on 9 June 1999, by [section 17(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30568) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 105(2): repealed, on 9 June 1999, by [section 17(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30568) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
@@ -3885,82 +5585,131 @@ the means required by the Authority, its employees, the Director, or their respe
 
 1990 No 98 [s 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
-### Fees and charges
+### Maritime levies
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 23 October 2013, by [section 34](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698846) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM336772"></a>
 
-#### 191 Marine safety charges
+#### 191 Maritime levies
 
-(1) The Governor-General may from time to time, by Order in Council, make regulations providing for the payment of marine safety charges in respect of ships entering any port in New Zealand or operating in New Zealand waters and prescribing the amounts of those charges.
+(1) The Governor-General may from time to time, by Order in Council, on the recommendation of the Minister, make regulations providing for the payment of maritime levies in respect of ships entering any port in New Zealand or operating in New Zealand waters and prescribing the amounts of those levies.
 
-(2) The purpose of marine safety charges is to provide funding to enable the provision of—
+(2) Maritime levies may provide funding for any or all of the following purposes:
 
-- (a) navigational aids to which section 113 of the Harbours Act 1950 does not apply; and
-- (b) distress and safety radio services; and
-- (c) marine safety information; and
-- (d) other services related to the safety of shipping.
+- (a) to enable the provision of—
+  - (i) navigational aids other than those referred to in [section 200(2)](#DLM336900):
+  - (ii) distress and safety radio services:
+  - (iii) marine safety information:
+  - (iv) other services related to the safety of shipping:
+- (b) any services provided, or any regulatory services or activities undertaken, by the Authority, the Director, the Maritime Appeal Authority, or the Crown in the performance or exercise of functions, duties, or powers under this Act.
 
 (3) Any such regulations may—
 
-- (a) specify the persons by whom the marine safety charges are payable including (without limitation) all or any of the master, owner, charterer, person responsible for the management of the ship, or any agent of any of those persons who by law or by contract is liable to pay any other charge on account of the ship:
-- (b) prescribe different marine safety charges for different classes of ship based on length, tonnage, equipment available for use on board the ship, or such other criteria as may be specified in the regulations:
-- (c) provide for the refund or waiver of any marine safety charge in whole or in part, in any specified case or class of cases:
-- (d) provide that the marine safety charges are payable on an annual or other equal basis in advance or otherwise, or on a per voyage basis at the option of either the Director or the person liable to pay the marine safety charges; and provide for the changing of those options, and for the making of adjustments where an option is changed—
+- (a) specify the persons by whom the levies are payable including (without limitation) all or any of the master, owner, charterer, person responsible for the management of the ship, or any agent of any of those persons who by law or by contract is liable to pay any other charge on account of the ship:
+- (b) prescribe different levies for different classes of ship based on length, tonnage, equipment available for use on board the ship, or such other criteria as may be specified in the regulations:
+- (c) provide for the refund or waiver of any levy in whole or in part, in any specified case or class of cases:
+- (d) provide that the levies are payable on an annual or other equal basis in advance or otherwise, or on a per voyage basis at the option of either the Director or the person liable to pay the levies; and provide for the changing of those options, and for the making of adjustments where an option is changed—
 
 whether or not persons levied use, or the ship in respect of which the levy arises uses, any such services.
+
+(3A) The Minister must not make a recommendation under subsection (1) unless he or she has consulted such persons, representative groups within the maritime industry or elsewhere, government departments, and Crown agencies as he or she considers appropriate.
 
 (4) Nothing in this section limits the provisions of [section 201](#DLM336915) or [section 204](#DLM336921).
 
 1952 No 49 s 375; 1990 No 121 s 2
 
+<details><summary>Amendment history</summary>
+
+- Section 191 heading: replaced, on 23 October 2013, by [section 35(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(1): replaced, on 23 October 2013, by [section 35(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(2): replaced, on 23 October 2013, by [section 35(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(3)(a): amended, on 23 October 2013, by [section 35(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(3)(b): amended, on 23 October 2013, by [section 35(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(3)(c): amended, on 23 October 2013, by [section 35(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(3)(d): amended, on 23 October 2013, by [section 35(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(3A): inserted, on 23 October 2013, by [section 35(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 <a id="DLM336773"></a>
 
-#### 192 Exemptions from marine safety charges
+#### 192 Exemptions from maritime levies
 
-(1) All pleasure craft are totally exempt from liability in respect of marine safety charges.
+(1) *\[Repealed\]*
 
 (2) Regulations made under this Act may—
 
-- (a) exempt any ship or class or description of ship or any ship used for a purpose specified in the regulations from liability in respect of marine safety charges, either totally or partially, and subject to such conditions, as may be imposed in the regulations:
-- (b) specify circumstances in which any ship or class or description of ship is exempt from liability in respect of marine safety charges, either totally or partially.
+- (a) exempt any ship or class or description of ship or any ship used for a purpose specified in the regulations from liability in respect of maritime levies, either totally or partially, and subject to such conditions, as may be imposed in the regulations:
+- (b) specify circumstances in which any ship or class or description of ship is exempt from liability in respect of maritime levies, either totally or partially.
 
 1952 No 49 s 376; 1990 No 121 s 2
 
+<details><summary>Amendment history</summary>
+
+- Section 192 heading: amended, on 23 October 2013, by [section 36(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 192(1): repealed, on 23 October 2013, by [section 36(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 192(2)(a): amended, on 23 October 2013, by [section 36(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 192(2)(a): amended, on 23 October 2013, by [section 36(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 192(2)(b): amended, on 23 October 2013, by [section 36(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 192(2)(b): amended, on 23 October 2013, by [section 36(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 <a id="DLM336774"></a>
 
-#### 193 Power to appoint agents to collect marine safety charges
+#### 193 Power to appoint agents to collect maritime levies
 
-(1) The Director may appoint the chief executive of the New Zealand Customs Service or the holder for the time being of any office (whether or not within the Public Service) or any other person to be the agent of the Director for the purpose of collecting marine safety charges or any class of marine safety charges.
+(1) The Director may appoint the chief executive of the New Zealand Customs Service or the holder for the time being of any office (whether or not within the Public Service) or any other person to be the agent of the Director for the purpose of collecting maritime levies or any class of maritime levies.
 
 (2) Any appointment under subsection (1) may—
 
-- (a) provide for the payment of a fee by the Director for the collection of marine safety charges; or
-- (b) permit the agent to retain a specified proportion of the marine safety charges as a collection fee; or
+- (a) provide for the payment of a fee by the Director for the collection of maritime levies; or
+- (b) permit the agent to retain a specified proportion of the maritime levies as a collection fee; or
 - (c) both.
 
 1952 No 49 s 377; 1990 No 121 s 2
 
 <details><summary>Amendment history</summary>
 
+- Section 193 heading: amended, on 23 October 2013, by [section 36(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 193(1): amended, on 23 October 2013, by [section 36(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 193(1): amended, on 23 October 2013, by [section 36(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 193(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 193(2)(a): amended, on 23 October 2013, by [section 36(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 193(2)(a): amended, on 23 October 2013, by [section 36(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 193(2)(b): amended, on 23 October 2013, by [section 36(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 193(2)(b): amended, on 23 October 2013, by [section 36(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
 <a id="DLM336776"></a>
 
-#### 194 Power of agent of ship, etc, to retain marine safety charges out of other money
+#### 194 Power of agent of ship, etc, to retain maritime levies out of other money
 
-Any agent who by any regulations made under this Act is liable for the payment of marine safety charges in respect of any ship may, out of the money received by the agent on account of that ship or belonging to the owner thereof, retain the amount of all such charges paid by the agent, together with any reasonable expenses incurred by reason of the payment of the charges or the agent’s liability to pay the charges.
+Any agent who by any regulations made under this Act is liable for the payment of maritime levies in respect of any ship may, out of the money received by the agent on account of that ship or belonging to the owner thereof, retain the amount of all such levies paid by the agent, together with any reasonable expenses incurred by reason of the payment of the levies or the agent’s liability to pay the levies.
 
 1952 No 49 s 378; 1990 No 121 s 2
 
+<details><summary>Amendment history</summary>
+
+- Section 194 heading: amended, on 23 October 2013, by [section 36(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 194: amended, on 23 October 2013, by [section 36(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 194: amended, on 23 October 2013, by [section 36(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 <a id="DLM336777"></a>
 
-#### 195 Recovery in certain cases where marine safety charges not paid
+#### 195 Recovery in certain cases where maritime levies not paid
 
-(1) This section shall apply only where a marine safety charge is payable to the Director or the chief executive of the New Zealand Customs Service, and not where the charge is payable to any other person or any agent of the Director.
+(1) This section shall apply only where a maritime levy is payable to the Director or the chief executive of the New Zealand Customs Service, and not where the levy is payable to any other person or any agent of the Director.
 
-(2) If the person liable to pay any marine safety charge in respect of any ship fails to do so on demand, and the charge is not paid by any other person, the Director or the chief executive of the New Zealand Customs Service may, in addition to any other remedy, go on board the ship and distrain the cargo and any other property belonging to or on board the ship, and may maintain that distraint until that charge is paid.
+(2) If the person liable to pay any maritime levy in respect of any ship fails to do so on demand, and the levy is not paid by any other person, the Director or the chief executive of the New Zealand Customs Service may, in addition to any other remedy, go on board the ship and distrain the cargo and any other property belonging to or on board the ship, and may maintain that distraint until that levy is paid.
 
 (3) For the purposes of subsection (1), the term **agent** does not include the chief executive of the New Zealand Customs Service.
 
@@ -3968,7 +5717,12 @@ Any agent who by any regulations made under this Act is liable for the payment o
 
 <details><summary>Amendment history</summary>
 
+- Section 195 heading: amended, on 23 October 2013, by [section 36(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 195(1): amended, on 23 October 2013, by [section 36(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 195(1): amended, on 23 October 2013, by [section 36(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 195(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 195(2): amended, on 23 October 2013, by [section 36(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 195(2): amended, on 23 October 2013, by [section 36(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 195(2): amended, on 15 December 2005, by [section 8](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362233) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 195(3): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
@@ -3976,24 +5730,32 @@ Any agent who by any regulations made under this Act is liable for the payment o
 
 <a id="DLM336781"></a>
 
-#### 196 Issue of receipt for marine safety charge
+#### 196 Issue of receipt for maritime levy
 
-Every person who receives any marine safety charge shall, on demand, issue to the person paying the charge a receipt showing clearly the ship in respect of which the charge is paid and the period to which the charge relates.
+Every person who receives any maritime levy shall, on demand, issue to the person paying the levy a receipt showing clearly the ship in respect of which the levy is paid and the period to which the levy relates.
 
 1952 No 49 s 378B; 1990 No 121 s 2
 
+<details><summary>Amendment history</summary>
+
+- Section 196 heading: amended, on 23 October 2013, by [section 36(6)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 196: amended, on 23 October 2013, by [section 36(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 196: amended, on 23 October 2013, by [section 36(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 <a id="DLM336782"></a>
 
-#### 197 Detention of ship where marine safety charges not paid or receipt not produced
+#### 197 Detention of ship where maritime levies not paid or receipt not produced
 
-(1) Where, on demand being made by any person for the payment of any marine safety charge,—
+(1) Where, on demand being made by any person for the payment of any maritime levy,—
 
-- (a) the charge is not paid; or
-- (b) evidence for the earlier payment of the charge is not produced,—
+- (a) the levy is not paid; or
+- (b) evidence for the earlier payment of the levy is not produced,—
 
-the Director or the chief executive of the New Zealand Customs Service may detain the ship concerned until the charge is paid or the receipt is produced.
+the Director or the chief executive of the New Zealand Customs Service may detain the ship concerned until the levy is paid or the receipt is produced.
 
-(2) If payment of the charge is not made, or evidence of the earlier payment not produced, within the period of 28 days next following the detention, the Director may at any time during the continuance of the non-payment, or non-production, sell the ship, and apply the proceeds in payment of that charge, together with all reasonable expenses incurred by the Director under this subsection, paying the surplus (if any), on demand, to the owner or other person for the time being responsible for the management of the ship, or the master of the ship.
+(2) If payment of the levy is not made, or evidence of the earlier payment not produced, within the period of 28 days next following the detention, the Director may at any time during the continuance of the non-payment, or non-production, sell the ship, and apply the proceeds in payment of that levy, together with all reasonable expenses incurred by the Director under this subsection, paying the surplus (if any), on demand, to the owner or other person for the time being responsible for the management of the ship, or the master of the ship.
 
 (3) Where a ship is detained or sold under this section, the Crown, the Director, and the chief executive of the New Zealand Customs Service, or any person acting under their direction or authority under this section shall not be liable for any loss or damage arising directly or indirectly from the detention or sale of the ship unless it is proved to the satisfaction of a court that the person acted in bad faith.
 
@@ -4003,7 +5765,13 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 
 <details><summary>Amendment history</summary>
 
+- Section 197 heading: amended, on 23 October 2013, by [section 36(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 197(1): amended, on 23 October 2013, by [section 36(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 197(1): amended, on 23 October 2013, by [section 36(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 197(1)(a): amended, on 23 October 2013, by [section 36(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 197(1)(b): amended, on 23 October 2013, by [section 36(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 197(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 197(2): amended, on 23 October 2013, by [section 36(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 197(3): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 197(4): substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
@@ -4019,14 +5787,17 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 
 - (a) a New Zealand ship; or
 - (b) a foreign ship on demise charter to a New Zealand-based operator who employs or engages a crew to work on board the ship under an employment agreement or contract for services governed by New Zealand law; or
-- (c) a foreign ship that—
-  - (i) has disembarked at a port in New Zealand passengers who embarked at a foreign port or unloaded at a port in New Zealand goods loaded at a foreign port, and has not visited a foreign port since that disembarkation or unloading; or
-  - (ii) will, before departing from a port in New Zealand for a foreign port, disembark such passengers or unload such goods; or
-- (d) a foreign ship that—
-  - (i) has embarked at a port in New Zealand passengers who are to be disembarked at a foreign port or loaded at a port in New Zealand goods to be unloaded at a foreign port, and has not visited a foreign port since that embarkation or loading; or
-  - (ii) will, before departing from a port in New Zealand for a foreign port, embark such passengers or load such goods.
+- (c) a foreign ship—
+  - (i) that is passing through New Zealand waters while on a continuous journey from a foreign port to another foreign port, and is stopping in New Zealand to load or unload international cargo; and
+  - (ii) whose carriage of coastal cargo is incidental in relation to the carriage of the international cargo.
+- (d) *\[Repealed\]*
 
-(2) If, in any case, the Minister is satisfied that there are no ships of any of the kinds described in paragraph (a), (b), (c), or (d) of subsection (1) available to carry any coastal cargo, the Minister may authorise the carrying of coastal cargo in that case by any other ship on such conditions as the Minister considers appropriate (including any conditions relating to occupational safety and health); and every authorisation granted under this subsection shall, subject to subsection (5), have effect according to its tenor.
+(1A) A ship referred to in subsection (1)(c) may only load and unload coastal cargo—
+
+- (a) at a New Zealand port at which it loads or unloads international cargo; or
+- (b) at a New Zealand port that it is scheduled to pass in the course of its continuous journey.
+
+(2) If, in any case, the Minister is satisfied that there are no ships of any of the kinds specified in subsection (1) available to carry any coastal cargo, the Minister may authorise the carrying of coastal cargo in that case by any other ship on such conditions as the Minister considers appropriate (including any conditions relating to occupational safety and health); and every authorisation granted under this subsection shall, subject to subsection (5), have effect according to its tenor.
 
 (3) Every person commits an offence who—
 
@@ -4044,19 +5815,40 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 
 **coastal cargo**, in relation to any ship, means—
 
-- (a) passengers embarked by the ship at any port in New Zealand for carriage to and disembarking at any other port in New Zealand:
-- (b) goods loaded on the ship at any port in New Zealand for carriage to and unloading at any other port in New Zealand
+- (a) passengers who initially board the ship at a New Zealand port for carriage to and final disembarking from that ship at another New Zealand port; or
+- (b) goods initially loaded on the ship at a New Zealand port for carriage to and final unloading at another New Zealand port
+
+**continuous**, in relation to a journey, means proceeding directly and expeditiously
 
 **foreign port** means a port in a country other than New Zealand
 
-**goods** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) of the Carriage of Goods Act 1979.
+**goods** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) of the Carriage of Goods Act 1979
+
+**international cargo**, in relation to any ship, means—
+
+- (a) passengers who initially board the ship at—
+  - (i) a foreign port for carriage to and disembarking at a New Zealand port; or
+  - (ii) a New Zealand port for carriage to and disembarking at a foreign port; and
+- (b) goods initially loaded on the ship at—
+  - (i) a foreign port for carriage to and unloading at a New Zealand port; or
+  - (ii) a New Zealand port for carriage to and unloading at a foreign port; and
+- (c) excludes coastal cargo
+
+**New Zealand port** means a port in New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Section 198(1): substituted, on 15 December 2005, by [section 9(1)](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362234) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
-- Section 198(2): amended, on 15 December 2005, by [section 9(2)](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362234) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
+- Section 198(1)(c): replaced, on 23 October 2013, by [section 37(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 198(1)(d): repealed, on 23 October 2013, by [section 37(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 198(1A): inserted, on 23 October 2013, by [section 37(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 198(2): amended, on 23 October 2013, by [section 37(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 198(2): amended, on 5 May 2003, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 198(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 198(6) **coastal cargo**: replaced, on 23 October 2013, by [section 37(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 198(6) **continuous**: inserted, on 23 October 2013, by [section 37(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 198(6) **international cargo**: inserted, on 23 October 2013, by [section 37(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 198(6) **New Zealand port**: inserted, on 23 October 2013, by [section 37(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698850) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -4088,6 +5880,8 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 - (b) add to, alter, remove, or maintain any navigational aid:
 - (c) inspect any navigational aid or property related to any navigational aid.
 
+(3A) A regional council may erect, place, and maintain navigational aids in its region in accordance with [section 33I](#DLM5691061).
+
 (4) Any person who is authorised by the Director for that purpose either generally or specially may inspect and examine any navigational aid that is under the management of an operator, and may for that purpose enter, with such assistants as he or she may deem necessary, any such navigational aid and any premises and property that is appurtenant to the navigational aid.
 
 (5) An operator who operates a port must, as and when required by the Director, do such of the following in or for that port as the Director may require:
@@ -4109,6 +5903,7 @@ the Director or the chief executive of the New Zealand Customs Service may detai
 <details><summary>Amendment history</summary>
 
 - Section 200: substituted, on 9 June 1999, by [section 21](../1999/68-maritime-transport-amendment-act-1999.md#DLM30572) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 200(3A): inserted, on 23 October 2013, by [section 38](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039328) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -4181,7 +5976,7 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 - (c) prevent any ship, craft, or seaplane or person from entering the designated area:
 - (d) prohibit the use of a ship, craft, or seaplane in the designated area, if the enforcement officer considers its use in the designated area would pose an unreasonable risk to the safety of those on board or of other persons:
 - (e) board a ship, craft, or seaplane, give directions for the purposes of this section to the person appearing to be in charge, and require that person to give his or her name and address:
-- (f) exercise any power that a harbourmaster may exercise for the purposes of navigation safety under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531).
+- (f) exercise any power that a harbourmaster may exercise for the purposes of ensuring maritime safety under [Part 3A](#DLM5689750).
 
 (3) The exercise of any power conferred by subsection (2) does not prevent an enforcement officer or any other person from taking any further action against a person under some other provision of this Act or under any other enactment.
 
@@ -4203,6 +5998,7 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 <details><summary>Amendment history</summary>
 
 - Section 200B: inserted, on 19 December 1998, by [section 2](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18077) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 200B(2)(f): amended, on 23 October 2013, by [section 39](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698859) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 200B(6)(a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 200B(6)(a): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -4253,8 +6049,8 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prescribing those breaches of maritime rules that constitute offences against this Act:
-- (b) prescribing those breaches of maritime rules that constitute infringement offences against this Act:
+- (a) prescribing those breaches of maritime rules, or breaches of navigation bylaws, that constitute offences against this Act:
+- (b) prescribing those breaches of maritime rules, or breaches of navigation bylaws, that constitute infringement offences against this Act:
 - (c) prescribing the penalty for each offence prescribed under paragraph (a) which,—
   - (i) in the case of an individual, shall be a fine not exceeding $5,000:
   - (ii) in the case of a body corporate, shall be a fine not exceeding $30,000:
@@ -4269,6 +6065,8 @@ the Minister may, by notice in the *Gazette*, declare a major maritime event or 
 
 <details><summary>Amendment history</summary>
 
+- Section 201(1)(a): amended, on 23 October 2013, by [section 40](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698860) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 201(1)(b): amended, on 23 October 2013, by [section 40](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698860) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 201(1)(d): amended, on 19 December 1998, by [section 3](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18078) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
 
 </details>
@@ -4562,8 +6360,6 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 **Fund Convention** has the meaning given to it by [section 370](#DLM338172)
 
-**harbourmaster**, in relation to a port, includes any person appointed as a harbourmaster of that port and, where no such person has been appointed, means the regional council within whose region the port is located
-
 **harmful substance** has the meaning given to it by [section 225](#DLM337265)
 
 **London Convention** has the meaning given to it by [section 257](#DLM337352)
@@ -4579,7 +6375,7 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 **marine protection document** means—
 
 - (a) any permit issued by the Director under [section 262](#DLM337385):
-- (b) any certificate of insurance issued, recognised, or accepted by the Director under [section 363](#DLM338160) or [section 364](#DLM338163):
+- (b) any certificate of insurance issued, recognised, or accepted by the Director under [section 363](#DLM338160) or [385H](#DLM5692741):
 - (c) any permit, certificate, licence, or other document issued or recognised by the Director under [section 270](#DLM337601) or any permit, certificate, licence, or other document issued by another person and accepted by the Director under [section 271](#DLM337602)
 
 **marine protection product** has the meaning given to it by [section 225](#DLM337265)
@@ -4612,7 +6408,7 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 **offshore terminal** means any place in the sea where cargo is loaded or unloaded
 
-**oil**, except in [Parts 25](#DLM337863) and [26](#DLM338171), means petroleum in any form including crude oil, fuel oil, sludge, oil refuse, and refined products (other than petrochemicals that are subject to the provisions of Annex II of MARPOL); and includes any substance declared to be oil for the purposes of this definition by the marine protection rules
+**oil**, except in [Parts 25](#DLM337863), [26](#DLM338171), and [26A](#DLM5693032), means petroleum in any form including crude oil, fuel oil, sludge, oil refuse, and refined products (other than petrochemicals that are subject to the provisions of Annex II of MARPOL); and includes any substance declared to be oil for the purposes of this definition by the marine protection rules
 
 **oil transfer site** has the meaning given to it by [section 281](#DLM337618)
 
@@ -4678,7 +6474,9 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 <details><summary>Amendment history</summary>
 
 - Section 222(1) **exclusive economic zone of New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 222(1) **harbourmaster**: amended, on 9 June 1999, by [section 24](../1999/68-maritime-transport-amendment-act-1999.md#DLM30577) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 222(1) **harbourmaster**: repealed, on 23 October 2013, by [section 41(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) **marine protection document** paragraph (b): amended, on 23 October 2013, by [section 41(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) **oil**: amended, on 23 October 2013, by [section 41(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) **region**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) **regional council** or **council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
@@ -4823,12 +6621,19 @@ Notice of the arrival at a port in New Zealand of a ship carrying oil, or any no
 
 No oil or noxious liquid substance—
 
-- (a) carried in bulk by a ship shall be transferred from that ship in the internal waters or territorial sea of New Zealand; or
-- (b) shall be transferred to a ship in the internal waters or the territorial sea of New Zealand to be carried in bulk by that ship,—
+- (a) carried in bulk by a ship shall be transferred from that ship in the internal waters, territorial sea, or exclusive economic zone of New Zealand; or
+- (b) shall be transferred to a ship in the internal waters, territorial sea, or exclusive economic zone of New Zealand to be carried in bulk by that ship,—
 
 unless notice has been given by the master or owner of the ship to the Director or the regional council within whose region the transfer is intended to be made, in accordance with the requirements of the marine protection rules.
 
 1974 No 14 s 14
+
+<details><summary>Amendment history</summary>
+
+- Section 230(a): amended, on 23 October 2013, by [section 42(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698862) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 230(b): amended, on 23 October 2013, by [section 42(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698862) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM337290"></a>
 
@@ -4856,6 +6661,20 @@ Where any notice is given under any of [sections 227](#DLM337286), [228](#DLM337
 (1) The Director may require the owner of any ship, offshore installation, or pipeline to take all necessary steps to rectify any conditions on the ship, offshore installation, or pipeline that the Director believes on reasonable grounds have been or are likely to be responsible for a discharge or escape of a harmful substance into the sea or onto or into the seabed in breach of this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or pose an unreasonable threat of harm to the marine environment.
 
 (2) Any owner of any ship, offshore installation, or pipeline whom the Director requires to do anything under this section may appeal against that requirement to a District Court under [section 424](#DLM338389).
+
+<a id="DLM5691076"></a>
+
+#### 233A Power to prohibit transfer of oil or noxious liquid substance
+
+(1) The Director may prohibit the transfer of any oil or noxious liquid substance from or to any ship in the internal waters, the territorial sea, or the exclusive economic zone of New Zealand if the Director believes on reasonable grounds that the transfer will pose an unreasonable threat of harm to the marine environment.
+
+(2) The owner may appeal against a prohibition under subsection (1) to a District Court under [section 424](#DLM338389).
+
+<details><summary>Amendment history</summary>
+
+- Section 233A: inserted, on 23 October 2013, by [section 43](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698863) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM337294"></a>
 
@@ -4966,17 +6785,39 @@ The master and the owner of a ship commit an offence if, without reasonable excu
 
 #### 241 Failure to notify transfer of oil or noxious liquid substance from or to ships
 
-If, without reasonable excuse, any oil or noxious liquid substance is transferred to or from a ship in the internal waters or territorial sea of New Zealand without notice of the transfer having been given in accordance with the provisions of [section 230](#DLM337289), the following persons commit an offence:
+If, without reasonable excuse, any oil or noxious liquid substance is transferred to or from a ship in the internal waters, territorial sea, or exclusive economic zone of New Zealand without notice of the transfer having been given in accordance with the provisions of [section 230](#DLM337289), the following persons commit an offence:
 
 - (a) the master of the ship to or from which the oil or noxious liquid substance has been transferred:
 - (b) the owner of the ship to or from which the oil or noxious liquid substance has been transferred:
 - (c) the owner of any transfer facility to or from which the oil or noxious liquid substance has been transferred.
+
+<details><summary>Amendment history</summary>
+
+- Section 241: amended, on 23 October 2013, by [section 44](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698865) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM337307"></a>
 
 #### 242 Failure to comply with requirement of Director
 
 Every person commits an offence who fails to comply with a requirement of the Director under any of [sections 232](#DLM337292), [233](#DLM337293), [234](#DLM337294), and [236](#DLM337300).
+
+<a id="DLM5692405"></a>
+
+#### 242A Failure to comply with prohibitions
+
+If, without reasonable excuse, any oil or noxious liquid substance is transferred to or from a ship in the internal waters, territorial sea, or exclusive economic zone of New Zealand contrary to any prohibition under [section 233A](#DLM5691076), the following persons each commit an offence:
+
+- (a) the master of the ship to or from which the oil or noxious liquid substance has been transferred:
+- (b) the owner of the ship to or from which the oil or noxious liquid substance has been transferred:
+- (c) the owner of any transfer facility to or from which the oil or noxious liquid substance has been transferred.
+
+<details><summary>Amendment history</summary>
+
+- Section 242A: inserted, on 23 October 2013, by [section 45](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698866) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 ### Defences
 
@@ -5034,15 +6875,17 @@ United Nations Convention on the Law of the Sea art 230
 
 <a id="DLM337313"></a>
 
-#### 245 Penalties in respect of sections 240 and 241
+#### 245 Penalties in respect of sections 240, 241, and 242A
 
-Every person who commits an offence against [section 240](#DLM337305) or [section 241](#DLM337306) is liable on conviction,—
+Every person who commits an offence against [section 240](#DLM337305), [241](#DLM337306), or [242A](#DLM5692405) is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence is continued:
 - (b) in the case of a body corporate, to a fine not exceeding $50,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
 
 <details><summary>Amendment history</summary>
 
+- Section 245 heading: amended, on 23 October 2013, by [section 46(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698868) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 245: amended, on 23 October 2013, by [section 46(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698868) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 245: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -5072,15 +6915,29 @@ the Crown may recover as a debt from the agent of the ship such amount of that f
 
 In this Part, unless the context otherwise requires,—
 
+**harmful substance** means—
+
+- (a) any substance specified as a harmful substance for the purposes of [section 225](#DLM337265) by the marine protection rules:
+- (b) any hazardous substance other than oil
+
 **hazardous marine operations** means marine operations in New Zealand continental waters that are discharging, or are likely to discharge, a harmful substance into New Zealand continental waters or the seabed below them
 
 **hazardous offshore installation** means an offshore installation in New Zealand continental waters that is discharging, or is likely to discharge, a harmful substance into New Zealand continental waters or the seabed below them
 
 **hazardous pipeline** means a pipeline in New Zealand continental waters that is discharging, or is likely to discharge, a harmful substance into New Zealand continental waters or the seabed below them
 
-**hazardous ship** means a ship that is in the internal waters of New Zealand or New Zealand continental waters and, as a result of a shipping casualty or acts related to such a casualty, is discharging, or is likely to discharge, a harmful substance into the internal waters of New Zealand or New Zealand continental waters or the seabed below them
+**hazardous ship** means a ship that is in the internal waters of New Zealand or in New Zealand continental waters, or on the high seas and, as a result of a shipping casualty or acts related to such a casualty, is discharging, or is likely to discharge, a harmful substance into the internal waters of New Zealand or New Zealand continental waters or the seabed below them
 
 **hazardous structure** means a hazardous offshore installation or a hazardous pipeline
+
+**hazardous substance other than oil**—
+
+- (a) means a substance—
+  - (i) contained in the list of substances that is annexed to the Intervention Protocol and amended from time to time by the International Maritime Organization; or
+  - (ii) that is likely to create hazards to human health, harm living resources and marine life, damage amenities, or interfere with other legitimate uses of the sea; and
+- (b) includes a substance within the meaning of Article 2(a) or (b) of the Intervention Protocol that is specified in the marine protection rules as a hazardous substance other than oil
+
+**Intervention Protocol** means the Protocol Relating to Intervention on the High Seas in Cases of Pollution by Substances other than Oil done at London on 2 November 1973
 
 **marine interests** means the interests that are related to, or affected by, the marine environment, including maritime, coastal, port, or estuarine activities (including fisheries activities constituting an essential means of livelihood of the persons concerned), tourist attractions, public health and welfare, and the conservation of living marine resources and wildlife
 
@@ -5093,6 +6950,15 @@ In this Part, unless the context otherwise requires,—
 - (c) any other event occurring on board, outside, or to a ship, resulting in material damage or the risk of material damage to a ship, or cargo, or both
 
 **structure** means an offshore installation or a pipeline.
+
+<details><summary>Amendment history</summary>
+
+- Section 247 **hazardous ship**: amended, on 23 October 2013, by [section 47(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698869) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 247 **harmful substance**: inserted, on 23 October 2013, by [section 47(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698869) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 247 **hazardous substance other than oil**: inserted, on 23 October 2013, by [section 47(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698869) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 247 **Intervention Protocol**: inserted, on 23 October 2013, by [section 47(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698869) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM337335"></a>
 
@@ -5121,6 +6987,14 @@ In this Part, unless the context otherwise requires,—
   - (iii) render assistance to a ship assisting a ship that, in the opinion of the Director, is a hazardous ship:
   - (iv) assist in operations for the cleaning up and control of a harmful substance.
 
+(5) For the purposes of this section, **ship** excludes any installation, device, or offshore drilling unit engaged in the exploration and exploitation of the resources of the seabed and ocean floor and subsoil of the ocean floor.
+
+<details><summary>Amendment history</summary>
+
+- Section 248(5): inserted, on 23 October 2013, by [section 48](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698874) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 <a id="DLM337336"></a>
 
 #### 249 Powers of Director in relation to hazardous structures and operations
@@ -5146,7 +7020,16 @@ In this Part, unless the context otherwise requires,—
 
 #### 250 Exercise of power by Director
 
-The Director shall not issue any instructions, or take any measures, under [section 248](#DLM337335) or [section 249](#DLM337336) unless the issue of such instructions, or the taking of such measures, appears necessary to the Director to avoid, reduce, or remedy pollution, or a significant risk of pollution, by a harmful substance that is causing, will cause, or will be likely to cause serious harmful consequences to the marine environment or marine interests.
+The Director must not issue any instructions, or take any measures, under [section 248](#DLM337335) or [249](#DLM337336) unless the Director considers the issue of such instructions, or the taking of such measures, necessary to avoid, reduce, or remedy pollution, or a significant risk of pollution, by—
+
+- (a) a hazardous substance other than oil; or
+- (b) oil or any other harmful substance that is causing, will cause, or will be likely to cause serious harmful consequences to the marine environment or marine interests.
+
+<details><summary>Amendment history</summary>
+
+- Section 250: replaced, on 23 October 2013, by [section 49](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698876) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM337338"></a>
 
@@ -5206,7 +7089,7 @@ Every person shall comply with the instructions given by the Director under [sec
 
 #### 254 Instructions under this Part that conflict with other instructions
 
-(1) If a harbourmaster or any other person gives, under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or any navigation bylaws, instructions (**harbourmaster’s instructions**) that conflict with instructions given by the Director under [section 248](#DLM337335) or [section 249](#DLM337336) (**Director’s instructions**), the Director’s instructions prevail.
+(1) If a harbourmaster or any other person gives, under [Part 3A](#DLM5689750) or any navigation bylaws, instructions (**harbourmaster’s instructions**) that conflict with instructions given by the Director under [section 248](#DLM337335) or [section 249](#DLM337336) (**Director’s instructions**), the Director’s instructions prevail.
 
 (2) If the Director becomes aware of any conflict between any Director’s instructions and any harbourmaster’s instructions, the Director shall, as soon as practicable, advise the person who has made the harbourmaster’s instructions of the conflict, and that person shall immediately upon being so advised withdraw those instructions or alter them so as to remove the conflict.
 
@@ -5219,6 +7102,7 @@ Every person shall comply with the instructions given by the Director under [sec
 <details><summary>Amendment history</summary>
 
 - Section 254(1): substituted, on 9 June 1999, by [section 26(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30579) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 254(1): amended, on 23 October 2013, by [section 50](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698878) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 254(2): amended, on 9 June 1999, by [section 26(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30579) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 254(3): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 254(3)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -5258,9 +7142,12 @@ then, subject to [section 251](#DLM337338), neither the Director nor that person
 
 (2) [Section 121](../2004/115-crown-entities-act-2004.md#DLM330373) of the Crown Entities Act 2004 does not limit this section.
 
+(3) Nothing in subsection (1) affects the liability of any person under [section 344](#DLM338108), [345](#DLM338112), or [346](#DLM338114).
+
 <details><summary>Amendment history</summary>
 
 - Section 256(2): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 256(3): inserted, on 23 October 2013, by [section 51](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698879) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -6210,9 +8097,15 @@ in such a way that does not cause any unreasonable danger to human life or cause
 
 (2) Where the New Zealand Oil Pollution Fund does not have sufficient resources to pay the whole or any part of any compensation payable under subsection (1), the Crown may, but is not obliged to, pay the compensation that the Fund is unable to pay.
 
-(3) The Crown, and the Authority on behalf of the New Zealand Oil Pollution Fund, may recover as pollution damages under [section 345](#DLM338112) or [section 356](#DLM338143) any compensation paid under this section.
+(3) The Crown, and the Authority on behalf of the New Zealand Oil Pollution Fund, may recover as pollution damages under [section 345](#DLM338112) or [section 385C](#DLM5692716) any compensation paid under this section.
 
 1983 No 46 s 65
+
+<details><summary>Amendment history</summary>
+
+- Section 307(3): amended, on 23 October 2013, by [section 52](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698880) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM337692"></a>
 
@@ -6225,13 +8118,19 @@ in such a way that does not cause any unreasonable danger to human life or cause
 
 (2) Where the New Zealand Oil Pollution Fund does not have sufficient resources to pay the whole or any part of any compensation payable under subsection (1), the Crown may, but is not obliged to, pay the amount of compensation that the Fund is unable to pay.
 
-(3) The Crown, and the Authority on behalf of the New Zealand Oil Pollution Fund, may recover as damages for pollution damage under [section 345](#DLM338112) or [section 356](#DLM338143), as the case may be, any compensation paid under this section.
+(3) The Crown, and the Authority on behalf of the New Zealand Oil Pollution Fund, may recover as damages for pollution damage under [section 345](#DLM338112) or [section 385C](#DLM5692716), as the case may be, any compensation paid under this section.
 
 (4) Subsection (1) shall not apply in respect of any loss or damage to property to the extent to which a person is indemnified for that loss or damage by a contract of insurance.
 
 (5) To the extent to which, in respect of any loss or damage to personal property, any person has recovered or, having regard to the circumstances of the case, may reasonably be expected to recover any damages, compensation, or *ex gratia* payment, he or she shall not be entitled to receive any compensation under subsection (1).
 
 1983 No 46 s 75(1), (4), (5)
+
+<details><summary>Amendment history</summary>
+
+- Section 308(3): amended, on 23 October 2013, by [section 53](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698881) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM337693"></a>
 
@@ -6736,7 +8635,7 @@ The Authority shall consult the Oil Pollution Advisory Committee before advising
 
 In this Part, unless the context otherwise requires,—
 
-**Civil Liability Convention** means the International Convention on Civil Liability for Oil Pollution Damage, 1969; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
+**Civil Liability Convention** or **CLC** means the International Convention on Civil Liability for Oil Pollution Damage, 1969; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
 **CLC owner** means,—
 
@@ -6768,7 +8667,7 @@ if the ship is registered in, or (if unregistered) flying the flag of, a CLC Sta
 
 **oil tanker** means a ship carrying oil in bulk as cargo
 
-**pollution damage** means damage or loss of any kind and—
+**pollution damage** means damage or loss of any kind caused by or resulting from the escape or discharge of a harmful substance from a ship and —
 
 - (a) includes the cost of any reasonable preventive measures taken to prevent or reduce pollution damage and any damage or loss occurring as a result of those measures; and
 - (b) includes the costs of reasonable measures of reinstatement of the environment that are undertaken or to be undertaken; and
@@ -6781,11 +8680,9 @@ if the ship is registered in, or (if unregistered) flying the flag of, a CLC Sta
 
 **regulated New Zealand ship** means a regulated oil tanker or a regulated ship that is a New Zealand ship
 
-**regulated offshore installation** means any offshore installation of a kind specified by regulations made under [section 394](#DLM338346)
-
 **regulated oil tanker** means an oil tanker, wherever registered and of whatever nationality, carrying a quantity of oil in bulk in excess of 2 000 tonnes or such other quantity as may be fixed for the purpose from time to time by the Governor-General by Order in Council
 
-**regulated ship** means any ship, other than a regulated oil tanker, of a kind specified by regulations made under [section 394](#DLM338346)
+**regulated ship** means a New Zealand or foreign ship of 400 gross tonnage or more other than a regulated oil tanker
 
 **tonnage**, in relation to any ship,—
 
@@ -6794,10 +8691,14 @@ if the ship is registered in, or (if unregistered) flying the flag of, a CLC Sta
 
 <details><summary>Amendment history</summary>
 
+- Section 342 **Civil Liability Convention**: amended, on 23 October 2013, by [section 54(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342 **CLC ship**: substituted, on 25 June 1999, by [section 3(1)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342 **harmful substance**: inserted, on 25 June 1999, by [section 3(2)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342 **oil**: substituted, on 25 June 1999, by [section 3(3)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342 **pollution damage**: substituted, on 25 June 1999, by [section 3(4)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342 **pollution damage**: amended, on 23 October 2013, by [section 54(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342 **regulated offshore installation**: repealed, on 23 October 2013, by [section 54(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342 **regulated ship**: replaced, on 23 October 2013, by [section 54(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342 **tonnage** paragraph (b): substituted, on 25 June 1999, by [section 3(5)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 
 </details>
@@ -6871,12 +8772,12 @@ Notwithstanding any other provision of this Act, for the purposes of this Part, 
 
 <a id="DLM338115"></a>
 
-#### 347 Maximum amount of liability of shipowners for pollution damage
+#### 347 Limits of liability of CLC shipowners for oil pollution damage
 
 (1) If—
 
-- (a) a harmful substance is discharged or escapes, or any waste or other matter is dumped, or there is a grave and imminent threat of the discharge or escape of a harmful substance from a CLC ship; and
-- (b) the discharge, escape, or dumping is not the result of the personal act or omission of the owner of the CLC ship, committed with intent to cause pollution damage or recklessly as to whether pollution damage would probably occur,—
+- (a) oil is discharged or escapes, or there is a grave and imminent threat of discharge or escape of oil, from a CLC ship; and
+- (b) the discharge or escape is not the result of the personal act or omission of the owner of the CLC ship, committed with intent to cause pollution damage or recklessly as to whether pollution damage would probably occur,—
 
 the maximum amount for which the owner is liable under [section 345](#DLM338112) or [section 346](#DLM338114) must be determined under this section; but, in the case of any other event, the owner’s liability under section 345 or section 346 is not limited by this section.
 
@@ -6889,20 +8790,23 @@ the maximum amount for which the owner is liable under [section 345](#DLM338112)
 
 (4) The maximum amount of liability of an owner of a ship determined under this section shall relate to all pollution damage that arises on any one occasion and whether or not the pollution damage arising from that occasion is sustained by more than 1 person.
 
-(5) If the maximum amount for which the owner of a ship may be liable under this section is paid into court, no subsequent variation of the method of calculating the liability in New Zealand currency under any marine protection rules will effect the maximum amount of liability.
+(5) If the maximum amount for which the owner of a ship may be liable under this section is paid into court, no subsequent variation of the method of calculating the liability in New Zealand currency under any marine protection rules will affect the maximum amount of liability.
 
-(6) The liability limits applicable to the owner of a non-CLC ship are specified in [Part 7](#DLM335788).
+(6) The liability limits for pollution damage, other than oil pollution damage from CLC ships, are specified in [Part 7](#DLM335788).
 
 1974 No 14 ss 31(3), (4), 32(3), (4)
 
 <details><summary>Amendment history</summary>
 
+- Section 347 heading: replaced, on 23 October 2013, by [section 55(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698897) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 347(1): substituted, on 25 June 1999, by [section 4(1)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426682) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 347(1)(a): substituted, on 17 May 2005, by [section 6(1)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348427) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 347(1)(a): replaced, on 23 October 2013, by [section 55(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698897) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 347(1)(b): amended, on 23 October 2013, by [section 55(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698897) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 347(1)(b): amended, on 17 May 2005, by [section 6(2)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348427) of the Maritime Transport Amendment Act 2005 (2005 No 59).
 - Section 347(2): substituted, on 25 June 1999, by [section 4(1)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426682) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 347(5): substituted, on 25 June 1999, by [section 4(2)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426682) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 347(6): added, on 17 May 2005, by [section 6(3)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348427) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 347(5): amended, on 23 October 2013, by [section 55(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698897) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 347(6): replaced, on 23 October 2013, by [section 55(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698897) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -7041,103 +8945,83 @@ Subject to [section 4](#DLM335618), a CLC State shall in any action under [secti
 
 ### Liability for pollution from marine structures and operations
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 23 October 2013, by [section 56](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698900) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 <a id="DLM338139"></a>
 
 #### 355 Liability to the Crown and marine agencies for costs of cleaning up pollution
 
-(1) Subject to [section 358](#DLM338146) and [Part 7](#DLM335788), the person in charge of a marine operation or the owner of a marine structure must pay to the Crown (or marine agency) the cost, including goods and services tax (if any), reasonably incurred by or on behalf of the Crown (or marine agency) in dealing with—
-
-- (a) a harmful substance that is discharged or escapes, or any waste or other matter that is dumped, from that marine operation or marine structure into the internal waters of New Zealand or into New Zealand continental waters or on to the beds below those internal or continental waters; or
-- (b) a harmful substance, if that harmful substance poses a grave and imminent threat of being discharged or escaping from that marine operation or marine structure into the internal waters of New Zealand or into New Zealand continental waters or on to the beds below those internal or continental waters.
-
-(2) The amounts payable under subsection (1) shall—
-
-- (a) be payable as a debt due to the Crown or the marine agency, as the case may be; and
-- (b) be payable only to the extent that those amounts have not otherwise been paid by the owner of the marine structure or the person in charge of that marine operation.
-
-(3) For the purposes of subsection (1), **dealing with** means any reasonable action taken in relation to the discharge or escape of a harmful substance, or the dumping of any waste or other matter, including (but not limited to)—
-
-- (a) removing, containing, and rendering harmless the harmful substance, or the waste or other matter, or doing any of those things; and
-- (b) any reasonable measures taken to prevent or minimise the discharge or escape of a harmful substance.
-
-1974 No 14 s 30
-
 <details><summary>Amendment history</summary>
 
-- Section 355(1): substituted, on 17 May 2005, by [section 9(1)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348430) of the Maritime Transport Amendment Act 2005 (2005 No 59).
-- Section 355(3): substituted, on 17 May 2005, by [section 9(2)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348430) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 355: repealed, on 23 October 2013, by [section 56](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698900) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM338143"></a>
 
 #### 356 Liability for pollution damage from marine operations and structures
 
-(1) Subject to [sections 357](#DLM338145) and [358](#DLM338146) and [Part 7](#DLM335788), the person in charge of a marine operation or the owner of a marine structure is liable in damages, including goods and services tax (if any), for—
-
-- (a) all pollution damage in New Zealand or the internal waters of New Zealand or New Zealand continental waters or the beds below those internal or continental waters caused by—
-  - (i) a harmful substance that is discharged or escapes from that operation or structure; or
-  - (ii) any waste or other matter that is dumped from that operation or structure; and
-- (b) the costs reasonably incurred for any reasonable preventive measures taken by the Crown (or marine agency) to eliminate or reduce a grave and imminent threat that a harmful substance may be discharged or escape from that operation or structure into the internal waters of New Zealand or into New Zealand continental waters or on to the beds below those internal or continental waters.
-
-(2) The recovery of costs by the Crown (or marine agency) under [section 355(1)](#DLM338139) does not preclude a claim for costs under subsection (1) if that claim relates to matters that are different from the matters for which costs were recovered under section 355(1).
-
 <details><summary>Amendment history</summary>
 
-- Section 356: substituted, on 17 May 2005, by [section 10](../2005/59-maritime-transport-amendment-act-2005.md#DLM348432) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 356: repealed, on 23 October 2013, by [section 56](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698900) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM338145"></a>
 
 #### 357 Liability for unattributable pollution damage from marine structures and operations
 
-(1) Where the owner of a marine structure or the person in charge of any marine operations is liable in damages for pollution damage under [section 356](#DLM338143), but the pollution damage for which that owner or person in charge is liable cannot reasonably be separated from the pollution damage for which any other owner of a marine structure or person in charge of any marine operations, or both, is liable under section 356, each of the owners and persons in charge shall be liable, jointly and severally with the others, for the whole of the pollution damage for which the owners and persons in charge together would be liable under section 356.
+<details><summary>Amendment history</summary>
 
-(2) Any liability under subsection (1) shall be subject to the provisions of [section 358](#DLM338146).
+- Section 357: repealed, on 23 October 2013, by [section 56](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698900) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM338146"></a>
 
 #### 358 Defences in respect of liability for pollution damage from marine structures and operations
 
-(1) The owner of a marine structure, or the person in charge of any marine operations, shall not be liable under [section 355](#DLM338139), [section 356](#DLM338143), or [section 357](#DLM338145) if the owner or person in charge, as the case may be, proves that the discharge or escape, or the grave and imminent threat of the discharge or escape, or dumping—
-
-- (a) resulted from an act of war, hostilities, civil war, insurrection, or a natural phenomenon of an exceptional, inevitable, and irresistible character; or
-- (b) was wholly caused by the act or omission of a third person, other than the employee or agent of the owner or the person in charge, as the case may be, with intent to cause damage; or
-- (c) was wholly caused by the negligence or other wrongful act of any government or other authority, or of any person, responsible for the maintenance of lights or other navigational aids in the exercise of its functions in relation to those lights or aids.
-
-(2) The owner of a marine structure and the person in charge of marine operations shall not be liable to a claimant under [section 355](#DLM338139), [section 356](#DLM338143), or [section 357](#DLM338145) if it is proved that the discharge or escape, or the grave and imminent threat of the discharge or escape was wholly caused by the act or omission of that claimant, or the employee or agent of that claimant, with intent to cause damage, or was wholly caused by the negligence of that claimant or the employee or agent of that claimant.
-
-1974 No 14 s 33(2), (3)
-
 <details><summary>Amendment history</summary>
 
-- Section 358(1): amended, on 17 May 2005, by [section 11(1)(a)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348434) of the Maritime Transport Amendment Act 2005 (2005 No 59).
-- Section 358(1): amended, on 17 May 2005, by [section 11(1)(b)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348434) of the Maritime Transport Amendment Act 2005 (2005 No 59).
-- Section 358(1): amended, on 17 May 2005, by [section 11(1)(c)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348434) of the Maritime Transport Amendment Act 2005 (2005 No 59).
-- Section 358(2): amended, on 17 May 2005, by [section 11(2)(a)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348434) of the Maritime Transport Amendment Act 2005 (2005 No 59).
-- Section 358(2): amended, on 17 May 2005, by [section 11(2)(b)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348434) of the Maritime Transport Amendment Act 2005 (2005 No 59).
-- Section 358(2): amended, on 17 May 2005, by [section 11(2)(c)](../2005/59-maritime-transport-amendment-act-2005.md#DLM348434) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 358: repealed, on 23 October 2013, by [section 56](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698900) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM338153"></a>
 
 #### 359 Reduction of liability of owner of marine structure or person in charge of marine operations where contributory negligence
 
-(1) A court may reduce to such extent as it thinks just and equitable, the damages for which the owner of a marine structure, or the person in charge of any marine operations, is liable to a claimant under [section 356](#DLM338143) or [section 357](#DLM338145) if it is proved that the pollution damage suffered by that claimant was partly caused either by the act or omission of that claimant with intent to cause damage or by the negligence of that claimant.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of subsection (1), the term **claimant** includes any employee or agent of the claimant.
+- Section 359: repealed, on 23 October 2013, by [section 56](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698900) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
-1974 No 14 s 33(4)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM338155"></a>
 
 #### 360 Proceedings against third parties in respect of pollution from marine structures or operations
 
-Where the owner of a marine structure or the person in charge of any marine operations avoids liability in damages for pollution damage under [section 356](#DLM338143) or [section 357](#DLM338145) by proving any of the matters specified in paragraph (b) or paragraph (c) of [section 358(1)](#DLM338146), proceedings for pollution damage may be brought under this section against the person specified in the said paragraph (b) or the said paragraph (c) who has caused the discharge, escape, or dumping of a harmful substance or waste or other matter, as the case may be.
+<details><summary>Amendment history</summary>
 
-1974 No 14 s 40(2)
+- Section 360: repealed, on 23 October 2013, by [section 56](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698900) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+*\[Repealed\]*
 
 ### General provisions in respect of liability for pollution damage
 
@@ -7153,7 +9037,13 @@ No action under [section 345](#DLM338112) or [section 346](#DLM338114) or [secti
 
 #### 362 Part 7 not to affect liability under this Part
 
-Nothing in [Part 7](#DLM335788) shall affect any liability under this Part.
+<details><summary>Amendment history</summary>
+
+- Section 362: repealed, on 23 October 2013, by [section 57](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698902) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+*\[Repealed\]*
 
 ### Mandatory insurance for certain ships and offshore installations
 
@@ -7182,54 +9072,67 @@ Nothing in [Part 7](#DLM335788) shall affect any liability under this Part.
 
 #### 364 Regulated offshore installations to have certificates of insurance
 
-(1) A current certificate of insurance issued, recognised, or accepted by the Director under [section 270](#DLM337601) or [section 271](#DLM337602) is required to be for the time being in force in respect of every regulated offshore installation.
+<details><summary>Amendment history</summary>
 
-(2) The Director may, in accordance with [section 270](#DLM337601) or [section 271](#DLM337602), as the case may require, issue, recognise, or accept certificates of insurance in respect of a regulated offshore installation.
+- Section 364: repealed, on 23 October 2013, by [section 58](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644505) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM338164"></a>
 
 #### 365 Production of certificate of insurance
 
-The master of a regulated oil tanker or regulated ship, in New Zealand marine waters, or the person in charge of the offshore installation, as the case may be, shall produce any certificate of insurance required by [section 363](#DLM338160) or [section 364](#DLM338163) on demand if requested by a harbourmaster, any officer of Customs, or the Director.
+The master of a ship must produce any certificate of insurance required by [section 363](#DLM338160) or [section 364](#DLM338163) on demand if requested by a harbourmaster, any officer of Customs, or the Director.
 
 1974 No 14 s 37(6)
 
+<details><summary>Amendment history</summary>
+
+- Section 365: amended, on 23 October 2013, by [section 59](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698905) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 <a id="DLM338165"></a>
 
-#### 366 Rights of third parties against insurers of regulated oil tankers, regulated ships, and regulated offshore installations
+#### 366 Rights of third parties against insurers of regulated oil tankers and regulated ships
 
-(1) Where—
+(1) If the owner of any ship is alleged to have incurred liability under any or all of [sections 344](#DLM338108), [345](#DLM338112), and [346](#DLM338114), proceedings to enforce a claim in respect of that liability may be brought against the insurer.
 
-- (a) the owner of a regulated oil tanker or regulated ship; or
-- (b) the owner of a regulated offshore installation—
-
-is alleged to have incurred liability under any of [sections 344](#DLM338108), [345](#DLM338112), [346](#DLM338114), [355](#DLM338139), [356](#DLM338143), and [357](#DLM338145), or all of those sections, as the case may be, proceedings to enforce a claim in respect of that liability may be brought against any person (in this section referred to as the insurer) providing insurance or other financial security for the owner’s liability for pollution damage to which any certificate of insurance referred to in [section 363](#DLM338160) or [section 364](#DLM338163), as the case may be, relates.
-
-(2) In proceedings brought against the insurer under this section, it shall be a defence, in addition to any defence under this Act affecting the owner’s liability, for the insurer to prove that the discharge or escape of a harmful substance, or the dumping of waste or other matter, giving rise to liability resulted from the wilful misconduct of the owner of the regulated oil tanker, regulated ship, or regulated offshore installation, as the case may be, but the insurer shall not be entitled to invoke any other defence which the insurer might have been entitled to invoke in any proceedings brought against the insurer by that owner.
+(2) In proceedings brought against the insurer under this section, it shall be a defence, in addition to any defence under this Act affecting the owner’s liability, for the insurer to prove that the discharge or escape of a harmful substance, or the dumping of waste or other matter, giving rise to liability resulted from the wilful misconduct of the owner of the ship but the insurer shall not be entitled to invoke any other defence which the insurer might have been entitled to invoke in any proceedings brought against the insurer by that owner.
 
 (3) The liability of the insurer in proceedings under this section against the owner of a regulated ship (irrespective of the actual fault or privity of that owner) is limited in like manner and to the same extent as the liability of that owner is limited under [section 347](#DLM338115).
 
-(4) Nothing in this section shall prejudice any claim, or the enforcement of any claim, by any person against the owner of a regulated oil tanker, regulated ship, or regulated offshore installation, as the case may be, in respect of pollution damage.
+(4) Nothing in this section shall prejudice any claim, or the enforcement of any claim, by any person against the owner of the ship in respect of pollution damage.
+
+(5) In this section, **insurer** means any person providing insurance or other financial security for the owner’s liability for pollution damage to which a certificate of insurance referred to in [section 363](#DLM338160) relates.
 
 1974 No 14 s 39
+
+<details><summary>Amendment history</summary>
+
+- Section 366 heading: amended, on 23 October 2013, by [section 60(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698906) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 366(1): replaced, on 23 October 2013, by [section 60(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698906) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 366(2): amended, on 23 October 2013, by [section 60(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698906) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 366(4): amended, on 23 October 2013, by [section 60(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698906) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 366(5): inserted, on 23 October 2013, by [section 60(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698906) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM338166"></a>
 
 #### 367 Offences
 
-(1) The owner and the master of a regulated oil tanker or of a regulated ship each commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000, if, without reasonable excuse, the regulated oil tanker or regulated ship, as the case may be, enters or leaves, or attempts to enter or leave, a port in New Zealand or in New Zealand marine waters in breach of [section 363](#DLM338160).
+(1) The owner and the master of a ship each commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000 if, without reasonable excuse, the ship enters or leaves, or attempts to enter or leave, a port in New Zealand or New Zealand marine waters in breach of [section 363](#DLM338160).
 
-(2) The master of a regulated oil tanker or a regulated ship, in New Zealand marine waters, commits an offence and is liable on conviction to a fine not exceeding $10,000, if, without reasonable excuse, the regulated oil tanker or the regulated ship fails to carry, or the master fails to produce, the certificate of insurance required by [section 363](#DLM338160) to be carried.
+(2) The master of a ship in New Zealand marine waters commits an offence and is liable to a fine not exceeding $10,000 if, without reasonable excuse, the ship fails to carry, or the master fails to produce, the certificate of insurance required to be carried under [section 363](#DLM338160).
 
-(3) The owner and person in charge of a regulated offshore installation each commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine of $200,000, if, without reasonable excuse, a current certificate of insurance issued under the marine protection rules is not for the time being in force in respect of the regulated offshore installation.
-
-1974 No 14 s 37(8), (9)
+(3) The owner and the master of a New Zealand ship is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000 if, without reasonable excuse, the ship enters or leaves a port outside New Zealand in breach of [section 363](#DLM338160).
 
 <details><summary>Amendment history</summary>
 
-- Section 367(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 367(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 367(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 367: replaced, on 23 October 2013, by [section 61](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698908) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -7570,6 +9473,244 @@ Where any person has received compensation from the International Oil Pollution 
 - (a) crude oil, namely, any liquid hydrocarbon mixture occurring naturally in the earth, whether or not treated to render it suitable for transportation; and includes crude oils from which certain distillate fractions have been removed (topped crudes) or to which certain distillate fractions have been added (spiked or reconstituted crudes):
 - (b) fuel oil, namely, heavy distillates or residues from crude oil, or blends of such materials, intended for use as a fuel for the production of heat or power of a quality equivalent to or heavier than the American Society for Testing and Materials’ Specification for Number Four Fuel Oil (Designation D396-69).
 
+<a id="DLM5693032"></a>
+
+## Part 26A Civil liability for pollution of marine environment from marine structures
+
+<details><summary>Amendment history</summary>
+
+- Part 26A: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5693034"></a>
+
+#### 385A Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**harmful substance** means—
+
+- (a) any substance specified as a harmful substance for the purposes of [section 225](#DLM337265) by the marine protection rules; and
+- (b) oil
+
+**insurance** means public liability insurance
+
+**marine agency** means the Authority, a regional council, or the operator of a port facility
+
+**marine structure** means an offshore installation, a pipeline, or any facility, site, structure, or thing used to transfer a harmful substance to or from a ship, or an offshore installation
+
+**oil** means any persistent hydrocarbon mineral oil
+
+**pollution damage** means damage or loss of any kind and—
+
+- (a) includes the costs of any reasonable preventive measures taken to prevent or reduce pollution damage and any damage or loss occurring as a result of those measures; and
+- (b) includes the costs of reasonable measures of reinstatement of the environment that are undertaken or to be undertaken; and
+- (c) includes losses of profit from impairment of the environment; but
+- (d) does not include any costs in relation to the impairment of the environment other than the costs referred to in paragraphs (b) and (c)
+
+**port facility** means—
+
+- (a) a port; and
+- (b) the buildings, installations, other structures, or equipment on or adjacent to a port and used in connection with the port's operation or administration
+
+**regulated offshore installation**—
+
+- (a) means an offshore installation within New Zealand continental waters; and
+- (b) includes any pipeline connected to that installation.
+
+1994 No 104 [s 342](#DLM337864)
+
+<details><summary>Amendment history</summary>
+
+- Section 385A: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5692713"></a>
+
+#### 385B Liability to the Crown and marine agencies for costs of cleaning up pollution
+
+(1) Subject to [section 385E](#DLM5692709) and [Part 7](#DLM335788), the person in charge of a marine operation or the owner of a marine structure must pay to the Crown (or marine agency) the cost, including goods and services tax (if any), reasonably incurred by or on behalf of the Crown (or marine agency) in dealing with—
+
+- (a) a harmful substance that is discharged or escapes, or any waste or other matter that is dumped, from that marine operation or marine structure into the internal waters of New Zealand or into New Zealand continental waters or on to the beds below those internal or continental waters; or
+- (b) a harmful substance, if that harmful substance poses a grave and imminent threat of being discharged or escaping from that marine operation or marine structure into the internal waters of New Zealand or into New Zealand continental waters or on to the beds below those internal or continental waters.
+
+(2) The amounts payable under subsection (1) are payable—
+
+- (a) as a debt due to the Crown or the marine agency, as the case may be; and
+- (b) only to the extent that those amounts have not otherwise been paid by the owner of the marine structure or the person in charge of that marine operation.
+
+(3) For the purposes of subsection (1), **dealing with** means any reasonable action taken in relation to the discharge or escape of a harmful substance, or the dumping of any waste or other matter, including (but not limited to)—
+
+- (a) removing, containing, and rendering harmless the harmful substance, or the waste or other matter, or doing any of those things; and
+- (b) any reasonable measures taken to prevent or minimise the discharge or escape of a harmful substance.
+
+1974 No 14 s 30; 1994 No 104 [s 355](#DLM338139)
+
+<details><summary>Amendment history</summary>
+
+- Section 385B: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+### Liability for pollution from marine structures and operations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5692716"></a>
+
+#### 385C Liability for pollution damage from marine structures and operations
+
+(1) Subject to [sections 385D](#DLM5692707) and [385E](#DLM5692709) and [Part 7](#DLM335788), the owner of a marine structure or the person in charge of a marine operation is liable in damages, including goods and services tax (if any), for—
+
+- (a) all pollution damage in New Zealand or the internal waters of New Zealand or New Zealand continental waters or the beds below those internal or continental waters caused by—
+  - (i) a harmful substance that is discharged or escapes from that structure or operation; or
+  - (ii) any waste or other matter that is dumped from that structure or operation; and
+- (b) the costs reasonably incurred for any reasonable preventive measures taken by the Crown (or marine agency) to eliminate or reduce a grave and imminent threat that a harmful substance may be discharged or escape from that structure or operation into the internal waters of New Zealand or into New Zealand continental waters or on to the beds below those internal or continental waters.
+
+(2) The recovery of costs by the Crown (or marine agency) under [section 385B(1)](#DLM5692713) does not preclude a claim for costs under subsection (1) if that claim relates to matters that are different from the matters for which costs were recovered under section 385B(1).
+
+1994 No 104 [s 356](#DLM338143)
+
+<details><summary>Amendment history</summary>
+
+- Section 385C: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5692707"></a>
+
+#### 385D Liability for unattributable pollution damage from marine structures and operations
+
+(1) Where the owner of a marine structure or the person in charge of any marine operations is liable in damages for pollution damage under [section 385C](#DLM5692716), but the pollution damage for which that owner or person in charge is liable cannot reasonably be separated from the pollution damage for which any other owner of a marine structure or person in charge of any marine operations, or both, is liable under section 385C, each of the owners and persons in charge is liable, jointly and severally with the others, for the whole of the pollution damage for which the owners and persons in charge together would be liable under section 385C.
+
+(2) Any liability under subsection (1) is subject to the provisions of [section 385E](#DLM5692709).
+
+1994 No 104 [s 357](#DLM338145)
+
+<details><summary>Amendment history</summary>
+
+- Section 385D: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5692709"></a>
+
+#### 385E Defences in respect of liability for pollution damage from marine structures and operations
+
+(1) The owner of a marine structure, or the person in charge of any marine operations, is not liable under [section 385B](#DLM5692713), [385C](#DLM5692716), or [385D](#DLM5692707) if the owner or person in charge, as the case may be, proves that the discharge or escape, or the grave and imminent threat of the discharge or escape, or dumping—
+
+- (a) resulted from an act of war, hostilities, civil war, insurrection, or a natural phenomenon of an exceptional, inevitable, and irresistible character; or
+- (b) was wholly caused by the act or omission of a third person, other than the employee or agent of the owner or the person in charge, as the case may be, with intent to cause damage; or
+- (c) was wholly caused by the negligence or other wrongful act of any government or other authority, or of any person, responsible for the maintenance of lights or other navigational aids in the performance of its functions in relation to those lights or aids.
+
+(2) The owner of a marine structure and the person in charge of marine operations is not liable to a claimant under [section 385B](#DLM5692713), [385C](#DLM5692716), or [385D](#DLM5692707) if it is proved that the discharge or escape, or the grave and imminent threat of the discharge or escape, was wholly caused by the act or omission of that claimant, or the employee or agent of that claimant, with intent to cause damage, or was wholly caused by the negligence of that claimant or the employee or agent of that claimant.
+
+1974 No 14 s 33(2), (3); 1994 No 104 [s 358](#DLM338146)
+
+<details><summary>Amendment history</summary>
+
+- Section 385E: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5693042"></a>
+
+#### 385F Reduction of liability of owner of marine structure or person in charge of marine operations where contributory negligence
+
+(1) A court may reduce to such extent as it thinks just and equitable, the damages for which the owner of a marine structure, or the person in charge of any marine operations, is liable to a claimant under [section 385C](#DLM5692716) or [385D](#DLM5692707) if it is proved that the pollution damage suffered by that claimant was partly caused either by the act or omission of that claimant with intent to cause damage or by the negligence of that claimant.
+
+(2) For the purposes of subsection (1), **claimant** includes any employee or agent of the claimant.
+
+1974 No 14 s 33(4); 1994 No 104 [s 359](#DLM338153)
+
+<details><summary>Amendment history</summary>
+
+- Section 385F: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5693044"></a>
+
+#### 385G Proceedings against third parties in respect of pollution damage from marine structures or operations
+
+Where the owner of a marine structure or the person in charge of any marine operations avoids liability in damages for pollution damage under [section 385C](#DLM5692716) or [385D](#DLM5692707) by proving any of the matters specified in [section 385E(1)(b) or (c)](#DLM5692709), proceedings for pollution damage may be brought under this section against the person specified in section 385E(1)(b) or (c) who has caused the discharge, escape, or dumping of a harmful substance or waste or other matter, as the case may be.
+
+1974 No 14 s 40(2); 1994 No 104 [s 360](#DLM338155)
+
+<details><summary>Amendment history</summary>
+
+- Section 385G: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5692741"></a>
+
+#### 385H Regulated offshore installations to have certificates of insurance
+
+(1) A current certificate of insurance issued, recognised, or accepted by the Director under [section 270](#DLM337601) or [271](#DLM337602) is required to be for the time being in force in respect of every regulated offshore installation.
+
+(2) The Director may, in accordance with [section 270](#DLM337601) or [271](#DLM337602), as the case may require, issue, recognise, or accept certificates of insurance in respect of a regulated offshore installation.
+
+1994 No 104 [ss 363](#DLM338160), [364](#DLM338163)
+
+<details><summary>Amendment history</summary>
+
+- Section 385H: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5693047"></a>
+
+#### 385I Production of certificate of insurance
+
+The person in charge of a regulated offshore installation must produce any certificate of insurance required by [section 385H](#DLM5692741) on demand if requested by a harbourmaster, any officer of Customs, or the Director.
+
+1974 No 14 s 37(6); 1994 No 104 [s 365](#DLM338164)
+
+<details><summary>Amendment history</summary>
+
+- Section 385I: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5693049"></a>
+
+#### 385J Rights of third parties against insurers of regulated offshore installations
+
+(1) Where the owner of a regulated offshore installation is alleged to have incurred liability under any of [sections 385B](#DLM5692713), [385C](#DLM5692716), and [385D](#DLM5692707), or all of those sections, as the case may be, proceedings to enforce a claim in respect of that liability may be brought against any person (in this section, the **insurer**) providing insurance or other financial security for the owner’s liability for pollution damage to which any certificate of insurance referred to in [section 385H](#DLM5692741) relates.
+
+(2) In proceedings brought against the insurer under this section, it is a defence, in addition to any defence under this Act affecting the owner’s liability, for the insurer to prove that the discharge or escape of a harmful substance, or the dumping of waste or other matter, giving rise to liability resulted from the wilful misconduct of the owner of the regulated offshore installation, but the insurer is not entitled to invoke any other defence that the insurer might have been entitled to invoke in any proceedings brought against the insurer by that owner.
+
+(3) Nothing in this section prejudices any claim, or the enforcement of any claim, by any person against the owner of a regulated offshore installation in respect of pollution damage.
+
+1974 No 14 s 39; 1994 No 104 [s 366](#DLM338165)
+
+<details><summary>Amendment history</summary>
+
+- Section 385J: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5693051"></a>
+
+#### 385K Offence
+
+The owner and person in charge of a regulated offshore installation each commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine of $200,000 if, without reasonable excuse, a current certificate of insurance issued under the marine protection rules is not for the time being in force in respect of the regulated offshore installation.
+
+1994 No 104 [s 367(3)](#DLM338166)
+
+<details><summary>Amendment history</summary>
+
+- Section 385K: inserted, on 23 October 2013, by [section 62](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698910) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 <a id="DLM338332"></a>
 
 ## Part 27 Making of marine protection rules and regulations and taking of other measures to protect marine environment
@@ -7615,13 +9756,19 @@ Where any person has received compensation from the International Oil Pollution 
 
 (3) The requirements, standards, and application procedure for each marine protection document and the maximum period for which each document may be issued or recognised, as the case may be, shall be prescribed by the marine protection rules.
 
-(4) The marine protection rules may specify the requirements and criteria that must be satisfied in respect of the relevant insurance policy, bond, or other form of financial security for the Director to issue a certificate of insurance under [section 363](#DLM338160) or [section 364](#DLM338163).
+(4) The marine protection rules may specify the requirements and criteria that must be satisfied in respect of the relevant insurance policy, bond, or other form of financial security for the Director to issue a certificate of insurance under [section 363](#DLM338160) or [385H](#DLM5692741).
 
 (5) Subject to any marine protection rules, a marine protection document may be issued or a document may be recognised as a marine protection document, as the case may be, by the Director for such specified period and subject to such conditions as the Director considers appropriate in each particular case.
 
 (6) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 387(4): amended, on 23 October 2013, by [section 63](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698939) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM338336"></a>
 
@@ -7632,6 +9779,7 @@ The Minister may from time to time make marine protection rules for all or any o
 - (a) specifying the substances that are harmful substances for the purposes of [section 225](#DLM337265):
 - (b) specifying the substances that are noxious liquid substances for the purposes of [section 225](#DLM337265):
 - (c) specifying the substances that are not to be noxious liquid substances for the purposes of [section 225](#DLM337265):
+- (ca) specifying the substances that are hazardous substances other than oil for the purposes of [section 247](#DLM337316):
 - (d) specifying things and substances that are to be included as marine protection products for the purposes of [section 225](#DLM337265):
 - (e) prescribing requirements for the design and construction of ships and other real or personal property for which a marine protection document is required:
 - (f) prescribing areas of ships where harmful substances, or any specified harmful substance, or ballast water, may not be held:
@@ -7651,6 +9799,12 @@ The Minister may from time to time make marine protection rules for all or any o
 - (k) prescribing shipping exclusion zones and navigation and shipping lanes within the territorial sea of New Zealand:
 - (l) prescribing the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in New Zealand continental waters:
 - (m) prescribing the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships.
+
+<details><summary>Amendment history</summary>
+
+- Section 388(ca): inserted, on 23 October 2013, by [section 64](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698940) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM338337"></a>
 
@@ -7681,12 +9835,41 @@ The Minister may from time to time make marine protection rules for all or any o
   - (i) shipboard or site marine oil spill contingency plans:
   - (ii) regional marine oil spill contingency plans:
 - (b) specifying the qualifications to be held by on-scene commanders, or any class of on-scene commander:
-- (c) specifying the form and contents of the certificate to be issued by the Director under [section 363](#DLM338160) or [section 364](#DLM338163):
+- (c) specifying the form and contents of the certificate to be issued by the Director under [section 363](#DLM338160) or [385H](#DLM5692741):
 - (d) specifying the manner in which any notice, notification, or instruction under this Act, or any regulation or marine protection rules made under this Act, may be given by the Director:
 - (e) requiring the Director to notify any person or persons in respect of any action taken by the Director under this Act or any regulations or marine protection rules made under this Act and, in particular, requiring the Director to comply with any obligations to notify any persons under any international conventions binding on New Zealand:
 - (f) prescribing or providing for such matters as may be necessary to enable New Zealand to become a party to any international convention, protocol, or agreement relating to protection of the marine environment.
 
-(2) The Minister may from time to time make marine protection rules to provide for such other matters as are contemplated by or necessary for giving full effect to the provisions of [Parts 18 to 26](#DLM336953) and for the due administration thereof.
+(2) The Minister may from time to time make marine protection rules to provide for such other matters as are contemplated by or necessary for giving full effect to the provisions of [Parts 18 to 26A](#DLM336953) and for the due administration thereof.
+
+<details><summary>Amendment history</summary>
+
+- Section 390(1)(c): amended, on 23 October 2013, by [section 65(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698941) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 390(2): amended, on 23 October 2013, by [section 65(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698941) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5693057"></a>
+
+#### 390A Power of Governor-General to make marine protection rules
+
+(1) The Governor-General may, by Order in Council, on the recommendation of the Minister, make marine protection rules for any purpose for which the Minister may make marine protection rules under this Part.
+
+(2) An Order in Council made under subsection (1)—
+
+- (a) is a regulation or an instrument for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); but
+- (b) is not a regulation or an instrument for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+(3) To avoid doubt,—
+
+- (a) the Governor-General may amend or revoke any marine protection rule made by the Minister (as if the Governor-General had made the rule):
+- (b) the Minister may amend or revoke any marine protection rule made by the Governor-General (as if the Minister had made the rule).
+
+<details><summary>Amendment history</summary>
+
+- Section 390A: inserted, on 23 October 2013, by [section 66](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698942) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM338339"></a>
 
@@ -7774,12 +9957,13 @@ The provisions of [sections 446 to 452](#DLM338864) apply in relation to marine 
 
 (2) The Director shall not grant an exemption under subsection (1) unless he or she is satisfied in the circumstances of each case that—
 
-- (a) the granting of the exemption will not breach New Zealand’s obligations under any marine protection convention; and
+- (a) the granting of the exemption will not breach New Zealand’s obligations under any convention; and
 - (b) either—
   - (i) the requirement has been substantially complied with and that further compliance is unnecessary; or
   - (ii) the action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
   - (iii) the prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
   - (iv) events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case; and
+- (ba) the risk to safety will not be significantly increased by the granting of the exemption; and
 - (c) the risk of harm to the marine environment will not be significantly increased by the granting of the exemption.
 
 (3) The number and nature of exemptions granted under subsection (1) shall be notified as soon as practicable in the *Gazette*.
@@ -7787,6 +9971,13 @@ The provisions of [sections 446 to 452](#DLM338864) apply in relation to marine 
 (4) Nothing in this section shall apply in any case where any marine protection rule specifically provides that no exemptions are to be granted.
 
 1990 No 98 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 395(2)(a): amended, on 23 October 2013, by [section 67(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698944) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 395(2)(ba): inserted, on 23 October 2013, by [section 67(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698944) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM338349"></a>
 
@@ -7965,15 +10156,22 @@ Every person commits an offence who contravenes any provision of this Act or of 
 
 <a id="DLM338363"></a>
 
-#### 406 Communicating false or insufficient information
+#### 406 Communicating fraudulent, misleading, or false information
 
 Every person commits an offence who,—
 
-- (a) by any means, provides to the Authority or to the Director information relevant to the Authority’s or the Director’s exercise of powers under this Act, or under regulations or rules made under this Act, knowing the information to be false; or
+- (a) by any means, provides to the Authority or to the Director information relevant to the Authority’s or the Director’s exercise of powers under this Act, or under regulations or rules made under this Act, knowing the information to be fraudulent, misleading, or false; or
 - (b) being an applicant for a maritime document, or a marine protection document, or an applicant for recognition of a document as a maritime document or a marine protection document, fails, without reasonable excuse, to provide to the Authority or the Director information known to that person which is relevant to the Authority’s or the Director’s exercise of powers under this Act, or under regulations or rules made under this Act; or
 - (c) being the holder of a maritime document, or the holder of a document recognised as a maritime document, fails, without reasonable excuse, to provide to the Authority or the Director information known to that person which is relevant to the condition specified in [section 41(5)](#DLM335706).
 
 1990 No 98 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 406 heading: amended, on 23 October 2013, by [section 68(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698945) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 406(a): amended, on 23 October 2013, by [section 68(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698945) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM338364"></a>
 
@@ -7991,14 +10189,16 @@ Every person commits an offence who,—
 
 (3) Every person who commits an offence against [section 406](#DLM338363) is liable on conviction,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $5,000:
-- (b) in the case of a body corporate, to a fine not exceeding $30,000.
+- (a) in the case of an individual, to imprisonment for a term not exceeding 12 months or to a fine not exceeding $10,000:
+- (b) in the case of a body corporate, to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 407(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 407(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 407(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 407(3)(a): amended, on 23 October 2013, by [section 69(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698946) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 407(3)(b): amended, on 23 October 2013, by [section 69(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698946) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -8020,11 +10220,17 @@ Every person commits an offence who,—
 
 #### 409 Additional penalty for offence involving commercial gain
 
-(1) In addition to any other penalty the court may impose under this Act, the court may, on convicting any person of an offence against [section 64](#DLM335757) or [section 65](#DLM335758) or [section 68](#DLM335764) or [section 70](#DLM335768) or [section 237](#DLM337302) or [section 238](#DLM337303) or [section 263](#DLM337388) or [section 264](#DLM337389) or [section 277](#DLM337610) or [section 278](#DLM337612) or [section 400](#DLM338354), order that person to pay an amount not exceeding 3 times the value of any commercial gain resulting from the commission of that offence if the court is satisfied that the offence was committed in the course of producing a commercial gain.
+(1) In addition to any other penalty the court may impose under this Act, the court may, on convicting any person of an offence against [section 33F](#DLM5689793), [33T](#DLM5691738), [33V](#DLM5691742), [64](#DLM335757), [65](#DLM335758), [67A](#DLM5690346), [67B](#DLM5690348), [68](#DLM335764), [69A](#DLM5690354), [69B](#DLM5690355), [70](#DLM335768), [237](#DLM337302), [238](#DLM337303), [263](#DLM337388), [264](#DLM337389), [277](#DLM337610), [278](#DLM337612), or [400](#DLM338354), order that person to pay an amount not exceeding 3 times the value of any commercial gain resulting from the commission of that offence if the court is satisfied that the offence was committed in the course of producing a commercial gain.
 
 (2) For the purpose of subsection (1), the value of any gain shall be assessed by the court, and any amount ordered to be paid shall be recoverable in the same manner as a fine.
 
 1990 No 98 [s 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 409(1): amended, on 23 October 2013, by [section 70](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698947) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM338368"></a>
 
@@ -8053,15 +10259,17 @@ Every person commits an offence who,—
 
 #### 411 Limitation of proceedings
 
-(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 6 months after the date on which the offence was committed.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the offence was committed.
 
-(2) The period of 6 months does not run while the person charged is beyond the limits and territorial sea of New Zealand.
+(2) The period of 12 months does not run while the person charged is beyond the limits and territorial sea of New Zealand.
 
 (3) Subsection (1) is subject to subsection (2) and to any special provisions of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 411: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 411(1): amended, on 23 October 2013, by [section 71](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698948) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 411(2): amended, on 23 October 2013, by [section 71](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698948) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -8241,9 +10449,12 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 #### 423 Infringement notices
 
-(1) Where the Director, or any person duly authorised by the Director, observes a person committing an infringement offence or has reasonable cause to believe such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be issued to that person by the Director or the authorised person.
+(1) The Director, any person duly authorised by the Director, any harbourmaster, or any enforcement officer appointed under [section 33G](#DLM5691707), may issue an infringement notice to any person if he or she—
 
-(1A) An infringement notice for an infringement offence against [section 200B](#DLM336908) may be issued by the Director, a person duly authorised by the Director, a constable, or a person duly authorised by the regional council or other local authority in whose region or district the offence was committed.
+- (a) observes the person committing an infringement offence; or
+- (b) has reasonable cause to believe the person is committing or has committed an infringement offence.
+
+(1A) An infringement notice for an infringement offence against [section 200B](#DLM336908) may be issued by the Director, a person duly authorised by the Director, a constable, a harbourmaster, or a person duly authorised by the regional council or other local authority in whose region or district the offence was committed.
 
 (2) An infringement notice may be served—
 
@@ -8272,7 +10483,9 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 <details><summary>Amendment history</summary>
 
+- Section 423(1): replaced, on 23 October 2013, by [section 72(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698949) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 423(1A): inserted, on 19 December 1998, by [section 6](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18081) of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 423(1A): amended, on 23 October 2013, by [section 72(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698949) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 423(1A): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 423(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -8302,8 +10515,8 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 - (a) hear all evidence tendered and representations made by or on behalf of any party to the appeal, whether or not that evidence would be otherwise admissible in that court; and
 - (b) either—
-  - (i) confirm, reverse, or modify the decision appealed against, and make such orders and give such directions to the Authority or the Director, as the case may require, as may be necessary to give effect to the court’s decision; or
-  - (ii) refer the matter back to the Authority or the Director, as the case may require, with directions to reconsider the whole or any specified part of the matter.
+  - (i) confirm, reverse, or modify the decision appealed against, and make such orders and give such directions to the Authority, the Director, or the harbourmaster, as the case may require, as may be necessary to give effect to the court’s decision; or
+  - (ii) refer the matter back to the Authority, the Director, or the harbourmaster, as the case may require, with directions to reconsider the whole or any specified part of the matter.
 
 (3) Any appeal under this section shall be by way of rehearing.
 
@@ -8313,15 +10526,29 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 1990 No 98 [s 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 425(2)(b)(i): amended, on 23 October 2013, by [section 73](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039331) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 425(2)(b)(ii): amended, on 23 October 2013, by [section 73](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039331) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
 <a id="DLM338391"></a>
 
-#### 426 Decision of Director to continue in force pending appeal
+#### 426 Decision of Director or harbourmaster to continue in force pending appeal
 
-(1) Every decision of the Director that is appealed against under [section 52](#DLM335730) or [section 424](#DLM338389) shall continue in force pending the determination of the appeal, and no person shall be excused from complying with any of the provisions of the Act or the decision on the ground that any appeal is pending.
+(1) Every decision of the Director or the harbourmaster that is appealed against under [section 52](#DLM335730) or [section 424](#DLM338389) shall continue in force pending the determination of the appeal, and no person shall be excused from complying with any of the provisions of the Act or the decision on the ground that any appeal is pending.
 
 (2) Notwithstanding that any appeal under [section 52](#DLM335730) or [section 424](#DLM338389) may have been determined in favour of the appellant, the Director may, subject to the same right of appeal, refuse to grant, revoke, suspend, disqualify, or otherwise deal with in accordance with the provisions of this Act any maritime document or marine protection document or any permit, any person to which or to whom the appeal related, or any maritime document or marine protection document or any permit or approval granted or restored in compliance with the decision of the District Court on the appeal, on any sufficient grounds supported by facts or evidence discovered since the hearing of the appeal.
 
 1990 No 98 [s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 426 heading: amended, on 23 October 2013, by [section 74(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039332) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 426(1): amended, on 23 October 2013, by [section 74(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039332) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM338392"></a>
 
@@ -8363,7 +10590,7 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 #### 429 Maritime New Zealand continued
 
-(1) There shall continue to be an authority to be known as the Maritime New Zealand.
+(1) There shall continue to be an authority known as Maritime New Zealand.
 
 (2) The Authority is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
@@ -8390,6 +10617,7 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 <details><summary>Amendment history</summary>
 
 - Section 429 heading: amended, on 1 July 2005, by [section 11(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 429(1): amended, on 23 October 2013, by [section 75](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039333) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 429(1): amended, on 1 July 2005, by [section 11(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 429(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 429(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -8820,12 +11048,41 @@ whether the direction has been given or the appointment has been made before the
 - (a) specify the persons by whom, and to whom, any fees or charges, or both, are payable:
 - (b) prescribe, or provide for the fixing of, additional fees or charges, or both, for services or work carried out outside normal working hours, at weekends, or on statutory holidays:
 - (c) prescribe, or provide for the fixing of, charges for reimbursement of travelling time, accommodation and other expenses:
-- (d) providing for the refund, waiver, or rebate or enabling the refund, waiver, or rebate, of any fee or charge, or both:
-- (e) fixing, or enabling the fixing, of a date by which any fee or charge is to be paid:
-- (f) providing, or enabling the fixing of, a discount for early payment of any fee or charge as a penalty for late payment, or both:
-- (g) prescribing any returns, and the conditions relating to such returns, to be made by persons by whom any fees or charges are payable.
+- (d) provide for the refund, waiver, or rebate or enable the refund, waiver, or rebate, of any fee or charge, or both:
+- (e) fix, or allow the fixing, of a date by which any fee or charge is to be paid:
+- (f) provide for, or allow the fixing of, a discount for early payment of any fee or charge as a penalty for late payment, or both:
+- (g) prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees or charges are payable.
 
 1990 No 98 [s 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 445(3)(d): amended, on 23 October 2013, by [section 76(1)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698950) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)(d): amended, on 23 October 2013, by [section 76(1)(b)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698950) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)(e): amended, on 23 October 2013, by [section 76(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698950) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)(f): amended, on 23 October 2013, by [section 76(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698950) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)(g): amended, on 23 October 2013, by [section 76(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698950) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+<a id="DLM5693310"></a>
+
+#### 445A Text of certain marine protection conventions
+
+The Governor-General may by Order in Council—
+
+- (a) set out the English texts of the following agreements as adopted by New Zealand:
+  - (i) International Convention on Civil Liability for Bunker Oil Pollution Damage done at London on 23 March 2001 (**Bunker Oil Convention**):
+  - (ii) International Convention on Civil Liability for Oil Pollution Damage done at Brussels on 29 November 1969 (**CLC Convention**):
+  - (iii) International Convention Relating to Intervention on the High Seas in Cases of Oil Pollution Casualties done at Brussels on 29 November 1969 (**Intervention Convention**):
+  - (iv) Protocol Relating to Intervention on the High Seas in Cases of Pollution by Substances other than Oil done at London on 2 November 1973 (**Intervention Protocol**):
+- (b) keep the texts of those agreements up to date.
+
+<details><summary>Amendment history</summary>
+
+- Section 445A: inserted, on 23 October 2013, by [section 77](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698951) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 ### Provisions in respect of rules under this Act
 
@@ -8835,7 +11092,7 @@ whether the direction has been given or the appointment has been made before the
 
 Before making any rule under this Act, the Minister shall—
 
-- (a) publish a notice of his or her intention to make the rule in each of the daily newspapers published in Auckland, Wellington, Christchurch, and Dunedin, respectively, and publish the notice in the *Gazette*; and
+- (a) publish a notice of his or her intention to make the rule in the *Gazette*, and any other media the Minister considers appropriate; and
 - (b) give interested persons a reasonable time, which shall be specified in the notice published under paragraph (a), to make submissions on the proposal; and
 - (c) consult with such persons, representative groups within the maritime industry or elsewhere, government departments, Crown entities, and in the case of rules made under [Part 4](#DLM335683) (to the extent that the rules relate to pilotage or harbourmasters) or [Part 27](#DLM338332) with such regional councils or other local authorities, as the Minister in each case considers appropriate.
 
@@ -8843,7 +11100,20 @@ Before making any rule under this Act, the Minister shall—
 
 <details><summary>Amendment history</summary>
 
+- Section 446(a): replaced, on 23 October 2013, by [section 78](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698957) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 446(c): amended, on 9 June 1999, by [section 35](../1999/68-maritime-transport-amendment-act-1999.md#DLM30588) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+
+</details>
+
+<a id="DLM5693317"></a>
+
+#### 446A Procedure for making of rules by Governor-General
+
+Before recommending the making of any rule under this Act by the Governor-General, the Minister must have regard to the matters set out in [section 39(2)](#DLM335699).
+
+<details><summary>Amendment history</summary>
+
+- Section 446A: inserted, on 23 October 2013, by [section 79](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698958) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -8861,17 +11131,24 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 (1) Every rule made under this Act shall—
 
-- (a) be signed by the Minister if made by the Minister, or be signed by the Director if made by the Director; and
+- (a) be signed by the Minister, Governor-General, or Director (as appropriate); and
 - (b) contain a statement specifying the objective of the rule and the extent of any consultation under this Act; and
 - (c) set out fully the requirements of the rule, except where by reason of size or length certain information is incorporated in the rule by reference under [section 452](#DLM338874).
 
 (2) Subject to [section 449](#DLM338868), notice of the making of a rule under this Act shall be given in the *Gazette* and the rule shall be made available by the Authority for purchase by members of the public at a reasonable price, and the notification shall specify a place where the rule is available for inspection free of charge and for purchase.
 
-(3) Every rule made under this Act by the Minister shall come into force on the 28th day after notice of its making has been given in the *Gazette* or on such later date as may be specified in the rule.
+(3) *\[Repealed\]*
 
 (4) Subject to [section 449](#DLM338868), every rule made under [section 37](#DLM335696) or [section 391](#DLM338339) by the Director shall come into force on the date of its notification in the *Gazette*.
 
 1990 No 98 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 448(1)(a): replaced, on 23 October 2013, by [section 80(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698960) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 448(3): repealed, on 23 October 2013, by [section 80(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698960) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 <a id="DLM338868"></a>
 
@@ -8897,17 +11174,28 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 #### 451 Further general provisions in respect of rules
 
-(1) Any rules made under this Act may be made so that different rules shall apply with respect to different classes of persons, organisations, ships, offshore installations, pipelines, maritime products, maritime related services, marine protection products, or of any other real or personal property, or with respect to the same class of person, organisation, ship, offshore installation, pipeline, maritime product, maritime related service, marine protection product, or of any other property or item in different circumstances.
+(1) Any rules made under this Act may be made so that different rules shall apply with respect to different classes of persons, organisations, ships, offshore installations, pipelines, maritime products, maritime-related services, marine protection products, or of any other real or personal property, or with respect to the same class of person, organisation, ship, offshore installation, pipeline, maritime product, maritime-related service, marine protection product, or of any other property or item in different circumstances.
 
-(2) Any rule made under this Act may apply generally throughout New Zealand, New Zealand waters, or New Zealand continental waters (as defined in [section 222(1)](#DLM336955)) or within any specified part or parts of New Zealand, New Zealand waters, or New Zealand continental waters.
+(2) Any rule made under this Act may apply—
+
+- (a) generally throughout New Zealand, New Zealand waters, or New Zealand continental waters (as defined in [section 222(1)](#DLM336955)):
+- (b) within any specified part or parts of New Zealand, New Zealand waters, or New Zealand continental waters:
+- (c) in respect of New Zealand ships, wherever they may be.
+
+(2A) Except as otherwise expressly provided, where a rule applies to ships, it applies to New Zealand ships wherever they may be.
 
 (3) The commencement of any rule may be wholly suspended until it is applied by the Minister by notice in the *Gazette*.
 
-(4) No rule made under this Act shall be invalid because it confers any discretion upon, or allows any matter to be determined or approved by the Authority, the Director, a regional council, or any other person, or allows the Authority, the Director, a regional council, or any other person to impose requirements as to the performance of any activities.
+(4) A rule made under this Act may—
+
+- (a) require or provide for a matter to be determined, undertaken, or approved by the Authority, the Director, or any other person; and
+- (b) empower the Agency, the Director, or any other person to impose requirements or conditions as to the performance of an activity or activities.
 
 (5) No breach of any rule made under this Act shall constitute an offence against this Act unless that offence is prescribed in regulations made under this Act or is expressly specified by this Act to be an offence against this Act.
 
-(6) A rule made under this Act is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5A) A rule made by the Governor-General under this Act is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+(6) Any other rule made under this Act is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 (7) So far as the bylaws of any local authority are inconsistent with or repugnant to any rule in force in the same locality, the bylaws shall be construed subject to the rule.
 
@@ -8917,32 +11205,68 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 <details><summary>Amendment history</summary>
 
-- Section 451(4): amended, on 9 June 1999, by [section 36(1)(a)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30589) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 451(4): amended, on 9 June 1999, by [section 36(1)(b)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30589) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 451(1): amended, on 23 October 2013, by [section 81(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 451(2): replaced, on 23 October 2013, by [section 81(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 451(2A): inserted, on 23 October 2013, by [section 81(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 451(4): replaced, on 23 October 2013, by [section 81(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(5): amended, on 9 June 1999, by [section 36(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30589) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 451(5A): inserted, on 23 October 2013, by [section 81(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 451(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 451(6): amended, on 23 October 2013, by [section 81(5)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698961) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
 <a id="DLM338874"></a>
 
-#### 452 Incorporation in rules of material by reference
+#### 452 Incorporation by reference
 
-(1) The following may be incorporated by reference into a rule made under this Act:
+(1) The following, whether in written or electronic form, may be incorporated by reference in a rule made by the Minister, the Governor-General, or the Director:
 
-- (a) standards, requirements, or recommended practices of international or national organisations:
+- (a) standards, requirements, or recommended practices of an international or national organisation:
 - (b) standards, requirements, or rules in force in any other jurisdiction:
-- (c) standards, requirements, or rules, of any classification society or similar organisation:
-- (d) standards, requirements, or rules, of any maritime sporting or maritime recreational organisation:
-- (e) any other written material or document that, in the opinion of the Minister is too large or impractical to be printed as part of the rule.
+- (c) standards, requirements, or rules—
+  - (i) of any classification society or similar organisation; or
+  - (ii) of any maritime sporting or maritime recreational organisation; or
+  - (iii) of Standards New Zealand, or a body or organisation outside New Zealand that has functions corresponding to the functions of the New Zealand Standards Council; or
+  - (iv) of a specialist body or organisation:
+- (d) any other material or document that, in the opinion of the Minister or the Director, is too large or impractical to be printed as part of the rule.
 
-(2) Any material incorporated in a rule by reference under subsection (1) shall be deemed for all purposes to form part of the rule; and, unless otherwise provided in the rules, every amendment to any material so incorporated by reference that is made by the person or organisation originating the material shall, subject to subsection (4), be deemed to be part of the rule.
+(2) Material may be incorporated by reference in a rule—
 
-(3) The Director shall make available for inspection free of charge or purchase at a reasonable price, at such place or places as he or she shall from time to time appoint, copies of all material incorporated in a rule by reference under subsection (1) and copies of all amendments deemed to be part of any rule.
+- (a) in whole or in part; and
+- (b) with modifications, additions, or variations specified in the rule.
 
-(4) No amendment to any material incorporated in a rule by reference under subsection (1) shall have effect until it is made available for inspection or purchase in accordance with subsection (3).
+(3) A copy of any material incorporated by reference in rules, including any amendment to, or replacement of, the material, must be—
 
-1990 No 98 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1993 No 88 s 12
+- (a) certified as a correct copy of the material by the Minister or the Director (as the case may be); and
+- (b) retained by the Authority.
+
+(4) Any material incorporated in a rule by reference under subsection (1) is to be treated for all purposes as forming part of the rule; and, unless otherwise provided in the rules, every amendment to any material incorporated by reference under subsection (1) that is made by the person or organisation originating the material is, subject to subsections (5) and (6), to be treated as being a part of the rule.
+
+(5) All material incorporated by reference under subsection (1) or (2) must be made available at the offices of the Authority for inspection by the public free of charge.
+
+(6) The Authority must give notice in the *Gazette* and on the Authority's Internet site stating—
+
+- (a) that the material is incorporated in the rule and the date on which the rule was made; and
+- (b) that the material is available for inspection during working hours, free of charge; and
+- (c) the place where the material can be inspected; and
+- (d) that copies of the material can be purchased; and
+- (e) the place where, or the person from whom, the material can be purchased; and
+- (f) if copies of the material are available in other ways, the details of where or how the material can be accessed or obtained.
+
+(7) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+
+(8) Nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
+
+(9) Subsections (1) to (8) do not affect the application of [sections 22 to 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
+
+1990 No 98 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 452: replaced, on 23 October 2013, by [section 82](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698962) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
 
 ### Powers of entry
 
@@ -9270,11 +11594,23 @@ shall be deemed to be issued, recognised, or accepted, as the case may be, as a 
   - (ii) the Director may direct that the suspension be lifted, in which case section 52 no longer applies to that person:
   - (iii) if the Director does not lift the suspension under subparagraph (ii), section 52 continues to apply to that person and nothing in this paragraph affects the right of appeal conferred by that section.
 
+(9A) A person who is deemed to be suspended under subsection (9) may apply to the Director for a direction lifting the suspension on the ground that—
+
+- (a) the suspension under section 40A of the Shipping and Seamen Act 1952 is no longer relevant; or
+- (b) it would be unduly harsh that the person remain suspended under [section 43](#DLM335708) or [52](#DLM335730) of this Act.
+
+(9B) If an application is made under subsection (9A), the Director may—
+
+- (a) direct that the suspension be lifted, in which case [section 43](#DLM335708) or [52](#DLM335730) no longer applies to that person; or
+- (b) decline to lift the suspension, in which case [section 43](#DLM335708) or [52](#DLM335730) (including any relevant right of appeal) continues to apply to that person.
+
 (10) Notwithstanding the repeal of the Shipping and Seamen Act 1952 by [section 202(1)](#DLM336918), the Minister may exercise all the powers of the Minister under that Act in relation to money received under Part 2 of that Act prior to the commencement of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 468(9)(b): substituted, on 9 June 1999, by [section 37](../1999/68-maritime-transport-amendment-act-1999.md#DLM30590) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 468(9A): inserted, on 23 October 2013, by [section 83](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698963) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 468(9B): inserted, on 23 October 2013, by [section 83](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698963) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -11273,6 +13609,503 @@ CONSIDERING that the international publicizing and wide implementation of the Co
 
 </details>
 
+<a id="DLM5693344"></a>
+
+## Schedule 8 Convention on the Limitation of Liability for Maritime Claims (1976)
+
+[s 84](#DLM335790)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: inserted, on 23 October 2013, by [section 84](#DLM335790) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+THE STATES PARTIES TO THIS CONVENTION,
+
+HAVING RECOGNIZED the desirability of determining by agreement certain uniform rules relating to the limitation of liability for maritime claims,
+
+HAVE DECIDED to conclude a Convention for this purpose and have thereto agreed as follows:
+
+<a id="DLM5693347"></a>
+
+### Chapter I The Right of Limitation
+
+<a id="DLM5693348"></a>
+
+#### Article 1 Persons entitled to limit liability
+
+- (1.) Shipowners and salvors, as hereinafter defined, may limit their liability in accordance with the rules of this Convention for claims set out in Article 2.
+- (2.) The term “shipowner” shall mean the owner, charterer, manager and operator of a seagoing ship.
+- (3.) Salvor shall mean any person rendering services in direct connexion with salvage operations. Salvage operations shall also include operations referred to in Article 2, paragraph 1(d), (e) and (f).
+- (4.) If any claims set out in Article 2 are made against any person for whose act, neglect or default the shipowner or salvor is responsible, such person shall be entitled to avail himself of the limitation of liability provided for in this Convention.
+- (5.) In this Convention the liability of a shipowner shall include liability in an action brought against the vessel itself.
+- (6.) An insurer of liability for claims subject to limitation in accordance with the rules of this Convention shall be entitled to the benefits of this Convention to the same extent as the assured himself.
+- (7.) The act of invoking limitation of liability shall not constitute an admission of liability.
+
+<a id="DLM5693349"></a>
+
+#### Article 2 Claims subject to limitation
+
+- (1.) Subject to Articles 3 and 4 the following claims, whatever the basis of liability may be, shall be subject to limitation of liability:
+  - (a) claims in respect of loss of life or personal injury or loss of or damage to property (including damage to harbour works, basins and waterways and aids to navigation), occurring on board or in direct connexion with the operation of the ship or with salvage operations, and consequential loss resulting therefrom;
+  - (b) claims in respect of loss resulting from delay in the carriage by sea of cargo, passengers or their luggage;
+  - (c) claims in respect of other loss resulting from infringement of rights other than contractual rights, occurring in direct connexion with the operation of the ship or salvage operations;
+  - (d) claims in respect of the raising, removal, destruction or the rendering harmless of a ship which is sunk, wrecked, stranded or abandoned, including anything that is or has been on board such ship;
+  - (e) claims in respect of the removal, destruction or the rendering harmless of the cargo of the ship;
+  - (f) claims of a person other than the person liable in respect of measures taken in order to avert or minimize loss for which the person liable may limit his liability in accordance with this Convention, and further loss caused by such measures.
+- (2.) Claims set out in paragraph 1 shall be subject to limitation of liability even if brought by way of recourse or for indemnity under a contract or otherwise. However, claims set out under paragraph 1(d), (e) and (f) shall not be subject to limitation of liability to the extent that they relate to remuneration under a contract with the person liable.
+
+<a id="DLM5693350"></a>
+
+#### Article 3 Claims excepted from limitation
+
+The rules of this Convention shall not apply to:
+
+- (a) claims for salvage or contribution in general average;
+- (b) claims for oil pollution damage within the meaning of the International Convention on Civil Liability for Oil Pollution Damage, dated 29 November 1969 or of any amendment or Protocol thereto which is in force;
+- (c) claims subject to any international convention or national legislation governing or prohibiting limitation of liability for nuclear damage;
+- (d) claims against the shipowner of a nuclear ship for nuclear damage;
+- (e) claims by servants of the shipowner or salvor whose duties are connected with the ship or the salvage operations, including claims of their heirs, dependants or other persons entitled to make such claims, if under the law governing the contract of service between the shipowner or salvor and such servants the shipowner or salvor is not entitled to limit his liability in respect of such claims, or if he is by such law only permitted to limit his liability to an amount greater than that provided for in Article 6.
+
+<a id="DLM5693351"></a>
+
+#### Article 4 Conduct barring limitation
+
+A person liable shall not be entitled to limit his liability if it is proved that the loss resulted from his personal act or omission, committed with the intent to cause such loss, or recklessly and with knowledge that such loss would probably result.
+
+<a id="DLM5693352"></a>
+
+#### Article 5 Counterclaims
+
+Where a person entitled to limitation of liability under the rules of this Convention has a claim against the claimant arising out of the same occurrence, their respective claims shall be set off against each other and the provisions of this Convention shall only apply to the balance, if any.
+
+<a id="DLM5693353"></a>
+
+### Chapter II Limits of Liability
+
+<a id="DLM5693354"></a>
+
+#### Article 6 The general limits
+
+- (1.) The limits of liability for claims other than those mentioned in Article 7, arising on any distinct occasion, shall be calculated as follows:
+  - (a) in respect of claims for loss of life or personal injury,
+    - (i) 333,000 Units of Account for a ship with a tonnage not exceeding 500 tons,
+    - (ii) for a ship with a tonnage in excess thereof, the following amount in addition to that mentioned in (i):
+      - for each ton from 501 to 3,000 tons, 500 Units of Account;
+      - for each ton from 3,001 to 30,000 tons, 333 Units of Account;
+      - for each ton from 30,001 to 70,000 tons, 250 Units of Account; and
+      - for each ton in excess of 70,000 tons, 167 Units of Account,
+  - (b) in respect of any other claims,
+    - (i) 167,000 Units of Account for a ship with a tonnage not exceeding 500 tons,
+    - (ii) for a ship with a tonnage in excess thereof the following amount in addition to that mentioned in (i):
+      - for each ton from 501 to 30,000 tons, 167 Units of Account;
+      - for each ton from 30,001 to 70,000 tons, 125 Units of Account; and
+      - for each ton in excess of 70,000 tons, 83 Units of Account.
+- (2.) Where the amount calculated in accordance with paragraph 1(a) is insufficient to pay the claims mentioned therein in full, the amount calculated in accordance with paragraph 1(b) shall be available for payment of the unpaid balance of claims under paragraph 1(a) and such unpaid balance shall rank rateably with claims mentioned under paragraph 1(b).
+- (3.) However, without prejudice to the right of claims for loss of life or personal injury according to paragraph 2, a State Party may provide in its national law that claims in respect of damage to harbour works, basins and waterways and aids to navigation shall have such priority over other claims under paragraph 1(b) as is provided by that law.
+- (4.) The limits of liability for any salvor not operating from any ship or for any salvor operating solely on the ship to, or in respect of which he is rendering salvage services, shall be calculated according to a tonnage of 1,500 tons.
+- (5.) For the purpose of this Convention the ship's tonnage shall be the gross tonnage calculated in accordance with the tonnage measurement rules contained in Annex I of the International Convention on Tonnage Measurement of Ships, 1969.
+
+<a id="DLM5693355"></a>
+
+#### Article 7 The limit for passenger claims
+
+- (1.) In respect of claims arising on any distinct occasion for loss of life or personal injury to passengers of a ship, the limit of liability of the shipowner thereof shall be an amount of 46,666 Units of Account multiplied by the number of passengers which the ship is authorized to carry according to the ship's certificate, but not exceeding 25 million Units of Account.
+- (2.) For the purpose of this Article “claims for loss of life or personal injury to passengers of a ship” shall mean any such claims brought by or on behalf of any person carried in that ship:
+  - (a) under a contract of passenger carriage, or
+  - (b) who, with the consent of the carrier, is accompanying a vehicle or live animals which are covered by a contract for the carriage of goods.
+
+<a id="DLM5693356"></a>
+
+#### Article 8 Unit of Account
+
+- (1.) The Unit of Account referred to in Articles 6 and 7 is the Special Drawing Right as defined by the International Monetary Fund. The amounts mentioned in Articles 6 and 7 shall be converted into the national currency of the State in which limitation is sought, according to the value of that currency at the date the limitation fund shall have been constituted, payment is made, or security is given which under the law of that State is equivalent to such payment. The value of a national currency in terms of the Special Drawing Right, of a State Party which is a member of the International Monetary Fund, shall be calculated in accordance with the method of valuation applied by the International Monetary Fund in effect at the date in question for its operations and transactions. The value of a national currency in terms of the Special Drawing Right, of a State Party which is not a member of the International Monetary Fund, shall be calculated in a manner determined by that State Party.
+- (2.) Nevertheless, those States which are not members of the International Monetary Fund and whose law does not permit the application of the provisions of paragraph 1 may, at the time of signature without reservation as to ratification, acceptance or approval or at the time of ratification, acceptance, approval or accession or at any time thereafter, declare that the limits of liability provided for in this Convention to be applied in their territories shall be fixed as follows:
+  - (a) in respect of Article 6, paragraph 1(a) at an amount of:
+    - (i) 5 million monetary units for a ship with a tonnage not exceeding 500 tons,
+    - (ii) for a ship with a tonnage in excess thereof, the following amount in addition to that mentioned in (i):
+      - for each ton from 501 to 3,000 tons, 7,500 monetary units;
+      - for each ton from 3,001 to 30,000 tons, 5,000 monetary units;
+      - for each ton from 30,001 to 70,000 tons, 3,750 monetary units; and
+      - for each ton in excess of 70,000 tons, 2,500 monetary units; and
+  - (b) in respect of Article 6, paragraph 1(b), at an amount of:
+    - (i) 2.5 million monetary units for a ship with a tonnage not exceeding 500 tons,
+    - (ii) for a ship with a tonnage in excess thereof, the following amount in addition to that mentioned in (i):
+      - for each ton from 501 to 30,000 tons, 2,500 monetary units;
+      - for each ton from 30,001 to 70,000 tons, 1,850 monetary units; and
+      - for each ton in excess of 70,000 tons, 1,250 monetary units; and
+  - (c) in respect of Article 7, paragraph 1, at an amount of 700,000 monetary units multiplied by the number of passengers which the ship is authorized to carry according to its certificate, but not exceeding 375 million monetary units.
+
+  Paragraphs 2 and 3 of Article 6 apply correspondingly to sub-paragraphs (a) and (b) of this paragraph.
+
+- (3.) The monetary unit referred to in paragraph 2 corresponds to sixty-five and a half milligrammes of gold of millesimal fineness nine hundred. The conversion of the amounts referred to in paragraph 2 into the national currency shall be made according to the law of the State concerned.
+- (4.) The calculation mentioned in the last sentence of paragraph 1 and the conversion mentioned in paragraph 3 shall be made in such a manner as to express in the national currency of the State Party as far as possible the same real value for the amounts in Articles 6 and 7 as is expressed there in units of account. States Parties shall communicate to the depositary the manner of calculation pursuant to paragraph 1, or the result of the conversion in paragraph 3, as the case may be, at the time of the signature without reservation as to ratification, acceptance or approval, or when depositing an instrument referred to in Article 16 and whenever there is a change in either.
+
+<a id="DLM5693357"></a>
+
+#### Article 9 Aggregation of claims
+
+- (1.) The limits of liability determined in accordance with Article 6 shall apply to the aggregate of all claims which arise on any distinct occasion:
+  - (a) against the person or persons mentioned in paragraph 2 of Article 1 and any person for whose act, neglect or default he or they are responsible; or
+  - (b) against the shipowner of a ship rendering salvage services from that ship and the salvor or salvors operating from such ship and any person for whose act, neglect or default he or they are responsible; or
+  - (c) against the salvor or salvors who are not operating from a ship or who are operating solely on the ship to, or in respect of which, the salvage services are rendered and any person for whose act, neglect or default he or they are responsible.
+- (2.) The limits of liability determined in accordance with Article 7 shall apply to the aggregate of all claims subject thereto which may arise on any distinct occasion against the person or persons mentioned in paragraph 2 of Article 1 in respect of the ship referred to in Article 7 and any person for whose act, neglect or default he or they are responsible.
+
+<a id="DLM5693358"></a>
+
+#### Article 10 Limitation of liability without constitution of a limitation fund
+
+- (1.) Limitation of liability may be invoked notwithstanding that a limitation fund as mentioned in Article 11 has not been constituted. However, a State Party may provide in its national law that, where an action is brought in its Courts to enforce a claim subject to limitation, a person liable may only invoke the right to limit liability if a limitation fund has been constituted in accordance with the provisions of this Convention or is constituted when the right to limit liability is invoked.
+- (2.) If limitation of liability is invoked without the constitution of a limitation fund, the provisions of Article 12 shall apply correspondingly.
+- (3.) Questions of procedure arising under the rules of this Article shall be decided in accordance with the national law of the State Party in which action is brought.
+
+<a id="DLM5693359"></a>
+
+### Chapter III The Limitation Fund
+
+<a id="DLM5693360"></a>
+
+#### Article 11 Constitution of the fund
+
+- (1.) Any person alleged to be liable may constitute a fund with the Court or other competent authority in any State Party in which legal proceedings are instituted in respect of claims subject to limitation. The fund shall be constituted in the sum of such of the amounts set out in Articles 6 and 7 as are applicable to claims for which that person may be liable, together with interest thereon from the date of the occurrence giving rise to the liability until the date of the constitution of the fund. Any fund thus constituted shall be available only for the payment of claims in respect of which limitation of liability can be invoked.
+- (2.) A fund may be constituted, either by depositing the sum, or by producing a guarantee acceptable under the legislation of the State Party where the fund is constituted and considered to be adequate by the Court or other competent authority.
+- (3.) A fund constituted by one of the persons mentioned in paragraph 1(a), (b) or (c) or paragraph 2 of Article 9 or his insurer shall be deemed constituted by all persons mentioned in paragraph 1(a), (b) or (c) or paragraph 2, respectively.
+
+<a id="DLM5693361"></a>
+
+#### Article 12 Distribution of the fund
+
+- (1.) Subject to the provisions of paragraphs 1, 2 and 3 of Article 6 and of Article 7, the fund shall be distributed among the claimants in proportion to their established claims against the fund.
+- (2.) If, before the fund is distributed, the person liable, or his insurer, has settled a claim against the fund such person shall, up to the amount he has paid, acquire by subrogation the rights which the person so compensated would have enjoyed under this Convention.
+- (3.) The right of subrogation provided for in paragraph 2 may also be exercised by persons other than those therein mentioned in respect of any amount of compensation which they may have paid, but only to the extent that such subrogation is permitted under the applicable national law.
+- (4.) Where the person liable or any other person establishes that he may be compelled to pay, at a later date, in whole or in part any such amount of compensation with regard to which such person would have enjoyed a right of subrogation pursuant to paragraphs 2 and 3 had the compensation been paid before the fund was distributed, the Court or other competent authority of the State where the fund has been constituted may order that a sufficient sum shall be provisionally set aside to enable such person at such later date to enforce his claim against the fund.
+
+<a id="DLM5693362"></a>
+
+#### Article 13 Bar to other actions
+
+- (1.) Where a limitation fund has been constituted in accordance with Article 11, any person having made a claim against the fund shall be barred from exercising any right in respect of such claim against any other assets of a person by or on behalf of whom the fund has been constituted.
+- (2.) After a limitation fund has been constituted in accordance with Article 11, any ship or other property, belonging to a person on behalf of whom the fund has been constituted, which has been arrested or attached within the jurisdiction of a State Party for a claim which may be raised against the fund, or any security given, may be released by order of the Court or other competent authority of such State. However, such release shall always be ordered if the limitation fund has been constituted:
+  - (a) at the port where the occurrence took place, or, if it took place out of port, at the first port of call thereafter; or
+  - (b) at the port of disembarkation in respect of claims for loss of life or personal injury; or
+  - (c) at the port of discharge in respect of damage to cargo; or
+  - (d) in the State where the arrest is made.
+- (3.) The rules of paragraphs 1 and 2 shall apply only if the claimant may bring a claim against the limitation fund before the Court administering that fund and the fund is actually available and freely transferable in respect of that claim.
+
+<a id="DLM5693363"></a>
+
+#### Article 14 Governing law
+
+Subject to the provisions of this Chapter the rules relating to the constitution and distribution of a limitation fund, and all rules of procedure in connexion therewith, shall be governed by the law of the State Party in which the fund is constituted.
+
+<a id="DLM5693364"></a>
+
+### Chapter IV Scope of Application
+
+<a id="DLM5693365"></a>
+
+#### Article 15
+
+- (1.) This Convention shall apply whenever any person referred to in Article 1 seeks to limit his liability before the Court of a State Party or seeks to procure the release of a ship or other property or the discharge of any security given within the jurisdiction of any such State. Nevertheless, each State Party may exclude wholly or partially from the application of this Convention any person referred to in Article 1 who at the time when the rules of this Convention are invoked before the Courts of that State does not have his habitual residence in a State Party or does not have his principal place of business in a State Party or any ship in relation to which the right of limitation is invoked or whose release is sought and which does not at the time specified above fly the flag of a State Party.
+- (2.) A State Party may regulate by specific provisions of national law the system of limitation of liability to be applied to vessels which are:
+  - (a) according to the law of that State, ships intended for navigation on inland waterways
+  - (b) ships of less than 300 tons.
+- A State Party which makes use of the option provided for in this paragraph shall inform the depositary of the limits of liability adopted in its national legislation or of the fact that there are none.
+- (3.) A State Party may regulate by specific provisions of national law the system of limitation of liability to be applied to claims arising in cases in which interests of persons who are nationals of other States Parties are in no way involved.
+- (4.) The Courts of a State Party shall not apply this Convention to ships constructed for, or adapted to, and engaged in, drilling:
+  - (a) when that State has established under its national legislation a higher limit of liability than that otherwise provided for in Article 6; or
+  - (b) when that State has become party to an international convention regulating the system of liability in respect of such ships.
+
+  In a case to which sub-paragraph (a) applies that State Party shall inform the depositary accordingly.
+
+- (5.) This Convention shall not apply to:
+  - (a) air-cushion vehicles;
+  - (b) floating platforms constructed for the purpose of exploring or exploiting the natural resources of the sea-bed or the subsoil thereof.
+
+<a id="DLM5693366"></a>
+
+### Chapter V Final Clauses
+
+<a id="DLM5693367"></a>
+
+#### Article 16 Signature, ratification and accession
+
+- (1.) This Convention shall be open for signature by all States at the Headquarters of the Inter-Governmental Maritime Consultative Organization (hereinafter referred to as “the Organization”) from 1 February 1977 until 31 December 1977 and shall thereafter remain open for accession.
+- (2.) All States may become parties to this Convention by:
+  - (a) signature without reservation as to ratification, acceptance or approval; or
+  - (b) signature subject to ratification, acceptance or approval followed by ratification, acceptance or approval; or
+  - (c) accession.
+- (3.) Ratification, acceptance, approval or accession shall be effected by the deposit of a formal instrument to that effect with the Secretary-General of the Organization (hereinafter referred to as “the Secretary-General”).
+
+<a id="DLM5693368"></a>
+
+#### Article 17 Entry into force
+
+- (1.) This Convention shall enter into force on the first day of the month following one year after the date on which twelve States have either signed it without reservation as to ratification, acceptance or approval or have deposited the requisite instruments of ratification, acceptance, approval or accession.
+- (2.) For a State which deposits an instrument of ratification, acceptance, approval or accession, or signs without reservation as to ratification, acceptance or approval, in respect of this Convention after the requirements for entry into force have been met but prior to the date of entry into force, the ratification, acceptance, approval or accession or the signature without reservation as to ratification, acceptance or approval, shall take effect on the date of entry into force of the Convention or on the first day of the month following the ninetieth day after the date of the signature or the deposit of the instrument, whichever is the later date.
+- (3.) For any State which subsequently becomes a Party to this Convention, the Convention shall enter into force on the first day of the month following the expiration of ninety days after the date when such State deposited its instrument.
+- (4.) In respect of the relations between States which ratify, accept, or approve this Convention or accede to it, this Convention shall replace and abrogate the International Convention relating to the Limitation of the Liability of Owners of Sea-going Ships, done at Brussels on 10 October 1957, and the International Convention for the Unification of certain Rules relating to the Limitation of Liability of the Owners of Sea-going Vessels, signed at Brussels on 25 August 1924.
+
+<a id="DLM5693369"></a>
+
+#### Article 18 Reservations
+
+- (1.) Any State may, at the time of signature, ratification, acceptance, approval or accession, reserve the right to exclude the application of Article 2 paragraph 1(d) and (e). No other reservations shall be admissible to the substantive provisions of this Convention.
+- (2.) Reservations made at the time of signature are subject to confirmation upon ratification, acceptance or approval.
+- (3.) Any State which has made a reservation to this Convention may withdraw it at any time by means of a notification addressed to the Secretary-General. Such withdrawal shall take effect on the date the notification is received. If the notification states that the withdrawal of a reservation is to take effect on a date specified therein, and such date is later than the date the notification is received by the Secretary-General, the withdrawal shall take effect on such later date.
+
+<a id="DLM5693370"></a>
+
+#### Article 19 Denunciation
+
+- (1.) This Convention may be denounced by a State Party at any time one year from the date on which the Convention entered into force for that Party.
+- (2.) Denunciation shall be effected by the deposit of an instrument with the Secretary-General.
+- (3.) Denunciation shall take effect on the first day of the month following the expiration of one year after the date of deposit of the instrument, or after such longer period as may be specified in the instrument.
+
+<a id="DLM5693371"></a>
+
+#### Article 20 Revision and amendment
+
+- (1.) A Conference for the purpose of revising or amending this Convention may be convened by the Organization.
+- (2.) The Organization shall convene a Conference of the States Parties to this Convention for revising or amending it at the request of not less than one-third of the Parties.
+- (3.) After the date of the entry into force of an amendment to this Convention, any instrument of ratification, acceptance, approval or accession deposited shall be deemed to apply to the Convention as amended, unless a contrary intention is expressed in the instrument.
+
+<a id="DLM5693372"></a>
+
+#### Article 21 Revision of the limitation amounts and of Unit of Account or monetary unit
+
+- (1.) Notwithstanding the provisions of Article 20, a Conference only for the purposes of altering the amounts specified in Articles 6 and 7 and in Article 8, paragraph 2, or of substituting either or both of the Units defined in Article 8, paragraphs 1 and 2, by other units shall be convened by the Organization in accordance with paragraphs 2 and 3 of this Article. An alteration of the amounts shall be made only because of a significant change in their real value.
+- (2.) The Organization shall convene such a Conference at the request of not less than one fourth of the States Parties.
+- (3.) A decision to alter the amounts or to substitute the Units by other units of account shall be taken by a two-thirds majority of the States Parties present and voting in such Conference.
+- (4.) Any State depositing its instrument of ratification, acceptance, approval or accession to the Convention, after entry into force of an amendment, shall apply the Convention as amended.
+
+<a id="DLM5693373"></a>
+
+#### Article 22 Depositary
+
+- (1.) This Convention shall be deposited with the Secretary-General.
+- (2.) The Secretary-General shall:
+  - (a) transmit certified true copies of this Convention to all States which were invited to attend the Conference on Limitation of Liability for Maritime Claims and to any other States which accede to this Convention;
+  - (b) inform all States which have signed or acceded to this Convention of:
+    - (i) each new signature and each deposit of an instrument and any reservation thereto together with the date thereof;
+    - (ii) the date of entry into force of this Convention or any amendment thereto;
+    - (iii) any denunciation of this Convention and the date on which it takes effect;
+    - (iv) any amendment adopted in conformity with Articles 20 or 21;
+    - (v) any communication called for by any Article of this Convention.
+- (3.) Upon entry into force of this Convention, a certified true copy thereof shall be transmitted by the Secretary-General to the Secretariat of the United Nations for registration and publication in accordance with Article 102 of the Charter of the United Nations.
+
+<a id="DLM5693374"></a>
+
+#### Article 23 Languages
+
+This Convention is established in a single original in the English, French, Russian and Spanish languages, each text being equally authentic.
+
+DONE AT LONDON this nineteenth day of November one thousand nine hundred and seventy-six.
+
+IN WITNESS WHEREOF the undersigned being duly authorized for that purpose have signed this Convention.
+
+<a id="DLM5693375"></a>
+
+## Schedule 9 Protocol of 1996 to Amend the Convention on the Limitation of Liability for Maritime Claims (1976)
+
+[s 84](#DLM335790)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9: inserted, on 23 October 2013, by [section 84](#DLM335790) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+
+</details>
+
+THE PARTIES TO THE PRESENT PROTOCOL,
+
+CONSIDERING that it is desirable to amend the Convention on Limitation of Liability for Maritime Claims, done at London on 19 November 1976, to provide for enhanced compensation and to establish a simplified procedure for updating the limitation amounts,
+
+HAVE AGREED as follows:
+
+<a id="DLM5693378"></a>
+
+### Article 1
+
+For the purposes of this Protocol:
+
+- (1.) “Convention” means the Convention on Limitation of Liability for Maritime Claims, 1976.
+- (2.) “Organization” means the International Maritime Organization.
+- (3.) “Secretary-General” means the Secretary-General of the Organization.
+
+<a id="DLM5693379"></a>
+
+### Article 2
+
+Article 3, subparagraph (a) of the Convention is replaced by the following text:
+
+- (a) claims for salvage, including, if applicable, any claim for special compensation under Article 14 of the International Convention on Salvage 1989, as amended, or contribution in general average;
+
+<a id="DLM5693380"></a>
+
+### Article 3
+
+Article 6, paragraph 1 of the Convention is replaced by the following text:
+
+- (1.) The limits of liability for claims other than those mentioned in Article 7, arising on any distinct occasion, shall be calculated as follows:
+  - (a) in respect of claims for loss of life or personal injury,
+    - (i) 2 million Units of Account for a ship with a tonnage not exceeding 2,000 tons,
+    - (ii) for a ship with a tonnage in excess thereof, the following amount in addition to that mentioned in (i):
+      - for each ton from 2,001 to 30,000 tons, 800 Units of Account;
+      - for each ton from 30,001 to 70,000 tons, 600 Units of Account; and
+      - for each ton in excess of 70,000 tons, 400 Units of Account,
+  - (b) in respect of any other claims,
+    - (i) 1 million Units of Account for a ship with a tonnage not exceeding 2,000 tons,
+    - (ii) for a ship with a tonnage in excess thereof, the following amount in addition to that mentioned in (i):
+      - for each ton from 2,001 to 30,000 tons, 400 Units of Account;
+      - for each ton from 30,001 to 70,000 tons, 300 Units of Account; and
+      - for each ton in excess of 70,000 tons, 200 Units of Account.
+
+<a id="DLM5693381"></a>
+
+### Article 4
+
+Article 7, paragraph 1 of the Convention is replaced by the following text:
+
+- (1.) In respect of claims arising on any distinct occasion for loss of life or personal injury to passengers of a ship, the limit of liability of the shipowner thereof shall be an amount of 175,000 Units of Account multiplied by the number of passengers which the ship is authorized to carry according to the ship's certificate.
+
+<a id="DLM5693382"></a>
+
+### Article 5
+
+Article 8, paragraph 2 of the Convention is replaced by the following text:
+
+- (2.) Nevertheless, those States which are not members of the International Monetary Fund and whose law does not permit the application of the provisions of paragraph 1 may, at the time of signature without reservation as to ratification, acceptance or approval or at the time of ratification, acceptance, approval or accession or at any time thereafter, declare that the limits of liability provided for in this Convention to be applied in their territories shall be fixed as follows:
+  - (a) in respect of Article 6, paragraph 1(a), at an amount of
+    - (i) 30 million monetary units for a ship with a tonnage not exceeding 2,000 tons;
+    - (ii) for a ship with a tonnage in excess thereof, the following amount in addition to that mentioned in (i):
+      - for each ton from 2,001 to 30,000 tons, 12,000 monetary units;
+      - for each ton from 30,001 to 70,000 tons, 9,000 monetary units; and
+      - for each ton in excess of 70,000 tons, 6,000 monetary units; and
+  - (b) in respect of Article 6, paragraph 1(b), at an amount of:
+    - (i) 15 million monetary units for a ship with a tonnage not exceeding 2,000 tons;
+    - (ii) for a ship with a tonnage in excess thereof, the following amount in addition to that mentioned in (i):
+      - for each ton from 2,001 to 30,000 tons, 6,000 monetary units;
+      - for each ton from 30,001 to 70,000 tons, 4,500 monetary units; and
+      - for each ton in excess of 70,000 tons, 3,000 monetary units; and
+  - (c) in respect of Article 7, paragraph 1, at an amount of 2,625,000 monetary units multiplied by the number of passengers which the ship is authorized to carry according to its certificate.
+
+Paragraphs 2 and 3 of Article 6 apply correspondingly to subparagraphs (a) and (b) of this paragraph.
+
+<a id="DLM5693383"></a>
+
+### Article 6
+
+The following text is added as paragraph 3*bis* in Article 15 of the Convention:
+
+3*bis* Notwithstanding the limit of liability prescribed in paragraph 1 of Article 7, a State Party may regulate by specific provisions of national law the system of liability to be applied to claims for loss of life or personal injury to passengers of a ship, provided that the limit of liability is not lower than that prescribed in paragraph 1 of Article 7. A State Party which makes use of the option provided for in this paragraph shall inform the Secretary-General of the limits of liability adopted or of the fact that there are none.
+
+<a id="DLM5693384"></a>
+
+### Article 7
+
+Article 18, paragraph 1 of the Convention is replaced by the following text:
+
+- (1.) Any State may, at the time of signature, ratification, acceptance, approval or accession, or at any time thereafter, reserve the right:
+  - (a) to exclude the application of Article 2, paragraphs 1(d) and (e);
+  - (b) to exclude claims for damage within the meaning of the International Convention on Liability and Compensation for Damage in Connection with the Carriage of Hazardous and Noxious Substances by Sea, 1996 or of any amendment or protocol thereto.
+
+No other reservations shall be admissible to the substantive provisions of this Convention.
+
+<a id="DLM5693385"></a>
+
+### Article 8 Amendment of limits
+
+- (1.) Upon the request of at least one half, but in no case less than six, of the States Parties to this Protocol, any proposal to amend the limits specified in Article 6, paragraph 1, Article 7, paragraph 1 and Article 8, paragraph 2 of the Convention as amended by this Protocol shall be circulated by the Secretary-General to all Members of the Organization and to all Contracting States.
+- (2.) Any amendment proposed and circulated as above shall be submitted to the Legal Committee of the Organization (the **Legal Committee**) for consideration at a date at least six months after the date of its circulation.
+- (3.) All Contracting States to the Convention as amended by this Protocol, whether or not Members of the Organization, shall be entitled to participate in the proceedings of the Legal Committee for the consideration and adoption of amendments.
+- (4.) Amendments shall be adopted by a two-thirds majority of the Contracting States to the Convention as amended by this Protocol present and voting in the Legal Committee expanded as provided for in paragraph 3, on condition that at least one half of the Contracting States to the Convention as amended by this Protocol shall be present at the time of voting.
+- (5.) When acting on a proposal to amend the limits, the Legal Committee shall take into account the experience of incidents and, in particular, the amount of damage resulting therefrom, changes in the monetary values and the effect of the proposed amendment on the cost of insurance.
+
+|  |  |
+| --- | --- |
+| 6. | - (a) No amendment of the limits under this Article may be considered less than five years from the date on which this Protocol was opened for signature nor less than five years from the date of entry into force of a previous amendment under this Article.<br>- (b) No limit may be increased so as to exceed an amount which corresponds to the limit laid down in the Convention as amended by this Protocol increased by six percent per year calculated on a compound basis from the date on which this Protocol was opened for signature.<br>- (c) No limit may be increased so as to exceed an amount which corresponds to the limit laid down in the Convention as amended by this Protocol multiplied by three. |
+
+- (7.) Any amendment adopted in accordance with paragraph 4 shall be notified by the Organization to all Contracting States. The amendment shall be deemed to have been accepted at the end of a period of eighteen months after the date of notification, unless within that period not less than one-fourth of the States that were Contracting States at the time of the adoption of the amendment have communicated to the Secretary-General that they do not accept the amendment, in which case the amendment is rejected and shall have no effect.
+- (8.) An amendment deemed to have been accepted in accordance with paragraph 7 shall enter into force eighteen months after its acceptance.
+- (9.) All Contracting States shall be bound by the amendment, unless they denounce this Protocol in accordance with paragraphs 1 and 2 of Article 12 at least six months before the amendment enters into force. Such denunciation shall take effect when the amendment enters into force.
+- (10.) When an amendment has been adopted but the eighteen-month period for its acceptance has not yet expired, a State which becomes a Contracting State during that period shall be bound by the amendment if it enters into force. A State which becomes a Contracting State after that period shall be bound by an amendment which has been accepted in accordance with paragraph 7. In the cases referred to in this paragraph, a State becomes bound by an amendment when that amendment enters into force, or when this Protocol enters into force for that State, if later.
+
+<a id="DLM5693388"></a>
+
+### Article 9
+
+- (1.) The Convention and this Protocol shall, as between the Parties to this Protocol, be read and interpreted together as one single instrument.
+- (2.) A State which is Party to this Protocol but not a Party to the Convention shall be bound by the provisions of the Convention as amended by this Protocol in relation to other States Parties hereto, but shall not be bound by the provisions of the Convention in relation to States Parties only to the Convention.
+- (3.) The Convention as amended by this Protocol shall apply only to claims arising out of occurrences which take place after the entry into force for each State of this Protocol.
+- (4.) Nothing in this Protocol shall affect the obligations of a State which is a Party both to the Convention and to this Protocol with respect to a State which is a Party to the Convention but not a Party to this Protocol.
+
+<a id="DLM5693389"></a>
+
+### Final Clauses
+
+<a id="DLM5693390"></a>
+
+### Article 10 Signature, ratification, acceptance, approval and accession
+
+- (1.) This Protocol shall be open for signature at the Headquarters of the Organization from 1 October 1996 to 30 September 1997 by all States.
+- (2.) Any State may express its consent to be bound by this Protocol by:
+  - (a) signature without reservation as to ratification, acceptance or approval; or
+  - (b) signature subject to ratification, acceptance or approval followed by ratification, acceptance or approval; or
+  - (c) accession.
+- (3.) Ratification, acceptance, approval or accession shall be effected by the deposit of an instrument to that effect with the Secretary-General.
+- (4.) Any instrument of ratification, acceptance, approval or accession deposited after the entry into force of an amendment to the Convention as amended by this Protocol shall be deemed to apply to the Convention so amended, as modified by such amendment.
+
+<a id="DLM5693391"></a>
+
+### Article 11 Entry into force
+
+- (1.) This Protocol shall enter into force ninety days following the date on which ten States have expressed their consent to be bound by it.
+- (2.) For any State which expresses its consent to be bound by this Protocol after the conditions in paragraph 1 for entry into force have been met, this Protocol shall enter into force ninety days following the date of expression of such consent.
+
+<a id="DLM5693392"></a>
+
+### Article 12 Denunciation
+
+- (1.) This Protocol may be denounced by any State Party at any time after the date on which it enters into force for that State Party.
+- (2.) Denunciation shall be effected by the deposit of an instrument of denunciation with the Secretary-General.
+- (3.) A denunciation shall take effect twelve months, or such longer period as may be specified in the instrument of denunciation, after its deposit with the Secretary-General.
+- (4.) As between the States Parties to this Protocol, denunciation by any of them of the Convention in accordance with Article 19 thereof shall not be construed in any way as a denunciation of the Convention as amended by this Protocol.
+
+<a id="DLM5693393"></a>
+
+### Article 13 Revision and amendment
+
+- (1.) A conference for the purpose of revising or amending this Protocol may be convened by the Organization.
+- (2.) The Organization shall convene a conference of Contracting States to this Protocol for revising or amending it at the request of not less than one-third of the Contracting Parties.
+
+<a id="DLM5693394"></a>
+
+### Article 14 Depositary
+
+- (1.) This Protocol and any amendments adopted under Article 8 shall be deposited with the Secretary-General.
+- The Secretary-General shall:
+  - (a) inform all States which have signed or acceded to this Protocol of:
+    - (i) each new signature or deposit of an instrument together with the date thereof;
+    - (ii) each declaration and communication under Article 8, paragraph 2 of the Convention as amended by this Protocol, and Article 8, paragraph 4 of the Convention;
+    - (iii) the date of entry into force of this Protocol;
+    - (iv) any proposal to amend limits which has been made in accordance with Article 8, paragraph 1;
+    - (v) any amendment which has been adopted in accordance with Article 8, paragraph 4;
+    - (vi) any amendment deemed to have been accepted under Article 8, paragraph 7, together with the date on which that amendment shall enter into force in accordance with paragraphs 8 and 9 of that Article;
+    - (vii) the deposit of any instrument of denunciation of this Protocol together with the date of the deposit and the date on which it takes effect;
+  - (b) transmit certified true copies of this Protocol to all Signatory States and to all States which accede to this Protocol.
+- (3.) As soon as this Protocol enters into force, the text shall be transmitted by the Secretary-General to the Secretariat of the United Nations for registration and publication in accordance with Article 102 of the Charter of the United Nations.
+
+<a id="DLM5693395"></a>
+
+### Article 15 Languages
+
+This Protocol is established in a single original in the Arabic, Chinese, English, French, Russian and Spanish languages, each text being equally authentic.
+
+DONE at London this second day of May one thousand nine hundred and ninety-six.
+
+IN WITNESS WHEREOF the undersigned, being duly authorized by their respective Governments for that purpose, have signed this Protocol.
+
 **Maritime Transport Amendment Act 1998**
 
 1998-06-03
@@ -11287,7 +14120,7 @@ see section 1(2)
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Maritime Transport Amendment Act 1998 brought into force, on 25 June 1999, by the [Maritime Transport Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/137-maritime-transport-amendment-act-1998-commencement-order-1999.md#DLM284972) (SR 1999/137).
+- Section 1(2): this Act brought into force, on 25 June 1999, by the [Maritime Transport Amendment Act 1998 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/137-maritime-transport-amendment-act-1998-commencement-order-1999.md#DLM284972) (SR 1999/137).
 
 </details>
 
@@ -11343,6 +14176,73 @@ see section 2
 - (a) the proposed rule may be made in accordance with the law in force immediately before that commencement; or
 - (b) if the Minister so directs, a new rule may be prepared, notified, and made in accordance with the law in force on the commencement of this Act.
 
+**Maritime Transport Amendment Act 2013**
+
+2013-10-22
+
+see section 2
+
+<a id="DLM5696900"></a>
+
+#### 1 Title
+
+This Act is the [Maritime Transport Amendment Act 2013](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698442).
+
+<a id="DLM5696901"></a>
+
+#### 2 Commencement
+
+(1) Sections 91 to 100 come into force on a date appointed by the Governor-General by Order in Council.
+
+(2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 3 Principal Act
+
+This Act amends the Maritime Transport Act 1994 (the **principal Act**).
+
+### Transitional and savings provisions
+
+<a id="DLM5696905"></a>
+
+#### 87 Savings provisions relating to Local Government Act 1974
+
+(1) All regulations and bylaws, liability for fees, charges, or expenses, appointments, notices, directions, delegations, transfers, agreements, leases, licences, instruments, rights, other liabilities, and other acts of authority that originated under Part 39A, Part 43, or section 699A, 699B, 699C, or 699D of the Local Government Act 1974 and existed or were in force at the time of the repeal of those provisions by section 85 continue as if they had been made, and are deemed where necessary to have been made, under the corresponding provisions of the Maritime Transport Act 1994.
+
+(2) All matters, proceedings, actions, and investigations under Part 39A, Part 43, or section 699A, 699B, 699C, or 699D of the Local Government Act 1974 that were pending or in progress at the time of the repeal of those provisions may be continued, completed, and enforced as if those provisions had not been repealed.
+
+(3) Without limiting subsection (1), the following regulations continue in force and have the same effect as if they had been made under section 201(1)(b) of the Maritime Transport Act 1994:
+
+- (a) Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004:
+- (b) Local Government (Infringement Fees for Offences: Auckland Regional Council Navigation Safety Bylaw 2008) Regulations 2009:
+- (c) Local Government (Infringement Fees for Offences: Bay of Plenty Regional Navigation Safety Bylaw 2010) Regulations 2010:
+- (d) Local Government (Infringement Fees for Offences: Central Otago District Council Lake Dunstan Navigation Safety Bylaws 2006) Regulations 2010:
+- (e) Local Government (Infringement Fees for Offences—Environment Canterbury Navigation Safety Bylaws 2010) Regulations 2011:
+- (f) Local Government (Infringement Fees for Offences: Gisborne District Navigation and Safety Bylaw) Regulations 2004:
+- (g) Local Government (Infringement Fees for Offences: Hawke's Bay Regional Council Navigation Safety Bylaws) Regulations 2012:
+- (h) Local Government (Infringement Fees for Offences—Lake Taupo Navigation Safety Bylaw) Regulations 2010:
+- (i) Local Government (Infringement Fees for Offences: Manawatu River and Tributaries Navigation and Safety Bylaw 2010) Regulations 2010:
+- (j) Local Government (Infringement Fees for Offences—Marlborough District Council Navigation Bylaw 2009) Regulations 2011:
+- (k) Local Government (Infringement Fees for Offences—Navigation Bylaws for Port Taranaki and its Approaches 2009) Regulations 2012:
+- (l) Local Government (Infringement Fees for Offences: Northland Regional Council Navigation Safety Bylaw 2012) Regulations 2012:
+- (m) Local Government (Infringement Fees for Offences: Queenstown Lakes District Council (Shotover River) Bylaw 2009) Regulations 2009:
+- (n) Local Government (Infringement Fees for Offences: Queenstown Lakes District Navigation Safety Bylaw 2009) Regulations 2009:
+- (o) Local Government (Infringement Fees for Offences: Southland Regional Council Navigation Safety Bylaws 2009) Regulations 2009:
+- (p) Local Government (Infringement Fees for Offences: Tasman District Council Consolidated Bylaw, Chapter 5: Navigation Safety) Regulations 2007:
+- (q) Local Government (Infringement Fees for Offences: Waikato Regional Council Navigation Safety Bylaw) Regulations 2006:
+- (r) Local Government (Infringement Fees for Offences: Wellington Regional Navigation and Safety Bylaws) Regulations 2006.
+
+<a id="DLM5696906"></a>
+
+#### 88 Conflicts between existing navigation bylaws and existing maritime rules
+
+Any provision in a navigation bylaw that was made under Part 43 of the Local Government Act 1974 and that was in force at the time of the repeal of that Part by section 85 ceases to have effect to the extent that it is inconsistent with the Maritime Transport Act 1994, or regulations or rules made under that Act.
+
+<a id="DLM5696907"></a>
+
+#### 89 Marine Safety Charges Regulations 2000
+
+The Marine Safety Charges Regulations 2000 are to be treated as having been made under section 191 of the principal Act as amended by this Act.
+
 **Reprints notes**
 
 ### 1 General
@@ -11358,6 +14258,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Maritime Transport Amendment Act 2013](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698442) (2013 No 84)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
@@ -11402,8 +14304,6 @@ Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [sect
 [Maritime Transport Amendment Act 2000](../2000/71-maritime-transport-amendment-act-2000.md#DLM77713) (2000 No 71)
 
 [Maritime Transport Amendment Act 1999](../1999/68-maritime-transport-amendment-act-1999.md#DLM30539) (1999 No 68)
-
-Local Government Amendment Act (No 2) 1999 (1999 No 24): [section 10](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23547)
 
 [Maritime Transport Amendment Act (No 2) 1998](../1998/116-maritime-transport-amendment-act-no-2-1998.md#DLM18071) (1998 No 116)
 
