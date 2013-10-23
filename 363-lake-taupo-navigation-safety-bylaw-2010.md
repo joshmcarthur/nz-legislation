@@ -10,13 +10,13 @@ gazetted: "2010-10-14"
 
 # Lake Taupo Navigation Safety Bylaw 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/363/en/2012-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/363/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 July 2012
+**Version as at:** 23 October 2013
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This bylaw is administered by the Department of Internal Affairs.
 
@@ -67,7 +67,7 @@ In this bylaw, unless the context otherwise requires,—
 
 **enforcement officer** means a person who is appointed as an enforcement officer under [section 650B(1)](../../../act/public/1974/66-local-government-act-1974.md#DLM423531) of the Act
 
-**Harbourmaster** means the person who is appointed by the Secretary for Local Government under [section 650B](../../../act/public/1974/66-local-government-act-1974.md#DLM423531) or [650I(3)](../../../act/public/1974/66-local-government-act-1974.md#DLM423547) of the Act to exercise authority under this bylaw and all relevant associated legislation, and includes any deputy of that person
+**harbourmaster** means the person who is appointed under [Part 3A](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM5689750) of the Maritime Transport Act 1994 to exercise authority under this bylaw and all relevant associated legislation, and includes any deputy of that person
 
 **honorary enforcement officer** means a person who is appointed as an honorary enforcement officer under [section 650B(1)](../../../act/public/1974/66-local-government-act-1974.md#DLM423531) of the Act
 
@@ -80,7 +80,7 @@ In this bylaw, unless the context otherwise requires,—
 - (a) includes any chain, wire, rope, buoy, or other device attached or connected to the weight; but
 - (b) excludes an anchor that is removed with the vessel, raft, aircraft, or floating structure when it leaves the site or anchorage
 
-**mooring site** means the area designated by the Harbourmaster for use by a mooring permit holder, and includes the swing area around the mooring
+**mooring site** means the area designated by the harbourmaster for use by a mooring permit holder, and includes the swing area around the mooring
 
 **NZS** means New Zealand Standard
 
@@ -108,8 +108,8 @@ In this bylaw, unless the context otherwise requires,—
 
 **reserved area** means an area of water specified in [Schedule 3](#DLM3281895) as reserved for—
 
-- (a) a specified navigation safety purpose approved by the Harbourmaster in accordance with [clause 4.2](#DLM3281866):
-- (b) a specified area approved by the Harbourmaster in accordance with [clause 4.2](#DLM3281866)
+- (a) a specified navigation safety purpose approved by the harbourmaster in accordance with [clause 4.2](#DLM3281866):
+- (b) a specified area approved by the harbourmaster in accordance with [clause 4.2](#DLM3281866)
 
 **restricted anchorage** means an area where vessels should not be anchored referred to in [clause 2.6](#DLM3281843)
 
@@ -136,7 +136,8 @@ In this bylaw, unless the context otherwise requires,—
 - Clause 1.3 **anchor**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
 - Clause 1.3 **Director**: substituted, on 30 September 2011, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
 - Clause 1.3 **enforcement officer**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
-- Clause 1.3 **Harbourmaster**: substituted, on 30 September 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **harbourmaster**: substituted, on 30 September 2011, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
+- Clause 1.3 **harbourmaster**: amended, on 23 October 2013, by [section 90](../../../act/public/2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Clause 1.3 **honorary enforcement officer**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
 - Clause 1.3 **mooring**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
 - Clause 1.3 **mooring site**: inserted, on 30 September 2011, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) of the Lake Taupo Navigation Safety Amendment Bylaw 2011 (SR 2011/298).
@@ -172,17 +173,17 @@ Every person must observe the provisions relating to him or her set out in [Sche
 
 #### 2.3 Vessels to be seaworthy
 
-(2.3.1) Except where there is in force a written exemption from the Harbourmaster, the owner of every vessel anchored or moored in the Lake must keep the vessel in a seaworthy condition at all times.
+(2.3.1) Except where there is in force a written exemption from the harbourmaster, the owner of every vessel anchored or moored in the Lake must keep the vessel in a seaworthy condition at all times.
 
-(2.3.2) If any vessel is a navigation hazard by reason of not being seaworthy, and except in a case of emergency or accident, an owner, or someone acting with the owner’s authority, must follow the Harbourmaster’s directions to move the vessel to an alternative location or remove it from the Lake within a reasonable time specified in the direction.
+(2.3.2) If any vessel is a navigation hazard by reason of not being seaworthy, and except in a case of emergency or accident, an owner, or someone acting with the owner’s authority, must follow the harbourmaster’s directions to move the vessel to an alternative location or remove it from the Lake within a reasonable time specified in the direction.
 
 <a id="DLM3281841"></a>
 
 #### 2.4 Moorings and ramps
 
-(2.4.1) No person may place or maintain a mooring in the Lake unless a current mooring permit has been obtained from the Harbourmaster.
+(2.4.1) No person may place or maintain a mooring in the Lake unless a current mooring permit has been obtained from the harbourmaster.
 
-(2.4.2) Permit holders must comply with the conditions of mooring on the permit issued by the Harbourmaster.
+(2.4.2) Permit holders must comply with the conditions of mooring on the permit issued by the harbourmaster.
 
 (2.4.3) No person may moor a vessel to any mooring buoy for which they do not hold a permit, unless the buoy is clearly marked as a public mooring.
 
@@ -190,9 +191,9 @@ Every person must observe the provisions relating to him or her set out in [Sche
 
 (2.4.5) Mooring fees are listed in [Schedule 1](#DLM3281875).
 
-(2.4.6) No person may part with, assign to another person, or allow another person to use, a mooring site for which the person has been granted a mooring permit, except in the manner specified in writing by the Harbourmaster.
+(2.4.6) No person may part with, assign to another person, or allow another person to use, a mooring site for which the person has been granted a mooring permit, except in the manner specified in writing by the harbourmaster.
 
-(2.4.7) The Harbourmaster or the Secretary for Local Government may—
+(2.4.7) The harbourmaster or the Secretary for Local Government may—
 
 - (a) issue any of the ramp permits set out in [Schedule 1](../2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md#DLM259537) of the Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004; and
 - (b) authorise any person to issue any of the ramp permits set out in [Schedule 1](../2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md#DLM259537) of the Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004.
@@ -236,7 +237,7 @@ That part of the tailrace situated between the southern boundary of the Tokaanu 
 
 All of the marina and entrance, including the area bounded by beacons out to the port and starboard lit beacons from the marina entrance.
 
-(2.6.2) Except in an emergency, or under the direction of the Harbourmaster, no person may anchor any vessel in a restricted anchorage.
+(2.6.2) Except in an emergency, or under the direction of the harbourmaster, no person may anchor any vessel in a restricted anchorage.
 
 <a id="DLM3281850"></a>
 
@@ -256,7 +257,7 @@ Except where berthing or unberthing, no person may operate the propulsion system
 
 #### 2.9 Obstructions
 
-(2.9.1) No unauthorised person may obstruct the access to any wharf, landing place, boat ramp, slipway, navigation channel, or mooring, except under the direction of the Harbourmaster.
+(2.9.1) No unauthorised person may obstruct the access to any wharf, landing place, boat ramp, slipway, navigation channel, or mooring, except under the direction of the harbourmaster.
 
 (2.9.2) No unauthorised person may place any obstruction, including any vessel or fishing apparatus on the Lake, in such a manner that is liable to—
 
@@ -278,11 +279,11 @@ Except where berthing or unberthing, no person may operate the propulsion system
 (2.10.1) The owner or person in charge of any vessel involved in an accident or incident must, as soon as practicable,—
 
 - (a) verbally report the accident or incident to—
-  - (i) the Harbourmaster; and
+  - (i) the harbourmaster; and
   - (ii) Maritime New Zealand's Rescue Coordination Centre New Zealand on free phone 0508 222 433; and
 - (b) complete—
   - (i) the online maritime accident or incident form found at www.maritimenz.govt.nz; or
-  - (ii) the maritime accident or incident form provided by the Harbourmaster or the Director.
+  - (ii) the maritime accident or incident form provided by the harbourmaster or the Director.
 
 (2.10.2) The skipper of a vessel must, as soon as practicable, make a report under, and in accordance with, clause 2.10.1 if the vessel—
 
@@ -301,7 +302,7 @@ Except where berthing or unberthing, no person may operate the propulsion system
 
 - (a) to clear the main navigational channel; or
 - (b) to moor or anchor in safety; or
-- (c) in accordance with the directions of the Harbourmaster or an enforcement officer or the Police.
+- (c) in accordance with the directions of the harbourmaster or an enforcement officer or the Police.
 
 <details><summary>Amendment history</summary>
 
@@ -335,7 +336,7 @@ Except where berthing or unberthing, no person may operate the propulsion system
 
 (2.12.1) No person may operate a vessel in breach of Maritime Rule 22 (Collision Prevention), made under the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659).
 
-(2.12.2) Every person commits an offence against this bylaw who fails to comply with a reasonable requirement of the Harbourmaster as soon as is reasonably possible.
+(2.12.2) Every person commits an offence against this bylaw who fails to comply with a reasonable requirement of the harbourmaster as soon as is reasonably possible.
 
 (2.12.3) No person navigating a vessel may impede a seaplane that is in the process of landing or taking off.
 
@@ -357,15 +358,15 @@ Every person who navigates a vessel must ensure that the vessel's wake does not 
 
 (2.15.1) Every personal watercraft used in or on the waters of the Lake must be registered with—
 
-- (a) the Harbourmaster; or
+- (a) the harbourmaster; or
 - (b) a regional council that also registers personal watercraft.
 
-(2.15.2) The registration must be completed to the satisfaction of the Harbourmaster and include—
+(2.15.2) The registration must be completed to the satisfaction of the harbourmaster and include—
 
 - (a) at least the name and address of the owner; and
 - (b) the identification details of the personal watercraft.
 
-(2.15.3) If the ownership of a personal watercraft registered with the Harbourmaster changes, the new owner may not use the personal watercraft or allow it to be used on the Lake until notice of the change of ownership is given to the Harbourmaster or any agent authorised to accept changes of ownership on behalf of the Harbourmaster.
+(2.15.3) If the ownership of a personal watercraft registered with the harbourmaster changes, the new owner may not use the personal watercraft or allow it to be used on the Lake until notice of the change of ownership is given to the harbourmaster or any agent authorised to accept changes of ownership on behalf of the harbourmaster.
 
 <details><summary>Amendment history</summary>
 
@@ -391,7 +392,7 @@ Every person who navigates a vessel must ensure that the vessel's wake does not 
 
 |  |
 | --- |
-| Note: It is recommended that emergency contact details also be located on vessel trailers. This would assist the Harbourmaster, enforcement officers, honorary enforcement officers, and other persons to ascertain whether a trailer at a particular location is intended to be there at night or overnight, in case the vessel and skipper have come into difficulty and require assistance and cannot seek assistance. This will assist search and rescue personnel. |
+| Note: It is recommended that emergency contact details also be located on vessel trailers. This would assist the harbourmaster, enforcement officers, honorary enforcement officers, and other persons to ascertain whether a trailer at a particular location is intended to be there at night or overnight, in case the vessel and skipper have come into difficulty and require assistance and cannot seek assistance. This will assist search and rescue personnel. |
 
 <details><summary>Amendment history</summary>
 
@@ -403,7 +404,7 @@ Every person who navigates a vessel must ensure that the vessel's wake does not 
 
 #### 2.17 Authority to issue infringement notices
 
-(2.17.1) Harbourmasters, Deputy Harbourmasters, enforcement officers, and honorary enforcement officers have the authority to issue an infringement notice for offences specified in [clause 7.1](#DLM3281873).
+(2.17.1) Harbourmasters, deputy harbourmasters, enforcement officers, and honorary enforcement officers have the authority to issue an infringement notice for offences specified in [clause 7.1](#DLM3281873).
 
 (2.17.2) An infringement notice may be served—
 
@@ -508,16 +509,16 @@ No person may jump, dive, swim, or undertake other related activities, from or w
 
 #### 6.1 Applications to conduct events
 
-(6.1.1) Any person intending to conduct a race, speed trial, competition, or other organised water activity may apply to the Harbourmaster to—
+(6.1.1) Any person intending to conduct a race, speed trial, competition, or other organised water activity may apply to the harbourmaster to—
 
 - (a) temporarily suspend the application of speed limits for the purposes of facilitating the event; or
 - (b) temporarily reserve the area for the purpose of that activity.
 
-(6.1.2) The Harbourmaster may grant an application, for a period not exceeding 10 days and on such conditions as he or she may specify, if satisfied that suitable provisions are in place to protect the safety of persons taking part in the event and that the conduct of the event will not endanger the public.
+(6.1.2) The harbourmaster may grant an application, for a period not exceeding 10 days and on such conditions as he or she may specify, if satisfied that suitable provisions are in place to protect the safety of persons taking part in the event and that the conduct of the event will not endanger the public.
 
 (6.1.3) No grant of an application may have effect unless, not less than 7 days or more than 14 days before the commencement of the activity, public notice is given by the applicant specifying the period of the activity and details of the suspension of the application of speed limits for the area reserved for the event.
 
-(6.1.4) The Harbourmaster may recover from the applicant all actual and reasonable costs associated with the application, including any monitoring and advertising.
+(6.1.4) The harbourmaster may recover from the applicant all actual and reasonable costs associated with the application, including any monitoring and advertising.
 
 |  |
 | --- |
@@ -539,7 +540,7 @@ No person may jump, dive, swim, or undertake other related activities, from or w
 
 (7.1.1) Every person commits an offence against this bylaw who—
 
-- (a) fails, refuses, or neglects to comply with a lawful direction of the Harbourmaster or Deputy Harbourmaster or a person acting under the Harbourmaster's or Deputy Harbourmaster's authority; or
+- (a) fails, refuses, or neglects to comply with a lawful direction of the harbourmaster or deputy harbourmaster or a person acting under the harbourmaster's or deputy harbourmaster's authority; or
 - (b) obstructs, impedes, or interferes with the doing of anything enjoined, or authorised to be done, under this bylaw; or
 - (c) carries out an act in contravention of, or fails to comply with, a provision of this bylaw.
 
@@ -563,7 +564,7 @@ No person may jump, dive, swim, or undertake other related activities, from or w
 
 (7.2.1) On summary conviction for a breach of this bylaw, every person is liable to a fine not exceeding $500.
 
-(7.2.2) On service by the Harbourmaster of an infringement notice, every person is liable to pay the prescribed infringement fee prescribed in regulations made under the Act.
+(7.2.2) On service by the harbourmaster of an infringement notice, every person is liable to pay the prescribed infringement fee prescribed in regulations made under the Act.
 
 <a id="DLM3281875"></a>
 
@@ -803,50 +804,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 14 October 2010.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Lake Taupo Navigation Safety Bylaw 2010. The reprint incorporates all the amendments to the bylaw as at 27 July 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lake Taupo Navigation Safety Bylaw 2010 that incorporates all the amendments to that bylaw as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../../../act/public/2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
 Lake Taupo Navigation Safety Amendment Bylaw 2012 (*Gazette* 2012, p 2434)
 
