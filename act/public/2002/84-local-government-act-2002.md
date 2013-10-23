@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2013-10-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 October 2013
+**Version as at:** 23 October 2013
 
 **Assent:** 24 December 2002
 
@@ -3723,7 +3723,7 @@ Without limiting [section 145](#DLM172978), a territorial authority may make byl
 
 #### 151 General provisions applying to bylaws made under this Act
 
-(1AA) This section applies to a bylaw only if it is made under this Act.
+(1AA) This section applies to a bylaw only if it is made under this Act or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
 
 (1) A bylaw may require anything to be done in any manner, or within any time, that is required by the local authority or by a person referred to in the bylaw.
 
@@ -3741,6 +3741,7 @@ Without limiting [section 145](#DLM172978), a territorial authority may make byl
 
 - Section 151 heading: amended, on 28 June 2006, by [section 15(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373939) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 151(1AA): inserted, on 28 June 2006, by [section 15(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373939) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 151(1AA): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -3794,7 +3795,7 @@ Without limiting [section 145](#DLM172978), a territorial authority may make byl
 
 #### 155 Determination whether bylaw made under this Act is appropriate
 
-(1AA) This section applies to a bylaw only if it is made under this Act.
+(1AA) This section applies to a bylaw only if it is made under this Act or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
 
 (1) A local authority must, before commencing the process for making a bylaw, determine whether a bylaw is the most appropriate way of addressing the perceived problem.
 
@@ -3809,6 +3810,7 @@ Without limiting [section 145](#DLM172978), a territorial authority may make byl
 
 - Section 155 heading: amended, on 28 June 2006, by [section 16(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373939) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 155(1AA): inserted, on 28 June 2006, by [section 16(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373939) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 155(1AA): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -3818,9 +3820,9 @@ Without limiting [section 145](#DLM172978), a territorial authority may make byl
 
 (1) A local authority must use the special consultative procedure (as modified by [section 86](#DLM172334)) in—
 
-- (a) making a bylaw under this Act:
-- (b) amending a bylaw made under this Act:
-- (c) revoking a bylaw made under this Act.
+- (a) making a bylaw under this Act or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
+- (b) amending a bylaw made under this Act or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
+- (c) revoking a bylaw made under this Act or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
 
 (2) Despite subsection (1)(b), a local authority may, by resolution publicly notified,—
 
@@ -3832,6 +3834,9 @@ Without limiting [section 145](#DLM172978), a territorial authority may make byl
 <details><summary>Amendment history</summary>
 
 - Section 156: substituted, on 28 June 2006, by [section 17](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373941) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 156(1)(a): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 156(1)(b): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 156(1)(c): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -3864,7 +3869,7 @@ Without limiting [section 145](#DLM172978), a territorial authority may make byl
 
 #### 158 Review of bylaws made under this Act or the Local Government Act 1974
 
-(1) A local authority must review a bylaw made by it under this Act (other than a bylaw deemed to be made under this Act by [section 293](#DLM174223)) no later than 5 years after the date on which the bylaw was made.
+(1) A local authority must review a bylaw made by it under this Act or the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) (other than a bylaw deemed to be made under this Act by [section 293](#DLM174223)) no later than 5 years after the date on which the bylaw was made.
 
 (2) A local authority must review a bylaw made by it under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (other than a bylaw deemed to be made under this Act by [section 293](#DLM174223))—
 
@@ -3874,6 +3879,7 @@ Without limiting [section 145](#DLM172978), a territorial authority may make byl
 <details><summary>Amendment history</summary>
 
 - Section 158: substituted, on 28 June 2006, by [section 19](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373944) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 158(1): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -3881,11 +3887,12 @@ Without limiting [section 145](#DLM172978), a territorial authority may make byl
 
 #### 159 Further reviews of bylaws every 10 years
 
-A local authority must review a bylaw made by it under this Act or the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) no later than 10 years after it was last reviewed as required by [section 158](#DLM173410) or this section.
+A local authority must review a bylaw made by it under this Act, the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659), or the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) no later than 10 years after it was last reviewed as required by [section 158](#DLM173410) or this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 159: substituted, on 28 June 2006, by [section 19](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373944) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 159: amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -16592,6 +16599,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
