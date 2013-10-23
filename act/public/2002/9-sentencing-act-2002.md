@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2013
+**Version as at:** 23 October 2013
 
 **Assent:** 5 May 2002
 
@@ -3193,6 +3193,21 @@ When an offender performs any service or does any work or attends any course or 
 
 </details>
 
+<a id="DLM5693600"></a>
+
+#### 80MA Registrar must notify controlling officer and offender of resumption of sentence
+
+If the outcome of an offender's appeal against a sentence of home detention is unsuccessful and the offender has been granted bail under [section 53](../2000/38-bail-act-2000.md#DLM68994), [54](../2000/38-bail-act-2000.md#DLM68995), or [55](../2000/38-bail-act-2000.md#DLM68996) of the Bail Act 2000, the Registrar of the appeal court must—
+
+- (a) notify the controlling officer (within the meaning of [section 27](../2004/50-corrections-act-2004.md#DLM295428) of the Corrections Act 2004) of the probation area in which the sentence is to be served of the date on which the sentence is to resume; and
+- (b) notify the offender of that date if he or she is not present in court at the time the appeal is disposed of.
+
+<details><summary>Amendment history</summary>
+
+- Section 80MA: inserted, on 23 October 2013, by [section 38](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825722) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+
+</details>
+
 <a id="DLM136414"></a>
 
 #### 80N Imposition of post-detention conditions on offender
@@ -3606,6 +3621,43 @@ When an offender performs any service or does any work or attends any assessment
 <details><summary>Amendment history</summary>
 
 - Section 80ZG: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
+
+<a id="DLM5693606"></a>
+
+#### 80ZGD Effect of appeal on resumption of sentence of home detention
+
+(1) This section applies if—
+
+- (a) an offender has, on or after the commencement of this section, lodged an appeal against—
+  - (i) a sentence of home detention imposed before or after that commencement; or
+  - (ii) the conviction on which that sentence is based; or
+  - (iii) both; and
+- (b) the offender has been granted bail under [section 53](../2000/38-bail-act-2000.md#DLM68994), [54](../2000/38-bail-act-2000.md#DLM68995), or [55](../2000/38-bail-act-2000.md#DLM68996) of the Bail Act 2000; and
+- (c) the outcome of the appeal is that—
+  - (i) the appeal is dismissed; or
+  - (ii) the appeal is deemed pursuant to rules of court to be dismissed; or
+  - (iii) leave to appeal is refused; or
+  - (iv) neither the sentence of home detention nor the conviction on which it was made is set aside when the appeal is determined.
+
+(2) If this section applies,—
+
+- (a) the court to which the appeal is made must specify a date on which the offender must report to a probation officer and that date must be not earlier than 10 working days after the outcome of the appeal is determined and must fall on a working day; and
+- (b) the offender must report to a probation officer on that date; and
+- (c) the sentence of home detention resumes when the offender has reported to the probation officer on that date.
+
+(3) If the offender has been on bail for more than 2 months, the probation officer must, before the sentence of home detention resumes,—
+
+- (a) review the suitability of the home detention address; and
+- (b) ensure every relevant occupant consents, in accordance with [section 26A(3)](#DLM135582), to the offender resuming the sentence at the home detention residence; and
+- (c) if necessary, apply to the court for a variation or cancellation of the sentence under [section 80F](#DLM136406) or obtain from the chief executive of the Department of Corrections a variation of the home detention residence under section 80FA.
+
+(4) This section does not apply if the offender is detained under a sentence of imprisonment.
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZGD: inserted, on 23 October 2013, by [section 43](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088253) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
 
@@ -4974,7 +5026,7 @@ The court must not convict and discharge an offender unless it is satisfied that
 
 <details><summary>Amendment history</summary>
 
-- Section 112(6): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 112(6): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -7707,6 +7759,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Administration of Community Sentences and Orders Act 2013 (2013 No 88): [sections 38](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825722), [43](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088253)
 
 Bail Amendment Act 2013 (2013 No 66): [section 42](../2013/66-bail-amendment-act-2013.md#DLM4454302)
 
