@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2013
+**Version as at:** 24 October 2013
 
 Michael Hardie Boys, Governor General
 
@@ -22,9 +22,9 @@ At Wellington this 19th day of August 1996
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the New Zealand Customs Service.
 
@@ -3363,15 +3363,20 @@ In this regulation and [regulation 51ZZ](#DLM3516513), unless the context otherw
   - (i) Article 17 of Chapter 4 of the CEP Agreement; and
   - (ii) the operational certification procedures.
 
-(3) On and from 1 January 2012, the documents specified in subclause (1) must be read in the manner set out in the list made by the chief executive under subclause (4).
+(3) On and from 24 October 2013, the documents specified in subclause (1) must be read in the manner set out in the list made by the chief executive under subclause (4).
 
-(4) The chief executive must, by 1 January 2012, make a list that sets out the manner in which the documents specified in subclause (1) are required to be read in order to align them with the Harmonised System as in force in respect of New Zealand as at 1 January 2012.
+(4) The chief executive must, by 24 October 2013, make a list that sets out the manner in which the documents specified in subclause (1) are required to be read in order to align them with the Harmonised System as in force in respect of New Zealand as at 1 January 2012.
+
+(5) The list required by subclause (4) must also indicate those changes to the documents specified in subclause (1) that came into force on 1 January 2012 (in accordance with subclause (4) before its amendment by the [Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013)](../2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md#DLM5618128).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZZ: inserted, on 1 January 2011, by [regulation 7](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369647) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
 - Regulation 51ZZ(3): inserted, on 1 January 2012, by [regulation 7](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051740) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
+- Regulation 51ZZ(3): amended, on 24 October 2013, by [regulation 4(1)](../2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md#DLM5618135) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013 (SR 2013/395).
 - Regulation 51ZZ(4): inserted, on 1 January 2012, by [regulation 7](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051740) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
+- Regulation 51ZZ(4): amended, on 24 October 2013, by [regulation 4(2)](../2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md#DLM5618135) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013 (SR 2013/395).
+- Regulation 51ZZ(5): inserted, on 24 October 2013, by [regulation 4(3)](../2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md#DLM5618135) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013 (SR 2013/395).
 
 </details>
 
@@ -5128,6 +5133,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 3: substituted, on 1 January 2007, by [regulation 5](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414440) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
+- Schedule 3: amended, on 24 October 2013, by [regulation 5](../2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md#DLM5618116) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013 (SR 2013/395).
 - Schedule 3: amended, on 1 January 2012, by [regulation 8](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051720) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
 
 </details>
@@ -5205,11 +5211,11 @@ Signature:
 | **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
 | **Chapter 03** | **Fish and crustaceans, molluscs and other aquatic invertebrates** |  |
-| 0301 | Live fish. | Change to heading 0301 from any other chapter |
-| 0302 | Fish, fresh or chilled, excluding fish fillets and other fish meat of heading 0304. | Change to heading 0302 from any other chapter |
-| 0303 | Fish, frozen, excluding fish fillets and other fish meat of heading 0304. | Change to heading 0303 from any other chapter |
-| 0304 | Fish filets and other fish meat (whether or not minced), fresh, chilled or frozen. | Change to heading 0304 from any other heading |
-| 0305 | Fish, dried, salted or in brine; smoked fish, whether or not cooked before or during the smoking process; flours, meals and pellets of fish, fit for human consumption. | Change to heading 0305 from any other heading |
+| **0301** | Live fish. | Change to heading 0301 from any other chapter |
+| **0302** | Fish, fresh or chilled, excluding fish fillets and other fish meat of heading 0304. | Change to heading 0302 from any other chapter |
+| **0303** | Fish, frozen, excluding fish fillets and other fish meat of heading 0304. | Change to heading 0303 from any other chapter |
+| **0304** | Fish filets and other fish meat (whether or not minced), fresh, chilled or frozen. | Change to heading 0304 from any other heading |
+| **0305** | Fish, dried, salted or in brine; smoked fish, whether or not cooked before or during the smoking process; flours, meals and pellets of fish, fit for human consumption. | Change to heading 0305 from any other heading |
 | **0306** | Crustaceans, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; smoked crustaceans, whether in shell or not, whether or not cooked before or during the smoking process; crustaceans, in shell, cooked by steaming or by boiling in water, whether or not chilled, frozen, dried, salted or in brine; flours, meals and pellets of crustaceans, fit for human consumption. | Change to heading 0306 from any other chapter; or no change in tariff classification is required provided the good is smoked in the territory of a Party |
 | **0307** | Molluscs, whether in shell or not, live, fresh, chilled, frozen, dried, salted or in brine; smoked molluscs, whether in shell or not, whether or not cooked before or during the smoking process; flours, meals and pellets of molluscs, fit for human consumption. | Change to heading 0307 from any other chapter; or no change in tariff classification is required provided the good is smoked in the territory of a Party |
 | **0308** | Aquatic invertebrates other than crustaceans and molluscs, live, fresh, chilled, frozen, dried, salted or in brine; smoked aquatic invertebrates other than crustaceans and molluscs, whether or not cooked before or during the smoking process; flours, meals and pellets of aquatic invertebrates other than crustaceans and molluscs, fit for human consumption. | Change to heading 0308 from any other chapter; or no change in tariff classification is required provided the good is smoked in the territory of a Party |
@@ -5217,16 +5223,16 @@ Signature:
 | **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
 | **Chapter 04** | **Dairy produce; birds’ eggs; natural honey; edible products of animal origin, not elsewhere specified or included** |  |
-| 0401 | Milk and cream, not concentrated nor containing added sugar or other sweetening matter. | Change to heading 0401 from any other chapter |
-| 0402 | Milk and cream, concentrated or containing added sugar or other sweetening matter. | Change to heading 0402 from any other chapter |
-| 0403 | Buttermilk, curdled milk and cream, yogurt, kephir and other fermented or acidified milk and cream, whether or not concentrated or containing added sugar or other sweetening matter or flavoured or containing added fruit, nuts or cocoa. | Change to heading 0403 from any other chapter |
-| 0404 | Whey, whether or not concentrated or containing added sugar or other sweetening matter; products consisting of natural milk constituents, whether or not containing added sugar or other sweetening matter, not elsewhere specified or included. | Change to heading 0404 from any other chapter |
-| 0405 | Butter and other fats and oils derived from milk; dairy spreads. | Change to heading 0405 from any other chapter |
-| 0406 | Cheese and curd. | Change to heading 0406 from any other chapter |
-| 0407 | Birds’ eggs, in shell, fresh, preserved or cooked. | Change to heading 0407 from any other chapter |
-| 0408 | Birds’ eggs, not in shell, and egg yolks, fresh, dried, cooked by steaming or by boiling in water, moulded, frozen or otherwise preserved, whether or not containing added sugar or other sweetening matter. | Change to heading 0408 from any other chapter |
-| 0409 | Natural honey. | Change to heading 0409 from any other chapter |
-| 0410 | Edible products of animal origin, not elsewhere specified or included. | Change to heading 0410 from any other chapter |
+| **0401** | Milk and cream, not concentrated nor containing added sugar or other sweetening matter. | Change to heading 0401 from any other chapter |
+| **0402** | Milk and cream, concentrated or containing added sugar or other sweetening matter. | Change to heading 0402 from any other chapter |
+| **0403** | Buttermilk, curdled milk and cream, yogurt, kephir and other fermented or acidified milk and cream, whether or not concentrated or containing added sugar or other sweetening matter or flavoured or containing added fruit, nuts or cocoa. | Change to heading 0403 from any other chapter |
+| **0404** | Whey, whether or not concentrated or containing added sugar or other sweetening matter; products consisting of natural milk constituents, whether or not containing added sugar or other sweetening matter, not elsewhere specified or included. | Change to heading 0404 from any other chapter |
+| **0405** | Butter and other fats and oils derived from milk; dairy spreads. | Change to heading 0405 from any other chapter |
+| **0406** | Cheese and curd. | Change to heading 0406 from any other chapter |
+| **0407** | Birds’ eggs, in shell, fresh, preserved or cooked. | Change to heading 0407 from any other chapter |
+| **0408** | Birds’ eggs, not in shell, and egg yolks, fresh, dried, cooked by steaming or by boiling in water, moulded, frozen or otherwise preserved, whether or not containing added sugar or other sweetening matter. | Change to heading 0408 from any other chapter |
+| **0409** | Natural honey. | Change to heading 0409 from any other chapter |
+| **0410** | Edible products of animal origin, not elsewhere specified or included. | Change to heading 0410 from any other chapter |
 
 | **Tariff item** | **Description of products** | **Product specific rules** |
 | --- | --- | --- |
@@ -5781,7 +5787,9 @@ Signature:
 |  | 284920 | \- Of silicon | Change to subheading 284920 from any other subheading |
 |  | 284990 | \- Other | Change to subheading 284990 from any other subheading |
 | 2850 |  | Hydrides, nitrides, azides, silicides and borides, whether or not chemically defined, other than compounds which are also carbides of heading 2849. | Change to heading 2850 from any other heading |
-| **2852** |  | Inorganic or organic compounds of mercury, whether or not chemically defined, excluding amalgams | Change to heading 2852 from any other heading |
+| **2852** |  | Inorganic or organic compounds of mercury, whether or not chemically defined, excluding amalgams |  |
+|  | 285210 | - chemically defined | Change to subheading 285210 from any other heading |
+|  | 285290 | - other | Change to subheading 285290 from any other subheading |
 | 2853 |  | Other inorganic compounds (including distilled or conductivity water and water of similar purity); liquid air (whether or not rare gases have been removed); compressed air; amalgams, other than amalgams of precious metals. | Change to heading 2853 from any other heading |
 
 | Tariff item | Description of products | Product specific rules |
@@ -7946,6 +7954,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3A: amended, on 24 October 2013, by [regulation 6](../2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md#DLM5618118) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013 (SR 2013/395).
 - Schedule 3A: amended, on 1 January 2012, by [regulation 9](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051722) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
 
 </details>
@@ -9365,35 +9374,35 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 0904 |  | Pepper of the genus *piper*; dried or crushed or ground fruits of the genus *capsicum* or of the genus *pimenta*: |  |
 | 0904 | 0904.11 | -pepper: neither crushed nor ground | RVC(40) or CC |
 | 0904 | 0904.12 | -pepper: crushed or ground | RVC(40) or CTSH |
-| 0904 | 0904.21 | -fruits of the genus *Capsicum* or of the genus *Pimenta*: dried, neither crushed nor ground | RVC (40) or CC |
+| 0904 | 0904.21 | -fruits of the genus *Capsicum* or of the genus *Pimenta*: dried, neither crushed nor ground | RVC(40) or CTSH |
 | 0904 | 0904.22 | -fruits of the genus *Capsicum* or of the genus *Pimenta*: crushed or ground | RVC (40) or CTSH |
 | 0905 |  | Vanilla | RVC( 40) or CC |
 | 0905 | 0905.10 | -neither crushed nor ground | RVC(40) or CC |
-| 0905 | 0905.20 | -crushed or ground | RVC(40) or CTSH |
+| 0905 | 0905.20 | -crushed or ground | RVC(40) or CC |
 | 0906 |  | Cinnamon and cinnamon-tree flowers |  |
 | 0906 | 0906.11 | -neither crushed nor ground: cinnamon (*cinnamomum zeylanicum blume*) | RVC(40) or CC |
 | 0906 | 0906.19 | -neither crushed not ground: other | RVC(40) or CC |
 | 0906 | 0906.20 | -crushed or ground | RVC(40) or CTSH |
 | 0907 |  | Cloves (whole fruit, cloves and stems) | RVC(40) or CC |
 | 0907 | 0907.10 | -neither crushed nor ground | RVC(40) or CC |
-| 0907 | 0907.20 | -crushed or ground | RVC(40) or CTSH |
+| 0907 | 0907.20 | -crushed or ground | RVC(40) or CC |
 | 0908 |  | Nutmeg, mace and cardamoms | RVC(40) or CC |
 | 0908 | 0908.11 | -nutmeg: neither crushed nor ground | RVC(40) or CC |
-| 0908 | 0908.12 | -nutmeg: crushed or ground | RVC(40) or CTSH |
+| 0908 | 0908.12 | -nutmeg: crushed or ground | RVC(40) or CC |
 | 0908 | 0908.21 | -mace: neither crushed nor ground | RVC(40) or CC |
-| 0908 | 0908.22 | -mace: crushed or ground | RVC(40) or CTSH |
+| 0908 | 0908.22 | -mace: crushed or ground | RVC(40) or CC |
 | 0908 | 0908.31 | -cardamoms: neither crushed nor ground | RVC(40) or CC |
-| 0908 | 0908.32 | -cardamoms: crushed or ground | RVC(40) or CTSH |
+| 0908 | 0908.32 | -cardamoms: crushed or ground | RVC(40) or CC |
 | 0909 |  | Seeds of anise, badian, fennel, coriander, cumin or caraway; juniper berries | RVC(40) or CC |
 | 0909 | 0909.21 | -seeds of coriander: neither crushed nor ground | RVC(40) or CC |
-| 0909 | 0909.22 | -seeds of coriander: crushed or ground | RVC(40) or CTSH |
+| 0909 | 0909.22 | -seeds of coriander: crushed or ground | RVC(40) or CC |
 | 0909 | 0909.31 | -seeds of cumin: neither crushed nor ground | RVC(40) or CC |
-| 0909 | 0909.32 | -seeds of cumin: crushed or ground | RVC(40) or CTSH |
+| 0909 | 0909.32 | -seeds of cumin: crushed or ground | RVC(40) or CC |
 | 0909 | 0909.61 | -seeds of anise, badian, caraway or fennel; juniper berries: neither crushed nor ground | RVC (40) or CC |
 | 0909 | 0909.62 | -seeds of anise, badian, caraway or fennel; juniper berries: crushed or ground | RVC (40) or CTSH |
 | 0910 |  | Ginger, saffron, turmeric (curcuma), thyme, bay leaves, curry and other spices: |  |
 | 0910 | 0910.11 | -ginger: neither crushed nor ground | RVC(40) or CC |
-| 0910 | 0910.12 | -ginger: crushed or ground | RVC(40) or CTSH |
+| 0910 | 0910.12 | -ginger: crushed or ground | RVC(40) or CC |
 | 0910 | 0910.20 | -saffron | RVC(40) or CC |
 | 0910 | 0910.30 | -turmeric (curcuma) | RVC(40) or CC |
 | 0910 | 0910.91 | -other spices: mixtures referred to in Note 1(b) to this chapter | RVC(40) or CTH |
@@ -9853,7 +9862,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 2849 | 2849.90 | -other | RVC(40) or CTSH |
 | 2850 |  | Hydrides, nitrides, azides, silicides and borides, whether or not chemically defined, other than compounds which are also carbides of heading 2849 | RVC(40) or CTH |
 | 2852 |  | Inorganic or organic compounds of mercury, whether or not chemically defined, excluding amalgams: |  |
-| 2852 | 2852.10 | -chemically defined | RVC (40) or CTSH |
+| 2852 | 2852.10 | -chemically defined | RVC(40) or CTH |
 | 2852 | 2852.90 | -other | RVC (40) or CTSH |
 | 2853 |  | Other inorganic compounds (including distilled or conductivity water and water of similar purity); liquid air (whether or not rare gases have been removed); compressed air; amalgams, other than amalgams of precious metals | RVC(40) or CTH |
 | **Chapter 29** |  | **Organic chemicals** |  |
@@ -10126,9 +10135,6 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 2930 | 2930.50 | -captafol (ISO) and methamidophos (ISO) | RVC(40) or CTSH |
 | 2930 | 2930.90 | -other | RVC(40) or CTSH |
 | 2931 |  | Other organo-inorganic compounds | RVC(40) or CTH |
-| 2931 | 2931.10 | -tetramethyl lead and tetraethyl lead | RVC(40) or CTSH |
-| 2931 | 2931.20 | -tributyltin compounds | RVC(40) or CTSH |
-| 2931 | 2931.90 | -other | RVC(40) or CTSH |
 | 2932 |  | Heterocyclic compounds with oxygen hetero-atom(s) only: |  |
 | 2932 | 2932.11 | -compounds containing an unfused furan ring (whether or not hydrogenated) in the structure: tetrahydrofuran | RVC(40) or CTSH |
 | 2932 | 2932.12 | -compounds containing an unfused furan ring (whether or not hydrogenated) in the structure: 2-furaldehyde (furfuraldehyde) | RVC(40) or CTSH |
@@ -12059,8 +12065,8 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 | 8523 |  | Discs, tapes, solid-state non-volatile storage devices, “smart cards” and other media for the recording of sound or of other phenomena, whether or not recorded, including matrices and masters for the production of discs, but excluding products of Chapter 37: |  |
 | 8523 | 8523.21 | -magnetic media: cards incorporating a magnetic stripe | RVC(40) or CTH, or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.21 confers origin whether or not there has been a change in tariff classification |
 | 8523 | 8523.29 | -magnetic media: other | RVC(40) or CTH, or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.29 confers origin whether or not there has been a change in tariff classification |
-| 8523 | 8523.41 | -optical media: unrecorded | RVC(40) or CTH or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.21 shall confer origin whether or not there has been a change in tariff classification |
-| 8523 | 8523.49 | -optical media: other | RVC(40) or CTH or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.21 shall confer origin whether or not there has been a change in tariff classification |
+| 8523 | 8523.41 | -optical media: unrecorded | RVC(40) or CTH |
+| 8523 | 8523.49 | -optical media: other | RVC(40) or CTSH |
 | 8523 | 8523.51 | -semiconductor media: solid-state non-volatile storage devices | RVC(40) or CTH, or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.51 confers origin whether or not there has been a change in tariff classification |
 | 8523 | 8523.52 | -semiconductor media: “smart cards” | CTH, or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.52 confers origin whether or not there has been a change in tariff classification |
 | 8523 | 8523.59 | -semiconductor media: other | CTH, or Recording sound or other similarly recorded phenomena onto blank or unrecorded media of subheading 8523.59 confers origin whether or not there has been a change in tariff classification |
@@ -12511,6 +12517,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8: amended, on 24 October 2013, by [regulation 7](../2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md#DLM5618120) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013 (SR 2013/395).
 - Schedule 8: amended, on 1 January 2012, by [regulation 11](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051726) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
 
 </details>
@@ -12603,7 +12610,7 @@ At Wellington this 18th day of June 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 286(1)(m) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)of the Customs and Excise Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to section 286(1)(m) and (2) of the Customs and Excise Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -12623,50 +12630,23 @@ Michael Webster,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 21 June 2012.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 August 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs and Excise Regulations 1996 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013](../2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md#DLM5618128) (SR 2013/395)
 
 [Customs and Excise (Customs Appeal Authority Fee) Amendment Regulations 2013](../2013/211-customs-and-excise-customs-appeal-authority-fee-amendment-regulations-2013.md#DLM5183200) (SR 2013/211)
 
