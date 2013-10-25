@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 25 October 2013
 
 **Assent:** 16 September 2008
 
@@ -1878,11 +1878,14 @@ Until the commencement of regulations under this Act prescribing a Police crest 
 
 #### 115A Validation of constable's oaths
 
-A Police employee or judicial officer who has administered the constable's oath described in [section 22(1)](#DLM1102205) in the period that commenced on 1 October 2008 and ended with the close of 12 October 2009 is to be treated as having been authorised, throughout that period, by the Commissioner to administer the oath and as having administered the oath in accordance with section 22.
+(1) A Police employee or judicial officer who has administered the constable's oath described in [section 22(1)](#DLM1102205) in the period that commenced on 1 October 2008 and ended with the close of 12 October 2009 is to be treated as having been authorised, throughout that period, by the Commissioner to administer the oath and as having administered the oath in accordance with section 22.
+
+(2) A Police employee who has administered the constable's oath described in [section 22(1)](#DLM1102205) in the period that commenced on 13 October 2009 and ended with the close of 13 October 2013 is to be treated as having been authorised, throughout that period, by the Commissioner to administer the oath and as having administered the oath in accordance with section 22.
 
 <details><summary>Amendment history</summary>
 
 - Section 115A: inserted, on 8 December 2009, by [section 4](../2009/58-policing-constables-oaths-validation-amendment-act-2009.md#DLM2534108) of the Policing (Constable's Oaths Validation) Amendment Act 2009 (2009 No 58).
+- Section 115A(2): inserted, on 25 October 2013, by [section 4](../2013/90-policing-constables-oaths-validation-amendment-act-2013.md#DLM5641910) of the Policing (Constable’s Oaths Validation) Amendment Act 2013 (2013 No 90).
 
 </details>
 
@@ -3188,6 +3191,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Policing (Constable’s Oaths Validation) Amendment Act 2013](../2013/90-policing-constables-oaths-validation-amendment-act-2013.md#DLM5641901) (2013 No 90)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
