@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 25 October 2013
 
 **Assent:** 17 December 1980
 
@@ -1347,8 +1347,8 @@ may, subject to the relevant conservation management strategy or management plan
 - (j) prescribing the safety devices to be fitted to any machinery or device operated in any park under the authority of any agreement, lease, or licence made or granted by the Minister, and regulating the operation and maintenance of such machinery or devices:
 - (k) prohibiting the hovering over or landing of any aircraft on any part of a park:
 - (l) prescribing conditions upon which operators and pilots in command of aircraft may land and take off or set down, pick up, or recover within any park any person, livestock, carcass, or article of any description:
-- (m) prescribing fines, not exceeding $500 in any one case, for the breach of any bylaw made under paragraphs (a) to (j):
-- (n) prescribing fines, not exceeding $5,000 in any one case, for the breach of any bylaw made under paragraph (k) or paragraph (l).
+- (m) prescribing fines, not exceeding $5,000 in any one case, for the breach of any bylaw made under paragraphs (a) to (j):
+- (n) prescribing fines, not exceeding $10,000 in any one case, for the breach of any bylaw made under paragraphs (k) to (l).
 
 (2) Bylaws may be made under subsection (1) in respect of parks generally, or in respect of any 1 or more of those parks.
 
@@ -1359,6 +1359,8 @@ may, subject to the relevant conservation management strategy or management plan
 <details><summary>Amendment history</summary>
 
 - Section 56(1)(d): replaced, on 10 April 1990, by [section 124](../1990/31-conservation-law-reform-act-1990.md#DLM209418) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 56(1)(m): replaced, on 25 October 2013, by [section 10](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425521) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 56(1)(n): replaced, on 25 October 2013, by [section 10](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425521) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 
 </details>
 
@@ -1734,9 +1736,9 @@ Any local authority may from time to time make contributions out of its general 
 
 (6) Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence, be liable to pay the cost of repairing or restoring any damage done to the park, or to any plant or property growing or being in the park in the course of committing such an offence.
 
-(7) Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence and in addition to any costs for which he may be liable under subsection (6), be liable to pay twice the full market value of any animal or substance removed from the park if the District Court Judge is satisfied that the animal or substance was so removed in the course of committing such an offence for commercial or other gain.
+(7) *\[Repealed\]*
 
-(8) For the purposes of subsections (6) and (7), the cost or value shall be assessed by a District Court Judge, and shall be recoverable in like manner as a fine.
+(8) For the purpose of subsection (6), the cost or value shall be assessed by a District Court Judge, and shall be recoverable in like manner as a fine.
 
 1952 No 54 s 54; 1955 No 75 s 2; 1968 No 136 s 5(2)(d); 1974 No 69 s 10; 1977 No 82 ss 7(1), (3), 8(1), 9
 
@@ -1748,6 +1750,8 @@ Any local authority may from time to time make contributions out of its general 
 - Section 60(2)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 60(2)(c): amended, on 1 July 1996, by [section 10(3)(a)](../1996/4-national-parks-amendment-act-1996.md#DLM373633) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 60(2)(d): amended, on 1 July 1996, by [section 10(3)(b)](../1996/4-national-parks-amendment-act-1996.md#DLM373633) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 60(7): repealed, on 25 October 2013, by [section 11(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469507) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 60(8): amended, on 25 October 2013, by [section 11(2)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469507) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 60(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1973,20 +1977,75 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 </details>
 
-<a id="DLM38512"></a>
+<a id="DLM5697405"></a>
 
-#### 70 Penalty for offences
+#### 69A Penalties for certain offences
 
-Every person who commits an offence against this Act for which no penalty is prescribed elsewhere in this Act is liable on conviction,—
+(1) Every person who commits an offence against any of the provisions listed in subsection (2) is liable on conviction to the penalties prescribed in subsection (3).
 
-- (a) where the offence was committed by an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,500, and where the offence is a continuing one, to a further fine not exceeding $250 for every day on which the offence has continued:
-- (b) where the offence was committed by a corporation, to a fine not exceeding $25,000, and, where the offence is a continuing one to a further fine not exceeding $2,500 for every day on which the offence has continued.
+(2) The provisions are—
 
-1952 No 54 s 54(3); 1977 No 82 s 8(1)
+- (a) [section 13(5)](#DLM37919), which relates to access to specially protected areas:
+- (b) [section 60(1)(a) to (i), (k), and (l)](#DLM38282), which relate to unauthorised acts in parks:
+- (c) [section 60(2)(a) and (b)](#DLM38282), which relate to failure to remove animals, vehicles, or aircraft from parks:
+- (d) [section 60(4)(b) and (c)](#DLM38282), which relate to the use of firearms:
+- (e) [section 63(a)](#DLM38298), which relates to wilfully obstructing rangers.
+
+(3) The penalties are,—
+
+- (a) in the case of an individual, imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $200,000:
+- (c) in any case, where the offence is a continuing one, a further fine not exceeding $10,000 for every day on which the offence continues.
 
 <details><summary>Amendment history</summary>
 
-- Section 70: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69A: inserted, on 25 October 2013, by [section 12](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469508) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+
+</details>
+
+<a id="DLM5697406"></a>
+
+#### 69B Penalties for offences committed for commercial gain or reward
+
+(1) If a person is convicted of an offence against this Act and, on sentencing for that offence, the court is satisfied beyond reasonable doubt that the offence was committed for the purpose of commercial gain or reward (whether or not any gain or reward is realised), the person is liable instead of any penalty otherwise prescribed to,—
+
+- (a) in the case of an individual, imprisonment for a term not exceeding 5 years or a fine not exceeding $300,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $300,000:
+- (c) in any case, where the offence is a continuing one, a further fine not exceeding $20,000 for every day on which the offence continues.
+
+(2) Subsection (1) overrides every other provision of this Act to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 69B: inserted, on 25 October 2013, by [section 12](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469508) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+
+</details>
+
+<a id="DLM38512"></a>
+
+#### 70 Penalties
+
+Every person who commits an offence against this Act for which no penalty is prescribed elsewhere in this Act is liable on conviction to,—
+
+- (a) in the case of an individual, imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $200,000:
+- (c) in any case, where the offence is a continuing one, a further fine not exceeding $10,000 for every day on which the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Section 70: replaced, on 25 October 2013, by [section 13](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425522) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+
+</details>
+
+<a id="DLM5697416"></a>
+
+#### 70A Sentence of community work
+
+A court may sentence any individual who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 70A: inserted, on 25 October 2013, by [section 13](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425522) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 
 </details>
 
@@ -2402,6 +2461,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 2](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425519)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
