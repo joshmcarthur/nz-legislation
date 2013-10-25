@@ -9,9 +9,9 @@ assent: "1953-10-31"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 25 October 2013
 
 **Assent:** 31 October 1953
 
@@ -497,7 +497,7 @@ provided that—
 
 (3) Any prohibition or restriction imposed by an Order in Council under this section may be absolute or conditional, and the Order may authorise the Minister or the Director-General to grant exemptions from any such prohibition or restriction.
 
-(4) Every person who does any act that is for the time being prohibited by an Order in Council issued under this section or fails to comply in any respect with any condition imposed in any such Order commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(3)](#DLM278189).
+(4) Every person who does any act that is for the time being prohibited by an Order in Council issued under this section or fails to comply in any respect with any condition imposed in any such Order commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(7)](#DLM278189).
 
 (5) Every person having any estate or interest in any land included without his consent in any wildlife sanctuary which is injuriously affected or damaged or reduced in value by its inclusion in the sanctuary shall be entitled to full compensation for the same from the Minister. All such claims for compensation shall, unless settled by agreement, be determined within the time and in the manner provided by the Public Works Act 1928, as in the case of land injuriously affected by a public work, and, subject to this section, the provisions of that Act relating to compensation shall, as far as they are applicable and with the necessary modifications, apply accordingly.
 
@@ -528,6 +528,7 @@ provided that—
 - Section 9(3): amended, on 24 May 2013, by [section 4(7)](../2013/18-wildlife-amendment-act-2013.md#DLM5138207) of the Wildlife Amendment Act 2013 (2013 No 18).
 - Section 9(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 9(4): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 9(4): amended, on 25 October 2013, by [section 19](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469517) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 9(4): amended, on 24 May 2013, by [section 4(3)](../2013/18-wildlife-amendment-act-2013.md#DLM5138207) of the Wildlife Amendment Act 2013 (2013 No 18).
 - Section 9(4): amended, on 24 May 2013, by [section 4(6)](../2013/18-wildlife-amendment-act-2013.md#DLM5138207) of the Wildlife Amendment Act 2013 (2013 No 18).
 
@@ -615,7 +616,7 @@ provided that nothing in any such prohibition or restriction shall derogate from
 
 (1B) Any prohibition or restriction under subsection (1A) may be absolute or conditional, and the Proclamation or notice may authorise the Minister or the Director-General to grant exemptions from the prohibition or restriction.
 
-(1C) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(3)](#DLM278189) who does any act that is for the time being prohibited by a Proclamation or notice under subsection (1A) or fails to comply in any respect with any condition imposed in any such Proclamation or notice.
+(1C) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189) who does any act that is for the time being prohibited by a Proclamation or notice under subsection (1A) or fails to comply in any respect with any condition imposed in any such Proclamation or notice.
 
 (2) Where a wildlife refuge has been declared under subsection (1), the Minister may authorise in writing the occupier of any land included in the wildlife refuge or any other person having the authority of the occupier—
 
@@ -629,7 +630,7 @@ provided that nothing in any such prohibition or restriction shall derogate from
 
 (3) While any Proclamation or notice under subsection (1) remains in force, it shall not be lawful for any person, except as provided in subsection (2) or subsection (2A) or in subsection (2) of [section 5](#DLM277093) or pursuant to an authority granted under [section 53](#DLM277890) or [section 54](#DLM277897), to hunt or kill for any purpose, or molest, capture, disturb, harry, or worry any wildlife in the wildlife refuge, or to take, destroy, or disturb the nests, eggs, or spawn of any such wildlife, or for any person to bring onto the wildlife refuge or have in his possession or discharge in the wildlife refuge any firearm or explosive, or have in his possession or control in the wildlife refuge any dog or cat, or to do anything likely to cause any wildlife to leave the wildlife refuge.
 
-(3A) Every person who contravenes subsection (3) commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(1)](#DLM278189).
+(3A) Every person who contravenes subsection (3) commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189).
 
 (4) Notwithstanding anything in this Act or in any regulations under this Act, the performance in any wildlife refuge by any person of any act authorised by the Minister under subsection (2) shall not be deemed a breach of this Act.
 
@@ -656,6 +657,7 @@ provided that nothing in any such prohibition or restriction shall derogate from
 - Section 14(1B): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 14(1B): amended, on 6 December 1983, by section 3(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14(1C): inserted, on 10 May 1956, by section 3 of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 14(1C): amended, on 25 October 2013, by [section 20(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469518) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 14(1C): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 14(1C): amended, on 6 December 1983, by section 3(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14(2)(d): replaced, on 17 November 1964, by section 3(1) of the Wildlife Amendment Act 1964 (1964 No 63).
@@ -665,6 +667,7 @@ provided that nothing in any such prohibition or restriction shall derogate from
 - Section 14(3): amended, on 6 December 1983, by section 3(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 14(3): amended, on 21 October 1959, by section 4(4) of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 14(3A): inserted, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 14(3A): amended, on 25 October 2013, by [section 20(2)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469518) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 
 </details>
 
@@ -695,7 +698,7 @@ provided that—
 
 (3) Any prohibition or restriction imposed by a Proclamation under this section may be absolute or conditional, and the Proclamation may authorise the Minister or the Director-General to grant exemptions from any such prohibition or restriction.
 
-(4) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(3)](#DLM278189) who does any act that is prohibited by a Proclamation issued under this section, or fails to comply in any respect with any condition imposed in any such Proclamation.
+(4) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189) who does any act that is prohibited by a Proclamation issued under this section, or fails to comply in any respect with any condition imposed in any such Proclamation.
 
 <details><summary>Amendment history</summary>
 
@@ -708,6 +711,7 @@ provided that—
 - Section 14A(1) proviso paragraph (d): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 14A(1) proviso paragraph (e): replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 14A(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 14A(4): amended, on 25 October 2013, by [section 21](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469519) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 14A(4): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 
 </details>
@@ -2028,11 +2032,12 @@ and may in any such authority authorise the holder to have any such wildlife or 
 
 (6) Notwithstanding anything in any other provision of this Act, any authority issued under this section may contain conditions authorising the holder to use, for the purpose of catching alive or killing any wildlife or game, any live decoys or any net or noose or trap or any firearm or any other method the use of which is otherwise expressly prohibited by this Act or by any regulations made under this Act.
 
-(7) Every person to whom any authority is granted under or pursuant to this section or, where the authority is given to a Fish and Game Council, the Council and every officer or employee of the Council or other person exercising the powers of the Council pursuant to that authority who commits a breach of or fails to comply with any condition on which the authority was granted commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(1)](#DLM278189).
+(7) Every person to whom any authority is granted under or pursuant to this section or, where the authority is given to a Fish and Game Council, the Council and every officer or employee of the Council or other person exercising the powers of the Council pursuant to that authority who commits a breach of or fails to comply with any condition on which the authority was granted commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189).
 
 <details><summary>Amendment history</summary>
 
 - Section 53: replaced, on 10 April 1990, by [section 80](../1990/31-conservation-law-reform-act-1990.md#DLM209128) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 53(7): amended, on 25 October 2013, by [section 22](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469520) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 53(7): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 
 </details>
@@ -2218,7 +2223,7 @@ provided further that nothing in this subsection shall have effect so as to impo
 
 (5A) Every person who, not being duly authorised, wilfully removes, injures, or damages in any way any vehicle, animal, equipment, or supplies brought onto any land pursuant to subsection (1) commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(1)](#DLM278189).
 
-(6) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(1)](#DLM278189) who wilfully obstructs or hinders or resists the Director-General or any authorised officer or servant of the Department in the exercise of any of the powers conferred by this section.
+(6) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(7)](#DLM278189) who wilfully obstructs or hinders or resists the Director-General or any authorised officer or servant of the Department in the exercise of any of the powers conferred by this section.
 
 1945 No 40 [s 81](../1945/40-statutes-amendment-act-1945.md#DLM239198)
 
@@ -2228,6 +2233,7 @@ provided further that nothing in this subsection shall have effect so as to impo
 - Section 59(4): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 59(5): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 59(5A): inserted, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 59(6): amended, on 25 October 2013, by [section 23](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469521) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 59(6): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 59(6): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
@@ -2267,7 +2273,7 @@ A person who does any act in pursuance or intended pursuance of any of the funct
 
 (5) Any authorised person referred to in subsection (4) may exercise in respect of anything produced to him pursuant to that subsection the powers of search and seizure conferred on rangers by [section 39](#DLM277812).
 
-(6) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(1)](#DLM278189) who fails to produce on demand under subsection (4) anything referred to in that subsection.
+(6) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189) who fails to produce on demand under subsection (4) anything referred to in that subsection.
 
 1921–22 No 57 s 34
 
@@ -2276,6 +2282,7 @@ A person who does any act in pursuance or intended pursuance of any of the funct
 - Section 61(2): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 61(3)(c): repealed, on 10 April 1990, by [section 83](../1990/31-conservation-law-reform-act-1990.md#DLM209132) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 61(3)(g): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 61(6): amended, on 25 October 2013, by [section 24](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469522) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 61(6): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 
 </details>
@@ -2373,11 +2380,12 @@ Every person commits an offence against this Act and is liable on conviction to 
 
 #### 64 Offences in relation to wildlife sanctuaries
 
-Every person who, without lawful authority, breaches or fails to comply with any of the provisions of this Act relating to wildlife sanctuaries or of any Order in Council under [section 9](#DLM277212) commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(3)](#DLM278189).
+Every person who, without lawful authority, breaches or fails to comply with any of the provisions of this Act relating to wildlife sanctuaries or of any Order in Council under [section 9](#DLM277212) commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(7)](#DLM278189).
 
 <details><summary>Amendment history</summary>
 
 - Section 64: replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 64: amended, on 25 October 2013, by [section 25](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469523) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 64: amended, on 24 May 2013, by [section 6](../2013/18-wildlife-amendment-act-2013.md#DLM5138209) of the Wildlife Amendment Act 2013 (2013 No 18).
 
 </details>
@@ -2386,7 +2394,7 @@ Every person who, without lawful authority, breaches or fails to comply with any
 
 #### 65 Other offences
 
-(1) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(1)](#DLM278189) who—
+(1) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189) who—
 
 - (a) gives or agrees to give or offers to any ranger or to any officer or servant of the Department or the New Zealand Fish and Game Council or any Fish and Game Council or to any person under the control of any ranger or of any officer or servant of the Department or the New Zealand Fish and Game Council or any Fish and Game Council any gift or consideration as an inducement or reward for any act done or to be done, or any forbearance observed or to be observed, or any favour shown or to be shown, by that ranger, officer, servant, or person in or in relation to the exercise of any powers or the discharge of any duties vested in or imposed on that ranger, officer, servant, or person under this Act, or, who being a ranger or an officer or servant of the Department or the New Zealand Fish and Game Council or any Fish and Game Council or a person under the control of any ranger or of any officer or servant of the Department or the New Zealand Fish and Game Council or any Fish and Game Council, accepts or agrees to accept or solicits any such gift or consideration as aforesaid:
 - (b) personates or falsely pretends to be a ranger or an officer or servant of the Department or the New Zealand Fish and Game Council or any Fish and Game Council:
@@ -2414,6 +2422,7 @@ Every person who, without lawful authority, breaches or fails to comply with any
 
 <details><summary>Amendment history</summary>
 
+- Section 65(1): amended, on 25 October 2013, by [section 26](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469524) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 65(1): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 65(1)(a): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
 - Section 65(1)(b): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
@@ -2451,9 +2460,9 @@ Every person who, without lawful authority, breaches or fails to comply with any
 
 (1) Where any person is found offending against this Act or against any regulations or notification under or pursuant to this Act, it shall be lawful for any authorised person as defined in subsection (3) of [section 61](#DLM278131) to require the offender forthwith to desist from the offence and also to tell his real Christian name, surname, and place of abode.
 
-(2) Every person who, after being required to desist from offending under subsection (1), wilfully continues the offence commits a further offence against this Act and is liable on conviction to the penalty set out in [section 67F(1)](#DLM278189).
+(2) Every person who, after being required to desist from offending under subsection (1), wilfully continues the offence commits a further offence against this Act and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189).
 
-(3) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(1)](#DLM278189) who, after being required to give his or her Christian name, surname, and place of abode under subsection (1),—
+(3) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189) who, after being required to give his or her Christian name, surname, and place of abode under subsection (1),—
 
 - (a) fails to give his or her real Christian name, or surname, or place of abode:
 - (b) gives a false name or place of abode.
@@ -2461,7 +2470,9 @@ Every person who, without lawful authority, breaches or fails to comply with any
 <details><summary>Amendment history</summary>
 
 - Section 66(2): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 66(2): amended, on 25 October 2013, by [section 27](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469525) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 66(3): inserted, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 66(3): amended, on 25 October 2013, by [section 27](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469525) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 
 </details>
 
@@ -2477,7 +2488,7 @@ Every person who, without lawful authority, breaches or fails to comply with any
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
-- (fa) commits an offence against [section 63A](#DLM278144) (which relates to the taking of absolutely or partially protected marine wildlife) shall be liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $250,000 and to a further fine not exceeding $10,000 for every item of marine wildlife (other than coral) in respect of which the offence was committed:
+- (fa) commits an offence against [section 63A](#DLM278144) (which relates to the taking of absolutely or partially protected marine wildlife) is liable to imprisonment for a term not exceeding 2 years, or to a fine not exceeding $250,000, or both:
 - (fb) commits an offence against [section 63B](#DLM278147) (which relates to the reporting of accidental or incidental death of absolutely or partially protected wildlife) shall be liable to a fine not exceeding $10,000.
 - (g) *\[Repealed\]*
 
@@ -2494,7 +2505,7 @@ Every person who, without lawful authority, breaches or fails to comply with any
 - Section 67(1)(d): repealed, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 67(1)(e): repealed, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 67(1)(f): repealed, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 67(1)(fa): inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 67(1)(fa): replaced, on 25 October 2013, by [section 28](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425533) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 67(1)(fb): inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 67(1)(g): repealed, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 67(2): repealed, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
@@ -2505,12 +2516,10 @@ Every person who, without lawful authority, breaches or fails to comply with any
 
 #### 67A Penalties for offences in respect of absolutely protected wildlife
 
-(1) A person convicted of an offence under any of the provisions listed in subsection (2) is liable,—
+(1) Every person who commits an offence against any of the provisions listed in subsection (2) is liable on conviction to,—
 
-- (a) in the case of an individual,—
-  - (i) to imprisonment for a term not exceeding 6 months; or
-  - (ii) to a fine not exceeding $100,000 plus a further fine not exceeding $5,000 for each head of wildlife and egg of wildlife in respect of which the offence is committed:
-- (b) in the case of a body corporate, to a fine not exceeding $200,000 plus a further fine not exceeding $10,000 for each head of wildlife and egg of wildlife in respect of which the offence is committed.
+- (a) in the case of an individual, imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $200,000.
 
 (2) The provisions are—
 
@@ -2522,6 +2531,7 @@ Every person who, without lawful authority, breaches or fails to comply with any
 <details><summary>Amendment history</summary>
 
 - Section 67A: inserted, on 15 October 2000, by [section 6](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73193) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 67A(1): replaced, on 25 October 2013, by [section 29](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425534) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 
 </details>
 
@@ -2529,16 +2539,14 @@ Every person who, without lawful authority, breaches or fails to comply with any
 
 #### 67B Penalty for offence of liberating wildlife
 
-A person convicted of an offence under [section 56(4)](#DLM278106) (which relates to liberating wildlife) is liable,—
+Every person who commits an offence against [section 56(1)(ab)](#DLM278106) is liable on conviction to,—
 
-- (a) in the case of an individual,—
-  - (i) to imprisonment for a term not exceeding 6 months; or
-  - (ii) to a fine not exceeding $100,000 plus a further fine not exceeding $5,000 for each head of wildlife in respect of which the offence is committed:
-- (b) in the case of a body corporate, to a fine not exceeding $200,000 plus a further fine not exceeding $10,000 for each head of wildlife in respect of which the offence is committed.
+- (a) in the case of an individual, imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $200,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 67B: inserted, on 15 October 2000, by [section 6](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73193) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 67B: replaced, on 25 October 2013, by [section 30](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425535) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 
 </details>
 
@@ -2570,12 +2578,15 @@ A person convicted of an offence under [section 56(4)](#DLM278106) (which relate
 
 A person convicted of an offence under [section 40(1)](#DLM277814) (which relates to obstructing a ranger or other authorised person) is liable,—
 
-- (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000:
-- (b) in the case of a body corporate, to a fine not exceeding $10,000.
+- (a) in the case of an individual, to imprisonment for a term not exceeding 2 years or to a fine not exceeding $100,000, or both:
+- (b) in the case of a body corporate, to a fine not exceeding $200,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 67D: inserted, on 15 October 2000, by [section 6](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73193) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 67D(a): amended, on 25 October 2013, by [section 31(1)(a)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469527) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67D(a): amended, on 25 October 2013, by [section 31(1)(b)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469527) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67D(b): amended, on 25 October 2013, by [section 31(2)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469527) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 
 </details>
 
@@ -2631,21 +2642,21 @@ A person convicted of an offence under [section 40(1)](#DLM277814) (which relate
 
 (2) The provisions are—
 
-- (a) [section 14(3A)](#DLM277234) (which relates to prohibited acts committed in wildlife refuges):
+- (a) *\[Repealed\]*
 - (b) [section 17(7)](#DLM277301) (which relates to destroying, defacing, or tampering with a notice):
-- (c) [section 51](#DLM277885) (which relates to obstructing an inspector):
-- (d) [section 53(7)](#DLM277890) (which relates to the failure of a person or officer to comply with an authorisation):
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 - (e) [section 58(1)](#DLM278121) (which relates to certain acts committed in relation to homing pigeons):
 - (f) [section 59(5)](#DLM278125) (which relates to interfering with structures or services on land):
 - (g) [section 59(5A)](#DLM278125) (which relates to interfering with vehicles, animals, equipment, or supplies brought onto land):
-- (h) [section 59(6)](#DLM278125) (which relates to obstructing the Director-General or an officer in the exercise of powers):
+- (h) *\[Repealed\]*
 - (i) [section 61(2)](#DLM278131) (which relates to failing to produce a licence):
-- (j) [section 61(6)](#DLM278131) (which relates to failing to produce various items):
+- (j) *\[Repealed\]*
 - (k) [section 62(2)](#DLM278138) (which relates to transporting wildlife without proper information on the container):
-- (l) [section 65(1)](#DLM278152) (which provides for various miscellaneous offences):
-- (m) [section 65(3)(d)](#DLM278152) (which relates to being a party to an offence, other than an offence committed in respect of absolutely protected or partially protected wildlife or game):
-- (n) [section 66(2)](#DLM278161) (which relates to wilfully continuing an offence):
-- (o) [section 66(3)](#DLM278161) (which relates to failing to give a name, or giving a false name or address).
+- (l) *\[Repealed\]*
+- (m) [section 65(3)(d)](#DLM278152) (which relates to being a party to an offence, other than an offence committed in respect of absolutely protected or partially protected wildlife or game).
+- (n) *\[Repealed\]*
+- (o) *\[Repealed\]*
 
 (3) A person convicted of an offence under any of the provisions listed in subsection (4) is liable,—
 
@@ -2657,16 +2668,58 @@ A person convicted of an offence under [section 40(1)](#DLM277814) (which relate
 - (a) [section 6(3)](#DLM277094) (which relates to hunting, killing, or possessing wildlife in breach of conditions imposed by the Minister):
 - (b) [section 7(2)](#DLM277096) (which relates to hunting, killing, or possessing wildlife in contravention of a notification):
 - (c) [section 7C(2)](#DLM277204) (which relates to farming certain unprotected animals without authorisation):
-- (d) [section 9(4)](#DLM277212) (which relates to breaching an Order in Council in respect of a wildlife sanctuary):
-- (e) [section 14(1C)](#DLM277234) (which relates to breaching a Proclamation or notice in respect of a wildlife refuge):
-- (f) [section 14A(4)](#DLM277256) (which relates to breaching a Proclamation in respect of a wildlife management reserve):
-- (g) [section 56(5)(c)](#DLM278106) (which relates to capturing, having in possession for the purpose of liberating, or exporting wildlife that is not absolutely protected or partially protected):
-- (h) [section 64](#DLM278150) (which relates to acts committed in wildlife sanctuaries).
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
+- (g) [section 56(5)(c)](#DLM278106) (which relates to capturing, having in possession for the purpose of liberating, or exporting wildlife that is not absolutely protected or partially protected).
+- (h) *\[Repealed\]*
+
+(5) Every person who commits an offence against any of the provisions listed in subsection (6) is liable on conviction to,—
+
+- (a) in the case of an individual, imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $200,000.
+
+(6) The provisions are—
+
+- (a) [section 14(1C)](#DLM277234) (which relates to breaching a Proclamation or notice in respect of a wildlife refuge):
+- (b) [section 14(3A)](#DLM277234) (which relates to prohibited acts committed in wildlife refuges):
+- (c) [section 14A(4)](#DLM277256) (which relates to breaching a Proclamation in respect of a wildlife management reserve):
+- (d) [section 53(7)](#DLM277890) (which relates to the failure of a person or officer to comply with an authorisation):
+- (e) [section 61(6)](#DLM278131) (which relates to failing to produce various items):
+- (f) [section 65(1)](#DLM278152) (which provides for various miscellaneous offences):
+- (g) [section 66(2)](#DLM278161) (which relates to wilfully continuing an offence):
+- (h) [section 66(3)](#DLM278161) (which relates to failing to give a name, or giving a false name or address).
+
+(7) Every person who commits an offence against any of the provisions listed in subsection (8) is liable on conviction to,—
+
+- (a) in the case of an individual, imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $200,000.
+
+(8) The provisions are—
+
+- (a) [section 9(4)](#DLM277212) (which relates to breaching an Order in Council in respect of a wildlife sanctuary):
+- (b) [section 59(6)](#DLM278125) (which relates to obstructing the Director-General or an officer in the exercise of powers):
+- (c) [section 64](#DLM278150) (which relates to acts committed in wildlife sanctuaries).
 
 <details><summary>Amendment history</summary>
 
 - Section 67F: inserted, on 15 October 2000, by [section 6](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73193) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 67F(4)(d): amended, on 24 May 2013, by [section 7](../2013/18-wildlife-amendment-act-2013.md#DLM5138210) of the Wildlife Amendment Act 2013 (2013 No 18).
+- Section 67F(2)(a): repealed, on 25 October 2013, by [section 32(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)(c): repealed, on 25 October 2013, by [section 32(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)(d): repealed, on 25 October 2013, by [section 32(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)(h): repealed, on 25 October 2013, by [section 32(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)(j): repealed, on 25 October 2013, by [section 32(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)(l): repealed, on 25 October 2013, by [section 32(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)(n): repealed, on 25 October 2013, by [section 32(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)(o): repealed, on 25 October 2013, by [section 32(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(4)(d): repealed, on 25 October 2013, by [section 32(2)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(4)(e): repealed, on 25 October 2013, by [section 32(2)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(4)(f): repealed, on 25 October 2013, by [section 32(2)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(4)(h): repealed, on 25 October 2013, by [section 32(2)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(5): inserted, on 25 October 2013, by [section 32(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(6): inserted, on 25 October 2013, by [section 32(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(7): inserted, on 25 October 2013, by [section 32(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(8): inserted, on 25 October 2013, by [section 32(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 
 </details>
 
@@ -2698,6 +2751,23 @@ A court may sentence any person who commits an offence against this Act to a sen
 <details><summary>Amendment history</summary>
 
 - Section 67H: inserted, on 15 October 2000, by [section 6](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73193) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+
+</details>
+
+<a id="DLM5697680"></a>
+
+#### 67I Penalties for offences committed for commercial gain or reward
+
+(1) If a person is convicted of an offence against this Act and, on sentencing for that offence, the court is satisfied beyond reasonable doubt that the offence was committed for the purpose of commercial gain or reward (whether or not any gain or reward is realised), the person is liable instead of any penalty otherwise prescribed to,—
+
+- (a) in the case of an individual, imprisonment for a term not exceeding 5 years or a fine not exceeding $300,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $300,000.
+
+(2) Subsection (1) overrides every other provision of this Act to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 67I: inserted, on 25 October 2013, by [section 33](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469529) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 
 </details>
 
@@ -2913,14 +2983,14 @@ provided also that nothing in any such Act shall derogate from the provisions of
 - (wc) prescribing the procedure in respect of applications to the Board for grants and prescribing the criteria to be applied by the Board in considering such applications; and authorising the Board to make any grant subject to conditions imposed by the Board:
 - (wd) providing for the collection and disposal of revenue from game bird habitat stamps and associated products:
 - (we) prescribing a fee or a scale of fees payable in respect of game bird habitat stamps and the basis on which such fees are payable; and prescribing the persons or bodies to whom such fees are payable:
-- (x) prescribing fines not exceeding $2,000 for a breach of any such regulation.
+- (x) prescribing fines not exceeding $5,000 for a breach of any such regulation.
 
 (2A) Without limiting the power to make regulations under subsections (1) and (2), the Governor-General may from time to time, by Order in Council, make regulations for the following purposes:
 
 - (a) for preventing the pollution of any waters by casting or throwing into, or discharging or causing to be put or discharged into, or placing on the bank or margin of, or placing in a position where it is likely to fall or descend or be washed or percolate into, any such waters, any sawdust or sawmill refuse, lime (other than agricultural or slaked lime), sheep dip, flaxmill refuse, oil, chlorinated hydrocarbon pesticide, or any other substance poisonous or injurious to wildlife, the habitat of wildlife, or the food of wildlife:
 - (b) prescribing offences for breaches of any such regulations, and prescribing—
-  - (i) a fine not exceeding $5,000 in respect of any such offence; and
-  - (ii) in the case of a continuing offence, a further fine not exceeding $100 for every day on which the offence has continued.
+  - (i) a fine not exceeding $10,000 in respect of any such offence; and
+  - (ii) in the case of a continuing offence, a further fine not exceeding $1,000 for every day on which the offence has continued.
 
 (2B) Without limiting the power to make regulations under subsections (1), (2), and (2A), the Governor-General may from time to time, by Order in Council, make regulations prescribing the scope and effect of licences to farm, breed, or sell, or capture or dispose of or convey or keep in captivity for the purposes of farming, breeding, or selling, any wildlife specified in [Schedule 8](#DLM278701), and any fees to be paid therefor, and providing for the issue of those licences and for the disposal of any fees for those licences.
 
@@ -2962,10 +3032,10 @@ provided also that nothing in any such Act shall derogate from the provisions of
 - Section 72(2)(wc): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(wd): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 72(2)(we): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 72(2)(x): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 72(2)(x): amended, on 25 October 2013, by [section 34(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469531) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 72(2A): inserted, on 20 October 1972, by section 3(1) of the Wildlife Amendment Act 1972 (1972 No 116).
-- Section 72(2A)(b)(i): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 72(2A)(b)(ii): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 72(2A)(b)(i): amended, on 25 October 2013, by [section 34(2)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469531) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 72(2A)(b)(ii): amended, on 25 October 2013, by [section 34(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469531) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 72(2B): inserted, on 6 December 1983, by section 14(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 72(3A): inserted, on 2 September 1996, by [section 2](../1996/151-wildlife-amendment-act-no-2-1996.md#DLM407228) of the Wildlife Amendment Act (No 2) 1996 (1996 No 151).
 - Section 72(3B): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -3728,6 +3798,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 4](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425531)
 
 [Wildlife Amendment Act 2013](../2013/18-wildlife-amendment-act-2013.md#DLM5138203) (2013 No 18)
 
