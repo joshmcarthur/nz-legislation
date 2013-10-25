@@ -9,17 +9,17 @@ assent: "1977-12-23"
 
 # Wild Animal Control Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 25 October 2013
 
 **Assent:** 23 December 1977
 
 **Commencement:** 23 December 1977
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of Conservation.
 
@@ -1302,22 +1302,38 @@ No matter or thing done by any person in good faith in the exercise of his power
 
 #### 39 Penalties
 
-(1) Every person who commits an offence against [section 11](#DLM17208) (which relates to the liberation of animals) is liable to a fine not exceeding $50,000.
+(1) Every person who commits an offence against any of the provisions listed in subsection (2) is liable on conviction to,—
 
-(2) Every person who, in carrying out a wild animal recovery operation, commits an offence under [section 8(2)](#DLM16993) is liable on conviction,—
+- (a) in the case of an individual, imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $200,000:
+- (c) in any case, where the offence is a continuing one, a further fine not exceeding $10,000 for every day on which the offence continues.
 
-- (a) in the case of an individual, to a fine not exceeding $10,000:
-- (b) in the case of a body corporate, to a fine not exceeding $80,000.
+(2) The provisions are—
 
-(2A) Every person who commits an offence under [section 36(3)](#DLM17636) is liable on conviction,—
+- (a) [section 8(2)](#DLM16993), which relates to unauthorised hunting or killing and unauthorised discharge of weapons:
+- (b) [section 11(3)](#DLM17208), which relates to unauthorised capture, conveyance, possession, or liberation of wild animals:
+- (c) [section 12A(10)](#DLM17227), which relates to failing to maintain deer enclosures:
+- (d) [section 12B(6)](#DLM17235), which relates to failing to maintain animal enclosures on safari parks:
+- (e) [section 17(2)](#DLM17266), which relates to obstructing, hindering, or resisting officers:
+- (f) [section 36(1)(d)](#DLM17636), which relates to impeding, obstructing, or threatening officers:
+- (g) [section 36(3)](#DLM17636), which relates to engaging in wild animal recovery operations without a concession.
 
-- (a) in the case of an individual, to a fine not exceeding $10,000:
-- (b) in the case of a body corporate, to a fine not exceeding $80,000.
+(2A) *\[Repealed\]*
 
-(3) Every person who commits an offence against this Act or any regulations made under this Act for which no penalty is provided elsewhere than in this subsection is liable,—
+(3) Every person who commits an offence against any regulations made under this Act for which no penalty is provided elsewhere than in this subsection is liable,—
 
-- (a) in the case of an individual, for a first offence against this Act or any regulations made under this Act to a fine not exceeding $500, and for a second or subsequent offence against this Act or any regulations made under this Act to a fine not exceeding $1,000, and, if any offence to which this paragraph applies is a continuing one, to a further fine not exceeding $50 a day for every day during which the offence has continued:
-- (b) in the case of a body corporate, for a first offence against this Act or any regulations made under this Act to a fine not exceeding $1,000, and for a second or subsequent offence against this Act or any regulations made under this Act to a fine not exceeding $2,000, and, if the offence to which this paragraph applies is a continuing one, to a further fine not exceeding $100 a day for every day during which the offence has continued.
+- (a) in the case of an individual,—
+  - (i) to a fine not exceeding $5,000; and
+  - (ii) if the offence is a continuing one, to a further fine not exceeding $500 for every day on which the offence continues:
+- (b) in the case of a body corporate,—
+  - (i) to a fine not exceeding $10,000; and
+  - (ii) if the offence is a continuing one, to a further fine not exceeding $1,000 for every day on which the offence continues.
+
+(3A) Every person who commits an offence against this Act for which no penalty is prescribed elsewhere in this Act is liable on conviction to—
+
+- (a) in the case of an individual, imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $200,000:
+- (c) in any case, where the offence is a continuing one, a further fine not exceeding $10,000 for every day on which the offence continues.
 
 (4) Any wild animal taken or killed during the commission of any offence against this Act, the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926), the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), or any other Act or bylaw relating to the land or the natural waters of the land or the flora or fauna of the land whereon the offence was committed, and any part of the carcass of any wild animal so taken or killed during the commission of any offence against any of the said Acts, shall be deemed to be unlawfully taken or killed, and shall remain the property of the Crown, and any money paid in respect of the animal or its carcass shall be paid to the Department for credit to a Crown Bank Account, or shall be recoverable from the person who sold the animal or carcass as a debt due to the Crown, and every person who fails to comply with this subsection commits an offence against this Act.
 
@@ -1325,15 +1341,45 @@ No matter or thing done by any person in good faith in the exercise of his power
 
 <details><summary>Amendment history</summary>
 
-- Section 39(1): amended, on 25 November 1994, by [section 7](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341470) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
-- Section 39(2): substituted, on 1 October 1999, by [section 13](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413182) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 39(2A): inserted, on 1 October 1999, by [section 13](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413182) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 39(3)(a): amended, on 14 December 1979, by section 12(2)(a) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 39(3)(b): amended, on 14 December 1979, by section 12(2)(b) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 39(1): replaced, on 25 October 2013, by [section 36](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425538) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 39(2): replaced, on 25 October 2013, by [section 36](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425538) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 39(2A): repealed, on 25 October 2013, by [section 36](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425538) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 39(3): replaced, on 25 October 2013, by [section 36](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425538) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 39(3A): inserted, on 25 October 2013, by [section 36](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425538) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(4): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 39(4): amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 39(4): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 39(4): amended, on 1 January 1981, pursuant to [section 14](../1980/65-trespass-act-1980.md#DLM36961) of the Trespass Act 1980 (1980 No 65).
+
+</details>
+
+<a id="DLM5697721"></a>
+
+#### 39A Sentence of community work
+
+A court may sentence any individual who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 39A: inserted, on 25 October 2013, by [section 37](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425539) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+
+</details>
+
+<a id="DLM5697723"></a>
+
+#### 39B Penalties for offences committed for commercial gain or reward
+
+(1) If a person is convicted of an offence against this Act and, on sentencing for that offence, the court is satisfied beyond reasonable doubt that the offence was committed for the purpose of commercial gain or reward (whether or not any gain or reward is realised), the person is liable instead of any penalty otherwise prescribed to,—
+
+- (a) in the case of an individual, imprisonment for a term not exceeding 5 years or a fine not exceeding $300,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $300,000:
+- (c) in any case, where the offence is a continuing one, a further fine not exceeding $20,000 for every day on which the offence continues.
+
+(2) Subsection (1) overrides every other provision of this Act to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 39B: inserted, on 25 October 2013, by [section 37](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425539) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 
 </details>
 
@@ -1478,50 +1524,23 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 (7) The Director-General, as defined in the Biosecurity Act 1993, may exercise any or all of the powers under the Wild Animal Control Act 1977 to amend, suspend, revoke, or renew a permission.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Wild Animal Control Act 1977. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wild Animal Control Act 1977 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 5](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425536)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 90](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388547)
 
