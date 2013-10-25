@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 25 October 2013
 
 **Assent:** 31 March 1987
 
@@ -4897,7 +4897,7 @@ No warranted officer shall be liable for any loss or damage caused to the owner 
   the Minister may, subject to subsection (2), treat and agree with the owner or the lessee for a Nga Whenua Rahui kawenata to provide for the management of the land in a manner that will achieve those purposes:
 
 - (b) a Nga Whenua Rahui kawenata under this section may be in perpetuity or for any specific term or may be in perpetuity subject to a condition that at agreed intervals of not less than 25 years the parties to the Nga Whenua Rahui kawenata shall review the objectives, conditions, and continuance of the Nga Whenua Rahui kawenata; and on such review the parties may mutually agree that the Nga Whenua Rahui kawenata shall be terminated, or the owner or lessee may terminate the Nga Whenua Rahui kawenata on giving such notice (being not less than 6 months) as may be agreed. The Crown shall have regard to the manawhenua of the owner or lessee in any such review:
-- (c) while any Nga Whenua Rahui kawenata under this section remains in force, [sections 36 to 43](#DLM106633) and [44 to 47](#DLM106679), as far as they are applicable and with the necessary modifications, but subject to the terms of the Nga Whenua Rahui kawenata, shall apply to the land affected thereby in all respects as if it were a conservation area, notwithstanding that the land or the interest of the lessee may be sold or otherwise disposed of:
+- (c) while any Nga Whenua Rahui kawenata under this section remains in force, [sections 36 to 43](#DLM106633) and [43C to 47](#DLM5697100), as far as they are applicable and with the necessary modifications, but subject to the terms of the Nga Whenua Rahui kawenata, shall apply to the land affected thereby in all respects as if it were a conservation area, notwithstanding that the land or the interest of the lessee may be sold or otherwise disposed of:
 - (d) every such Nga Whenua Rahui kawenata shall run with and bind the land that is subject to the burden of the Nga Whenua Rahui kawenata, and shall be deemed to be an interest in land for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
 - (e) where a Nga Whenua Rahui kawenata is entered into under this section, the District Land Registrar of the land registration district affected, on the application of the Director-General, shall, without fee, enter in the appropriate folio of the register relating to the land that is subject to the burden of the Nga Whenua Rahui kawenata a notification thereof:
 - (f) subject to [section 33](#DLM106628), any money payable as consideration for a Nga Whenua Rahui kawenata shall be paid out of money appropriated by Parliament.
@@ -4917,6 +4917,7 @@ No warranted officer shall be liable for any loss or damage caused to the owner 
 <details><summary>Amendment history</summary>
 
 - Section 27A: inserted, on 24 March 1993, by section 3 of the Conservation Amendment Act 1993 (1993 No 9).
+- Section 27A(1)(c): amended, on 25 October 2013, by [section 4](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469501) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 27A(4): substituted, on 25 November 1994, by [section 21](../1994/108-conservation-amendment-act-1994.md#DLM341455) of the Conservation Amendment Act 1994 (1994 No 108).
 
 </details>
@@ -5132,7 +5133,8 @@ issue permits for hunting in the area or any specified part of it.
 
 - (a) enters or remains in any conservation area declared closed by the Minister pursuant to [section 13](#DLM104265); or
 - (b) enters any conservation area with a vehicle, ship, or aircraft, in breach of any prohibition or restriction imposed pursuant to this Act; or
-- (ba) contravenes or fails to comply with any provision of [section 17O(2)](#DLM104635) or[section 17ZF](#DLM104670); or
+- (ba) contravenes or fails to comply with [section 17O(2)](#DLM104635), which relates to activities carried out in conservation areas without a concession; or
+- (bb) contravenes or fails to comply with [section 17ZF](#DLM104670), which relates to operating aircraft in conservation areas without a concession or in an emergency or to repair a navigation aid; or
 - (c) liberates any animal on any conservation area; or
 - (ca) causes or allows any cattle, sheep, horse, or other animal of any kind whatever to enter on any conservation area; or
 - (d) plants any plant, or sows or scatters the seed of any plant, or, knowing that it is likely to be injurious to plants or animals, introduces any substance, in or on any conservation area; or
@@ -5142,7 +5144,7 @@ issue permits for hunting in the area or any specified part of it.
 - (ga) conducts in any conservation area, any activity for which a concession is required under this Act; or
 - (h) takes or removes any gravel, sand, stone, clay, limestone, or other such natural resource, otherwise than in accordance with a concession or some enactment other than this Act.
 
-(2) Every person commits an offence against this Act who knowingly, and without reasonable excuse, takes any plant on or from a conservation area in contravention of [section 30(1)](#DLM106613).
+(2) *\[Repealed\]*
 
 (3) Every person commits an offence against this Act who, knowingly and without reasonable excuse, disposes of any contaminant into or onto any conservation area or in a position where it is likely to spill, drift, or blow onto or percolate or wash onto or into any conservation area.
 
@@ -5150,7 +5152,7 @@ issue permits for hunting in the area or any specified part of it.
 
 (5) For the purposes of this section, a person shall be deemed to allow a contaminant or water containing a contaminant to enter into water if that person places or discharges or causes or permits to be placed or discharged any contaminant or water containing any contaminant, in a position where that contaminant or any other contaminant emanating as a result of a natural process from that contaminant is liable to flow, fall, or descend into, or to be washed or percolate into, or to be carried by wind, tide, or current into, any water.
 
-(6) Where any person is convicted of an offence under subsection (4) that person shall be liable to a fine not exceeding $30,000, and to a further fine of $3,000 per day if the offence is a continuing one; but it shall be a defence to the charge if the defendant can show that the contaminant was discharged in terms of the conditions of a current discharge permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or was a permitted activity in the relevant regional plan under that Act, and for this purpose it shall be a sufficient defence to produce a certificate to that effect from the regional council in the area of which the permit was purported to be granted or activity otherwise permitted.
+(6) Where any person is convicted of an offence under subsection (4) that person shall be liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both, and to a further fine of $10,000 per day if the offence is a continuing one; but it shall be a defence to the charge if the defendant can show that the contaminant was discharged in terms of the conditions of a current discharge permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or was a permitted activity in the relevant regional plan under that Act, and for this purpose it shall be a sufficient defence to produce a certificate to that effect from the regional council in the area of which the permit was purported to be granted or activity otherwise permitted.
 
 (7) Subsection (4) shall apply in respect of any marine and coastal area administered or managed by the Department, and all freshwater in New Zealand.
 
@@ -5158,15 +5160,18 @@ issue permits for hunting in the area or any specified part of it.
 
 - Section 39(1): amended, on 1 July 1996, by [section 34(1)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment act 1996 (1996 No 1).
 - Section 39(1)(b): amended, on 13 March 1996, by [section 34(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(1)(ba): inserted, on 1 July 1996, by [section 34(3)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(1)(ba): replaced, on 25 October 2013, by [section 5(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469502) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 39(1)(bb): inserted, on 25 October 2013, by [section 5(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469502) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(1)(ca): inserted, on 1 July 1996, by [section 34(4)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(ga): substituted on 13 March 1996, by [section 34(5)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(h): amended, on 13 March 1996, by [section 34(2)(b)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(2): repealed, on 25 October 2013, by [section 5(2)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469502) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(3): amended, on 13 March 1996, by [section 34(6)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(4): added, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 39(4): amended, on 13 March 1996, by [section 34(7)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(5): substituted, on 13 March 1996, by [section 34(8)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(6): added, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 39(6): amended, on 25 October 2013, by [section 5(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469502) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(6): amended, on 13 March 1996, by [section 34(9)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(6): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 39(7): added, on 10 April 1990, by [section 22](../1990/31-conservation-law-reform-act-1990.md#DLM208726) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -5318,14 +5323,79 @@ the thing shall be presumed to be the property of the Crown unless the contrary 
 
 </details>
 
+<a id="DLM5697100"></a>
+
+#### 43C Penalties for certain offences
+
+(1) Every person who commits an offence against any of the provisions listed in subsection (2) is liable on conviction to the penalties prescribed in subsection (3).
+
+(2) The provisions are—
+
+- (a) [section 26ZJ](#DLM105798), which relates to unlawful acts in respect of spawning fish:
+- (b) [section 26ZR](#DLM105778), which relates to the use of a substance or electric device to take or destroy freshwater fish:
+- (c) [section 30(6)](#DLM106613), which relates to the taking of plants from conservation areas:
+- (d) [section 38(4)(a)](#DLM106639), which relates to discharging weapons on, into, or over conservation areas:
+- (e) [section 39(1)(b), (bb), (c), (ca), (d), (e), (f), (g), and (h)](#DLM106641), which relates to other offences in respect of conservation areas:
+- (f) [section 39(3)](#DLM106641), which relates to the disposal of contaminants:
+- (g) [section 41(a)](#DLM106665), which relates to resisting or obstructing officers and rangers.
+
+(3) The penalties are,—
+
+- (a) in the case of an individual, imprisonment for a term not exceeding 2 years or a fine not exceeding $100,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $200,000:
+- (c) in any case, where the offence is a continuing one, a further fine not exceeding $10,000 for every day on which the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Section 43C: inserted, on 25 October 2013, by [section 6](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469503) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+
+</details>
+
+<a id="DLM5697101"></a>
+
+#### 43D Penalties for offences committed for commercial gain or reward
+
+(1) If a person is convicted of an offence against this Act and, on sentencing for that offence, the court is satisfied beyond reasonable doubt that the offence was committed for the purpose of commercial gain or reward (whether or not any gain or reward is realised), the person is liable instead of any penalty otherwise prescribed to,—
+
+- (a) in the case of an individual, imprisonment for a term not exceeding 5 years or a fine not exceeding $300,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $300,000:
+- (c) in any case, where the offence is a continuing one, a further fine not exceeding $20,000 for every day on which the offence continues.
+
+(2) Subsection (1) overrides every other provision of this Act to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 43D: inserted, on 25 October 2013, by [section 6](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469503) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+
+</details>
+
 <a id="DLM106679"></a>
 
 #### 44 Penalties
 
-Every person who commits an offence against this Act for which no penalty is prescribed elsewhere in this Act is liable,—
+Every person who commits an offence against this Act for which no penalty is prescribed elsewhere in this Act is liable on conviction to,—
 
-- (a) where the offence was committed by an individual, to imprisonment for a term not exceeding 1 year or to a fine not exceeding $10,000, and, where the offence is a continuing one, to a further fine not exceeding $1,000 for every day on which the offence has continued; and
-- (b) where the offence was committed by a corporation, to a fine not exceeding $80,000 and, where the offence is a continuing one to a further fine not exceeding $10,000 for every day on which the offence has continued.
+- (a) in the case of an individual, imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both:
+- (b) in the case of a body corporate, a fine not exceeding $200,000:
+- (c) in any case, where the offence is a continuing one, a further fine not exceeding $10,000 for every day on which the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Section 44: replaced, on 25 October 2013, by [section 7](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425515) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+
+</details>
+
+<a id="DLM5697117"></a>
+
+#### 44A Sentence of community work
+
+A court may sentence any individual who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 44A: inserted, on 25 October 2013, by [section 7](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425515) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+
+</details>
 
 <a id="DLM106680"></a>
 
@@ -5411,7 +5481,7 @@ Every person who commits an offence against this Act for which no penalty is pre
 - (k) prescribing, or providing for the fixing of, fees and levies payable in respect of any matter under this Act:
 - (l) prescribing the procedure for the election of members of the New Zealand Fish and Game Council, and the nomination and election of members of Fish and Game Councils:
 - (m) authorising any conservation organisation to pay travelling and other expenses incurred by any of its members in the course of their duties as members of the organisation, if no such provision is made elsewhere in this Act:
-- (n) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act or any lawful direction or requirement made under this Act or any such regulations, and the amount of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $5,000 and, where the offence is a continuing one, a further amount not exceeding $50 for every day on which the offence has continued:
+- (n) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act or any lawful direction or requirement made under this Act or any such regulations, and the amount of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $5,000 and, where the offence is a continuing one, a further amount not exceeding $500 for every day on which the offence has continued:
 - (o) providing for such matters as may be contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 (2) Any regulations made under subsection (1)(k) may—
@@ -5429,6 +5499,7 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 - Section 48: substituted, on 10 April 1990, by [section 27](../1990/31-conservation-law-reform-act-1990.md#DLM208734) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 48(1)(m): amended, on 15 November 2000, by [section 5](../2000/56-conservation-amendment-act-2000.md#DLM75782) of the Conservation Amendment Act 2000 (2000 No 56).
+- Section 48(1)(n): amended, on 25 October 2013, by [section 8](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425518) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 48(2): amended, on 25 November 1994, by [section 22](../1994/108-conservation-amendment-act-1994.md#DLM341456) of the Conservation Amendment Act 1994 (1994 No 108).
 
 </details>
@@ -5440,7 +5511,7 @@ Every person who commits an offence against this Act for which no penalty is pre
 (1) The Governor-General may, by Order in Council, make regulations for 1 or more of the following purposes:
 
 - (a) prescribing a time limit for the Minister or the applicant to do anything under [Part 3B](#DLM104633) in relation to an application for a concession under Part 3B or another enactment that applies Part 3B, if Part 3B does not already prescribe a time limit for doing that thing:
-- (b) prescribing a time limit for the Director-General to satisfy the requirement of [section 49(2)(c)](#DLM106907) or (d) in relation to an application for a concession under [Part 3B](#DLM104633) or another enactment that applies Part 3B:
+- (b) prescribing a time limit for the Director-General to satisfy the requirement of [section 49(2)(c) or (d)](#DLM106907) in relation to an application for a concession under [Part 3B](#DLM104633) or another enactment that applies Part 3B:
 - (c) providing for how a prescribed time limit may be extended (for example, at the Minister's discretion or by agreement between the Minister and the applicant):
 - (d) providing for the extent to which a prescribed time limit may be extended:
 - (e) providing for the consequences of not meeting a prescribed time limit or any extension of the time limit:
@@ -7062,6 +7133,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 1](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425513)
 
 [Conservation Amendment Act 2013](../2013/15-conservation-amendment-act-2013.md#DLM5137305) (2013 No 15)
 
