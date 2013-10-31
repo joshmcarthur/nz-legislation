@@ -10,9 +10,9 @@ gazetted: "2008-08-28"
 
 # Futures Contracts (iPredict Limited) Declaration and Exemption Notice 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/285-futures-contracts-ipredict-limited-declaration-and-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/285-futures-contracts-ipredict-limited-declaration-and-exemption-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/285-futures-contracts-ipredict-limited-declaration-and-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/285/en/2013-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/285-futures-contracts-ipredict-limited-declaration-and-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/285-futures-contracts-ipredict-limited-declaration-and-exemption-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/285-futures-contracts-ipredict-limited-declaration-and-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/285/en/2013-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2013
+**Version as at:** 31 October 2013
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
@@ -40,15 +40,15 @@ This notice comes into force on the day after the date of its notification in th
 
 #### 3 Expiry
 
-This notice expires on the close of 31 October 2013.
+This notice expires on the close of 30 November 2016.
 
-2013-11-01
+2016-12-01
 
 [Futures Contracts (iPredict Limited) Declaration and Exemption Notice 2008](#DLM1564600)
 
 <details><summary>Amendment history</summary>
 
-- Clause 3: amended, on 30 August 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/340-futures-contracts-ipredict-limited-declaration-and-exemption-amendment-notice.md) of the Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice 2013 (SR 2013/340).
+- Clause 3: amended, on 31 October 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/448-futures-contracts-ipredict-limited-declaration-and-exemption-amendment-notice.md) of the Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice (No 2) 2013 (SR 2013/448).
 
 </details>
 
@@ -80,7 +80,7 @@ This notice expires on the close of 31 October 2013.
 
 **participation agreement** means an agreement between the participant, the market provider, and the clearing house under which the market provider allows the participant to trade on the market and the participant agrees to be bound by the rules of the market
 
-**specified agreement**  means an agreement—
+**specified agreement** means an agreement—
 
 - (a) under which a participant has a contingent or an actual right to be paid, by the clearing house from funds held in the participants' funds account, at a specified future date, an amount that depends on 1 or more political, business, economic, sociological, or demographic events or circumstances; and
 - (b) under which that payment may not exceed the total amount payable by participants for the acquisition from the market provider of a bundle of specified agreements of which the specified futures contract forms a part; and
@@ -185,8 +185,8 @@ J Diplock,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- [Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/85-futures-contracts-ipredict-limited-declaration-and-exemption-amendment-notice.md)
-- [Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/340-futures-contracts-ipredict-limited-declaration-and-exemption-amendment-notice.md)
+- Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice 2011
+- Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice (No 2) 2013
 
 Under this notice, which comes into force on the day after the date of its notification in the *Gazette* and expires on 31 August 2013,—
 
@@ -204,10 +204,10 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- [Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/85-futures-contracts-ipredict-limited-declaration-and-exemption-amendment-notice.md)
-- [Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/340-futures-contracts-ipredict-limited-declaration-and-exemption-amendment-notice.md)
+- Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice 2011
+- Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice (No 2) 2013
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 28 August 2008.
 
@@ -215,7 +215,7 @@ Date of notification in *Gazette*: 28 August 2008.
 
 ### 1 General
 
-This is a reprint of the Futures Contracts (iPredict Limited) Declaration and Exemption Notice 2008 that incorporates all the amendments to that Notice as at the date of the last amendment to it.
+This is a reprint of the Futures Contracts (iPredict Limited) Declaration and Exemption Notice 2008 that incorporates all the amendments to that notice as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -227,6 +227,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/340-futures-contracts-ipredict-limited-declaration-and-exemption-amendment-notice.md) (SR 2013/340)
+[Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/448-futures-contracts-ipredict-limited-declaration-and-exemption-amendment-notice.md) (SR 2013/448)
 
 [Futures Contracts (iPredict Limited) Declaration and Exemption Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/85-futures-contracts-ipredict-limited-declaration-and-exemption-amendment-notice.md) (SR 2011/85)
