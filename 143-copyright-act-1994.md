@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2013-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 31 October 2013
 
 **Assent:** 15 December 1994
 
@@ -1093,18 +1093,14 @@ Copyright, Designs and Patents Act 1988 s 21(1), (2) (UK)
 
 (3) A person also infringes copyright in a film to which subsection (6) applies if that person—
 
-- (a) imports a copy of the film into New Zealand within 9 months of first being made available to the public; and
-- (b) knows or has reason to believe that the film is imported into New Zealand within 9 months of first being made available to the public; and
+- (a) imports a copy of the film into New Zealand within 5 months of the date that the film is first made available to the public; and
+- (b) knows or has reason to believe that the film is imported into New Zealand within 5 months of that date; and
 - (c) is not the licensee of the copyright in New Zealand; and
 - (d) imports the film into New Zealand other than for that person's private and domestic use.
 
 (4) For the purposes of subsection (3), a film is first made available to the public (as set out in [section 23(2)](#DLM345933)) by any authorised act whether in New Zealand or elsewhere.
 
-(5) Subsections (3) and (4) are repealed on 31 October 2013.
-
-2013-10-31
-
-repeal s35(3) and (4) [Copyright Act 1994](#DLM345633)
+(5) Subsections (3) and (4) are repealed on 31 October 2016.
 
 (6) This subsection applies to the following sound recordings, films, and computer programs:
 
@@ -1112,13 +1108,20 @@ repeal s35(3) and (4) [Copyright Act 1994](#DLM345633)
 - (b) a film produced principally for cinematic release, or a copy of that film, or a copy of a substantial part of that film:
 - (c) a computer program stored in a material form that is separate from any device or apparatus capable of executing computer programs.
 
+2016-10-31
+
+repeal s 35(3) and (4) [Copyright Act 1994](#DLM345633)
+
 <details><summary>Amendment history</summary>
 
 - Section 35: substituted, on 31 October 2003, by [section 4](../2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md#DLM220357) of the Copyright (Parallel Importation of Films and Onus of Proof) Amendment Act 2003 (2003 No 111).
 - Section 35(1)(c): amended, on 31 October 2008, by [section 19(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122554) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 35(3): substituted, on 12 April 2008, by [section 19(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122554) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 35(3)(a): replaced, on 31 October 2013, by [section 4(1)](../2013/86-copyright-parallel-importing-of-films-amendment-act-2013.md#DLM5313610) of the Copyright (Parallel Importing of Films) Amendment Act 2013 (2013 No 86).
+- Section 35(3)(b): replaced, on 31 October 2013, by [section 4(1)](../2013/86-copyright-parallel-importing-of-films-amendment-act-2013.md#DLM5313610) of the Copyright (Parallel Importing of Films) Amendment Act 2013 (2013 No 86).
 - Section 35(4): substituted, on 12 April 2008, by [section 19(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122554) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 35(5): substituted, on 12 April 2008, by [section 19(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122554) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 35(5): amended, on 31 October 2013, by [section 4(2)](../2013/86-copyright-parallel-importing-of-films-amendment-act-2013.md#DLM5313610) of the Copyright (Parallel Importing of Films) Amendment Act 2013 (2013 No 86).
 
 </details>
 
@@ -9243,6 +9246,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Copyright (Parallel Importing of Films) Amendment Act 2013](../2013/86-copyright-parallel-importing-of-films-amendment-act-2013.md#DLM5313601) (2013 No 86)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
