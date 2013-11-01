@@ -10,7 +10,9 @@ gazetted: "2013-02-28"
 
 # Accident Compensation (Work Account Levies) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/14-accident-compensation-work-account-levies-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/14-accident-compensation-work-account-levies-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/14-accident-compensation-work-account-levies-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/14/en/2013-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/14-accident-compensation-work-account-levies-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/14-accident-compensation-work-account-levies-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/14-accident-compensation-work-account-levies-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/14/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 25th day of February 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 167(4) and (5)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870), [244](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103106), [329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497), and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the Accident Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for ACC, makes the following regulations.
 
@@ -861,9 +869,15 @@ For the purposes of [section 244](../../../act/public/2001/49-injury-prevention-
 
 <a id="DLM5044128"></a>
 
-## Schedule 1 Levy risk groups for applicable levy year
+## Schedule 1 Classifications and Work Account levy rates (current portion only) from 1 April 2013
 
 [rr 4](#DLM5044042), [8](#DLM5044048), [9](#DLM5044051)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: replaced, on 1 November 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/420-accident-compensation-work-account-levies-amendment-regulations-2013.md) of the Accident Compensation (Work Account Levies) Amendment Regulations 2013 (SR 2013/420).
+
+</details>
 
 | **Classification unit number** | **Classification unit** | **Levy rate per $100 of earnings** |
 | --- | --- | --- |
@@ -2502,32 +2516,24 @@ For the purposes of [section 244](../../../act/public/2001/49-injury-prevention-
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM5044135"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 April 2013, update the levies payable to fund the Work Account for the period comprising—
-
-- the tax year commencing on 1 April 2013 and ending with the close of 31 March 2014; and
-- any tax year commencing on or after 1 April 2014.
-
-These regulations revoke and replace the [Accident Compensation (Work Account Levies) Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/10-accident-compensation-work-account-levies-regulations-2012.md) (the **2012 regulations**).
-
-The main changes from the [2012 regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/10-accident-compensation-work-account-levies-regulations-2012.md) are as follows:
-
-- the maximum amount of earnings on which the Work Account levy is payable by an employer in respect of any 1 employee or by a private domestic worker has increased from $113,768 to $116,089 for the current portion of the levy and from $111,669 to $113,768 for the residual portion of the levy:
-- the maximum amount of earnings on which the Work Account levy is payable by a self-employed person has increased from $111,669 to $113,768:
-- the specified amount of earnings for a self-employed person who earns less than the stated amount or who does not have an earnings history for the purposes of *[regulation 7(1)(b)](#DLM5044045)* has increased from $27,040 to $28,080:
-- the specified amount of earnings for a self-employed person who works more than 30 hours per week and earns less than the amount in *[regulation 13(1)(b](#DLM5044058))* has increased from $27,040 to $28,080:
-- the total liable earnings for an employee specified in *[regulation 31(1)(a)(i)](#DLM5044100)* and for a self-employed person specified in *regulation 31(1)(b)(i)* (which relate to the application of downward adjustments for certain employers and self-employed persons under *[subpart 3 of Part 4](#DLM5044086)*) have increased from $519,000 to $537,000:
-- a new classification relating to alpine and white water recreation activities (93410) is included *[Schedules 1](#DLM5044128), [2](#DLM5044130), and [3](#DLM5044132)*:
-- air operations under Part 115 of the Civil Aviation Rules (which relates to adventure aviation) are added to the existing classification covering air operations under Parts 101, 103, 104, 105, or 106 of those Rules:
-- [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/10-accident-compensation-work-account-levies-regulations-2012.md) of the 2012 regulations (which related to classifications in respect of which downward adjustments to Work Account levy rates (current portion only) or compensation levy may be made) is not carried forward. This makes downward adjustments under *[subpart 3 of Part 4](#DLM5044086)* potentially applicable to any enterprise with smaller numbers of employees (10 or fewer) or where the earnings of employees (including those self-employed) are at or below $537,000 in the relevant tax year.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 28 February 2013.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Accident Compensation (Work Account Levies) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Accident Compensation (Work Account Levies) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/420-accident-compensation-work-account-levies-amendment-regulations-2013.md) (SR 2013/420)
