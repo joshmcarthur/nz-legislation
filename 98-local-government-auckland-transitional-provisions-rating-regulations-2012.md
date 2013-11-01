@@ -10,7 +10,9 @@ gazetted: "2012-05-24"
 
 # Local Government (Auckland Transitional Provisions) Rating Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/98-local-government-auckland-transitional-provisions-rating-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/98-local-government-auckland-transitional-provisions-rating-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/98-local-government-auckland-transitional-provisions-rating-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/98/en/2012-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/98-local-government-auckland-transitional-provisions-rating-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/98-local-government-auckland-transitional-provisions-rating-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/98-local-government-auckland-transitional-provisions-rating-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/98/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2013
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,18 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 21st day of May 2012
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government (Auckland Transitional Provisions) Rating Regulations 2012: expired, on 1 November 2013, pursuant to [section 5(3)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016613) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
+</details>
 
 Pursuant to [section 5(1)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016613) of the Local Government (Auckland Transitional Provisions) Act 2010, Her Excellency the Administrator of the Government makes the following regulations, acting—
 
@@ -187,4 +201,20 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 24 May 2012.
 
-These regulations are administered by the Department of Internal Affairs.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Local Government (Auckland Transitional Provisions) Rating Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 5(3)](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016613)
