@@ -9,13 +9,13 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 November 2013
 
 **Assent:** 8 December 1998
 
-**Commencement:** see section 1(2), (3), (5)
+**Commencement:** see section 1
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
@@ -167,6 +167,8 @@ An Act—
 **driver**, in relation to a vehicle, includes the rider of the motorcycle or moped or bicycle; and **drive** has a corresponding meaning
 
 **driver licence** means a licence to drive that is issued or has effect under this Act; and includes an endorsement on a driver licence
+
+**driver licence stop order** means an order imposed under [section 91E](#DLM5706325)
 
 **enforcement authority**, in relation to an infringement offence, means (except in relation to [Part 17](#DLM2214226))—
 
@@ -744,6 +746,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **cumulative work period**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **doctor's surgery**: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **driver licence stop order**: inserted, on 1 November 2013, by [section 4](../2011/31-land-transport-amendment-act-2011.md#DLM3556207) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 2(1) **enforcement authority**: substituted, on 28 June 2006, by [section 4(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) **enforcement authority**: amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **enforcement authority** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2044,7 +2047,7 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 #### 30 Driver licences are property of Agency and are to be surrendered in certain circumstances
 
-(1) Driver licences are the property of the Agency and, except where [section 19](#DLM434536) applies, must be surrendered or forwarded to the Agency in accordance with subsections (2) to (4A).
+(1) Driver licences are the property of the Agency and, except where [section 19](#DLM434536) or subsection (4B) applies, must be surrendered or forwarded to the Agency in accordance with subsections (2) to (4A).
 
 (2) The holder of a driver licence must, immediately after receiving notice of the suspension or revocation, surrender his or her licence to the Agency if—
 
@@ -2055,13 +2058,18 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 (3A) If an enforcement officer has suspended a person's driver licence in accordance with [section 90(2)](#DLM435012), the person must immediately surrender his or her licence to the officer.
 
-(4) A person who receives a driver licence under subsection (3), (3A), or (4A)(b) or (c) must immediately forward it to the Agency.
+(4) A person who receives a driver licence under subsection (3), (3A), (4A)(b) or (c), or (4B) must immediately forward it to the Agency.
 
 (4A) The holder of a driver licence must, if that licence is superseded by another driver licence, surrender that driver licence to—
 
 - (a) the Agency; or
 - (b) a person appointed by the Agency; or
 - (c) a constable.
+
+(4B) A person on whom a driver licence stop order is imposed must,—
+
+- (a) if the order is served in a way other than that described in [section 91B(1)(a)](#DLM5706322), deliver or post his or her driver licence to an employee or agent of the Ministry of Justice at an office of that Ministry or at a District Court:
+- (b) if the order is served in the way described in [section 91B(1)(a)](#DLM5706322), surrender his or her driver licence to the employee or agent of the Ministry of Justice, or to the enforcement officer, who serves the order.
 
 (5) The Agency must, subject to [sections 82A](#DLM3805440), [83](#DLM434889), and [105(6A)](#DLM435080) and as soon as practicable after being satisfied that a person is entitled to apply for and be granted a driver licence,—
 
@@ -2074,18 +2082,21 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 - Section 30 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30 heading: amended, on 22 June 2005, by [section 17(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30(1): amended, on 1 November 2013, by [section 5(1)](../2011/31-land-transport-amendment-act-2011.md#DLM3556210) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 30(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(1): amended, on 22 June 2005, by [section 17(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 30(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(3A): inserted, on 20 September 2007, by [section 5(1)](../2007/66-land-transport-amendment-act-2007.md#DLM968376) of the Land Transport Amendment Act 2007 (2007 No 66).
+- Section 30(4): amended, on 1 November 2013, by [section 5(2)](../2011/31-land-transport-amendment-act-2011.md#DLM3556210) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 30(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4): amended, on 20 September 2007, by [section 5(2)](../2007/66-land-transport-amendment-act-2007.md#DLM968376) of the Land Transport Amendment Act 2007 (2007 No 66).
 - Section 30(4A): inserted, on 22 June 2005, by [section 17(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352387) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30(4A)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 30(4B): inserted, on 1 November 2013, by [section 5(3)](../2011/31-land-transport-amendment-act-2011.md#DLM3556210) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 30(5): substituted, on 10 May 2011, by [section 14](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231173) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -3266,7 +3277,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - (a) is liable on conviction to imprisonment for a term not exceeding 10 years or a fine not exceeding $20,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(4) A person who commits an offence against subsection (1)(a) or (c) but does not, by that act or omission, cause injury to, or the death of, another person is liable on conviction to the penalties set out in [section 35(2)](#DLM434650), and section 35(2) and (3)  apply as if the offence were an offence against section 35(1)(a) (operating a motor vehicle recklessly on a road).
+(4) A person who commits an offence against subsection (1)(a) or (c) but does not, by that act or omission, cause injury to, or the death of, another person is liable on conviction to the penalties set out in [section 35(2)](#DLM434650), and section 35(2) and (3) apply as if the offence were an offence against section 35(1)(a) (operating a motor vehicle recklessly on a road).
 
 (5) A person who commits an offence against subsection (1)(b) is liable on conviction to a fine not exceeding $3,000.
 
@@ -4223,7 +4234,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 <details><summary>Amendment history</summary>
 
-- Section 66: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 66: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -4622,7 +4633,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - (b) on analysis of the blood specimen by an analyst specified in the certificate, the presence or a specified proportion of alcohol or of a drug, or both (as the case may be), was found in the specimen; and
 - (c) no such deterioration or congealing was found as would prevent a proper analysis.
 
-(6) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under [section 74](#DLM434841),  a blood specimen was posted to a specified private analyst by registered post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
+(6) This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under [section 74](#DLM434841), a blood specimen was posted to a specified private analyst by registered post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
 
 (7) For the purposes of this section, it is not necessary for the person making a certificate to specify his or her entitlement to give the certificate if the certificate indicates that the person belongs to the general category of persons who may make such a certificate.
 
@@ -4747,12 +4758,12 @@ If a certificate referred to in [section 143](#DLM435162) is produced in proceed
 
 (2) No certificate referred to in [section 75(5)](#DLM434844) (which certificate is given by an approved analyst and relates to the presence or proportion of alcohol, a drug, or both, found to be in a blood specimen) is admissible in evidence in proceedings for an offence against this Act if—
 
-- (a) application has been made in accordance with [section 74](#DLM434841) for  the blood specimen to be sent to a private analyst; and
+- (a) application has been made in accordance with [section 74](#DLM434841) for the blood specimen to be sent to a private analyst; and
 - (b) the specimen has not been sent to the private analyst in compliance with the application;—
 
 but this subsection does not apply in respect of a specimen destroyed under the authority of [section 74(8)](#DLM434841) before the date of the application.
 
-(3) No certificate referred to in subsection (5) or subsection (6) of [section 75](#DLM434844) (which certificate is given by an approved analyst and relates to the presence or proportion of alcohol, a drug, or both, in a blood specimen, or to the sending of  a specimen to a private analyst) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that,—
+(3) No certificate referred to in subsection (5) or subsection (6) of [section 75](#DLM434844) (which certificate is given by an approved analyst and relates to the presence or proportion of alcohol, a drug, or both, in a blood specimen, or to the sending of a specimen to a private analyst) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that,—
 
 - (a) in the case of a certificate referred to in that subsection (5), the person who made the analysis or the approved analyst who gave the certificate ought to appear as a witness at the hearing; or
 - (b) in the case of a certificate referred to in that subsection (6), the person who posted or delivered the specimen, or the person who gave the specimen to the courier, or the approved analyst who gave the certificate ought to appear as a witness at the hearing.
@@ -5519,14 +5530,14 @@ the court must order the person to be disqualified from holding or obtaining a d
 
 (2) If a court makes an order to which this section applies, the Registrar of the court must notify the Agency and the offender in writing of the particulars of the order.
 
-(2) A failure to comply with the notification requirements in subsection (1) does not affect the validity of the order concerned.
+(3) A failure to comply with the notification requirements in subsection (1) does not affect the validity of the order concerned.
 
 <details><summary>Amendment history</summary>
 
 - Section 87 heading: amended, on 10 September 2012, by [section 50(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 87 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 87(1): replaced, on 10 September 2012, by [section 50(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 87 first subsection (2): inserted, on 10 September 2012, by [section 50(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 87(2): inserted, on 10 September 2012, by [section 50(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
 
@@ -5595,7 +5606,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 
 #### 87D Immediate suspension of transport service driver and other persons in interests of public safety
 
-(1) If the circumstances described in subsection (2) apply, the Agency may, by notice in writing to the person concerned,  immediately suspend that person from—
+(1) If the circumstances described in subsection (2) apply, the Agency may, by notice in writing to the person concerned, immediately suspend that person from—
 
 - (a) driving any vehicle used in a transport service (other than a rental service) or a specified class of transport service:
 - (b) being a driving instructor or testing officer, as the case may be.
@@ -5603,7 +5614,7 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 (2) The circumstances referred to in subsection (1) are—
 
 - (a) the Agency considers that—
-  - (i) the person concerned is not a fit and proper person within the meaning of [subpart 2](#DLM434591)of Part 4A to drive a transport service vehicle or to be a driving instructor or testing officer, as the case may be; and
+  - (i) the person concerned is not a fit and proper person within the meaning of [subpart 2](#DLM434591) of Part 4A to drive a transport service vehicle or to be a driving instructor or testing officer, as the case may be; and
   - (ii) the interests of public safety, or the need to ensure that the public is protected from serious or organised criminal activity, would seem to require immediate suspension of the person as a transport service driver, driving instructor, or testing officer, as the case may be; or
 - (b) the person has been charged with any offence that is of such a nature that the interests of public safety, or the need to protect the public against serious or organised criminal activity, would require that a person convicted of committing such an offence not be a transport service driver, or driving instructor, or testing officer, as the case may be.
 
@@ -5811,6 +5822,206 @@ If the Agency revokes a transport service licence, the Agency may disqualify, fo
 - Section 91(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 91(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 91(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
+### Driver licence stop orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+
+</details>
+
+<a id="DLM5706309"></a>
+
+#### 91A Interpretation
+
+In this section and in [sections 91C to 91H](#DLM5706323), unless the context otherwise requires,—
+
+**defendant** means the person who is required to pay a traffic fine, and includes a young person within the meaning of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+
+**resolved**, in relation to a defendant's obligation to pay a traffic fine, has the same meaning as in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957
+
+**served personally**, in relation to a warning notice or a driver licence stop order, means served in the way described in [section 91B(1)(a)](#DLM5706322)
+
+**traffic fine**—
+
+- (a) means any amount of money that a person is for the time being obliged to pay under a sentence imposed or an order made, or deemed to be made, by a court in respect of a traffic offence, whether the amount payable under that sentence or order is described as a fine or as costs, levies, expenses, fees, reparation, or otherwise; and
+- (b) includes an offender levy imposed under [section 105B](../2002/9-sentencing-act-2002.md#DLM3051112) of the Sentencing Act 2002 for a traffic offence and any prescribed costs, expenses, or fees payable in respect of the enforcement of any amount of money described in paragraph (a); but
+- (c) does not include any amount of money adjudged or ordered to be paid in a civil proceeding
+
+**traffic offence** means—
+
+- (a) any offence against this Act, the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), or against any regulation, rule, or bylaw made under any of those Acts:
+- (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
+
+**warning notice** means a notice served under [section 91D](#DLM5706324).
+
+<details><summary>Amendment history</summary>
+
+- Section 91A: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+
+</details>
+
+<a id="DLM5706322"></a>
+
+#### 91B Ways in which warning notice or driver licence stop order must be served
+
+(1) A warning notice or a driver licence stop order must be served on a defendant in 1 of the following ways:
+
+- (a) by an employee or agent of the Ministry of Justice or an enforcement officer delivering it to the defendant personally or bringing it to the defendant's notice if the defendant refuses to accept it:
+- (b) by an employee or agent of the Ministry of Justice or an enforcement officer leaving it for the defendant, at his or her place of residence, with another person who appears to be of or over the age of 14 years:
+- (c) by an employee or agent of the Ministry of Justice or an enforcement officer leaving it for the defendant, at the defendant’s place of business or place of work, with another person:
+- (d) by the chief executive of the Ministry of Justice sending it to the defendant by prepaid post addressed to the defendant at the defendant's last known place of residence or business or place of work:
+- (e) if the defendant has a known electronic address, by the chief executive of the Ministry of Justice sending it to the defendant at that address in electronic form.
+
+(2) An endorsement on a copy of a warning notice or a driver licence stop order, or, where applicable, on a printout that records an electronic document, stating the fact, mode, date and time of service and purporting to be signed by an employee or agent of the Ministry of Justice or by an enforcement officer is, in the absence of evidence to the contrary, sufficient proof of service of the notice or order.
+
+(3) If a warning notice or driver licence stop order is served in the way described in subsection (1)(d), then, unless the contrary is shown, the notice or order is served when it would have been delivered in the ordinary course of post, and in proving service it is sufficient to prove that the letter concerned was properly addressed and posted.
+
+<details><summary>Amendment history</summary>
+
+- Section 91B: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+
+</details>
+
+<a id="DLM5706323"></a>
+
+#### 91C Liability to driver licence stop order
+
+A defendant who is obliged to pay a traffic fine is liable to the imposition of a driver licence stop order if—
+
+- (a) the defendant has breached the provisions of an enactment or the terms of a sentence, an order, or a direction by failing to pay the traffic fine within the time provided or fixed by the enactment, sentence, order, or direction; and
+- (b) the defendant's obligation to pay the fine is neither discharged, by payment in full or remission in full, nor resolved.
+
+<details><summary>Amendment history</summary>
+
+- Section 91C: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+
+</details>
+
+<a id="DLM5706324"></a>
+
+#### 91D Warning notice to be served on defendant
+
+(1) If a defendant is liable to the imposition of a driver licence stop order, the chief executive of the Ministry of Justice must arrange for a warning notice to be served on the defendant.
+
+(2) The notice must—
+
+- (a) explain why the defendant is liable to the imposition of a driver licence stop order and provide details of the unpaid traffic fine to which the liability relates; and
+- (b) if the defendant’s liability is related to the cancellation or revocation of a payment arrangement, deduction notice, or an attachment order, give the reason for the cancellation or revocation; and
+- (c) state that a driver licence stop order will not be imposed if, before the close of the 14th day after service of the notice, the unpaid traffic fine is paid in full, or remitted in full, or the defendant's obligation to pay the fine is resolved.
+
+(3) No driver licence stop order imposed on a person is invalid merely because a notice under subsection (1) was not received by that person or was received by that person after the driver licence stop order was imposed on the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 91D: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+
+</details>
+
+<a id="DLM5706325"></a>
+
+#### 91E Imposition of driver licence stop order
+
+(1) If, following the expiry of the period of 14 days after service of the notice sent to a defendant under [section 91D](#DLM5706324), the defendant continues to be liable to a driver licence stop order because of the traffic fine described in that notice, the chief executive of the Ministry of Justice may impose a driver licence stop order on the defendant and issue it for service.
+
+(2) The chief executive of the Ministry of Justice may, on 1 or more occasions, reissue a driver licence stop order that has previously been issued or reissued for service but that is not yet in effect.
+
+(3) An order imposed under subsection (1) must be in a form approved by the chief executive of the Ministry of Justice and must state—
+
+- (a) the name of the defendant; and
+- (b) the traffic fine in respect of which the order is imposed and the amount owing on that fine; and
+- (c) that the order will stay in effect until the defendant's obligation to pay the traffic fine is discharged by payment in full or remission in full, or until it is resolved; and
+- (d) that, immediately after the order takes effect, any driver licence held by the defendant, including any limited licence issued under [section 105](#DLM435080), is suspended until the driver licence stop order is cancelled in accordance with [section 91G](#DLM5706327) or terminated in accordance with [section 91H](#DLM5706328); and
+- (e) that if the order is served personally by an employee or agent of the Ministry of Justice or by an enforcement officer, the defendant must surrender any driver licence held by the defendant to that employee or agent or to that enforcement officer; and
+- (f) that if the order is served, but is not served personally, the defendant must post or deliver any driver licence held by the defendant to an employee or agent of the Ministry of Justice at an office of that Ministry or at a District Court; and
+- (g) if the defendant does not hold a current driver licence when the order takes effect, that—
+  - (i) the defendant is disqualified from holding or obtaining a driver licence (including any limited licence) until the driver licence stop order is cancelled in accordance with [section 91G](#DLM5706327) or terminated in accordance with section 91H; and
+  - (ii) if the defendant is authorised to obtain a limited licence, the limited licence may not be issued by the Agency until the driver licence stop order is so cancelled or terminated.
+
+(4) When the order is issued for service, the defendant becomes liable to pay a single fee for the order, and that single fee—
+
+- (a) is deemed to be imposed when the order is first issued, regardless of the number of times that the same order may subsequently be reissued; and
+- (b) is not affected by the number of fines in respect of which the order is issued, so that if, for example, the order is issued for 2 fines, the fee is 1 fee and not 2 fees; and
+- (c) is, for enforcement purposes, deemed to be a fine.
+
+(5) The amount of the fee deemed to be imposed by subsection (4) is the same as that prescribed by regulations, made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), in respect of enforcement action taken under that Act to enforce a fine.
+
+<details><summary>Amendment history</summary>
+
+- Section 91E: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+
+</details>
+
+<a id="DLM5706326"></a>
+
+#### 91F Effect of driver licence stop order
+
+(1) A driver licence stop order that is imposed on a defendant takes effect—
+
+- (a) if the order is served personally on the defendant, immediately after the order is so served:
+- (b) if the order is served, but is not served personally, on the defendant and the defendant posts or delivers the driver licence to an employee or agent of the Ministry of Justice, immediately after that employee or agent receives the defendant's driver licence.
+
+(2) A driver licence stop order that is in effect continues in effect until it is cancelled under [section 91G](#DLM5706327) or terminated under [section 91H](#DLM5706328).
+
+(3) Throughout the time that a driver licence stop order is in effect,—
+
+- (a) any driver licence held by the defendant on whom the order is imposed, including any limited licence held under [section 105](#DLM435080), is suspended; and
+- (b) if the defendant on whom the order is imposed does not hold a current driver licence when the order takes effect, the defendant is disqualified from holding or obtaining a driver licence, including any limited licence under [section 105](#DLM435080); and
+- (c) if the defendant's driver licence is suspended under paragraph (a), the defendant may not hold or obtain another driver licence, including any limited licence under [section 105](#DLM435080).
+
+(4) The chief executive of the Ministry of Justice must notify the Agency and may notify the Commissioner of the driver licence stop order and of the date and time when it took effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 91F: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+
+</details>
+
+<a id="DLM5706327"></a>
+
+#### 91G Cancellation of driver licence stop order
+
+(1) The chief executive of the Ministry of Justice may, if there is good reason for doing so, cancel a driver licence stop order.
+
+(2) Without limiting the generality of subsection (1), a good reason exists, for the purposes of that subsection, if the driver licence stop order—
+
+- (a) was imposed or served in error; or
+- (b) is inconsistent with a judicial determination.
+
+(3) The chief executive of the Ministry of Justice must give notice of the cancellation to the person on whom the order was imposed and to the Agency.
+
+(4) The cancellation takes effect when it is shown on the national register maintained under [section 199](#DLM435603).
+
+(5) When the Agency receives notice of the cancellation, the Agency must, if the defendant's driver licence was surrendered and forwarded to the Agency and the defendant is otherwise eligible to hold a current driver licence, replace the photographic driver licence and send it by ordinary post to the defendant's address recorded on the national register maintained under [section 199](#DLM435603).
+
+(6) The chief executive of the Ministry of Justice must pay the Agency the prescribed fee for replacing the photographic driver licence in accordance with subsection (5).
+
+<details><summary>Amendment history</summary>
+
+- Section 91G: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+
+</details>
+
+<a id="DLM5706328"></a>
+
+#### 91H Termination of driver licence stop order if traffic fine paid or resolved
+
+(1) The chief executive of the Ministry of Justice must terminate a driver licence stop order if the defendant's obligation to pay the traffic fine is discharged by payment in full or remission in full or if the defendant's obligation is resolved.
+
+(2) The chief executive of the Ministry of Justice must give notice of the termination to the defendant and to the Agency.
+
+(3) The termination takes effect when it is shown on the national register maintained under [section 199](#DLM435603).
+
+(4) When the Agency receives notice of the termination, the Agency must, if the defendant's driver licence was surrendered and forwarded to the Agency and the defendant is otherwise eligible to hold a current driver licence, replace the photographic driver licence and send it by ordinary post to the defendant's address recorded on the national register maintained under [section 199](#DLM435603).
+
+(5) The chief executive of the Ministry of Justice must pay the Agency the prescribed fee for replacing the photographic driver licence in accordance with subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 91H: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
 
 </details>
 
@@ -6667,7 +6878,8 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 - (e) a person who—
   - (i) is subject to the requirements of an alcohol interlock licence; or
-  - (ii) is subject to an order under [section 65A](#DLM4738730) but is yet to obtain an alcohol interlock licence.
+  - (ii) is subject to an order under [section 65A](#DLM4738730) but is yet to obtain an alcohol interlock licence:
+- (f) a person in respect of whom a driver licence stop order is in effect.
 
 1962 No 135 [s 38(1)–(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -6677,6 +6889,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - Section 103(2)(d)(iii): amended, on 22 June 2005, by [section 57](../2005/77-land-transport-amendment-act-2005.md#DLM352942) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 103(2)(d)(iv): added, on 22 June 2005, by [section 57](../2005/77-land-transport-amendment-act-2005.md#DLM352942) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 103(2)(e): inserted, on 10 September 2012, by [section 64](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231240) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 103(2)(f): inserted, on 1 November 2013, by [section 10](../2011/31-land-transport-amendment-act-2011.md#DLM3556236) of the Land Transport Amendment Act 2011 (2011 No 31).
 
 </details>
 
@@ -6756,7 +6969,14 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - (a) the limited licence is revoked or may not be issued (as the case may be) and the original order of disqualification is revived and has effect for the balance of the term for which it was originally imposed; and
 - (b) unless the court orders otherwise, the period of disqualification under the revived order of disqualification runs concurrently with the order of disqualification in respect of the second offence.
 
-(8) The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Agency.
+(7A) If a driver licence stop order takes effect in respect of a person who holds a limited licence or is authorised to obtain a limited licence, then the limited licence—
+
+- (a) is revoked or may not be issued (as the case may be); and
+- (b) may, when a driver licence stop order is cancelled under [section 91G](#DLM5706327) or terminated under [section 91H](#DLM5706328), be reissued or issued (as the case may be) unless the person is otherwise disqualified from holding a limited licence.
+
+(8) The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her photographic driver licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Agency.
+
+(8A) The holder of a limited licence that is revoked under subsection (7A) must immediately, and whether demand is made on the holder or not, surrender his or her photographic driver licence to an employee or agent of the Ministry of Justice or at an office of that Ministry or at the court.
 
 (9) Despite [section 104(3)(b)](#DLM435078), the court may not make an order under this section unless the applicant satisfies the court that no more than 20 of the demerit points were accumulated while driving in a passenger service.
 
@@ -6768,7 +6988,10 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - Section 105(6): substituted, on 23 July 2011, by [section 11(1)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(6A): inserted, on 10 May 2011, by [section 66(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231242) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 105(7)(a): amended, on 23 July 2011, by [section 11(2)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 105(7A): inserted, on 1 November 2013, by [section 11(3)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 105(8): amended, on 1 November 2013, by [section 11(4)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(8): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(8A): inserted, on 1 November 2013, by [section 11(5)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(9): added, on 22 June 2005, by [section 59](../2005/77-land-transport-amendment-act-2005.md#DLM352944) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -7004,7 +7227,7 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 (1) An enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may enforce the provisions of—
 
-- (a) the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800),  the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and this Act:
+- (a) the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and this Act:
 - (b) regulations and rules and bylaws in force under any Acts mentioned in paragraph (a).
 
 (2) Without limiting any other powers conferred on an enforcement officer, an enforcement officer, in enforcing any provisions referred to in subsection (1), may at any time—
@@ -8681,7 +8904,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (b) give interested persons a reasonable time, which must be specified in the notice published under paragraph (a), to make submissions on the proposal; and
 - (c) consult with such persons, representative groups within the land transport system or elsewhere, government departments, and Crown entities as the Minister in each case considers appropriate.
 
-(3) Every ordinary rule must be notified in the *Gazette* and be made available  for purchase by members of the public at a reasonable price, and the notification must specify a place where the rule is available for inspection free of charge and for purchase.
+(3) Every ordinary rule must be notified in the *Gazette* and be made available for purchase by members of the public at a reasonable price, and the notification must specify a place where the rule is available for inspection free of charge and for purchase.
 
 (4) *\[Repealed\]*
 
@@ -9517,10 +9740,11 @@ The functions of the Minister under this Act are—
 - (i) information about any court order under this Act or any former enactment authorising the issue of a limited licence to the holder (if the holder has been disqualified from holding or obtaining a driver licence):
 - (ia) information about any court order under this Act authorising the issue of an alcohol interlock licence or zero alcohol licence to the holder:
 - (j) information about any order removing a disqualification imposed on the holder under this Act or any former enactment:
-- (k) information about any suspension of any licence held by the holder or any disqualification from holding or obtaining a licence imposed on the holder under this Act or any former enactment:
+- (k) information about any suspension of any licence held by the holder, including under any driver licence stop order, or any disqualification from holding or obtaining a licence imposed on the holder under this Act or any former enactment:
 - (l) information about any revocation or suspension of a driver licence entitling the holder to drive a transport service vehicle, or a prohibition placed on the holder from driving any such vehicle, under [Part 4A](#DLM434587):
 - (m) information about any order of disqualification made against the holder under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 or [section 124](../2002/9-sentencing-act-2002.md#DLM136832) of the Sentencing Act 2002:
 - (n) information about any revocation or suspension under this Act or any former enactment of any driver licence held by the holder:
+- (na) information about any cancellation or termination of a driver licence stop order:
 - (o) photographic images of the holder taken for the purposes of this Act:
 - (p) information about demerit points recorded under this Act or any other enactment against the holder for any offence:
 - (q) organ donor information about the holder.
@@ -9534,7 +9758,7 @@ The functions of the Minister under this Act are—
 (6) A person who applies to the Agency and pays the prescribed fee (if any) is entitled to the following information stored in the national register in respect of a person named in the application:
 
 - (a) any information specified in paragraph (d) or paragraph (e) of subsection (2):
-- (b) any information specified in paragraphs (f) to (n) of subsection (2) that is current at the date of the application.
+- (b) any information specified in paragraphs (f) to (na) of subsection (2) that is current at the date of the application.
 
 (7) An application under any of subsections (4) to (6)—
 
@@ -9555,12 +9779,15 @@ The functions of the Minister under this Act are—
 - Section 199(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(2)(c): substituted, on 16 January 2006, by [section 82(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352978) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199(2)(ia): inserted, on 10 May 2011, by [section 90(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231276) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 199(2)(k): amended, on 1 November 2013, by [section 17(1)](../2011/31-land-transport-amendment-act-2011.md#DLM3556241) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 199(2)(l): amended, on 1 October 2007, by [section 82(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352978) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199(2)(m): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 199(2)(na): inserted, on 1 November 2013, by [section 17(2)](../2011/31-land-transport-amendment-act-2011.md#DLM3556241) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 199(3): amended, on 1 December 2009, by [section 35](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2353706) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 199(4): substituted, on 10 May 2011, by [section 90(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231276) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 199(5): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 199(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199(6)(b): amended, on 1 November 2013, by [section 17(3)](../2011/31-land-transport-amendment-act-2011.md#DLM3556241) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 199(6)(b): amended, on 16 January 2006, by [section 82(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352978) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199(7): amended, on 16 January 2006, by [section 82(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352978) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199(7)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -11693,7 +11920,7 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 
 #### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
-*Amendment(s) incorporated in the  Act(s).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM2245581"></a>
 
@@ -11759,7 +11986,7 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 
 #### New Zealand Walkways Act 1990 (1990 No 32) (RS Vol 36, p 583)
 
-*Amendment(s) incorporated in the  [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md).*
 
 <a id="DLM2249221"></a>
 
@@ -11871,11 +12098,7 @@ This Act is the [Land Transport (Enforcement Powers) Amendment Act 2009](../2009
 
 (3) The rest of this Act comes into force on 1 December 2009.
 
-<a id="DLM2612162"></a>
-
 ## Part 2 Transitional provision and consequential amendments
-
-<a id="DLM5286230"></a>
 
 #### 37 Transitional provision in relation to Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
