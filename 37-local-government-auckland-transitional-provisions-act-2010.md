@@ -9,9 +9,9 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2013
+**Version as at:** 1 November 2013
 
 **Assent:** 14 June 2010
 
@@ -75,12 +75,7 @@ An Order in Council made under any provision of [section 5](#DLM3016613) or [Par
 
 #### 5 Transitional regulations
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations to—
-
-- (a) prescribe matters in respect of the initial structure and operation of the Auckland Council and its subsidiaries that may be in addition to or in place of the provisions of [Part 1](#DLM3016614) or [2](#DLM3016841) of this Act:
-- (b) provide that, subject to any conditions specified in the regulations, during a specified period or in specified circumstances, specified provisions of this Act or any other enactment referred to in [Part 1](#DLM3016614) or [2](#DLM3016841) do not apply, or apply with modifications, to the Council and its subsidiaries:
-- (c) extend the time for completing an action, a step, or a procedure that is required by or under [Part 1](#DLM3016614) or [2](#DLM3016841) of this Act and that is not done or cannot be done by the time required:
-- (d) make provision for a situation for which no or insufficient provision is made by or under [Part 1](#DLM3016614) or [2](#DLM3016841) of this Act.
+(1) *\[Expired\]*
 
 (2) Subsection (1) expires at the close of 31 October 2013.
 
@@ -111,7 +106,7 @@ An Order in Council made under any provision of [section 5](#DLM3016613) or [Par
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1)(d): amended, on 4 September 2013, by [section 5(1)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464012) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 5(1): expired, on 1 November 2013, by [section 5(2)](#DLM3016613).
 - Section 5(2): amended, on 4 September 2013, by [section 5(2)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464012) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 5(3): amended, on 4 September 2013, by [section 5(3)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464012) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 5(4): inserted, on 4 September 2013, by [section 5(4)](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464012) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
@@ -1620,8 +1615,8 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 
 <details><summary>Amendment history</summary>
 
-- Section 83(19): added (with effect from 31 October 2010), on 21 December 2010, by [section 186](130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123607) of the Taxation GST and Remedial Matters Act 2010 (2010 No 130).
-- Section 83(20): added (with effect from 31 October 2010), on 21 December 2010, by [section 186](130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123607) of the Taxation GST and Remedial Matters Act 2010 (2010 No 130).
+- Section 83(19): added (with effect from 31 October 2010), on 21 December 2010, by [section 186](130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123607) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 83(20): added (with effect from 31 October 2010), on 21 December 2010, by [section 186](130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123607) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -5439,12 +5434,12 @@ Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sections 27(4)](#DLM3016671), [96(6)](#DLM3016834)
-
-Taxation GST and Remedial Matters Act 2010 (2010 No 130): [section 186](130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123607)
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [section 186](130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123607)
 
 Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
 [Local Government (Tamaki Makaurau Reorganisation) Terminating Organisations Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/359-local-government-tamaki-makaurau-reorganisation-terminating-organisations-order.md) (SR 2010/359)
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sections 5(2)](#DLM3016613), [27(4)](#DLM3016671), [96(6)](#DLM3016834)
 
 Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md)
