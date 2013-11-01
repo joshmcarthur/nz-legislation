@@ -10,9 +10,9 @@ gazetted: "1976-06-10"
 
 # Double Taxation Relief (Malaysia) Order 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/144/en/1994-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/144/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 1994
+**Version as at:** 1 November 2013
 
 Denis Blundell, Governor-General
 
@@ -22,9 +22,9 @@ At the Government House at Wellington this 8th day of June 1976
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Inland Revenue Department.
 
@@ -34,19 +34,42 @@ Pursuant to section 172 of the Land and Income Tax Act 1954, His Excellency the 
 
 <a id="DLM49190"></a>
 
-#### 1
+#### 1 Title
 
 This order may be cited as the Double Taxation Relief (Malaysia) Order 1976.
 
+<details><summary>Amendment history</summary>
+
+- Clause 1 heading: inserted, on 1 November 2013, by [clause 4](../2013/426-double-taxation-relief-malaysia-amendment-order-2013.md#DLM5618319) of the Double Taxation Relief (Malaysia) Amendment Order 2013 (SR 2013/426).
+
+</details>
+
 <a id="DLM49191"></a>
 
-#### 2
+#### 2 Agreement, First Protocol, and Second Protocol
 
 It is hereby declared that the arrangements specified in the agreement set out in [Schedules 1](#DLM49193) and [2](#DLM49567), being arrangements that have been made with the Government of the Federation of Malaysia with a view to affording relief from double taxation in relation to income tax and excess retention tax imposed under the Land and Income Tax Act 1954 and income tax, excess profit tax, and the supplementary income tax (ie, tin profits tax, development tax, timber profits tax), and the petroleum income tax imposed by the law of the Federation of Malaysia shall, in relation to income tax and excess retention tax imposed under that Act, and notwithstanding anything in that Act or any other enactment, have effect according to the tenor of the agreement.
 
 <details><summary>Amendment history</summary>
 
+- Clause 2 heading: inserted, on 1 November 2013, by [clause 5](../2013/426-double-taxation-relief-malaysia-amendment-order-2013.md#DLM5618320) of the Double Taxation Relief (Malaysia) Amendment Order 2013 (SR 2013/426).
 - Clause 2: amended, on 3 November 1994, by clause 2(1) of the Double Taxation Relief (Malaysia) Order 1976, Amendment No 1 (SR 1994/217).
+
+</details>
+
+<a id="DLM5708608"></a>
+
+#### 3 Third Protocol
+
+(1) The Third Protocol to the Agreement between the Government of New Zealand and the Government of Malaysia for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income is set out in [Schedule 3](#DLM5708610).
+
+(2) The Third Protocol amends the agreement.
+
+(3) The Third Protocol comes into force on the date provided for in Article 2 of that protocol.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: inserted, on 1 November 2013, by [clause 6](../2013/426-double-taxation-relief-malaysia-amendment-order-2013.md#DLM5618321) of the Double Taxation Relief (Malaysia) Amendment Order 2013 (SR 2013/426).
 
 </details>
 
@@ -377,7 +400,7 @@ the competent authorities of that first-mentioned Contracting State shall, subje
 
   - (b) in New Zealand—
 
-    in relation to New Zealand tax in repect of income derived during the income year beginning on 1 April 1974 and subsequent income years.
+    in relation to New Zealand tax in respect of income derived during the income year beginning on 1 April 1974 and subsequent income years.
 
 - (2) The Contracting States shall, as soon as possible, inform one another in writing when the last of all such things shall have been done as are necessary to give the Agreement the force of law in the respective Contracting States.
 
@@ -487,55 +510,77 @@ Datuk Clifford Herbert
 
 For the Government of Malaysia
 
+<a id="DLM5708610"></a>
+
+## Schedule 3 Third Protocol to the Agreement between the Government of New Zealand and the Government of Malaysia for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
+
+[cl 3](#DLM5708608)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 1 November 2013, by [clause 7](../2013/426-double-taxation-relief-malaysia-amendment-order-2013.md#DLM5618308) of the Double Taxation Relief (Malaysia) Amendment Order 2013 (SR 2013/426).
+
+</details>
+
+The Government of New Zealand and the Government of Malaysia
+
+Having regard to the Agreement between the Government of New Zealand and the Government of Malaysia for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income done at Kuala Lumpur on 19 March 1976, as amended by the Second Protocol to that Agreement done at Kuala Lumpur on 14 July 1994 (hereinafter referred to as “the Agreement”),
+
+Have agreed that the following provisions shall form an integral part of the Agreement:
+
+<a id="DLM5708605"></a>
+
+###### Article 1
+
+Article 22 of the Agreement shall be deleted and substituted by the following:
+
+> ### Article 22 Exchange of information
+>
+> - (1) The competent authorities of the Contracting States shall exchange such information as is foreseeably relevant for carrying out the provisions of this Agreement or to the administration or enforcement of the domestic laws concerning taxes of every kind and description imposed on behalf of the Contracting States, or of their political subdivisions or local authorities, insofar as the taxation thereunder is not contrary to the Agreement. The exchange of information is not restricted by Articles 1 and 2.
+> - (2) Any information received under paragraph 1 by a Contracting State shall be treated as secret in the same manner as information obtained under the domestic laws of that State and shall be disclosed only to persons or authorities (including courts and administrative bodies) concerned with the assessment or collection of, the enforcement or prosecution in respect of, the determination of appeals in relation to the taxes referred to in paragraph 1, or the oversight of the above. Such persons or authorities shall use the information only for such purposes. They may disclose the information in public court proceedings or in judicial decisions.
+> - (3) In no case shall the provisions of paragraphs 1 and 2 be construed so as to impose on a Contracting State the obligation:
+>   - (a) to carry out administrative measures at variance with the laws and administrative practice of that or of the other Contracting State;
+>   - (b) to supply information which is not obtainable under the laws or in the normal course of the administration of that or of the other Contracting State;
+>   - (c) to supply information which would disclose any trade, business, industrial, commercial or professional secret or trade process, or information the disclosure of which would be contrary to public policy (*ordre public*).
+> - (4) If information is requested by a Contracting State in accordance with this Article, the other Contracting State shall use its information gathering measures to obtain the requested information, even though that other State may not need such information for its own tax purposes. The obligation contained in the preceding sentence is subject to the limitations of paragraph 3 but in no case shall such limitations be construed to permit a Contracting State to decline to supply information solely because it has no domestic interest in such information.
+> - (5) In no case shall the provisions of paragraph 3 be construed to permit a Contracting State to decline to supply information solely because the information is held by a bank, other financial institution, nominee or person acting in an agency or a fiduciary capacity or because it relates to ownership interests in a person.
+
+<a id="DLM5708607"></a>
+
+###### Article 2
+
+- (1) The Contracting States shall notify each other through diplomatic channels that the constitutional requirements for the entry into force of this Third Protocol have been complied with.
+- (2) The Third Protocol shall enter into force on the date of the later of the notifications referred to in paragraph 1 of this Article, and its provisions shall have effect for requests made on or after the date of the entry into force of this Protocol with regard to tax years beginning on or after 1 January following entry into force.
+
+DONE at Wellington in duplicate this 6 day of November 2012 in the English language.
+
+|  |  |
+| --- | --- |
+| Peter Dunne | Rosmidah Zahid |
+| For the Government of<br>New Zealand: | For the Government of<br>Malaysia: |
+
 P G Millen,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 10 June 1976.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Double Taxation Relief (Malaysia) Order 1976. The reprint incorporates all the amendments to the order as at 3 November 1994, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Double Taxation Relief (Malaysia) Order 1976 that incorporates all the amendments to that Order as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Double Taxation Relief (Malaysia) Amendment Order 2013](../2013/426-double-taxation-relief-malaysia-amendment-order-2013.md#DLM5618312) (SR 2013/426)
 
 Double Taxation Relief (Malaysia) Order 1976, Amendment No 1 (SR 1994/217)
