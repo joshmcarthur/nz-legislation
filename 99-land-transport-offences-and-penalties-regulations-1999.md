@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 November 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 31st day of March 1999
 
 Present:<br>The Right Hon W F Birch presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Transport.
 
@@ -608,8 +608,8 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [7.4(5)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) | Make unreasonably loud noise from warning device | 1,000 | — | 150 | — |
 | [7.4(6)](../2004/427-land-transport-road-user-rule-2004.md#DLM303622) | Operate siren on emergency vehicle not readily identifiable as such | 1,000 | — | 150 | — |
 | [7.5](../2004/427-land-transport-road-user-rule-2004.md#DLM303623) | Operate smoky vehicle | 1,000 | — | 150 | — |
-| [7.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303624) | Driver fails to ensure passenger under 5 uses child restraint | 1,000 | — | 150 | — |
-| [7.7](../2004/427-land-transport-road-user-rule-2004.md#DLM303625) | Driver fails to ensure passenger aged 5–7 uses child restraint or seat belt | 1,000 | — | 150 | — |
+| [7.6](../2004/427-land-transport-road-user-rule-2004.md#DLM303624) | Driver fails to ensure passenger under 7 uses child restraint | 1,000 | — | 150 | — |
+| [7.7](../2004/427-land-transport-road-user-rule-2004.md#DLM303625) | Driver fails to ensure passenger aged 7 uses child restraint or seat belt | 1,000 | — | 150 | — |
 | [7.8](../2004/427-land-transport-road-user-rule-2004.md#DLM303626) | Driver fails to ensure passenger aged 8–14 wears seat belt | 1,000 | — | 150 | — |
 | [7.9](../2004/427-land-transport-road-user-rule-2004.md#DLM303627) | Driver permits unrestrained passenger under 15 in front seat | 1,000 | — | 150 | — |
 | [7.10](../2004/427-land-transport-road-user-rule-2004.md#DLM303628) | Fail to wear seat belt and keep it fastened | 1,000 | — | 150 | — |
@@ -999,6 +999,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 November 2013, by [regulation 4](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635124) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
 - Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 1: amended, on 1 June 2013, by [regulation 4](../2013/104-land-transport-offences-and-penalties-amendment-regulations-2013.md#DLM4693403) of the Land Transport (Offences and Penalties) Amendment Regulations 2013 (SR 2013/104).
 - Schedule 1: amended, on 1 October 2012, by [regulation 4(2)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678907) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
@@ -1555,7 +1556,7 @@ An outline of your rights of appeal under [sections 101](../../../act/public/199
 
 <a id="DLM2666006"></a>
 
-### Form of vehicle seizure and impoundment notice (illegal street racing offence/failure to stop)
+### Form Form of vehicle seizure and impoundment notice (illegal street racing offence/failure to stop)
 
 [Section 96](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033), Land Transport Act 1998
 
@@ -1630,7 +1631,7 @@ Part 2 of this form outlines your rights (including an outline of the rights of 
 
 ###### What about personal property in the vehicle?
 
-- (1) Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner’s consent to the release or they will be released to a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957.
+- (1) Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner’s consent to the release or they will be released to a bailiff or constable executing a warrant to seize property under [section 98](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957.
 
 ###### Will my trailer be impounded?
 
@@ -1689,7 +1690,7 @@ Part 2 of this form outlines your rights (including an outline of the rights of 
 
 ###### Vehicle may be seized under warrant
 
-- (13) The vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
+- (13) The vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 98](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
 
 ###### Vehicle and personal property may be sold by storage provider
 
@@ -1697,6 +1698,12 @@ Part 2 of this form outlines your rights (including an outline of the rights of 
   - (a) 10 days have elapsed since the close of the impoundment period; and
   - (b) the registered person of the vehicle or a person authorised by the registered person has not claimed the vehicle and has not paid the towage and storage fees and charges or entered into an arrangement to pay those fees and charges; and
   - (c) no other person has established to the satisfaction of the authorised officer that the person is entitled to possession of the vehicle or any personal property found in the vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form: amended, on 1 November 2013, by [regulation 5](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635125) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
+
+</details>
 
 <a id="DLM2666038"></a>
 
@@ -1759,10 +1766,11 @@ I am seizing and impounding, or seizing and authorising the impoundment of, the 
 \[*Tick appropriate paragraph*\]
 
 - (\_\_(a) you were disqualified from holding or obtaining a driver licence authorising you to drive that vehicle.
-- (\_\_(b) your driver licence was for the time being suspended or was revoked.
+- (\_\_(b) your driver licence was for the time being suspended because you were subject to a driver licence stop order.
+- (\_\_(ba) your driver licence was for the time being suspended for any other reason, or was revoked.
 - (\_\_(c) you did not hold a driver licence and you were previously forbidden to drive on \[*date*\] because you were unlicensed or your driver licence had expired.
-- (\_\_(d) you had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath or a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), 57AA, [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Land Transport Act 1998 (the **Act**) within the last 4 years.
-- (\_\_(e) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), 57AA, [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years.
+- (\_\_(d) you had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath or a blood alcohol concentration exceeding 80 milligrams of alcohol per 100 millilitres of blood, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [57AA](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738719), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Land Transport Act 1998 (the **Act**) within the last 4 years.
+- (\_\_(e) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act, and you have been convicted of 2 or more offences against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [57AA](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738719), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), and [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years.
 - (\_\_(f) you drove contrary to the conditions of an alcohol interlock licence.
 
 ###### The vehicle driven by you is seized and impounded for 28 days.
@@ -1794,7 +1802,7 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
 
 ###### What about personal property in the vehicle?
 
-- (1) Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner’s consent to the release or they will be released to a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957.
+- (1) Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner’s consent to the release or they will be released to a bailiff or constable executing a warrant to seize property under [section 98](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957
 
 ###### Will my trailer be impounded?
 
@@ -1814,7 +1822,7 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
     - (iii) the driver did not hold a driver licence and was previously forbidden to drive because he or she was an unlicensed driver or his or her driver licence had expired; or
     - (iv) the driver—
       - (A) had a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath or a blood alcohol concentration exceeding 80 milligrams per 100 millilitres of blood, or failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act; and
-      - (B) had been convicted of 2 or more offences against [section 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), 57AA, [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years; or
+      - (B) had been convicted of 2 or more offences against [section 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57](../../../act/public/1998/110-land-transport-act-1998.md#DLM434696), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [57AA](../../../act/public/1998/110-land-transport-act-1998.md#DLM4738719), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years; or
     - (v) the driver was driving contrary to the conditions of an alcohol interlock licence; or
   - (c) the enforcement officer who seized the vehicle did not comply with the notice requirements set out in [section 96(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033) of the Act; or
   - (d) the registered person did not know and could not reasonably have been expected to know that the driver was not permitted to drive; or
@@ -1857,7 +1865,7 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
 
 ###### Vehicle may be seized under warrant
 
-- (13) The vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
+- (13) The vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 98](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
 
 ###### Vehicle and personal property may be sold by storage provider
 
@@ -1868,6 +1876,8 @@ If a blood sample has been taken, the impounded vehicle will be released to you 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4A form: amended, on 1 November 2013, by [regulation 6(1)](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635126) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
+- Schedule 4A form: amended, on 1 November 2013, by [regulation 6(2)](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635126) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
 - Schedule 4A form: amended, on 1 October 2012, by [regulation 6(2)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678909) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 4A form: amended, on 1 October 2012, by [regulation 6(3)](../2012/228-land-transport-offences-and-penalties-amendment-regulations-2012.md#DLM4678909) of the Land Transport (Offences and Penalties) Amendment Regulations 2012 (SR 2012/228).
 - Schedule 4A form: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -1956,7 +1966,7 @@ An outline of rights (including an outline of the rights of appeal given to the 
 
 ###### What about personal property in the vehicle?
 
-Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner’s consent to the release or to a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957.
+Any personal property (other than property attached to or used in connection with the operation of the vehicle) will be released on request to any person who produces satisfactory evidence that he or she was lawfully entitled to possession of the vehicle or personal property immediately before the vehicle was moved. If the vehicle was carrying goods at the time of seizure and impoundment, they will be released to any person acting on behalf of the owner of the goods if the person produces satisfactory evidence of the owner’s consent to the release or to a bailiff or constable executing a warrant to seize property under [section 98](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957.
 
 ###### Will my trailer be impounded?
 
@@ -2014,7 +2024,7 @@ The storage provider must release the impounded vehicle to the owner or a person
 - (a) shows proof of identity and either proof of ownership of the vehicle or the owner’s copy of this notice; and
 - (b) pays the towage and storage fees and charges or enters into an arrangement with the storage provider to pay those fees and charges. (Note that an owner may enter into an arrangement only with the agreement of the person with whom the arrangement is entered into.)
 
-If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time, you may only appeal to the District Court with the agreement of the Police, who must be satisfied that exceptional circumstances exist for not appealing to the Police within the 14-day period. In addition, the vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 94](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
+If you decide to appeal to the Police, you must lodge your appeal with the Police within 14 days of the date on which the vehicle was seized and impounded. After that time, you may only appeal to the District Court with the agreement of the Police, who must be satisfied that exceptional circumstances exist for not appealing to the Police within the 14-day period. In addition, the vehicle may be seized by a bailiff or constable executing a warrant to seize property under [section 98](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957 or by a registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../../../act/public/2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002.
 
 ###### Vehicle and personal property may be sold by storage provider
 
@@ -2026,6 +2036,7 @@ The storage provider may apply to an enforcement officer authorised by the Commi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 form: amended, on 1 November 2013, by [regulation 5](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635125) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
 - Schedule 5 form: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Schedule 5 form: amended, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 
@@ -2200,50 +2211,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 1 April 1999.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport (Offences and Penalties) Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635117) (SR 2013/406)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2013](../2013/104-land-transport-offences-and-penalties-amendment-regulations-2013.md#DLM5127442) (SR 2013/104)
 
