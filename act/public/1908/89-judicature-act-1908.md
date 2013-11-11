@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 October 2013
+**Version as at:** 11 November 2013
 
 **Assent:** 4 August 1908
 
@@ -107,13 +107,13 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 2: substituted, on 1 January 1986, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 2: replaced, on 1 January 1986, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Section 2 **Associate Judge**: inserted, on 20 May 2004, pursuant to [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 2 **Chief High Court Judge**: inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 2 **Court of Appeal Rules**: amended, on 1 May 2005, pursuant to [rule 55](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md#DLM320351) of the Court of Appeal (Civil) Rules 2005 (SR 2005/69).
 - Section 2 **Master**: repealed, on 20 May 2004, pursuant to [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 2 **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2 **Supreme Court**: added, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 2 **Supreme Court**: inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -139,7 +139,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 3: substituted, on 1 April 1980, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 3: replaced, on 1 April 1980, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -184,16 +184,16 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 4: substituted, on 26 September 1957, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
+- Section 4: replaced, on 26 September 1957, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
 - Section 4 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 4(1): substituted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 4(1): replaced, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 4(1A): inserted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 4(1B): inserted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 4(1C): inserted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 4(1D): inserted, on 20 May 2004, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 4(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 4(2A): inserted, on 20 May 2004, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
-- Section 4(3): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 4(3): replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 4(3A): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 4(3B): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 4(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -243,7 +243,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4B: inserted, on 1 January 2004, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 4B(2): added, on 1 February 2009, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+- Section 4B(2): inserted, on 1 February 2009, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 
 </details>
 
@@ -296,7 +296,7 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 13 December 1979, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 6: replaced, on 13 December 1979, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -384,8 +384,8 @@ No person shall be appointed a Judge unless he has held a practising certificate
 - Section 9A(1)(b): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 9A(1)(ba): inserted, on 23 March 2010, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md) of the Judicature (Judicial Matters) Amendment Act 2010 (2010 No 7).
 - Section 9A(1A): inserted, on 23 March 2010, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md) of the Judicature (Judicial Matters) Amendment Act 2010 (2010 No 7).
-- Section 9A(4): added, on 20 May 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
-- Section 9A(5): added, on 20 May 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 9A(4): inserted, on 20 May 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 9A(5): inserted, on 20 May 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 9A(5): amended, on 23 March 2010, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md) of the Judicature (Judicial Matters) Amendment Act 2010 (2010 No 7).
 
 </details>
@@ -414,7 +414,7 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 14 October 1981, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) of the Judicature Amendment Act 1981 (1981 No 40).
+- Section 11: replaced, on 14 October 1981, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) of the Judicature Amendment Act 1981 (1981 No 40).
 - Section 11(3): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -448,7 +448,7 @@ No appointment may be made under [section 11](#DLM145594) or [section 11A](#DLM1
 
 <details><summary>Amendment history</summary>
 
-- Section 11B: substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 11B: replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -472,7 +472,7 @@ Every Judge, other than a former Judge appointed under [section 11](#DLM145594) 
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 14 October 1981, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) of the Judicature Amendment Act 1981 (1981 No 40).
+- Section 13: replaced, on 14 October 1981, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md) of the Judicature Amendment Act 1981 (1981 No 40).
 - Section 13: amended, on 6 March 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) of the Judicature Amendment Act 2007 (2007 No 3).
 
 </details>
@@ -485,7 +485,7 @@ If the Chief Justice or the President of the Court of Appeal resigns from office
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 25 October 1963, by section 3 of the Judicature Amendment Act 1963 (1963 No 133).
+- Section 14: replaced, on 25 October 1963, by section 3 of the Judicature Amendment Act 1963 (1963 No 133).
 - Section 14: amended, on 6 March 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) of the Judicature Amendment Act 2007 (2007 No 3).
 - Section 14: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 14: amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
@@ -662,7 +662,7 @@ The court shall not have jurisdiction to try any felony or misdemeanour committe
 
 <details><summary>Amendment history</summary>
 
-- Section 19(2): added, on 15 August 1991, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 19(2): inserted, on 15 August 1991, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 
 </details>
 
@@ -903,8 +903,8 @@ The Governor-General in Council may from time to time appoint special sittings o
 - Section 24B(1)(b): amended, on 1 July 1997, pursuant to [section 20](../1996/99-arbitration-act-1996.md#DLM405710) of the Arbitration Act 1996 (1996 No 99).
 - Section 24B(1)(e): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 24B(1)(e): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 24B(1)(f): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 24B(2): substituted, on 10 July 1987, by section 2 of the Judicature Amendment Act (No 2) 1987 (1987 No 147).
+- Section 24B(1)(f): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 24B(2): replaced, on 10 July 1987, by section 2 of the Judicature Amendment Act (No 2) 1987 (1987 No 147).
 
 </details>
 
@@ -931,9 +931,9 @@ any party to the dispute may apply to a Judge nominated under subsection (1) or 
 <details><summary>Amendment history</summary>
 
 - Section 24C: inserted, on 6 November 1986, by section 4 of the Judicature Amendment Act 1986 (1986 No 93).
-- Section 24C(1): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 24C(1): replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 24C(1A): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 24C(2): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 24C(2): replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -1079,7 +1079,7 @@ Notwithstanding anything in [section 19A](#DLM145752), no proceeding entered on 
 
 <details><summary>Amendment history</summary>
 
-- Section 26C: substituted, on 20 May 2004, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26C: replaced, on 20 May 2004, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26C(2): amended, on 23 March 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md) of the Judicature (Judicial Matters) Amendment Act 2010 (2010 No 7).
 
 </details>
@@ -1107,7 +1107,7 @@ Notwithstanding anything in [section 19A](#DLM145752), no proceeding entered on 
 
 <details><summary>Amendment history</summary>
 
-- Section 26D: substituted, on 20 May 2004, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26D: replaced, on 20 May 2004, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1162,8 +1162,8 @@ Notwithstanding anything in [section 19A](#DLM145752), no proceeding entered on 
 - Section 26F(1)(b): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 26F(2): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26F(3): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 26F(5): substituted, on 20 May 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
-- Section 26F(6): added, on 20 May 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26F(5): replaced, on 20 May 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26F(6): inserted, on 20 May 2004, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1175,7 +1175,7 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 <details><summary>Amendment history</summary>
 
-- Section 26G: substituted, on 4 June 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 26G: replaced, on 4 June 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 - Section 26G heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26G: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26G: amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
@@ -1204,7 +1204,7 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 
 - Section 26H: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
 - Section 26H heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
-- Section 26H(1): substituted, on 15 August 1991, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 26H(1): replaced, on 15 August 1991, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 - Section 26H(1): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26H(2): amended, on 20 May 2004, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26H(3): amended, on 6 March 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/3-judicature-amendment-act-2007.md) of the Judicature Amendment Act 2007 (2007 No 3).
@@ -1212,7 +1212,7 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - Section 26H(4): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26H(5): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26H(6): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
-- Section 26H(7): added, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 26H(7): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -1267,18 +1267,18 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - Section 26I(1)(ea): inserted, on 1 February 2009, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 - Section 26I(1)(eb): inserted, on 1 February 2009, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 - Section 26I(1)(f): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
-- Section 26I(2): substituted, on 1 July 1994, by section 2 of the Judicature Amendment Act 1994 (1994 No 42).
+- Section 26I(2): replaced, on 1 July 1994, by section 2 of the Judicature Amendment Act 1994 (1994 No 42).
 - Section 26I(2): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
-- Section 26I(2)(a): substituted, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
+- Section 26I(2)(a): replaced, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
 - Section 26I(2)(c): amended, on 8 May 1999, by [section 2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
 - Section 26I(2)(d): amended, on 8 May 1999, by [section 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
 - Section 26I(2)(d): amended, on 8 May 1999, by [section 2(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
-- Section 26I(2)(e): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 26I(2)(e): replaced, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 26I(2)(e): amended, on 25 February 2012, by [section 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/11-judicature-amendment-act-2012.md) of the Judicature Amendment Act 2012 (2012 No 11).
 - Section 26I(2)(ha): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 26I(2)(hb): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Section 26I(2)(k): added, on 15 December 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
-- Section 26I(2)(l): added, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Section 26I(2)(k): inserted, on 15 December 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
+- Section 26I(2)(l): inserted, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
 - Section 26I(3): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26I(4)(a): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26I(4)(b): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
@@ -1406,7 +1406,7 @@ An Associate Judge may act as a referee under the High Court Rules in respect of
 
 <details><summary>Amendment history</summary>
 
-- Section 26M: substituted, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
+- Section 26M: replaced, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
 - Section 26M heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26M: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
@@ -1474,10 +1474,10 @@ An Associate Judge shall have power to order the adjournment of any proceedings,
 
 - Section 26P: inserted, on 6 November 1986, by section 5 of the Judicature Amendment Act 1986 (1986 No 93).
 - Section 26P heading: amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
-- Section 26P(1): substituted, on 1 January 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 26P(1): replaced, on 1 January 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 - Section 26P(1): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26P(1AA): inserted, on 19 December 2002, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/68-judicature-amendment-act-2002.md) of the Judicature Amendment Act 2002 (2002 No 68).
-- Section 26P(1A): substituted, on 19 December 2002, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/68-judicature-amendment-act-2002.md) of the Judicature Amendment Act 2002 (2002 No 68).
+- Section 26P(1A): replaced, on 19 December 2002, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/68-judicature-amendment-act-2002.md) of the Judicature Amendment Act 2002 (2002 No 68).
 - Section 26P(2): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
@@ -1490,7 +1490,7 @@ Every Associate Judge has the same immunities as a Judge of the High Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 26Q: substituted, on 20 May 2004, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 26Q: replaced, on 20 May 2004, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
 
@@ -1517,7 +1517,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 <details><summary>Amendment history</summary>
 
-- Section 27: substituted, on 22 May 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) of the Judicature Amendment Act 1997 (1997 No 10).
+- Section 27: replaced, on 22 May 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) of the Judicature Amendment Act 1997 (1997 No 10).
 
 </details>
 
@@ -1537,8 +1537,8 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 <details><summary>Amendment history</summary>
 
-- Section 28(2): added, on 15 December 2005, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
-- Section 28(3): added, on 15 December 2005, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
+- Section 28(2): inserted, on 15 December 2005, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
+- Section 28(3): inserted, on 15 December 2005, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
 
 </details>
 
@@ -1556,7 +1556,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 <details><summary>Amendment history</summary>
 
-- Section 29: substituted, on 1 April 1973, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
+- Section 29: replaced, on 1 April 1973, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 - Section 29(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 29(2): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
@@ -1716,7 +1716,7 @@ All fees taken by a Sheriff under this Act must be paid immediately into a Crown
 
 <details><summary>Amendment history</summary>
 
-- Section 42: substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 42: replaced, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -1792,7 +1792,7 @@ All fees taken by a Sheriff under this Act must be paid immediately into a Crown
 
 <details><summary>Amendment history</summary>
 
-- Section 47: substituted, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 47: replaced, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -1846,7 +1846,7 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 
 <details><summary>Amendment history</summary>
 
-- Section 51: substituted, on 1 January 1986, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 51: replaced, on 1 January 1986, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -1894,7 +1894,7 @@ Every oath, affidavit, or affirmation taken or made before any such Commissioner
 
 <details><summary>Amendment history</summary>
 
-- Section 51B: substituted, on 31 August 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md) of the Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88).
+- Section 51B: replaced, on 31 August 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/88-judicature-rules-committee-and-technical-advisers-amendment-act-1999.md) of the Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 88).
 - Section 51B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 51B(1)(ab): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 51B(1)(g): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
@@ -2002,7 +2002,7 @@ Where any other Act confers power to make rules of procedure in relation to civi
 
 <details><summary>Amendment history</summary>
 
-- Section 52: substituted, on 1 February 2009, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+- Section 52: replaced, on 1 February 2009, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 
 </details>
 
@@ -2014,7 +2014,7 @@ All fees received under this Act must be paid into a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
-- Section 53: substituted, on 9 October 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
+- Section 53: replaced, on 9 October 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
 
 </details>
 
@@ -2033,7 +2033,7 @@ All fees received under this Act must be paid into a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
-- Section 54: substituted, on 1 January 1986, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 54: replaced, on 1 January 1986, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -2057,7 +2057,7 @@ Nothing in this Act affects the powers of a court or Judge to discharge a juror 
 
 <details><summary>Amendment history</summary>
 
-- Section 54B: substituted, on 25 December 2008, by [section 16(2)](../2008/40-juries-amendment-act-2008.md#DLM1379238) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 54B: replaced, on 25 December 2008, by [section 16(2)](../2008/40-juries-amendment-act-2008.md#DLM1379238) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
 
@@ -2159,7 +2159,7 @@ provided that such powers shall be exercised by the said Registrar only in the a
 - Section 56A: inserted, on 25 October 1960, by section 2 of the Judicature Amendment Act 1960 (1960 No 109).
 - Section 56A(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 56A(2): amended, on 1 March 1978, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
-- Section 56A(3): added, on 29 September 1961, by section 10 of the Judicature Amendment Act 1961 (1961 No 11).
+- Section 56A(3): inserted, on 29 September 1961, by section 10 of the Judicature Amendment Act 1961 (1961 No 11).
 - Section 56A(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56A(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 56A(3): amended, on 1 March 1978, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
@@ -2689,23 +2689,23 @@ provided that, with the prior approval of the Governor-General, any Judge of the
 <details><summary>Amendment history</summary>
 
 - Section 57 heading: amended, on 1 January 1958, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
-- Section 57(2): substituted, on 1 January 2004, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 57(2): replaced, on 1 January 2004, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 57(2)(b): amended, on 23 March 2010, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/7-judicature-judicial-matters-amendment-act-2010.md) of the Judicature (Judicial Matters) Amendment Act 2010 (2010 No 7).
-- Section 57(3): substituted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
+- Section 57(3): replaced, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
 - Section 57(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 57(4): substituted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
+- Section 57(4): replaced, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
 - Section 57(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 57(5): added, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
+- Section 57(5): inserted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
 - Section 57(5): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 57(5) proviso: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 57(6): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 57(6): replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 57(6A): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 57(6B): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 57(6C): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 57(6D): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 57(7): added, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
+- Section 57(7): inserted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
 - Section 57(7): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 57(8): added, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
+- Section 57(8): inserted, on 1 January 1958, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/9-judicature-amendment-act-1957.md) of the Judicature Amendment Act 1957 (1957 No 9).
 
 </details>
 
@@ -2765,7 +2765,7 @@ for the consideration of a full court of the Court of Appeal, and in that case a
 
 <details><summary>Amendment history</summary>
 
-- Section 58: substituted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 58: replaced, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 - Section 58(1): amended, on 7 August 2006, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
 - Section 58(2): repealed, on 7 August 2006, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
 
@@ -2792,7 +2792,7 @@ for the consideration of a full court of the Court of Appeal, and in that case a
 
 <details><summary>Amendment history</summary>
 
-- Section 58A: substituted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 58A: replaced, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 - Section 58A(2): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 58A(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -2824,7 +2824,7 @@ for the consideration of a full court of the Court of Appeal, and in that case a
 
 <details><summary>Amendment history</summary>
 
-- Section 58B: substituted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 58B: replaced, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 - Section 58B(2): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -2936,9 +2936,9 @@ it is necessary for a specified Judge who has been assigned to a division of the
 
 <details><summary>Amendment history</summary>
 
-- Section 59: substituted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
-- Section 59(1): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 59(3): added, on 7 August 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
+- Section 59: replaced, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 59(1): replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 59(3): inserted, on 7 August 2006, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
 
 </details>
 
@@ -2956,9 +2956,9 @@ it is necessary for a specified Judge who has been assigned to a division of the
 
 <details><summary>Amendment history</summary>
 
-- Section 60: substituted, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
-- Section 60(2): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 60(3): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 60: replaced, on 1 August 1998, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 60(2): replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 60(3): replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
 
@@ -3072,7 +3072,7 @@ All judgments, decrees, and orders of the Court of Appeal may be enforced by the
 
 <details><summary>Amendment history</summary>
 
-- Section 64: substituted, on 4 June 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
+- Section 64: replaced, on 4 June 1998, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) of the Judicature Amendment Act 1998 (1998 No 52).
 
 </details>
 
@@ -3131,7 +3131,7 @@ The Court of Appeal shall have jurisdiction and power to hear and determine appe
 
 <details><summary>Amendment history</summary>
 
-- Section 67: substituted, on 10 April 2006, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
+- Section 67: replaced, on 10 April 2006, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/16-judicature-amendment-act-2006.md) of the Judicature Amendment Act 2006 (2006 No 16).
 
 </details>
 
@@ -3211,7 +3211,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 <details><summary>Amendment history</summary>
 
-- Section 72: substituted, on 22 May 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) of the Judicature Amendment Act 1997 (1997 No 10).
+- Section 72: replaced, on 22 May 1997, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/10-judicature-amendment-act-1997.md) of the Judicature Amendment Act 1997 (1997 No 10).
 
 </details>
 
@@ -3415,7 +3415,7 @@ Law Reform (Miscellaneous Provisions) Act 1934 (24 & 25 Geo V ch 41) s 3 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 87: substituted, on 16 October 1952, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/24-judicature-amendment-act-1952.md) of the Judicature Amendment Act 1952 (1952 No 24).
+- Section 87: replaced, on 16 October 1952, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/24-judicature-amendment-act-1952.md) of the Judicature Amendment Act 1952 (1952 No 24).
 - Section 87 heading: amended, on 21 October 1974, by section 7 of the Judicature Amendment Act 1974 (1974 No 57).
 - Section 87(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 87(1): amended, on 13 January 1983, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) of the District Courts Amendment Act (No 2) 1982 (1982 No 130).
@@ -3423,7 +3423,7 @@ Law Reform (Miscellaneous Provisions) Act 1934 (24 & 25 Geo V ch 41) s 3 (UK)
 - Section 87(2): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 87(2): amended, on 13 January 1983, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/130-district-courts-amendment-act-no-2-1982.md) of the District Courts Amendment Act (No 2) 1982 (1982 No 130).
 - Section 87(2): amended, on 21 October 1974, by section 7(1) of the Judicature Amendment Act 1974 (1974 No 57).
-- Section 87(3): added, on 21 October 1974, by section 7(2) of the Judicature Amendment Act 1974 (1974 No 57).
+- Section 87(3): inserted, on 21 October 1974, by section 7(2) of the Judicature Amendment Act 1974 (1974 No 57).
 - Section 87(3): 5.0% per year prescribed as the rate for the purposes of section 87, on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/177-judicature-prescribed-rate-of-interest-order-2011.md) of the Judicature (Prescribed Rate of Interest) Order 2011 (SR 2011/177).
 
 </details>
@@ -3483,7 +3483,7 @@ In case of any action founded on any negotiable instrument, the court may order 
 <details><summary>Amendment history</summary>
 
 - Section 88B: inserted, as section 71A, on 22 October 1965, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/62-judicature-amendment-act-1965.md) of the Judicature Amendment Act 1965 (1965 No 62).
-- Section 88B section number: substituted, on 15 December 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
+- Section 88B section number: replaced, on 15 December 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
 - Section 88B(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -3685,7 +3685,7 @@ Generally in all matters in which there is any conflict or variance between the 
 
 <details><summary>Amendment history</summary>
 
-- Section 99A: substituted, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 99A: replaced, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Section 99A(2): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
 </details>
@@ -3778,7 +3778,7 @@ Generally in all matters in which there is any conflict or variance between the 
 
 <details><summary>Amendment history</summary>
 
-- Section 100: substituted, on 1 January 1986, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 100: replaced, on 1 January 1986, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 
 </details>
 
@@ -3810,14 +3810,14 @@ Generally in all matters in which there is any conflict or variance between the 
 
 <details><summary>Amendment history</summary>
 
-- Section 100A: substituted, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- Section 100A(1)(d): substituted, on 9 October 2001, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
+- Section 100A: replaced, on 1 January 1986, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 100A(1)(d): replaced, on 9 October 2001, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
 - Section 100A(1)(da): inserted, on 9 October 2001, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
 - Section 100A(1)(db): inserted, on 9 October 2001, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
 - Section 100A(1)(dc): inserted, on 9 October 2001, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
 - Section 100A(1)(dd): inserted, on 9 October 2001, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
 - Section 100A(1)(dd): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 100A(2): added, on 9 October 2001, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
+- Section 100A(2): inserted, on 9 October 2001, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/83-judicature-amendment-act-2001.md) of the Judicature Amendment Act 2001 (2001 No 83).
 
 </details>
 
@@ -3933,7 +3933,7 @@ Except section 4.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+- Schedule 2: replaced, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 
 </details>
 
@@ -4680,7 +4680,7 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 3 subpart 2: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 Part 3 subpart 2: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4714,7 +4714,7 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 3.5: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 rule 3.5: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4728,7 +4728,7 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 3.6: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 rule 3.6: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4744,7 +4744,7 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 3.7: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 rule 3.7: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4763,7 +4763,7 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 3.8: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 rule 3.8: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4806,7 +4806,7 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 3.9: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 rule 3.9: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4828,7 +4828,7 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 3.10: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 rule 3.10: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4840,7 +4840,7 @@ If a person is not eligible to access a document, court file, or any part of the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 3.11: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 rule 3.11: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4879,7 +4879,7 @@ If a person is not eligible to access a document, court file, or any part of the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 3.12: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 rule 3.12: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4906,7 +4906,7 @@ If a person is not eligible to access a document, court file, or any part of the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 3.13: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 rule 3.13: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4920,7 +4920,7 @@ If a person is not eligible to access a document, court file, or any part of the
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 3.14: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 rule 3.14: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -4963,7 +4963,7 @@ In determining an application under [rule 3.13](#DLM1818603), or a request for p
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 3 subpart 3: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+- Schedule 2 Part 3 subpart 3: replaced, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
 </details>
 
@@ -6003,7 +6003,7 @@ In this rule and [rules 4.58 to 4.64](#DLM1818694), unless the context otherwise
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 5.1(1)(e): added, on 2 December 2010, by [rule 21](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329046) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 5.1(1)(e): inserted, on 2 December 2010, by [rule 21](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329046) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -6563,7 +6563,7 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 
 (5) A party may change that party’s address for service by—
 
-- (a) filing a notice of the change showing the new address for service; and
+- (a) filing a notice of the change showing the new address for service or specifying an address for a method of service set out in [rule 6.1(1)(d)](#DLM1818814); and
 - (b) serving a copy of the notice on every other party.
 
 (6) A change of address for service may be combined with a notice under subclause (1).
@@ -6573,6 +6573,12 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 (8) [Form G 11](#DLM1817621) may be used.
 
 1908 No 89 Schedule 2 r 45
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 5.40(5)(a): amended, on 11 November 2013, by [rule 4](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618643) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1818750"></a>
 
@@ -6612,11 +6618,17 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 
 - (a) appoints another solicitor and complies with [rule 5.40](#DLM1818749); or
 - (b) if entitled to act in person,—
-  - (i) files a notice stating that the party intends to act in person and showing the party’s new address for service; and
+  - (i) files a notice stating that the party intends to act in person and showing the party’s new address for service or specifying an address for a method of service set out in [rule 6.1(1)(d)](#DLM1818814); and
   - (ii) serves on the solicitor who obtained the order under [rule 5.41](#DLM1818750) and on every other party to the proceeding who has given an address for service a copy of that notice; and
   - (iii) files an affidavit proving that service and attaching and verifying a copy of the notice served.
 
 1908 No 89 Schedule 2 r 45B
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 5.42(2)(b)(i): amended, on 11 November 2013, by [rule 5](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618668) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1818752"></a>
 
@@ -6644,11 +6656,17 @@ The solicitor on the record for a party must notify the party of an order or dir
   - (i) the name of the agent or of the agent’s firm (if any); and
   - (ii) the postal address of the party’s solicitor; and
 - (d) an address for service; and
-- (e) if it is filed by a solicitor, any post office box address, document exchange box number, fax number, or email address by which the solicitor will accept service of documents in the course of the proceeding.
+- (e) any post office box address, document exchange box number, fax number, or email address by which the solicitor or the party in person will accept service in the course of the proceeding.
 
 (2) The memorandum may be in one of the paragraphs of [form G 10](#DLM1817620).
 
 1908 No 89 Schedule 2 r 44
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 5.44(1)(e): replaced, on 11 November 2013, by [rule 6](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618669) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1818755"></a>
 
@@ -6761,7 +6779,7 @@ A party’s solicitor may not be accepted as surety for a security that the part
 
 (7A) But both this rule and [rule 6.29](#DLM1818849) are subject to [section 27(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576349) of the Trans-Tasman Proceedings Act 2010, which provides that a New Zealand court cannot stay a civil proceeding before it on forum grounds connected with Australia otherwise than in accordance with [subpart 2](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576342) of Part 2 of that Act.
 
-(8) The court, in exercising its powers under this rule, may do so on any terms and conditions the court thinks just and, in particular, on setting aside the appearance it may extend the time within which the defendant may file and serve a statement of defence and may give any directions that appear necessary regarding any further steps in the proceeding in all respects as though the application were an application for directions under [rule 7.9](#DLM1818866).
+(8) The court, in exercising its powers under this rule, may do so on any terms and conditions the court thinks just and, in particular, on setting aside the appearance it may extend the time within which the defendant may file and serve a statement of defence and may give any directions that appear necessary regarding any further steps in the proceeding.
 
 (9) If the appearance set aside has been filed in relation to a proceeding in which the plaintiff has applied for judgment under [rule 12.2](#DLM1819197) or [12.3](#DLM1819198), the court—
 
@@ -6775,6 +6793,7 @@ A party’s solicitor may not be accepted as surety for a security that the part
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 5.49(7A): inserted, on 11 October 2013, by [rule 11](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502007) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 5.49(8): amended, on 11 November 2013, by [rule 7](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618670) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 
 </details>
 
@@ -7095,7 +7114,7 @@ If no statement of defence has been filed in the District Court, a statement of 
 - (a) personal service:
 - (b) service at an address for service given in accordance with these rules:
 - (c) service at an address directed by the court as the address for service for the party or person:
-- (d) if the solicitor for the party or person has, under [rule 5.44(1)(e)](#DLM1818754), specified a post office box address, document exchange box number, fax number, or email address,—
+- (d) if the solicitor for the party or person, or the party or person, has, under [rule 5.40(5)(a)](#DLM1818749), [5.42(2)(b)(i)](#DLM1818751), or [5.44(1)(e)](#DLM1818754), specified a post office box address, document exchange box number, fax number, or email address,—
   - (i) by posting the document to that post office box address; or
   - (ii) by leaving the document at a document exchange for direction to that document exchange box number; or
   - (iii) by transmitting the document electronically to that fax number or email address:
@@ -7109,7 +7128,7 @@ If no statement of defence has been filed in the District Court, a statement of 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 6.1(1)(d): amended, on 15 May 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933007) of the High Court Amendment Rules 2009 (SR 2009/75).
+- Schedule 2 rule 6.1(1)(d): amended, on 11 November 2013, by [rule 8](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618671) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 - Schedule 2 rule 6.1(1)(e): inserted, on 11 October 2013, by [rule 12](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502009) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
@@ -7214,7 +7233,7 @@ A document may be served at an address for service by leaving the document at th
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 6.6(1): amended, on 11 October 2013, by [rule 13(1)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 6.6(1): amended, on 11 November 2013, by [rule 9](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618672) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 - Schedule 2 rule 6.6(2): amended, on 11 October 2013, by [rule 13(2)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 rule 6.6(6): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 2 rule 6.6(7): inserted, on 11 October 2013, by [rule 13(3)](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502011) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
@@ -7719,13 +7738,48 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 </details>
 
+<a id="DLM5717606"></a>
+
+#### 7.1AA Outline of case management procedures for different types of proceedings
+
+(1) An ordinary defended proceeding or a complex defended proceeding—
+
+- (a) is subject to a first case management conference (*see* [rule 7.3](#DLM1818860)):
+- (b) may be the subject of 1 or more further case management conferences (*see* [rule 7.4](#DLM1818861)):
+- (c) may also be the subject of an issues conference (*see* [rule 7.5](#DLM1818862)):
+- (d) if the proceeding is being, or has been, allocated a hearing or trial date, may be the subject of a pre-trial conference (*see* [rule 7.8](#DLM1818865)).
+
+(2) An application for leave to appeal, or an appeal, under [Part 20](#DLM1819505) (Appeals), [Part 21](#DLM1819551) (Cases stated), or [Part 26](#DLM1819847) (Arbitration Act 1996) is subject to case management under different provisions (*see* [rules 7.14](#DLM1818871) and [7.15](#DLM1818872)).
+
+(3) A proceeding commenced by originating application is subject to limited case management through the ability of the parties to seek directions (*see* [rules 19.11](#DLM1819500) and [7.43A](#DLM5717634)).
+
+(4) A proceeding on the commercial list is subject to limited case management through the ability of parties to seek directions (*see* [rules 29.10 to 29.12](#DLM1819990)).
+
+(5) An application for judicial review may be subject to case management under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 and any rules relating to the case management of such proceedings.
+
+(6) The following proceedings are not subject to case management:
+
+- (a) undefended proceedings:
+- (b) an application under [Part 24](#DLM1819691) (Insolvency) or [Part 31](#DLM1820005) (Companies: Liquidation).
+
+(7) This rule operates only as a guide, and if any other provision of these rules or any other enactment is inconsistent with this rule, that other provision or enactment prevails.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 7.1AA: inserted, on 11 November 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618645) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
+
 <a id="DLM1818858"></a>
 
 #### 7.1 Proceedings subject of case management
 
-(1) Case management in accordance with this subpart will be applied to proceedings in order to promote their just, speedy, and inexpensive determination.
+(1) Case management in accordance with this subpart will be applied to the following proceedings in order to promote their just, speedy, and inexpensive determination:
 
-(2) Subclause (1) is subject to subclause (8).
+- (a) ordinary or complex defended hearings:
+- (b) an application for leave to appeal, or an appeal, under [Part 20](#DLM1819505) (Appeals), [Part 21](#DLM1819551) (Cases stated), or [Part 26](#DLM1819847) (Arbitration Act 1996).
+
+(2) *\[Repealed\]*
 
 (3) The purpose of a case management conference is to enable the Judge to assist the parties—
 
@@ -7744,8 +7798,8 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 - (a) an ordinary defended proceeding; or
 - (b) a complex defended proceeding; or
-- (c) an application under [Part 24](#DLM1819691) (insolvency) or [Part 31](#DLM1820005) (companies liquidation); or
-- (d) an application for leave to appeal, or an appeal, under [Part 20](#DLM1819505) (appeals) or [Part 26](#DLM1819847) (Arbitration Act 1996); or
+- (c) an application under [Part 24](#DLM1819691) (Insolvency) or [Part 31](#DLM1820005) (Companies: Liquidation); or
+- (d) an application for leave to appeal, or an appeal, under [Part 20](#DLM1819505) (Appeals), [Part 21](#DLM1819551) (Cases stated), or [Part 26](#DLM1819847) (Arbitration Act 1996); or
 - (e) an undefended proceeding; or
 - (f) an application commenced by originating application under [Part 19](#DLM1819485) (originating applications); or
 - (g) a proceeding on the commercial list.
@@ -7757,13 +7811,23 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (7) A Judge may at any time review the classification assigned under subclause (5) and decide whether to maintain or alter it.
 
-(8) A proceeding that falls within subclause (5)(c) to (g) is not to be the subject of case management unless a Judge so directs.
+(8) Proceedings under subclause (5)(f) and (g) are subject to limited case management through the ability of the parties to seek directions.
+
+(9) The following proceedings are not subject to case management:
+
+- (a) undefended hearings:
+- (b) an application under [Part 24](#DLM1819691) (Insolvency) or [Part 31](#DLM1820005) (Companies: Liquidation).
 
 1908 No 89 Schedule 2 r 7.1 prior to 1 February 2013
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 7.1: replaced, on 4 February 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 rule 7.1(1): replaced, on 11 November 2013, by [rule 11(1)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 7.1(2): repealed, on 11 November 2013, by [rule 11(1)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 7.1(5)(d): amended, on 11 November 2013, by [rule 11(2)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 7.1(8): replaced, on 11 November 2013, by [rule 11(3)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 7.1(9): inserted, on 11 November 2013, by [rule 11(3)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 
 </details>
 
@@ -8029,7 +8093,7 @@ The Registrar must cause the following lists to be kept:
 
 #### 7.14 Case management conferences for appeals
 
-(1) In the case of an appeal under [Part 20](#DLM1819505) or [26](#DLM1819847) that is to be the subject of case management, the Registrar must make arrangements for a case management conference to be held on the first available date that is 15 working days after any of the following dates:
+(1) In the case of an appeal under [Part 20](#DLM1819505) or [26](#DLM1819847), the Registrar must make arrangements for a case management conference to be held on the first available date that is 15 working days after any of the following dates:
 
 - (a) the date on which a notice of appeal under [rule 20.6](#DLM1819525) or an originating application under [rule 26.3](#DLM1819862) is filed:
 - (b) the date on which leave to appeal is granted on an application under [rule 20.3](#DLM1819520) or [26.15](#DLM1819875).
@@ -8057,6 +8121,7 @@ The Registrar must cause the following lists to be kept:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 7.14: replaced, on 4 February 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 rule 7.14(1): amended, on 11 November 2013, by [rule 12](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618675) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 
 </details>
 
@@ -8467,6 +8532,30 @@ The hearing of an application may, from time to time, be adjourned on any terms 
 
 1908 No 89 Schedule 2 r 234
 
+<a id="DLM5717634"></a>
+
+#### 7.43A Directions as to conduct of proceedings
+
+(1) A Judge may, by interlocutory order,—
+
+- (a) fix the time by which a step in a proceeding must be taken:
+- (b) fix the time by which all interlocutory steps must be completed:
+- (c) direct the steps that must be taken to prepare a proceeding for a substantive hearing:
+- (d) direct how the hearing is to be conducted:
+- (e) make any other direction or order that the court may make under these rules.
+
+(2) A party or intended party may apply without notice to a Judge for directions if in doubt about—
+
+- (a) whether it is correct or appropriate to join a person as a party; or
+- (b) the proper court in which to commence or take a step in a proceeding; or
+- (c) the correct method of proceeding under these rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 7.43A: inserted, on 11 November 2013, by [rule 13](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618649) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
+
 <a id="DLM1818904"></a>
 
 #### 7.44 Power to grant interlocutory order or interlocutory relief
@@ -8676,9 +8765,15 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 (3) The Judge may order that a fund be paid into court or otherwise secured if the proceeding concerns the right of a party to the fund.
 
-(4) The Judge may treat an application under this rule as an application for directions under [rule 7.9](#DLM1818866) and give directions accordingly.
+(4) The Judge may treat an application under this rule as an application for directions under [rule 7.43A](#DLM5717634) and give directions accordingly.
 
 1908 No 89 Schedule 2 rr 331, 335, 336
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 7.55(4): amended, on 11 November 2013, by [rule 14](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618677) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1818919"></a>
 
@@ -8691,9 +8786,15 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
   - (i) is perishable or likely to deteriorate; or
   - (ii) should for any other reason be sold before the hearing.
 
-(2) The Judge may treat an application under this rule as an application for directions under [rule 7.9](#DLM1818866) and give directions accordingly.
+(2) The Judge may treat an application under this rule as an application for directions under [rule 7.43A](#DLM5717634) and give directions accordingly.
 
 1908 No 89 Schedule 2 rr 332, 335
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 7.56(2): amended, on 11 November 2013, by [rule 15](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618678) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1818920"></a>
 
@@ -10210,7 +10311,7 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 
 - (a) advising the plaintiff or the plaintiff's counsel promptly, after the date when the last brief of any party is served under [rule 9.7](#DLM1819022), of the documents that the party requires the plaintiff to include in the common bundle; and
 - (b) taking all practicable steps to assist the plaintiff in the preparation of the common bundle, for example, by making copies of documents available, or agreeing to the excision of part of a document if that part cannot be relevant; and
-- (c) conferring as to the format of the common bundle.
+- (c) conferring as to the format of the common bundle and, in particular, whether an electronic format of the common bundle is appropriate.
 
 (3) If a party other than the plaintiff has been ordered to prepare the common bundle, the references in subclause (2) to the plaintiff are to be read as references to that different party.
 
@@ -10227,6 +10328,8 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
   - (iv) the page number of each document as it appears in the common bundle:
 - (d) use a format that is, so far as possible, compatible with that used by the parties when listing documents under [rule 8.16](#DLM1818974) (schedule appended to affidavit of documents).
 
+(5A) If the parties have agreed to use an electronic format for the common bundle, the parties must have regard to any practice note on electronic formats issued from time to time by the Chief High Court Judge.
+
 (6) Unless the court directs otherwise, the common bundle must be served not later than 15 working days after the date when the last brief of any party is served under [rule 9.7](#DLM1819022).
 
 1908 No 89 Schedule 2 r 9.13 prior to 1 February 2013
@@ -10234,6 +10337,8 @@ A judgment or order may be made on an admission of facts under [rule 15.15](#DLM
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 9.4: replaced, on 4 February 2013, by [rule 20](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895522) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 rule 9.4(2)(c): amended, on 11 November 2013, by [rule 16(1)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618651) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 9.4(5A): inserted, on 11 November 2013, by [rule 16(2)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618651) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 
 </details>
 
@@ -10961,7 +11066,7 @@ Unless otherwise directed by the court or required or authorised by these rules 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 9.52(4): added, on 1 December 2009, by [rule 6](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486517) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+- Schedule 2 rule 9.52(4): inserted, on 1 December 2009, by [rule 6](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486517) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
 
 </details>
 
@@ -11005,9 +11110,15 @@ An application for an order under [section 65](../2004/50-corrections-act-2004.m
 - (a) an opposite party desires the production of a witness for cross-examination; and
 - (b) the witness can be produced.
 
-(3) Subclause (2) is subject to any order made under [rule 7.9](#DLM1818866).
+(3) Subclause (2) is subject to any order made under [rule 7.2](#DLM1818859) or [7.8](#DLM1818865), as the case requires.
 
 1908 No 89 Schedule 2 r 501
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 9.56(3): amended, on 11 November 2013, by [rule 17](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618679) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1819083"></a>
 
@@ -11555,7 +11666,7 @@ Evidence that may, under these rules, be given by affidavit, may be given in an 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 10.1: substituted, on 1 January 2011, by [rule 15](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329037) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 10.1: replaced, on 1 January 2011, by [rule 15](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329037) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -11646,10 +11757,16 @@ Any verdict or judgment obtained when one party does not appear at the trial may
 
 (5) This rule applies subject—
 
-- (a) to any directions given under [rule 7.9](#DLM1818866); and
+- (a) to any directions given under [rule 7.2](#DLM1818859) or [7.8](#DLM1818865), as the case requires; and
 - (b) to the provisions of any Act.
 
 1908 No 89 Schedule 2 r 487
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 10.10(5)(a): amended, on 11 November 2013, by [rule 18](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618680) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1819139"></a>
 
@@ -12404,12 +12521,13 @@ The court may give judgment on the issue of liability, and direct a trial of the
 
 #### 12.5 Service out of New Zealand
 
-A plaintiff who makes an application under [rule 12.2](#DLM1819197) or [12.3](#DLM1819198) must serve the documents specified in [rule 12.4(4)](#DLM1819199) on a defendant who is overseas,—
+A plaintiff who makes an application under [rule 12.2](#DLM1819197) or [12.3](#DLM1819198) must serve the documents referred to in rule 12.4(4) on a defendant who is overseas not less than 25 days before the date for hearing the application.
 
-- (a) if the defendant is served in the Commonwealth of Australia, not less than 15 working days before the date for hearing the application:
-- (b) if the defendant is served elsewhere, not less than 25 working days before the date for hearing the application.
+<details><summary>Amendment history</summary>
 
-1908 No 89 Schedule 2 r 138A
+- Schedule 2 rule 12.5: replaced, on 11 November 2013, by [rule 19](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618655) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1819201"></a>
 
@@ -12423,11 +12541,17 @@ A plaintiff who makes an application under [rule 12.2](#DLM1819197) or [12.3](#D
 
 #### 12.7 Time for service
 
-(1) The documents specified in [rule 12.4(4)](#DLM1819199) must be served on the other party to the proceeding not less than 15 working days before the date for hearing the application.
+(1) The documents specified in [rule 12.4(4)](#DLM1819199) must be served on the other party to the proceeding not less than 25 working days before the date for hearing the application.
 
 (2) [Rule 12.5](#DLM1819200) overrides this rule.
 
 1908 No 89 Schedule 2 r 140
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 12.7(1): amended, on 11 November 2013, by [rule 20](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618653) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1819203"></a>
 
@@ -13161,13 +13285,14 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 
 #### 15.10 Judgment may be set aside or varied
 
-Any judgment obtained by default under [rule 15.7](#DLM1819268) or [15.8](#DLM1819269) may be set aside or varied by the court on such terms as it thinks just, if it appears to the court that there has been, or may have been, a miscarriage of justice.
+Any judgment obtained by default under [rule 15.7](#DLM1819268), [15.8](#DLM1819269), or [15.9](#DLM1819270) may be set aside or varied by the court on such terms as it thinks just, if it appears to the court that there has been, or may have been, a miscarriage of justice.
 
 1908 No 89 Schedule 2 r 15.13 prior to 1 February 2013
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 rule 15.10: replaced, on 4 February 2013, by [rule 21](../../../secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895542) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Schedule 2 rule 15.10: amended, on 11 November 2013, by [rule 21](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618682) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 
 </details>
 
@@ -15252,13 +15377,20 @@ The application of this Part to a proceeding brought under an Act is subject to 
 (1) A proceeding under this Part must be—
 
 - (a) commenced by statement of claim; and
-- (b) accompanied by an application for directions under [rule 7.9](#DLM1818866).
+- (b) accompanied by an application for directions as to service and representation under [rule 18.7](#DLM1819474).
 
 (2) The application of this Part to a proceeding does not prevent the commencement of that proceeding by originating application if it is eligible to be so commenced under [Part 19](#DLM1819485), in which event this Part does not apply.
 
-(3) [Rule 7.9](#DLM1818866), with all necessary modifications, applies to a proceeding under this Part.
+(3) *\[Repealed\]*
 
 1908 No 89 Schedule 2 r 449A
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 18.4(1)(b): replaced, on 11 November 2013, by [rule 22(1)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618647) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 18.4(3): repealed, on 11 November 2013, by [rule 22(2)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618647) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1819471"></a>
 
@@ -15528,8 +15660,8 @@ Applications to the court under the following enactments must be made by origina
 
 - Schedule 2 rule 19.2(ea): inserted, on 1 July 2013, by [rule 4](../../../secondary-legislation/pco-drafted/2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md#DLM5193613) of the High Court (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013 (SR 2013/196).
 - Schedule 2 rule 19.2(na): inserted, on 3 November 2011, by [rule 4](../../../secondary-legislation/pco-drafted/2011/350-high-court-amendment-rules-2011.md#DLM4048018) of the High Court Amendment Rules 2011 (SR 2011/350).
-- Schedule 2 rule 19.2(r): substituted, on 1 December 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439513) of the High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/313).
-- Schedule 2 rule 19.2(za): added, on 20 June 2011, by [rule 20](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329045) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 19.2(r): replaced, on 1 December 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439513) of the High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/313).
+- Schedule 2 rule 19.2(za): inserted, on 20 June 2011, by [rule 20](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329045) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -15569,6 +15701,18 @@ The following office holders may seek the directions of the court by originating
 (3) The proposed originating application must be filed with an application for permission under this rule.
 
 1908 No 89 Schedule 2 r 458D(1)(e)
+
+<a id="DLM5718700"></a>
+
+#### 19.5A Directions as to filing of statement of claim and defence
+
+A Judge may, by interlocutory order, on the Judge's own initiative direct the parties to file a statement of claim and a statement of defence respectively.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 19.5A: inserted, on 11 November 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618683) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1819493"></a>
 
@@ -15632,7 +15776,7 @@ In the matter of an application by
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 19.9(2): substituted, on 1 January 2011, by [rule 8](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329029) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 19.9(2): replaced, on 1 January 2011, by [rule 8](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329029) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -15668,7 +15812,13 @@ In the matter of an application by
 
 #### 19.11 Directions as to parties and conduct of applications
 
-[Rule 7.9](#DLM1818866) applies, with all necessary modifications, to an originating application.
+[Rule 7.43A](#DLM5717634) applies, with all necessary modifications, to an originating application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 19.11: amended, on 11 November 2013, by [rule 24](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618685) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1819501"></a>
 
@@ -15896,7 +16046,7 @@ Despite [rule 20.6(1)(c)](#DLM1819525), the court may dispense with service on a
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 20.8: substituted, on 15 May 2009, by [rule 6](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933009) of the High Court Amendment Rules 2009 (SR 2009/75).
+- Schedule 2 rule 20.8: replaced, on 15 May 2009, by [rule 6](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933009) of the High Court Amendment Rules 2009 (SR 2009/75).
 
 </details>
 
@@ -17246,7 +17396,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 23 subpart 3: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 Part 23 subpart 3: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17256,7 +17406,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.26: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.26: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17266,7 +17416,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.27: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.27: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17276,7 +17426,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.28: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.28: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17288,7 +17438,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.29: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.29: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17300,7 +17450,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.30: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.30: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17312,7 +17462,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.31: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.31: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17324,7 +17474,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.32: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.32: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17336,7 +17486,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.33: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.33: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17348,7 +17498,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.34: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.34: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17360,7 +17510,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.35: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.35: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17372,7 +17522,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.36: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.36: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17384,7 +17534,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.37: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.37: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17396,7 +17546,7 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 23.38: revoked, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
+- Schedule 2 rule 23.38: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
 
@@ -17510,16 +17660,27 @@ Unless otherwise provided in this Part, the court may, in any proceeding, take a
 
 #### 24.9 Service of bankruptcy notice in New Zealand
 
-(1) A bankruptcy notice that is to be served in New Zealand must be served within 1 month from the date of its issue.
+(1) A bankruptcy notice that is to be served in New Zealand must be served within 6 months from the date of its issue.
 
-(2) If, however, the Registrar is satisfied that reasonable efforts have been made to comply with subclause (1) and service has not been effected, the Registrar,—
+(2) The creditor may before or after the expiry of the period referred to in subclause (1) apply to the court for an order extending the period of service.
 
-- (a) on the request in writing of the judgment creditor made not later than 1 month after the end of that period, may extend the time by 1 month or by successive periods of 1 month:
-- (b) must mark the notice with the word “renewed” and the date of the renewal.
+(3) The court may extend the period for service for a further 3 months from the expiry of the period referred to in subclause (1) if the court is satisfied that—
 
-(3) A notice must not, without a Judge’s consent, be extended for a period exceeding 3 months from the date on which the notice was first issued.
+- (a) reasonable efforts have been made to effect service; or
+- (b) for any other good reason an extension of the period for service is desirable.
+
+(4) A bankruptcy notice must be served in accordance with [Part 6](#DLM1818812) (Service).
 
 1908 No 89 Schedule 2 r 827
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 24.9(1): amended, on 11 November 2013, by [rule 25(1)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618657) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 24.9(2): replaced, on 11 November 2013, by [rule 25(2)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618657) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 24.9(3): replaced, on 11 November 2013, by [rule 25(2)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618657) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 24.9(4): inserted, on 11 November 2013, by [rule 25(3)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618657) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1819705"></a>
 
@@ -17553,7 +17714,7 @@ Unless otherwise provided in this Part, the court may, in any proceeding, take a
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 24.11(5): added, on 1 January 2011, by [rule 9](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329030) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 24.11(5): inserted, on 1 January 2011, by [rule 9](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329030) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -17695,7 +17856,7 @@ The person who has applied for an order appointing the Official Assignee to be a
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 rule 24.24(4): added, on 1 January 2011, by [rule 10](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329031) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 24.24(4): inserted, on 1 January 2011, by [rule 10](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329031) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -19862,7 +20023,7 @@ An application for a grant is made by—
 
 - Schedule 2 rule 27.14(2)(g): amended, on 1 January 2011, by [rule 13(1)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Schedule 2 rule 27.14(2)(l): amended, on 1 January 2011, by [rule 13(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
-- Schedule 2 rule 27.14(2)(m): added, on 1 January 2011, by [rule 13(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 rule 27.14(2)(m): inserted, on 1 January 2011, by [rule 13(2)](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -20850,7 +21011,7 @@ that party may make the interlocutory application by sending it to the court and
 
 #### 29.10 Application for directions
 
-(1) If a proceeding has been entered on the commercial list, the party who required the proceeding to be so entered or the party who obtained the order for the entry of the proceeding on that list, as the case may be, must file, under [rule 7.9](#DLM1818910), an interlocutory application for directions regarding the proceeding.
+(1) If a proceeding has been entered on the commercial list, the party who required the proceeding to be so entered or the party who obtained the order for the entry of the proceeding on that list, as the case may be, must file, under [rule 7.43A](#DLM5717634), an interlocutory application for directions regarding the proceeding.
 
 (2) The application filed under subclause (1) must state the details of a proposed timetable for the steps leading to the hearing of the proceeding.
 
@@ -20863,6 +21024,12 @@ that party may make the interlocutory application by sending it to the court and
 (6) Despite [rule 7.23](#DLM1818881), every application under subclause (1) must be made on notice.
 
 1908 No 89 Schedule 2 r 446H
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 29.10(1): amended, on 11 November 2013, by [rule 26](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618686) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1819991"></a>
 
@@ -20888,9 +21055,9 @@ that party may make the interlocutory application by sending it to the court and
 
 #### 29.12 Hearing of application for directions
 
-(1) On the hearing of an application for directions, a commercial list Judge may give any directions that could be given by a Judge under [rule 7.9](#DLM1818866) and may give such other directions as the commercial list Judge thinks just (whether or not inconsistent with these rules or any rules made under [section 51C](#DLM146607) of the Act) for the speedy and inexpensive determination of the real questions between the parties to the proceeding.
+(1) On the hearing of an application for directions, a commercial list Judge may give any directions that could be given by a Judge under [rule 7.43A](#DLM5717634) and may give such other directions as the commercial list Judge thinks just (whether or not inconsistent with these rules or any rules made under [section 51C](#DLM146607) of the Act) for the speedy and inexpensive determination of the real questions between the parties to the proceeding.
 
-(2) Without limiting subclause (1), directions under [rule 7.9](#DLM1818866) may relate to—
+(2) Without limiting subclause (1), directions under [rule 7.43A](#DLM5717634) may relate to—
 
 - (a) pleadings or points of claim or of defence:
 - (b) counterclaim and third party proceedings:
@@ -20915,9 +21082,17 @@ that party may make the interlocutory application by sending it to the court and
 - (b) any interlocutory proceedings or step:
 - (c) the proof of any fact that is not in dispute.
 
-(4) Nothing in this rule limits [rules 7.7](#DLM1818864) and [7.9](#DLM1818866).
+(4) Nothing in this rule limits [rules 7.7](#DLM1818864) and [7.43A](#DLM5717634).
 
 1908 No 89 Schedule 2 r 446J
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 29.12(1): amended, on 11 November 2013, by [rule 27(1)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618687) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 29.12(2): amended, on 11 November 2013, by [rule 27(2)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618687) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Schedule 2 rule 29.12(4): amended, on 11 November 2013, by [rule 27(3)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618687) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1819993"></a>
 
@@ -21575,11 +21750,17 @@ When an order that a company be put into liquidation or an order for the appoint
 - (b) a company in respect of which a liquidator has been appointed under [section 241(2)(c)](../1993/105-companies-act-1993.md#DLM321678) of the Companies Act 1993; or
 - (c) a company in respect of which an application under [section 174](../1993/105-companies-act-1993.md#DLM320835) of the Companies Act 1993 is pending.
 
-(3) The applicant must, as soon as practicable after the statement of defence has been filed or the time for filing a statement of defence has expired, file an application for directions under [rule 7.9](#DLM1818866).
+(3) The applicant must, as soon as practicable after the statement of defence has been filed or the time for filing a statement of defence has expired, file an application for directions as to the conduct of proceedings under [rule 7.43A](#DLM5717634).
 
 (4) The statement of claim must have the same heading as the heading on the application for putting the company into liquidation or for the order under [section 174](../1993/105-companies-act-1993.md#DLM320835) of the Companies Act 1993.
 
 1908 No 89 Schedule 2 r 700ZI
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 31.36(3): amended, on 11 November 2013, by [rule 28](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618688) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1820044"></a>
 
@@ -21889,7 +22070,7 @@ The court may make a search order under [rule 33.2](#DLM1820087) only if the cou
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1: substituted, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+- Schedule 2 Schedule 1: replaced, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 
 </details>
 
@@ -22409,6 +22590,16 @@ This document is filed by the plaintiff/defendant/third party\* in person. The a
 | --- |
 | \*Select one. |
 
+Documents for service on the filing party may be left at that address for service or may be—
+
+- (a) posted to the party at \[*post office box address*\]; or
+- (b) left for the party at a document exchange for direction to \[*document exchange box number*\]; or
+- (c) transmitted to the party by fax to \[*fax number*\]; or
+
+  *Omit this paragraph if email service will not be accepted.*
+
+- (d) emailed to the party at \[*email address*\].
+
 \_\_\_\_
 
 *Statement B*
@@ -22449,6 +22640,12 @@ Documents for service on the party may be left at that address for service or ma
 
   emailed to the solicitor at \[*email address*\].
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 10: amended, on 11 November 2013, by [rule 29(1)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618689) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
+
 <a id="DLM1817621"></a>
 
 ### G 11 Memorandum as to change of representation and/or address for service
@@ -22481,7 +22678,14 @@ and
   | --- |
   | \*Select one. |
 
-- (2) The address for service of the plaintiff/defendant/third party\* is now \[*address complying with definition of address for service in rule 1.3*\].
+- (2) The address for service of the plaintiff/defendant/third party\* is now \[*address complying with definition of address for service in rule 1.3*\]. Service may also now be effected by—
+  - (a) posting it to the party/party's solicitor\* at \[*post office box address*\]; or
+  - (b) leaving it for the party/party's solicitor\* at a document exchange for direction to \[*document exchange box number*\]; or
+  - (c) transmitting it to the party/party's solicitor\* by fax to \[*fax number*\]; or
+
+    *Omit this paragraph if email service will not be accepted.*
+
+  - (d) emailing it to the party/party's solicitor\* at \[*email address*\].
 
   |  |
   | --- |
@@ -22497,6 +22701,12 @@ Signature\*:
 | --- |
 | \*If this document notifies a change of solicitor, it must be signed by the party personally or by the party’s solicitor. |
 | †Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 11: amended, on 11 November 2013, by [rule 29(2)](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618689) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+
+</details>
 
 <a id="DLM1817622"></a>
 
@@ -23879,7 +24089,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form G 39: substituted, on 15 May 2009, by [rule 7](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933011) of the High Court Amendment Rules 2009 (SR 2009/75).
+- Schedule 2 Schedule 1 form G 39: replaced, on 15 May 2009, by [rule 7](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933011) of the High Court Amendment Rules 2009 (SR 2009/75).
 - Schedule 2 Schedule 1 form G 39: amended, on 1 January 2011, by [rule 24](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
@@ -24404,7 +24614,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form E 7: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form E 7: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -24968,7 +25178,7 @@ before me:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form PR 1: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 1: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Schedule 2 Schedule 1 form PR 1: amended, on 4 June 2013, by [rule 6](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049410) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
@@ -25246,7 +25456,7 @@ Before me:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form PR 2: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 2: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Schedule 2 Schedule 1 form PR 2: amended, on 4 June 2013, by [rule 7](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049411) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
@@ -25436,7 +25646,7 @@ Before me:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form PR 3: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 3: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Schedule 2 Schedule 1 form PR 3: amended, on 4 June 2013, by [rule 8](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049412) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
@@ -25635,7 +25845,7 @@ Before me:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form PR 4: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 4: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Schedule 2 Schedule 1 form PR 4: amended, on 1 September 2013, by [rule 18](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192031) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 - Schedule 2 Schedule 1 form PR 4: amended, on 4 June 2013, by [rule 9](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049413) of the High Court Amendment Rules 2013 (SR 2013/128).
 
@@ -25816,7 +26026,7 @@ Before me:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form PR 5: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 5: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Schedule 2 Schedule 1 form PR 5: amended, on 1 September 2013, by [rule 19](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192029) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 - Schedule 2 Schedule 1 form PR 5: amended, on 4 June 2013, by [rule 10](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049414) of the High Court Amendment Rules 2013 (SR 2013/128).
 
@@ -25994,7 +26204,7 @@ Before me:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form PR 6: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 6: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Schedule 2 Schedule 1 form PR 6: amended, on 4 June 2013, by [rule 11](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049415) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
@@ -26059,7 +26269,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form PR 7: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 7: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Schedule 2 Schedule 1 form PR 7: amended, on 4 June 2013, by [rule 12(1)](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049416) of the High Court Amendment Rules 2013 (SR 2013/128).
 - Schedule 2 Schedule 1 form PR 7: amended, on 4 June 2013, by [rule 12(2)](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049416) of the High Court Amendment Rules 2013 (SR 2013/128).
 
@@ -26150,7 +26360,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form PR 8: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 8: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Schedule 2 Schedule 1 form PR 8: amended, on 4 June 2013, by [rule 13(1)](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049417) of the High Court Amendment Rules 2013 (SR 2013/128).
 - Schedule 2 Schedule 1 form PR 8: amended, on 4 June 2013, by [rule 13(2)](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049417) of the High Court Amendment Rules 2013 (SR 2013/128).
 
@@ -26190,7 +26400,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form PR 9: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form PR 9: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Schedule 2 Schedule 1 form PR 9: amended, on 4 June 2013, by [rule 14](../../../secondary-legislation/pco-drafted/2013/128-high-court-amendment-rules-2013.md#DLM5049418) of the High Court Amendment Rules 2013 (SR 2013/128).
 
 </details>
@@ -27525,7 +27735,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form C 6: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form C 6: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -27729,7 +27939,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form C 12: substituted, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form C 12: replaced, on 1 January 2011, by [rule 22](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329003) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -28599,7 +28809,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form B 16: added, on 1 January 2011, by [rule 23](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329005) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form B 16: inserted, on 1 January 2011, by [rule 23](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329005) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -28632,7 +28842,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 1 form B 17: added, on 1 January 2011, by [rule 23](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329005) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 2 Schedule 1 form B 17: inserted, on 1 January 2011, by [rule 23](../../../secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329005) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
 
@@ -28761,7 +28971,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 4: substituted, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+- Schedule 2 Schedule 4: replaced, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 
 </details>
 
@@ -28799,7 +29009,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 4 clause 7: substituted, on 1 December 2009, by [rule 10](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486514) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+- Schedule 2 Schedule 4 clause 7: replaced, on 1 December 2009, by [rule 10](../../../secondary-legislation/pco-drafted/2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486514) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
 
 </details>
 
@@ -28920,7 +29130,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Schedule 7: substituted, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+- Schedule 2 Schedule 7: replaced, on 1 February 2009, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 - Schedule 2 Schedule 7 heading: amended, on 1 July 2013, by [rule 22](../../../secondary-legislation/pco-drafted/2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192064) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 
 </details>
@@ -29359,7 +29569,7 @@ In this Part, unless the context otherwise requires,—
 - Section 3 **person**: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 3 **statutory power**: amended, on 7 October 1977, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 - Section 3 **statutory power** paragraph (d): amended, on 7 October 1977, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
-- Section 3 **statutory power** paragraph (e): added, on 7 October 1977, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 3 **statutory power** paragraph (e): inserted, on 7 October 1977, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 - Section 3 **statutory power of decision**: amended, on 7 October 1977, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 
 </details>
@@ -29370,7 +29580,7 @@ This Part is subject to the provisions of the Employment Relations Act 2000 rela
 
 <details><summary>Amendment history</summary>
 
-- Section 3A: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 3A: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 3A: amended, on 1 December 2004, by [section 72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
@@ -29449,7 +29659,7 @@ Where proceedings are commenced for a declaration or injunction, or both, whethe
 
 <details><summary>Amendment history</summary>
 
-- Section 8: substituted, on 7 October 1977, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 8: replaced, on 7 October 1977, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 
 </details>
 
@@ -29482,7 +29692,7 @@ Where proceedings are commenced for a declaration or injunction, or both, whethe
 
 <details><summary>Amendment history</summary>
 
-- Section 9: substituted, on 7 October 1977, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 9: replaced, on 7 October 1977, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 - Section 9(4A): inserted, on 15 August 1991, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 
 </details>
@@ -29512,7 +29722,7 @@ Where proceedings are commenced for a declaration or injunction, or both, whethe
 
 <details><summary>Amendment history</summary>
 
-- Section 10: substituted, on 7 October 1977, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
+- Section 10: replaced, on 7 October 1977, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 
 </details>
 
@@ -29883,6 +30093,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[High Court Amendment Rules (No 3) 2013](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618660) (SR 2013/425)
 
 [High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502035) (SR 2013/351)
 
