@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 21 November 2013
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 28th day of May 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for the Environment.
 
@@ -329,9 +329,16 @@ In this Part, unless the context otherwise requires,—
 
 **electro-explosive device** means a device designed to initiate a detonation or deflagration with an electrical impulse; and includes an electrical detonator, an electric initiator, and an electric blasting initiator
 
-**exclusion zone** means a place that receives debris from an outdoor pyrotechnics display or indoor special effects display, and that requires establishment as an exclusion zone under [regulation 36](#DLM36684)
+**exclusion zone** means a place that receives debris from an outdoor pyrotechnics display or indoor special effects display, and that requires establishment as an exclusion zone under [regulation 36](#DLM36684) or [45](#DLM36697)
 
 **hazardous fragment** means a projectile produced as the result of a detonation or deflagration which has a kinetic energy of more than 79 J
+
+**indoor pyrotechnic display** means an indoor display of pyrotechnics
+
+**indoor pyrotechnics** means class 1 category G substances designed for indoor use that—
+
+- (a) contain no more than a trace of antimony, arsenic, cadmium, chromium, lead, mercury, nickel, selenium, or zinc, or their compounds; and
+- (b) have a specified height and duration of operation, and a specified radius within which any burning or burnt material may be expected to fall
 
 **lightning interceptor** means any permanently located object, including a landscape feature, that is exposed to the atmosphere and is capable of intercepting lightning discharges in the vicinity of any hazardous substance location in which class 1 substances are present
 
@@ -345,11 +352,28 @@ In this Part, unless the context otherwise requires,—
 - (f) separating or picking out defective or damaged portions of an explosive article:
 - (g) assembling, inspecting, or packaging an explosive substance or article
 
+**outdoor pyrotechnic display** means an outdoor display of pyrotechnics
+
+**outdoor pyrotechnics** means class 1 category G substances other than—
+
+- (a) indoor pyrotechnics; and
+- (b) those approved for sale to the public under the [Hazardous Substances (Fireworks) Regulations 2001](121-hazardous-substances-fireworks-regulations-2001.md#DLM42470)
+
 **rocket** means a class 1 category G pyrotechnic that is propelled or designed to be propelled into the air on ignition; but does not include model rockets or rockets propelled by a rocket motor with a category C, J, or L classification
 
 **salute** means a class 1 category G pyrotechnic designed to produce a loud report
 
 **substance** includes an article.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 **exclusion zone**: amended, on 21 November 2013, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/436-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2013.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2013 (SR 2013/436).
+- Regulation 11 **indoor pyrotechnic display**: inserted, on 21 November 2013, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/436-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2013.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2013 (SR 2013/436).
+- Regulation 11 **indoor pyrotechnics**: inserted, on 21 November 2013, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/436-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2013.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2013 (SR 2013/436).
+- Regulation 11 **outdoor pyrotechnic display**: inserted, on 21 November 2013, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/436-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2013.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2013 (SR 2013/436).
+- Regulation 11 **outdoor pyrotechnics**: inserted, on 21 November 2013, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/436-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2013.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2013 (SR 2013/436).
+
+</details>
 
 <a id="DLM36607"></a>
 
@@ -1077,9 +1101,15 @@ A discharge area required by [regulation 36](#DLM36684) must have a boundary tha
 (5) The person in charge of the display must control all exclusion zones so as to—
 
 - (a) exclude persons, vehicles, boats, or aircraft not associated with the display; and
-- (b) exclude class 2, 3, 4, and 5 substances unless they are protected so that they cannot be ignited by a 100 g burning objective contacting that protection for 30 seconds; and
+- (b) exclude class 2, 3, 4, and 5 substances unless they are protected so that they cannot be ignited by a 100 g burning object contacting that protection for 30 seconds; and
 - (c) treat or safeguard the ground and any vegetation so that a fire cannot spread more than 5 m from the point of ignition; and
 - (d) provide the fire-fighting capability specified by a Chief Fire Officer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(5)(b): amended, on 21 November 2013, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/436-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2013.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2013 (SR 2013/436).
+
+</details>
 
 <a id="DLM36687"></a>
 
@@ -1213,6 +1243,45 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 
 </details>
 
+<a id="DLM5744527"></a>
+
+#### 43A Only indoor pyrotechnics used in outdoor pyrotechnic display
+
+(1) This regulation applies if only indoor pyrotechnics are used in an outdoor pyrotechnic display.
+
+(2) [Regulations 44](#DLM36696) and [45](#DLM36697) apply in relation to the display and the indoor pyrotechnics as if the display were an indoor display.
+
+(3) [Regulation 38(5)(c)](#DLM36686) applies in relation to the display and the indoor pyrotechnics, but the rest of [regulations 35 to 43](#DLM36683) do not apply.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43A: inserted, on 21 November 2013, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/436-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2013.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2013 (SR 2013/436).
+
+</details>
+
+<a id="DLM5744528"></a>
+
+#### 43B Both indoor pyrotechnics and outdoor pyrotechnics used in outdoor pyrotechnic display
+
+(1) This regulation applies if both indoor pyrotechnics and outdoor pyrotechnics are used in an outdoor pyrotechnic display.
+
+(2) [Regulations 35](#DLM36683), [38(5)(c) and (d)](#DLM36686), and [39 to 43](#DLM36687) apply in relation to the entire display and both the indoor pyrotechnics and the outdoor pyrotechnics.
+
+(3) [Regulations 36](#DLM36684) and [37](#DLM36685) and the rest of [regulation 38](#DLM36686) apply only in relation to the outdoor pyrotechnics.
+
+(4) However, [regulation 40](#DLM36688) applies under subclause (2) as if—
+
+- (a) [regulation 40(b)](#DLM36688) also referred to the boundary of an exclusion zone as specified in [regulation 45(2)(d)](#DLM36697); and
+- (b) [regulation 40](#DLM36688) included a paragraph that refers to the requirements of [regulation 45(4)(b)](#DLM36697).
+
+(5) [Regulation 45(2)(c) and (d) and (4)(a) and (b)](#DLM36697) apply in relation to the indoor pyrotechnics as if the display were an indoor display.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43B: inserted, on 21 November 2013, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/436-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2013.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2013 (SR 2013/436).
+
+</details>
+
 ### Controls on indoor pyrotechnic displays using class 1 category G substances
 
 <a id="DLM36696"></a>
@@ -1230,7 +1299,7 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 (2) The person in charge of the display must also—
 
 - (a) obtain prior written agreement for the holding of the display from the New Zealand Fire Service or the New Zealand Rural Fire Authority; and
-- (b) provide any firefighting capability specified by a Chief Fire Officer in addition to that required by regulation [45(4)(c)](#DLM36697).
+- (b) provide any firefighting capability specified by a Chief Fire Officer in addition to that required by [regulation 45(4)(c)](#DLM36697).
 
 <a id="DLM36697"></a>
 
@@ -3780,50 +3849,23 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 31 May 2001.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 10 May 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/436-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2013.md) (SR 2013/436)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
