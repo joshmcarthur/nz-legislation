@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2013
+**Version as at:** 21 November 2013
 
 **Assent:** 1 November 2007
 
@@ -100618,7 +100618,7 @@ Crown Forestry Management Limited
 
 Electricity Corporation of New Zealand Limited
 
-Genesis Power Limited
+Genesis Energy Limited
 
 Government Property Services Limited
 
@@ -100654,6 +100654,7 @@ Works and Development Services Corporation (NZ)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 36 Part A: amended, on 21 November 2013, by [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
 - Schedule 36 Part A: amended, on 30 August 2013, by [section 10(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 36 Part A: amended, on 8 March 2013, by [section 10(3)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 36 Part A: amended, on 31 December 2012, by [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508) of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
@@ -119426,6 +119427,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [Part 1](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165806), [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435)
 
