@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2013
+**Version as at:** 21 November 2013
 
 **Assent:** 26 June 1975
 
@@ -1135,7 +1135,7 @@ Financial Markets Authority
 
 Gambling Commission
 
-Genesis Power Limited
+Genesis Energy Limited
 
 Government Superannuation Appeals Board
 
@@ -1419,7 +1419,8 @@ Vice-Chancellors Committee
 - Schedule 1 Part 2 Foundation for Research, Science, and Technology: repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Schedule 1 Part 2 Gambling Commission: inserted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Schedule 1 Part 2 GCS Limited: repealed, on 29 December 1994, by [section 6(1)](../1994/73-finance-act-1994.md#DLM332898) of the Finance Act 1994 (1994 No 73).
-- Schedule 1 Part 2 Genesis Power Limited: inserted, on 22 December 1998, by [clause 3](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270785) of the State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE Limited) Order 1998 (SR 1998/455).
+- Schedule 1 Part 2 Genesis Energy Limited: inserted, on 21 November 2013, by [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+- Schedule 1 Part 2 Genesis Power Limited: repealed, on 21 November 2013, by [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
 - Schedule 1 Part 2 Government Life Insurance Corporation: repealed, on 20 August 1990, by [section 31(3)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551) of the Tower Corporation Act 1990 (1990 No 2 (P)).
 - Schedule 1 Part 2 Government Property Services Limited: repealed, on 1 January 2003, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Part 2 Government Stores Board: repealed, on 1 January 1989, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
@@ -1921,6 +1922,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205)
+
 [Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013](../../../secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md#DLM5314400) (SR 2013/291)
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
@@ -2134,8 +2137,6 @@ State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102): [
 State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101): [clause 3](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282624)
 
 Accident Insurance Act 1998 (1998 No 114): section 415(1)
-
-State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE Limited) Order 1998 (SR 1998/455): [clause 3](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270785)
 
 State-Owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99): [section 3(7)](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431912)
 
