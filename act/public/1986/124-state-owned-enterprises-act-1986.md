@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2013-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2013
+**Version as at:** 21 November 2013
 
 **Assent:** 18 December 1986
 
@@ -932,7 +932,7 @@ AsureQuality Limited
 
 Electricity Corporation of New Zealand Limited
 
-Genesis Power Limited
+Genesis Energy Limited
 
 KiwiRail Holdings Limited
 
@@ -970,7 +970,7 @@ Transpower New Zealand Limited
 - Schedule 1 Crown Forestry Management Limited: repealed, on 28 May 2001, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Forestry Corporation of New Zealand Limited: repealed, on 21 August 1996, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 GCS Limited: repealed, on 18 November 1994, by [section 5(1)](../1994/73-finance-act-1994.md#DLM332897) of the Finance Act 1994 (1994 No 73).
-- Schedule 1 Genesis Power Limited: inserted, on 22 December 1998, by [clause 2](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270784) of the State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE Limited) Order 1998 (SR 1998/455).
+- Schedule 1 Genesis Energy Limited: amended, on 21 November 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651234) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
 - Schedule 1 Government Computing Services Limited: repealed, on 8 August 1991, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Government Property Services Limited: repealed, on 15 May 1998, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Government Supply Brokerage Corporation (N.Z.) Limited: repealed, on 17 March 1992, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
@@ -1023,7 +1023,7 @@ AsureQuality Limited
 
 Electricity Corporation of New Zealand Limited
 
-Genesis Power Limited
+Genesis Energy Limited
 
 KiwiRail Holdings Limited
 
@@ -1058,7 +1058,7 @@ Transpower New Zealand Limited
 - Schedule 2 Crown Forestry Management Limited: repealed, on 28 May 2001, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 2 Forestry Corporation of New Zealand Limited: repealed, on 21 August 1996, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 2 GCS Limited: repealed, on 18 November 1994, by [section 5(3)](../1994/73-finance-act-1994.md#DLM332897) of the Finance Act 1994 (1994 No 73).
-- Schedule 2 Genesis Power Limited: inserted, on 22 December 1998, by [clause 2](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270784) of the State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE Limited) Order 1998 (SR 1998/455).
+- Schedule 1 Genesis Energy Limited: amended, on 21 November 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651234) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
 - Schedule 2 Government Computing Services Limited: repealed, on 8 August 1991, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 2 Government Property Services Limited: repealed, on 15 May 1998, by [sections 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 2 Government Supply Brokerage Corporation (N.Z.) Limited: repealed, on 22 January 1992, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
@@ -2397,6 +2397,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 3](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651234)
+
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [clause 3](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898506)
@@ -2434,8 +2436,6 @@ Accident Insurance (Transitional Provisions) Act 2000 (2000 No 5): section 14(1)
 State-Owned Enterprises (Mighty River Power Limited) Order 1999 (SR 1999/102): [clause 2](../../../secondary-legislation/pco-drafted/1999/102-state-owned-enterprises-mighty-river-power-limited-order-1999.md#DLM282634)
 
 State-Owned Enterprises (Meridian Energy Limited) Order 1999 (SR 1999/101): [clause 2](../../../secondary-legislation/pco-drafted/1999/101-state-owned-enterprises-meridian-energy-limited-order-1999.md#DLM282623)
-
-State-Owned Enterprises (Genesis Power Limited, Hydro Energy Limited, and Waikato SOE) Limited Order 1998 (SR 1998/455): [clause 2](../../../secondary-legislation/pco-drafted/1998/455-state-owned-enterprises-genesis-power-limited-hydro-energy-limited-and-waikato.md#DLM270784)
 
 [State-Owned Enterprises (Contact Energy Limited) Amendment Act 1998](../1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md#DLM431904) (1998 No 99)
 
