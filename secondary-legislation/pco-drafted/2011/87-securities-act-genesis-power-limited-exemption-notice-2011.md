@@ -1,5 +1,5 @@
 ---
-title: "Securities Act (Genesis Power Limited) Exemption Notice 2011"
+title: "Securities Act (Genesis Energy Limited) Exemption Notice 2011"
 work: "secondary-legislation/pco-drafted/2011/87"
 number: "SR 2011/87"
 made: "2011-04-04"
@@ -8,9 +8,25 @@ gazetted: "2011-04-05"
 
 <a id="DLM3632131"></a>
 
-# Securities Act (Genesis Power Limited) Exemption Notice 2011
+# Securities Act (Genesis Energy Limited) Exemption Notice 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/87/en/2011-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-power-limited-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/87/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 November 2013
+
+**Former title:** Securities Act (Genesis Power Limited) Exemption Notice 2011
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Notice name: amended, on 21 November 2013, by [clause 4](../2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -20,7 +36,13 @@ Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legisla
 
 #### 1 Title
 
-This notice is the Securities Act (Genesis Power Limited) Exemption Notice 2011.
+This notice is the Securities Act (Genesis Energy Limited) Exemption Notice 2011.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1: amended, on 21 November 2013, by [clause 4](../2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+
+</details>
 
 <a id="DLM3632136"></a>
 
@@ -50,19 +72,27 @@ This notice expires on the close of 31 December 2013.
 
 **GAAP** means generally accepted accounting practice in New Zealand
 
-**Genesis** means Genesis Power Limited
+**Genesis** means Genesis Energy Limited
 
 **pro-forma statement** means the unaudited, simplified, pro-forma consolidated statement of financial position of the borrowing group included in the prospectus, investment statement, or any other advertisement in connection with an offer of the specified securities
 
 **Regulations** means the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
 
-**specified securities** means unsecured, subordinated, redeemable, capital bonds to be issued by Genesis Power Limited
+**specified securities** means unsecured, subordinated, redeemable, capital bonds to be issued by Genesis Energy Limited
 
 **Tekapo stations** means the Tekapo A and Tekapo B power stations
 
-**VAS documents** means the Virtual Asset Swap Head Agreement, ISDA Master Agreement, ISDA Schedule to the ISDA Master Agreement, Credit Support Annex, North Island Transaction Confirmation, and South Island Transaction Confirmation entered into (other than the Credit Support Annex) between Genesis Power Limited and Meridian Energy Limited on 21 December 2010.
+**VAS documents** means the Virtual Asset Swap Head Agreement, ISDA Master Agreement, ISDA Schedule to the ISDA Master Agreement, Credit Support Annex, North Island Transaction Confirmation, and South Island Transaction Confirmation entered into (other than the Credit Support Annex) between Genesis Energy Limited (then known as Genesis Power Limited) and Meridian Energy Limited on 21 December 2010.
 
 (2) Any term or expression that is defined in the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) and used, but not defined, in this notice has the same meaning as in the Act or the Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **Genesis**: amended, on 21 November 2013, by [clause 4](../2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+- Clause 4(1) **specified securities**: amended, on 21 November 2013, by [clause 4](../2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+- Clause 4(1) **VAS documents**: amended, on 21 November 2013, by [clause 4](../2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+
+</details>
 
 <a id="DLM3632105"></a>
 
@@ -197,4 +227,20 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 5 April 2011.
 
-This notice is administered by the Securities Commission.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Securities Act (Genesis Energy Limited) Exemption Notice 2011 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 4](../2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205)
