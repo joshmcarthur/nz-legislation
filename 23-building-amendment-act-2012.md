@@ -9,11 +9,19 @@ assent: "2012-03-12"
 
 # Building Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/23-building-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/23-building-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/23-building-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/23/en/2012-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/23-building-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/23-building-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/23-building-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/23/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 November 2013
 
 **Assent:** 12 March 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -30,7 +38,7 @@ This Act is the Building Amendment Act 2012.
 (1) The following provisions come into force on the day after the date of Royal assent:
 
 - (a) [sections 1 to 5](#DLM3387712):
-- (b) [section 6(4)](#DLM3387719) to (6), and (9) to (11):
+- (b) [section 6(4) to (6), and (9) to (11)](#DLM3387719):
 - (c) [sections 8 to 10](#DLM3387765):
 - (d) [sections 13](#DLM3841809) and [14](#DLM4330804):
 - (e) [sections 18 to 20](#DLM3841812):
@@ -39,7 +47,7 @@ This Act is the Building Amendment Act 2012.
 - (h) [sections 36(3)](#DLM3387867) and [39 to 51](#DLM4330806):
 - (i) [sections 53](#DLM3387883) and [54](#DLM3387885):
 - (j) [section 56](#DLM3387887):
-- (k) [section 57(1)](#DLM3387888) and (2):
+- (k) [section 57(1) and (2)](#DLM3387888):
 - (l) [sections 59](#DLM4330809), [61](#DLM3387891), [62(2)](#DLM3387892), and [63 to 65](#DLM4330810):
 - (m) [sections 67 to 71](#DLM3387894):
 - (n) [sections 74](#DLM3387904) and [75](#DLM3387905):
@@ -362,7 +370,7 @@ The heading above [section 40](../2004/72-building-act-2004.md#DLM306376) is rep
 > (1) Despite section 40, a building consent is not required in relation to—
 >
 > - (a) a Crown building or Crown building work to which, under section 6, this Act does not apply; or
-> - (b) any building work described in Schedule 1; or
+> - (b) any building work described in Schedule 1 for which a building consent is not required (*see* section 42A):
 > - (c) any urgent building work for which a building consent cannot practicably be obtained in advance (*see* section 43 for the meaning of urgent building work); or
 > - (d) any energy work (unless a building consent is required under section 45); or
 > - (e) any building work that a territorial authority is authorised to carry out under this Act.
@@ -372,6 +380,25 @@ The heading above [section 40](../2004/72-building-act-2004.md#DLM306376) is rep
 > - (a) adding any building work or class of building work to Schedule 1 as being building work for which a building consent is not required:
 > - (b) extending or clarifying the scope of any building work or class of building work listed in Schedule 1 as building work for which a building consent is not required:
 > - (c) restating, for the purpose of clarity, any building work or class of building work listed in Schedule 1.
+>
+> #### 42A Building work for which building consent is not required under Schedule 1
+>
+> (1) Despite section 40 and subject to the conditions set out in subsection (2), a building consent is not required for building work in the following categories, whether or not a building consent would otherwise have been required:
+>
+> - (a) building work described in Part 1 of Schedule 1; or
+> - (b) building work described in Part 2 of Schedule 1 that is carried out by an authorised person (*see* subsection (3)); or
+> - (c) building work described in Part 3 of Schedule 1 if the design of the building work has been carried out or reviewed by a chartered professional engineer and the building work has been carried out in accordance with that design.
+>
+> (2) Subsection (1) is subject to the following conditions:
+>
+> - (a) the building work complies with the building code to the extent required by this Act:
+> - (b) after the building work is completed, the building,—
+>   - (i) if it complied with the building code immediately before the building work began, continues to comply with the building code; or
+>   - (ii) if it did not comply with the building code immediately before the building work began, continues to comply at least to the same extent as it did then comply:
+> - (c) the building work does not breach any other enactment:
+> - (d) the building to which the building work relates is not a building that is required to be licensed under the Hazardous Substances and New Organisms Act 1996.
+>
+> (3) In subsection (1)(b), **authorised person** means a person who is authorised under the Plumbers, Gasfitters, and Drainlayers Act 2006 to do the work, except for a person who is authorised under section 15, 16, 19, or 25 of that Act.
 >
 > #### 43 Meaning of urgent building work
 >
@@ -420,12 +447,17 @@ The heading above [section 40](../2004/72-building-act-2004.md#DLM306376) is rep
 >
 > #### 48 How to apply for building consent
 >
-> The procedure for applying for—
+> (1) The procedure for applying for—
 >
 > - (a) a low-risk building consent is set out in section 52G and Schedule 1A:
 > - (b) a simple residential building consent is set out in section 52J and Schedule 1B:
 > - (c) a standard building consent is set out in section 52M and Schedule 1C:
 > - (d) a commercial building consent is set out in sections 52O and 52R and Schedule 1D.
+>
+> (2) Where an application for a building consent must be accompanied by a certificate of work, the certificate of work does not of itself—
+>
+> - (a) create any liability in relation to any matter to which the certificate of work relates; or
+> - (b) give rise to any civil liability to the owner of the building in question that would not otherwise exist if the licensed building practitioner were not required to provide the certificate of work.
 >
 > #### 49 Referral of certain applications for building consent to New Zealand Fire Service Commission
 >
@@ -726,7 +758,7 @@ The heading above [section 40](../2004/72-building-act-2004.md#DLM306376) is rep
 > (2) A safety system commissioning review—
 >
 > - (a) may be conducted at 1 time or at multiple times:
-> - (b) must be conducted before a consent completion certificate is applied for or before the consent compliance certificate is granted.
+> - (b) must be conducted before a consent compliance certificate is applied for or before the consent compliance certificate is granted.
 >
 > #### 52Y Offence to make false or misleading statement in relation to commercial building work
 >
@@ -736,6 +768,15 @@ The heading above [section 40](../2004/72-building-act-2004.md#DLM306376) is rep
 > - (b) knowingly makes a material omission.
 >
 > (2) A person who commits an offence under this section is liable to a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 17: amended, on 28 November 2013, by [section 74(2)](../2013/100-building-amendment-act-2013.md#DLM4818954) of the Building Amendment Act 2013 (2013 No 100).
+- Section 17: amended, on 28 November 2013, by [section 74(3)](../2013/100-building-amendment-act-2013.md#DLM4818954) of the Building Amendment Act 2013 (2013 No 100).
+- Section 17: amended, on 28 November 2013, by [section 74(4)](../2013/100-building-amendment-act-2013.md#DLM4818954) of the Building Amendment Act 2013 (2013 No 100).
+- Section 17: amended, on 28 November 2013, by [section 74(5)](../2013/100-building-amendment-act-2013.md#DLM4818954) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM3841812"></a>
 
@@ -1618,7 +1659,13 @@ The following heading and sections are inserted after [section 314](../2004/72-b
 
 [Section 388](../2004/72-building-act-2004.md#DLM309040) is amended by adding the following subsection:
 
-> (3) To avoid doubt, the offences created by sections 52Y, 84B, 86, 116B, 326, 365, 367, 368, and 369 are not strict liability offences.
+> (3) To avoid doubt, the offences created by sections 52Y, 84B, 86, 116B, 150(4), 326, 365, 367, 368, and 369 are not strict liability offences.
+
+<details><summary>Amendment history</summary>
+
+- Section 76: amended, on 28 November 2013, by [section 74(6)](../2013/100-building-amendment-act-2013.md#DLM4818954) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM3387908"></a>
 
@@ -2091,20 +2138,20 @@ OIC
 > - (2) If any of the building work was restricted building work, the owner must include with the application any records of work provided by licensed building practitioners under section 88(1).
 > - (3) If the building work comprises or includes energy work in respect of which a building consent has been granted, the owner must also include with the application any energy work certificate that relates to the energy work.
 
-**Legislative history**
+**Reprints notes**
 
-2010-11-23 Introduction (Bill 253–1)
+### 1 General
 
-2010-12-09 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Building Amendment Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2011-06-28 Reported from Local Government and Environment Committee (Bill 253–2)
+### 2 Legal status
 
-2012-02-28 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2012-03-06 Committee of the whole House (Bill 253–3)
+### 3 Editorial and format changes
 
-2012-03-07 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2012-03-12 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Department of Building and Housing.
+Building Amendment Act 2013 (2013 No 100): [section 74](../2013/100-building-amendment-act-2013.md#DLM4818954)
