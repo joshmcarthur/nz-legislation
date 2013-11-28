@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2013
+**Version as at:** 28 November 2013
 
 **Assent:** 17 July 1987
 
@@ -1019,6 +1019,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
   - (iii) if the land is supplied with water by the owner of the land, any information the territorial authority has about the supply:
 - (c) information relating to any rates owing in relation to the land:
 - (d) information concerning any consent, certificate, notice, order, or requisition affecting the land or any building on the land previously issued by the territorial authority (whether under the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), or any other Act):
+- (da) the information required to be provided to a territorial authority under section 362T(2) of the Building Act 2004:
 - (e) information concerning any certificate issued by a building certifier pursuant to the Building Act 1991 or the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
 - (ea) information notified to the territorial authority under [section 124](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404178) of the Weathertight Homes Resolution Services Act 2006:
 - (f) information relating to the use to which that land may be put and conditions attached to that use:
@@ -1039,6 +1040,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 - Section 44A(2)(ba): inserted, on 1 July 2008, by [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 44A(2)(bb): inserted, on 1 July 2008, by [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 44A(2)(d): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 44A(2)(da): inserted, on 28 November 2013, by [section 77](../2013/100-building-amendment-act-2013.md#DLM3957686) of the Building Amendment Act 2013 (2013 No 100).
 - Section 44A(2)(e): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 44A(2)(ea): inserted, on 1 April 2007, by [section 127(5)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
 - Section 44A(2)(h): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -1538,6 +1540,8 @@ Regional Co-ordinating Committees established under section 22 of the Noxious Pl
 
 ### Part 2 Particular local authorities
 
+Game Animal Council
+
 National Animal Ethics Advisory Committee
 
 National Animal Welfare Advisory Committee
@@ -1548,6 +1552,7 @@ The New Zealand Fish and Game Council
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2: amended, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Schedule 2 Part 2: amended, on 1 January 2000, by [section 196(2)](../1999/142-animal-welfare-act-1999.md#DLM51967) of the Animal Welfare Act 1999 (1999 No 142).
 
 </details>
@@ -1867,6 +1872,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Building Amendment Act 2013 (2013 No 100): [section 77](../2013/100-building-amendment-act-2013.md#DLM3957686)
+
+Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
 [Local Government Official Information and Meetings Amendment Act 2013](../2013/65-local-government-official-information-and-meetings-amendment-act-2013.md#DLM5464202) (2013 No 65)
 
