@@ -10,7 +10,9 @@ gazetted: "2008-10-02"
 
 # Building (Product Certification) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/360/en/2008-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/360/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 November 2013
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 29th day of September 2008
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 402(1)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -60,7 +68,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Criteria and standards for accreditation
 
-To meet the criteria and standards for accreditation as a product certification body, a person must be willing and able to comply with the requirements set out in [regulations 5](#DLM1606421) to [8](#DLM1606424).
+To meet the criteria and standards for accreditation as a product certification body, a person must be willing and able to comply with the requirements set out in [regulations 5 to 8](#DLM1606421).
 
 <a id="DLM1606421"></a>
 
@@ -130,10 +138,16 @@ To meet the criteria and standards for certification, a building method or produ
 
 - (a) must comply with—
   - (i) all provisions of the [Building Code](../1992/150-building-regulations-1992.md#DLM162576) in respect of which certification is sought in the application for certification:
-  - (ii) any relevant compliance documents in force under [section 22](../../../act/public/2004/72-building-act-2004.md#DLM306347) of the Act:
+  - (ii) any relevant acceptable solution or verification method issued under [section 22](../../../act/public/2004/72-building-act-2004.md#DLM306347) of the Act:
   - (iii) the relevant provisions of ISO/IEC Guide 65:1996 (E): General requirements for bodies operating product certification systems:
   - (iv) IAF GD 5: 2006 Issue 2: IAF Guidance on the application of ISO/IEC Guide 65:1996; and
 - (b) must be under the effective control of a person who is, or has applied to be, a certificate holder and who complies with [regulation 11](#DLM1606429) and, if applicable, [regulation 12](#DLM1606430).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(a)(ii): replaced, on 28 November 2013, by [section 75(4)](../../../act/public/2013/100-building-amendment-act-2013.md#DLM4818957) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM1606429"></a>
 
@@ -214,9 +228,8 @@ The conditions referred to in [regulation 14(1)(e)](#DLM1606433) are that—
 
 [r 9](#DLM1606426)
 
-|  |  |
-| --- | --- |
 | **Matter** | **Fee** |
+| --- | --- |
 | Application for accreditation<br>Any additional reviews required as a result of non-compliance, omissions, or errors | \$2,706<br>\$169 per hour |
 | Extension to scope (document review) | $169 per hour per assessor up to $1,352 |
 | On-site audit of product certification body | $1,352 per day or part of day |
@@ -228,32 +241,24 @@ The conditions referred to in [regulation 14(1)(e)](#DLM1606433) are that—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1606438"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 30 October 2008, relate to the certification of building methods or products under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) (the **Act**).
-
-Building methods or products are certified by product certification bodies that are accredited by a product certification accreditation body. The regulations prescribe the criteria and standards that a product certification body must meet to be accredited. These criteria and standards include—
-
-- compliance with the guide of the International Organization for Standardization (**ISO**) on requirements for product certification bodies:
-- requirements concerning the records of product certification bodies:
-- requirements concerning the evaluation of building methods or products.
-
-The regulations prescribe the fees that product certification bodies have to pay to the product certification accreditation body.
-
-The regulations also prescribe the criteria and standards that a building method or product must meet for certification under the Act. These criteria and standards include—
-
-- compliance with the provisions of the [Building Code](../1992/150-building-regulations-1992.md#DLM162576) in respect of which certification is sought in the application for certification:
-- compliance with any relevant compliance documents in force under [section 22](../../../act/public/2004/72-building-act-2004.md#DLM306347) of the Act:
-- compliance with the relevant provisions of the ISO guide on requirements for product certification bodies.
-
-The regulations also prescribe the contents of product certificates, which include conditions that require a certificate holder to notify the product certification body of changes to the certified building method or product, and to disclose any non-compliance of the certified building method or product with the [Building Code](../1992/150-building-regulations-1992.md#DLM162576).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 2 October 2008.
 
-These regulations are administered by the Department of Building and Housing.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Building (Product Certification) Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Building Amendment Act 2013 (2013 No 100): [section 75(4)](../../../act/public/2013/100-building-amendment-act-2013.md#DLM4818957)
