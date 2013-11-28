@@ -9,17 +9,17 @@ assent: "2003-05-07"
 
 # Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 28 November 2013
 
 **Assent:** 7 May 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -73,11 +73,20 @@ This Act comes into force on the day after the date on which it receives the Roy
 In recognition that the Crown and Māori together have an obligation under the Treaty of Waitangi to preserve, protect, and promote te reo Māori, the purpose of this Act is to provide for—
 
 - (a) the establishment and the functions, duties, and powers of the Service and Te Pūtahi Paoho:
-- (b) the transfer to the Service by the Crown of the UHF right for the use and management by the Service in protecting and promoting te reo Māori me ngā tikanga Māori:
-- (c) a process to safeguard the UHF right, for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori, if, in performing its functions set out in [section 8](#DLM194345), the Service does not require the right, or ceases to use the spectrum licences created for its use under that right, or wishes to transfer the right or spectrum licences created under it to a third party other than Te Pūtahi Paoho:
+- (b) the transfer to the Service by the Crown of the UHF right for the use and management by the Service in protecting and promoting te reo Māori me ōna tikanga:
+- (c) the transfer of spectrum management rights to Te Pūtahi Paoho:
+- (ca) the management of the transferred spectrum management rights and related spectrum licences in a manner that ensures that the Service has the opportunity to establish a free-to-air digital terrestrial television network for the purpose of performing its functions:
 - (d) the framework of accountability for the Service:
 - (e) the termination of Te Reo Māori Television Trust (Te Awhiorangi):
 - (f) the transfer to the Service of the establishment arrangements undertaken during the transition period.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(b): amended, on 28 November 2013, by [section 4(1)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662114) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 3(c): replaced, on 28 November 2013, by [section 4(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662114) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 3(ca): inserted, on 28 November 2013, by [section 4(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662114) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194306"></a>
 
@@ -97,10 +106,15 @@ This Act binds the Crown.
 - (b) [subpart 2](#DLM194341) contains key provisions about the establishment of the Service, its governing body, and its functions and powers, and provides for its independence in certain respects, and for the protection of certain names:
 - (c) [subpart 3](#DLM194349) contains provisions that establish Te Pūtahi Paoho, provide for its membership, functions, and powers, for the joint responsibilities of the chairperson of Te Pūtahi Paoho and the responsible Ministers, and for the resolution of disputes between Te Pūtahi Paoho and the responsible Ministers.
 
-(3) [Part 2](#DLM194357) has 4 subparts, as follows:
+(3) [Part 2](#DLM194357) has 5 subparts, as follows:
 
 - (a) [subpart 1](#DLM194358) provides for the appointment of the governing body of the Service and the board of directors, sets out the duties of directors, and provides for the transfer of the UHF right to the Service:
-- (b) [subpart 2](#DLM194365) sets out provisions relating to the transfer of the UHF right by the Crown to the Service, the obligations and powers of the Service in relation to the UHF right, and the role of Te Pūtahi Paoho in safeguarding the UHF right for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori if specified circumstances arise:
+- (b) [subpart 2](#DLM194365) sets out provisions relating to the transfer of the UHF right by the Crown to the Service, the obligations and powers of the Service in relation to the UHF right, and the role of Te Pūtahi Paoho in safeguarding the UHF right for the purpose of protecting and promoting te reo Māori me ōna tikanga if specified circumstances arise:
+- (ba) [subpart 2A](#DLM5770058) sets out provisions relating to—
+  - (i) the transfer of the spectrum management rights by the Crown to Te Pūtahi Paoho; and
+  - (ii) the use and exercise of those rights; and
+  - (iii) the issuing of spectrum licences to the Service for the purpose of establishing a digital terrestrial television network to protect and promote te reo Māori me ōna tikanga; and
+  - (iv) the issuing of spectrum licences to licensees other than the Service:
 - (c) [subpart 3](#DLM194371) sets out the accountability framework for the Service:
 - (d) [subpart 4](#DLM194520) provides the basis on which the Service may form, or acquire an interest in, a related entity.
 
@@ -120,6 +134,14 @@ This Act binds the Crown.
   - (iii) in [Part 3](#DLM194524), provisions on aspects of the Service's financial governance and its power to contract:
   - (iv) in [Part 4](#DLM194951), the appointment of the chief executive and the employment of staff.
 
+<details><summary>Amendment history</summary>
+
+- Section 5(3): amended, on 28 November 2013, by [section 5(1)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662115) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 5(3)(b): amended, on 28 November 2013, by [section 5(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662115) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 5(3)(ba): inserted, on 28 November 2013, by [section 5(3)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662115) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
 <a id="DLM194308"></a>
 
 #### 6 Interpretation
@@ -130,13 +152,21 @@ In this Act, unless the context otherwise requires,—
 
 **board** means the board of directors of the Service
 
+**broadcasting** has the same meaning as in [section 2(1)](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989 and **broadcast** has a corresponding meaning
+
 **commencement day** means the date on which this Act comes into force
+
+**delivery platform** means any technical method for screening media content
+
+**digital terrestrial television network** means a facility by which television programmes are broadcast using digital technology from land-based stations
 
 **director** means a director of the board of the Service
 
 **financial year** means the 12 months ending on the close of 30 June or another date that the board determines
 
 **ngā tikanga Māori**, for the purposes of this Act, means Māori customary values and practices
+
+**ōna tikanga**, in relation to te reo Māori, means accepted or customary usage
 
 **output agreement** means the accountability document, the purpose of which is stated in [section 37](#DLM194510)
 
@@ -161,6 +191,15 @@ In this Act, unless the context otherwise requires,—
 - (a) for a 32 MHz range of frequencies within the limits of 494 and 806 MHz; and
 - (b) for an overall period of 10 years from the date when that right is transferred to the Service under [section 21](#DLM194367).
 
+<details><summary>Amendment history</summary>
+
+- Section 6 **broadcasting**: inserted, on 28 November 2013, by [section 6](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662116) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 6 **delivery platform**: inserted, on 28 November 2013, by [section 6](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662116) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 6 **digital terrestrial television network**: inserted, on 28 November 2013, by [section 6](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662116) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 6 **ōna tikanga**: inserted, on 28 November 2013, by [section 6](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662116) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
 <a id="DLM194341"></a>
 
 ### Subpart 2 Māori Television Service
@@ -183,18 +222,28 @@ In this Act, unless the context otherwise requires,—
 
 #### 8 Functions of Service
 
-(1) The principal function of the Service is to promote te reo Māori me ngā tikanga Māori through the provision of a high quality, cost-effective Māori television service, in both Māori and English, that informs, educates, and entertains a broad viewing audience, and, in doing so, enriches New Zealand's society, culture, and heritage.
+(1) The principal function of the Service is to contribute to the protection and promotion of te reo Māori me ōna tikanga through the provision, in te reo Māori and English, of a high-quality, cost-effective television service that informs, educates, and entertains viewers, and enriches New Zealand's society, culture, and heritage.
 
 (2) The Service must also—
 
 - (a) ensure that during prime time it broadcasts mainly in te reo Māori; and
 - (b) ensure that at other times it broadcasts a substantial proportion of its programmes in te reo Māori; and
 - (c) ensure that, in its programming, the Service has regard to the needs and preferences of—
-  - (i) children participating in te reo Māori immersion education; and
-  - (ii) all persons learning te reo Māori; and
+  - (i) young people; and
+  - (ii) children participating in te reo Māori immersion education; and
+  - (iii) all persons learning te reo Māori; and
+  - (iv) persons whose first language is te reo Māori and persons with a high level of proficiency in te reo Māori; and
 - (d) provide broadcast services that are technically available throughout New Zealand and practicably accessible to as many people as is reasonably possible.
 
-(3) The Service may undertake other functions consistent with the purposes of the Act, including (without limitation) fostering development of the broadcasting capacity of the Service through appropriate training and education.
+(3) The Service may undertake other functions that contribute to the protection and promotion of te reo Māori.
+
+(4) In performing its functions, the Service may provide a range of content and services on a choice of delivery platforms.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: replaced, on 28 November 2013, by [section 7](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662126) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194346"></a>
 
@@ -299,8 +348,16 @@ The functions of Te Pūtahi Paoho are—
 - (a) to appoint 4 of the 7 directors of the Service in accordance with [section 19(a)](#DLM194362) and, if necessary, remove any of those 4 directors in accordance with [clause 11](#DLM194912) of Schedule 2; and
 - (b) to provide direction to the chairperson of Te Pūtahi Paoho in the performance and exercise of his or her functions and powers under [section 16](#DLM194354); and
 - (c) to consider the need to increase or decrease the number of organisations represented on Te Pūtahi Paoho for the purpose of [section 14](#DLM194352), and to pass resolutions as necessary for that purpose; and
-- (d) to receive the accountability documents prepared by the board under subpart 3 of [Part 2](#DLM194357); and
-- (e) to safeguard the UHF right in accordance with [section 23](#DLM194369).
+- (d) to receive the accountability documents prepared by the board under [subpart 3](#DLM194371) of Part 2; and
+- (e) to safeguard the UHF right in accordance with [section 23](#DLM194369); and
+- (f) to manage spectrum management rights in accordance with [subpart 2A](#DLM5770058).
+
+<details><summary>Amendment history</summary>
+
+- Section 15(e): replaced, on 28 November 2013, by [section 8](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662128) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 15(f): inserted, on 28 November 2013, by [section 8](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662128) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194354"></a>
 
@@ -308,11 +365,11 @@ The functions of Te Pūtahi Paoho are—
 
 (1) The responsible Ministers and the chairperson of Te Pūtahi Paoho, acting jointly,—
 
-- (a) must appoint 1 director to be the chairperson of the board and another director to be the deputy chairperson, in accordance with [clause 5](#DLM194903) of Schedule 2; and
+- (a) must appoint one director to be the chairperson of the board and another director to be the deputy chairperson, in accordance with [clause 5](#DLM194903) of Schedule 2; and
 - (b) must determine the remuneration and other benefits for—
   - (i) the board in accordance with [clauses 21](#DLM194926) and [22](#DLM194927) of Schedule 2; and
   - (ii) the governing body of a subsidiary of the Service in accordance with [section 47](#DLM194523); and
-- (c) must approve the statement of intent prepared by the board under subpart 3 of [Part 2](#DLM194357); and
+- (c) must approve the statement of intent prepared by the board under [subpart 3](#DLM194371) of Part 2; and
 - (d) may direct the board to amend the statement of intent in respect of 1 or more specified items in accordance with [section 34](#DLM194506); and
 - (e) subject to subsection (2), may review the performance of the Service; and
 - (f) may consent to the reappointment of a director for more than 2 terms, in accordance with [clause 3(1)](#DLM194900) of Schedule 2; and
@@ -401,6 +458,24 @@ A director of the board, when acting as a director, and the board acting collect
 
 ### Subpart 2 Provisions relating to UHF right
 
+<a id="DLM5770802"></a>
+
+#### 20A Expiry of subpart 2
+
+This subpart expires and is repealed at the close of 30 November 2013.
+
+2013-12-01
+
+[Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003](#DLM193695)
+
+See section 20A above for repeal of subpart 2
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 28 November 2013, by [section 9](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662129) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
 ### Transfer of UHF right to Service
 
 <a id="DLM194367"></a>
@@ -451,6 +526,200 @@ As soon as reasonably practicable after the transfer of the UHF right from the C
 
 - (a) consult with the responsible Ministers; and
 - (b) have regard to the fact that the UHF right was provided to the Service to use for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori.
+
+<a id="DLM5770058"></a>
+
+### Subpart 2A Provisions relating to spectrum management rights
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+### Transfer of spectrum management rights to Te Pūtahi Paoho
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+<a id="DLM5770062"></a>
+
+#### 24A Interpretation
+
+In this subpart, unless the context otherwise requires,—
+
+**manager** means Te Pūtahi Paoho or any subsequent manager of the whole or any part of the spectrum management rights
+
+**Secretary for Radiocommunications** means the chief executive of the department responsible for the administration of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575)
+
+**spectrum licence** means a licence granted under [section 48(1)](../1989/148-radiocommunications-act-1989.md#DLM196937) of the Radiocommunications Act 1989 in relation to any part of the range of frequencies covered by the spectrum management rights
+
+**spectrum management rights** means the management rights transferred under [section 24B(1)(a)](#DLM5766940).
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+<a id="DLM5766940"></a>
+
+#### 24B Transfer of spectrum management rights
+
+(1) Before 1 December 2013, the responsible Ministers must—
+
+- (a) direct the Secretary for Radiocommunications to, and the Secretary must, transfer from the Crown to Te Pūtahi Paoho management rights to two 8 MHz ultra high frequency ranges, within the limits of 502 to 694 MHz, for the period from 1 December 2013 to 30 November 2033; and
+- (b) execute a deed setting out the terms and conditions under which Te Pūtahi Paoho must exercise the spectrum management rights.
+
+(2) The deed may be modified by written agreement between the responsible Ministers, on behalf of the Crown, and Te Pūtahi Paoho.
+
+(3) The responsible Ministers must consult the Minister responsible for the administration of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) before—
+
+- (a) executing the deed under subsection (1)(b); or
+- (b) modifying the deed under subsection (2).
+
+(4) The deed may, by agreement, provide that if Te Pūtahi Paoho breaches 1 or more specified terms or conditions (a serious breach), the responsible Ministers may require Te Pūtahi Paoho to transfer the spectrum management rights to the Crown, and in such a case Te Pūtahi Paoho must transfer the spectrum management rights as required by the responsible Ministers.
+
+<details><summary>Amendment history</summary>
+
+- Section 24B: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+<a id="DLM5770065"></a>
+
+#### 24C Aggregation of management rights
+
+(1) This section applies if—
+
+- (a) the Secretary for Radiocommunications has filed a notice of transfer under the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) directing the Registrar or Deputy Registrar of Radio Frequencies to transfer the rights referred to in [section 24B(1)(a)](#DLM5766940); and
+- (b) those rights consist of successive records of management rights.
+
+(2) The Registrar or Deputy Registrar of Radio Frequencies must aggregate those rights, on the application of the Secretary for Radiocommunications, if—
+
+- (a) the records of management rights have—
+  - (i) the same power floors; and
+  - (ii) the same protection limits; and
+  - (iii) the same adjacent frequencies emission limits; and
+  - (iv) the same conditions applying to spectrum licences created in relation to those records; and
+- (b) the commencement date of the successive record or records is no more than 1 day after the expiry date of the preceding record or records.
+
+(3) In subsection (2), **adjacent frequencies emission limit**, **power floor**, **protection limit**, and **record of management rights** have the meanings given to them in [section 2(1)](../1989/148-radiocommunications-act-1989.md#DLM195581) of the Radiocommunications Act 1989.
+
+1989 No 148 [s 47A](../1989/148-radiocommunications-act-1989.md#DLM196932)
+
+<details><summary>Amendment history</summary>
+
+- Section 24C: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+<a id="DLM5770067"></a>
+
+#### 24D Management of spectrum management rights
+
+(1) The manager must manage the spectrum management rights in a manner that enables the Service to perform its functions.
+
+(2) A manager may only transfer or mortgage the whole or any part of the spectrum management rights with the agreement of the responsible Ministers (which may be subject to any conditions that the responsible Ministers consider appropriate).
+
+<details><summary>Amendment history</summary>
+
+- Section 24D: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+<a id="DLM5770069"></a>
+
+#### 24E Resolution of disagreement between responsible Ministers and Te Pūtahi Paoho
+
+(1) If the responsible Ministers and Te Pūtahi Paoho are unable to agree on any matter for which their joint agreement is required under the deed required by [section 24B(1)](#DLM5766940), they must, for the purpose of endeavouring to reach agreement on that matter, appoint a mediator in accordance with [clauses 13](#DLM194585) and [14](#DLM194586) of Schedule 1.
+
+(2) [Clauses 15 to 20](#DLM194587) of Schedule 1 apply to any mediation commenced under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 24E: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+<a id="DLM5770071"></a>
+
+#### 24F Issue of spectrum licences to Service
+
+(1) As soon as practicable after the transfer of spectrum management rights under [section 24B(1)(a)](#DLM5766940), the Service must—
+
+- (a) request that the manager issue 1 or more spectrum licences to the Service; or
+- (b) notify the manager that it does not wish to have spectrum licences issued to it.
+
+(2) The manager must grant spectrum licences for the Service—
+
+- (a) as soon as practicable after a request is made by the Service:
+- (b) for the maximum period (until the expiry date of the spectrum management rights), unless the Service specifies otherwise.
+
+(3) The manager—
+
+- (a) must not charge the Service for—
+  - (i) the grant of a spectrum licence for the Service; or
+  - (ii) the transfer of a spectrum licence to the Service; but
+- (b) may charge the Service an administrative fee to cover the cost of granting a spectrum licence for, or transferring a spectrum licence to, the Service.
+
+<details><summary>Amendment history</summary>
+
+- Section 24F: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+<a id="DLM5770073"></a>
+
+#### 24G Issue of spectrum licences generally
+
+(1) The manager must not grant a spectrum licence in favour of a person other than the Service unless—
+
+- (a) the manager has offered to grant a spectrum licence on the same terms in favour of the Service; and
+- (b) the Service has declined the offer; and
+- (c) the responsible Ministers have agreed to the grant.
+
+(2) When the manager grants a spectrum licence, the manager must, in accordance with [section 49(1)(g)](../1989/148-radiocommunications-act-1989.md#DLM196940) of the Radiocommunications Act 1989, specify that the licence may only be transferred to another person with the consent of the manager.
+
+(3) The manager must not consent to the transfer of a spectrum licence to a person other than the Service unless—
+
+- (a) the Service has been offered the spectrum licence; and
+- (b) the Service has declined the offer; and
+- (c) the responsible Ministers have agreed to the transfer.
+
+(4) If the manager is the holder of a spectrum licence, the manager must not transfer the licence to a person other than the Service unless—
+
+- (a) the manager has offered to transfer the licence to the Service; and
+- (b) the Service has declined the offer; and
+- (c) the responsible Ministers have agreed to the transfer.
+
+(5) In giving consent under subsection (1)(c), (3)(c), or (4)(c), the responsible Ministers may impose any conditions as they see fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 24G: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+<a id="DLM5770075"></a>
+
+#### 24H Use of spectrum licences and income from spectrum licences
+
+(1) The Service must use any spectrum licences that it holds under this subpart for the purpose of establishing a digital terrestrial television network to be used to—
+
+- (a) protect and promote te reo Māori me ōna tikanga; and
+- (b) broadcast the Service's programmes.
+
+(2) Revenue or benefits in kind received by the manager from any other spectrum licence granted under this subpart must be used for purposes consistent with the protection and promotion of te reo Māori me ōna tikanga.
+
+<details><summary>Amendment history</summary>
+
+- Section 24H: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194371"></a>
 
@@ -555,11 +824,14 @@ The purpose of a statement of intent is to promote the accountability of the Ser
 - (d) the nature of the long-term specific goals of the Service for its operations:
 - (e) the nature and scope of the intended operations for the Service:
 - (f) the principal areas of its activity:
-- (g) the prime times identified by the Service for particular target audiences:
+- (g) the prime times identified by the Service for various target audiences:
 - (h) the strategies proposed for the Service to achieve its goals, manage risks, and carry out operations, including long-term and short-term investment strategies:
 - (i) a statement of output objectives specifying the classes of outputs to be produced by the Service and its subsidiaries:
 - (j) the other qualitative and quantitative performance targets or measures by which the performance of the Service and its subsidiaries may be judged:
-- (k) any other proposed operating policies.
+- (k) the strategies proposed by the Service for language quality assurance:
+- (l) the anticipated annual content to be broadcast in te reo Māori during prime time and other times:
+- (m) details of the Service's plan for the development of te reo Māori:
+- (n) any other proposed operating policies.
 
 (2) The statement of intent must include prospective financial information for the period to which the statement of intent applies, which must—
 
@@ -568,9 +840,21 @@ The purpose of a statement of intent is to promote the accountability of the Ser
   - (i) a statement of financial performance; and
   - (ii) a statement of financial position; and
   - (iii) a statement of cash flows; and
+  - (iiia) a statement of borrowings or financial leases, or similar liabilities; and
   - (iv) an outline of the strategy proposed for managing any recently reported or anticipated material net deficit (as determined in accordance with generally accepted accounting practice).
 
 (3) The statement of intent must include any other information material to understanding and assessing the information provided under subsections (1) and (2), or include information without which the information provided under subsections (1) and (2) would be false or misleading in a material way.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1)(g): amended, on 28 November 2013, by [section 11(1)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662153) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)(k): replaced, on 28 November 2013, by [section 11(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662153) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)(l): inserted, on 28 November 2013, by [section 11(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662153) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)(m): inserted, on 28 November 2013, by [section 11(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662153) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)(n): inserted, on 28 November 2013, by [section 11(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662153) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(2)(b)(iiia): inserted, on 28 November 2013, by [section 11(3)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662153) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194500"></a>
 
@@ -739,7 +1023,25 @@ The purpose of an output agreement is—
 - (e) a report on the number of employees who, during the financial year, received remuneration and other benefits in their capacity as employees (other than compensation or other benefits referred to in paragraph (g)), the total value of which exceeds $100,000 per year, and the number of those employees in brackets of $10,000; and
 - (f) a report on the remuneration and benefits received by each committee member (other than directors or employees); and
 - (g) the total value of compensation or other benefits received by persons who ceased to be employees during the financial year, in relation to the cessation of employment, and the number of persons who received a share of that total; and
-- (h) any other information that the board considers necessary to enable an informed assessment of the performance of the Service for that financial year.
+- (h) details of any indemnity provided by the Service, during the financial year, to any member, office holder, or employee; and
+- (i) details of any insurance cover effected by the Service during the financial year in respect of the liability or costs of any member, office holder, or employee; and
+- (j) any direction given in writing to the Service by a responsible Minister under any enactment during the financial year; and
+- (k) any direction given to the Service in writing by the chairperson of Te Pūtahi Paoho under this Act during the financial year; and
+- (l) details of any act by the Service—
+  - (i) that is an act that a natural person of full age and capacity can do and is done contrary to, or outside the authority of, any Act or done otherwise than for the purpose of performing the Service's functions; and
+  - (ii) for which a person dealing with the Service takes actions to enforce; and
+- (m) any other information that the board considers necessary to enable an informed assessment of the performance of the Service for that financial year.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(2)(h): replaced, on 28 November 2013, by [section 12](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662154) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)(i): inserted, on 28 November 2013, by [section 12](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662154) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)(j): inserted, on 28 November 2013, by [section 12](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662154) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)(k): inserted, on 28 November 2013, by [section 12](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662154) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)(l): inserted, on 28 November 2013, by [section 12](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662154) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)(m): inserted, on 28 November 2013, by [section 12](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662154) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 ### Other documents of accountability
 
@@ -936,14 +1238,22 @@ On the commencement day, the assets and liabilities (if any) of the establishmen
 
 #### 56 Review of Act
 
-(1) The responsible Ministers must, as soon as practicable after the expiry of 5 years from the commencement day,—
+(1) The responsible Ministers may, from time to time, review the operation and effectiveness of this Act in accordance with the terms of reference set by the responsible Ministers.
 
-- (a) commence a review of the operation and effectiveness of this Act in accordance with the terms of reference set by the responsible Ministers; and
-- (b) prepare a report on the review undertaken under paragraph (a).
+(2) Prior to commencing a review under subsection (1), the responsible Ministers must consult with Te Pūtahi Paoho on the terms of reference for the review.
 
-(2) Prior to commencing the review referred to in subsection (1), the responsible Ministers must consult with Te Pūtahi Paoho on the terms of reference for the review.
+(3) A review under subsection (1) must be completed within 12 months of its commencement.
 
-(3) The responsible Ministers must present a report to the House of Representatives within 6 years of the commencement day, with recommendations for any amendments to this Act.
+(4) The responsible Ministers must—
+
+- (a) prepare a report on any review commenced under subsection (1); and
+- (b) present the report to the House of Representatives within 18 months after the commencement of the review.
+
+<details><summary>Amendment history</summary>
+
+- Section 56: replaced, on 28 November 2013, by [section 13](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662155) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194560"></a>
 
@@ -981,7 +1291,7 @@ On the commencement day, the assets and liabilities (if any) of the establishmen
 
 <a id="DLM194566"></a>
 
-### Part 1 Organisations that may appoint members of Te Pūtahi Paoho
+## Part 1 Organisations that may appoint members of Te Pūtahi Paoho
 
 <a id="DLM194567"></a>
 
@@ -1003,7 +1313,7 @@ The following organisations, which have a role in promoting te reo Māori, are e
 
 <a id="DLM194568"></a>
 
-### Part 2 Te Pūtahi Paoho procedures
+## Part 2 Te Pūtahi Paoho procedures
 
 <a id="DLM194569"></a>
 
@@ -1011,9 +1321,7 @@ The following organisations, which have a role in promoting te reo Māori, are e
 
 Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
 
-<a id="DLM2329901"></a>
-
-##### Chairperson and deputy chairperson of Te Pūtahi Paoho
+### Chairperson and deputy chairperson of Te Pūtahi Paoho
 
 <a id="DLM194571"></a>
 
@@ -1029,9 +1337,7 @@ Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
 
 (5) No person may, at the same time, hold the office of both chairperson and deputy chairperson of Te Pūtahi Paoho.
 
-<a id="DLM2329902"></a>
-
-##### Conduct of meetings
+### Conduct of meetings
 
 <a id="DLM194573"></a>
 
@@ -1044,6 +1350,8 @@ Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
 - (a) the date, time, and place of the meeting; and
 - (b) the agenda for the meeting.
 
+(2A) Notice of a meeting may be given by post, personal delivery, or electronic communication.
+
 (3) Notice need not be given under subclause (2)—
 
 - (a) to a member who for the time being is absent from New Zealand; or
@@ -1051,13 +1359,28 @@ Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
 
 (4) If all members who are entitled to receive notice give their consent, the requirement to notify a meeting may be waived.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4(2A): inserted, on 28 November 2013, by [section 15](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662160) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
 <a id="DLM194574"></a>
 
 #### 5 Teleconference meetings
 
-(1) A meeting may be conducted by teleconference or by any means of communication that allows the members reasonably to participate in the proceedings.
+(1) A meeting may be conducted by means of audio, audio and visual, or electronic communication, provided that—
+
+- (a) all of the members who wish to participate in the meeting have access to the technology necessary to participate in the meeting; and
+- (b) a quorum of members can simultaneously communicate with each other throughout the meeting.
 
 (2) All the provisions in this Act relating to the meetings of Te Pūtahi Paoho apply to a meeting held in accordance with this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5(1): replaced, on 28 November 2013, by [section 16](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662161) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194575"></a>
 
@@ -1098,7 +1421,16 @@ Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
 
 (3) In the case of an equality of votes, the chairperson or member presiding has a second or casting vote.
 
-(4) A written resolution signed by all the members is effective for all purposes as a resolution passed at a meeting of Te Pūtahi Paoho and may comprise more than 1 copy of the resolution, each signed by 1 or more of the members of Te Pūtahi Paoho.
+(4) A resolution signed or assented to in writing by all members (whether sent by post, personal delivery, or electronic communication) is as valid and effectual as if it had been passed at a meeting of the board duly called and constituted.
+
+(5) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8(4): replaced, on 28 November 2013, by [section 17](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662162) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 1 clause 8(5): inserted, on 28 November 2013, by [section 17](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662162) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194578"></a>
 
@@ -1121,9 +1453,7 @@ In determining whether to give consent under [section 14](#DLM194352) to a recom
   - (ii) approved by not less than 75% of all members; and
 - (b) be satisfied that an organisation whose name is added to the list is an organisation that has a role in promoting te reo Māori.
 
-<a id="DLM2329903"></a>
-
-##### Remuneration for members
+### Remuneration for members
 
 <a id="DLM194581"></a>
 
@@ -1134,9 +1464,7 @@ The members of Te Pūtahi Paoho are entitled to receive—
 - (a) remuneration determined by the responsible Ministers, in accordance with the fees framework for members of statutory and other bodies; and
 - (b) payment of reimbursing allowances or actual and reasonable expenses incurred in undertaking the functions of Te Pūtahi Paoho.
 
-<a id="DLM2329904"></a>
-
-##### Funding for Te Pūtahi Paoho
+### Funding for Te Pūtahi Paoho
 
 <a id="DLM194583"></a>
 
@@ -1147,9 +1475,7 @@ The operating costs of Te Pūtahi Paoho (including the costs incurred under [cla
 - (a) appropriated by Parliament for the purposes of this Act; and
 - (b) administered by the chief executive of Te Puni Kōkiri.
 
-<a id="DLM2329905"></a>
-
-##### Dispute resolution
+### Dispute resolution
 
 <a id="DLM194585"></a>
 
@@ -1247,7 +1573,7 @@ Each party to a dispute, and every representative of a party allowed by the medi
 
 <a id="DLM194594"></a>
 
-### Part 1 Criteria to be taken into account when directors of Service are appointed
+## Part 1 Criteria to be taken into account when directors of Service are appointed
 
 <a id="DLM194595"></a>
 
@@ -1276,7 +1602,7 @@ The criteria of governance experience and key competencies that must be taken in
 
 <a id="DLM194596"></a>
 
-### Part 2 Further provisions relating to appointments to and procedures of board, and for administration of Service
+## Part 2 Further provisions relating to appointments to and procedures of board, and for administration of Service
 
 <a id="DLM194597"></a>
 
@@ -1298,9 +1624,7 @@ The criteria of governance experience and key competencies that must be taken in
 
 </details>
 
-<a id="DLM2329907"></a>
-
-##### Term of appointment of directors
+### Term of appointment of directors
 
 <a id="DLM194900"></a>
 
@@ -1337,7 +1661,7 @@ The criteria of governance experience and key competencies that must be taken in
 (4) Before a person can be appointed, he or she must—
 
 - (a) disclose to the responsible Ministers or the chairperson of Te Pūtahi Paoho, as the case may be,—
-  - (i) the interests the person would have to disclose under [clause 7](#DLM194907) if he or she were a director; and
+  - (i) the interests (including monetary value, if quantifiable) the person would have to disclose under [clause 7](#DLM194907) if he or she were a director; and
   - (ii) any other interests or relationships that might give rise to those interests; and
   - (iii) any other matters that, if they were known or occurred while he or she were a director, would be likely to result in that person's removal from office under [clause 11](#DLM194912); and
 - (b) certify in writing to the responsible Ministers or the chairperson of Te Pūtahi Paoho, as the case may be, that he or she is not disqualified from being a director under [clause 2](#DLM194597); and
@@ -1348,9 +1672,13 @@ The criteria of governance experience and key competencies that must be taken in
 - (a) the person's appointment was defective; or
 - (b) the person was not qualified for appointment.
 
-<a id="DLM2329908"></a>
+<details><summary>Amendment history</summary>
 
-##### Appointment of chairperson and deputy chairperson of board
+- Schedule 2 clause 4(4)(a)(i): amended, on 28 November 2013, by [section 19](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662165) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+### Appointment of chairperson and deputy chairperson of board
 
 <a id="DLM194903"></a>
 
@@ -1373,30 +1701,36 @@ The criteria of governance experience and key competencies that must be taken in
 
 (5) If there is no chairperson or, for any reason, the chairperson is unable to perform his or her functions and duties or to exercise his or her powers as chairperson, the deputy chairperson has all the functions, duties, and powers of the chairperson.
 
-<a id="DLM2329909"></a>
-
-##### Conflict of interest of directors
+### Conflict of interest of directors
 
 <a id="DLM194905"></a>
 
 #### 6 Meaning of interested
 
-(1) A director is **interested** in a transaction of, or other matter relating to, the Service if the director—
+(1) A director is **interested** in a transaction of, or another matter relating to, the Service if the director—
 
-- (a) is a party to, or will derive a material financial benefit from, the transaction or matter; or
-- (b) has a material financial interest in another party to the transaction, or in a person to whom the matter relates; or
-- (c) is a director, officer, member, or trustee of another party to, or a person who will or may derive a material financial benefit from, the transaction or matter; or
-- (d) is the parent, child, spouse, civil union partner, or de facto partner of another party to, or a person who will or may derive a material financial benefit from, the transaction or matter; or
-- (e) is otherwise directly or indirectly materially interested in the transaction or matter.
+- (a) may derive a financial benefit from the transaction or matter; or
+- (b) is the spouse, civil union partner, de facto partner, child, or parent of a person who may derive a financial benefit from the transaction or matter; or
+- (c) may have a financial interest in a person to whom the transaction or matter relates; or
+- (d) is a partner, director, officer, board member, or trustee of a person who may have a financial interest in a person to whom the transaction or matter relates; or
+- (e) is interested in the transaction or matter because this Act so provides; or
+- (f) is otherwise directly or indirectly interested in the transaction or matter.
 
-(2) The transactions or matters relevant to subclause (1) include—
+(2) However, a director is not interested in a transaction or matter—
 
-- (a) the performance of a function or exercise of a power by the Service:
+- (a) just because he or she is a member or an officer of a wholly owned subsidiary of the Service or of a subsidiary that is owned by the Service together with any Crown entity or entities; or
+- (b) because he or she receives an indemnity, insurance cover, remuneration, or other benefits authorised under any Act; or
+- (c) if his or her interest is so remote or insignificant that it cannot reasonably be regarded as likely to influence him or her in carrying out his or her responsibilities under any Act; or
+- (d) if this Act otherwise provides that he or she is not interested.
+
+(3) In this clause, **matter** means—
+
+- (a) the Service's performance of its functions or exercise of its powers; or
 - (b) a negotiation, arrangement, agreement, or contract made or entered into, or proposed to be made or entered into, by the Service.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 6(1)(d): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 2 clause 6: replaced, on 28 November 2013, by [section 20](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662166) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 
 </details>
 
@@ -1410,10 +1744,20 @@ A director who is interested in a transaction, or proposed transaction of, or ot
 
 #### 8 Method of disclosure
 
-A director required to disclose an interest under [clause 7](#DLM194907) must make the disclosure—
+(1) A director required to disclose an interest under [clause 7](#DLM194907) must—
 
-- (a) to the chairperson of the board; and
-- (b) if the director is the chairperson, to the responsible Ministers and the chairperson of Te Pūtahi Paoho.
+- (a) make the disclosure—
+  - (i) to the chairperson of the board; or
+  - (ii) if the director is the chairperson, to the responsible Ministers and the chairperson of Te Pūtahi Paoho; and
+- (b) ensure that the interest is entered in the interests register.
+
+(2) The chairperson of the board must ensure that an interests register is established and maintained for the purpose of subclause (1)(b).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8: replaced, on 28 November 2013, by [section 21](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662170) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194909"></a>
 
@@ -1422,7 +1766,15 @@ A director required to disclose an interest under [clause 7](#DLM194907) must ma
 A director who is interested in a transaction or proposed transaction of, or other matter relating to, the Service—
 
 - (a) must not vote or take part in any deliberation or decision of the board or any board committee relating to the matter; and
-- (b) must not be counted for the purpose of forming a quorum for that part of a meeting of the board or board committee during which a deliberation or decision relating to the matter occurs or is made.
+- (b) must not be counted for the purpose of forming a quorum for that part of a meeting of the board or board committee during which a deliberation or decision relating to the matter occurs or is made; and
+- (c) must not sign any document effecting, or relating to, entry into the transaction or the initiation of the matter.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 9(b): amended, on 28 November 2013, by [section 22(1)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662172) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 9(c): inserted, on 28 November 2013, by [section 22(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662172) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194910"></a>
 
@@ -1435,15 +1787,15 @@ A director who is interested in a transaction or proposed transaction of, or oth
 - (a) as soon as practicable after becoming aware of a failure, report to the responsible Ministers and the chairperson of Te Pūtahi Paoho any failure by directors (including that of the chairperson or the deputy chairperson) to disclose an interest in accordance with this Act; and
 - (b) record any failure in the annual report of the Service.
 
-<a id="DLM2329911"></a>
-
-##### Removal and resignation of directors
+### Removal and resignation of directors
 
 <a id="DLM194912"></a>
 
 #### 11 Removal from office
 
 (1) A director may, at any time, be removed from office for any reason by written notice to the director by the responsible Ministers or by Te Pūtahi Paoho, as the case may be.
+
+(1A) A copy of the notice must be provided to the Service.
 
 (2) The reasons referred to in subclause (1) include (without limitation)—
 
@@ -1464,15 +1816,32 @@ A director who is interested in a transaction or proposed transaction of, or oth
 
 (5) The notice of removal must state the reasons for removal.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11(1A): inserted, on 28 November 2013, by [section 23](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662173) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
 <a id="DLM194913"></a>
 
 #### 12 Resignation
 
-(1) A director of the board may resign from office by giving written notice to the responsible Ministers or to Te Pūtahi Paoho, as the case may be.
+(1) A director of the board may resign from office by giving written notice to the responsible Ministers or to Te Pūtahi Paoho.
 
-(2) A copy of the notice referred to in subclause (1) must be provided to the Service.
+(2) A copy of the notice must be provided to—
+
+- (a) the Service; and
+- (b) the responsible Ministers, if the notice was given to Te Pūtahi Paoho; and
+- (c) Te Pūtahi Paoho, if the notice was given to the responsible Ministers.
 
 (3) A resignation is effective on receipt of the notice by the responsible Ministers or Te Pūtahi Paoho, as the case may be, or at a later time, as specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12(1): amended, on 28 November 2013, by [section 24(1)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662174) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 12(2): replaced, on 28 November 2013, by [section 24(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662174) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194914"></a>
 
@@ -1480,9 +1849,7 @@ A director who is interested in a transaction or proposed transaction of, or oth
 
 A director is not entitled to compensation or other payment or benefit if he or she ceases for any reason to hold office as a director.
 
-<a id="DLM2329912"></a>
-
-##### Vacancies in board's membership
+### Vacancies in board's membership
 
 <a id="DLM194916"></a>
 
@@ -1506,9 +1873,7 @@ A director ceases to hold office if that person—
 - (a) for the balance of the term for which the vacating director was appointed; or
 - (b) for a new term, as provided for under [clause 3(1)](#DLM194900).
 
-<a id="DLM2329913"></a>
-
-##### Procedure for meetings of board
+### Procedure for meetings of board
 
 <a id="DLM194919"></a>
 
@@ -1516,9 +1881,7 @@ A director ceases to hold office if that person—
 
 Except as otherwise provided in this Act, the board may regulate its own procedures.
 
-<a id="DLM2329914"></a>
-
-##### Meetings
+### Meetings
 
 <a id="DLM194921"></a>
 
@@ -1566,9 +1929,21 @@ Except as otherwise provided in this Act, the board may regulate its own procedu
 
 (3) The director presiding at the meeting has a deliberative vote and, in the case of an equality of votes, also has a casting vote.
 
-<a id="DLM2329915"></a>
+<a id="DLM5770302"></a>
 
-##### Directors' remuneration and allowances
+#### 20A Unanimous written resolutions
+
+(1) A resolution signed or assented to by all members in writing (whether sent by post, personal delivery, or electronic communication) is as valid and effectual as if it had been passed at a meeting of the board duly called and constituted.
+
+(2) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 20A: inserted, on 28 November 2013, by [section 25](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662175) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+### Directors' remuneration and allowances
 
 <a id="DLM194926"></a>
 
@@ -1587,9 +1962,7 @@ Except as otherwise provided in this Act, the board may regulate its own procedu
 
 A director is entitled to receive, from the funds of the Service, payment of reimbursing allowances or actual and reasonable expenses incurred in the performance of his or her duties as a director.
 
-<a id="DLM2329916"></a>
-
-##### Protection from liability for directors and employees
+### Protection from liability for directors and employees
 
 <a id="DLM194929"></a>
 
@@ -1610,32 +1983,79 @@ In [clauses 24](#DLM194936) and [25](#DLM194937),—
 (1) A director or employee of the Service is not personally liable—
 
 - (a) for any liability of the Service by reason only of being a director or employee; or
-- (b) to any person (other than the Service) for any act or omission by him or her in the performance or the intended performance of the functions or duties or the exercise or intended exercise of the powers of the Service, unless done in bad faith.
+- (b) to any person (other than the Service) for any act or omission by him or her in good faith in the performance or the intended performance of the functions or duties or the exercise or intended exercise of the powers of the Service.
 
 (2) The Service is liable for any act or omission for which, but for this section, the director or employee of the Service would have been liable in person.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 24(1)(b): amended, on 28 November 2013, by [section 26(a)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662177) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 24(1)(b): amended, on 28 November 2013, by [section 26(b)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662177) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
 <a id="DLM194937"></a>
 
-#### 25 Indemnity for directors and employees
+#### 25 Indemnities for directors and employees
 
-The Service may indemnify a director or employee for costs incurred by him or her in a proceeding—
+The Service may indemnify a director or an employee for costs incurred in defending or settling any claim or proceedings relating to acts or omissions by the director or employee done, or omitted to be done, in good faith in—
 
-- (a) that relates to acts or omissions by him or her in good faith in the performance or intended performance of the functions of the Service; and
-- (b) in which judgment is given in his or her favour or in which he or she is acquitted or that is discontinued.
+- (a) the performance or intended performance of the Service's functions or duties; or
+- (b) the exercise or intended exercise of the Service's powers.
 
-<a id="DLM2329917"></a>
+2004 No 115 [s 122](../2004/115-crown-entities-act-2004.md#DLM330374); 1993 No 105 [s 162](../1993/105-companies-act-1993.md#DLM320806)
 
-##### Delegation by board
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 25: replaced, on 28 November 2013, by [section 27](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662178) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+<a id="DLM5770307"></a>
+
+#### 25A Insurance for liability of director
+
+(1) The Service may, directly or indirectly, pay the costs of insurance for a director in relation to his or her acts done, or omitted to be done, in good faith in—
+
+- (a) the performance or intended performance of the Service's functions or duties; or
+- (b) the exercise or intended exercise of the Service's powers.
+
+(2) The Service must not pay the costs of insurance for acts or omissions that are—
+
+- (a) done, or omitted to be done, in bad faith; or
+- (b) not related to the performance or intended performance of the Service's functions or the exercise or intended exercise of the Service's powers.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 25A: inserted, on 28 November 2013, by [section 28](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662180) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+<a id="DLM5770309"></a>
+
+#### 25B Saving of judicial protections from liability
+
+A Judge who is appointed as a director has the same immunities and limitations or other protections from liability when acting as a director as he or she would have as a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 25B: inserted, on 28 November 2013, by [section 28](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662180) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+### Delegation by board
 
 <a id="DLM194939"></a>
 
 #### 26 Ability to delegate
 
-(1) Subject to subclause (4), the board may delegate any of the functions, powers, or duties of the Service or the board, either generally or specifically, by resolution and written notice to any of the following persons:
+(1) The board may, by resolution and written notice to the relevant person or persons, delegate any of the functions, powers, or duties of the board or the Service, either generally or specifically, to any of the following:
 
 - (a) a director:
-- (b) the chief executive of the Service:
-- (c) a committee established by resolution of the board.
+- (b) the chief executive, an employee, or an office holder of the Service:
+- (c) a committee established by resolution of the board:
+- (d) any other person approved by a responsible Minister:
+- (e) any combination of persons listed in paragraphs (a) to (d).
 
 (2) A committee established for the purposes of subclause (1)—
 
@@ -1652,7 +2072,15 @@ The Service may indemnify a director or employee for costs incurred by him or he
 - (b) the power to acquire or dispose of real property; or
 - (c) the power to appoint a chief executive; or
 - (d) the power to borrow; or
+- (da) any other function or power that this Act does not allow to be delegated; or
 - (e) any other matter that the responsible Ministers and the chairperson of Te Pūtahi Paoho may stipulate by notice in writing to the board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 26(1): replaced, on 28 November 2013, by [section 29(1)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662183) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 26(4)(da): inserted, on 28 November 2013, by [section 29(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662183) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194940"></a>
 
@@ -1665,13 +2093,19 @@ The Service may indemnify a director or employee for costs incurred by him or he
 
 (2) A delegation—
 
-- (a) may be revoked at will by resolution of the board and written notice to the delegate:
+- (a) may be revoked—
+  - (i) at will by resolution of the board, with written notice to the delegate; or
+  - (ii) by any other method provided for in the delegation:
 - (b) continues in force according to the terms of the delegation until it is revoked; but
 - (c) does not prevent the board from performing the function or exercising the power.
 
-<a id="DLM2329918"></a>
+<details><summary>Amendment history</summary>
 
-##### Provisions relating to information held by or provided to Service
+- Schedule 2 clause 27(2)(a): replaced, on 28 November 2013, by [section 30](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662184) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+### Provisions relating to information held by or provided to Service
 
 <a id="DLM194942"></a>
 
@@ -1715,7 +2149,7 @@ The Service must, as soon as reasonably practicable, supply information required
 
 <a id="DLM194945"></a>
 
-### Part 3 Financial provisions
+## Part 3 Financial provisions
 
 <a id="DLM194946"></a>
 
@@ -1749,7 +2183,7 @@ The Service must, as soon as reasonably practicable, supply information required
 
 #### 33 Restrictions on borrowing
 
-The Service must not, without the prior written permission of the Minister of Finance and the chairperson of Te Pūtahi Paoho,—
+(1) The Service must not, without the prior written permission of the Minister of Finance and the chairperson of Te Pūtahi Paoho,—
 
 - (a) borrow or contract to borrow from any person; or
 - (b) amend the terms of any borrowing; or
@@ -1758,9 +2192,18 @@ The Service must not, without the prior written permission of the Minister of Fi
 - (e) enter into or offer a guarantee; or
 - (f) amend the terms of a guarantee.
 
-<a id="DLM2329920"></a>
+(2) However, the Service may, without the prior approval of the responsible Ministers or the chairperson of Te Pūtahi Paoho, borrow, and have borrowings in total of, an amount equivalent to no more than 5% of its net tangible assets.
 
-##### Contracting
+(3) In subclause (2), **net tangible assets** means total tangible assets less total liabilities measured in accordance with generally accepted accounting practice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 33(2): inserted, on 28 November 2013, by [section 31](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662185) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 33(3): inserted, on 28 November 2013, by [section 31](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662185) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+### Contracting
 
 <a id="DLM194950"></a>
 
@@ -1788,11 +2231,9 @@ The Service must not, without the prior written permission of the Minister of Fi
 
 <a id="DLM194951"></a>
 
-### Part 4 Employment provisions
+## Part 4 Employment provisions
 
-<a id="DLM2329921"></a>
-
-##### Chief executive of Service
+### Chief executive of Service
 
 <a id="DLM194953"></a>
 
@@ -1857,9 +2298,7 @@ The chief executive is responsible to the board for the efficient and effective 
 
 (2) [Clause 27](#DLM194940) applies to a delegation by the chief executive.
 
-<a id="DLM2329922"></a>
-
-##### Personnel
+### Personnel
 
 <a id="DLM194959"></a>
 
@@ -1878,7 +2317,14 @@ The Service must, if it employs personnel,—
 
 - (a) be a good employer; and
 - (b) operate a personnel policy that complies with the principle of being a good employer; and
+- (ba) make that policy available to its employees; and
 - (c) report in the annual report on its compliance with that policy (including its equal employment opportunities programme).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 41(ba): inserted, on 28 November 2013, by [section 32](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662187) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
 
 <a id="DLM194961"></a>
 
@@ -1895,58 +2341,35 @@ The Service must, if it employs personnel,—
   - (iii) the need for involvement of Māori as employees of the Service; and
 - (e) opportunities for the enhancement of the abilities of individual employees; and
 - (f) recognition of the different aims and aspirations, and of the cultural differences that may exist among employees; and
-- (g) recognition of the employment requirements of women; and
+- (g) recognition of the employment requirements of women and ethnic or minority groups; and
 - (h) recognition of the employment requirements of persons with disabilities.
 
 (2) For the purposes of the Act an **equal employment opportunities programme** is a programme aimed at identifying and eliminating all aspects of policies, procedures and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
 
-**Notes**
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 42(1)(g): amended, on 28 November 2013, by [section 33](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662188) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+
+</details>
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662100) (2013 No 99)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
-
-Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
