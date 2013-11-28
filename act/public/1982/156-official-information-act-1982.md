@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2013
+**Version as at:** 28 November 2013
 
 **Assent:** 17 December 1982
 
@@ -1511,6 +1511,8 @@ Fish and Game Councils
 
 Fisheries Authority
 
+Game Animal Council
+
 Government Communications Security Bureau
 
 Health Research Council of New Zealand
@@ -1644,6 +1646,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Fish and Game Councils: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 Forestry Corporation of New Zealand Limited: repealed, on 1 October 1996, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Fruit Distributors Limited: repealed, on 22 October 2003, by [section 6(2)](../2003/90-official-information-amendment-act-2003.md#DLM218149) of the Official Information Amendment Act 2003 (2003 No 90).
+- Schedule 1 Game Animal Council: inserted, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Schedule 1 Game Industry Board: repealed, on 1 December 2006, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2006/321-official-information-act-schedule-1-order-2006.md#DLM413362) of the Official Information Act (Schedule 1) Order 2006 (SR 2006/321).
 - Schedule 1 GCS Limited: repealed, on 29 December 1994, by [section 7(1)](../1994/73-finance-act-1994.md#DLM332899) of the Finance Act 1994 (1994 No 73).
 - Schedule 1 Government Communications Security Bureau: inserted, on 2 April 2003, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
@@ -1858,6 +1861,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
