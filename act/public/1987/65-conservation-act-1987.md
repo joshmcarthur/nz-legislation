@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2013
+**Version as at:** 28 November 2013
 
 **Assent:** 31 March 1987
 
@@ -6417,6 +6417,8 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 [Canterbury Provincial Buildings Vesting Act 1928](../1928/38-canterbury-provincial-buildings-vesting-act-1928.md#DLM205653)
 
+[Game Animal Council Act 2013](../2013/98-game-animal-council-act-2013.md#DLM4105012)
+
 [Harbour Boards Dry Land Endowment Revesting Act 1991](../1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md#DLM248777)
 
 [Kapiti Island Public Reserve Act 1897](../1897/28-kapiti-island-public-reserve-act-1897.md#DLM134246)
@@ -6461,6 +6463,7 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Schedule 1: amended, on 7 July 2010, by [section 7](../2010/54-conservation-amendment-act-no-2-2010.md#DLM3040709) of the Conservation Amendment Act (No 2) 2010 (2010 No 54).
 - Schedule 1: amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
 - Schedule 1: amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
@@ -7133,6 +7136,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 1](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425513)
 
