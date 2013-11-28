@@ -9,17 +9,17 @@ assent: "1987-07-20"
 
 # Fencing of Swimming Pools Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/178/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/178/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 28 November 2013
 
 **Assent:** 20 July 1987
 
 **Commencement:** 20 July 1987
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -244,12 +244,13 @@ The territorial authority may delegate its powers and functions under [section 6
 
 Any provision that is made for the fencing of swimming pools that is in accordance with the Schedule must, in respect of—
 
-- (a) matters subject to the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), be treated as a compliance document establishing compliance with the building code for the purposes of [section 19](../2004/72-building-act-2004.md#DLM306341) of that Act, and the requirements of this Act:
+- (a) matters subject to the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), be treated as an acceptable solution or a verification method establishing compliance with the building code for the purposes of [section 19](../2004/72-building-act-2004.md#DLM306341) of that Act, and the requirements of this Act:
 - (b) building and premises not subject to the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), be treated as a reasonable and adequate provision for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 13B: substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 13B(a): amended, on 28 November 2013, by [section 76](../2013/100-building-amendment-act-2013.md#DLM3957685) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -286,9 +287,7 @@ The Governor-General may, by Order in Council,—
 
 </details>
 
-<a id="DLM3884800"></a>
-
-##### Height
+### Height
 
 <a id="DLM3897400"></a>
 
@@ -298,11 +297,10 @@ The fence shall extend—
 
 - (a) at least 1.2 metres above the ground on the outside of the fence; and
 - (b) at least 1.2 metres above any permanent projection from or object permanently placed on the ground outside and within 1.2 metres of the fence.
-- (2) Notwithstanding subclause (1), where the fence is constructed of perforated material, netting, or mesh and any opening in the material, netting, or mesh has a dimension (other than the circumference or perimeter) greater than 10 mm, the fence shall extend at least 1.8 metres above the ground or the projection or object.
 
-<a id="DLM3884801"></a>
+(2) Notwithstanding subclause (1), where the fence is constructed of perforated material, netting, or mesh and any opening in the material, netting, or mesh has a dimension (other than the circumference or perimeter) greater than 10 mm, the fence shall extend at least 1.8 metres above the ground or the projection or object.
 
-##### Ground clearance
+### Ground clearance
 
 <a id="DLM3897401"></a>
 
@@ -310,9 +308,7 @@ The fence shall extend—
 
 Any clearance between the bottom of the fence and ground level shall not exceed 100 mm.
 
-<a id="DLM2805009"></a>
-
-##### Materials
+### Materials
 
 <a id="DLM3897402"></a>
 
@@ -354,7 +350,7 @@ All fencing supports, rails, rods, and wires, that are not vertical, and all bra
 
 #### 5A
 
-Notwithstanding clause 5, a fence may have horizontal supports, rails, rods, or wires, that are accessible for use for climbing from the outside, and horizontal bracing that is accessible for such use, if—
+Notwithstanding [clause 5](#DLM3897404), a fence may have horizontal supports, rails, rods, or wires, that are accessible for use for climbing from the outside, and horizontal bracing that is accessible for such use, if—
 
 - (a) the distance between any 2 of them at any point is at least 900 mm; and
 - (b) there is no other support, rail, rod, wire, or bracing (other than a vertical rail) between the same 2 at any point.
@@ -377,9 +373,7 @@ Where any perforated material, netting, or mesh is used, no opening in that mate
 
 All perforated material, netting, or mesh material shall be firmly attached at both top and bottom to a rail, pipe, or similar firm structure, or otherwise be of such a nature that the fence cannot readily be crossed by children under the age of 6 years.
 
-<a id="DLM2805010"></a>
-
-##### Gates and doors
+### Gates and doors
 
 <a id="DLM3897408"></a>
 
@@ -391,9 +385,7 @@ Every gate or door shall be so constructed as to comply with the relevant requir
 - (b) it is clear of any obstruction that could hold the gate or door open and no other means of holding the gate or door open is provided:
 - (c) when lifted up or pulled down the gate or door does not release the latching device, come off its hinges, or provide a ground clearance greater than 100 mm.
 
-<a id="DLM2805011"></a>
-
-##### Operation of gates and doors
+### Operation of gates and doors
 
 <a id="DLM3897409"></a>
 
@@ -411,9 +403,7 @@ Every gate or door shall be fitted with a latching device.
 
 Every gate or door shall be fitted with a device that will automatically return the gate or door to the closed position and operate the latching device when the gate or door is stationary and 150 mm from the closed and secured position.
 
-<a id="DLM2805013"></a>
-
-##### Doors in walls of buildings
+### Doors in walls of buildings
 
 <a id="DLM3897411"></a>
 
@@ -421,50 +411,23 @@ Every gate or door shall be fitted with a device that will automatically return 
 
 Where any building forms part of a fence and the pool is not contained within the building, any door that gives access to the immediate pool area need not comply with the requirements for gates or doors set out in clauses 8 to 10 to the extent (if any) that the territorial authority is satisfied that such compliance is impossible, unreasonable, or in breach of any other Act, regulation, or bylaw, and the door is fitted with a locking device that, when properly operated, prevents the door from being readily opened by children under the age of 6 years.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Fencing of Swimming Pools Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fencing of Swimming Pools Act 1987 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Building Amendment Act 2013 (2013 No 100): [section 76](../2013/100-building-amendment-act-2013.md#DLM3957685)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
