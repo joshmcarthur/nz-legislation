@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 28 November 2013
 
 **Assent:** 24 August 2004
 
@@ -212,7 +212,7 @@ This Act has the following purposes:
 
 In this Act, unless the context otherwise requires,—
 
-**acceptable solution** means a solution that must be accepted as complying with the building code
+**acceptable solution** means an acceptable solution issued under [section 22(1)](#DLM306347)
 
 **accredited dam owner** means an owner of a dam who is accredited under [section 258](#DLM308233)
 
@@ -220,7 +220,7 @@ In this Act, unless the context otherwise requires,—
 
 **alter**, in relation to a building, includes to rebuild, re-erect, repair, enlarge, and extend the building
 
-**appurtenant structure**, in relation to a dam, means a structure that is integral to the proper functioning of the dam
+**appurtenant structure**, in relation to a dam, means a structure that is integral to the safe functioning of the dam as a structure for retaining water or other fluid
 
 **Authority** means the Building Industry Authority established under section 10(1) of the former Act
 
@@ -261,15 +261,17 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Ministry
 
-**code compliance certificate** means a certificate issued by a building consent authority under [section 95](#DLM306852)
+**classifiable dam** has the meaning given to it by regulations made under this Act
 
-**compliance document** has the meaning given to it by [section 22](#DLM306347)
+**code compliance certificate** means a certificate issued by a building consent authority under [section 95](#DLM306852)
 
 **compliance schedule** means a compliance schedule required under [section 100](#DLM306860)
 
 **consideration**, in relation to estimated value, has the meaning given to it in [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Service Tax Act 1985
 
 **construct**, in relation to a building, includes to design, build, erect, prefabricate, and relocate the building
+
+**crest**, in relation to a dam, means the uppermost surface of a dam, not taking into account any camber allowed for settlement, or any curbs, parapets, guard rails, or other structures that are not part of the water-retaining structure; and for the avoidance of doubt, any freeboard is part of the water-retaining structure for the purposes of this definition
 
 **Crown organisation** has the meaning given to it by [section 4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449) of the Crown Organisations (Criminal Liability) Act 2002
 
@@ -303,8 +305,6 @@ In this Act, unless the context otherwise requires,—
 
 **energy work certificate** means a certificate of the kind referred to in [section 19(1)(e)](#DLM306341)
 
-**enforcement officer** means an officer of a territorial authority who is authorised, under [section 229](#DLM307879), to issue infringement notices under [section 372](#DLM309023)
-
 **estimated value**, in relation to building work, means the estimated aggregate of the consideration, determined in accordance with [section 10](../1985/141-goods-and-services-tax-act-1985.md#DLM82442) of the Goods and Services Tax Act 1985, of all goods and services to be supplied for the building work
 
 **falsework**, in relation to building work or the maintenance of a building,—
@@ -323,6 +323,8 @@ In this Act, unless the context otherwise requires,—
 **functional requirements**, in relation to a building, means those functions that the building is required to perform for the purposes of this Act
 
 **gasfitting** has the meaning given to it by [section 4](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396786) of the Plumbers, Gasfitters, and Drainlayers Act 2006
+
+**high potential impact dam** means a dam that has been classified under [section 134B](#DLM5769558) as having high potential impact
 
 **household unit**—
 
@@ -346,14 +348,18 @@ In this Act, unless the context otherwise requires,—
   - (iii) activities undertaken in response to fire or any other reasonably foreseeable emergency; but
 - (b) does not include any other maintenance and repairs or rebuilding
 
-**large dam** means a dam that retains 3 or more metres depth, and holds 20 000 or more cubic metres volume, of water or other fluid
+**large dam** means a dam that has a height of 4 or more metres and holds 20 000 or more cubic metres volume of water or other fluid
 
 **licensed building practitioner** means a building practitioner whose name is, for the time being, entered in the register established and maintained under [section 298(1)](#DLM308616)
+
+**low potential impact dam** means a dam that has been classified under [section 134B](#DLM5769558) as having low potential impact
 
 **means of escape from fire**, in relation to a building that has a floor area,—
 
 - (a) means continuous unobstructed routes of travel from any part of the floor area of that building to a place of safety; and
 - (b) includes all active and passive protection features required to warn people of fire and to assist in protecting people from the effects of fire in the course of their escape from the fire
+
+**medium potential impact dam** means a dam that has been classified under [section 134B](#DLM5769558) as having medium potential impact
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
@@ -387,6 +393,8 @@ In this Act, unless the context otherwise requires,—
   - (i) not held under the same allotment; or
   - (ii) not held under the same ownership; and
 - (b) includes a road
+
+**outbuilding** has the same meaning as in the building code
 
 **owner**, in relation to land and any buildings on the land,—
 
@@ -445,6 +453,8 @@ In this Act, unless the context otherwise requires,—
 - (c) on the Internet in an electronic form that is publicly accessible at all reasonable times
 
 **recognised engineer**, in relation to a dam, means an engineer who meets the requirements in [section 149](#DLM307331)
+
+**referable dam** has the meaning given to it by regulations made under this Act
 
 **regional authority** means—
 
@@ -514,7 +524,7 @@ In this Act, unless the context otherwise requires,—
 
 **unitary authority** has the meaning given to it by [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-**verification method** means a method by which compliance with the building code may be verified
+**verification method** means a verification method issued under [section 22(1)](#DLM306347)
 
 **working day** means any day except—
 
@@ -526,20 +536,30 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 7 **acceptable solution**: replaced, on 28 November 2013, by [section 4(1)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
+- Section 7 **appurtenant structure**: amended, on 28 November 2013, by [section 4(2)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **building work** paragraph (b): substituted, on 14 April 2005, by [section 3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
 - Section 7 **building work** paragraph (c): added, on 14 April 2005, by [section 3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
 - Section 7 **building work** paragraph (d): added, on 14 April 2005, by [section 3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
+- Section 7 **classifiable dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
+- Section 7 **compliance document**: repealed, on 28 November 2013 (but any compliance document so defined and in force immediately before this date continues in force according to its terms as an acceptable solution or a verification method or both, as the case may be), by [section 4(3)(a)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **consideration**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7 **crest**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **dam** paragraph (a)(iii): repealed, on 15 March 2008, by [section 6(1)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **employee** paragraph (a): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 7 **enforcement officer**: repealed, on 28 November 2013, by [section 4(3)(b)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **estimated value**: amended, on 15 March 2008, by [section 6(2)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **gasfitting**: amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+- Section 7 **high potential impact dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **independently qualified person**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
-- Section 7 **large dam**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7 **large dam**: replaced, on 28 November 2013, by [section 4(7)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
+- Section 7 **low potential impact dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
+- Section 7 **medium potential impact dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **minor customisation**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7 **minor variation**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7 **national multiple-use approval**: inserted, on 1 February 2010, by [section 5](../2009/25-building-amendment-act-2009.md#DLM1524719) of the Building Amendment Act 2009 (2009 No 25).
 - Section 7 **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 7 **outbuilding**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **owner** paragraph (b)(ii): substituted, on 15 March 2008, by [section 6(3)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7 **owner** paragraph (b)(ii): amended, on 13 March 2012, by [section 6(9)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **owner-builder**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
@@ -548,9 +568,11 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **plans and specifications** paragraph (c)(iii): amended, on 13 March 2012, by [section 6(10)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **prescribed**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **prescribed fee**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7 **referable dam**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7 **restricted building work**: replaced, on 13 March 2012, by [section 6(5)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **specified system** paragraph (a)(i): replaced, on 13 March 2012, by [section 6(11)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7 **territorial authority**: replaced, on 13 March 2012, by [section 6(6)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
+- Section 7 **verification method**: replaced, on 28 November 2013, by [section 4(5)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -666,7 +688,7 @@ In this Act, **building** does not include—
 
 Under this Act, the chief executive—
 
-- (a) issues compliance documents and reviews those documents; and
+- (a) issues acceptable solutions or verification methods and reviews those documents; and
 - (b) warns against, or bans the use of, particular building methods or products; and
 - (ba) determines applications for national multiple-use approvals; and
 - (c) specifies the kinds of applications for a building consent that must be copied to the New Zealand Fire Service Commission under [section 46](#DLM306382); and
@@ -682,10 +704,12 @@ Under this Act, the chief executive—
 - (l) disseminates information and provides educational programmes on matters relating to building control; and
 - (m) takes enforcement action (including taking proceedings for offences under this Act) if the chief executive considers that it is desirable to do so—
   - (i) to establish or clarify any matter of principle relating to building or the interpretation of this Act; or
-  - (ii) in cases where 1 or more territorial authorities are unwilling or unable to take enforcement action; and
+  - (ii) in cases where 1 or more territorial authorities are unwilling or unable to take enforcement action; or
+  - (iii) to enforce duties or obligations under Part 4A; and
 - (n) establishes and maintains the registers referred to in [section 273](#DLM308255); and
 - (o) appoints the Registrar under [section 310](#DLM308631); and
 - (p) prepares proposed rules under [section 354](#DLM308685); and
+- (pa) issues infringement notices under [section 372](#DLM309023) and under [section 371B](#DLM5770904) authorises persons to issue infringement notices; and
 - (q) carries out any other functions and duties specified in this Act; and
 - (r) carries out any functions that are incidental and related to, or consequential upon, the functions set out in paragraphs (a) to (q).
 
@@ -693,10 +717,14 @@ Under this Act, the chief executive—
 
 <details><summary>Amendment history</summary>
 
+- Section 11(a): amended, on 28 November 2013, by [section 75(1)](../2013/100-building-amendment-act-2013.md#DLM4818957) of the Building Amendment Act 2013 (2013 No 100).
 - Section 11(ba): inserted, on 1 February 2010, by [section 6](../2009/25-building-amendment-act-2009.md#DLM1524724) of the Building Amendment Act 2009 (2009 No 25).
 - Section 11(ca): inserted, on 13 March 2012, by [section 9](../2012/23-building-amendment-act-2012.md#DLM3387766) of the Building Amendment Act 2012 (2012 No 23).
 - Section 11(f): amended, on 14 April 2005, by [section 16(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 11(h): amended, on 14 April 2005, by [section 3(4)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
+- Section 11(m)(ii): replaced, on 28 November 2013, by [section 5(1)](../2013/100-building-amendment-act-2013.md#DLM3957258) of the Building Amendment Act 2013 (2013 No 100).
+- Section 11(m)(iii): inserted, on 28 November 2013, by [section 5(1)](../2013/100-building-amendment-act-2013.md#DLM3957258) of the Building Amendment Act 2013 (2013 No 100).
+- Section 11(pa): inserted, on 28 November 2013, by [section 5(2)](../2013/100-building-amendment-act-2013.md#DLM3957258) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -764,7 +792,7 @@ Under this Act, a regional authority—
 (3) For the purposes of subsection (1),—
 
 - (a) [sections 31 to 39](#DLM306362) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority included a reference to a regional authority; and
-- (b) [sections 40 to 116](#DLM306376) (except [section 114(2)(c)](#DLM306879)), [216 to 218](#DLM307859), [220 to 232](#DLM307864), [276 to 281](#DLM308261), [363A](#DLM309001), and [374](#DLM309025) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority were a reference to a regional authority.
+- (b) [sections 40 to 116](#DLM306376) (except [section 114(2)(c)](#DLM306879)), [216 to 218](#DLM307859), [220 to 228](#DLM307864), [232](#DLM307883), [276 to 281](#DLM308261), [363A](#DLM309001), [371A to 371D](#DLM5770902), and [374](#DLM309025) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority were a reference to a regional authority.
 
 (4) For the purposes of subsection (2), [sections 31 to 116](#DLM306362) (except [section 114(2)(c)](#DLM306879)), [216 to 218](#DLM307859), [220 to 232](#DLM307864), [276 to 281](#DLM308261), [363A](#DLM309001), and [374](#DLM309025) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority included a reference to a regional authority.
 
@@ -773,6 +801,7 @@ Under this Act, a regional authority—
 <details><summary>Amendment history</summary>
 
 - Section 14: substituted, on 14 April 2005, by [section 5](../2005/31-building-amendment-act-2005.md#DLM340850) of the Building Amendment Act 2005 (2005 No 31).
+- Section 14(3)(b): amended, on 28 November 2013, pursuant to the [Building Amendment Act 2013](../2013/100-building-amendment-act-2013.md#DLM3957232) (2013 No 100).
 - Section 14(3)(b): amended, on 15 March 2008, by [section 8(1)](../2008/4-building-amendment-act-2008.md#DLM1149767) of the Building Amendment Act 2008 (2008 No 4).
 - Section 14(4): amended, on 15 March 2008, by [section 8(2)](../2008/4-building-amendment-act-2008.md#DLM1149767) of the Building Amendment Act 2008 (2008 No 4).
 
@@ -792,15 +821,17 @@ Under this Act, a regional authority—
 
 #### 14A Outline of responsibilities under this Act
 
-[Sections 14B to 14F](#DLM4356449)—
+[Sections 14B to 14G](#DLM4356449)—
 
 - (a) are not a definitive and exhaustive statement of the responsibilities of the parties but are an outline only:
 - (b) are for guidance only, and in the event of any conflict between any of those sections and any other provision of this Act, the latter prevails:
-- (c) do not reflect the responsibilities of the parties under any other law or enactment or any contract that may be entered into between them.
+- (c) do not reflect the responsibilities of the parties under any other law or enactment or any contract that may be entered into between them and are not intended to add to the existing responsibilities of the parties.
 
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 13 March 2012, by [section 10](../2012/23-building-amendment-act-2012.md#DLM3387767) of the Building Amendment Act 2012 (2012 No 23).
+- Section 14A: amended, on 28 November 2013, by [section 6(1)](../2013/100-building-amendment-act-2013.md#DLM5739200) of the Building Amendment Act 2013 (2013 No 100).
+- Section 14A(c): amended, on 28 November 2013, by [section 6(2)](../2013/100-building-amendment-act-2013.md#DLM5739200) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -882,6 +913,20 @@ A building consent authority is responsible for—
 <details><summary>Amendment history</summary>
 
 - Section 14F: inserted, on 13 March 2012, by [section 10](../2012/23-building-amendment-act-2012.md#DLM3387767) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM5766663"></a>
+
+#### 14G Responsibilities of product manufacturer or supplier
+
+(1) In subsection (2), **product manufacturer or supplier** means a person who manufactures or supplies a building product and who states that the product will, if installed in accordance with the technical data, plans, specifications, and advice prescribed by the manufacturer, comply with the relevant provisions of the building code.
+
+(2) A product manufacturer or supplier is responsible for ensuring that the product will, if installed in accordance with the technical data, plans, specifications, and advice prescribed by the manufacturer, comply with the relevant provisions of the building code.
+
+<details><summary>Amendment history</summary>
+
+- Section 14G: inserted, on 28 November 2013, by [section 7](../2013/100-building-amendment-act-2013.md#DLM4818916) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -967,7 +1012,8 @@ All building work must comply with the building code to the extent required by t
 (1) A building consent authority must accept any or all of the following as establishing compliance with the building code:
 
 - (a) compliance with regulations referred to in [section 20](#DLM306344):
-- (b) compliance with the provisions of a compliance document:
+- (b) compliance with an acceptable solution:
+- (ba) compliance with a verification method:
 - (c) a determination to that effect made by the chief executive under [subpart 1](#DLM307364) of Part 3:
 - (ca) a current national multiple-use approval issued under [section 30F](#DLM2719422), if every relevant condition in that national multiple-use approval is met:
 - (d) a current product certificate issued under [section 269](#DLM308249), if every relevant condition in that product certificate is met:
@@ -983,6 +1029,8 @@ All building work must comply with the building code to the extent required by t
 <details><summary>Amendment history</summary>
 
 - Section 19(1): amended, on 14 April 2005, by [section 16(2)(b)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
+- Section 19(1)(b): replaced, on 28 November 2013, by [section 8](../2013/100-building-amendment-act-2013.md#DLM3957259) of the Building Amendment Act 2013 (2013 No 100).
+- Section 19(1)(ba): inserted, on 28 November 2013, by [section 8](../2013/100-building-amendment-act-2013.md#DLM3957259) of the Building Amendment Act 2013 (2013 No 100).
 - Section 19(1)(ca): inserted, on 1 February 2010, by [section 8(1)](../2009/25-building-amendment-act-2009.md#DLM1524726) of the Building Amendment Act 2009 (2009 No 25).
 - Section 19(1)(d): amended, on 1 February 2010, by [section 8(2)](../2009/25-building-amendment-act-2009.md#DLM1524726) of the Building Amendment Act 2009 (2009 No 25).
 
@@ -1008,87 +1056,102 @@ All building work must comply with the building code to the extent required by t
 
 (1) If regulations referred to in [section 20](#DLM306344) are made, a person who carries out any building work must, in order to comply with the building code, comply with those regulations to the extent that they are relevant to the building work.
 
-(2) If the regulations are not made, a person may comply with the building code by any means, including by complying with a compliance document.
+(2) If the regulations are not made, a person may comply with the building code by any means, including by complying with an acceptable solution or a verification method.
 
-### Compliance documents
+<details><summary>Amendment history</summary>
+
+- Section 21(2): amended, on 28 November 2013, by [section 9](../2013/100-building-amendment-act-2013.md#DLM3957260) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+### Acceptable solution or verification method
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 November 2013, by [section 10](../2013/100-building-amendment-act-2013.md#DLM3957261) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM306347"></a>
 
-#### 22 Compliance document for use in establishing compliance with building code
+#### 22 Acceptable solution or verification method for use in establishing compliance with building code
 
-(1) The chief executive may, by notice in the *Gazette*, issue a document for use in establishing compliance with the building code (a **compliance document**).
+(1) The chief executive may, by notice in the *Gazette*, issue an acceptable solution or a verification method for use in establishing compliance with the building code.
 
-(2) A person who complies with a compliance document must, for the purposes of this Act, be treated as having complied with the provisions of the building code to which the document relates.
+(2) A person who complies with an acceptable solution or a verification method must, for the purposes of this Act, be treated as having complied with the provisions of the building code to which that acceptable solution or verification method relates.
 
 (3) Subsection (2) is subject to any regulations referred to in [section 20](#DLM306344).
 
-1991 No 150 s 49(1)
+<details><summary>Amendment history</summary>
+
+- Section 22: replaced, on 28 November 2013, by [section 11](../2013/100-building-amendment-act-2013.md#DLM3957263) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM306348"></a>
 
-#### 23 Effect of compliance documents
+#### 23 Effect of acceptable solution or verification method
 
-A person may comply with a compliance document in order to comply with the provisions of the building code to which the document relates, but doing so is not the only means of complying with those provisions.
+A person may comply with an acceptable solution or a verification method in order to comply with the provisions of the building code to which that acceptable solution or verification method relates, but doing so is not the only means of complying with those provisions.
 
-1991 No 150 s 49(2)
+<details><summary>Amendment history</summary>
+
+- Section 23: replaced, on 28 November 2013, by [section 11](../2013/100-building-amendment-act-2013.md#DLM3957263) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM306349"></a>
 
-#### 24 Chief executive may amend or revoke compliance documents
+#### 24 Chief executive may amend or revoke acceptable solution or verification method
 
-(1) The chief executive may, by notice in the *Gazette*, amend or revoke a compliance document at any time.
+(1) The chief executive may, by notice in the *Gazette*, amend or revoke an acceptable solution or a verification method at any time.
 
-(2) If subsection (1) applies, the amendment or revocation does not have retrospective effect.
+(2) An amendment or a revocation under subsection (1) does not have retrospective effect.
 
-1991 No 150 s 49(6)
+<details><summary>Amendment history</summary>
+
+- Section 24: replaced, on 28 November 2013, by [section 11](../2013/100-building-amendment-act-2013.md#DLM3957263) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM306350"></a>
 
-#### 25 Content of compliance document
+#### 25 Content of acceptable solution or verification method
 
-(1) A compliance document must state—
+(1) An acceptable solution or a verification method must state—
 
-- (a) the date on which the document comes into force; and
-- (b) whether the document, or parts of it, applies to building work for which a building consent has been issued before the date on which the compliance document comes into force.
+- (a) the date on which it comes into force; and
+- (b) whether the acceptable solution or verification method, or parts of it, applies to building work for which a building consent has been issued before the date on which the acceptable solution or verification method comes into force.
 
-(2) A compliance document may contain—
-
-- (a) acceptable solutions; or
-- (b) verification methods.
-
-(3) A compliance document must not contain a provision that—
+(2) An acceptable solution or a verification method must not contain a provision that—
 
 - (a) relates to contractual or commercial requirements; or
 - (b) relates to regulatory approvals, dispensations, or waivers; or
 - (c) is inconsistent with this Act or the regulations.
 
-(4) Material may be incorporated by reference in a compliance document in accordance with [sections 405 to 413](#DLM309074).
-
-1991 No 150 s 49(3), (4)
-
-<a id="DLM306351"></a>
-
-#### 25A Compliance documents to be available on Ministry's website
-
-(1) The chief executive must ensure that—
-
-- (a) promptly after a new compliance document is issued, a digital copy is publicly available on the Ministry's website:
-- (b) even after a compliance document has been amended or revoked, a digital copy of it in its original form continues to be publicly available on the website:
-- (c) promptly after a compliance document is amended, there are publicly available on the Ministry's website—
-  - (i) a digital copy of the amendment; and
-  - (ii) a digital copy of the document in its up-to-date form.
-
-(2) *\[Repealed\]*
-
-(3) *\[Repealed\]*
-
-(4) The digital copies must be available free of charge.
+(3) Material may be incorporated by reference in an acceptable solution or a verification method in accordance with [sections 405 to 413](#DLM309074).
 
 <details><summary>Amendment history</summary>
 
-- Section 25A: inserted, on 14 April 2005, by [section 6](../2005/31-building-amendment-act-2005.md#DLM340852) of the Building Amendment Act 2005 (2005 No 31).
-- Section 25A(2): repealed, on 15 March 2008, by [section 9](../2008/4-building-amendment-act-2008.md#DLM1149768) of the Building Amendment Act 2008 (2008 No 4).
-- Section 25A(3): repealed, on 15 March 2008, by [section 9](../2008/4-building-amendment-act-2008.md#DLM1149768) of the Building Amendment Act 2008 (2008 No 4).
+- Section 25: replaced, on 28 November 2013, by [section 11](../2013/100-building-amendment-act-2013.md#DLM3957263) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM306351"></a>
+
+#### 25A Acceptable solutions and verification methods to be available on Ministry's Internet site
+
+The chief executive must ensure that—
+
+- (a) promptly after a new acceptable solution or verification method is issued, a digital copy is publicly available on the Ministry's Internet site:
+- (b) even after an acceptable solution or a verification method has been amended or revoked, a digital copy of it in its original form continues to be publicly available on the Ministry's Internet site:
+- (c) promptly after an acceptable solution or a verification method is amended, there are publicly available on the Ministry's Internet site—
+  - (i) a digital copy of the amendment; and
+  - (ii) a digital copy of the acceptable solution or verification method in its up-to-date form.
+
+<details><summary>Amendment history</summary>
+
+- Section 25A: replaced, on 28 November 2013, by [section 11](../2013/100-building-amendment-act-2013.md#DLM3957263) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -1148,22 +1211,28 @@ A person may comply with a compliance document in order to comply with the provi
 
 (3) However, subsection (2)(b) does not apply if the building consent to which the code compliance certificate relates was granted before the ban under [section 26](#DLM306354) came into force.
 
-### Procedural requirements for compliance documents, warnings, and bans
+### Procedural requirements for acceptable solutions, verification methods, warnings, and bans
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 November 2013, by [section 12](../2013/100-building-amendment-act-2013.md#DLM3957269) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM306358"></a>
 
-#### 29 Procedural requirements for compliance documents, warnings, and bans
+#### 29 Procedural requirements for acceptable solutions, verification methods, warnings, and bans
 
 (1) This section applies if the chief executive proposes to—
 
-- (a) issue a compliance document; or
-- (b) amend or revoke a compliance document; or
+- (a) issue an acceptable solution or a verification method; or
+- (b) amend or revoke an acceptable solution or a verification method; or
 - (c) issue a warning or declare a ban; or
 - (d) amend or revoke a warning or ban.
 
 (2) Before doing any of the things referred to in subsection (1), the chief executive must—
 
-- (a) seek to identify all reasonably practicable options for achieving the objective of the document, warning, or ban; and
+- (a) seek to identify all reasonably practicable options for achieving the objective of the acceptable solution, verification method, warning, or ban; and
 - (b) assess those options by considering—
   - (i) the benefits and costs of each option; and
   - (ii) the extent to which the objective would be promoted or achieved by each option; and
@@ -1179,38 +1248,64 @@ A person may comply with a compliance document in order to comply with the provi
 
 (4) The statement of proposal must contain—
 
-- (a) a detailed statement of the proposal (which may be a copy of the proposed document, warning, or ban); and
+- (a) a detailed statement of the proposal (which may be a copy of the proposed acceptable solution, verification method, warning, or ban); and
 - (b) a statement of the reasons for the proposal; and
 - (c) an analysis of the reasonably practicable options, including the proposal, identified under subsection (2); and
-- (d) a detailed statement of the proposed transitional changes (if any) for the document, warning, or ban; and
-- (e) the date on which the document, warning, or ban is proposed to come into force; and
-- (f) a statement as to whether the document, warning, or ban will apply to building work for which a building consent has been issued before the date on which the document, warning, or ban comes into force; and
+- (d) a detailed statement of the proposed transitional changes (if any) for the acceptable solution, verification method, warning, or ban; and
+- (e) the date on which the acceptable solution, verification method, warning, or ban is proposed to come into force; and
+- (f) a statement as to whether the acceptable solution, verification method, warning, or ban will apply to building work for which a building consent has been issued before the date on which the acceptable solution, verification method, warning, or ban comes into force; and
 - (g) any other information that the chief executive considers relevant.
 
 (5) The chief executive is not required to comply with subsection (2) if the chief executive is satisfied that—
 
-- (a) the document or warning needs to be issued, or the ban needs to be declared, urgently; or
-- (b) the document, warning, or ban needs to be amended urgently; or
-- (c) the document, warning, or ban needs to be revoked urgently; or
-- (d) the effect of the document, warning, or ban is minor and will not adversely affect the substantial interests of any person.
+- (a) the acceptable solution, verification method, or warning needs to be issued, or the ban needs to be declared, urgently; or
+- (b) the acceptable solution, verification method, warning, or ban needs to be amended urgently; or
+- (c) the acceptable solution, verification method, warning, or ban needs to be revoked urgently; or
+- (d) the effect of the acceptable solution, verification method, warning, or ban is minor and will not adversely affect the substantial interests of any person.
 
 1991 No 150 s 49(9)
 
+<details><summary>Amendment history</summary>
+
+- Section 29 heading: amended, on 28 November 2013, by [section 13(1)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+- Section 29(1)(a): amended, on 28 November 2013, by [section 13(2)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+- Section 29(1)(b): amended, on 28 November 2013, by [section 13(3)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+- Section 29(2)(a): amended, on 28 November 2013, by [section 13(4)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+- Section 29(4)(a): amended, on 28 November 2013, by [section 13(5)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+- Section 29(4)(d): amended, on 28 November 2013, by [section 13(5)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+- Section 29(4)(e): amended, on 28 November 2013, by [section 13(5)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+- Section 29(4)(f): amended, on 28 November 2013, by [section 13(5)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+- Section 29(5)(a): amended, on 28 November 2013, by [section 13(6)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+- Section 29(5)(b): amended, on 28 November 2013, by [section 13(7)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+- Section 29(5)(c): amended, on 28 November 2013, by [section 13(7)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+- Section 29(5)(d): amended, on 28 November 2013, by [section 13(7)](../2013/100-building-amendment-act-2013.md#DLM3957271) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
 <a id="DLM306359"></a>
 
-#### 30 Procedural requirements for urgent compliance documents, warnings, and bans
+#### 30 Procedural requirements for urgent acceptable solutions, verification methods, warnings, and bans
 
 (1) If [section 29(5)](#DLM306358) applies, the chief executive must—
 
-- (a) consult on the document, warning, or ban (as the case may be) in accordance with [section 29(2) to (4)](#DLM306358); and
-- (b) after that consultation, publicly notify whether he or she has decided to amend, replace, or revoke the document, warning, or ban.
+- (a) consult on the acceptable solution, verification method, warning, or ban (as the case may be) in accordance with [section 29(2) to (4)](#DLM306358); and
+- (b) after that consultation, publicly notify whether he or she has decided to amend, replace, or revoke the acceptable solution, verification method, warning, or ban.
 
-(2) The chief executive must comply with subsection (1) within 6 months of issuing, amending, replacing, or revoking the document, warning, or ban concerned.
+(2) The chief executive must comply with subsection (1) within 6 months of issuing, amending, replacing, or revoking the acceptable solution, verification method, warning, or ban concerned.
 
 (3) In the public notification, the chief executive must—
 
 - (a) explain the reasons for his or her decision; or
 - (b) state where copies of that explanation may be obtained.
+
+<details><summary>Amendment history</summary>
+
+- Section 30 heading: amended, on 28 November 2013, by [section 14(1)](../2013/100-building-amendment-act-2013.md#DLM3957272) of the Building Amendment Act 2013 (2013 No 100).
+- Section 30(1)(a): amended, on 28 November 2013, by [section 14(2)](../2013/100-building-amendment-act-2013.md#DLM3957272) of the Building Amendment Act 2013 (2013 No 100).
+- Section 30(1)(b): amended, on 28 November 2013, by [section 14(2)](../2013/100-building-amendment-act-2013.md#DLM3957272) of the Building Amendment Act 2013 (2013 No 100).
+- Section 30(2): amended, on 28 November 2013, by [section 14(2)](../2013/100-building-amendment-act-2013.md#DLM3957272) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 ### National multiple-use approvals
 
@@ -1261,7 +1356,7 @@ A person may comply with a compliance document in order to comply with the provi
 
 #### 30C Applications for national multiple-use approval relating to design work that is restricted building work
 
-(1) This section applies if an application for a national multiple-use approval is accompanied by plans and specifications that contain design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act.
+(1) This section applies if an application for a national multiple-use approval is accompanied by plans and specifications that contain design work (relating to building work) that is restricted building work.
 
 (2) The design work referred to in subsection (1) must be carried out or supervised by 1 or more licensed building practitioners who are licensed to carry out or supervise that work.
 
@@ -1276,6 +1371,7 @@ A person may comply with a compliance document in order to comply with the provi
 <details><summary>Amendment history</summary>
 
 - Section 30C: inserted, on 1 February 2010, by [section 9](../2009/25-building-amendment-act-2009.md#DLM1524727) of the Building Amendment Act 2009 (2009 No 25).
+- Section 30C(1): replaced, on 28 November 2013, by [section 15](../2013/100-building-amendment-act-2013.md#DLM4818919) of the Building Amendment Act 2013 (2013 No 100).
 - Section 30C(3): amended, on 13 March 2012, by [section 13](../2012/23-building-amendment-act-2012.md#DLM3841809) of the Building Amendment Act 2012 (2012 No 23).
 
 </details>
@@ -1622,12 +1718,13 @@ If a project information memorandum contains information previously supplied to 
 
 (2) A person commits an offence if the person fails to comply with this section.
 
-(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $100,000 and, in the case of a continuing offence, to a further fine not exceeding $10,000 for every day or part of a day during which the offence has continued.
+(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000 and, in the case of a continuing offence, to a further fine not exceeding $10,000 for every day or part of a day during which the offence has continued.
 
 1991 No 150 s 32(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 40(3): amended, on 28 November 2013, by [section 16](../2013/100-building-amendment-act-2013.md#DLM3957273) of the Building Amendment Act 2013 (2013 No 100).
 - Section 40(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1639,16 +1736,27 @@ If a project information memorandum contains information previously supplied to 
 (1) Despite [section 40](#DLM306376), a building consent is not required in relation to—
 
 - (a) a Crown building or Crown building work to which, under [section 6](#DLM306051), this Act does not apply; or
-- (b) any building work described in [Schedule 1](#DLM309339); or
+- (b) any building work described in [Schedule 1](#DLM309339) for which a building consent is not required (*see* [section 42A](#DLM5767750)); or
 - (c) any building work in respect of which a building consent cannot practicably be obtained in advance because the building work has to be carried out urgently—
   - (i) for the purpose of saving or protecting life or health or preventing serious damage to property; or
   - (ii) in order to ensure that a specified system in a building that is covered by a compliance schedule, or would be covered if a compliance schedule were issued in respect of the building, is maintained in a safe condition or is made safe; or
 - (d) any energy work that, under [section 43](#DLM306379), does not require a building consent; or
 - (e) any building work that a territorial authority is authorised to carry out under this Act.
 
-(2) The Governor-General may, by Order in Council, add any building work or class of building works to [Schedule 1](#DLM309339) as being building work for which a building consent is not required.
+(2) The Governor-General may, by Order in Council, amend [Schedule 1](#DLM309339) by—
+
+- (a) adding any building work or class of building work to [Schedule 1](#DLM309339) as being building work for which a building consent is not required:
+- (b) extending or clarifying the scope of any building work or class of building work listed in [Schedule 1](#DLM309339) as building work for which a building consent is not required:
+- (c) restating, for the purpose of clarity, any building work or class of building work listed in [Schedule 1](#DLM309339).
 
 1991 No 150 s 32(2), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1)(b): replaced, on 28 November 2013, by [section 17(1)](../2013/100-building-amendment-act-2013.md#DLM3957274) of the Building Amendment Act 2013 (2013 No 100).
+- Section 41(2): replaced, on 28 November 2013, by [section 17(2)](../2013/100-building-amendment-act-2013.md#DLM3957274) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM306378"></a>
 
@@ -1663,6 +1771,33 @@ If a project information memorandum contains information previously supplied to 
 <details><summary>Amendment history</summary>
 
 - Section 42(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM5767750"></a>
+
+#### 42A Building work for which building consent is not required under Schedule 1
+
+(1) Despite [section 40](#DLM306376), subject to the conditions set out in subsection (2) and whether or not a building consent would otherwise have been required, a building consent is not required for building work in the following categories:
+
+- (a) building work described in [Part 1](#DLM5770964) of Schedule 1; or
+- (b) building work described in [Part 2](#DLM5771801) of Schedule 1 that is carried out by an authorised person (*see* subsection (3)); or
+- (c) building work described in [Part 3](#DLM5771811) of Schedule 1 if the design of the building work has been carried out or reviewed by a chartered professional engineer and the building work has been carried out in accordance with that design.
+
+(2) Subsection (1) is subject to the following conditions:
+
+- (a) the building work complies with the building code to the extent required by this Act:
+- (b) after the building work is completed, the building,—
+  - (i) if it complied with the building code immediately before the building work began, continues to comply with the building code; or
+  - (ii) if it did not comply with the building code immediately before the building work began, continues to comply at least to the same extent as it did then comply:
+- (c) the building work does not breach any other enactment:
+- (d) the building to which the building work relates is not a building that is required to be licensed under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+
+(3) In subsection (1)(b), **authorised person** means a person who is authorised under the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) to do the work, except for a person who is authorised under [section 15](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397089), [16](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397090), [19](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397093), or [25](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397101) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 28 November 2013, by [section 18](../2013/100-building-amendment-act-2013.md#DLM3957275) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -1720,15 +1855,20 @@ If a project information memorandum contains information previously supplied to 
     - (B) added to the building in the course of the building work:
     - (C) removed from the building in the course of the building work.
 
-(2) If an application for a building consent is accompanied by plans and specifications that contain design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act, that design work must be carried out or supervised by 1 or more licensed building practitioners who are licensed to carry out or supervise that work.
+(2) If an application for a building consent is accompanied by plans and specifications that contain design work (relating to building work) that is restricted building work, that design work must be carried out or supervised by 1 or more licensed building practitioners who are licensed to carry out or supervise that work.
 
-(3) The plans and specifications that contain the design work referred to in subsection (2) must be accompanied by a memorandum—
+(3) The plans and specifications that contain the design work referred to in subsection (2) must be accompanied by a certificate of work—
 
 - (a) provided by 1 or more licensed building practitioners who carried out or supervised that design work; and
 - (b) that identifies that design work; and
 - (c) that states—
   - (i) that the design work complies with the building code; or
   - (ii) whether waivers or modifications of the building code are required and, if so, what those waivers or modifications are.
+
+(3A) A certificate of work provided under subsection (3) does not, of itself,—
+
+- (a) create any liability in relation to any matter to which the certificate of work relates; or
+- (b) give rise to any civil liability to the owner that would not otherwise exist if the licensed building practitioner were not required to provide the certificate of work.
 
 (4) An application for an amendment to a building consent must,—
 
@@ -1747,7 +1887,10 @@ If a project information memorandum contains information previously supplied to 
 - Section 45(1)(ba): inserted, on 1 February 2010, by [section 15(1)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(1)(d): replaced, on 13 March 2012, by [section 18(2)](../2012/23-building-amendment-act-2012.md#DLM3841812) of the Building Amendment Act 2012 (2012 No 23).
 - Section 45(2): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+- Section 45(2): amended, on 28 November 2013, by [section 19(1)](../2013/100-building-amendment-act-2013.md#DLM4818921) of the Building Amendment Act 2013 (2013 No 100).
 - Section 45(3): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
+- Section 45(3): amended, on 28 November 2013, by [section 19(2)](../2013/100-building-amendment-act-2013.md#DLM4818921) of the Building Amendment Act 2013 (2013 No 100).
+- Section 45(3A): inserted, on 28 November 2013, by [section 19(3)](../2013/100-building-amendment-act-2013.md#DLM4818921) of the Building Amendment Act 2013 (2013 No 100).
 - Section 45(4): substituted, on 1 February 2010, by [section 15(2)](../2009/25-building-amendment-act-2009.md#DLM1524745) of the Building Amendment Act 2009 (2009 No 25).
 - Section 45(5): replaced, on 13 March 2012, by [section 18(1)](../2012/23-building-amendment-act-2012.md#DLM3841812) of the Building Amendment Act 2012 (2012 No 23).
 
@@ -2799,12 +2942,9 @@ For the purposes of [section 90B(1)(a)](#DLM4357112), **relevant interest**, in 
   - (i) to the building consent authority that granted the building consent for the building work; or
   - (ii) if [section 91(2)](#DLM306847) applies, to the building consent authority that it is proposed will issue the code compliance certificate.
 
-(2A) If applicable, the owner must include with the application any memoranda provided by licensed building practitioners under [section 88(1)(a)](#DLM306841).
+(2A) If applicable, the owner must include with the application any records of work provided by licensed building practitioners under [section 88(1)](#DLM306841).
 
-(3) If applicable, the owner must include with the application all certificates issued by licensed building practitioners under [section 88](#DLM306841) that state, when those certificates are considered together, that—
-
-- (a) in a case where a compliance schedule is required as a result of restricted building work, the specified systems in the building are capable of performing to the performance standards set out in the building consent; or
-- (b) in a case where an amendment to an existing compliance schedule is required as a result of the building work, the specified systems that are being altered in, or added to, the building in the course of the restricted building work are capable of performing to the performance standards set out in the building consent.
+(3) *\[Repealed\]*
 
 (4) If the building work comprises or includes energy work in respect of which a building consent has been granted, the owner must also include with the application any energy work certificate that relates to the energy work.
 
@@ -2812,7 +2952,8 @@ For the purposes of [section 90B(1)(a)](#DLM4357112), **relevant interest**, in 
 
 <details><summary>Amendment history</summary>
 
-- Section 92(2A): inserted, on 15 March 2008, by [section 19](../2008/4-building-amendment-act-2008.md#DLM1149779) of the Building Amendment Act 2008 (2008 No 4).
+- Section 92(2A): replaced, on 28 November 2013, by [section 21(1)](../2013/100-building-amendment-act-2013.md#DLM4818923) of the Building Amendment Act 2013 (2013 No 100).
+- Section 92(3): repealed, on 28 November 2013, by [section 21(2)](../2013/100-building-amendment-act-2013.md#DLM4818923) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -3096,7 +3237,7 @@ If a territorial authority refuses to grant an application for a certificate of 
 - (a) by description in the compliance schedule; or
 - (b) by reference to—
   - (i) a prescribed acceptable solution or prescribed verification method in a regulation referred to in [section 20](#DLM306344); or
-  - (ii) a compliance document; or
+  - (ii) an acceptable solution or a verification method issued under [section 22](#DLM306347); or
   - (iii) a building method or product.
 
 1991 No 150 s 44(2), (3), (5)
@@ -3104,6 +3245,7 @@ If a territorial authority refuses to grant an application for a certificate of 
 <details><summary>Amendment history</summary>
 
 - Section 103(1): replaced, on 13 March 2012, by [section 43](../2012/23-building-amendment-act-2012.md#DLM3387875) of the Building Amendment Act 2012 (2012 No 23).
+- Section 103(2)(b)(ii): amended, on 28 November 2013, by [section 22](../2013/100-building-amendment-act-2013.md#DLM3957277) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -3333,12 +3475,14 @@ An owner of a building for which a compliance schedule has been issued must—
 
 #### 112 Alterations to existing buildings
 
-(1) A building consent authority must not grant a building consent for the alteration of an existing building, or part of an existing building, unless the building consent authority is satisfied that, after the alteration, the building will—
+(1) A building consent authority must not grant a building consent for the alteration of an existing building, or part of an existing building, unless the building consent authority is satisfied that, after the alteration,—
 
-- (a) comply, as nearly as is reasonably practicable, with the provisions of the building code that relate to—
+- (a) the building will comply, as nearly as is reasonably practicable, with the provisions of the building code that relate to—
   - (i) means of escape from fire; and
   - (ii) access and facilities for persons with disabilities (if this is a requirement in terms of [section 118](#DLM306890)); and
-- (b) continue to comply with the other provisions of the building code to at least the same extent as before the alteration.
+- (b) the building will,—
+  - (i) if it complied with the other provisions of the building code immediately before the building work began, continue to comply with those provisions; or
+  - (ii) if it did not comply with the other provisions of the building code immediately before the building work began, continue to comply at least to the same extent as it did then comply.
 
 (2) Despite subsection (1), a territorial authority may, by written notice to the owner of a building, allow the alteration of an existing building, or part of an existing building, without the building complying with provisions of the building code specified by the territorial authority if the territorial authority is satisfied that,—
 
@@ -3352,7 +3496,7 @@ An owner of a building for which a compliance schedule has been issued must—
 
 <details><summary>Amendment history</summary>
 
-- Section 112(1)(a): amended, on 14 April 2005, by [section 12](../2005/31-building-amendment-act-2005.md#DLM340860) of the Building Amendment Act 2005 (2005 No 31).
+- Section 112(1): replaced, on 28 November 2013, by [section 23](../2013/100-building-amendment-act-2013.md#DLM4818924) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -3410,17 +3554,19 @@ An owner of a building for which a compliance schedule has been issued must—
 An owner of a building must not change the use of the building,—
 
 - (a) in a case where the change involves the incorporation in the building of 1 or more household units where household units did not exist before, unless the territorial authority gives the owner written notice that the territorial authority is satisfied, on reasonable grounds, that the building, in its new use, will comply, as nearly as is reasonably practicable, with the building code in all respects; and
-- (b) in any other case, unless the territorial authority gives the owner written notice that the territorial authority is satisfied, on reasonable grounds, that the building, in its new use, will—
-  - (i) comply, as nearly as is reasonably practicable, with every provision of the building code that relates to either or both of the following matters:
+- (b) in any other case, unless the territorial authority gives the owner written notice that the territorial authority is satisfied, on reasonable grounds, that the building, in its new use,—
+  - (i) will comply, as nearly as is reasonably practicable, with every provision of the building code that relates to the following:
     - (A) means of escape from fire, protection of other property, sanitary facilities, structural performance, and fire-rating performance:
     - (B) access and facilities for people with disabilities (if this is a requirement under [section 118](#DLM306890)); and
-  - (ii) continue to comply with the other provisions of the building code to at least the same extent as before the change of use.
+  - (ii) will,—
+    - (A) if it complied with the other provisions of the building code immediately before the change of use, continue to comply with those provisions; or
+    - (B) if it did not comply with the other provisions of the building code immediately before the change of use, continue to comply at least to the same extent as it did then comply.
 
 1991 No 150 s 46(2)
 
 <details><summary>Amendment history</summary>
 
-- Section 115(b)(i): substituted, on 14 April 2005, by [section 13](../2005/31-building-amendment-act-2005.md#DLM340861) of the Building Amendment Act 2005 (2005 No 31).
+- Section 115(b): replaced, on 28 November 2013, by [section 24](../2013/100-building-amendment-act-2013.md#DLM4818925) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -3452,15 +3598,19 @@ An owner of a building must not change the use of the building,—
 
 A territorial authority must not issue a certificate under [section 224(f)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991 for the purpose of giving effect to a subdivision affecting a building or part of a building unless satisfied, on reasonable grounds, that the building—
 
-- (a) will comply, as nearly as is reasonably practicable, with every provision of the building code that relates to 1 or more of the following matters:
+- (a) will comply, as nearly as is reasonably practicable, with every provision of the building code that relates to the following matters:
   - (i) means of escape from fire:
   - (ii) access and facilities for persons with disabilities (if this is a requirement under [section 118](#DLM306890)):
   - (iii) protection of other property; and
-- (b) will continue to comply with the other provisions of the building code to at least the same extent as it did before the application for a subdivision was made.
+- (b) will,—
+  - (i) if it complied with the other provisions of the building code immediately before the application for a subdivision was made, continue to comply with those provisions; or
+  - (ii) if it did not comply with the other provisions of the building code immediately before the application for a subdivision was made, continue to comply at least to the same extent as it did then comply.
 
 <details><summary>Amendment history</summary>
 
 - Section 116A: inserted, on 14 April 2005, by [section 14(1)](../2005/31-building-amendment-act-2005.md#DLM340862) of the Building Amendment Act 2005 (2005 No 31).
+- Section 116A(a): amended, on 28 November 2013, by [section 25(1)](../2013/100-building-amendment-act-2013.md#DLM4818926) of the Building Amendment Act 2013 (2013 No 100).
+- Section 116A(b): replaced, on 28 November 2013, by [section 25(2)](../2013/100-building-amendment-act-2013.md#DLM4818926) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -3510,7 +3660,7 @@ In [sections 118 to 120](#DLM306890), unless the context otherwise requires, **b
 
 <a id="DLM306891"></a>
 
-#### 119 Compliance document for requirements of persons with disabilities
+#### 119 Acceptable solution for requirements of persons with disabilities
 
 (1) This section applies to—
 
@@ -3519,7 +3669,7 @@ In [sections 118 to 120](#DLM306890), unless the context otherwise requires, **b
   - (i) the standard specification referred to in paragraph (a) incorporating an amendment that is adopted by the order; or
   - (ii) a standard specification that is in substitution for the standard specification referred to in paragraph (a) that is adopted by the order.
 
-(2) A standard specification to which this section applies is to be taken as a compliance document.
+(2) A standard specification to which this section applies is to be taken as an acceptable solution.
 
 (3) The Governor-General may, by Order in Council made on the recommendation of the Minister, adopt—
 
@@ -3534,6 +3684,13 @@ In [sections 118 to 120](#DLM306890), unless the context otherwise requires, **b
 (5) In this section, **Standards Council** means the Standards Council continued in existence under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
 
 1991 No 150 s 47A(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 119 heading: amended, on 28 November 2013, by [section 26(1)](../2013/100-building-amendment-act-2013.md#DLM3957278) of the Building Amendment Act 2013 (2013 No 100).
+- Section 119(2): amended, on 28 November 2013, by [section 26(2)](../2013/100-building-amendment-act-2013.md#DLM3957278) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM306893"></a>
 
@@ -3554,7 +3711,13 @@ If any provision required by [section 118](#DLM306890) is made at a building in 
 
 ### Subpart 6 Special provisions for certain categories of buildings
 
-### Definitions of dangerous, earthquake-prone, and insanitary buildings
+### Definitions of dangerous, affected, earthquake-prone, and insanitary buildings
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 28 November 2013, by [section 27](../2013/100-building-amendment-act-2013.md#DLM3957279) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM306896"></a>
 
@@ -3577,6 +3740,21 @@ If any provision required by [section 118](#DLM306890) is made at a building in 
 <details><summary>Amendment history</summary>
 
 - Section 121(1)(b): amended, on 13 March 2012, by [section 51](../2012/23-building-amendment-act-2012.md#DLM3387881) of the Building Amendment Act 2012 (2012 No 23).
+
+</details>
+
+<a id="DLM5767794"></a>
+
+#### 121A Meaning of affected building
+
+A building is an affected building for the purposes of this Act if it is adjacent to, adjoining, or nearby—
+
+- (a) a dangerous building as defined in [section 121](#DLM306896); or
+- (b) a dangerous dam within the meaning of [section 153](#DLM307337).
+
+<details><summary>Amendment history</summary>
+
+- Section 121A: inserted, on 28 November 2013, by [section 28](../2013/100-building-amendment-act-2013.md#DLM3957280) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -3613,42 +3791,56 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 1991 No 150 s 64(4)
 
-### Powers of territorial authorities in respect of dangerous, earthquake-prone, or insanitary buildings
-
-<a id="DLM307300"></a>
-
-#### 124 Powers of territorial authorities in respect of dangerous, earthquake-prone, or insanitary buildings
-
-(1) If a territorial authority is satisfied that a building is dangerous, earthquake prone, or insanitary, the territorial authority may—
-
-- (a) put up a hoarding or fence to prevent people from approaching the building nearer than is safe:
-- (b) attach in a prominent place on, or adjacent to, the building a notice that warns people not to approach the building:
-- (c) give written notice requiring work to be carried out on the building, within a time stated in the notice (which must not be less than 10 days after the notice is given under [section 125](#DLM307301)), to—
-  - (i) reduce or remove the danger; or
-  - (ii) prevent the building from remaining insanitary.
-
-(2) This section does not limit the powers of a territorial authority under this Part.
-
-(3) A person commits an offence if the person fails to comply with a notice given under subsection (1)(c).
-
-(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000.
-
-1991 No 150 s 65(1), (2)
+### Powers of territorial authorities in respect of dangerous, affected, earthquake-prone, or insanitary buildings
 
 <details><summary>Amendment history</summary>
 
-- Section 124(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Heading: amended, on 28 November 2013, by [section 29](../2013/100-building-amendment-act-2013.md#DLM3957282) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM307300"></a>
+
+#### 124 Dangerous, affected, earthquake-prone, or insanitary buildings: powers of territorial authority
+
+(1) This section applies if a territorial authority is satisfied that a building in its district is a dangerous, affected, earthquake-prone, or insanitary building.
+
+(2) In a case to which this section applies, the territorial authority may do any or all of the following:
+
+- (a) put up a hoarding or fence to prevent people from approaching the building nearer than is safe:
+- (b) attach in a prominent place on, or adjacent to, the building a notice that warns people not to approach the building:
+- (c) except in the case of an affected building, issue a notice that complies with [section 125(1)](#DLM307301) requiring work to be carried out on the building to—
+  - (i) reduce or remove the danger; or
+  - (ii) prevent the building from remaining insanitary:
+- (d) issue a notice that complies with [section 125(1A)](#DLM307301) restricting entry to the building for particular purposes or restricting entry to particular persons or groups of persons.
+
+(3) This section does not limit the powers of a territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 124: replaced, on 28 November 2013, by [section 30](../2013/100-building-amendment-act-2013.md#DLM3957283) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
 <a id="DLM307301"></a>
 
-#### 125 Requirements for notice given under section 124
+#### 125 Requirements for notice requiring building work or restricting entry
 
-(1) A notice given under [section 124(1)(c)](#DLM307300) must—
+(1) A notice issued under [section 124(2)(c)](#DLM307300) must—
 
-- (a) be fixed to the building concerned; and
-- (b) state whether the owner of the building must obtain a building consent in order to carry out the work required by the notice.
+- (a) be in writing; and
+- (b) be fixed to the building in question; and
+- (c) be given in the form of a copy to the persons listed in subsection (2); and
+- (d) state the time within which the building work must be carried out, which must not be less than a period of 10 days after the notice is given or a period reasonably sufficient to obtain a building consent if one is required, whichever period is longer; and
+- (e) state whether the owner of the building must obtain a building consent in order to carry out the work required by the notice.
+
+(1A) A notice issued under [section 124(2)(d)](#DLM307300)—
+
+- (a) must be in writing; and
+- (b) must be fixed to the building in question; and
+- (c) must be given in the form of a copy to the persons listed in subsection (2); and
+- (d) may be issued for a maximum period of 30 days; and
+- (e) may be reissued once only for a further maximum period of 30 days.
 
 (2) A copy of the notice must be given to—
 
@@ -3663,11 +3855,19 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 1991 No 150 s 71
 
+<details><summary>Amendment history</summary>
+
+- Section 125 heading: replaced, on 28 November 2013, by [section 31](../2013/100-building-amendment-act-2013.md#DLM3957285) of the Building Amendment Act 2013 (2013 No 100).
+- Section 125(1): replaced, on 28 November 2013, by [section 31](../2013/100-building-amendment-act-2013.md#DLM3957285) of the Building Amendment Act 2013 (2013 No 100).
+- Section 125(1A): inserted, on 28 November 2013, by [section 31](../2013/100-building-amendment-act-2013.md#DLM3957285) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
 <a id="DLM307302"></a>
 
 #### 126 Territorial authority may carry out work
 
-(1) A territorial authority may apply to a District Court for an order authorising the territorial authority to carry out building work if any work required under a notice given by the territorial authority under [section 124(1)(c)](#DLM307300) is not completed, or not proceeding with reasonable speed, within—
+(1) A territorial authority may apply to a District Court for an order authorising the territorial authority to carry out building work if any work required under a notice issued by the territorial authority under [section 124(2)(c)](#DLM307300) is not completed, or not proceeding with reasonable speed, within—
 
 - (a) the time stated in the notice; or
 - (b) any further time that the territorial authority may allow.
@@ -3682,30 +3882,64 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 1991 No 150 s 65(4), (5)
 
+<details><summary>Amendment history</summary>
+
+- Section 126(1): amended, on 28 November 2013, by [section 32](../2013/100-building-amendment-act-2013.md#DLM3957287) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
 <a id="DLM307303"></a>
 
 #### 127 Building work includes demolition of building
 
-Any work required or authorised to be done under [section 124(1)(c)](#DLM307300) or [section 126](#DLM307302) may include the demolition of all or part of a building.
+Any work required or authorised to be done under [section 124(2)(c)](#DLM307300) or [section 126](#DLM307302) may include the demolition of all or part of a building.
 
 1991 No 150 s 65(6)
 
+<details><summary>Amendment history</summary>
+
+- Section 127: amended, on 28 November 2013, by [section 33](../2013/100-building-amendment-act-2013.md#DLM3957288) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
 <a id="DLM307304"></a>
 
-#### 128 Prohibition on using dangerous, earthquake-prone, or insanitary building
+#### 128 Prohibition on using dangerous, affected, earthquake-prone, or insanitary building
 
-(1) If a territorial authority has put up a hoarding or fence in relation to a building or attached a notice warning people not to approach a building under [section 124(1)](#DLM307300), no person may—
+(1) This section applies if a territorial authority has done any of the following:
+
+- (a) put up a hoarding or fence in relation to a building under [section 124(2)(a)](#DLM307300):
+- (b) attached a notice warning people not to approach a building under [section 124(2)(b)](#DLM307300):
+- (c) issued a notice restricting entry to a building under [section 124(2)(d)](#DLM307300).
+
+(2) In any case to which this section applies, and except as permitted by [section 124(2)(d)](#DLM307300), no person may—
 
 - (a) use or occupy the building; or
 - (b) permit another person to use or occupy the building.
 
-(2) A person commits an offence if the person fails to comply with this section.
+<details><summary>Amendment history</summary>
 
-(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $200,000 and, in the case of a continuing offence, to a further fine not exceeding $20,000 for every day or part of a day during which the offence has continued.
+- Section 128: replaced, on 28 November 2013, by [section 34](../2013/100-building-amendment-act-2013.md#DLM3957289) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5769524"></a>
+
+#### 128A Offences in relation to dangerous, affected, earthquake-prone, or insanitary buildings
+
+(1) A person who fails to comply with a notice issued under [section 124(2)(c)](#DLM307300) that is given to that person under [section 125(2)](#DLM307301)—
+
+- (a) commits an offence; and
+- (b) is liable to a fine not exceeding $200,000.
+
+(2) A person who fails to comply with [section 128(2)](#DLM307304)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $200,000 and, in the case of a continuing offence, to a further fine not exceeding $20,000 for every day or part of a day during which the offence has continued.
 
 <details><summary>Amendment history</summary>
 
-- Section 128(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 128A: inserted, on 28 November 2013, by [section 35](../2013/100-building-amendment-act-2013.md#DLM3957291) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -3782,6 +4016,22 @@ Any work required or authorised to be done under [section 124(1)(c)](#DLM307300)
 
 (5) A policy does not cease to have effect because it is due for review or being reviewed.
 
+<a id="DLM5769531"></a>
+
+#### 132A Policy must take into account affected buildings
+
+(1) A policy under [section 131](#DLM307308) must take into account affected buildings.
+
+(2) A territorial authority must amend an existing policy to take into account affected buildings at the latest within a reasonable period following the next review of its policy required under [section 132(4)](#DLM307309).
+
+(3) In subsection (2), **existing policy** means a policy existing at the date of this section coming into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 132A: inserted, on 28 November 2013, by [section 36](../2013/100-building-amendment-act-2013.md#DLM3957293) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
 ### Application of subpart to dams
 
 <a id="DLM307311"></a>
@@ -3809,13 +4059,58 @@ This subpart does not apply to—
 
 #### 133A Dams to which subpart 7 provisions apply
 
-(1) [Sections 157 to 159](#DLM307341) apply to all dams.
+(1) [Sections 133B](#DLM5769542) and [157 to 159](#DLM307341) apply to all dams.
 
-(2) The other provisions in this subpart apply only to large dams.
+(2) The other provisions in this subpart apply only to classifiable and referable dams.
 
 <details><summary>Amendment history</summary>
 
 - Section 133A: inserted, on 15 March 2008, by [section 28](../2008/4-building-amendment-act-2008.md#DLM1149791) of the Building Amendment Act 2008 (2008 No 4).
+- Section 133A(1): replaced, on 28 November 2013, by [section 37(1)](../2013/100-building-amendment-act-2013.md#DLM3957296) of the Building Amendment Act 2013 (2013 No 100).
+- Section 133A(2): replaced, on 28 November 2013, by [section 37(2)](../2013/100-building-amendment-act-2013.md#DLM3957296) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5769542"></a>
+
+#### 133B Measurement of dams
+
+For the purposes of this Act and any regulations made under it, the height of a dam is the vertical distance from the crest of the dam and must be measured,—
+
+- (a) in the case of a dam across a stream, from the natural bed of the stream at the lowest downstream outside limit of the dam; and
+- (b) in the case of a dam not across a stream, from the lowest elevation at the outside limit of the dam; and
+- (c) in the case of a canal, from the invert of the canal.
+
+<details><summary>Amendment history</summary>
+
+- Section 133B: inserted, on 28 November 2013, by [section 38](../2013/100-building-amendment-act-2013.md#DLM3957297) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+### Notification of classifiable or referable dam
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2013, by [section 38](../2013/100-building-amendment-act-2013.md#DLM3957297) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5769544"></a>
+
+#### 133C Obligation to notify regional authority of classifiable or referable dam and change of ownership
+
+(1) The owner of a classifiable or referable dam must notify the regional authority in whose region the dam is situated of the size and location of the dam.
+
+(2) The owner must notify the regional authority,—
+
+- (a) in the case of a dam commissioned before the commencement of the regulations referred to in [section 135(2)(a)](#DLM307315), within 3 months after the commencement of those regulations; or
+- (b) in the case of a dam commissioned after the commencement of the regulations referred to in [section 135(2)(a)](#DLM307315), within 3 months after the dam is commissioned.
+
+(3) If the ownership of a classifiable or referable dam that must be notified under subsection (1) changes, the transferring owner must notify the regional authority of the change of ownership within 3 months of the change.
+
+<details><summary>Amendment history</summary>
+
+- Section 133C: inserted, on 28 November 2013, by [section 38](../2013/100-building-amendment-act-2013.md#DLM3957297) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -3823,28 +4118,77 @@ This subpart does not apply to—
 
 <a id="DLM307314"></a>
 
-#### 134 Owner must classify dam
+#### 134 When owner must classify dam
 
-(1) An owner of a dam must classify the dam according to the potential impact of a failure of the dam on persons, property, and the environment.
+The owner of a dam must classify the dam in accordance with [section 134B](#DLM5769558) if—
+
+- (a) the dam is a classifiable dam; or
+- (b) the dam is a referable dam and the regional authority in whose region the dam is situated has required the owner to classify it.
+
+<details><summary>Amendment history</summary>
+
+- Section 134: replaced, on 28 November 2013, by [section 39](../2013/100-building-amendment-act-2013.md#DLM3957299) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5769556"></a>
+
+#### 134A Regional authority may require owner to classify referable dam
+
+(1) A regional authority may by written notice require the owner of a referable dam to classify it in accordance with [section 134B](#DLM5769558) if the dam is located within a designated area.
+
+(2) In subsection (1), **designated area** means an area, or a proximity to an area or feature, designated or described by regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 134A: inserted, on 28 November 2013, by [section 39](../2013/100-building-amendment-act-2013.md#DLM3957299) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5769558"></a>
+
+#### 134B Method of classification
+
+(1) The owner of a dam to whom [section 134](#DLM307314) applies must classify the dam according to the potential impact of a failure of the dam on persons, property, and the environment.
 
 (2) In classifying a dam, the owner must—
 
 - (a) apply the prescribed criteria and standards for dam safety; and
-- (b) give the dam 1 of the following classifications:
+- (b) give the dam one of the following classifications:
   - (i) low potential impact; or
   - (ii) medium potential impact; or
   - (iii) high potential impact; and
 - (c) submit the classification of the dam to a recognised engineer for audit.
 
-(3) A person commits an offence if the person fails to classify a dam in accordance with this section.
-
-(4) A person who commits an offence under this section is liable on conviction to a fine not exceeding $20,000.
-
-(5) For the purposes of this section, the prescribed criteria and standards for dam safety may incorporate, in accordance with [sections 405 to 413](#DLM309074), the standards, requirements, or recommended practices of national or international organisations that are concerned with the operation and safety of dams.
+(3) For the purposes of this section, the prescribed criteria and standards for dam safety may incorporate, in accordance with [sections 405 to 413](#DLM309074), the standards, requirements, or recommended practices of national or international organisations that are concerned with the operation and safety of dams.
 
 <details><summary>Amendment history</summary>
 
-- Section 134(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 134B: inserted, on 28 November 2013, by [section 39](../2013/100-building-amendment-act-2013.md#DLM3957299) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5769559"></a>
+
+#### 134BA Classification of dams that are canals
+
+A dam that is a canal that must be classified under [section 134B](#DLM5769558) may have different classifications for different sections of the canal and in that case each of those sections must be treated as a separate dam for the purposes of [sections 134 to 139](#DLM307314).
+
+<details><summary>Amendment history</summary>
+
+- Section 134BA: inserted, on 28 November 2013, by [section 39](../2013/100-building-amendment-act-2013.md#DLM3957299) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5769560"></a>
+
+#### 134C Offence of failing to classify dam
+
+A person to whom [section 134](#DLM307314) applies who fails to classify the dam in accordance with [section 134B](#DLM5769558) commits an offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 134C: inserted, on 28 November 2013, by [section 39](../2013/100-building-amendment-act-2013.md#DLM3957299) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -3864,6 +4208,25 @@ This subpart does not apply to—
 
 - (a) if the dam was commissioned before the commencement of this Part, 3 months after the regulations prescribing the criteria and standards for dam safety come into force; or
 - (b) if the dam is commissioned after the commencement of this Part, 3 months after the date on which the dam was commissioned.
+
+<a id="DLM5770100"></a>
+
+#### 135A Certifying engineer must notify regional authority and owner if dam dangerous
+
+(1) An engineer engaged to provide a certificate for the purposes of [section 135(1)(b)](#DLM307315), [142(1)(b)](#DLM307323), or [150(2)(f)](#DLM307333) must notify the regional authority and the owner of the dam if he or she believes that the dam is dangerous.
+
+(2) The notice must be—
+
+- (a) in writing; and
+- (b) given within 5 working days after the engineer forms the belief in question.
+
+(3) Nothing in subsection (1) requires an engineer to act outside the terms of his or her engagement by investigating whether the dam is dangerous or not and a breach of the duty in subsection (1) does not give rise to any civil liability in damages.
+
+<details><summary>Amendment history</summary>
+
+- Section 135A: inserted, on 28 November 2013, by [section 40](../2013/100-building-amendment-act-2013.md#DLM3957605) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM307316"></a>
 
@@ -3937,7 +4300,7 @@ Despite [sections 134 to 136](#DLM307314),—
 
 #### 140 Requirement for dam safety assurance programme
 
-(1) This section applies to an owner of a dam that has been classified under [section 134](#DLM307314), or reclassified under [section 139](#DLM307319), as—
+(1) This section applies to an owner of a dam that has been classified under [section 134B](#DLM5769558), or reclassified under [section 139](#DLM307319), as—
 
 - (a) a medium potential impact dam; or
 - (b) a high potential impact dam.
@@ -3958,6 +4321,7 @@ Despite [sections 134 to 136](#DLM307314),—
 
 <details><summary>Amendment history</summary>
 
+- Section 140(1): amended, on 28 November 2013, by [section 41](../2013/100-building-amendment-act-2013.md#DLM3957607) of the Building Amendment Act 2013 (2013 No 100).
 - Section 140(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3980,6 +4344,7 @@ A dam safety assurance programme must—
 - (a) the owner's dam safety assurance programme; and
 - (b) a certificate from an engineer that—
   - (i) states that the dam safety assurance programme meets the prescribed criteria and standards for dam safety; and
+  - (ia) states that the dam safety assurance programme contains a full list of the dam's appurtenant structures as determined by the engineer; and
   - (ii) states that the engineer is a recognised engineer; and
   - (iii) has attached to it evidence that the engineer is a recognised engineer.
 
@@ -3987,6 +4352,12 @@ A dam safety assurance programme must—
 
 - (a) if the dam has been classified as a high potential impact dam, 1 year after the date on which the regional authority approves, or is deemed to approve, that classification; or
 - (b) if the dam has been classified as a medium potential impact dam, 2 years after the date on which the regional authority approves, or is deemed to approve, that classification.
+
+<details><summary>Amendment history</summary>
+
+- Section 142(1)(b)(ia): inserted, on 28 November 2013, by [section 42](../2013/100-building-amendment-act-2013.md#DLM3957608) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM307324"></a>
 
@@ -4049,7 +4420,7 @@ Despite [sections 140 to 143](#DLM307321),—
   - (ii) after the first review, at intervals of not more than 5 years; and
 - (b) in the case of a dam that has been classified as a medium potential impact dam,—
   - (i) within 10 years after the date on which the regional authority approves, or is deemed to approve, the dam safety assurance programme; and
-  - (ii) after the first review, at intervals of not more than 5 years.
+  - (ii) after the first review, at intervals of not more than 7 years.
 
 (2) The owner must also review the dam safety assurance programme—
 
@@ -4062,6 +4433,7 @@ Despite [sections 140 to 143](#DLM307321),—
 
 <details><summary>Amendment history</summary>
 
+- Section 146(1)(b)(ii): amended, on 28 November 2013, by [section 43](../2013/100-building-amendment-act-2013.md#DLM3957609) of the Building Amendment Act 2013 (2013 No 100).
 - Section 146(2): substituted, on 15 March 2008, by [section 29](../2008/4-building-amendment-act-2008.md#DLM1149794) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
@@ -4088,6 +4460,40 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 
 1991 No 150 s 44(2), (3), (4)
 
+<a id="DLM5770113"></a>
+
+#### 148A Dam safety assurance programme for dams that are canals
+
+(1) This section applies to a dam that is a canal and has different classifications for different sections of the canal in accordance with [section 134B](#DLM5769558).
+
+(2) If the whole canal is owned by a single owner, then for the purposes of [sections 140 to 145](#DLM307321), [147](#DLM307328), [148](#DLM307329), [150](#DLM307333), and [150A](#DLM1220584) a single dam safety assurance programme suffices for the whole canal.
+
+(3) If the whole canal is not owned by a single owner, then for the purposes of [sections 140 to 145](#DLM307321), [147](#DLM307328), [148](#DLM307329), [150](#DLM307333), and [150A](#DLM1220584) a single dam safety assurance programme suffices for the sections of the canal in the separate ownership of each owner.
+
+(4) For the purposes of [section 146](#DLM307327), the potential impact classification that applies to the owner's canal or section of the canal is the highest potential impact classification that applies to any section of the canal.
+
+<details><summary>Amendment history</summary>
+
+- Section 148A: inserted, on 28 November 2013, by [section 44](../2013/100-building-amendment-act-2013.md#DLM4818931) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5770114"></a>
+
+#### 148B Dam safety assurance programme for 2 or more dams forming single reservoir
+
+(1) This section applies if 2 or more dams owned by the same owner form a single reservoir.
+
+(2) For the purposes of [sections 140 to 145](#DLM307321), [147](#DLM307328), [148](#DLM307329), [150](#DLM307333), and [150A](#DLM1220584) a single dam safety assurance programme suffices for all the dams.
+
+(3) For the purposes of [section 146](#DLM307327), the potential impact classification that applies is the highest potential impact classification that applies to any of the dams.
+
+<details><summary>Amendment history</summary>
+
+- Section 148B: inserted, on 28 November 2013, by [section 44](../2013/100-building-amendment-act-2013.md#DLM4818931) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
 ### Who is recognised engineer
 
 <a id="DLM307331"></a>
@@ -4105,7 +4511,15 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 (2) In subsection (1)(a), **financial interest** does not include—
 
 - (a) involvement in the construction of the dam as a fully paid engineer; or
-- (b) entitlement to a fee for undertaking an audit.
+- (b) entitlement to a fee for undertaking an audit; or
+- (c) employment or engagement as an engineer by the owner of the dam concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 149(2)(b): replaced, on 28 November 2013, by [section 45](../2013/100-building-amendment-act-2013.md#DLM4818934) of the Building Amendment Act 2013 (2013 No 100).
+- Section 149(2)(c): inserted, on 28 November 2013, by [section 45](../2013/100-building-amendment-act-2013.md#DLM4818934) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 ### Dam compliance certificate
 
@@ -4118,7 +4532,7 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 (2) The dam compliance certificate must—
 
 - (a) be supplied on each anniversary of the approval, or deemed approval, of the dam safety assurance programme; and
-- (b) state that all procedures in the dam safety assurance programme have been fully complied with during the previous 12 months; and
+- (b) state that, except for the identified, minor items of non-compliance, all procedures in the dam safety assurance programme have been fully complied with during the previous 12 months; and
 - (c) be signed by,—
   - (i) if the owner is an individual, that individual; or
   - (ii) if the owner is a body corporate, the chief executive of that body corporate or, if there is no chief executive, a person with an equivalent position in the body corporate; and
@@ -4127,7 +4541,7 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 - (f) have attached to it a certificate from an engineer that—
   - (i) confirms that—
     - (A) the engineer has reviewed the owner's reports and other documents relating to the procedures in the dam safety assurance programme that the owner has followed in the previous 12 months; and
-    - (B) all procedures in the dam safety assurance programme have been complied with during the previous 12 months; and
+    - (B) except for the identified, minor items of non-compliance, all procedures in the dam safety assurance programme have been complied with during the previous 12 months; and
   - (ii) states that the engineer is a recognised engineer; and
   - (iii) has attached to it evidence that the engineer is a recognised engineer.
 
@@ -4145,6 +4559,8 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 
 <details><summary>Amendment history</summary>
 
+- Section 150(2)(b): replaced, on 28 November 2013, by [section 46(1)](../2013/100-building-amendment-act-2013.md#DLM3957610) of the Building Amendment Act 2013 (2013 No 100).
+- Section 150(2)(f)(i)(B): replaced, on 28 November 2013, by [section 46(2)](../2013/100-building-amendment-act-2013.md#DLM3957610) of the Building Amendment Act 2013 (2013 No 100).
 - Section 150(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4212,6 +4628,18 @@ A dam is **dangerous** for the purposes of this Act if the dam—
 <details><summary>Amendment history</summary>
 
 - Section 153A: inserted, on 15 March 2008, by [section 32](../2008/4-building-amendment-act-2008.md#DLM1149798) of the Building Amendment Act 2008 (2008 No 4).
+
+</details>
+
+<a id="DLM5770145"></a>
+
+#### 153B Owner must notify regional authority of dangerous dam
+
+The owner of a dam who has reasonable grounds for believing that the dam is, or has become, dangerous must immediately notify the regional authority in whose region the dam is situated.
+
+<details><summary>Amendment history</summary>
+
+- Section 153B: inserted, on 28 November 2013, by [section 47](../2013/100-building-amendment-act-2013.md#DLM3957611) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -4523,12 +4951,18 @@ The chief executive must—
 
 (1) The chief executive must monitor current and emerging trends in building design, building technologies, and other factors that may affect—
 
-- (a) the building code and compliance documents:
+- (a) the building code and acceptable solutions and verification methods:
 - (b) any warnings issued, and bans declared, under [section 26](#DLM306354) in relation to any building method or product:
 - (c) any guidance information published by the chief executive under [section 175](#DLM307372):
 - (d) any other functions and duties of the chief executive under this Act.
 
 (2) The chief executive must, in each year, make a report to the Minister on the performance of his or her functions under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 169(1)(a): amended, on 28 November 2013, by [section 75(2)](../2013/100-building-amendment-act-2013.md#DLM4818957) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM307367"></a>
 
@@ -4548,7 +4982,7 @@ The chief executive must, in performing his or her functions, consult with,—
 (1) The chief executive may, at any time, seek advice from a building advisory panel appointed under [section 172](#DLM307369) on—
 
 - (a) current and emerging trends in building design, building technologies, and other factors that may affect—
-  - (i) the building code and compliance documents:
+  - (i) the building code and acceptable solutions and verification methods:
   - (ii) any warnings issued, or bans declared, under [section 26](#DLM306354) in relation to any building method or product:
   - (iii) any guidance information published by the chief executive under [section 175](#DLM307372):
 - (b) whether this Act or the regulations are achieving their purpose:
@@ -4556,6 +4990,12 @@ The chief executive must, in performing his or her functions, consult with,—
 - (d) any other matter that the chief executive considers appropriate for the panel to advise on.
 
 (2) The chief executive must consider, but is not bound by, any advice given by the panel.
+
+<details><summary>Amendment history</summary>
+
+- Section 171(1)(a)(i): amended, on 28 November 2013, by [section 75(3)](../2013/100-building-amendment-act-2013.md#DLM4818957) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM307369"></a>
 
@@ -5094,6 +5534,8 @@ The chief executive must, as soon as practicable after receiving an application 
 - (a) inform the building consent authority concerned of the complaint; and
 - (b) decide whether to accept or decline the complaint.
 
+(2A) The chief executive, in considering whether to accept or decline a complaint under subsection (2)(b), is not required to seek any information or submission from the building consent authority, and the building consent authority is not entitled to proffer any information or submission at that stage.
+
 (3) The chief executive must, immediately after making a decision under subsection (2),—
 
 - (a) give written notice of the decision to the person who made the complaint and the building consent authority concerned; and
@@ -5107,6 +5549,7 @@ The chief executive must, as soon as practicable after receiving an application 
 - Section 200(1): amended, on 14 April 2005, by [section 16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 200(1)(a): amended, on 14 April 2005, by [section 16(2)(j)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 200(2)(a): amended, on 14 April 2005, by [section 16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
+- Section 200(2A): inserted, on 28 November 2013, by [section 49](../2013/100-building-amendment-act-2013.md#DLM3957614) of the Building Amendment Act 2013 (2013 No 100).
 - Section 200(3)(a): amended, on 14 April 2005, by [section 16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 
 </details>
@@ -5149,11 +5592,14 @@ The chief executive must, as soon as practicable after receiving an application 
 - (c) give the building consent authority a reasonable opportunity to make written submissions on the matter; and
 - (d) consider those submissions (if any).
 
+(3) For the avoidance of doubt, a building consent authority's failure to make written submissions after being given a reasonable opportunity to do so does not limit the chief executive in investigating the complaint or determining it.
+
 <details><summary>Amendment history</summary>
 
 - Section 202(2): amended, on 14 April 2005, by [section 16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 202(2)(b): amended, on 14 April 2005, by [section 16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 202(2)(c): amended, on 14 April 2005, by [section 16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
+- Section 202(3): inserted, on 28 November 2013, by [section 50](../2013/100-building-amendment-act-2013.md#DLM3957615) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -5172,6 +5618,7 @@ The chief executive must, as soon as practicable after receiving an application 
 - (b) require the building consent authority to take remedial action—
   - (i) within a specified time; and
   - (ii) that is subject to any conditions that the chief executive thinks fit (if any):
+- (ba) if paragraph (b) applies, require the building consent authority to monitor and report to the chief executive on the progress of the remedial action:
 - (c) limit the functions that the building consent authority may perform under this Part or [Part 2](#DLM306332) and record the limitation in the appropriate register accordingly:
 - (d) in the case of a building consent authority that is not a territorial authority or a regional authority,—
   - (i) suspend the authority's registration and record the suspension in the appropriate register accordingly; or
@@ -5188,6 +5635,7 @@ The chief executive must, as soon as practicable after receiving an application 
 - Section 203(1)(a): amended, on 14 April 2005, by [section 16(2)(j)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 203(2)(a): amended, on 14 April 2005, by [section 16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 203(2)(b): amended, on 14 April 2005, by [section 16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
+- Section 203(2)(ba): inserted, on 28 November 2013, by [section 51](../2013/100-building-amendment-act-2013.md#DLM3957616) of the Building Amendment Act 2013 (2013 No 100).
 - Section 203(2)(c): amended, on 14 April 2005, by [section 16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 203(2)(d): amended, on 14 April 2005, by [section 3(5)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
 - Section 203(2)(d)(i): amended, on 14 April 2005, by [section 16(2)(j)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
@@ -5206,6 +5654,8 @@ The chief executive must, as soon as practicable after receiving an application 
 (1) The purpose of this section is to enable the chief executive to—
 
 - (a) monitor the performance by territorial authorities, building consent authorities, or regional authorities of their functions under this Act; and
+- (aa) decide whether to accept or decline a complaint received under [section 200(1)](#DLM307820); and
+- (ab) investigate a complaint under [section 200](#DLM307820) or investigate a matter on his or her own initiative under [section 201](#DLM307826); and
 - (b) carry out the review of territorial authorities under [section 276](#DLM308261); and
 - (c) assist the Minister in determining whether to exercise the Minister's power under [section 277](#DLM308263) (which relates to the non-performance of functions by a territorial authority).
 
@@ -5214,13 +5664,14 @@ The chief executive must, as soon as practicable after receiving an application 
 - (a) must have full access at all reasonable times to—
   - (i) all relevant information that is in the possession or control of any territorial authority, building consent authority, or regional authority; and
   - (ii) any place where that information is kept:
-- (b) may require any territorial authority, building consent authority, or regional authority to—
-  - (i) supply any relevant information; or
+- (b) may require any territorial authority, building consent authority, or regional authority to do any of the following within a reasonable time specified by the chief executive in writing:
+  - (i) supply any relevant information:
   - (ii) answer any question that relates to the performance of functions under this Act:
-- (c) may, by written notice, require any person having possession or control of any relevant information to supply to the chief executive, in a manner specified in the notice, all or any of the information:
+  - (iii) answer any question that relates to a complaint received under [section 200(1)](#DLM307820) or to a complaint investigated under section 200 or to a matter investigated under [section 201](#DLM307826):
+- (c) may, by written notice, require any person having possession or control of any relevant information to supply to the chief executive, in a manner and within a reasonable time specified in the notice, all or any of the information:
 - (d) may enter and re-enter any land or building, with any appliances, machinery, and equipment that are reasonably necessary, to—
-  - (i) make any surveys, investigations, tests, and measurements that are reasonably necessary for the purposes of this section; and
-  - (ii) generally do any other things that are reasonably necessary to enable the surveys, investigations, tests, and measurements to be carried out.
+  - (i) carry out any surveys, inspections, investigations, reviews, tests, and measurements that are reasonably necessary for the purposes of this section; and
+  - (ii) generally do any other things that are reasonably necessary to enable the surveys, inspections, investigations, reviews, tests, and measurements to be carried out.
 
 (3) Subsection (2) does not—
 
@@ -5229,10 +5680,24 @@ The chief executive must, as soon as practicable after receiving an application 
 
 (4) In this section, **relevant information**—
 
-- (a) means any information of any description that relates to the performance by a territorial authority, building consent authority, or regional authority of its functions under this Act; and
-- (b) includes information that is kept in any form (whether in electronic form or otherwise).
+- (a) means any information of any description that relates to—
+  - (i) the performance by a territorial authority, building consent authority, or regional authority of its functions under this Act; or
+  - (ii) a complaint received under [section 200(1)](#DLM307820); or
+  - (iii) a complaint investigated under [section 200](#DLM307820) or a matter investigated under [section 201](#DLM307826); and
+- (b) includes information that is kept in any form, including electronic form.
 
 1991 No 150 s 79(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 204(1)(aa): inserted, on 28 November 2013, by [section 52(1)](../2013/100-building-amendment-act-2013.md#DLM3957617) of the Building Amendment Act 2013 (2013 No 100).
+- Section 204(1)(ab): inserted, on 28 November 2013, by [section 52(1)](../2013/100-building-amendment-act-2013.md#DLM3957617) of the Building Amendment Act 2013 (2013 No 100).
+- Section 204(2)(b): replaced, on 28 November 2013, by [section 52(2)](../2013/100-building-amendment-act-2013.md#DLM3957617) of the Building Amendment Act 2013 (2013 No 100).
+- Section 204(2)(c): replaced, on 28 November 2013, by [section 52(2)](../2013/100-building-amendment-act-2013.md#DLM3957617) of the Building Amendment Act 2013 (2013 No 100).
+- Section 204(2)(d): replaced, on 28 November 2013, by [section 52(2)](../2013/100-building-amendment-act-2013.md#DLM3957617) of the Building Amendment Act 2013 (2013 No 100).
+- Section 204(4): replaced, on 28 November 2013, by [section 52(3)](../2013/100-building-amendment-act-2013.md#DLM3957617) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM307843"></a>
 
@@ -5282,6 +5747,41 @@ An authorised person supplied with a warrant under [section 206](#DLM307844)—
 - (b) must not purport to act under a warrant after the termination of his or her authority to act on behalf of the chief executive.
 
 1991 No 150 s 79(5)
+
+<a id="DLM5770175"></a>
+
+#### 207A Chief executive may require person to provide information or produce documents
+
+(1) If the chief executive considers it necessary or desirable for the purposes of taking enforcement action under this Act, the chief executive may, by written notice served on any person, require that person—
+
+- (a) to provide to the chief executive, within the time and in the manner specified in the notice, any information or class of information specified in the notice; or
+- (b) to produce to the chief executive, or to a person specified in the notice who is acting on behalf of the chief executive in accordance with the notice, any document or class of documents specified in the notice (within the time and in the manner specified in the notice); or
+- (c) if necessary, to reproduce, or assist in reproducing, in usable form, information recorded or stored in any documents or classes of documents specified in the notice (within the time and in the manner specified in the notice).
+
+(2) Information provided in response to a notice under subsection (1)(a) must be provided in the manner specified in the notice.
+
+(3) If a document is produced in response to a notice under subsection (1), the chief executive, or the person to whom the document is produced, may—
+
+- (a) inspect and make records of that document; and
+- (b) take copies of the document or of extracts from the document.
+
+<details><summary>Amendment history</summary>
+
+- Section 207A: inserted, on 28 November 2013, by [section 53](../2013/100-building-amendment-act-2013.md#DLM4818935) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5770176"></a>
+
+#### 207B Offence of failing to comply with chief executive's notice for provision of information
+
+A person who fails to comply with a notice served on that person under [section 207A](#DLM5770175) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 207B: inserted, on 28 November 2013, by [section 53](../2013/100-building-amendment-act-2013.md#DLM4818935) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 ### Appeal from chief executive's decisions
 
@@ -5513,7 +6013,7 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 
 (2) The right conferred by subsection (1)—
 
-- (a) is subject to the provisions of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241); and
+- (a) is subject to the power of a territorial authority to withhold information under the provisions of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241); and
 - (b) does not extend to a plan or specification that is marked confidential by any or all of the following persons for the reason set out in subsection (3):
   - (i) the person who submitted the plan or specification:
   - (ii) the owner of the building to which the plan or specification relates:
@@ -5530,6 +6030,12 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 (5) Subsection (4) is subject to [section 44A](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987.
 
 1991 No 150 s 27(3), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 217(2)(a): replaced, on 28 November 2013, by [section 54](../2013/100-building-amendment-act-2013.md#DLM3957619) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM307861"></a>
 
@@ -5738,49 +6244,45 @@ An authorised officer must,—
 
 ### Enforcement powers of territorial authority
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 28 November 2013, by [section 55](../2013/100-building-amendment-act-2013.md#DLM3957620) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
 <a id="DLM307879"></a>
 
 #### 229 Authorisation of enforcement officers
 
-(1) A territorial authority—
+<details><summary>Amendment history</summary>
 
-- (a) may authorise any of its officers to issue infringement notices under [section 372](#DLM309023); and
-- (b) if it grants an authorisation under paragraph (a), must supply the enforcement officer with a warrant.
+- Section 229: repealed, on 28 November 2013, by [section 55](../2013/100-building-amendment-act-2013.md#DLM3957620) of the Building Amendment Act 2013 (2013 No 100).
 
-(2) The warrant must clearly state the functions and powers that the enforcement officer has been authorised to carry out under this Act.
-
-1991 No 150 s 77(1), (2)
+</details>
 
 <a id="DLM307880"></a>
 
 #### 230 Conditions of authorisation
 
-(1) An enforcement officer who exercises or purports to exercise a power conferred by or under this Act—
+<details><summary>Amendment history</summary>
 
-- (a) must carry on him or her—
-  - (i) the warrant supplied under [section 229](#DLM307879); and
-  - (ii) evidence of his or her identity; and
-- (b) must produce, if required to do so, the warrant and the evidence referred to in paragraph (a).
+- Section 230: repealed, on 28 November 2013, by [section 55](../2013/100-building-amendment-act-2013.md#DLM3957620) of the Building Amendment Act 2013 (2013 No 100).
 
-(2) An enforcement officer who holds a warrant issued under [section 229](#DLM307879) must, on the termination of his or her appointment as an enforcement officer, surrender the warrant to the territorial authority.
+</details>
 
-1991 No 150 s 77(3), (4)
+*\[Repealed\]*
 
 <a id="DLM307881"></a>
 
 #### 231 Offence to impersonate enforcement officer
 
-(1) A person commits an offence if the person impersonates or falsely pretends to be an enforcement officer named in a warrant supplied under [section 229](#DLM307879).
-
-(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
-
-1991 No 150 s 80(h)
-
 <details><summary>Amendment history</summary>
 
-- Section 231(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 231: repealed, on 28 November 2013, by [section 55](../2013/100-building-amendment-act-2013.md#DLM3957620) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
+
+*\[Repealed\]*
 
 ### Delegation of power
 
@@ -8399,9 +8901,21 @@ The rules are a disallowable instrument, but not a legislative instrument, for t
 
 In this section and [sections 371 to 374](#DLM309022),—
 
+**enforcement officer** means a person who, under [section 371A](#DLM5770902), may issue an infringement notice
+
 **infringement fee**, in relation to an infringement offence, means the amount prescribed by regulations made under [section 402](#DLM309069) as the infringement fee for the offence
 
-**infringement offence** means an offence that is declared, by regulations made under [section 402](#DLM309069), to be an infringement offence for the purposes of this Act.
+**infringement offence** means—
+
+- (a) an offence that is declared, by regulations made under [section 402](#DLM309069), to be an infringement offence for the purposes of this Act; or
+- (b) an offence that is stated by a provision of this Act to be an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 370 **enforcement officer**: inserted, on 28 November 2013, by [section 61(1)](../2013/100-building-amendment-act-2013.md#DLM3957662) of the Building Amendment Act 2013 (2013 No 100).
+- Section 370 **infringement offence**: replaced, on 28 November 2013, by [section 61(2)](../2013/100-building-amendment-act-2013.md#DLM3957662) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM309022"></a>
 
@@ -8417,6 +8931,72 @@ In this section and [sections 371 to 374](#DLM309022),—
 <details><summary>Amendment history</summary>
 
 - Section 371(1)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM5770902"></a>
+
+#### 371A Who may issue infringement notices
+
+(1) The following persons may issue infringement notices:
+
+- (a) any person who has been authorised by the chief executive under [section 371B(1)](#DLM5770904):
+- (b) any officer of a territorial authority who has been authorised by the territorial authority under [section 371B(2)](#DLM5770904).
+
+(2) In this section and in [sections 371B](#DLM5770904) and [371D](#DLM5770906), **person** means a natural person.
+
+<details><summary>Amendment history</summary>
+
+- Section 371A: inserted, on 28 November 2013, by [section 62](../2013/100-building-amendment-act-2013.md#DLM3957667) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5770904"></a>
+
+#### 371B Authorisation to issue infringement notice
+
+(1) The chief executive may authorise any person to issue infringement notices under [section 372](#DLM309023).
+
+(2) A territorial authority may authorise any of its officers to issue infringement notices under [section 372](#DLM309023).
+
+(3) The chief executive or territorial authority, as the case may be, must issue the person authorised (the **enforcement officer**) with a warrant that clearly states the functions and powers that the enforcement officer has been authorised to perform or exercise under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 371B: inserted, on 28 November 2013, by [section 62](../2013/100-building-amendment-act-2013.md#DLM3957667) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5770905"></a>
+
+#### 371C Conditions of authorisation
+
+(1) An enforcement officer authorised under [section 371B](#DLM5770904) who exercises or purports to exercise the power to issue an infringement notice under [section 372](#DLM309023) must—
+
+- (a) carry on him or her—
+  - (i) the warrant issued under [section 371B(3)](#DLM5770904); and
+  - (ii) evidence of his or her identity; and
+- (b) if required to do so, produce the warrant and evidence referred to in paragraph (a).
+
+(2) An enforcement officer who holds a warrant issued under [section 371B(3)](#DLM5770904) must, on the termination of his or her appointment as an enforcement officer, surrender the warrant to the chief executive or the territorial authority, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 371C: inserted, on 28 November 2013, by [section 62](../2013/100-building-amendment-act-2013.md#DLM3957667) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
+
+<a id="DLM5770906"></a>
+
+#### 371D Offence to impersonate enforcement officer
+
+(1) A person commits an offence if the person impersonates or falsely pretends to be an enforcement officer named in a warrant issued under [section 371B(3)](#DLM5770904).
+
+(2) A person who commits an offence under this section is liable on conviction to a fine not exceeding $5,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 371D: inserted, on 28 November 2013, by [section 62](../2013/100-building-amendment-act-2013.md#DLM3957667) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -8461,7 +9041,16 @@ An infringement notice must be in the prescribed form and must contain the follo
 
 #### 374 Payment of infringement fees
 
-All infringement fees paid in respect of infringement offences must be paid to the relevant territorial authority.
+The infringement fee paid in respect of an infringement offence must be paid,—
+
+- (a) in the case of an infringement notice issued by a person authorised by a territorial authority, to that territorial authority:
+- (b) in the case of an infringement notice issued by the chief executive or by a person authorised by the chief executive, to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 374: replaced, on 28 November 2013, by [section 63](../2013/100-building-amendment-act-2013.md#DLM3957672) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 ### Proceedings for offences generally
 
@@ -8755,7 +9344,7 @@ Any civil proceedings against a building consent authority in respect of the per
 
 (1) No civil proceedings may be brought against a building consent authority for anything done or omitted to be done in good faith in reliance on any of the following documents:
 
-- (a) a compliance document:
+- (a) an acceptable solution or a verification method:
 - (b) a determination made by the chief executive under [subpart 1](#DLM307364) of Part 3:
 - (c) a current product certificate issued under [subpart 7](#DLM308236) of Part 3:
 - (ca) a current national multiple-use approval issued under [section 30F](#DLM2719422) (including, in any particular case, any minor customisations permitted by regulations made under [section 402(1)(kc)](#DLM309069)):
@@ -8782,6 +9371,7 @@ Any civil proceedings against a building consent authority in respect of the per
 
 - Section 392 heading: amended, on 14 April 2005, by [section 16(2)(s)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 392(1): amended, on 14 April 2005, by [section 16(2)(o)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
+- Section 392(1)(a): replaced, on 28 November 2013, by [section 65](../2013/100-building-amendment-act-2013.md#DLM3957675) of the Building Amendment Act 2013 (2013 No 100).
 - Section 392(1)(ca): inserted, on 1 February 2010, by [section 29](../2009/25-building-amendment-act-2009.md#DLM1524761) of the Building Amendment Act 2009 (2009 No 25).
 - Section 392(2)(b): amended, on 14 April 2005, by [section 16(2)(q)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
 - Section 392(2)(c): amended, on 14 April 2005, by [section 16(2)(q)](../2005/31-building-amendment-act-2005.md#DLM340868) of the Building Amendment Act 2005 (2005 No 31).
@@ -9068,9 +9658,18 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (w) prescribing—
   - (i) the matters in respect of which fees are payable under this Act, and the amount of those fees; or
   - (ii) the rate at which, or method by which, fees are to be calculated for the purposes of this Act:
+- (wa) defining the meaning of classifiable dam:
+- (wb) defining the meaning of referable dam:
+- (wc) designating or describing an area or proximity to an area or feature for the purposes of [section 134A](#DLM5769556):
 - (x) specifying criteria and standards that a dam owner must apply in—
   - (i) classifying dams; or
   - (ii) preparing a dam safety assurance programme:
+- (xa) prescribing disclosure information for the purposes of section 362D(2)(a) and the form of that disclosure information:
+- (xb) prescribing a checklist for the purposes of section 362D(2)(b) and the form of that checklist:
+- (xc) prescribing the minimum price for building work for the purposes of section 362D(1)(a) or prescribing the methodology for calculating that minimum price, or both:
+- (xd) prescribing the minimum price for building work for the purposes of section 362F(1) or prescribing the methodology for calculating that minimum price, or both:
+- (xe) prescribing the content of, or information or clauses or terms that must be contained in, a residential building contract for the purposes of section 362F(2)(c):
+- (xf) prescribing any or all of the information and documentation for the purposes of section 362T(2):
 - (y) specifying infringement offences for the purposes of this Act:
 - (z) setting the infringement fee for each infringement offence (which may not exceed $20,000):
 - (za) prescribing the forms that must be used for issuing an infringement notice:
@@ -9100,6 +9699,15 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - Section 402(1)(t)(ii): repealed, on 14 April 2005, by [section 20(2)](../2005/31-building-amendment-act-2005.md#DLM340873) of the Building Amendment Act 2005 (2005 No 31).
 - Section 402(1)(ta): inserted, on 15 March 2008, by [section 87(4)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(w): substituted, on 15 March 2008, by [section 87(5)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
+- Section 402(1)(wa): inserted, on 28 November 2013, by [section 67(1)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
+- Section 402(1)(wb): inserted, on 28 November 2013, by [section 67(1)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
+- Section 402(1)(wc): inserted, on 28 November 2013, by [section 67(1)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
+- Section 402(1)(xa): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
+- Section 402(1)(xb): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
+- Section 402(1)(xc): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
+- Section 402(1)(xd): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
+- Section 402(1)(xe): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
+- Section 402(1)(xf): inserted, on 28 November 2013, by [section 67(2)](../2013/100-building-amendment-act-2013.md#DLM3957677) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -9154,7 +9762,7 @@ Any regulations made under [section 402(1)(n)](#DLM309069) must not come into fo
 
 <a id="DLM309074"></a>
 
-#### 405 Incorporation of material by reference into regulations, certain Orders in Council, and compliance document
+#### 405 Incorporation of material by reference into regulations, certain Orders in Council, acceptable solutions, and verification methods
 
 (1) The following material may be incorporated by reference into any instrument:
 
@@ -9174,14 +9782,16 @@ Any regulations made under [section 402(1)(n)](#DLM309069) must not come into fo
 (4) In this section and in [sections 406 to 413](#DLM309075), **instrument** means—
 
 - (a) any regulations; and
-- (b) any compliance document; and
+- (b) any acceptable solution or verification method; and
 - (c) any Order in Council made under [section 41](#DLM306377) or [285](#DLM308297).
 
 <details><summary>Amendment history</summary>
 
+- Section 405 heading: amended, on 28 November 2013, by [section 68(1)](../2013/100-building-amendment-act-2013.md#DLM3957678) of the Building Amendment Act 2013 (2013 No 100).
 - Section 405 heading: amended, on 15 March 2008, by [section 88(1)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
 - Section 405(1): amended, on 15 March 2008, by [section 88(2)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
 - Section 405(4): added, on 15 March 2008, by [section 88(3)](../2008/4-building-amendment-act-2008.md#DLM1149870) of the Building Amendment Act 2008 (2008 No 4).
+- Section 405(4)(b): replaced, on 28 November 2013, by [section 68(2)](../2013/100-building-amendment-act-2013.md#DLM3957678) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
 
@@ -9195,7 +9805,13 @@ An amendment to, or replacement of, material incorporated by reference in an ins
 - (b) the amendment or replacement material is of the same general character as the material amended or replaced; and
 - (c) either,—
   - (i) in the case of material incorporated in regulations, regulations are made that state that the particular amendment or replacement has that effect; or
-  - (ii) in the case of material incorporated in a compliance document, the chief executive, by notice in the *Gazette*, adopts the amendment or replacement.
+  - (ii) in the case of material incorporated in an acceptable solution or a verification method, the chief executive, by notice in the *Gazette*, adopts the amendment or replacement.
+
+<details><summary>Amendment history</summary>
+
+- Section 406(c)(ii): amended, on 28 November 2013, by [section 69](../2013/100-building-amendment-act-2013.md#DLM3957679) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM309076"></a>
 
@@ -9224,8 +9840,8 @@ Material incorporated by reference in an instrument that expires or that is revo
   - (i) regulations to be made under this Act that incorporate material by reference; or
   - (ii) regulations under [section 406(c)(i)](#DLM309075) that state that an amendment to, or replacement of, material incorporated by reference in regulations has legal effect as part of the regulations; or
 - (b) the chief executive proposes to—
-  - (i) issue a compliance document that incorporates material by reference; or
-  - (ii) publish, under [section 406(c)(ii)](#DLM309075), a notice in the *Gazette* that adopts an amendment to, or replacement of, material incorporated by reference in a compliance document.
+  - (i) issue an acceptable solution or a verification method that incorporates material by reference; or
+  - (ii) publish, under [section 406(c)(ii)](#DLM309075), a notice in the *Gazette* that adopts an amendment to, or replacement of, material incorporated by reference in an acceptable solution or a verification method.
 
 (2) Before doing any of the things referred to in subsection (1), the Minister or, as the case may be, the chief executive must—
 
@@ -9250,6 +9866,8 @@ Material incorporated by reference in an instrument that expires or that is revo
 
 <details><summary>Amendment history</summary>
 
+- Section 409(1)(b)(i): amended, on 28 November 2013, by [section 70](../2013/100-building-amendment-act-2013.md#DLM3957680) of the Building Amendment Act 2013 (2013 No 100).
+- Section 409(1)(b)(ii): amended, on 28 November 2013, by [section 70](../2013/100-building-amendment-act-2013.md#DLM3957680) of the Building Amendment Act 2013 (2013 No 100).
 - Section 409(2)(c): repealed, on 14 April 2005, by [section 24(1)(a)](../2005/31-building-amendment-act-2005.md#DLM340882) of the Building Amendment Act 2005 (2005 No 31).
 - Section 409(2)(d)(iii): repealed, on 14 April 2005, by [section 24(1)(b)](../2005/31-building-amendment-act-2005.md#DLM340882) of the Building Amendment Act 2005 (2005 No 31).
 - Section 409(2A): inserted, on 14 April 2005, by [section 24(2)](../2005/31-building-amendment-act-2005.md#DLM340882) of the Building Amendment Act 2005 (2005 No 31).
@@ -9675,7 +10293,13 @@ If, before the commencement of this section, a person is liable to pay a levy un
 - (a) a document for use in establishing compliance with the building code has been prepared or approved under section 49(1) of the former Act; and
 - (b) in a case where that document has been approved, the approval has not been withdrawn under section 49(6) of that Act.
 
-(2) On and from the commencement of this section, the document referred to in subsection (1) must be treated as if it were a compliance document.
+(2) On and from the commencement of this section, the document referred to in subsection (1) must be treated as if it were an acceptable solution or a verification method.
+
+<details><summary>Amendment history</summary>
+
+- Section 439(2): amended, on 28 November 2013, by [section 72](../2013/100-building-amendment-act-2013.md#DLM3957682) of the Building Amendment Act 2013 (2013 No 100).
+
+</details>
 
 <a id="DLM309326"></a>
 
@@ -9842,187 +10466,436 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 - (a) the extent to which the building code complies with and meets the requirements of this Act; and
 - (b) the extent to which the building code is stated in sufficient detail to provide clear guidance on performance standards that buildings must meet to ensure compliance with the building code.
 
-<a id="DLM309339"></a>
+<a id="DLM5770963"></a>
 
-## Schedule 1 Exempt building work
+## Schedule 1 Building work for which building consent not required
 
-[s 41(1)(b)](#DLM306377)
-
-- (1) A building consent is not required for the following building work:
-  - (a) any lawful repair and maintenance using comparable materials, or replacement with a comparable component or assembly in the same position, of any component or assembly incorporated or associated with a building, including all lawful repair and maintenance of that nature that is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777), except—
-    - (i) complete or substantial replacement of a specified system; or
-    - (ii) complete or substantial replacement of any component or assembly contributing to the building’s structural behaviour or fire-safety properties; or
-    - (iii) repair or replacement (other than maintenance) of any component or assembly that has failed to satisfy the provisions of the building code for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
-    - (iv) repair or replacement of a water storage heater connected to a solid-fuel heater or other supplementary heat exchanger (other than—
-      - (A) repair of an open-vented water storage heater using the same pipework; or
-      - (B) replacement of an open-vented water storage heater with a comparable heater using the same pipework):
-  - (ab) the opening and reinstatement of any purpose-made access point within a drainage system that—
-    - (i) is not a NUO system or part of a NUO system; and
-    - (ii) is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777):
-  - (ac) the alteration to drains for a dwelling, if the alteration—
-    - (i) is of a minor nature (for example, shifting a gully trap); and
-    - (ii) does not include making any new connection to a service provided by a network utility operator; and
-    - (iii) is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777):
-  - (ad) the alteration to existing sanitary plumbing (as defined in [section 6](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397072) of the Plumbers, Gasfitters, and Drainlayers Act 2006) in a dwelling (for example, replacing a bath with a shower or moving a toilet) carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) and that is not repair or replacement to which paragraph (a)(iv) (other than subsubparagraph (A) or (B)) applies:
-  - (ae) the installation, replacement, or removal in any existing building of a window (including a roof window) or an exterior doorway if—
-    - (i) compliance with the provisions of the building code relating to structural stability is not reduced; and
-    - (ii) in the case of replacement, the window or doorway being replaced satisfied the provisions of the building code for durability:
-  - (af) the alteration to an entrance or an internal doorway of a dwelling to improve access for persons with disabilities, if compliance with the provisions of the building code relating to structural stability is not reduced:
-  - (ag) the alteration to the interior of any non-residential building (for example, a shop, office, library, factory, warehouse, church, or school), if the alteration does not—
-    - (i) reduce compliance with the provisions of the building code that relate to means of escape from fire, protection of other property, sanitary facilities, structural stability, fire-rating performance, and access and facilities for persons with disabilities; or
-    - (ii) modify or affect any specified system:
-  - (ah) the replacement or alteration of linings or finishes of any internal wall, ceiling, or floor of a dwelling:
-  - (b) the construction or alteration of any motorway sign, stopbank, culvert for carrying water under or in association with a road, or other similar structure that is a simple structure and is owned or controlled by a network utility operator or other similar organisation:
-  - (ba) the construction, installation, replacement, or alteration of a sign (whether free-standing or attached to a structure) and any structural support of the sign, if—
-    - (i) the surface area of the sign does not exceed 6 square metres and the sign does not exceed 3 metres in height above the supporting ground level; or
-    - (ii) the sign has been designed by a chartered professional engineer:
-  - (bb) the construction, installation, replacement, alteration, or removal of a height-restriction gantry:
-  - (c) the construction or alteration of any retaining wall that retains not more than 1.5 metres depth of ground and that does not support any surcharge or any load additional to the load of that ground (for example, the load of vehicles on a road):
-  - (ca) the construction, alteration, or removal of an internal wall (including the construction, alteration, or removal of an internal doorway) in any existing building if—
-    - (i) compliance with the provisions of the building code relating to structural stability is not reduced; and
-    - (ii) the means of escape from fire provided within the building are not detrimentally affected; and
-    - (iii) the wall is not made of units of material (such as brick, burnt clay, concrete, or stone) laid to a bond in and joined together with mortar:
-  - (d) the construction or alteration of any wall (except a retaining wall or an internal wall), fence (except a fence as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the Fencing of Swimming Pools Act 1987), or hoarding, in each case of a height not exceeding 2 metres above the supporting ground:
-  - (daa) the construction or alteration of any wall (except a retaining wall or an internal wall), fence (except a fence as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the Fencing of Swimming Pools Act 1987), or hoarding, in each case of a height not exceeding 2.5 metres above the supporting ground:
-  - (da) the construction or alteration of any dam that is not a large dam:
-  - (db) the construction, installation, replacement, or alteration of a retaining wall in a rural zone, if—
-    - (i) the wall retains no more than 3 metres depth of ground; and
-    - (ii) the distance between the wall and any legal boundary or existing building is at least the height of the wall; and
-    - (iii) the wall has been designed by a chartered professional engineer:
-  - (e) the construction or alteration of any tank or pool and any structural support of the tank or pool (except a swimming pool as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the Fencing of Swimming Pools Act 1987), including any tank or pool that is part of any other building for which a building consent is required,—
-    - (i) not exceeding 35 000 litres capacity and supported directly by the ground; or
-    - (ia) not exceeding 16 000 litres capacity and supported not more than 0.25 metre above the supporting ground; or
-    - (ib) not exceeding 8 000 litres capacity and supported not more than 0.5 metre above the supporting ground; or
-    - (ic) not exceeding 4 000 litres capacity and supported not more than 1 metre above the supporting ground; or
-    - (ii) not exceeding 2 000 litres capacity and supported not more than 2 metres above the supporting ground; or
-    - (iia) not exceeding 1 000 litres capacity and supported not more than 3 metres above the supporting ground:
-    - (iii) not exceeding 500 litres capacity and supported not more than 4 metres above the supporting ground:
-  - (f) the construction, alteration, or removal of any tent or marquee that has a floor area not exceeding 50 square metres if that tent or marquee is to be, or has been, used for public assembly for a period of not more than 1 month:
-  - (fa) the construction, alteration, or removal of any tent or marquee that has a floor area not exceeding 100 square metres if that tent or marquee is, or has been, for private use for a period of not more than 1 month:
-  - (fb) the construction, alteration, or removal of any tent or marquee that has a floor area not exceeding 100 square metres if that tent or marquee is to be, or has been, used for public assembly for a period of not more than 1 month:
-  - (g) the construction or alteration of any platform, bridge, or the like from which it is not possible for a person to fall more than 1 metre even if it collapses:
-  - (ga) the construction or alteration of any platform, bridge, or the like from which it is not possible for a person to fall more than 1.5 metres even if it collapses:
-  - (gb) the construction, installation, replacement, or alteration of any plinth or similar foundation that is or has been—
-    - (i) used for supporting mechanical plant, a tank, equipment, machinery, or any similar item; and
-    - (ii) designed by a chartered professional engineer:
-  - (gc) the construction, installation, replacement, alteration, or removal of a stall, booth, compartment, or similar structure that—
-    - (i) does not exceed 100 square metres in floor area; and
-    - (ii) is, or has been, for use at a fair, exhibition, or market for not more than 1 month:
-  - (h) the construction or alteration of any temporary storage stack of goods or materials:
-  - (i) building work in connection with any detached building (except a building that is required to be licensed in terms of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) or a building closer than its own height to any residential accommodation or to any legal boundary) that—
-    - (i) houses fixed plant or machinery, the only normal visits to which are intermittent visits for routine inspection and maintenance of that plant or machinery; or
-    - (ii) into which, or into the immediate vicinity of which, people cannot or do not normally go; or
-    - (iii) is used only by people engaged in the construction or maintenance of another building for which a building consent is required; or
-    - (iv) does not exceed 1 storey, does not exceed 10 square metres in floor area, and does not contain sanitary facilities or facilities for the storage of potable water, but may contain sleeping accommodation (without cooking facilities) if the detached building is used in connection with a dwelling:
-  - (j) building work in connection with the closing in of an existing veranda, patio, or the like so as to provide an enclosed porch, conservatory, or the like with a floor area not exceeding 5 square metres:
-  - (ja) the construction, alteration, or removal of any fabric, glass, or metal awning on any building that—
-    - (i) is on the ground or first storey level; and
-    - (ii) does not exceed 15 square metres in size:
-  - (jab) the construction, alteration, or removal of any fabric, glass, or metal awning on any building if the awning—
-    - (i) is on the ground or first storey level; and
-    - (ii) does not exceed 20 square metres in size:
-  - (jb) the construction, alteration, or removal of a pergola:
-  - (jc) the construction, alteration, or removal of a porch or verandah on any building where that porch or verandah—
-    - (i) is on the ground or first storey level; and
-    - (ii) is over a deck or a patio; and
-    - (iii) does not exceed 15 square metres in size:
-  - (jd) the construction, alteration, or removal of a porch or verandah on any building, if the porch or verandah—
-    - (i) is on the ground or first storey level; and
-    - (ii) is over a deck or a patio; and
-    - (iii) does not exceed 20 square metres in size:
-  - (je) the construction, installation, replacement, alteration, or removal of any shade sail made of fabric or other similar lightweight material, and any associated structural support, if the shade sail—
-    - (i) does not exceed 50 square metres in size; and
-    - (ii) is not closer than 1 metre to any legal boundary; and
-    - (iii) is on the ground level, or, if on a building, on the ground or first-storey level of the building:
-  - (jf) the construction, installation, replacement, alteration, or removal of a carport that does not exceed 20 square metres in size and is on the ground level:
-  - (jg) the installation of thermal insulation in an existing building other than in—
-    - (i) an external wall of the building; or
-    - (ii) an internal wall of the building that is a fire separation wall (also known as a firewall):
-  - (jh) the making of a penetration no greater than 30 centimetres in diameter to enable the passage of pipes, cables, ducts, wires, hoses, and the like through any existing building and any associated building work, such as weatherproofing, fireproofing, or sealing the penetration:
-  - (ji) the construction, installation, replacement, or alteration of playground equipment, if—
-    - (i) the work is for a government department, Crown entity, licensed early childhood centre, or territorial or regional authority, and the playground equipment has been designed by a chartered professional engineer; or
-    - (ii) the playground equipment is for use by a single household and no part of the equipment exceeds 3 metres in height above the supporting ground level:
-  - (k) any other building work in respect of which the territorial authority (or, as the case requires, the regional authority) considers that a building consent is not necessary for the purposes of this Act because that building work—
-    - (i) is unlikely to be carried out otherwise than in accordance with the building code; or
-    - (ii) if carried out otherwise than in accordance with the building code, is unlikely to endanger people or any building, whether on the same land or on other property:
-  - (l) the demolition of all or part of a damaged building that is detached (stand-alone) and is no more than 3 storeys high:
-  - (m) the repair or replacement of all or part of a damaged outbuilding, if—
-    - (i) the repair or replacement is made within the same area that the outbuilding or the original outbuilding (as the case may require) occupied; and
-    - (ii) in the case of any replacement, the replacement is made with a comparable outbuilding or part of an outbuilding:
-  - (n) the removal of any—
-    - (i) sign and any structural support of the sign; or
-    - (ii) retaining wall; or
-    - (iii) plinth or similar foundation; or
-    - (iv) playground equipment.
-- (2) In this schedule,—
-
-  **outbuilding** means a building classified as an outbuilding under [clause A1](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162579) of the building code
-
-  **rural zone** means any zone or area (other than a rural residential zone or area) that, in the district plan of the territorial authority in whose district the building work is to be undertaken, is described as a rural zone, rural resource area, rural environment, or by words of similar meaning.
-
-|  |
-| --- |
-| Compare: 1991 No 150 Schedule 3 |
+[s 42(1)(b)](#DLM306378)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1(a): substituted, on 15 March 2008, by [section 91(1)](../2008/4-building-amendment-act-2008.md#DLM1149874) of the Building Amendment Act 2008 (2008 No 4).
-- Schedule 1 clause 1(a): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
-- Schedule 1 clause 1(a)(iv): substituted, on 7 July 2010, by [section 11(1)](../2010/50-building-amendment-act-2010.md#DLM3040013) of the Building Amendment Act 2010 (2010 No 50).
-- Schedule 1 clause 1(ab): inserted, on 15 March 2008, by [section 91(1)](../2008/4-building-amendment-act-2008.md#DLM1149874) of the Building Amendment Act 2008 (2008 No 4).
-- Schedule 1 clause 1(ab)(ii): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
-- Schedule 1 clause 1(ac): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(ac)(iii): amended, on 1 April 2010, by [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798) of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
-- Schedule 1 clause 1(ad): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(ad): amended, on 13 March 2012, by [section 88(2)](../2012/23-building-amendment-act-2012.md#DLM3387919) of the Building Amendment Act 2012 (2012 No 23).
-- Schedule 1 clause 1(ad): amended, on 7 July 2010, by [section 11(2)](../2010/50-building-amendment-act-2010.md#DLM3040013) of the Building Amendment Act 2010 (2010 No 50).
-- Schedule 1 clause 1(ae): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(af): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(ag): inserted, on 16 October 2008, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(ah): inserted, on 23 December 2010, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(b): substituted, on 15 March 2008, by [section 91(2)](../2008/4-building-amendment-act-2008.md#DLM1149874) of the Building Amendment Act 2008 (2008 No 4).
-- Schedule 1 clause 1(b): amended, on 16 October 2008, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(ba): inserted, on 23 December 2010, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(bb): inserted, on 23 December 2010, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(c): amended, on 16 October 2008, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(ca): inserted, on 16 October 2008, by [clause 3(4)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(d): amended, on 16 October 2008, by [clause 3(5)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(d): amended, on 15 March 2008, by [section 91(3)](../2008/4-building-amendment-act-2008.md#DLM1149874) of the Building Amendment Act 2008 (2008 No 4).
-- Schedule 1 clause 1(daa): inserted, on 23 December 2010, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(da): inserted, on 15 March 2008, by [section 91(4)](../2008/4-building-amendment-act-2008.md#DLM1149874) of the Building Amendment Act 2008 (2008 No 4).
-- Schedule 1 clause 1(da): amended, on 16 October 2008, by [clause 3(6)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(db): inserted, on 23 December 2010, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(e): amended, on 16 October 2008, by [clause 3(7)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(e)(ia): inserted, on 23 December 2010, by [clause 4(5)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(e)(ib): inserted, on 23 December 2010, by [clause 4(5)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(e)(ic): inserted, on 23 December 2010, by [clause 4(5)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(e)(iia): inserted, on 23 December 2010, by [clause 4(6)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(f): substituted, on 16 October 2008, by [clause 3(8)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(fa): inserted, on 16 October 2008, by [clause 3(8)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(fb): inserted, on 23 December 2010, by [clause 4(7)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(g): amended, on 16 October 2008, by [clause 3(9)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(ga): inserted, on 23 December 2010, by [clause 4(8)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(gb): inserted, on 23 December 2010, by [clause 4(8)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(gc): inserted, on 23 December 2010, by [clause 4(8)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(h): amended, on 16 October 2008, by [clause 3(10)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(i)(iv): substituted, on 16 October 2008, by [clause 3(11)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(ja): inserted, on 16 October 2008, by [clause 3(12)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(jab): inserted, on 23 December 2010, by [clause 4(9)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(jb): inserted, on 16 October 2008, by [clause 3(12)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(jc): inserted, on 16 October 2008, by [clause 3(12)](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592406) of the Building (Schedule 1) Order 2008 (SR 2008/318).
-- Schedule 1 clause 1(jd): inserted, on 23 December 2010, by [clause 4(10)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(je): inserted, on 23 December 2010, by [clause 4(10)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(jf): inserted, on 23 December 2010, by [clause 4(10)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(jg): inserted, on 23 December 2010, by [clause 4(10)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(jh): inserted, on 23 December 2010, by [clause 4(10)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(ji): inserted, on 23 December 2010, by [clause 4(10)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(k): amended, on 14 April 2005, by [section 3(9)](../2005/31-building-amendment-act-2005.md#DLM340844) of the Building Amendment Act 2005 (2005 No 31).
-- Schedule 1 clause 1(l): added, on 23 December 2010, by [clause 4(11)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(m): added, on 23 December 2010, by [clause 4(11)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 1(n): added, on 23 December 2010, by [clause 4(11)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
-- Schedule 1 clause 2: added, on 23 December 2010, by [clause 4(12)](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357909) of the Building (Exempt Building Work) Order 2010 (SR 2010/431).
+- Schedule 1: replaced, on 28 November 2013 (but building work for which a building consent was not required under old Schedule 1 but for which a building consent is required under new Schedule 1 does not require a building consent if the building work commenced before this date), by [section 73(1)](../2013/100-building-amendment-act-2013.md#DLM3957683) of the Building Amendment Act 2013 (2013 No 100).
 
 </details>
+
+<a id="DLM5770964"></a>
+
+## Part 1 Exempted building work
+
+### General
+
+<a id="DLM5770966"></a>
+
+#### 1 General repair, maintenance, and replacement
+
+(1) The repair and maintenance of any component or assembly incorporated in or associated with a building, provided that comparable materials are used.
+
+(2) Replacement of any component or assembly incorporated in or associated with a building, provided that—
+
+- (a) a comparable component or assembly is used; and
+- (b) the replacement is in the same position.
+
+(3) However, subclauses (1) and (2) do not include the following building work:
+
+- (a) complete or substantial replacement of a specified system; or
+- (b) complete or substantial replacement of any component or assembly contributing to the building's structural behaviour or fire-safety properties; or
+- (c) repair or replacement (other than maintenance) of any component or assembly that has failed to satisfy the provisions of the building code for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
+- (d) sanitary plumbing or drainlaying under the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777).
+
+<a id="DLM5770967"></a>
+
+#### 2 Territorial and regional authority discretionary exemptions
+
+Any building work in respect of which the territorial authority or regional authority considers that a building consent is not necessary for the purposes of this Act because the authority considers that—
+
+- (a) the completed building work is likely to comply with the building code; or
+- (b) if the completed building work does not comply with the building code, it is unlikely to endanger people or any building, whether on the same land or on other property.
+
+<a id="DLM5770968"></a>
+
+#### 3 Single-storey detached buildings not exceeding 10 square metres in floor area
+
+(1) Building work in connection with any detached building that—
+
+- (a) is not more than 1 storey (being a floor level of up to 1 metre above the supporting ground and a height of up to 3.5 metres above the floor level); and
+- (b) does not exceed 10 square metres in floor area; and
+- (c) does not contain sanitary facilities or facilities for the storage of potable water; and
+- (d) does not include sleeping accommodation, unless the building is used in connection with a dwelling and does not contain any cooking facilities.
+
+(2) However, subclause (1) does not include building work in connection with a building that is closer than the measure of its own height to any residential building or to any legal boundary.
+
+<a id="DLM5770969"></a>
+
+#### 4 Unoccupied detached buildings
+
+(1) Building work in connection with any detached building that—
+
+- (a) houses fixed plant or machinery and under normal circumstances is entered only on intermittent occasions for the routine inspection and maintenance of that plant or machinery; or
+- (b) is a building, or is in a vicinity, that people cannot enter or do not normally enter; or
+- (c) is used only by people engaged in building work—
+  - (i) in relation to another building; and
+  - (ii) for which a building consent is required.
+
+(2) However, subclause (1) does not include building work in connection with a building that is closer than the measure of its own height to any residential building or to any legal boundary.
+
+<a id="DLM5770970"></a>
+
+#### 5 Tents, marquees, and similar lightweight structures
+
+Building work in connection with any tent or marquee, or any similar lightweight structure (for example, a stall, booth, or compartment used at fairs, exhibitions, or markets) that—
+
+- (a) does not exceed 100 square metres in floor area; and
+- (b) is to be, or has been, used for a period of not more than 1 month.
+
+<a id="DLM5770971"></a>
+
+#### 6 Pergolas
+
+Building work in connection with a pergola.
+
+<a id="DLM5770972"></a>
+
+#### 7 Repair or replacement of outbuilding
+
+The repair or replacement of all or part of an outbuilding if—
+
+- (a) the repair or replacement is made within the same footprint area that the outbuilding or the original outbuilding (as the case may be) occupied; and
+- (b) in the case of any replacement, the replacement is made with a comparable outbuilding or part of an outbuilding; and
+- (c) the outbuilding is a detached building that is not more than 1 storey; and
+- (d) the outbuilding is not intended to be open to, or used by, members of the public.
+
+### Existing buildings: additions and alterations
+
+<a id="DLM5770974"></a>
+
+#### 8 Windows and exterior doorways in existing dwellings and outbuildings
+
+Building work in connection with a window (including a roof window) or an exterior doorway in an existing dwelling that is not more than 2 storeys or in an existing outbuilding that is not more than 2 storeys, except,—
+
+- (a) in the case of replacement, if the window or doorway being replaced has failed to satisfy the provisions of the building code for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
+- (b) if the building work modifies or affects any specified system.
+
+<a id="DLM5770975"></a>
+
+#### 9 Alteration to existing entrance or internal doorway to facilitate access for persons with disabilities
+
+Building work in connection with an existing entrance or internal doorway of a detached or semi-detached dwelling to improve access for persons with disabilities.
+
+<a id="DLM5770976"></a>
+
+#### 10 Interior alterations to existing non-residential building
+
+Building work in connection with the interior of any existing non-residential building (for example, a shop, office, library, factory, warehouse, church, or school) if the building work—
+
+- (a) does not modify or affect the primary structure of the building; and
+- (b) does not modify or affect any specified system; and
+- (c) does not relate to a wall that is—
+  - (i) a fire separation wall (also known as a firewall); or
+  - (ii) made of units of material (such as brick, burnt clay, concrete, or stone) laid to a bond in and joined together with mortar; and
+- (d) does not include sanitary plumbing or drainlaying under the [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777).
+
+<a id="DLM5770977"></a>
+
+#### 11 Internal walls and doorways in existing building
+
+Building work in connection with an internal wall (including an internal doorway) in any existing building unless the wall is—
+
+- (a) load-bearing; or
+- (b) a bracing element; or
+- (c) a fire separation wall (also known as a firewall); or
+- (d) part of a specified system; or
+- (e) made of units of material (such as brick, burnt clay, concrete, or stone) laid to a bond in and joined together with mortar.
+
+<a id="DLM5770978"></a>
+
+#### 12 Internal linings and finishes in existing dwelling
+
+Building work in connection with any internal linings or finishes of any wall, ceiling, or floor of an existing dwelling.
+
+<a id="DLM5770979"></a>
+
+#### 13 Thermal insulation
+
+Building work in connection with the installation of thermal insulation in an existing building other than in—
+
+- (a) an external wall of the building; or
+- (b) an internal wall of the building that is a fire separation wall (also known as a firewall).
+
+<a id="DLM5770980"></a>
+
+#### 14 Penetrations
+
+(1) Building work in connection with the making of a penetration not exceeding 300 millimetres in diameter to enable the passage of pipes, cables, ducts, wires, hoses, and the like through any existing dwelling or outbuilding and any associated building work, such as weatherproofing, fireproofing, or sealing, provided that—
+
+- (a) in the case of a dwelling, the dwelling is detached or in a building that is not more than 3 storeys; and
+- (b) in the case of an outbuilding, the outbuilding is detached and is not more than 3 storeys.
+
+(2) In the case of an existing building to which subclause (1) does not apply, building work in connection with the making of a penetration not exceeding 300 millimetres in diameter to enable the passage of pipes, cables, ducts, wires, hoses, and the like through the building and any associated building work, such as weatherproofing, fireproofing, or sealing, provided that the penetration—
+
+- (a) does not modify or affect the primary structure of the building; and
+- (b) does not modify or affect any specified system.
+
+<a id="DLM5770981"></a>
+
+#### 15 Closing in existing veranda or patio
+
+Building work in connection with the closing in of an existing veranda, patio, or the like so as to provide an enclosed porch, conservatory, or the like with a floor area not exceeding 5 square metres.
+
+<a id="DLM5770982"></a>
+
+#### 16 Awnings
+
+Building work in connection with an awning that—
+
+- (a) is on or attached to an existing building; and
+- (b) is on the ground or first-storey level of the building; and
+- (c) does not exceed 20 square metres in size; and
+- (d) does not overhang any area accessible by the public, including private areas with limited public access, for example, restaurants and bars.
+
+<a id="DLM5770983"></a>
+
+#### 17 Porches and verandas
+
+Building work in connection with a porch or a veranda that—
+
+- (a) is on or attached to an existing building; and
+- (b) is on the ground or first-storey level of the building; and
+- (c) does not exceed 20 square metres in floor area; and
+- (d) does not overhang any area accessible by the public, including private areas with limited public access, for example, restaurants and bars.
+
+<a id="DLM5770984"></a>
+
+#### 18 Carports
+
+Building work in connection with a carport that—
+
+- (a) is on or attached to an existing building; and
+- (b) is on the ground level of the building; and
+- (c) does not exceed 20 square metres in floor area.
+
+<a id="DLM5770985"></a>
+
+#### 19 Shade sails
+
+Building work in connection with a shade sail made of fabric or other similar lightweight material, and associated structural support, that—
+
+- (a) does not exceed 50 square metres in size; and
+- (b) is no closer than 1 metre to any legal boundary; and
+- (c) is on the ground level, or, if on a building, on the ground or first-storey level of the building.
+
+### Other structures
+
+<a id="DLM5770987"></a>
+
+#### 20 Retaining walls
+
+Building work in connection with a retaining wall that—
+
+- (a) retains not more than 1.5 metres depth of ground; and
+- (b) does not support any surcharge or any load additional to the load of that ground (for example, the load of vehicles).
+
+<a id="DLM5770988"></a>
+
+#### 21 Fences and hoardings
+
+(1) Building work in connection with a fence or hoarding in each case not exceeding 2.5 metres in height above the supporting ground.
+
+(2) Subclause (1) does not include a fence as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the Fencing of Swimming Pools Act 1987.
+
+<a id="DLM5770989"></a>
+
+#### 22 Dams (excluding large dams)
+
+Building work in connection with a dam that is not a large dam.
+
+<a id="DLM5770990"></a>
+
+#### 23 Tanks and pools (excluding swimming pools)
+
+Building work in connection with a tank or pool and any structure in support of the tank or pool (except a swimming pool as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the Fencing of Swimming Pools Act 1987), including any tank or pool that is part of any other building for which a building consent is required, that—
+
+- (a) does not exceed 500 litres capacity and is supported not more than 4 metres above the supporting ground; or
+- (b) does not exceed 1 000 litres capacity and is supported not more than 3 metres above the supporting ground; or
+- (c) does not exceed 2 000 litres capacity and is supported not more than 2 metres above the supporting ground; or
+- (d) does not exceed 4 000 litres capacity and is supported not more than 1 metre above the supporting ground; or
+- (e) does not exceed 8 000 litres capacity and is supported not more than 0.5 metres above the supporting ground; or
+- (f) does not exceed 16 000 litres capacity and is supported not more than 0.25 metres above the supporting ground; or
+- (g) does not exceed 35 000 litres capacity and is supported directly by ground.
+
+<a id="DLM5770991"></a>
+
+#### 24 Decks, platforms, bridges, boardwalks, etc
+
+Building work in connection with a deck, platform, bridge, boardwalk, or the like from which it is not possible to fall more than 1.5 metres even if it collapses.
+
+<a id="DLM5770992"></a>
+
+#### 25 Signs
+
+Building work in connection with a sign (whether free-standing or attached to a structure) and any structural support of the sign if—
+
+- (a) no face of the sign exceeds 6 square metres in surface area; and
+- (b) the top of the sign does not exceed 3 metres in height above the supporting ground level.
+
+<a id="DLM5770993"></a>
+
+#### 26 Height-restriction gantries
+
+Building work in connection with a height-restriction gantry.
+
+<a id="DLM5770994"></a>
+
+#### 27 Temporary storage stacks
+
+Building work in connection with a temporary storage stack of goods or materials.
+
+<a id="DLM5770995"></a>
+
+#### 28 Private household playground equipment
+
+Building work in connection with playground equipment if—
+
+- (a) the equipment is for use by a single private household; and
+- (b) no part of the equipment exceeds 3 metres in height above the supporting ground level.
+
+### Network utility operators or other similar organisations
+
+<a id="DLM5770997"></a>
+
+#### 29 Certain structures owned or controlled by network utility operators or other similar organisations
+
+Building work in connection with a motorway sign, stopbank, culvert for carrying water under or in association with a road, or other similar structure that is—
+
+- (a) a simple structure; and
+- (b) owned or controlled by a network utility operator or other similar organisation.
+
+### Demolition
+
+<a id="DLM5770999"></a>
+
+#### 30 Demolition of detached building
+
+The complete demolition of a building that is detached and is not more than 3 storeys.
+
+<a id="DLM5771800"></a>
+
+#### 31 Removal of building element
+
+The removal of a building element from a building that is not more than 3 storeys, provided that the removal does not affect—
+
+- (a) the primary structure of the building; or
+- (b) any specified system; or
+- (c) any fire separation.
+
+<a id="DLM5771801"></a>
+
+## Part 2 Sanitary plumbing and drainlaying carried out by person authorised under Plumbers, Gasfitters, and Drainlayers Act 2006
+
+### Plumbing and drainage
+
+<a id="DLM5771803"></a>
+
+#### 32 Repair, maintenance, and replacement
+
+(1) The repair and maintenance of any sanitary plumbing and drainage in or associated with a building, provided that comparable materials are used.
+
+(2) Replacement of sanitary plumbing and drainage in or associated with a building, provided that—
+
+- (a) a comparable component or assembly is used; and
+- (b) the replacement is in the same position.
+
+(3) However, subclauses (1) and (2) do not include the following building work:
+
+- (a) complete or substantial replacement of a specified system; or
+- (b) repair or replacement (other than maintenance) of any component or assembly that has failed to satisfy the provisions of the building code for durability, for example, through a failure to comply with the external moisture requirements of the building code; or
+- (c) repair or replacement of any water heater (unless permitted under [clauses 36 to 38](#DLM5771808)).
+
+<a id="DLM5771804"></a>
+
+#### 33 Drainage access points
+
+The opening and reinstatement of any purpose-made access point within a drainage system that is not a NUO system or part of a NUO system.
+
+<a id="DLM5771805"></a>
+
+#### 34 Minor alteration to drains
+
+(1) Alteration to drains for a dwelling if the alteration is of a minor nature, for example, shifting a gully trap.
+
+(2) Subclause (1) does not include making any new connection to a service provided by a network utility operator.
+
+<a id="DLM5771806"></a>
+
+#### 35 Alteration to existing sanitary plumbing (excluding water heaters)
+
+(1) Alteration to existing sanitary plumbing in a building, provided that—
+
+- (a) the total number of sanitary fixtures in the building is not increased by the alteration; and
+- (b) the alteration does not modify or affect any specified system.
+
+(2) Subclause (1) does not include an alteration to a water heater.
+
+### Water heaters
+
+<a id="DLM5771808"></a>
+
+#### 36 Repair and maintenance of existing water heater
+
+The repair or maintenance of any existing water heater using comparable materials, comparable components, or a comparable assembly.
+
+<a id="DLM5771809"></a>
+
+#### 37 Replacement of open-vented water storage heater connected to supplementary heat exchanger
+
+The replacement of any water-storage heater connected to a solid-fuel heater or other supplementary heat exchanger if the replacement—
+
+- (a) is a comparable open-vented water storage heater; and
+- (b) is fixed in the same position, and uses the same pipework, as the replaced water storage heater.
+
+<a id="DLM5771810"></a>
+
+#### 38 Replacement or repositioning of water heater that is connected to, or incorporates, controlled heat source
+
+The replacement of any water heater (including the repositioning of an existing water heater) if the replacement water heater is connected to, or incorporates, a controlled heat source or, if connected to or incorporating more than 1 heat source, 2 or more heat sources all of which are controlled.
+
+<a id="DLM5771811"></a>
+
+## Part 3 Building work for which design is carried out or reviewed by chartered professional engineer
+
+<a id="DLM5771812"></a>
+
+#### 39 Signs
+
+Building work in connection with any sign (whether freestanding or attached to a structure) and any structural support of the sign.
+
+<a id="DLM5771813"></a>
+
+#### 40 Plinths
+
+Building work in connection with any plinth or similar foundation if the plinth or foundation supports plant, a tank, equipment, machinery, or any similar item.
+
+<a id="DLM5771814"></a>
+
+#### 41 Retaining walls
+
+(1) Building work in connection with a retaining wall in a rural zone, if—
+
+- (a) the wall retains not more than 3 metres depth of ground; and
+- (b) the distance between the wall and any legal boundary or existing building is at least the height of the wall.
+
+(2) In subclause (1), **rural zone** means any zone or area (other than a rural residential area) that, in the district plan of the territorial authority in whose district the building work is to be undertaken, is described as a rural zone, rural resource area, or rural environment, or by words of similar meaning.
+
+<a id="DLM5771816"></a>
+
+#### 42 Certain public playground equipment
+
+Building work in connection with playground equipment if the work is for a government department, Crown entity, licensed early childhood centre, territorial or regional authority, or other similar public organisation.
+
+<a id="DLM5771817"></a>
+
+#### 43 Removal of sign, plinth, retaining wall, or public playground equipment
+
+The removal of any of the structures referred to in [clauses 39 to 42](#DLM5771812), whether or not the design of the structure has been carried out or reviewed by a chartered professional engineer.
 
 <a id="DLM309341"></a>
 
@@ -10859,6 +11732,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Building Amendment Act 2013](../2013/100-building-amendment-act-2013.md#DLM3957232) (2013 No 100)
+
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Building Amendment Act 2012](../2012/23-building-amendment-act-2012.md#DLM3387706) (2012 No 23)
@@ -10867,15 +11742,11 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
-[Building (Exempt Building Work) Order 2010](../../../secondary-legislation/pco-drafted/2010/431-building-exempt-building-work-order-2010.md#DLM3357900) (SR 2010/431)
-
 Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): [section 4](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925108)
 
 [Building Amendment Act 2010](../2010/50-building-amendment-act-2010.md#DLM3040000) (2010 No 50)
 
 [Building Amendment Act 2009](../2009/25-building-amendment-act-2009.md#DLM1524700) (2009 No 25)
-
-[Building (Schedule 1) Order 2008](../../../secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md#DLM1592400) (SR 2008/318)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
