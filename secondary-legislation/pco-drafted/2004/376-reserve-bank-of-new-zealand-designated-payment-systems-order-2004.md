@@ -1,5 +1,5 @@
 ---
-title: "Reserve Bank of New Zealand (Designated Payment Systems) Order 2004"
+title: "Reserve Bank of New Zealand (Designated Settlement Systems) Order 2004"
 work: "secondary-legislation/pco-drafted/2004/376"
 number: "SR 2004/376"
 made: "2004-11-01"
@@ -8,11 +8,13 @@ gazetted: "2004-11-04"
 
 <a id="DLM295624"></a>
 
-# Reserve Bank of New Zealand (Designated Payment Systems) Order 2004
+# Reserve Bank of New Zealand (Designated Settlement Systems) Order 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/376/en/2004-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/376/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 November 2004
+**Version as at:** 28 November 2013
+
+**Former title:** Reserve Bank of New Zealand (Designated Payment Systems) Order 2004
 
 Silvia Cartwright, Governor-General
 
@@ -22,11 +24,17 @@ At Wellington this 1st day of November 2004
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Reserve Bank of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Order name: amended, on 28 November 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
 
 Pursuant to [section 156M](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the advice of the Minister of Finance given in accordance with a recommendation of the Reserve Bank of New Zealand, makes the following order.
 
@@ -36,7 +44,13 @@ Pursuant to [section 156M](../../../act/public/1989/157-reserve-bank-of-new-zeal
 
 #### 1 Title
 
-This order is the Reserve Bank of New Zealand (Designated Payment Systems) Order 2004.
+This order is the Reserve Bank of New Zealand (Designated Settlement Systems) Order 2004.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1: amended, on 28 November 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
 
 <a id="DLM295629"></a>
 
@@ -46,134 +60,380 @@ This order comes into force on 5 November 2004.
 
 <a id="DLM295630"></a>
 
-#### 3 Interpretation
+#### 3 References to former Title
 
-(1) In this order, unless the context otherwise requires,—
+As from the commencement of this clause, every reference in any enactment and in any document to the Reserve Bank of New Zealand (Designated Payment Systems) Order 2004 must, unless the context otherwise provides, be read as a reference to the Reserve Bank of New Zealand (Designated Settlement Systems) Order 2004.
 
-**Act** means the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
+<details><summary>Amendment history</summary>
 
-**CLS System** or **Continuous Linked Settlement System** means the continuous linked settlement system operated by CLS Bank International
+- Clause 3: replaced, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
 
-**designated payment system** means—
+</details>
 
-- (a) CLS System:
-- (b) ESAS
+<a id="DLM5765185"></a>
 
-**ESAS** or **Exchange Settlement Account System** means the exchange settlement account system owned, operated, and managed by or on behalf of the Reserve Bank
+## Part 1 Designation of CLS System
 
-**Reserve Bank** means the Reserve Bank of New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) Any term or expression that is defined in the Act and used, but not defined, in this order has the same meaning as in the Act.
+- Part 1 heading: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
 
 <a id="DLM295643"></a>
 
-#### 4 Designated payment systems
+#### 4 Interpretation
 
-The following payment systems are declared to be designated payment systems under [section 156M](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Act:
+(1) In this Part, unless the context otherwise requires,—
 
-- (a) CLS System:
-- (b) ESAS.
+**CLS contact person** has the meaning given to it in [clause 8](#DLM295647)
+
+**CLS System** means the continuous linked settlement system operated by CLS Bank International.
+
+(2) Any term that is defined in the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) and used, but not defined, in this order has the meaning as in that Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: replaced, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
 
 <a id="DLM295644"></a>
 
-#### 5 Documents evidencing rules of designated payment systems
+#### 5 Designation of CLS System as designated settlement system
 
-For the purposes of [section 156M(2)(b)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Act, the documents that evidence the rules of the designated payment systems are,—
+The CLS System is declared to be a designated settlement system.
 
-- (a) in the case of the CLS System,—
-  - (i) the CLS Bank International Rules dated 19 September 2002; and
-  - (ii) the Settlement Member Agreement in the form dated 31 August 2004; and
-- (b) in the case of ESAS,—
-  - (i) the Exchange Settlement Account Terms and Conditions (Incorporating Service Levels) in the form in which they existed on the date of commencement of this order; and
-  - (ii) the Settlement Submission Mechanism Notice in force on the date of commencement of this order.
+<details><summary>Amendment history</summary>
+
+- Clause 5: replaced, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
 
 <a id="DLM295645"></a>
 
-#### 6 Contact persons for designated payment systems
+#### 6 Documents that evidence rules of CLS System
 
-For the purposes of [section 156M(2)(c)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Act, the contact persons for the designated payment systems are,—
+The documents that evidence the rules of the CLS System are—
 
-- (a) in the case of the CLS System, the General Counsel of CLS Bank International; and
-- (b) in the case of ESAS, the Chief Financial Officer of the Reserve Bank.
+- (a) the CLS Bank International Rules; and
+- (b) the Settlement Member Agreement.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: replaced, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
 
 <a id="DLM295646"></a>
 
-#### 7 Conditions of designation
+#### 7 Specified operator of CLS System
 
-A designation under [clause 4](#DLM295643) is subject to the following conditions:
+CLS Bank International is the specified operator of the CLS System.
 
-- (a) that the designated payment system must comply, and continue to comply, with any laws and regulatory requirements relating to its operation; and
-- (b) that the contact person of the designated payment system must give written notice to the Head of Financial Stability of the Reserve Bank of any change to—
-  - (i) the operator of the designated payment system; and
-  - (ii) the contact person of the designated payment system.
+<details><summary>Amendment history</summary>
+
+- Clause 7: replaced, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
 
 <a id="DLM295647"></a>
 
-#### 8 Participants of designated payment systems
+#### 8 Contact person for CLS System
 
-For the purposes of [section 156M(3)(b)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Act,—
+Notices relating to the CLS System must be given to the person occupying the position of Head of Legal of CLS Bank International (the **CLS contact person**).
 
-- (a) CLS Bank International is a participant of the CLS System; and
-- (b) the Reserve Bank is a participant of ESAS.
+<details><summary>Amendment history</summary>
+
+- Clause 8: replaced, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765155"></a>
+
+#### 9 Conditions to which designation of CLS System is subject
+
+The designation of the CLS System as a designated settlement system is subject to the conditions in [Schedule 1](#DLM5765126).
+
+<details><summary>Amendment history</summary>
+
+- Clause 9: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765193"></a>
+
+#### 10 Operator is participant in CLS System
+
+CLS Bank International is—
+
+- (a) the operator of the CLS System; and
+- (b) a participant in the CLS System.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765195"></a>
+
+#### 11 CLS System is pure payment system
+
+The CLS System is a pure payment system.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765108"></a>
+
+## Part 2 Designation of Exchange Settlement Account System
+
+<details><summary>Amendment history</summary>
+
+- Part 2: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765109"></a>
+
+#### 12 Interpretation
+
+(1) In this Part, unless the context otherwise requires,—
+
+**ESAS contact person** has the meaning given to it in [clause 16](#DLM5765117)
+
+**Exchange Settlement Account System** means the exchange settlement account system owned by, and operated and managed by or on behalf of, the Reserve Bank of New Zealand.
+
+(2) Any term that is defined in the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) and used, but not defined, in this order has the meaning as in that Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765114"></a>
+
+#### 13 Designation of Exchange Settlement Account System as designated settlement system
+
+The Exchange Settlement Account System is declared to be a designated settlement system.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765115"></a>
+
+#### 14 Documents that evidence rules of Exchange Settlement Account System
+
+The documents that evidence the rules of the Exchange Settlement Account System are—
+
+- (a) the Exchange Settlement Account Terms and Conditions (Incorporating Service Levels); and
+- (b) the Settlement Submission Mechanism Notice.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765116"></a>
+
+#### 15 Specified operator of Exchange Settlement Account System
+
+The Reserve Bank of New Zealand is the specified operator of the Exchange Settlement Account System.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765117"></a>
+
+#### 16 Contact person for Exchange Settlement Account System
+
+Notices relating to the Exchange Settlement Account System must be given to the Chief Financial Officer of the Reserve Bank of New Zealand (the **ESAS contact person**).
+
+<details><summary>Amendment history</summary>
+
+- Clause 16: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765119"></a>
+
+#### 17 Conditions to which designation of Exchange Settlement Account System is subject
+
+The designation of the Exchange Settlement Account System as a designated settlement system is subject to the conditions in [Schedule 2](#DLM5765142).
+
+<details><summary>Amendment history</summary>
+
+- Clause 17: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765120"></a>
+
+#### 18 Operator is participant in Exchange Settlement Account System
+
+The Reserve Bank of New Zealand is—
+
+- (a) the operator of the Exchange Settlement Account System; and
+- (b) a participant in the Exchange Settlement Account System.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765121"></a>
+
+#### 19 Exchange Settlement Account System is pure payment system
+
+The Exchange Settlement Account System is a pure payment system.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19: inserted, on 28 November 2013, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765126"></a>
+
+## Schedule 1 Conditions of designation of CLS System as designated settlement system
+
+[cl 9](#DLM5765155)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 28 November 2013, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765127"></a>
+
+#### 1 Conditions of designation
+
+While CLS Bank International continues to be regulated and supervised by the Federal Reserve and there continues to be a co-operative oversight arrangement for the CLS System in accordance with the Protocol for the Co-operative Oversight Arrangement for CLS (the **Protocol**), the designation of the CLS System as a designated settlement system is subject to the following conditions:
+
+- (a) that the CLS System complies, and continues to comply, with all laws and regulatory requirements (whether of New Zealand, another country, or any jurisdiction of another country) relating to its operation; and
+- (b) that the specified operator notifies the Reserve Bank of New Zealand immediately either directly or through the oversight committee established by the Protocol upon becoming aware that any of the following has occurred, or is likely to occur:
+  - (i) a material non-compliance with the risk management framework, or with a law or regulatory requirement (whether of New Zealand, another country, or any jurisdiction of another country) relating to the CLS System's operation:
+  - (ii) an event that materially increases risk to the CLS System:
+  - (iii) an outage or other material incident relating to the CLS System; and
+- (c) that the specified operator notifies the Reserve Bank of New Zealand a reasonable time before there is a change—
+  - (i) of operator; or
+  - (ii) of the CLS system's contact person; and
+- (d) that the specified operator publishes at least every 3 years, or more frequently if there is a material change to the system or its environment, a self-assessment carried out against the required standards; and
+- (e) that, if required to do so by the Reserve Bank of New Zealand acting in accordance with the Protocol, the specified operator reports to the Reserve Bank of New Zealand, or publishes information, on—
+  - (i) the financial statements for, and financial resources of, the CLS System over the reporting period; and
+  - (ii) the risk management of the CLS System over the reporting period and the extent to which risks have been managed in accordance with the risk management framework; and
+  - (iii) the operational performance of the CLS System over the reporting period; and
+  - (iv) the governance of the CLS System over the reporting period; and
+  - (v) any changes that have been made to the risk management framework over the reporting period and the reasons for those changes.
+
+<a id="DLM5765129"></a>
+
+#### 2 Definitions
+
+In these conditions,—
+
+**Federal Reserve** means the United States Federal Reserve System, which includes the Board of Governors of the Federal Reserve System and the Federal Reserve Bank of New York
+
+**material non-compliance**, **material increase of risk**, and **material incidents** include matters that are likely to compromise the integrity of the CLS System or undermine confidence in the CLS System
+
+**reasonable time before** means a period of time that, in the circumstances, is sufficient to allow the Reserve Bank of New Zealand to properly consider the effect of a change on the CLS System before the change occurs
+
+**required standards** means—
+
+- (a) the *Principles for financial market infrastructures* published by the Committee on Payment and Settlement Systems and the Technical Committee of the International Organization of Securities Commissions; or
+- (b) any standard that replaces those principles; or
+- (c) any standard against which the Federal Reserve requires the specified operator to carry out a self-assessment with respect to the CLS system
+
+**risk management framework** means any policy or procedure of the system operators concerning the management of their risks in relation to the CLS System.
+
+<a id="DLM5765142"></a>
+
+## Schedule 2 Conditions of designation of Exchange Settlement Account System as designated settlement system
+
+[cl 17](#DLM5765119)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 28 November 2013, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) of the Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013 (SR 2013/439).
+
+</details>
+
+<a id="DLM5765143"></a>
+
+#### 1 Conditions of designation
+
+The designation of the Exchange Settlement Account System as a designated settlement system is subject to the following conditions:
+
+- (a) that the Exchange Settlement Account System complies, and continues to comply, with all laws and regulatory requirements (whether of New Zealand, another country, or any jurisdiction of another country) relating to its operation; and
+- (b) that the ESAS contact person notifies the Prudential Supervision Department of the Reserve Bank of New Zealand immediately upon becoming aware that any of the following have occurred, or may occur:
+  - (i) a material non-compliance with the risk management framework, or a law or regulatory requirement (whether of New Zealand, another country, or any jurisdiction of another country) relating to the operation of the Exchange Settlement Account System:
+  - (ii) an event that materially increases the risk to the Exchange Settlement Account System:
+  - (iii) an outage or material incident; and
+- (c) that the ESAS contact person notifies the Prudential Supervision Department of the Reserve Bank of New Zealand a reasonable time before there is a change—
+  - (i) to the risk management framework; or
+  - (ii) of operator; or
+  - (iii) of the ESAS contact person; or
+  - (iv) of any of the senior management responsible for the operation of the Exchange Settlement Account System; and
+- (d) that at the intervals and for the reporting periods required by the Exchange Settlement Account Terms and Conditions, the specified operator publishes an audit report on the Exchange Settlement Account System; and
+- (e) that the specified operator publishes at least every 3 years, or more frequently if there is a material change to the system or its environment, a self-assessment carried out against the required standards; and
+- (f) that the specified operator publishes annually, within 3 months of its balance date, information on—
+  - (i) the financial statements for, and financial resources of, the Exchange Settlement Account System over the financial year ended on the balance date; and
+  - (ii) the risk management of the Exchange Settlement Account System over the financial year ended on the balance date and the extent to which risks have been managed in accordance with the risk management framework; and
+  - (iii) the operational performance of the Exchange Settlement Account System over the financial year ended on the balance date; and
+  - (iv) the governance of the Exchange Settlement Account System over the financial year ended on the balance date; and
+  - (v) any changes that have been made to the risk management framework over the financial year ended on the balance date and the reasons for these changes.
+
+<a id="DLM5765144"></a>
+
+#### 2 Definitions used in this schedule
+
+In this schedule,—
+
+**material non-compliance**, **material increase of risk**, and **material incidents** include matters that are likely to—
+
+- (a) compromise the integrity of the Exchange Settlement Account System; or
+- (b) undermine confidence in the Exchange Settlement Account System
+
+**reasonable time before** means a period that, in the circumstances, is sufficient to allow the Prudential Supervision Department of the Reserve Bank of New Zealand to properly consider the effect of a change on the Exchange Settlement Account System before the change occurs
+
+**required standards** means the *Principles for financial market infrastructures* published by the Committee on Payment and Settlement Systems and the Technical Committee of the International Organization of Securities Commissions or any standard that replaces those principles
+
+**risk management framework** means any policy or procedure of the specified operator concerning the management of its risks in relation to the Exchange Settlement Account System.
 
 Diane Morcom,<br>Clerk of the Executive Council.
-
-<a id="DLM295649"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 5 November 2004, declares the following payment systems to be designated payment systems under [section 156M](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989:
-
-- CLS System (which is operated by CLS Bank International); and
-- ESAS (which is owned, operated, and managed by or on behalf of the Reserve Bank of New Zealand).
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 November 2004.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Reserve Bank of New Zealand (Designated Payment Systems) Order 2004. The reprint incorporates all the amendments to the order as at 5 November 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Reserve Bank of New Zealand (Designated Settlement Systems) Order 2004 that incorporates all the amendments to this order as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Reserve Bank of New Zealand (Designated Settlement Systems) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/439-reserve-bank-of-new-zealand-designated-settlement-systems-amendment-order-2013.md) (SR 2013/439)
