@@ -6,13 +6,13 @@ made: "2007-12-17"
 gazetted: "2007-12-20"
 ---
 
-<a id="DLM1107015"></a>
+<a id="DLM6340500"></a>
 
 # Building (Infringement Offences, Fees, and Forms) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2012-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/403/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2012
+**Version as at:** 28 November 2013
 
 Anand Satyanand, Governor-General
 
@@ -22,58 +22,58 @@ At Wellington this 17th day of December 2007
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This regulation is administered by the Department of Building and Housing.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 402(1)(y) to (za)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
-<a id="DLM1107021"></a>
+<a id="DLM6340504"></a>
 
 #### 1 Title
 
 These regulations are the Building (Infringement Offences, Fees, and Forms) Regulations 2007.
 
-<a id="DLM1107022"></a>
+<a id="DLM6340505"></a>
 
 #### 2 Commencement
 
 These regulations come into force on 1 July 2008.
 
-<a id="DLM1107023"></a>
+<a id="DLM6340506"></a>
 
 #### 3 Infringement offences
 
-The offences described in the first 2 columns of [Schedule 1](#DLM1107026) are infringement offences.
+The offences described in the first 2 columns of [Schedule 1](#DLM6340509) are infringement offences.
 
-<a id="DLM1107024"></a>
+<a id="DLM6340507"></a>
 
 #### 4 Infringement fees
 
-The fees specified in the third column of [Schedule 1](#DLM1107026) are the infringement fees for the infringement offences described in the 2 previous columns.
+The fees specified in the third column of [Schedule 1](#DLM6340509) are the infringement fees for the infringement offences described in the 2 previous columns.
 
-<a id="DLM1107025"></a>
+<a id="DLM6340508"></a>
 
 #### 5 Infringement forms
 
-(1) The form in [Schedule 2](#DLM1107028) is the infringement notice.
+(1) The form in [Schedule 2](#DLM6340514) is the infringement notice.
 
-(2) The form in [Schedule 3](#DLM1107035) is the infringement reminder notice.
+(2) The form in [Schedule 3](#DLM6340516) is the infringement reminder notice.
 
-<a id="DLM1107026"></a>
+<a id="DLM6340509"></a>
 
 ## Schedule 1 Infringement offences and fees
 
-[rr 3](#DLM1107023), [4](#DLM1107024)
+[rr 3](#DLM6340506), [4](#DLM6340507)
 
 | **Provision of Building Act 2004** | **Description of offence** | **Fee($)** |
 | --- | --- | --- |
 |  | *General building offences* |  |
-| [s 40](../../../act/public/2004/72-building-act-2004.md#DLM306376) | Failing to comply with the requirement that building work must be carried out in accordance with a building consent | 750 |
+| [s 40](../../../act/public/2004/72-building-act-2004.md#DLM306376) | Failing to comply with the requirement that building work must be carried out in accordance with a building consent | 1,000 |
 | [s 42](../../../act/public/2004/72-building-act-2004.md#DLM306378) | Failing to apply for a certificate of acceptance for urgent building work as soon as practicable after completion of building work | 500 |
 | [s 85(1)](../../../act/public/2004/72-building-act-2004.md#DLM306835) | Person who is not licensed building practitioner carrying out restricted building work without supervision of licensed building practitioner with appropriate licence | 750 |
 | [s 85(2)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306835) | Licensed building practitioner carrying out restricted building work without appropriate licence | 500 |
@@ -82,8 +82,8 @@ The fees specified in the third column of [Schedule 1](#DLM1107026) are the infr
 | [s 108(5)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Failing to display a building warrant of fitness required to be displayed | 250 |
 | [s 108(5)(b)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Displaying a false or misleading building warrant of fitness | 1,000 |
 | [s 108(5)(c)](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Displaying a building warrant of fitness other than in accordance with section 108 | 1,000 |
-| [s 116B(1)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306882) | Using, or knowingly permitting the use of, a building for a use for which it is not safe or not sanitary | 1,500 |
-| [s 116B(1)(b)](../../../act/public/2004/72-building-act-2004.md#DLM306882) | Using, or knowingly permitting the use of, a building that has inadequate means of escape from fire | 2,000 |
+| [s 116B(1)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306886) | Using, or knowingly permitting the use of, a building for a use for which it is not safe or not sanitary | 1,500 |
+| [s 116B(1)(b)](../../../act/public/2004/72-building-act-2004.md#DLM306886) | Using, or knowingly permitting the use of, a building that has inadequate means of escape from fire | 2,000 |
 | [s 124](../../../act/public/2004/72-building-act-2004.md#DLM307300) | Failing to comply with a notice, within the time stated in the notice, requiring work to be carried out on a dangerous, earthquake-prone, or insanitary building | 1,000 |
 | [s 128](../../../act/public/2004/72-building-act-2004.md#DLM307304) | Using or occupying a building, or permitting another person to do so, contrary to a territorial authority's hoarding, fence, or notice | 2,000 |
 | [s 168](../../../act/public/2004/72-building-act-2004.md#DLM307362) | Failing to comply with a notice to fix | 1,000 |
@@ -103,18 +103,19 @@ The fees specified in the third column of [Schedule 1](#DLM1107026) are the infr
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 28 November 2013, by [section 79](../../../act/public/2013/100-building-amendment-act-2013.md#DLM4818958) of the Building Amendment Act 2013 (2013 No 100).
 - Schedule 1: amended, on 3 September 2012, by [regulation 4(1)](../2012/153-building-infringement-offences-fees-and-forms-amendment-regulations-2012.md#DLM4530941) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2012 (SR 2012/153).
 - Schedule 1: amended, on 3 September 2012, by [regulation 4(2)](../2012/153-building-infringement-offences-fees-and-forms-amendment-regulations-2012.md#DLM4530941) of the Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2012 (SR 2012/153).
 
 </details>
 
-<a id="DLM1107028"></a>
+<a id="DLM6340514"></a>
 
 ## Schedule 2 Infringement notice
 
-[r 5(1)](#DLM1107025)
+[r 5(1)](#DLM6340508)
 
-<a id="DLM1107029"></a>
+<a id="DLM6340515"></a>
 
 ### Form Infringement notice
 
@@ -259,13 +260,13 @@ Please read this summary. If you do not understand it, you should consult your l
 
   All queries and correspondence about the offence(s) must be made to the territorial authority or regional authority at the address shown on the front page of this notice.
 
-<a id="DLM1107035"></a>
+<a id="DLM6340516"></a>
 
 ## Schedule 3 Infringement reminder notice
 
-[r 5(2)](#DLM1107025)
+[r 5(2)](#DLM6340508)
 
-<a id="DLM1107036"></a>
+<a id="DLM6340517"></a>
 
 ### Form Infringement reminder notice
 
@@ -388,63 +389,26 @@ Please read this summary. If you do not understand it, you should consult your l
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1107042"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations specify the offences under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) that may be dealt with as infringement offences. The regulations also prescribe forms for infringement notices and infringement reminder notices.
-
-The regulations come into force on 1 July 2008.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 December 2007.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Building (Infringement Offences, Fees, and Forms) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 3 September 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building (Infringement Offences, Fees, and Forms) Regulations 2007 that incorporates all the amendments to these regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Building Amendment Act 2013 (2013 No 100): [section 79](../../../act/public/2013/100-building-amendment-act-2013.md#DLM4818958)
 
 [Building (Infringement Offences, Fees, and Forms) Amendment Regulations 2012](../2012/153-building-infringement-offences-fees-and-forms-amendment-regulations-2012.md#DLM4530934) (SR 2012/153)
