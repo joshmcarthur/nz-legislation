@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 28 November 2013
 
 **Assent:** 14 October 1999
 
@@ -820,7 +820,7 @@ The purpose of this Part is to state conduct that is or is not permissible in re
 - (a) in the case of an individual, to imprisonment for a term not exceeding 5 years or to a fine not exceeding $100,000 or to both:
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
 
-1960 No 30 ss 2, 4; 1993 No 19 s 3(1).
+1960 No 30 ss 2, 4; 1993 No 19 s 3(1)
 
 <details><summary>Amendment history</summary>
 
@@ -3339,7 +3339,7 @@ In proceedings for an offence against any of [sections 14](#DLM50404), [21](#DLM
 
 (2) In making an order under subsection (1), the court may also specify a minimum disqualification period.
 
-1960 No 30 s 16; 1993 No 19 ss 2, 3(1).
+1960 No 30 s 16; 1993 No 19 ss 2, 3(1)
 
 <details><summary>Amendment history</summary>
 
@@ -3480,9 +3480,16 @@ Subject to [sections 176 to 178](#DLM51932) and [Part 6](#DLM50499), nothing in 
   - (iv) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
   - (v) any other Act; or
 - (c) any wild animal or pest; or
+- (ca) any game animal in accordance with the provisions of the [Game Animal Council Act 2013](../2013/98-game-animal-council-act-2013.md#DLM4105012); or
 - (d) any fish caught from a constructed pond.
 
 1960 No 30 s 19(1)(c), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 175(ca): inserted, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
+
+</details>
 
 <a id="DLM51932"></a>
 
@@ -4408,6 +4415,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
