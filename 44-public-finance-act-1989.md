@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2013
+**Version as at:** 28 November 2013
 
 **Assent:** 26 July 1989
 
@@ -5418,10 +5418,11 @@ This Part is repealed 4 years after the commencement date.
 
 **Note**: A tick alongside the name of an organisation means that the section of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) that appears above the tick applies to that organisation.
 
-| Name or description of organisation | SOI<br>139 | Annual report<br>150 | SSP<br>153 | Securities<br>161 | Borrowing<br>162 | Guarantees<br>163 | Derivatives<br>164 | Surplus<br>165 |
+| **Name or description of organisation** | **SOI**<br>**139** | **Annual report**<br>**150** | **SSP**<br>**153** | **Securities**<br>**161** | **Borrowing**<br>**162** | **Guarantees**<br>**163** | **Derivatives**<br>**164** | **Surplus**<br>**165** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
 | Asia New Zealand Foundation |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Game Animal Council |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
 | Leadership Development Centre Trust |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | the Māori Trustee |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | National Pacific Radio Trust | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
@@ -5432,13 +5433,14 @@ This Part is repealed 4 years after the commencement date.
 | Ngai Tahu Ancillary Claims Trust |  |  |  |  |  |  |  |  |
 | Pacific Co-operation Foundation |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | Pacific Island Business Development Trust |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| Reserves Boards as defined in section 2 of the Reserves Act 1977 |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| Reserves Boards as defined in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977 |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Road Safety Trust |  |  |  |  |  |  |  |  |
 | Sentencing Council |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
 | Te Ariki trust |  |  |  |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 28 November 2013, by [section 41(1)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Schedule 4: amended, on 18 July 2013, by [section 55](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 4: amended, on 27 September 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md#DLM4674103) of the Public Finance (The Network for Learning Limited) Order 2012 (SR 2012/222).
 - Schedule 4: amended, on 31 August 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md#DLM4679005) of the Public Finance (Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/250).
@@ -5472,9 +5474,8 @@ This Part is repealed 4 years after the commencement date.
 
 **Note**: A tick alongside the name of a company means that the section of the Crown Entities Act 2004 that appears above the tick applies to that company.
 
-| Company | Sections of Crown Entities Act 2004 (relating to financial powers) |  |  |  |  |
+| **Company** | **Sections of Crown Entities Act 2004 (relating to financial powers)**<br>**161** | **162** | **163** | **164** | **165** |
 | --- | --- | --- | --- | --- | --- |
-|  | 161 | 162 | 163 | 164 | 165 |
 | Crown Asset Management Limited |  | ✓ | ✓ | ✓ |  |
 | Crown Fibre Holdings Limited |  |  |  |  |  |
 | Dispute Resolution Services Limited | ✓ | ✓ | ✓ | ✓ |  |
@@ -5617,6 +5618,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Game Animal Council Act 2013 (2013 No 98): [section 41(1)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
 [Public Finance (Fiscal Responsibility) Amendment Act 2013](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681500) (2013 No 67)
 
