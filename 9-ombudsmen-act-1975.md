@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2013
+**Version as at:** 28 November 2013
 
 **Assent:** 26 June 1975
 
@@ -1135,6 +1135,8 @@ Financial Markets Authority
 
 Gambling Commission
 
+Game Animal Council
+
 Genesis Energy Limited
 
 Government Superannuation Appeals Board
@@ -1418,6 +1420,7 @@ Vice-Chancellors Committee
 - Schedule 1 Part 2 Forestry Corporation of New Zealand Limited: repealed, on 1 October 1996, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Part 2 Foundation for Research, Science, and Technology: repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Schedule 1 Part 2 Gambling Commission: inserted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
+- Schedule 1 Part 2 Game Animal Council: inserted, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Schedule 1 Part 2 GCS Limited: repealed, on 29 December 1994, by [section 6(1)](../1994/73-finance-act-1994.md#DLM332898) of the Finance Act 1994 (1994 No 73).
 - Schedule 1 Part 2 Genesis Energy Limited: inserted, on 21 November 2013, by [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
 - Schedule 1 Part 2 Genesis Power Limited: repealed, on 21 November 2013, by [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205) of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
@@ -1921,6 +1924,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205)
 
