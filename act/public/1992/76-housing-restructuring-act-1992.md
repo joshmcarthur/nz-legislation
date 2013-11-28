@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Housing Restructuring and Tenancy Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 28 November 2013
 
 **Former title:** Housing Restructuring Act 1992
 
@@ -94,6 +94,10 @@ An Act to—
 
 **District Land Registrar** means a District Land Registrar appointed under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and includes a Registrar of Deeds
 
+**HNZ** means the company
+
+**HNZ housing** means premises (whether owned by the Crown, HNZ, or any other person) let or to be let by or on behalf of HNZ for occupation by any person as a place of residence
+
 **liabilities** includes—
 
 - (a) liabilities and obligations under any Act or agreement; and
@@ -101,8 +105,6 @@ An Act to—
 - (c) contingent liabilities
 
 **rights** includes powers, privileges, interests, licences, approvals, consents, benefits, and equities of any kind, whether actual, contingent, or prospective
-
-**rules** means the memorandum of association and articles of association of the company
 
 **security** means a mortgage, submortgage, charge (whether legal or equitable), bond, stock, debenture, bill of exchange, promissory note, guarantee, indemnity, defeasance, hypothecation, instrument by way of security, lien, pledge, or other security for the payment of money or for the discharge of any other obligation or liability, and in any case whether upon demand or otherwise, whether present or future and whether actual or contingent, and includes an acknowledgment of debt (whether or not otherwise secured) and an agreement or undertaking to give or execute whether upon demand or otherwise any of the foregoing
 
@@ -124,12 +126,18 @@ An Act to—
 
 (3) References in this Act to State housing land within the meaning of subsection (1) of [section 2](../1955/51-housing-act-1955.md#DLM291045) of the Housing Act 1955 shall be construed as references to State housing land within the meaning of that subsection and nothing in subsection (2) of that section shall apply.
 
+(4) References in this Act to **person** include an agency and any person who is an officer or employee in the service of the Crown in a government department or public body (other than as an officer of a court, in his or her official capacity).
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **company**: substituted, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2(1) **Corporation**: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) **HNZ**: inserted, on 28 November 2013, by [section 4(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **HNZ housing**: inserted, on 28 November 2013, by [section 4(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **responsible Minister**: repealed, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) **rules**: repealed, on 28 November 2013, by [section 4(2)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **shareholding Ministers**: repealed, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(4): inserted, on 28 November 2013, by [section 4(3)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -138,6 +146,18 @@ An Act to—
 #### 3 Act to bind the Crown
 
 This Act binds the Crown.
+
+<a id="DLM5770785"></a>
+
+#### 3A Transitional and savings provisions
+
+This Act is subject to [Schedule 4](#DLM5772965), which provides for transitional and savings provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 28 November 2013, by [section 20](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200721) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
 
 <a id="DLM269480"></a>
 
@@ -680,11 +700,18 @@ The enactments specified in the [Schedule](#DLM269896) are hereby amended in the
 
 <a id="DLM269658"></a>
 
-## Part 5 Income-related rents
+## Part 5 Income-related rents, housing eligibility, and other matters
+
+2016-04-14
+
+[Housing Restructuring and Tenancy Matters Act 1992](#DLM269427)
+
+Part 5 is repealed on the date that Part 7 comes into force (see section 22 of 2013 No 97)
 
 <details><summary>Amendment history</summary>
 
 - Part 5: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Part 5 heading: replaced, on 28 November 2013, by [section 5](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200622) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -706,7 +733,7 @@ The enactments specified in the [Schedule](#DLM269896) are hereby amended in the
 - (a) means every person to whom the housing is or is to be let; and
 - (b) includes every person who is the spouse or partner of such a person
 
-**appointed day** means the day appointed under [section 2(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57291) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 for the commencement of subsections (1), (2), and (4) to (7) of [section 7](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of that Act
+**appointed day** means 17 November 2000
 
 **assessable assets** has the meaning given to that term by the calculation mechanism
 
@@ -719,6 +746,8 @@ The enactments specified in the [Schedule](#DLM269896) are hereby amended in the
 - (a) before the commencement of the regulations first made under [section 53](#DLM269842), means [sections 46 to 52](#DLM269812) and the provisions of [Schedule 2](#DLM270302); and
 - (b) after that commencement, means [sections 46 to 52](#DLM269812) and the regulations for the time being in force under [section 53](#DLM269842)
 
+**code of conduct**, in relation to information that may be required under [section 59A](#DLM5770705), means the code of conduct established under [section 65A](#DLM5770735)
+
 **contributions**, in relation to an additional resident of any HNZ housing, means all payments made by the resident, and the value of all goods or services provided or paid for by the resident,—
 
 - (a) as a contribution towards the costs and expenses incurred by the applicable persons in residing there; or
@@ -726,7 +755,10 @@ The enactments specified in the [Schedule](#DLM269896) are hereby amended in the
 - (c) in consideration of the resident's being allowed to reside there; or
 - (d) for 2 or all of those reasons
 
-**HNZ housing** means premises (whether owned by the Crown, the company, or any other person) let or to be let by or on behalf of the company for occupation by any person as a place of residence
+**financial product** means a financial product administered by HNZ or the Corporation and—
+
+- (a) includes a loan or grant; but
+- (b) does not include income-related rent
 
 **income-related purpose** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
 
@@ -734,10 +766,7 @@ The enactments specified in the [Schedule](#DLM269896) are hereby amended in the
 
 **market rent**, in relation to any HNZ housing, means the rent for the time being determined by the company (or the Tenancy Tribunal under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)) as the market rent for that housing
 
-**partner**, in the phrase “spouse or partner” and in related contexts, means, in relation to any person (**A**), a person—
-
-- (a) who is A's civil union partner or de facto partner; and
-- (b) who is not, in the company's opinion, living apart from A
+**partner**, in the phrase “spouse or partner” and in related contexts, means, in relation to any person (**A**), a person who is A's civil union partner or de facto partner
 
 **prescribed**, in any provision of this Part, means for the time being—
 
@@ -748,10 +777,12 @@ The enactments specified in the [Schedule](#DLM269896) are hereby amended in the
 
 - (a) who—
   - (i) is not a person to whom any HNZ housing is let or to be let; and
-  - (ii) has applied to the company (alone or together with some other person or people) to become a tenant of HNZ housing and has not yet had the application accepted or declined, or withdrawn it; or
+  - (ii) has applied to HNZ (alone or together with some other person or people) to become a tenant of HNZ housing and—
+    - (A) has not yet had the application accepted or declined, or withdrawn it; or
+    - (B) has had the application accepted but has not yet been allocated particular HNZ housing; or
 - (b) who—
   - (i) is already a person to whom HNZ housing is let or to be let; but
-  - (ii) has applied to the company (alone or together with some other person or people) to become a tenant of some other HNZ housing and has not yet had the application accepted or declined, or withdrawn it
+  - (ii) has applied to HNZ (alone or together with some other person or people) to become a tenant of some other HNZ housing and has not yet had the application accepted or declined, or withdrawn it
 
 **rent period**, in relation to any HNZ housing, means a period in respect of which the tenant is required by the tenancy agreement to pay rent for it
 
@@ -772,9 +803,14 @@ The enactments specified in the [Schedule](#DLM269896) are hereby amended in the
 
 - Section 42: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 42(1) **applicable person** paragraph (b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 42(1) **partner**: substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 42(1) **appointed day**: replaced, on 28 November 2013, by [section 6(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200623) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 42(1) **code of conduct**: inserted, on 28 November 2013, by [section 6(2)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200623) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 42(1) **financial product**: inserted, on 28 November 2013, by [section 6(2)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200623) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 42(1) **HNZ housing**: repealed, on 28 November 2013, by [section 6(3)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200623) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 42(1) **partner**: replaced, on 28 November 2013, by [section 6(4)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200623) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 42(1) **prospective tenant**: replaced, on 28 November 2013, by [section 6(5)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200623) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 42(1) **standard tax**: substituted, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 42(1) **standard tax**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 42(1) **standard tax**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -795,13 +831,14 @@ The enactments specified in the [Schedule](#DLM269896) are hereby amended in the
 
 (4) If satisfied that special circumstances justify its doing so, the company may, in its absolute discretion, set for and accept from a tenant of any HNZ housing a rent lower than the rent otherwise required by subsection (2) or subsection (3) to be paid for the housing by the tenant.
 
-(5) Subsections (2) and (4) are subject to [sections 57(2)](#DLM269856) and [58(4)](#DLM269858).
+(5) Subsections (2) and (4) are subject to [sections 57(2)](#DLM269856) and [58A(2)](#DLM5769238).
 
 (6) Subsections (2) to (4) are subject to [section 45](#DLM269809).
 
 <details><summary>Amendment history</summary>
 
 - Section 43: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 43(5): amended, on 28 November 2013, by [section 7](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646405) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -839,7 +876,7 @@ The enactments specified in the [Schedule](#DLM269896) are hereby amended in the
 (1) This subsection applies to an existing tenant of HNZ housing if the company—
 
 - (a) is required by [section 43](#DLM269805) to reduce the rent for the housing; or
-- (b) is empowered by [section 43](#DLM269805) or [section 57(2)](#DLM269856) or section [58(4)](#DLM269858) to increase the rent for the housing, and decides to do so.
+- (b) is empowered by [section 43](#DLM269805) or [section 57(2)](#DLM269856) or [section 58A(2)](#DLM5769238) to increase the rent for the housing, and decides to do so.
 
 (2) The company must, in accordance with [section 136](../1986/120-residential-tenancies-act-1986.md#DLM96407) of the Residential Tenancies Act 1986, give a tenant to whom subsection (1) applies written notice of the reduction or increase in rent concerned, stating—
 
@@ -853,6 +890,7 @@ The enactments specified in the [Schedule](#DLM269896) are hereby amended in the
 <details><summary>Amendment history</summary>
 
 - Section 45: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 45(1)(b): amended, on 28 November 2013, by [section 8](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200634) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -1037,7 +1075,7 @@ the company may treat the person's assessable income as having been increased to
 
 #### 52 Estimating weekly income
 
-For the purposes of [section 47](#DLM269821), a person's weekly income is the person's estimated income for the prescribed period commencing on the day on which the estimation is made (or in the case of an application backdated under [section 44](#DLM269807) or a review under [section 57](#DLM269856) or action taken under [section 58(4)](#DLM269858), the day from which the estimation is made), divided so as to equate to a weekly amount; but—
+For the purposes of [section 47](#DLM269821), a person's weekly income is the person's estimated income for the prescribed period commencing on the day on which the estimation is made (or in the case of an application backdated under [section 44](#DLM269807) or a review under [section 57](#DLM269856) or action taken under [section 58A(2)](#DLM5769238), the day from which the estimation is made), divided so as to equate to a weekly amount; but—
 
 - (a) that estimated income must be treated as an amount equal to—
   - (i) the company's estimate of the income received by the person for any period equal to the prescribed period (ending on a day before the day concerned) that the company decides, divided so as to equate to a weekly amount; or
@@ -1047,6 +1085,7 @@ For the purposes of [section 47](#DLM269821), a person's weekly income is the pe
 <details><summary>Amendment history</summary>
 
 - Section 52: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 52: amended, on 28 November 2013, by [section 9](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200638) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -1075,15 +1114,17 @@ For the purposes of [section 47](#DLM269821), a person's weekly income is the pe
 
 (4) Subsection (2) does not limit the generality of subsection (1).
 
-(5) Subsection (2) overrides the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211).
+(5) Nothing in this section affects the application of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
 
-(6) Subsection (5) is for the avoidance of doubt.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 53: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 53(2)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 53(2)(b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 53(5): replaced, on 28 November 2013, by [section 10](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200639) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 53(6): repealed, on 28 November 2013, by [section 10](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200639) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -1139,28 +1180,42 @@ For the purposes of [section 54](#DLM269846) and [Schedule 3](#DLM270335),—
 
 </details>
 
-### Administration of income-related rents
+### Administrative matters and review
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Heading: replaced, on 28 November 2013, by [section 11](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200640) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
 <a id="DLM269854"></a>
 
-#### 56 Tenant's duty to advise changes of circumstances
+#### 56 Tenant’s duty to advise change of circumstances
 
-(1) Every person to whom any HNZ housing is let at an income-related rent must promptly advise the company of—
+(1) Every person to whom any HNZ housing is let at an income-related rent must promptly advise HNZ of—
 
 - (a) any change in the person's circumstances likely to result in the payment of a higher income-related rent; and
-- (b) any change known to the person in the circumstances of any other applicable person likely to result in the payment of a higher income-related rent.
+- (b) any change known to the person in the circumstances of any other applicable person likely to result in the payment of a higher income-related rent by the first-mentioned person.
 
-(2) A person does not commit an offence by reason only of failing to comply with subsection (1).
+(2) Every person to whom any HNZ housing is let (whether at an income-related rent or a market rent) must promptly advise HNZ of—
+
+- (a) any change in the person's circumstances likely to result in the person no longer being eligible to be allocated HNZ housing or the particular HNZ housing the person is being let; and
+- (b) any change known to the person in the circumstances of any other applicable person likely to result in the first-mentioned person no longer being eligible to be allocated—
+  - (i) HNZ housing; or
+  - (ii) the particular HNZ housing that the first-mentioned person is being let.
+
+(3) Every person who is a prospective tenant must promptly advise HNZ of any change in the circumstances of the person or the person's spouse or partner likely to result in the person not or no longer being eligible to be allocated HNZ housing or allocated, assigned, or let any particular HNZ housing.
+
+2016-04-14
+
+[Housing Restructuring and Tenancy Matters Act 1992](#DLM269427)
+
+Section 56(2) — If Part 7 is brought into force by OIC and section 56(2) is not in force before this date, then section 56(2) expires and is repealed on the date that Part 7 came into force by OIC (See 2013 No 97, section 2(2)).
 
 <details><summary>Amendment history</summary>
 
-- Section 56: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 56: replaced, on 28 November 2013 (except as it relates to subsection (2) of section 56), by [section 12](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200642) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 56(2): not yet in force.
 
 </details>
 
@@ -1191,69 +1246,226 @@ For the purposes of [section 54](#DLM269846) and [Schedule 3](#DLM270335),—
 
 </details>
 
-<a id="DLM269858"></a>
+<a id="DLM5769226"></a>
 
-#### 58 Investigation of applications, etc
+#### 57A HNZ may review housing eligibility
 
-(1) The company may investigate—
+(1) HNZ may at any time of its own motion review any 1 or more of the following in relation to a tenant:
 
-- (a) the present circumstances of—
-  - (i) any tenant of HNZ housing who is paying, or has applied to the company for the company to calculate, an income-related rent for the housing; or
-  - (ii) any person who is an applicable person in relation to the tenant:
-- (b) to the extent that those circumstances might be relevant to the eligibility of a prospective tenant to be allocated HNZ housing, or to the housing need of a prospective tenant, the present circumstances of—
-  - (i) the prospective tenant; or
-  - (ii) any person who would be an applicable person in relation to the prospective tenant:
-- (c) the circumstances (as they existed immediately before the income-related rent concerned was calculated or during any period when it was applicable) of—
-  - (i) any tenant or former tenant of HNZ housing who was required to pay an income-related rent for the housing; or
-  - (ii) any person who was an applicable person in relation to the tenant or former tenant at the time concerned.
+- (a) the housing needs of the tenant:
+- (b) the eligibility (including continued eligibility) of the tenant for HNZ housing:
+- (c) the eligibility of the tenant to be or continue to be allocated, assigned, or let particular HNZ housing.
 
-(2) For the purposes of subsection (1), the company—
-
-- (a) may ask any person whose circumstances it may investigate under that subsection any relevant questions it thinks fit; and
-- (b) may ask any person whose circumstances it may investigate under that subsection to verify by statutory declaration—
-  - (i) any information he or she has given when answering questions asked under paragraph (a); or
-  - (ii) any other information that he or she has at any time given to the company; or
-  - (iii) any information within his or her personal knowledge that any of the applicable persons concerned has at any time given to the company.
-
-(3) The company may take the actions stated in subsection (4) if—
-
-- (a) any person whose circumstances it may investigate under subsection (1)—
-  - (i) fails or refuses to answer (or, in the company's opinion, fails or refuses to answer fully) any question asked under subsection (2)(a); or
-  - (ii) fails or refuses to verify any information by statutory declaration when asked to do so under subsection (2)(b); or
-- (b) it believes on reasonable grounds that any person whose circumstances it may investigate under subsection (1) has wilfully given a false or misleading answer to any question asked under subsection (2)(a).
-
-(4) The actions are—
-
-- (a) to the extent that the tenant is the person or people to whom any HNZ housing is let or to be let,—
-  - (i) calculate an income-related rent for the tenant for that housing on the basis of its own understanding of the circumstances; or
-  - (ii) treat the market rent for that housing as the income-related rent for the tenant for that housing:
-- (b) to the extent that the tenant is a prospective tenant only,—
-  - (i) suspend the process of determining whether to allocate, assign, or let any HNZ housing to the prospective tenant; or
-  - (ii) decline the tenant's application to become a tenant of HNZ housing.
+(2) Nothing in this section limits or affects any power of HNZ to conduct a review under any other enactment.
 
 <details><summary>Amendment history</summary>
 
-- Section 58: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 57A: inserted, on 28 November 2013, by [section 13](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200644) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+### Investigations and information-gathering powers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2013, by [section 13](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200644) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5769228"></a>
+
+#### 57B HNZ may investigate circumstances relevant to income-related rent
+
+HNZ may investigate—
+
+- (a) the present circumstances of—
+  - (i) any tenant of HNZ housing who is paying, or has applied to HNZ for HNZ to calculate, an income-related rent for the housing; or
+  - (ii) any person who is an applicable person in relation to the tenant:
+- (b) the circumstances (as they existed immediately before the income-related rent concerned was calculated or during any period when it was applicable) of—
+  - (i) any tenant or former tenant of HNZ housing who was required to pay an income-related rent for the housing; or
+  - (ii) any person who was an applicable person in relation to the tenant or former tenant at the time concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 57B: inserted, on 28 November 2013, by [section 13](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200644) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5769229"></a>
+
+#### 57C HNZ may investigate circumstances of prospective tenant
+
+HNZ may investigate the circumstances of a prospective tenant or of any person who would be an applicable person in relation to the prospective tenant, to the extent that those circumstances might be relevant to—
+
+- (a) the eligibility of the prospective tenant to be allocated HNZ housing or particular HNZ housing; or
+- (b) the housing needs of the prospective tenant.
+
+<details><summary>Amendment history</summary>
+
+- Section 57C: inserted, on 28 November 2013, by [section 13](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200644) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5769230"></a>
+
+#### 57D HNZ may investigate circumstances relevant to continued eligibility
+
+HNZ may investigate the circumstances of any tenant of HNZ housing (whether paying income-related rent or market rent for the housing) or the circumstances of any applicable person in relation to that tenant, to the extent that those circumstances might be relevant to—
+
+- (a) the continued eligibility of the tenant to be allocated HNZ housing; or
+- (b) the housing needs of the tenant; or
+- (c) the eligibility of the tenant to continue to be allocated, assigned, or let particular HNZ housing or to be allocated, assigned, or let some other HNZ housing.
+
+<details><summary>Amendment history</summary>
+
+- Section 57D: inserted, on 28 November 2013, by [section 13](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200644) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5769231"></a>
+
+#### 57E HNZ may investigate circumstances of applicant for financial product
+
+HNZ may investigate the circumstances of—
+
+- (a) an applicant for, or a recipient of, a financial product; or
+- (b) any person who, at the time of application, is the spouse or partner of the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 57E: inserted, on 28 November 2013, by [section 13](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200644) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM269858"></a>
+
+#### 58 HNZ may ask questions, etc
+
+For the purpose of any investigation conducted under [section 57B](#DLM5769228), [57C](#DLM5769229), [57D](#DLM5769230), or [57E](#DLM5769231), HNZ—
+
+- (a) may ask any person whose circumstances it may investigate any relevant questions it thinks fit; and
+- (b) may ask any person whose circumstances it may investigate to verify by statutory declaration—
+  - (i) any information he or she has given when answering questions asked under paragraph (a); or
+  - (ii) any other information that he or she has at any time given to HNZ; or
+  - (iii) any information within his or her personal knowledge that has at any time been given to HNZ by—
+    - (A) an applicable person in relation to that person (where the person whose circumstances are being investigated is a tenant); or
+    - (B) a person who would be an applicable person in relation to that person (where the person whose circumstances are being investigated is a prospective tenant); or
+    - (C) the spouse or partner of the person (where the person whose circumstances are being investigated is an applicant for, or recipient of, a financial product); or
+    - (D) any person who was an applicable person in relation to the tenant or former tenant at the time concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 58: replaced, on 28 November 2013, by [section 14](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200651) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5769238"></a>
+
+#### 58A Actions that may be taken by HNZ
+
+(1) HNZ may take the actions stated in subsection (2) if—
+
+- (a) any person whose circumstances it may investigate—
+  - (i) fails or refuses to answer (or, in HNZ's opinion, fails or refuses to answer fully) any question asked under [section 58(a)](#DLM269858); or
+  - (ii) fails or refuses to verify any information by statutory declaration when asked to do so under [section 58(b)](#DLM269858); or
+- (b) it believes on reasonable grounds that any person whose circumstances it may investigate under [section 57B](#DLM5769228), [57C](#DLM5769229), [57D](#DLM5769230), or [57E](#DLM5769231) has deliberately given a false or misleading answer to any question asked under section 58(a); or
+- (c) for the purpose of a review under [section 57A](#DLM5769226), HNZ requires information from a tenant pursuant to section 59A, and—
+  - (i) the tenant fails or refuses to comply fully with the requirement for information; or
+  - (ii) HNZ believes on reasonable grounds that the tenant has deliberately given false or misleading information in response to the requirement.
+
+(2) The actions are,—
+
+- (a) to the extent that the tenant is the person or people to whom any HNZ housing is let or to be let,—
+  - (i) calculate an income-related rent for the tenant for that housing on the basis of HNZ's own understanding of the circumstances; or
+  - (ii) treat the market rent for that housing as the income-related rent for the tenant for that housing:
+- (b) to the extent that the tenant is a prospective tenant only,—
+  - (i) suspend the process of determining whether to allocate, assign, or let any HNZ housing to the prospective tenant; or
+  - (ii) decline the tenant's application to become a tenant of HNZ housing:
+- (c) to the extent that the tenant is an existing tenant only,—
+  - (i) review the eligibility of the tenant to be or continue to be allocated, assigned, or let that particular HNZ housing on the basis of HNZ's own understanding of the circumstances; or
+  - (ii) treat the tenant as not or no longer eligible to continue to be allocated HNZ housing:
+- (d) to the extent that the person is an applicant for, or recipient of, a financial product,—
+  - (i) assess the eligibility of the person for that financial product on the basis of HNZ's own understanding of the circumstances; or
+  - (ii) treat the person as not or no longer eligible for that financial product.
+
+<details><summary>Amendment history</summary>
+
+- Section 58A: inserted, on 28 November 2013, by [section 14](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200651) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
 <a id="DLM269860"></a>
 
-#### 59 Company may seek information
+#### 59 HNZ may seek information
 
-(1) For the purposes of a review under [section 57](#DLM269856) or an investigation under [section 58](#DLM269858), the company may request any person to—
+(1) For the purposes of a review under section 57 or 57A or an investigation under [section 57B](#DLM5769228), [57C](#DLM5769229), [57D](#DLM5769230), or [57E](#DLM5769231), HNZ may request any person to—
 
 - (a) answer questions; or
-- (b) allow the company to inspect any document or other written information; or
-- (c) give the company—
+- (b) allow HNZ to inspect any document or other written information; or
+- (c) give HNZ—
   - (i) a copy of any document or other written information; or
   - (ii) a printout of any information stored digitally.
 
-(2) The person does not have to comply with the request; but (for the purposes of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) this subsection authorises the person to make personal information available in response to the request.
+(2) The person does not have to comply with the request, but (for the purposes of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) this subsection authorises the person to make personal information available in response to the request.
 
 <details><summary>Amendment history</summary>
 
-- Section 59: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 59: replaced, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770705"></a>
+
+#### 59A HNZ may require information for certain purposes
+
+(1) HNZ may by written notice require information from any person for any 1 or more of the following purposes:
+
+- (a) the purpose of ascertaining the housing needs of a prospective tenant:
+- (b) the purpose of ascertaining the eligibility of a prospective tenant to be allocated HNZ housing:
+- (c) the purpose of calculating the appropriate income-related rent for the HNZ housing concerned:
+- (d) the purpose of a review under [section 57](#DLM269856) or [57A](#DLM5769226):
+- (e) the purpose of any investigation under [section 57B](#DLM5769228), [57C](#DLM5769229), [57D](#DLM5769230), or [57E](#DLM5769231):
+- (f) the purpose of detecting whether a person has committed or is committing an offence under [section 61A](#DLM5770711) or [61B](#DLM5770712):
+- (g) the purpose of determining and detecting the cost of fraud under [section 61A](#DLM5770711) or [61B](#DLM5770712):
+- (h) the purpose of ascertaining whether a person has failed or refused to answer fully, or has deliberately given a false or misleading answer to, any question asked under [section 58(a)](#DLM269858).
+
+(2) HNZ, when it requires any information under subsection (1), must do so in accordance with the code of conduct.
+
+(3) HNZ may in writing require any person to advise whether or not any information provided under subsection (1) is accurate.
+
+(4) A person from whom information is required under subsection (1) or advice is required under subsection (3) must comply with the requirement—
+
+- (a) no later than 5 working days after the notice was given; and
+- (b) in the manner specified in the notice, without charge to HNZ.
+
+(5) This subsection authorises (for the purposes of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) any person who is required to provide information under subsection (1) or (3) to make personal information available in response to the requirement.
+
+(6) Subsection (1) does not—
+
+- (a) require any person to provide any information or produce any document that would be privileged in a court of law:
+- (b) require any person to provide any information or produce any document that is legally professionally privileged.
+
+(7) Subsection (6) does not apply to information—
+
+- (a) that consists wholly or partly of, or relates wholly or partly to,—
+  - (i) the receipts, payments, income, expenditure, or financial transactions of a specified person (whether a lawyer, his or her client, or any other person); or
+  - (ii) investment receipts (being receipts arising or accruing from any money lodged at any time with a lawyer for investment) of any person or persons (whether the lawyer, his or her client, or any other person or persons); and
+- (b) that is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared by or kept in connection with a trust account of the lawyer.
+
+(8) If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)(a) or (b),—
+
+- (a) HNZ or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether the claim of privilege is valid; and
+- (b) for the purposes of determining that application, the Judge may require the information or document to be produced to the court.
+
+(9) In this section,—
+
+**lawyer** means a barrister or solicitor of the High Court, and includes a firm or an incorporated law firm (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) in which the lawyer is, or is held out to be, a partner, director, or shareholder
+
+**trust account**, in relation to a lawyer, has the same meaning as in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Section 59A: inserted, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -1261,14 +1473,14 @@ For the purposes of [section 54](#DLM269846) and [Schedule 3](#DLM270335),—
 
 #### 60 Recovery where rate of rent too low
 
-(1) Subsection (2) applies to a tenant of HNZ housing and a period of time if, at any later time, the company—
+(1) Subsection (2) applies to a tenant of HNZ housing and a period of time if, at any later time, HNZ—
 
-- (a) has in its possession information (whether or not obtained as a result of a review under [section 57](#DLM269856) or an investigation under [section 58](#DLM269858)) that—
+- (a) has in its possession information (whether or not obtained as a result of a review or an investigation under this Part) that—
   - (i) it did not have during that period, or had but did not have reasonable grounds to believe; and
   - (ii) it now believes on reasonable grounds; and
 - (b) is satisfied that, if it had had the information before the period and had had reasonable grounds to believe the information, it would have required the tenant to pay an income-related rent higher than the income-related rent the tenant was in fact required to pay for the housing in respect of the period.
 
-(2) If this subsection applies to a tenant of HNZ housing and a period of time, the company may calculate, and recover as a debt due to the Crown, the difference between—
+(2) If this subsection applies to a tenant of HNZ housing and a period of time, HNZ may calculate, and recover as a debt due to the Crown, the difference between—
 
 - (a) the higher income-related rent it would have required the tenant to pay for the housing in respect of the period; and
 - (b) the income-related rent the tenant was in fact required to pay for the housing in respect of the period.
@@ -1277,7 +1489,7 @@ For the purposes of [section 54](#DLM269846) and [Schedule 3](#DLM270335),—
 
 <details><summary>Amendment history</summary>
 
-- Section 60: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 60: replaced, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -1285,34 +1497,101 @@ For the purposes of [section 54](#DLM269846) and [Schedule 3](#DLM270335),—
 
 #### 61 Allocation of HNZ housing
 
-(1) The things to which the company may have regard in doing either or both of the things stated in subsection (2) may include criteria that have, or are capable of having, the effect that people (including prospective tenants, people who might be applicable persons in relation to those prospective tenants, and other people who might reside in the housing concerned) are treated differently on the basis of—
+(1) The matters to which HNZ may have regard in doing any of the things stated in subsection (2) may include criteria that have, or are capable of having, the effect that tenants, people who are or might be applicable persons in relation to those tenants, and other people who are or might be residing in the housing concerned, are treated differently on the basis of—
 
-- (a) their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in paragraphs (b), (h), (i), and (l) of [section 21(1)](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993); or
+- (a) their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in [section 21(1)(b), (h), (i), and (l)](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993); or
 - (b) whether or not they are resident, or ordinarily resident, or permanently resident, or lawfully resident, in New Zealand; or
-- (c) their incomes; or
+- (c) their income; or
 - (d) their property; or
 - (e) 2 or more of those factors.
 
-(2) The things are—
+(2) The things are any thing that HNZ does in the course of allocating, assigning, and letting HNZ housing to tenants, and in administering and terminating tenancies, and include the following:
 
-- (a) assess the eligibility of prospective tenants to be allocated HNZ housing; and
-- (b) allocate, assign, and let HNZ housing to prospective tenants.
+- (a) assessing the eligibility of a prospective tenant to be allocated HNZ housing; and
+- (b) assessing the housing needs of a tenant; and
+- (c) allocating, assigning, and letting, or continuing to let, HNZ housing to a tenant; and
+- (d) reviewing the eligibility of a tenant to be, or continue to be allocated, HNZ housing; and
+- (e) reviewing the eligibility of a tenant to be, or continue to be allocated, assigned, or let particular HNZ housing; and
+- (f) terminating a tenancy; and
+- (g) reallocating or reassigning HNZ housing to a tenant; and
+- (h) retaining the current allocation, assignment, or letting of particular HNZ housing to a tenant.
 
-(3) Subsection (1) overrides the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211).
-
-(4) This section is for the avoidance of doubt.
+(3) Nothing in this section affects the application of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
 
 <details><summary>Amendment history</summary>
 
-- Section 61: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 61: replaced, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
-### Other matters
+### Offences
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Heading: inserted, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770711"></a>
+
+#### 61A Offence not to provide information or to provide false or misleading information
+
+(1) A person who is required to provide information under [section 59A(1)](#DLM5770705) commits an offence if the person—
+
+- (a) fails or refuses to provide, without reasonable excuse, the information required:
+- (b) provides false or misleading information in response to the requirement.
+
+(2) A person who is required under [section 59A(3)](#DLM5770705) to advise whether information provided under section 59A(1) is accurate commits an offence if the person—
+
+- (a) fails or refuses to provide that advice, without reasonable excuse:
+- (b) provides false or misleading information in response to the requirement.
+
+(3) A person who commits an offence against this section is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 61A: inserted, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770712"></a>
+
+#### 61B Offence to mislead HNZ for certain purposes or results
+
+(1) A person commits an offence who, for the purpose described in subsection (2) or with the result described in subsection (3),—
+
+- (a) makes any statement knowing it to be false in any material particular; or
+- (b) deliberately does or says anything for the purpose of misleading or attempting to mislead HNZ; or
+- (c) when required to advise HNZ under [section 56](#DLM269854) or provide information under [section 59A](#DLM5770705), deliberately omits to do or say anything for the purpose of misleading or attempting to mislead HNZ.
+
+(2) The purpose is—
+
+- (a) for that person or another person to be eligible or continue to be eligible to be allocated HNZ housing:
+- (b) for that person or another person to be or continue to be allocated, assigned, or let particular HNZ housing, or to be allocated, assigned, or let some other HNZ housing:
+- (c) for that person or another person to have calculated for him or her, or to pay or continue to pay as rent for HNZ housing, an income-related rent or lower income-related rent than the person would otherwise be entitled to under this Act:
+- (d) for that person or another person to receive or continue to receive a financial product.
+
+(3) The result is that person or another person, whether or not entitled to it under this Act,—
+
+- (a) is or continues to be assessed as eligible to be allocated HNZ housing:
+- (b) is or continues to be allocated, assigned, or let particular HNZ housing:
+- (c) is allocated, assigned, or let some other HNZ housing:
+- (d) is let HNZ housing at an income-related rent or lower income-related rent:
+- (e) receives or continues to receive a financial product.
+
+(4) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $5,000, or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 61B: inserted, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+### Appeals
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -1320,44 +1599,75 @@ For the purposes of [section 54](#DLM269846) and [Schedule 3](#DLM270335),—
 
 #### 62 Rights of appeal
 
-(1) This subsection applies to—
+(1) This section and [sections 62A to 62C](#DLM5770714) apply to—
 
-- (a) any decision or determination of the company made under this Part, the calculation mechanism, or [Schedule 3](#DLM270335) (other than a decision under [section 43(4)](#DLM269805)) in respect of an income-related rent; and
-- (b) any assessment by the company of—
-  - (i) the eligibility of any prospective tenant to be allocated HNZ housing; or
-  - (ii) the housing needs of any prospective tenant.
+- (a) any decision or determination of HNZ made under this Part, the calculation mechanism, or [Schedule 3](#DLM270335) (other than a decision under [section 43(4)](#DLM269805)) in respect of an income-related rent; and
+- (b) any assessment by HNZ of—
+  - (i) the eligibility of any tenant to be, or to continue to be, allocated HNZ housing; or
+  - (ii) the housing needs of any tenant.
 
-(2) At any time on or after the appointed day, a tenant may, in accordance with regulations made under [section 63](#DLM269869), appeal against a decision, determination, or assessment to which subsection (1) applies, if the company—
-
-- (a) has confirmed it (whether as originally made or as varied) under the process for the time being established by the company to review such decisions; or
-- (b) has no such process for the time being established.
-
-(3) In determining the appeal, the appeal body has all the powers, duties, functions, and discretions the company had in relation to the matter concerned; and may—
-
-- (a) confirm, modify, or reverse the decision or determination; or
-- (b) refer all or any part of the matter back to the company for further consideration, together with—
-  - (i) any directions it thinks just relating to the reconsideration; and
-  - (ii) a written statement of its reasons for doing so.
-
-(4) The appeal body—
-
-- (a) may award costs against the company in respect of any appeal if—
-  - (i) it is allowed in whole or in part; or
-  - (ii) all or any part of the matter is referred back to the company for further consideration; and
-- (b) may award costs against the appellant in respect of any appeal that is refused, if the appeal body believes that it was frivolous or vexatious, or should not have been brought.
-
-(5) If regulations under [section 63(1)(a)](#DLM269869) establish a body to dispose of appeals under this section, any party to any appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court; and in that case,—
-
-- (a) within 14 days after the date of the determination, the appellant must lodge a notice of appeal with the court, and forthwith deliver or post a copy of the notice to every other party to the appeal:
-- (b) the court or a Judge may, on the application of the appellant or intending appellant, extend any time prescribed or allowed under this section for the lodging of a notice of appeal:
-- (c) except as provided by this subsection, the case must be dealt with in accordance with the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
-
-(6) Nothing in this section, or in any regulations under [section 63](#DLM269869), limits or affects the rights of any tenant of HNZ housing under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277).
+(2) Nothing in this section and [sections 62A to 62C](#DLM5770714), or in any regulations under [section 63](#DLM269869), limits or affects the rights of any tenant of HNZ housing or of HNZ under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277).
 
 <details><summary>Amendment history</summary>
 
-- Section 62: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 62(5)(c): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+- Section 62: replaced, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770714"></a>
+
+#### 62A Tenant may appeal
+
+A tenant may, in accordance with regulations made under [section 63](#DLM269869), appeal against a decision, determination, or assessment referred to in [section 62(1)](#DLM269867), if HNZ—
+
+- (a) has confirmed the decision, determination, or assessment (whether as originally made or as varied) by means of a process established by HNZ to review such decisions, determinations, or assessments; or
+- (b) has no such process for the time being established.
+
+<details><summary>Amendment history</summary>
+
+- Section 62A: inserted, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770715"></a>
+
+#### 62B Powers of appeal body
+
+(1) In determining the appeal, the appeal body has all the powers, duties, functions, and discretions HNZ had in relation to the matter concerned and may—
+
+- (a) confirm, modify, or reverse the decision, determination, or assessment; or
+- (b) refer all or any part of the matter back to HNZ for further consideration, together with—
+  - (i) any directions it thinks just relating to the reconsideration; and
+  - (ii) a written statement of its reasons for doing so.
+
+(2) The appeal body—
+
+- (a) may award costs against HNZ in respect of any appeal if—
+  - (i) the appeal is allowed in whole or in part; or
+  - (ii) all or any part of the matter is referred back to HNZ for further consideration; and
+- (b) may award costs against the appellant in respect of any appeal that is refused, if the appeal body believes that the appeal was frivolous or vexatious, or should not have been brought.
+
+<details><summary>Amendment history</summary>
+
+- Section 62B: inserted, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770716"></a>
+
+#### 62C Where appeal body established by regulations
+
+If regulations under [section 63(1)(a)](#DLM269869) establish a body to dispose of appeals under [sections 62 to 62B](#DLM269867), any party to any appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court, and in that case,—
+
+- (a) within 14 days after the date of the determination, the appellant must—
+  - (i) lodge a notice of appeal with the court; and
+  - (ii) give a copy of the notice to every other party to the appeal:
+- (b) the court or a Judge may, on the application of the appellant or intending appellant, extend any time prescribed or allowed under this section for the lodging of a notice of appeal:
+- (c) except as provided by this section, the case must be dealt with in accordance with the rules of the District Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 62C: inserted, on 28 November 2013, by [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -1367,8 +1677,8 @@ For the purposes of [section 54](#DLM269846) and [Schedule 3](#DLM270335),—
 
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) for the purposes of [section 62](#DLM269867),—
-  - (i) establishing a body to dispose of appeals under that section, prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
+- (a) for the purposes of [section 62 to section 62C](#DLM269867),—
+  - (i) establishing a body to dispose of appeals under those sections, prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
   - (ii) providing that such appeals are to be made to the Social Security Appeal Authority established by the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) as if they were appeals against decisions or determinations under that Act, and providing that [sections 12J to 12N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [12P to 12R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act apply, with or without modification, to the hearing and disposal of appeals; or
   - (iii) providing that such appeals are to be made to a District Court, and providing that the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) apply, with or without modification, to the hearing and disposal of appeals; or
   - (iv) providing that such appeals are to be made to the Tenancy Tribunal established by the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) as if they were applications under that Act, and providing that [sections 86 to 120](../1986/120-residential-tenancies-act-1986.md#DLM95591) of that Act apply, with or without modification, to the hearing and disposal of appeals:
@@ -1382,7 +1692,17 @@ For the purposes of [section 54](#DLM269846) and [Schedule 3](#DLM270335),—
 <details><summary>Amendment history</summary>
 
 - Section 63: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 63(1)(a): amended, on 28 November 2013, by [section 16(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646412) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 63(1)(a)(i): amended, on 28 November 2013, by [section 16(2)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646412) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 63(1)(a)(iii): amended, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+
+</details>
+
+### Delegation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2013, by [section 17](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200668) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -1390,24 +1710,27 @@ For the purposes of [section 54](#DLM269846) and [Schedule 3](#DLM270335),—
 
 #### 64 Delegation of powers under this Part
 
-(1) The company—
+(1) HNZ—
 
-- (a) cannot delegate a power under [section 57(2)(b)](#DLM269856), any of subsections (2)(b), (3), or (4) of [section 58](#DLM269427), or [section 60](#DLM269862), except to a person who is an employee of the company, the Corporation, or Community Housing Limited; and
-- (b) cannot delegate any other power under this Part, the calculation mechanism, or [Schedule 3](#DLM270335), except to a person who is—
-  - (i) an employee of the company, the Corporation, or Community Housing Limited; or
-  - (ii) a person engaged by the company under a contract for services providing for the person to exercise that power.
+- (a) may not delegate a power under [section 57(2)(b)](#DLM269856), [58(b)](#DLM269858), [58A(1) or (2)](#DLM5769238), or [section 60](#DLM269862), except to the Corporation or an employee of HNZ or the Corporation; and
+- (b) may not delegate any other power under this Part, the calculation mechanism, or [Schedule 3](#DLM270335), except to—
+  - (i) the Corporation or an employee of HNZ or the Corporation; or
+  - (ii) a person engaged by HNZ or the Corporation under a contract for services providing for the person to exercise that power.
 
-(2) If the company delegates a power under this Part, the calculation mechanism, or [Schedule 3](#DLM270335) (not being a power referred to in subsection (1)(a)) to a body corporate engaged by the company under a contract for services,—
+(2) If a power has been delegated to the Corporation under subsection (1), the Corporation may, with the consent of HNZ, subdelegate that power to an employee of the Corporation or of HNZ.
+
+(3) An employee to whom a power has been delegated by HNZ in accordance with subsection (1) may, with the consent of HNZ, subdelegate that power to another employee of HNZ or the Corporation.
+
+(4) If HNZ delegates a power under this Part, the calculation mechanism, or Schedule 3 (not being a power referred to in subsection (1)(a)) to a body corporate engaged by HNZ or the Corporation under a contract for services,—
 
 - (a) the body corporate cannot subdelegate it except to a person who is an employee of the body corporate; and
 - (b) an employee of the body corporate to whom it is subdelegated cannot subdelegate it further.
 
-(3) Subsections (1) and (2) override [section 130(1)](../1993/105-companies-act-1993.md#DLM320655) of the Companies Act 1993.
+(5) Subsections (1) and (4) override [section 130(1)](../1993/105-companies-act-1993.md#DLM320655) of the Companies Act 1993.
 
 <details><summary>Amendment history</summary>
 
-- Section 64: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 64(1): substituted, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 64: replaced, on 28 November 2013, by [section 17](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200668) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -1423,6 +1746,383 @@ For the purposes of [section 54](#DLM269846) and [Schedule 3](#DLM270335),—
 <details><summary>Amendment history</summary>
 
 - Section 65: added, on 9 August 2000, by [section 5](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57296) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+
+</details>
+
+### Code of conduct
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770735"></a>
+
+#### 65A Code of conduct applying to obtaining information under section 59A
+
+(1) HNZ, in consultation with the Privacy Commissioner, must, within 3 months after the commencement of this section, issue a code of conduct that applies in respect of any requirement for information under [section 59A](#DLM5770705).
+
+(2) The code of conduct—
+
+- (a) must include the matters specified in [section 65E](#DLM5770739); and
+- (b) may include restrictions on obtaining—
+  - (i) specified classes of information; and
+  - (ii) information from specified classes of persons or from persons in specified relationships; and
+- (c) must specify procedures applying to the obtaining of information under section 59A.
+
+(3) HNZ may from time to time, in consultation with the Privacy Commissioner, amend the code of conduct, or revoke the code of conduct and issue a new code of conduct.
+
+(4) Nothing in the code of conduct may derogate from any code of practice issued by the Privacy Commissioner under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 that applies to the information required under [section 59A](#DLM5770705), and HNZ, in consultation with the Privacy Commissioner, must amend the code of conduct to conform with any such code of practice. This subsection is affected by [section 65C](#DLM5770737).
+
+(5) As soon as practicable after issuing any code of conduct and any amendment to it under this section, HNZ must arrange for it to be published on an Internet site that is publicly available at all reasonable times or published in a form that is otherwise accessible to the public.
+
+<details><summary>Amendment history</summary>
+
+- Section 65A: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770736"></a>
+
+#### 65B Who must comply with code of conduct
+
+The following persons must comply with the code of conduct when requiring information under [section 59A](#DLM5770705):
+
+- (a) HNZ, and every employee of HNZ:
+- (b) the Corporation and every employee of the Corporation:
+- (c) every person to whom the power to require such information has been delegated under [section 64](#DLM269872):
+- (d) every person or body corporate engaged by HNZ under a contract for services providing for the person to exercise the power to require such information:
+- (e) every employee of a person or body corporate referred to in paragraph (d).
+
+<details><summary>Amendment history</summary>
+
+- Section 65B: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770737"></a>
+
+#### 65C Regulations authorising information to be obtained
+
+(1) The Governor-General may, on the advice of the Minister given after consultation with the Privacy Commissioner, by Order in Council, make regulations authorising HNZ to obtain pursuant to a requirement under [section 59A](#DLM5770705)—
+
+- (a) any specified class of information; or
+- (b) information from any specified class of persons; or
+- (c) information in any specified manner.
+
+(2) Subsection (1) applies despite the fact that the making of that requirement under [section 59A](#DLM5770705) would otherwise be in breach of any code of practice issued by the Privacy Commissioner under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 65C: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770738"></a>
+
+#### 65D Complaints
+
+(1) Any person who is required to provide any information under [section 59A](#DLM5770705), or who is the subject of that information, may make a complaint to the Privacy Commissioner that the requirement breaches the code of conduct.
+
+(2) [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies to the complaint as if the code of conduct were a code of practice issued under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+
+1964 No 136 [s 11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65D: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770739"></a>
+
+#### 65E Matters to be included in code of conduct
+
+(1) The code of conduct issued under [section 65A](#DLM5770735) must contain the following matters:
+
+- (a) provisions requiring the information to be first sought, as the case may require, except where compliance with the provision would prejudice the maintenance of the law, from—
+  - (i) the tenant or an applicable person in relation to the tenant; or
+  - (ii) the applicant for or recipient of a financial product or the spouse or partner of the applicant or recipient; or
+  - (iii) the prospective tenant or the person who would be an applicable person in relation to the prospective tenant; or
+  - (iv) the former tenant or an applicable person in relation to the former tenant at the time concerned (*see* [section 57B(b)](#DLM5769228)):
+- (b) provisions allowing a person referred to in paragraph (a) the time that is specified in the code to provide the information before HNZ requires that information or confirmation of that information from another person or agency, except where compliance with such provision would prejudice the maintenance of the law:
+- (c) a provision prohibiting a requirement under [section 59A](#DLM5770705) being made in respect of a person referred to in paragraph (a) to any other person (not being a financial institution, lawyer, employer, or former employer of a person referred to in paragraph (a), and not being a department, departmental agency, or Crown entity), unless there is reasonable cause to make a requirement under that section:
+- (d) a provision prohibiting a requirement under [section 59A](#DLM5770705) being made to an employer in respect of any information that relates solely to the marital or relationship status of an employee or a former employee of that employer:
+- (e) provisions otherwise restricting requirements under [section 59A](#DLM5770705) being made to an employer to information specified in the code relating to the employment and the address of an employee or a former employee of that employer.
+
+(2) In subsection (1)(c), **reasonable cause** includes—
+
+- (a) cause to suspect that the person—
+  - (i) has committed an offence under this Act; or
+  - (ii) has obtained by fraud any income-related rent or HNZ housing; or
+  - (iii) as a result of committing fraud, pays or continues to pay an income-related rent or remains a tenant of HNZ housing or particular HNZ housing:
+- (b) the fact that the person has failed, within the time specified in the code, or has refused to provide information in accordance with a requirement made to that person under a provision referred to in subsection (1)(a).
+
+1964 No 136 [s 11C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65E: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+### Deduction notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770742"></a>
+
+#### 65F Interpretation of deduction notice sections of this Part
+
+In this section and in [sections 65G to 65P](#DLM5770753), unless the context otherwise requires,—
+
+**deduction notice** means a notice issued under [section 65G](#DLM5770753)
+
+**overdue amount** means the amount that is recoverable as a debt due to the Crown under [section 60(2)](#DLM269862), and that remains unpaid; and includes any part of any amount of that kind
+
+**payment**, in relation to a third party, includes payments made, or to be made, by the third party as—
+
+- (a) salary or wages:
+- (b) a retiring allowance or pension or other payment of a similar nature:
+- (c) a benefit:
+- (d) weekly compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
+- (e) a bonus or an incentive payment:
+- (f) commission:
+- (g) consideration for work performed under a contract for services
+
+**tenant** means—
+
+- (a) 1 or more people to whom HNZ housing is or was let at an income-related rent; and
+- (b) includes any former tenant
+
+**third party** means the person required to make 1 or more deductions under a deduction notice.
+
+1957 No 87 [ss 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), [79](../1957/87-summary-proceedings-act-1957.md#DLM311866)
+
+<details><summary>Amendment history</summary>
+
+- Section 65F: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770753"></a>
+
+#### 65G Deduction of overdue Crown debt
+
+(1) HNZ may recover an amount as a debt due to the Crown by issuing a deduction notice in accordance with this section if any overdue amount remains unpaid after HNZ has reminded the tenant of the obligation to pay the amount and has done all it reasonably can to obtain the unpaid amount.
+
+(2) Nothing in subsection (1) requires HNZ to take proceedings in any court to establish or recover the debt before issuing a deduction notice.
+
+(3) The deduction notice may require a third party to deduct an amount specified in the notice due from any payment that is payable or will become payable by the third party to the tenant, whether that payment will be made—
+
+- (a) on the third party's own account; or
+- (b) in the third party's capacity as an agent or a trustee; or
+- (c) for any other reason.
+
+(4) To avoid any doubt, HNZ may issue a deduction notice under this section in relation to an overdue amount regardless of whether that amount became recoverable as a debt due to the Crown under [section 60(2)](#DLM269862) before the commencement of this section.
+
+1964 No 136 [s 86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65G: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770754"></a>
+
+#### 65H Matters relating to deduction notice
+
+(1) HNZ must specify in the deduction notice—
+
+- (a) whether the deduction is to be made as a lump sum or by instalments; and
+- (b) the time or times by which the amounts deducted must be paid to HNZ; and
+- (c) the date on which the deduction notice takes effect, being a date not earlier than 7 working days after the date on which it was issued.
+
+(2) HNZ must make all reasonable efforts to give the tenant a copy of the deduction notice within 7 working days after the notice is issued.
+
+(3) A deduction notice is revoked when HNZ notifies the third party in writing to that effect or issues a new deduction notice to that third party.
+
+(4) HNZ—
+
+- (a) may revoke a deduction notice at any time:
+- (b) must revoke the deduction notice if satisfied that the overdue amount has been paid.
+
+(5) Every deduction notice is subject to [sections 65I to 65P](#DLM5770756).
+
+<details><summary>Amendment history</summary>
+
+- Section 65H: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770755"></a>
+
+#### 65I Issue of deduction notice to State sector employer
+
+In any case where a tenant is employed within a department (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)), a deduction notice may be issued under [section 65G](#DLM5770753) to the chief executive of that department in respect of any salary or wages payable to the tenant.
+
+1964 No 136 [s 86B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65I: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770756"></a>
+
+#### 65J Discharge of debt
+
+In any case where a third party deducts, under a deduction notice, any money payable to a tenant, the tenant is, to the extent of the amount deducted, discharged from his or her debt to the Crown.
+
+1964 No 136 [s 86C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65J: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770757"></a>
+
+#### 65K Deduction notices issued to banks
+
+(1) Where the third party is a bank, any money held by the bank to the credit of the tenant is subject to the provisions of [section 65G](#DLM5770753) and the amount required to be deducted under the deduction notice is, without prejudice to any other remedies against the tenant or any other person, deemed to be held in trust for the Crown and is a debt due to the Crown and may be recovered by HNZ in any court or tribunal of competent jurisdiction.
+
+(2) For the purposes of this section, **bank** means a person carrying on in New Zealand the business of banking, a credit union within the meaning of the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), and a building society within the meaning of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767); but does not include the Reserve Bank of New Zealand established under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (except in relation to an account maintained by that bank for an employee of the bank).
+
+(3) For the purposes of this section, **money held by the bank to the credit of the tenant** includes money, and any interest on money, that is on deposit or deposited with a bank to the credit of the tenant, whether or not—
+
+- (a) the deposit or depositing is on current account:
+- (b) the money is to be at interest at a fixed term or without limitation of time:
+- (c) the tenant has made any application to withdraw or uplift the money.
+
+(4) For the purposes of this section, money on deposit with a bank is deemed to be to the credit of the tenant if the money—
+
+- (a) is held in a joint bank account in the name of the tenant and 1 or more other persons; and
+- (b) can be withdrawn from the account by or on behalf of the tenant without a signature being required at the time of that withdrawal from, or on behalf of, the other person or persons.
+
+1964 No 136 [s 86D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65K: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770760"></a>
+
+#### 65L Making of deductions
+
+(1) Any person who makes a deduction under a deduction notice is deemed to be acting—
+
+- (a) on the authority of the tenant and any other person concerned; and neither the tenant nor that other person has any claim against the third party or HNZ or the Crown in respect of that deduction; and
+- (b) on behalf of HNZ; and, without prejudice to any other remedies against the tenant or any other person, any amount deducted must be held in trust for the Crown and is a debt due to the Crown and may be recovered by HNZ in any court or tribunal of competent jurisdiction.
+
+(2) A third party must, on request, give the tenant a statement in writing of any amount deducted, and of the purpose for which the deduction was made.
+
+1964 No 136 [s 86E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65L: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770761"></a>
+
+#### 65M Offences in relation to deduction notices
+
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who—
+
+- (a) fails to make any deduction required by a deduction notice; or
+- (b) fails, after making a deduction, to pay the amount deducted to HNZ within the time specified in the notice; or
+- (c) permits payment to or on behalf of any person, other than HNZ, of any amount deemed to be held in trust for the Crown under [sections 65G to 65L](#DLM5770753).
+
+(2) Every employer commits an offence and is liable on conviction to a fine not exceeding $1,000 who dismisses an employee or alters an employee's position in the employer's business or undertaking to the employee's prejudice by reason of a deduction notice having been issued to the employer.
+
+1957 No 87 [s 106A](../1957/87-summary-proceedings-act-1957.md#DLM312620); 1964 No 136 [s 86F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65M: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770762"></a>
+
+#### 65N Protected earnings
+
+(1) Despite anything in [sections 65G to 65L](#DLM5770753), where a deduction notice is issued to an employer of a tenant, the employer must not, in making deductions under the deduction notice, reduce the amount paid to the tenant by way of salary or wages in respect of any week to an amount that is less than 60% of the amount calculated as being the tenant's net ordinary weekly pay for a week.
+
+(2) For the purposes of this section, the tenant's net ordinary weekly pay for a week is the balance left after deducting from the tenant's ordinary weekly pay (as defined in [section 8](../2003/129-holidays-act-2003.md#DLM236852) of the Holidays Act 2003) the amount of tax required to be withheld or deducted in accordance with the PAYE rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) if that ordinary weekly pay were the only salary or wages paid to the tenant by the employer in respect of a week.
+
+1964 No 136 [s 86G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65N: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770763"></a>
+
+#### 65O Penalty for late deductions
+
+(1) A third party is liable to pay to HNZ a penalty calculated in accordance with subsection (2) if the third party fails wholly or in part to—
+
+- (a) deduct the amount required by the notice; or
+- (b) pay any amount deducted under the notice to HNZ by the time specified in the notice.
+
+(2) The penalty referred to in subsection (1) must be calculated as follows:
+
+- (a) on the amount in default, 10% of that amount or $5, whichever is the greater:
+- (b) for each additional month or part of a month in which the amount in default or any part of the amount has not been deducted or, as the case may be, has not been paid to HNZ, a further penalty of 2% of that amount or part of the amount or $1, whichever is the greater.
+
+(3) HNZ may, in its discretion, remit the whole or part of a penalty if satisfied that the failure to make the deduction or the payment was due to circumstances reasonably beyond the third party's control, or that, in all the circumstances, the imposition of that penalty would be inequitable.
+
+(4) If HNZ decides to remit the whole or part of any penalty and any amount of the penalty has been paid under this section, HNZ may refund any excess.
+
+(5) An amount payable to HNZ under subsection (1) is a debt due to the Crown and may be recovered by HNZ in any court or tribunal of competent jurisdiction.
+
+1964 No 136 [s 86I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65O: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770764"></a>
+
+#### 65P How notice may be given
+
+(1) Every notice given to any person under any of [sections 65G to 65O](#DLM5770753) may be given by delivering it to that person,—
+
+- (a) in the case of a natural person (other than an officer or employee in the service of the Crown in his or her official capacity),—
+  - (i) personally; or
+  - (ii) by leaving it at that person's usual or last known place of residence or business or at the address specified by that person in any application or other document received from that person; or
+  - (iii) by posting it in a letter addressed to that person at that place of residence or business or at that address:
+- (b) in the case of any other person, including an officer or employee in the service of the Crown in his or her official capacity,—
+  - (i) where applicable, personally; or
+  - (ii) by leaving it at that person's place of business; or
+  - (iii) by posting it in a letter addressed to that person at that place of business.
+
+(2) If any such notice is sent to any person by post, then, in the absence of evidence to the contrary, the notice is deemed to have been received by that person on the fourth day after the day on which it is posted, and, in proving the delivery, it is sufficient to prove the letter was properly addressed and posted.
+
+(3) A notice to a person under any of [sections 65G to 65O](#DLM5770753) may be given by electronic means in accordance with [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+
+1964 No 136 [s 86J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65P: inserted, on 28 November 2013, by [section 18](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200671) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -1525,6 +2225,207 @@ Examples of the information and details referred to in [section 68(1)(a) and (b)
 
 </details>
 
+<a id="DLM5770787"></a>
+
+## Part 9 Social housing agency
+
+<details><summary>Amendment history</summary>
+
+- Part 9: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+### Appointment, functions, and operation of social housing agency
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5770797"></a>
+
+#### 100 Social housing agency
+
+The Governor-General may, from time to time, by Order in Council made on the recommendation of the joint Ministers, appoint a department, departmental agency, or a Crown entity or any combination of 1 or more departments, departmental agencies, or Crown entities, to perform some or all of the functions and exercise some or all of the powers of the agency under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 100: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+### Regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5772851"></a>
+
+#### 136 Regulations relating to appeals and other matters
+
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) for the purposes of section 133,—
+  - (i) establishing a body to dispose of appeals under that section, prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
+  - (ii) providing that such appeals are to be made to the Social Security Appeal Authority established by the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) as if they were appeals against decisions or determinations under that Act, and providing that [sections 12J to 12N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [section 120A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [sections 12P to 12S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act apply, with or without modification, to the hearing and disposal of appeals; or
+  - (iii) providing, if the agency is not the Ministry, that such appeals are to be made to a District Court, and providing that the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals; or
+- (b) providing for any other matters contemplated by the provisions of this Part (other than sections 107 to 113), necessary for their administration, or necessary for giving them full effect.
+
+(2) Any body established under subsection (1)(a)(i) is a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and every member of it is entitled to—
+
+- (a) remuneration by way of fees, salary, or allowances for the member's services as a member of it:
+- (b) payment of travelling allowances and expenses in respect of time spent travelling in its service.
+
+(3) If regulations made under subsection (1) provide for the matters described in subsection (1)(a)(ii) (relating to the Social Security Appeal Authority), regulations may—
+
+- (a) provide for the function of the Benefits Review Committees in relation to appeals under this Act; and
+- (b) require that an appeal to the Social Security Appeal Authority may not be heard until the matter has been confirmed or varied by the Benefits Review Committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 136: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5772897"></a>
+
+## Part 10 Regulatory authority
+
+<details><summary>Amendment history</summary>
+
+- Part 10: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+### Appointment, objectives, functions, and operation of authority
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5772911"></a>
+
+#### 159 Regulatory authority
+
+(1) The Governor-General may by Order in Council made on the recommendation of the joint Ministers appoint a department, any specified business unit within a department, departmental agency, or a Crown entity to perform the functions and exercise the powers of the regulatory authority under this Part.
+
+(2) If the authority is a Crown entity, then the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the authority except to the extent that this Act expressly provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 59: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+### Appeals
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5772945"></a>
+
+#### 187 Regulations relating to appeals
+
+(1) The Governor-General may, by Order in Council, make regulations—
+
+- (a) establishing a body to dispose of appeals under section 184, prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
+- (b) providing that such appeals are to be made to a District Court, and providing that the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals.
+
+(2) Any body established under subsection (1)(a) is a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and every member of it is entitled to—
+
+- (a) remuneration by way of fees, salary, or allowances for the member's services as a member of it:
+- (b) payment of travelling allowances and expenses in respect of time spent travelling in its service.
+
+<details><summary>Amendment history</summary>
+
+- Section 187: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+### Regulations under this Part
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5772949"></a>
+
+#### 190 Regulations relating to community housing providers
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the joint Ministers, make regulations for all or any of the following purposes:
+
+- (a) providing for the way in which applications for registration as a community housing provider must be made or the information that those applications must contain:
+- (b) in relation to the registration of community housing providers, specify different classes of registration for different purposes, including for the purposes of receiving—
+  - (i) income-related rent subsidies from the Crown:
+  - (ii) Crown grants:
+  - (iii) assets of the Crown or of a Crown entity:
+- (c) specifying any relevant fee that applies to applications or the method by which it may be calculated:
+- (d) prescribing the eligibility criteria that must be met to be registered or to obtain registration of a specified class, including—
+  - (i) financial viability requirements; and
+  - (ii) requirements related to organisational capacity and capability:
+- (e) prescribing the performance standards that must continue to be met to maintain registration or to maintain registration of a specified class, including matters that relate to—
+  - (i) governance and management:
+  - (ii) financial viability:
+  - (iii) tenancy management:
+  - (iv) asset and property management:
+- (f) prescribing procedures, requirements, and other matters for the register of community housing providers established and maintained under section 172, including matters that relate to—
+  - (i) the operation of the register:
+  - (ii) the form of the register:
+  - (iii) the information and documents that must be included on the register:
+  - (iv) access to the register:
+  - (v) the location of, and hours of access to, the register:
+  - (vi) search criteria for the register:
+- (g) specifying—
+  - (i) the information that must be provided by persons who make complaints against a registered community housing provider; and
+  - (ii) the way in which that information must be evaluated; and
+  - (iii) the way in which decisions on whether to proceed with the complaint must be made and implemented:
+- (h) specifying the date on which (in accordance with this Part, the calculation mechanism, and the terms of the contracts between the authority and registered community housing providers)—
+  - (i) the income-related rent subsidy will become available to some or all registered community housing providers; and
+  - (ii) an income-related rent will be available to some or all tenants of registered community housing providers:
+- (i) specifying the type or types of registered community housing providers to whom the income-related subsidy may or may not be made available:
+- (j) providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
+
+(2) Any fee prescribed under subsection (1)(c) must be reasonable, having regard to the need to recover the costs incurred by the authority in performing its functions under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 190: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5772950"></a>
+
+#### 191 Consultation requirements for making regulations
+
+(1) Before making a recommendation for the making of an Order in Council under [section 190](#DLM5772949), the joint Ministers must be satisfied that the authority has consulted in accordance with subsections (2) and (3).
+
+(2) The authority must do everything reasonably practicable to consult with the persons or organisations that appear to the authority to be representative of the interests of persons likely to be substantially affected by the making of the relevant order.
+
+(3) The process for consultation must, to the extent practicable in the circumstances, include—
+
+- (a) giving adequate and appropriate notice of the intention to make the order; and
+- (b) giving a reasonable opportunity for interested persons to make submissions; and
+- (c) adequate and appropriate consideration of submissions.
+
+(4) A failure to comply with this section does not affect the validity of any Order in Council made.
+
+<details><summary>Amendment history</summary>
+
+- Section 191: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
 <a id="DLM269896"></a>
 
 ## Schedule 1 Enactments amended
@@ -1567,9 +2468,7 @@ Examples of the information and details referred to in [section 68(1)(a) and (b)
 
 </details>
 
-<a id="DLM270304"></a>
-
-##### Prescribed proportions, thresholds, and amounts
+### Prescribed proportions, thresholds, and amounts
 
 <a id="DLM270305"></a>
 
@@ -1634,9 +2533,7 @@ The maximum rate of family tax credit payable under [subparts MA to MF](../2007/
 
 The proportion of 25% is prescribed for the purposes of [section 46(3)(a)](#DLM269812).
 
-<a id="DLM270317"></a>
-
-##### Contributions by additional residents
+### Contributions by additional residents
 
 <a id="DLM270318"></a>
 
@@ -1656,9 +2553,7 @@ For the purposes of [section 48(2)](#DLM269825),—
   - (i) does not include any contributions from the 2 additional residents making the greatest contributions; and
   - (ii) includes only 62% of the sum of the contributions from the other additional resident or residents.
 
-<a id="DLM270320"></a>
-
-##### Payments included in or excluded from income
+### Payments included in or excluded from income
 
 <a id="DLM270321"></a>
 
@@ -1726,9 +2621,7 @@ For the purposes of [section 49(1)(b)](#DLM269827), a person's weekly income doe
 
 </details>
 
-<a id="DLM270333"></a>
-
-##### Period for estimating income
+### Period for estimating income
 
 <a id="DLM270334"></a>
 
@@ -1860,6 +2753,287 @@ exceeds—
 - (a) a tenancy of that housing; or
 - (b) a tenancy of some other HNZ housing that was replacement HNZ housing in relation to that housing.
 
+<a id="DLM5772965"></a>
+
+## Schedule 4 Transitional and savings provisions relating to Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013
+
+[s 3A](#DLM5770785)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: inserted, on 28 November 2013, by [section 26](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646467) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+</details>
+
+<a id="DLM5772966"></a>
+
+## Part 1 Transitional and savings provisions
+
+<a id="DLM5772967"></a>
+
+#### 1 Interpretation of this Part
+
+In this Part, unless the context otherwise requires,—
+
+**2013 Amendment Act** means the [Social Housing Reform (Housing Restructuring and Tenancy Matters) Amendment Act 2013](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602)
+
+**delegation** includes subdelegation
+
+**new**, in relation to a Part or provision of this Act, means the Part or provision as amended or replaced by [Part 1](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200615) of the 2013 Amendment Act
+
+**old**, in relation to a Part or provision of this Act, means the Part or provision immediately before it was amended or replaced by [Part 1](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200615) of the 2013 Amendment Act
+
+**Royal assent commencement date** means the date on which [Part 1](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200615) of the 2013 Amendment Act (other than [section 12](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200642) so far as it relates to new [section 56(2)](#DLM269854)) comes into force
+
+**transfer date** means the date on which Part 7 of this Act comes into force.
+
+<a id="DLM5772980"></a>
+
+#### 2 Continuation of review process under section 62
+
+The process for reviews established by HNZ under [section 62](#DLM269867), as in force immediately before the commencement of [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the 2013 Amendment Act, continues in force, until replaced or revoked, after that commencement as if it were established under new section 62.
+
+<a id="DLM5772981"></a>
+
+#### 3 Continuation of delegations under section 64
+
+A delegation made under old [section 64](#DLM269872) before the Royal assent commencement date—
+
+- (a) continues in force, until that delegation is replaced or revoked, after the Royal assent commencement date as if it were a delegation made under new [section 64](#DLM269872); and
+- (b) new [section 64](#DLM269872) applies to that delegation with any necessary modifications.
+
+<a id="DLM5772982"></a>
+
+#### 4 Income-related rent last calculated by HNZ carries forward as if calculated and notified by agency
+
+(1) This clause applies if a tenant was required to pay an income-related rent under new [Part 5](#DLM269658) immediately before the transfer date.
+
+(2) That rent as it was last calculated by HNZ for the tenant under old or new [Part 5](#DLM269658) must be treated for the purposes of Parts 7 to 9—
+
+- (a) as if it had been calculated by the agency as the income-related rent for the tenant; and
+- (b) as if it had been notified by the agency to HNZ under section 106.
+
+<a id="DLM5772983"></a>
+
+#### 5 Application of sections 56 to 57D to existing and prospective tenants
+
+To avoid doubt, [sections 56 to 57D](#DLM269854) (which relate to duty to advise change in circumstances, review of housing eligibility, and investigation of circumstances)—
+
+- (a) apply to a tenant regardless of whether the tenant was let HNZ housing before or after the Royal assent commencement date; and
+- (b) apply to a prospective tenant regardless of whether the person applied for HNZ housing before or after that date.
+
+<a id="DLM5772984"></a>
+
+#### 6 Application of sections 72, 73, 74, and 75 to existing and prospective tenants
+
+To avoid doubt, sections 72, 73, 74, and 75 (which relate to income-related rent, change in rent, increase in rent, and review of placement)—
+
+- (a) apply to a tenant regardless of whether the tenant was let HNZ housing before or after the Royal assent commencement date or the transfer date; and
+- (b) apply to a tenancy agreement for HNZ housing regardless of whether the agreement was entered into before or after either of those dates.
+
+<a id="DLM5772985"></a>
+
+#### 7 Application of sections 115 to 121 to existing, prospective, and community housing tenants
+
+(1) To avoid doubt, sections 115 to 121 (which relate to administrative matters, reviews, investigations, and information-gathering powers)—
+
+- (a) apply to a tenant regardless of whether the tenant was let HNZ housing before or after the Royal assent commencement date or the transfer date; and
+- (b) apply to a prospective tenant regardless of whether the person has applied for HNZ housing before or after either of those dates.
+
+(2) However, sections 115 to 121 do not apply to a tenant of community housing unless the tenant—
+
+- (a) has been referred or allocated to the provider by the agency as being eligible for social housing; or
+- (b) is a tenant to whom subclause (1) refers.
+
+<a id="DLM5772986"></a>
+
+#### 8 Saving of definition of income under Social Security Act 1964
+
+The definition of income in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, as it was immediately before the transfer date, continues in force for the purpose of any recalculation of debt by HNZ after the transfer date in respect of debt calculated or recovered before the transfer date.
+
+<a id="DLM5772987"></a>
+
+#### 9 HNZ may use new Part 5 powers for purpose of recovery of section 60 debt (which relates to where rate of rent too low) calculated before transfer date
+
+(1) For the purposes of the administration and recovery, after the transfer date, of [section 60](#DLM269862) debt calculated by HNZ before the transfer date,—
+
+- (a) new [Part 5](#DLM269658) continues in force despite its repeal by [section 22](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200968) of the 2013 Amendment Act; and
+- (b) [Schedules 2](#DLM270302) and [3](#DLM270335) (as they were before Part 7 came into force) continue in force for the purpose of any recalculation of that debt; and
+- (c) any delegations made under [section 64](#DLM269872) (whether before or after its replacement by the [2013 Amendment Act](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602)), and any delegations continued by [clause 3](#DLM5772981), continue in force until replaced or revoked.
+
+(2) In this clause, **section 60 debt** means debt calculated before the transfer date under [section 60](#DLM269862) (whether before or after the commencement of [section 15](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200654) of the 2013 Amendment Act).
+
+<a id="DLM5772989"></a>
+
+#### 10 Agency may use Part 9 powers for purpose of recovery of pre-transfer debt not calculated before transfer date
+
+(1) The agency may exercise its powers or perform its functions conferred by or under [Part 9](#DLM5770787) to calculate pre-transfer debt and to recover that debt.
+
+(2) In this clause and [clause 11](#DLM5772994), unless the context otherwise requires,—
+
+**debt** includes an amount by which the amount of income-related rent that has been paid by a tenant is less than the amount of income-related rent that would have been calculated for the tenant if the tenant had complied with all of the tenant's obligations under [Part 5](#DLM269658) of the Act that applied at the relevant time
+
+**pre-transfer debt** means any debt—
+
+- (a) that was incurred before the transfer date; and
+- (b) that has not been calculated by HNZ before the transfer date; and
+- (c) that HNZ would have been entitled to recover under this Act as a debt due to the Crown if the debt had been calculated before the transfer date.
+
+<a id="DLM5772994"></a>
+
+#### 11 Pre-transfer debt if agency is Ministry
+
+(1) This clause applies only if the agency is the Ministry.
+
+(2) The agency must comply with section 128, and may exercise its powers under [section 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, in respect of pre-transfer debt.
+
+<a id="DLM5772995"></a>
+
+#### 12 Agency may use Part 9 powers in respect of offending and other matters before transfer date
+
+(1) The agency may exercise its powers or perform its functions conferred by or under [Part 9](#DLM5770787)—
+
+- (a) to investigate circumstances that occurred before the transfer date; and
+- (b) to investigate and prosecute pre-transfer offending.
+
+(2) In this clause and [clause 13](#DLM5772997), unless the context otherwise requires, **pre-transfer offending** means any act or omission before the transfer date that constituted an offence at the time that it occurred.
+
+(3) This clause does not limit the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) (or the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), as the case may be).
+
+<a id="DLM5772997"></a>
+
+#### 13 Certain appeals after transfer date
+
+(1) Any appeal under old or new [Part 5](#DLM269658) that is commenced before the transfer date may be continued and completed under new Part 5, and under any regulations and rules made under that Part, after the transfer date as if [Part 2](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200703) of the 2013 Amendment Act had not been enacted.
+
+(2) Any appeal in respect of any debt that is calculated, or recovered, under—
+
+- (a) old or new [Part 5](#DLM269658) before the transfer date; or
+- (b) old or new [Part 5](#DLM269658) on or after the transfer date as applied by this schedule—
+
+may be commenced (after completion of the review process referred to in [clause 2](#DLM5772980)), continued, and completed under new [Part 5](#DLM269658), and under any regulations and rules made under that Part, after the transfer date as if [Part 2](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200703) of the 2013 Amendment Act had not been enacted.
+
+(3) In relation to any appeal referred to in subclause (1) or (2), if the matter that is the subject of the appeal is referred back to HNZ for further action, HNZ continues to have all the powers, functions, and duties in respect of the completion of the matter as HNZ had immediately before the transfer date.
+
+(4) The State Housing Appeal Authority established under the [Housing Restructuring and Tenancy Matters (Appeals) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md) continues in existence for the purpose of appeals until 1 April 2017 or an earlier date appointed by the Governor-General by Order in Council.
+
+(5) For the purposes of subclauses (1) and (2), the [Housing Restructuring and Tenancy Matters (Appeals) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md) are deemed to be made under new [Part 5](#DLM269658).
+
+<a id="DLM5772998"></a>
+
+#### 14 Housing Restructuring and Tenancy Matters (Appeals) Regulations 2000 modified and continued
+
+(1) Without limiting [clause 13](#DLM5772997) and subclause (2), the [Housing Restructuring and Tenancy Matters (Appeals) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md) must be read with the following modifications:
+
+- (a) in the definition of decision in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md), the reference to [section 62(2)](#DLM269867) must be read as a reference to [section 62A](#DLM5770714); and
+- (b) in the heading above [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md), the reference to [section 62](#DLM269867) must be read as a reference to [section 62A](#DLM5770714); and
+- (c) in [regulations 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md), [16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md), and [17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md), the reference to [section 62(2)](#DLM269867) must be read as a reference to [section 62A](#DLM5770714).
+
+(2) The [Housing Restructuring and Tenancy Matters (Appeals) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md) may continue to be amended as if [section 63](#DLM269869) had not been repealed by [section 22](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200968) of the 2013 Amendment Act.
+
+<a id="DLM5773100"></a>
+
+#### 15 Continuation of prosecutions started before transfer date
+
+(1) HNZ may continue any prosecution started by HNZ before the transfer date as if the [2013 Amendment Act](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602) had not been passed.
+
+(2) For the purpose of any such prosecution, the functions, powers, and duties of HNZ immediately before the transfer date continue to apply.
+
+<a id="DLM5773101"></a>
+
+## Part 2 Transitional provisions relating to transfer of employees of Corporation to agency
+
+<a id="DLM5773102"></a>
+
+#### 16 Transfer of employees of Corporation to agency
+
+(1) The chief executive of the Corporation must identify and consult the employees of the Corporation—
+
+- (a) who are likely to be affected by the transfer of functions of the Corporation or HNZ to the agency; and
+- (b) whose duties are overall more closely connected with the functions of the agency than with the Corporation; and
+- (c) whose positions will, as a result of the transfer of functions to the agency, cease to exist within the Corporation.
+
+(2) An employee who is identified under subclause (1) may be offered equivalent employment by the agency, being employment that is—
+
+- (a) in substantially the same position; and
+- (b) in the same general locality; and
+- (c) on terms and conditions that are no less favourable than those applying to the employee immediately before the date the offer of employment is made to that employee; and
+- (d) on terms that treat the period of service with the Corporation (and every other period of service recognised by the Corporation as continuous service) as if it were continuous service with the agency.
+
+(3) The employee is not entitled to receive any payment or other benefit on the ground that the position held by the person in the Corporation has ceased to exist if—
+
+- (a) the employee's position ceases to exist because the duties of the position are more closely connected with the functions of the agency; and
+- (b) the employee is offered employment in an equivalent position in the agency (whether or not the employee accepts the offer).
+
+(4) This clause overrides any provision to the contrary in [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000.
+
+(5) Nothing in [sections 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies to the appointment of an employee to a position in the agency as a result of the transfer of functions of HNZ and the Corporation to the agency.
+
+<a id="DLM5773103"></a>
+
+#### 17 No compensation for technical redundancy of employees of Corporation
+
+(1) An employee of the Corporation is not entitled to receive any payment or other benefit on the ground that the position held by the person in the Corporation has ceased to exist if the employee's position ceases to exist because the duties of the position are more closely connected with the functions of the agency, and—
+
+- (a) the employee is offered employment in an equivalent position in the agency (whether or not the employee accepts the offer); or
+- (b) the employee is offered and accepts employment in the agency.
+
+(2) In subclause (1)(a), **employment in an equivalent position** means employment that is—
+
+- (a) in substantially the same position; and
+- (b) in the same general locality; and
+- (c) on terms and conditions that are no less favourable than those applying to the employee immediately before the date the offer of employment is made to that employee; and
+- (d) on terms that treat the period of service with the Corporation (and every other period of service recognised by the Corporation as continuous service) as if it were continuous service with the agency.
+
+<a id="DLM5773105"></a>
+
+#### 18 Consequences of transfer of functions to agency
+
+(1) On the date that Part 7 commences,—
+
+- (a) all relevant information held by HNZ or the Corporation is held by the agency; and
+- (b) any relevant thing done, or omitted to be done, or that is to be done, by or in relation to HNZ or the Corporation is to be treated as having been done, or having been omitted to be done, or to be done, by or in relation to the agency.
+
+(2) In this clause,—
+
+**relevant information** means all information that relates to the exercise of a function or power of HNZ or the Corporation that is, on the commencement of Part 7, a function or power of the agency
+
+**relevant thing** means any thing that relates to a function or power of HNZ or the Corporation that, on the commencement of Part 7, is a function or power of the agency.
+
+(3) The transfer of information from HNZ or the Corporation to the agency under subclause (1)(a) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+<a id="DLM5773110"></a>
+
+#### 19 No claims for breach of contract
+
+No claim for breach of contract lies against HNZ, the Corporation, the agency, or any of their employees in respect of any information, knowledge, intellectual property, or goods to which the agency has gained access or has acquired as a result of the transfer of functions of HNZ and the Corporation to the agency.
+
+<a id="DLM5773111"></a>
+
+## Part 3 Transitional and savings regulations
+
+<a id="DLM5773112"></a>
+
+#### 20 Transitional and savings regulations
+
+(1) The Governor-General may, by Order in Council made on the Minister's recommendation, make regulations prescribing transitional provisions, savings provisions, or both, for either or both of the following purposes:
+
+- (a) facilitating or ensuring the orderliness of the transition to the amendments made to this Act by the [Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602):
+- (b) ensuring that existing rights or obligations continue as part of, or despite, that transition.
+
+(2) The Minister must not recommend the making of regulations under subclause (1) unless satisfied that those regulations—
+
+- (a) are reasonably necessary for either or both of the purposes in subclause (1)(a) and (b); and
+- (b) are consistent with the purposes of this Act.
+
+(3) The transitional provisions or savings provisions prescribed by regulations under subclause (1) may be provisions in addition to or instead of those set out in [Parts 1](#DLM5772966) and [2](#DLM5773101) of this schedule, and may—
+
+- (a) provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions (including definitions) of those amendments to this Act do not apply, or apply with modifications or additions:
+- (b) provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions repealed, amended, or revoked by those amendments to this Act are to continue to apply, or apply with modifications or additions, as if they had not been repealed, amended, or revoked:
+- (c) provide for any other matter necessary for either or both of the purposes in subclause (1)(a) and (b).
+
+(4) No regulations made under this clause may be made, or continue in force, after the close of 14 April 2017.
+
 **Housing New Zealand Limited Vesting Order 1993**
 
 Catherine A Tizard, Governor-General
@@ -1870,17 +3044,17 @@ At Wellington this 21st day of June 1993
 
 Present:<br>The Hon Doug Kidd presiding in Council
 
-Pursuant to [section 24](#DLM269628) of the Housing Restructuring Act 1992, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
+Pursuant to section 24 of the Housing Restructuring Act 1992, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
 **Order**
 
 #### 1 Title
 
-This order may be cited as the Housing New Zealand Limited Vesting Order 1993.
+This order may be cited as the [Housing New Zealand Limited Vesting Order 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/179-housing-new-zealand-limited-vesting-order-1993.md).
 
 #### 3 Appointment of date for vesting of State housing assets and liabilities and Corporation assets and liabilities in Housing New Zealand Limited
 
-28 June 1993 is hereby appointed as the date on which the State housing assets and liabilities and the Corporation assets and liabilities referred to in an agreement dated 10 June 1993 and entered into pursuant to [section 22](#DLM269626) of the Act between Ruth Margaret Richardson in her capacity as Minister of Finance and Murray John Finlay Luxton in his capacity as the responsible Minister, of the one part, and the company, of the other part, shall, by virtue of the Act, vest in the company.
+28 June 1993 is hereby appointed as the date on which the State housing assets and liabilities and the Corporation assets and liabilities referred to in an agreement dated 10 June 1993 and entered into pursuant to section 22 of the Act between Ruth Margaret Richardson in her capacity as Minister of Finance and Murray John Finlay Luxton in his capacity as the responsible Minister, of the one part, and the company, of the other part, shall, by virtue of the Act, vest in the company.
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -1902,11 +3076,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602) (2013 No 97)
+
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
-
-District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333)
 
