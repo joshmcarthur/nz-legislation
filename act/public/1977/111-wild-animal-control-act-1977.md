@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Wild Animal Control Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2013
+**Version as at:** 28 November 2013
 
 **Assent:** 23 December 1977
 
@@ -142,7 +142,8 @@ This Act may be cited as the Wild Animal Control Act 1977.
   - (iv) any pig that is living in a wild state and is not being herded or handled as a domestic animal or kept within an effective fence or enclosure for farming purposes:
   - (v) any member of any species or class of land mammals that the Governor-General may from time to time, by Order in Council, declare to be wild animals for the purposes of this Act; and
 - (b) includes the whole or any part of the carcass of any such animal:
-- (c) except for deer lawfully kept in captivity for the purposes of farming, does not include any animal kept in captivity pursuant to a permit or licence that is effective for the purposes of [section 12](#DLM17209) during the currency of the permit or licence and the observance of all conditions under which the permit or licence has been issued
+- (c) except for deer lawfully kept in captivity for the purposes of farming, does not include any animal kept in captivity pursuant to a permit or licence that is effective for the purposes of [section 12](#DLM17209) during the currency of the permit or licence and the observance of all conditions under which the permit or licence has been issued:
+- (d) does not include an animal that is part of a herd designated to be a herd of special interest under [section 16](../2013/98-game-animal-council-act-2013.md#DLM4105078) of the Game Animal Council Act 2013
 
 **wild animal recovery operation** means the use of an aircraft (whether or not for hire or reward) to carry out 1 or more of the following activities:
 
@@ -184,6 +185,7 @@ This Act may be cited as the Wild Animal Control Act 1977.
 - Section 2(1) **wild animal** paragraph (a)(iii)(B): amended, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 2(1) **wild animal** paragraph (a)(iii)(B): amended, on 7 May 1999, by [section 2](../1999/52-wild-animal-control-amendment-act-1999.md#DLM25228) of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 - Section 2(1) **wild animal** paragraph (c): amended, on 12 October 1982, by section 3(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Section 2(1) **wild animal** paragraph (d): inserted, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Section 2(1) **wild animal recovery operation**: added, on 1 October 1999, by [section 2(7)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) **wild animal recovery service**: repealed, on 1 October 1999, by [section 2(7)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) **wild animal recovery service licence**: repealed, on 1 October 1999, by [section 2(7)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
@@ -512,7 +514,7 @@ unless satisfied, after consulting the relevant regional council, as to the matt
 - (a) the enclosure or land on which, or the conveyance in which, the animal will be kept or conveyed is suitable to contain the animal in a manner that will prevent its escape; or
 - (b) the animal will be secured with some suitable restraining device to prevent its escape.
 
-(6) The Director-General shall not issue, or concur in issuing, any permit or licence in respect of the keeping of any species of wild animal in captivity in any part of any national park or, forest sanctuary, nature reserve, scientific reserve, or scenic reserve.
+(6) The Director-General shall not issue, or concur in issuing, any permit or licence in respect of the keeping of any species of wild animal in captivity in any part of any national park, forest sanctuary, nature reserve, scientific reserve, or scenic reserve.
 
 (7) The Director-General may refuse to issue, or to concur in issuing, any permit or licence to which any of the foregoing provisions of this section apply, or may issue or concur in issuing any such permit or licence for such period and subject to such conditions as he thinks fit.
 
@@ -1145,7 +1147,7 @@ No matter or thing done by any person in good faith in the exercise of his power
 
 - (a) a notice, in writing or in print, or partly in writing and partly in print, delivered personally, or (as the case may require) left at or posted addressed to the office or address of the person, or at or to the usual or last known place of abode in New Zealand of the person; or
 - (b) a public notice in a newspaper, or a notice published in the *Gazette*; or
-- (c) by affixing a written or painted or printed notice, which bears the symbol of the New Zealand Department and the name or designation of the Minister or the Director-General or any Conservator of Forests or warranted officer, as is appropriate, at or on some other conspicuous or frequented place on the land of the person, or on any place where it will be seen by the person should he frequent the land.
+- (c) by affixing a written or painted or printed notice, which bears the symbol of the Department and the name or designation of the Minister or the Director-General or any Conservator of Forests or warranted officer, as is appropriate, at or on some other conspicuous or frequented place on the land of the person, or on any place where it will be seen by the person should he frequent the land.
 
 (2) Nothing in this section shall affect section 71 of the Maori Affairs Amendment Act 1974.
 
@@ -1539,6 +1541,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 5](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425536)
 
