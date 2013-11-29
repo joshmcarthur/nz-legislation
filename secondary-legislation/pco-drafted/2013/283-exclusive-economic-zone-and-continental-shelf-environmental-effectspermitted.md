@@ -10,7 +10,9 @@ gazetted: "2013-06-27"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/283/en/2013-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/283/en/2013-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 24th day of June 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for the Environment.
 
 Pursuant to [sections 27(1)](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956172), [30(1)](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956176), and [35](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956184) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, His Excellency the Governor-General makes the following regulations, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for the Environment given after the requirements of [sections 32](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956179), [33](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956180), and [34](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4464016) of that Act have been met.
 
@@ -145,7 +153,13 @@ The kinds of measures include—
 
 #### 7 Seismic surveys
 
-Seismic surveying is a permitted activity if the person undertaking the seismic survey complies with the Department of Conservation's *2012 Code of Conduct for Minimising Acoustic Disturbance to Marine Mammals from Seismic Survey Operations*.
+Seismic surveying is a permitted activity if the person undertaking the seismic survey complies with the Department of Conservation's *2013 Code of Conduct for Minimising Acoustic Disturbance to Marine Mammals from Seismic Survey Operations*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: amended, on 29 November 2013, by [regulation 4](467-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5731917) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2013 (SR 2013/467).
+
+</details>
 
 <a id="DLM5270635"></a>
 
@@ -662,20 +676,24 @@ Title:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5270663"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 28 June 2013, state which activities are permitted activities for the purpose of the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) and the conditions for undertaking those activities without a marine consent.
-
-For most activities, the regulations prescribe pre-activity notification of the EPA, pre-activity consultation with Māori, and post-activity reporting to the EPA. In addition, operators who carry out marine scientific research or mineral prospecting or exploration are required to carry out initial environmental assessments and to have contingency plans for encountering sensitive marine environments.
-
-The regulations also prohibit the sale of material that has been removed from the seabed during a permitted activity and prescribe forms for use in relation to these regulations.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 27 June 2013.
 
-These regulations are administered by the Ministry for the Environment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2013](467-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5731910) (SR 2013/467)
