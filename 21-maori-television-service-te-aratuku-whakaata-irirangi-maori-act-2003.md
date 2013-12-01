@@ -9,9 +9,9 @@ assent: "2003-05-07"
 
 # Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2013-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2013
+**Version as at:** 1 December 2013
 
 **Assent:** 7 May 2003
 
@@ -458,11 +458,15 @@ A director of the board, when acting as a director, and the board acting collect
 
 ### Subpart 2 Provisions relating to UHF right
 
+<details><summary>Amendment history</summary>
+
+- Subpart 2: repealed, on 1 December 2013, by [section 20A](#DLM5770802).
+
+</details>
+
 <a id="DLM5770802"></a>
 
 #### 20A Expiry of subpart 2
-
-This subpart expires and is repealed at the close of 30 November 2013.
 
 2013-12-01
 
@@ -472,60 +476,67 @@ See section 20A above for repeal of subpart 2
 
 <details><summary>Amendment history</summary>
 
-- Section 20A: inserted, on 28 November 2013, by [section 9](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662129) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 20A: repealed, on 1 December 2013, by [section 20A](#DLM5770802).
 
 </details>
 
+*\[Repealed\]*
+
 ### Transfer of UHF right to Service
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 December 2013, by [section 20A](#DLM5770802).
+
+</details>
 
 <a id="DLM194367"></a>
 
 #### 21 Transfer of UHF right from Crown to Service
 
-(1) The chairperson of the board must,—
+<details><summary>Amendment history</summary>
 
-- (a) in consultation with the chairperson of Te Pūtahi Paoho, determine the date of transfer of the UHF right to the Service from the Crown, acting by and through the chief executive of the Ministry of Economic Development; and
-- (b) give written notice not less than 20 working days prior to that date to—
-  - (i) the chief executive of the Ministry of Economic Development; and
-  - (ii) the chairperson of Te Pūtahi Paoho; and
-  - (iii) the responsible Ministers.
+- Section 21: repealed, on 1 December 2013, by [section 20A](#DLM5770802).
 
-(2) The chief executive of the Ministry of Economic Development must transfer the UHF right to the Service on or before the date notified under subsection (1)(b).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM194368"></a>
 
 #### 22 Use of UHF right by Service
 
-As soon as reasonably practicable after the transfer of the UHF right from the Crown to the Service under [section 21](#DLM194367), the Service must, in performing its functions set out in [section 8](#DLM194345), decide whether to create for its use spectrum licences under the UHF right.
+<details><summary>Amendment history</summary>
+
+- Section 22: repealed, on 1 December 2013, by [section 20A](#DLM5770802).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM194369"></a>
 
 #### 23 Transfer of UHF right and spectrum licences by Service
 
-(1) If the Service does not require the UHF right transferred by the Crown under [section 21](#DLM194367), it must transfer the UHF right to Te Pūtahi Paoho.
+<details><summary>Amendment history</summary>
 
-(2) If the Service ceases to use the spectrum licences created for its use under the UHF right in accordance with [section 22](#DLM194368), it must cancel the spectrum licences.
+- Section 23: repealed, on 1 December 2013, by [section 20A](#DLM5770802).
 
-(3) If the Service proposes to transfer the UHF right to a third party, or to create spectrum licences for, or to transfer spectrum licences to, a third party (other than Te Pūtahi Paoho), it must—
+</details>
 
-- (a) prepare and present to Te Pūtahi Paoho a business plan on the proposal; and
-- (b) obtain the agreement of Te Pūtahi Paoho to the proposed transfer.
-
-(4) In subsection (3), **business plan** means a plan stating how a proposal referred to in that subsection would fulfil the Service's functions set out in [section 8](#DLM194345), and the terms and conditions of that transfer.
+*\[Repealed\]*
 
 <a id="DLM194370"></a>
 
 #### 24 Role of Te Pūtahi Paoho in relation to UHF right
 
-(1) If the Service transfers the UHF right to Te Pūtahi Paoho under [section 23(1)](#DLM194369), Te Pūtahi Paoho must, in consultation with the responsible Ministers, transfer the UHF right—
+<details><summary>Amendment history</summary>
 
-- (a) to an appropriate television broadcaster, to be used for the purpose of promoting and protecting te reo Māori me ngā tikanga Māori; or
-- (b) to the Crown, to be used in fulfilling the functions set out in [section 8](#DLM194345).
+- Section 24: repealed, on 1 December 2013, by [section 20A](#DLM5770802).
 
-(2) If the Service proposes to transfer the UHF right to a third party, or to create spectrum licences for, or to transfer spectrum licences to, a third party under [section 23(3)](#DLM194369), Te Pūtahi Paoho must, before agreeing to the proposal,—
+</details>
 
-- (a) consult with the responsible Ministers; and
-- (b) have regard to the fact that the UHF right was provided to the Service to use for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori.
+*\[Repealed\]*
 
 <a id="DLM5770058"></a>
 
@@ -2373,3 +2384,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
+
+Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21): [section 20A](#DLM5770802)
