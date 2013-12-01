@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2013-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2013
+**Version as at:** 1 December 2013
 
 Michael Hardie Boys, Governor General
 
@@ -3377,6 +3377,46 @@ In this regulation and [regulation 51ZZ](#DLM3516513), unless the context otherw
 - Regulation 51ZZ(4): inserted, on 1 January 2012, by [regulation 7](../2011/353-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2011.md#DLM4051740) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2011 (SR 2011/353).
 - Regulation 51ZZ(4): amended, on 24 October 2013, by [regulation 4(2)](../2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md#DLM5618135) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013 (SR 2013/395).
 - Regulation 51ZZ(5): inserted, on 24 October 2013, by [regulation 4(3)](../2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md#DLM5618135) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013 (SR 2013/395).
+
+</details>
+
+### Provisions relating to Chinese Taipei
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2013, by [regulation 4](../2013/451-customs-and-excise-rules-of-origin-for-anztec-goods-amendment-regulations-2013.md#DLM5717107) of the Customs and Excise (Rules of Origin for ANZTEC Goods) Amendment Regulations 2013 (SR 2013/451).
+
+</details>
+
+<a id="DLM5774601"></a>
+
+#### 51ZZA Interpretation
+
+In [regulation 51ZZB](#DLM5774606), unless the context otherwise requires,—
+
+**ANZTEC** means the Agreement between New Zealand and the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu on Economic Cooperation done at Wellington on 10 July 2013
+
+**Chinese Taipei** means the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZA: inserted, on 1 December 2013, by [regulation 4](../2013/451-customs-and-excise-rules-of-origin-for-anztec-goods-amendment-regulations-2013.md#DLM5717107) of the Customs and Excise (Rules of Origin for ANZTEC Goods) Amendment Regulations 2013 (SR 2013/451).
+
+</details>
+
+<a id="DLM5774606"></a>
+
+#### 51ZZB Originating goods
+
+Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Chinese Taipei if the goods meet all applicable requirements set out in the following provisions of ANZTEC:
+
+- (a) Chapter 3 (which deals with rules of origin); and
+- (b) Annex 2 (which deals with product specific rules); and
+- (c) the headnote to Annex 2.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZB: inserted, on 1 December 2013, by [regulation 4](../2013/451-customs-and-excise-rules-of-origin-for-anztec-goods-amendment-regulations-2013.md#DLM5717107) of the Customs and Excise (Rules of Origin for ANZTEC Goods) Amendment Regulations 2013 (SR 2013/451).
 
 </details>
 
@@ -12645,6 +12685,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise (Rules of Origin for ANZTEC Goods) Amendment Regulations 2013](../2013/451-customs-and-excise-rules-of-origin-for-anztec-goods-amendment-regulations-2013.md#DLM5717100) (SR 2013/451)
 
 [Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013](../2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md#DLM5618128) (SR 2013/395)
 
