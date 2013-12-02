@@ -10,9 +10,9 @@ gazetted: "2012-03-29"
 
 # Accident Compensation (Motor Vehicle Account Levies) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/40-accident-compensation-motor-vehicle-account-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/40-accident-compensation-motor-vehicle-account-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/40-accident-compensation-motor-vehicle-account-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/40/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/40-accident-compensation-motor-vehicle-account-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/40-accident-compensation-motor-vehicle-account-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/40-accident-compensation-motor-vehicle-account-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/40/en/2013-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2013
+**Version as at:** 2 December 2013
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Accident Compensation (Motor Vehicle Account Levies) Regulations 2012: revoked, on 2 December 2013, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/419-accident-compensation-motor-vehicle-account-levies-regulations-2013.md) of the Accident Compensation (Motor Vehicle Account Levies) Regulations 2013 (SR 2013/419).
+
+</details>
 
 Pursuant to [sections 213(7)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817), [329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497), and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the Accident Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for ACC, makes the following regulations.
 
@@ -255,4 +261,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Accident Compensation (Motor Vehicle Account Levies) Regulations 2013 (SR 2013/419): [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/419-accident-compensation-motor-vehicle-account-levies-regulations-2013.md)
+Accident Compensation (Motor Vehicle Account Levies) Regulations 2013 (SR 2013/419): [regulations 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/419-accident-compensation-motor-vehicle-account-levies-regulations-2013.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/419-accident-compensation-motor-vehicle-account-levies-regulations-2013.md)
