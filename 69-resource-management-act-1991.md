@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2013-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2013
+**Version as at:** 3 December 2013
 
 **Assent:** 22 July 1991
 
@@ -2210,7 +2210,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 <details><summary>Amendment history</summary>
 
-- Section 32: replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 70](../2013/63-resource-management-amendment-act-2013.md#DLM5463585) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 32: replaced, on 3 December 2013, for all purposes, by [section 70](../2013/63-resource-management-amendment-act-2013.md#DLM5463585) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -2233,7 +2233,7 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 <details><summary>Amendment history</summary>
 
-- Section 32AA: inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 70](../2013/63-resource-management-amendment-act-2013.md#DLM5463585) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 32AA: inserted, on 3 December 2013, for all purposes, by [section 70](../2013/63-resource-management-amendment-act-2013.md#DLM5463585) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -2253,10 +2253,10 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 <details><summary>Amendment history</summary>
 
 - Section 32A: inserted, on 1 August 2003, by [section 11](../2003/23-resource-management-amendment-act-2003.md#DLM195942) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 32A(1): amended, on 3 December 2013, for all purposes, by [section 71(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 32A(1): amended, on 4 September 2013, by [section 6](../2013/63-resource-management-amendment-act-2013.md#DLM5463505) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 32A(1): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 71(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 32A(2): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 71(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 32A(3): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 71(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 32A(2): replaced, on 3 December 2013, for all purposes, by [section 71(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 32A(3): inserted, on 3 December 2013, for all purposes, by [section 71(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463598) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -3651,8 +3651,8 @@ A national environmental standard may incorporate material by reference under [S
 <details><summary>Amendment history</summary>
 
 - Section 44: replaced, on 1 October 2009, by [section 45](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218568) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 44(2)(ba): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 72(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463700) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 44(2)(c): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 72(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463700) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 44(2)(ba): inserted, on 3 December 2013, for all purposes, by [section 72(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463700) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 44(2)(c): amended, on 3 December 2013, for all purposes, by [section 72(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463700) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -3740,8 +3740,8 @@ If the Minister considers it desirable to issue a national policy statement, the
 
 - Section 46: replaced, on 20 May 2003, by [section 20](../2003/23-resource-management-amendment-act-2003.md#DLM195965) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 46(a): amended, on 10 August 2005, by [section 31](../2005/87-resource-management-amendment-act-2005.md#DLM359977) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 46(b): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 73(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463701) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 46(c): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 73(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463701) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 46(b): amended, on 3 December 2013, for all purposes, by [section 73(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463701) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 46(c): inserted, on 3 December 2013, for all purposes, by [section 73(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463701) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -3776,7 +3776,7 @@ If the Minister considers it desirable to issue a national policy statement, the
 <details><summary>Amendment history</summary>
 
 - Section 46A: inserted, on 10 August 2005, by [section 32](../2005/87-resource-management-amendment-act-2005.md#DLM359978) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 46A(1)(b)(iaaa): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 74](../2013/63-resource-management-amendment-act-2013.md#DLM5463702) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 46A(1)(b)(iaaa): inserted, on 3 December 2013, for all purposes, by [section 74](../2013/63-resource-management-amendment-act-2013.md#DLM5463702) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 46A(2)(b)(i): replaced, on 1 October 2009, by [section 46(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218572) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 46A(2)(b)(ia): inserted, on 1 October 2009, by [section 46(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218572) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 46A(3): repealed, on 1 October 2009, by [section 46(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218572) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -3958,7 +3958,7 @@ A national policy statement may incorporate material by reference under [Schedul
 
 - Section 52: replaced, on 20 May 2003, by [section 22](../2003/23-resource-management-amendment-act-2003.md#DLM195969) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 52 heading: amended, on 1 October 2009, by [section 52(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 52(1): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 75](../2013/63-resource-management-amendment-act-2013.md#DLM5463703) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 52(1): replaced, on 3 December 2013, for all purposes, by [section 75](../2013/63-resource-management-amendment-act-2013.md#DLM5463703) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 52(3)(c): replaced, on 1 October 2009, by [section 52(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218580) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -4154,7 +4154,7 @@ The purpose of a regional policy statement is to achieve the purpose of the Act 
 <details><summary>Amendment history</summary>
 
 - Section 61 heading: amended, on 17 December 1997, by [section 11](../1997/104-resource-management-amendment-act-1997.md#DLM421713) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 61(1): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 76](../2013/63-resource-management-amendment-act-2013.md#DLM5463704) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 61(1): replaced, on 3 December 2013, for all purposes, by [section 76](../2013/63-resource-management-amendment-act-2013.md#DLM5463704) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 61(2)(a)(ii): repealed, on 1 August 2003, by [section 24(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195975) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 61(2)(a)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 61(2)(a)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
@@ -4359,7 +4359,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
 <details><summary>Amendment history</summary>
 
 - Section 66 heading: amended, on 17 December 1997, by [section 13](../1997/104-resource-management-amendment-act-1997.md#DLM421715) of the Resource Management Amendment Act 1997 (1997 No 104).
-- Section 66(1): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 77](../2013/63-resource-management-amendment-act-2013.md#DLM5463705) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 66(1): replaced, on 3 December 2013, for all purposes, by [section 77](../2013/63-resource-management-amendment-act-2013.md#DLM5463705) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 66(2): amended, on 10 August 2005, by [section 40(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359990) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 66(2)(b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 66(2)(c)(ii): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -4686,7 +4686,7 @@ The purpose of the preparation, implementation, and administration of district p
 
 <details><summary>Amendment history</summary>
 
-- Section 74(1): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 78](../2013/63-resource-management-amendment-act-2013.md#DLM5463706) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 74(1): replaced, on 3 December 2013, for all purposes, by [section 78](../2013/63-resource-management-amendment-act-2013.md#DLM5463706) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 74(2): amended, on 10 August 2005, by [section 45(2)](../2005/87-resource-management-amendment-act-2005.md#DLM359997) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 74(2)(a): replaced, on 17 December 1997, by [section 15(1)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 74(2)(b)(ii): repealed, on 1 August 2003, by [section 31(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195985) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -8649,7 +8649,7 @@ A local authority (whether acting as an applicant or a local authority) may not 
 <details><summary>Amendment history</summary>
 
 - Section 143: replaced, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 143: amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 79](../2013/63-resource-management-amendment-act-2013.md#DLM5463900) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 143: amended, on 3 December 2013, for all purposes, by [section 79](../2013/63-resource-management-amendment-act-2013.md#DLM5463900) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -10783,8 +10783,8 @@ A regional coastal plan or proposed regional coastal plan may provide for a rule
 <details><summary>Amendment history</summary>
 
 - Section 165H: replaced, on 1 October 2011, by [section 49](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959767) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 165H(1A): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 80(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463707) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 165H(2): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 80(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463707) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 165H(1A): inserted, on 3 December 2013, for all purposes, by [section 80(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463707) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 165H(2): amended, on 3 December 2013, for all purposes, by [section 80(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463707) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -16979,7 +16979,7 @@ A declaration may declare—
 <details><summary>Amendment history</summary>
 
 - Section 310(a): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 310(a)(i): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 81](../2013/63-resource-management-amendment-act-2013.md#DLM5463708) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 310(a)(i): amended, on 3 December 2013, for all purposes, by [section 81](../2013/63-resource-management-amendment-act-2013.md#DLM5463708) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 310(b): replaced, on 10 August 2005, by [section 115(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360609) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 310(ba): inserted, on 10 August 2005, by [section 115(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360609) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 310(bb): inserted, on 10 August 2005, by [section 115(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360609) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -18986,8 +18986,8 @@ All rents, royalties, and other sums of money which the holders of resource cons
 <details><summary>Amendment history</summary>
 
 - Section 360B: inserted, on 1 October 2011, by [section 57](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959934) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 360B(2)(c)(iv): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 82(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463709) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Section 360B(2)(d): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 82(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463709) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 360B(2)(c)(iv): amended, on 3 December 2013, for all purposes, by [section 82(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463709) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 360B(2)(d): inserted, on 3 December 2013, for all purposes, by [section 82(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463709) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -21555,7 +21555,7 @@ and shall send a copy of the public notice to any other person who, in the terri
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 5(1): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 83](../2013/63-resource-management-amendment-act-2013.md#DLM5463710) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Schedule 1 clause 5(1): replaced, on 3 December 2013, for all purposes, by [section 83](../2013/63-resource-management-amendment-act-2013.md#DLM5463710) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Schedule 1 clause 5(1A): inserted, on 7 July 1993, by [section 211(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303744) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 5(1A)(a): amended, on 1 October 2009, by [section 149(7)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 5(1A)(a): amended, on 7 July 2004, by [section 13](../2004/66-local-government-rating-amendment-act-2004.md#DLM304049) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
@@ -21770,8 +21770,8 @@ Where submissions are made but no person indicates they wish to be heard, or the
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 10: replaced, on 1 October 2009, by [section 149(9)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Schedule 1 clause 10(2)(ab): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 84(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463711) of the Resource Management Amendment Act 2013 (2013 No 63).
-- Schedule 1 clause 10(4)(aaa): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 84(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463711) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Schedule 1 clause 10(2)(ab): inserted, on 3 December 2013, for all purposes, by [section 84(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463711) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Schedule 1 clause 10(4)(aaa): inserted, on 3 December 2013, for all purposes, by [section 84(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463711) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
 
@@ -22112,7 +22112,7 @@ A local authority may amend, without using the process in this schedule, an oper
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 22: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 22(1): amended, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 85](../2013/63-resource-management-amendment-act-2013.md#DLM5463712) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Schedule 1 clause 22(1): amended, on 3 December 2013, for all purposes, by [section 85](../2013/63-resource-management-amendment-act-2013.md#DLM5463712) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Schedule 1 clause 22(1): amended, on 1 August 2003, by [section 92(13)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
@@ -22208,7 +22208,7 @@ whichever is the latest, decide under which of subclauses (2), (3), and (4), or 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 25: replaced, on 7 July 1993, by [section 220](../1993/65-resource-management-amendment-act-1993.md#DLM303753) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Schedule 1 clause 25(1A): inserted, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 86](../2013/63-resource-management-amendment-act-2013.md#DLM5463713) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Schedule 1 clause 25(1A): inserted, on 3 December 2013, for all purposes, by [section 86](../2013/63-resource-management-amendment-act-2013.md#DLM5463713) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Schedule 1 clause 25(2): replaced, on 17 December 1997, by [section 72](../1997/104-resource-management-amendment-act-1997.md#DLM421787) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Schedule 1 clause 25(2)(a)(iii): amended, on 1 October 2009, by [section 149(16)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 25(2A): inserted, on 1 October 2009, by [section 149(17)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -22319,7 +22319,7 @@ Where a local authority accepts the request or part of the request under [clause
 - Schedule 1 clause 29(1): amended, on 1 October 2009, by [section 149(18)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 29(1A): inserted, on 1 October 2009, by [section 149(19)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 29(1B): inserted, on 1 October 2009, by [section 149(19)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Schedule 1 clause 29(4): replaced, on 4 September 2013, but only for the purposes of the preparation of the first Auckland combined plan under Part 4 of the Local Government (Auckland Transitional Provisions) Act 2010, by [section 87](../2013/63-resource-management-amendment-act-2013.md#DLM5463714) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Schedule 1 clause 29(4): replaced, on 3 December 2013, for all purposes, by [section 87](../2013/63-resource-management-amendment-act-2013.md#DLM5463714) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Schedule 1 clause 29(6): amended, on 1 August 2003, by [section 92(14)(a)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Schedule 1 clause 29(6): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Schedule 1 clause 29(7): amended, on 1 August 2003, by [section 92(14)(b)](../2003/23-resource-management-amendment-act-2003.md#DLM196391) of the Resource Management Amendment Act 2003 (2003 No 23).
