@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 20 December 1989
 
@@ -115,7 +115,7 @@ Title
 
 **Governor** means the Governor of the Bank appointed under this Act
 
-**holding company** means a holding company within the meaning of sections 158 and 158A of the Companies Act 1955 or [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993, as the case may be
+**holding company** means a holding company within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
 **home country supervisor** means any central bank, authority, or body in any country other than New Zealand that exercises functions in relation to a parent bank or an overseas incorporated registered bank that correspond with, or are similar to, those conferred on the Bank under [Part 5](#DLM200324)
 
@@ -201,7 +201,7 @@ Title
 
 **specified security** has the meaning given to security in [section 6(1)](../2005/82-overseas-investment-act-2005.md#DLM356891) of the Overseas Investment Act 2005
 
-**subsidiary** means a subsidiary within the meaning of section 158(1)(a)(ii) and (b) of the Companies Act 1955 or [section 5(1)(a)(iii) and (b)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, as the case may be
+**subsidiary** means a subsidiary within the meaning of [section 5(1)(a)(iii) and (b)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
 **trade mark** has the meaning given to it by [section 5(1)](../2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002
 
@@ -247,42 +247,42 @@ Title
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 4(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **director**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **disclosure statement**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) **financial institution** paragraph (a): substituted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 2(1) **financial institution** paragraph (a): replaced, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **financial institution** paragraph (d): amended, on 1 November 2006, by [section 4](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM384892) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 2(1) **financial year**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) **holding company**: inserted, on 24 March 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 2(1) **holding company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **home country supervisor**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **home jurisdiction**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **licensed insurer**: inserted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 2(1) **Minister**: substituted, on 25 June 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) of the Treasurer (Statutory References) Act 1997 (1997 No 20).
+- Section 2(1) **Minister**: replaced, on 25 June 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) of the Treasurer (Statutory References) Act 1997 (1997 No 20).
 - Section 2(1) **net income**: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **New Zealand chief executive officer**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **non-voting security**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **operating expenses**: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **operating expenses** paragraph (b)(ii): amended, on 10 September 2008, by [section 6](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411001) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 2(1) **operating expenses** paragraph (b)(iii): added, on 10 September 2008, by [section 6](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411001) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 2(1) **operator**: substituted, on 24 November 2009, by [section 4(3)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) **operating expenses** paragraph (b)(iii): inserted, on 10 September 2008, by [section 6](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411001) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 2(1) **operator**: replaced, on 24 November 2009, by [section 4(3)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **overseas bank**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **overseas person**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **parent bank**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(1) **participant**: substituted, on 24 November 2009, by [section 4(4)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) **participant**: replaced, on 24 November 2009, by [section 4(4)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **payment system**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **qualifying interest**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **restricted word**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **settlement system**: inserted, on 24 November 2009, by [section 4(5)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **significant influence**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **specified operator**: inserted, on 24 November 2009, by [section 4(5)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 2(1) **specified security**: substituted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
-- Section 2(1) **subsidiary**: substituted, 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) **specified security**: replaced, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) **subsidiary**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **trade mark**: inserted, 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **voting right**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **voting right** paragraph (b)(iii): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **voting right** paragraph (b)(v): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **voting security**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(2): substituted, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(3): added, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 2(4): added, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(2): replaced, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(3): inserted, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(4): inserted, on 21 August 2003, by [section 3(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -446,10 +446,10 @@ Where the Bank gives advice to the Minister under any provision of this Act and 
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1): substituted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
+- Section 15(1): replaced, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
 - Section 15(1A): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
 - Section 15(1B): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
-- Section 15(3): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 15(3): replaced, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -466,7 +466,7 @@ For the purposes of performing its functions and fulfilling its obligations unde
 
 <details><summary>Amendment history</summary>
 
-- Section 16: substituted, on 10 September 2008, by [section 7](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106240) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 16: replaced, on 10 September 2008, by [section 7](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106240) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -523,9 +523,16 @@ For the purposes of performing its functions and fulfilling its obligations unde
 
 #### 21 Foreign exchange gains and losses
 
-(1) The Bank shall pay into the Crown Bank Account any exchange gains (whether realised or unrealised) made by the Bank as a result of dealing in foreign exchange under [sections 17](#DLM200004) and [18](#DLM200005).
+(1) The Bank shall pay into a Crown Bank Account any exchange gains (whether realised or unrealised) made by the Bank as a result of dealing in foreign exchange under [sections 17](#DLM200004) and [18](#DLM200005).
 
-(2) The Minister shall, without further appropriation, pay to the Bank out of the Crown Bank Account the amount of any exchange losses (whether realised or unrealised) incurred by the Bank as a result of dealing in foreign exchange under [sections 17](#DLM200004) and [18](#DLM200005).
+(2) The Minister shall, without further appropriation, pay to the Bank out of a Crown Bank Account the amount of any exchange losses (whether realised or unrealised) incurred by the Bank as a result of dealing in foreign exchange under [sections 17](#DLM200004) and [18](#DLM200005).
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 21(2): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM200009"></a>
 
@@ -567,7 +574,7 @@ The Bank shall, from time to time, advise the Minister on—
 
 <details><summary>Amendment history</summary>
 
-- Section 24(2): substituted, on 10 September 2008, by [section 8](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106242) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 24(2): replaced, on 10 September 2008, by [section 8](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106242) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -710,7 +717,7 @@ The Bank may provide settlement account services for financial institutions on s
 
 <details><summary>Amendment history</summary>
 
-- Section 33: substituted, on 10 September 2008, by [section 9](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106243) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 33: replaced, on 10 September 2008, by [section 9](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106243) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -756,7 +763,7 @@ The Bank may provide settlement account services for financial institutions on s
 
 <details><summary>Amendment history</summary>
 
-- Section 36(6): added, on 10 September 2008, by [section 10](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411003) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 36(6): inserted, on 10 September 2008, by [section 10](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411003) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -831,7 +838,7 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act or t
 
 <details><summary>Amendment history</summary>
 
-- Section 41: substituted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 41: replaced, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -887,7 +894,7 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act or t
 - (e) is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
 - (f) is a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
 - (g) is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
-- (h) is a person who would, but for the repeal of section 188 or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or in any way whether directly or indirectly taking part in the management of, a company within the meaning of that Act:
+- (h) *\[Repealed\]*
 - (i) *\[Repealed\]*
 - (j) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
 - (k) *\[Repealed\]*
@@ -899,9 +906,9 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act or t
 - Section 46(1)(b): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 46(1)(b): amended, on 10 September 2008, by [section 11](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411004) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 46(1)(d): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 46(1)(h): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 46(1)(h): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 46(1)(i): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 46(1)(j): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 46(1)(j): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 46(1)(j): amended, on 10 September 2008, by [section 15(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 46(1)(k): repealed, on 10 September 2008, by [section 15(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
@@ -938,7 +945,7 @@ to act as Governor for a period not exceeding 28 days.
 
 <details><summary>Amendment history</summary>
 
-- Section 47(5): substituted, on 21 August 2003, by [section 4](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202110) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 47(5): replaced, on 21 August 2003, by [section 4](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202110) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1053,8 +1060,8 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 
 <details><summary>Amendment history</summary>
 
-- Section 51(5): substituted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 51(9): substituted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 51(5): replaced, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 51(9): replaced, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -1101,7 +1108,7 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 
 <details><summary>Amendment history</summary>
 
-- Section 53(1)(a): substituted, on 10 September 2008, by [section 14(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106245) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 53(1)(a): replaced, on 10 September 2008, by [section 14(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106245) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 53(3)(f)(iii): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 53(3)(f)(iii): amended, on 10 September 2008, by [section 14(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106245) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
@@ -1123,7 +1130,7 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 <details><summary>Amendment history</summary>
 
 - Section 53A: inserted, on 21 August 2003, by [section 6](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202112) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 53A(3): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 53A(3): replaced, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -1150,7 +1157,7 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 
 <details><summary>Amendment history</summary>
 
-- Section 54: substituted, on 21 August 2003, by [section 7](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202114) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 54: replaced, on 21 August 2003, by [section 7](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202114) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1201,7 +1208,7 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 - (c) is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
 - (d) is a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
 - (e) is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
-- (f) is a person who would, but for the repeal of section 188 or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or in any way whether directly or indirectly taking part in the management of, a company within the meaning of that Act:
+- (f) *\[Repealed\]*
 - (g) *\[Repealed\]*
 - (h) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
 - (i) *\[Repealed\]*
@@ -1211,9 +1218,9 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 <details><summary>Amendment history</summary>
 
 - Section 58(b): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 58(f): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 58(f): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 58(g): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 58(h): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 58(h): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 58(i): repealed, on 10 September 2008, by [section 15(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
@@ -1273,7 +1280,7 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 
 <details><summary>Amendment history</summary>
 
-- Section 60: substituted, on 21 August 2003, by [section 9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 60: replaced, on 21 August 2003, by [section 9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1355,7 +1362,7 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 <details><summary>Amendment history</summary>
 
-- Section 61(2): substituted, on 8 August 1990, by section 3 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
+- Section 61(2): replaced, on 8 August 1990, by section 3 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
 
 </details>
 
@@ -1398,7 +1405,7 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 <details><summary>Amendment history</summary>
 
-- Part 4: substituted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Part 4: replaced, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1439,7 +1446,7 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 <details><summary>Amendment history</summary>
 
-- Section 64: substituted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 64: replaced, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1486,7 +1493,7 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 <details><summary>Amendment history</summary>
 
-- Section 65: substituted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 65: replaced, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1501,7 +1508,7 @@ Nothing in [section 64(1)](#DLM200082) applies to a person using a name or title
 
 <details><summary>Amendment history</summary>
 
-- Section 66: substituted, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 66: replaced, on 21 August 2003, by [section 10](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202124) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -1941,7 +1948,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 <details><summary>Amendment history</summary>
 
-- Section 69: substituted, on 1 November 2006, by [section 7](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385205) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 69: replaced, on 1 November 2006, by [section 7](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385205) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 69(2A): inserted, on 4 September 2013, by [section 4](../2013/62-reserve-bank-of-new-zealand-amendment-act-2013.md#DLM5560807) of the Reserve Bank of New Zealand Amendment Act 2013 (2013 No 62).
 
 </details>
@@ -1967,8 +1974,8 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 <details><summary>Amendment history</summary>
 
-- Section 70(4): added, on 21 August 2003, by [section 11](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202152) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 70(5): added, on 21 August 2003, by [section 11](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202152) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 70(4): inserted, on 21 August 2003, by [section 11](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202152) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 70(5): inserted, on 21 August 2003, by [section 11](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202152) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2003,7 +2010,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 <details><summary>Amendment history</summary>
 
-- Section 71(3): substituted, on 21 August 2003, by [section 12](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202153) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(3): replaced, on 21 August 2003, by [section 12](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202153) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 71(4)(a): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 71(4)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 71(4)(d): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -2026,7 +2033,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 <details><summary>Amendment history</summary>
 
-- Section 72: substituted, on 21 August 2003, by [section 13](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202154) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 72: replaced, on 21 August 2003, by [section 13](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202154) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2054,7 +2061,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 <details><summary>Amendment history</summary>
 
-- Section 73(2): substituted, on 21 August 2003, by [section 14](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202156) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 73(2): replaced, on 21 August 2003, by [section 14](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202156) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2127,7 +2134,7 @@ In determining an application from a subsidiary of an overseas person, the Bank 
 
 <details><summary>Amendment history</summary>
 
-- Section 74: substituted, on 21 August 2003, by [section 16](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202160) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 74: replaced, on 21 August 2003, by [section 16](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202160) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2198,14 +2205,14 @@ The Bank shall publish the principles on which it acts, or proposes to act,—
 
 <details><summary>Amendment history</summary>
 
-- Section 77(1): substituted, on 21 August 2003, by [section 17(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 77(2)(b): substituted, on 21 August 2003, by [section 17(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(1): replaced, on 21 August 2003, by [section 17(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(2)(b): replaced, on 21 August 2003, by [section 17(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 77(2)(ba): inserted, on 21 August 2003, by [section 17(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 77(2)(bb): inserted, on 21 August 2003, by [section 17(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 77(2)(d): repealed, on 21 August 2003, by [section 17(3)(a)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 77(2)(g): amended, on 21 August 2003, by [section 17(3)(b)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 77(3): substituted, on 24 March 1995, by section 4 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Section 77(5): substituted, on 21 August 2003, by [section 17(4)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 77(3): replaced, on 24 March 1995, by section 4 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 77(5): replaced, on 21 August 2003, by [section 17(4)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202162) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2314,7 +2321,7 @@ the Bank shall confine its consideration to the following matters:
 
 <details><summary>Amendment history</summary>
 
-- Section 80: substituted, on 21 August 2003, by [section 20](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202167) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 80: replaced, on 21 August 2003, by [section 20](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202167) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2347,7 +2354,7 @@ the Bank shall confine its consideration to the following matters:
 
 <details><summary>Amendment history</summary>
 
-- Section 81: substituted, on 21 August 2003, by [section 21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 81: replaced, on 21 August 2003, by [section 21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 81(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -2382,8 +2389,8 @@ the Bank shall confine its consideration to the following matters:
 <details><summary>Amendment history</summary>
 
 - Section 81AA: inserted, on 21 August 2003, by [section 21](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202169) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 81AA(2)(g): added, on 10 September 2008, by [section 16(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411007) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 81AA(3): added, on 10 September 2008, by [section 16(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411007) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 81AA(2)(g): inserted, on 10 September 2008, by [section 16(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411007) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 81AA(3): inserted, on 10 September 2008, by [section 16(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411007) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -2480,7 +2487,7 @@ the Bank shall confine its consideration to the following matters:
 
 <details><summary>Amendment history</summary>
 
-- Section 82: substituted, on 21 August 2003, by [section 22](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202174) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 82: replaced, on 21 August 2003, by [section 22](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202174) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2577,7 +2584,7 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Heading: replaced, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2591,7 +2598,7 @@ the Bank may, by notice in writing to the registered bank, require the registere
 
 <details><summary>Amendment history</summary>
 
-- Section 89: substituted, on 21 August 2003, by [section 23](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202176) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 89: replaced, on 21 August 2003, by [section 23](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202176) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2662,10 +2669,10 @@ Subject to [section 91](#DLM200727), the following persons are liable to pay com
 
 <details><summary>Amendment history</summary>
 
-- Section 90: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Section 90(a): substituted, on 21 August 2003, by [section 24](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202181) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 90(b): substituted, on 21 August 2003, by [section 24](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202181) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 90(c): added, on 21 August 2003, by [section 24](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202181) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 90: replaced, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 90(a): replaced, on 21 August 2003, by [section 24](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202181) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 90(b): replaced, on 21 August 2003, by [section 24](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202181) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 90(c): inserted, on 21 August 2003, by [section 24](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202181) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2681,7 +2688,7 @@ A person is not liable under [section 90](#DLM200723) in relation to false or mi
 
 <details><summary>Amendment history</summary>
 
-- Section 91: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 91: replaced, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2693,7 +2700,7 @@ Nothing in [sections 89 to 91](#DLM200714) limits or affects the [Fair Trading A
 
 <details><summary>Amendment history</summary>
 
-- Section 92: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 92: replaced, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
 </details>
 
@@ -2731,7 +2738,7 @@ Nothing in [sections 89 to 91](#DLM200714) limits or affects the [Fair Trading A
 
 <details><summary>Amendment history</summary>
 
-- Section 93: substituted, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 93: replaced, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2804,7 +2811,7 @@ The Bank may, by notice under [section 93](#DLM200732), require a registered ban
 
 <details><summary>Amendment history</summary>
 
-- Section 94: substituted, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 94: replaced, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -2830,7 +2837,7 @@ The Bank may, by notice under [section 93](#DLM200732), require a registered ban
 
 <details><summary>Amendment history</summary>
 
-- Section 95: substituted, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 95: replaced, on 21 August 2003, by [section 25](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202182) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3002,7 +3009,7 @@ Every auditor shall, before disclosing any information to the Bank under [sectio
 
 <details><summary>Amendment history</summary>
 
-- Section 99: substituted, on 21 August 2003, by [section 27](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202194) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 99: replaced, on 21 August 2003, by [section 27](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202194) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3073,7 +3080,6 @@ Where the Bank is satisfied that it is necessary or desirable for the purpose of
 - Section 102(1)(a): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 102(1)(a)(i): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 102(1)(a)(ii): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 102(1)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 102(1)(c): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 102(1A): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 102(2): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -3106,7 +3112,7 @@ Where the Bank is satisfied that it is necessary or desirable for the purpose of
 - Section 103(1)(c): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 103(2): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 103(2)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 103(3): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 103(3): replaced, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3188,7 +3194,7 @@ Where the Bank is satisfied that it is necessary or desirable for the purpose of
 - Section 105(2): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(2)(b): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(4): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 105(7): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(7): replaced, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(7A): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(7B): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
@@ -3308,7 +3314,7 @@ In any case where it is declared in a final decision given in any proceedings in
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 21 August 2003, by [section 29](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202197) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Heading: replaced, on 21 August 2003, by [section 29](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202197) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3371,7 +3377,7 @@ In any case where it is declared in a final decision given in any proceedings in
 
 <details><summary>Amendment history</summary>
 
-- Section 113: substituted, on 21 August 2003, by [section 30](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202198) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 113: replaced, on 21 August 2003, by [section 30](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202198) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3442,7 +3448,7 @@ A direction given under [section 113](#DLM201206) may require a registered bank 
 
 <details><summary>Amendment history</summary>
 
-- Section 114(3): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 114(3): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3474,7 +3480,7 @@ A direction given under [section 113](#DLM201206) may require a registered bank 
 - Section 115(2)(a): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 115(2)(c)(ii): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 115(3): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 115(4): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 115(4): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3492,7 +3498,7 @@ A direction given under [section 113](#DLM201206) may require a registered bank 
 
 <details><summary>Amendment history</summary>
 
-- Section 116: substituted, on 21 August 2003, by [section 31](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202602) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 116: replaced, on 21 August 2003, by [section 31](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202602) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3536,11 +3542,11 @@ A direction given under [section 113](#DLM201206) may require a registered bank 
 
 - Section 117(1)(b): amended, on 21 August 2003, by [section 32(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 117(1A): inserted, on 21 August 2003, by [section 32(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 117(2): substituted, on 21 August 2003, by [section 32(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(2): replaced, on 21 August 2003, by [section 32(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 117(2A): inserted, on 21 August 2003, by [section 32(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 117(4): added, on 26 April 1999, by [section 2](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23515) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 117(5): added, on 26 April 1999, by [section 2](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23515) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 117(6): added, on 21 August 2003, by [section 32(4)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(4): inserted, on 26 April 1999, by [section 2](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23515) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 117(5): inserted, on 26 April 1999, by [section 2](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23515) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 117(6): inserted, on 21 August 2003, by [section 32(4)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3559,7 +3565,7 @@ A direction given under [section 113](#DLM201206) may require a registered bank 
 
 <details><summary>Amendment history</summary>
 
-- Section 118(1): substituted, on 21 August 2003, by [section 33](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202606) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 118(1): replaced, on 21 August 2003, by [section 33](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202606) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3596,8 +3602,8 @@ A direction given under [section 113](#DLM201206) may require a registered bank 
 - Section 119(4): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 119(5): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 119(6): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 119(8): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 119(9): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 119(8): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 119(9): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3633,9 +3639,9 @@ Subject to [section 142](#DLM201511), every statutory manager of a registered ba
 
 <details><summary>Amendment history</summary>
 
-- Section 121(2)(b): substituted, on 21 August 2003, by [section 34(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 121(2)(c): added, on 21 August 2003, by [section 34(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 121(3): added, on 21 August 2003, by [section 34(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 121(2)(b): replaced, on 21 August 2003, by [section 34(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 121(2)(c): inserted, on 21 August 2003, by [section 34(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 121(3): inserted, on 21 August 2003, by [section 34(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202607) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3710,19 +3716,19 @@ Subject to [section 142](#DLM201511), every statutory manager of a registered ba
 
 <details><summary>Amendment history</summary>
 
-- Section 122(1)(c): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 122(1)(c): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 122(1)(c): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 122(1)(d): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 122(1)(g): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
-- Section 122(5): substituted, on 21 August 2003, by [section 35(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(5): replaced, on 21 August 2003, by [section 35(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 122(6): repealed, on 21 August 2003, by [section 35(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 122(7): added, on 26 April 1999, by [section 3(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 122(7): inserted, on 26 April 1999, by [section 3(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23516) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 122(7): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Section 122(7)(c): substituted, on 21 August 2003, by [section 35(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 122(8): added, on 21 August 2003, by [section 35(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(7)(c): replaced, on 21 August 2003, by [section 35(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(8): inserted, on 21 August 2003, by [section 35(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 122(8): amended, on 24 November 2009, by [section 5](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474033) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(8)(b)(i): amended, on 24 November 2009, by [section 5](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474033) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 122(9): added, on 21 August 2003, by [section 35(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(9): inserted, on 21 August 2003, by [section 35(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -3748,7 +3754,7 @@ Subject to [section 142](#DLM201511), every statutory manager of a registered ba
 
 - Section 123 heading: amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 123(1)(a): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 123(1)(b): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 123(1)(b): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 123(1)(c): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
@@ -3795,7 +3801,7 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 <details><summary>Amendment history</summary>
 
-- Section 126(2): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 126(2): replaced, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 126(2A): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
@@ -3819,11 +3825,11 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 <details><summary>Amendment history</summary>
 
-- Section 127(1): substituted, on 21 August 2003, by [section 36(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 127(2): substituted, on 21 August 2003, by [section 36(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 127(1): replaced, on 21 August 2003, by [section 36(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 127(2): replaced, on 21 August 2003, by [section 36(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 127(3): amended, on 21 August 2003, by [section 36(2)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 127(3): amended, on 26 April 1999, by [section 4(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23517) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 127(4): added, on 26 April 1999, by [section 4(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23517) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 127(4): inserted, on 26 April 1999, by [section 4(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23517) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 127(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 127(4): amended, on 21 August 2003, by [section 36(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
@@ -3863,7 +3869,7 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 <details><summary>Amendment history</summary>
 
-- Section 129(3): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 129(3): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 </details>
 
@@ -3965,13 +3971,13 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 <details><summary>Amendment history</summary>
 
-- Section 134(2): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 134(4): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 134(5): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 134(6): added, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 134(2): replaced, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 134(4): replaced, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 134(5): replaced, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 134(6): inserted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 134(6)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 134(6)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Section 134(7): added, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 134(7): inserted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 
 </details>
 
@@ -4008,7 +4014,7 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 <details><summary>Amendment history</summary>
 
-- Section 136: substituted, on 1 July 1994, by [section 2](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327474) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 136: replaced, on 1 July 1994, by [section 2](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327474) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 136(1)(a): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 136(1)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
@@ -4052,7 +4058,7 @@ the court may, if it thinks fit, make an order—
 
 <details><summary>Amendment history</summary>
 
-- Section 138(4): substituted, on 1 July 1994, by [section 3](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327475) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 138(4): replaced, on 1 July 1994, by [section 3](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327475) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 138(4): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
@@ -4073,11 +4079,11 @@ the court may, if it thinks fit, make an order—
 
 <details><summary>Amendment history</summary>
 
-- Section 139: substituted, on 1 July 1994, by [section 4](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327476) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 139: replaced, on 1 July 1994, by [section 4](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327476) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 139(1): amended, on 20 September 2007, by [section 4(1)](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968501) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).
 - Section 139(1): amended, on 26 April 1999, by [section 6(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23519) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 139(1)(c): substituted, on 26 April 1999, by [section 6(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23519) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 139(3): added, on 20 September 2007, by [section 4(2)](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968501) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).
+- Section 139(1)(c): replaced, on 26 April 1999, by [section 6(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23519) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 139(3): inserted, on 20 September 2007, by [section 4(2)](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968501) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).
 
 </details>
 
@@ -4126,13 +4132,13 @@ the court may, if it thinks fit, make an order—
 
 <details><summary>Amendment history</summary>
 
-- Section 141(1): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 141(1): replaced, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 141(3): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 141(3A): inserted, on 8 April 1992, by section 2 of the Reserve Bank of New Zealand Amendment Act 1992 (1992 No 32).
 - Section 141(3A): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 141(4): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 141(5): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 141(6): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 141(4): replaced, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 141(5): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 141(6): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4164,9 +4170,9 @@ the court may, if it thinks fit, make an order—
 <details><summary>Amendment history</summary>
 
 - Section 143 heading: amended, on 1 July 1994, pursuant to [section 6](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327478) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
-- Section 143(1): substituted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 143(1): replaced, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 143(2): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 143(3): substituted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 143(3): replaced, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -4221,14 +4227,14 @@ subject to statutory management, shall cease to be subject to statutory manageme
 
 <details><summary>Amendment history</summary>
 
-- Section 144(2): substituted, on 1 July 1994, by [section 7(1)](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327479) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 144(2): replaced, on 1 July 1994, by [section 7(1)](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327479) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 144(4): amended, on 1 July 1994, by [section 7(2)](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327479) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 144(4)(a): amended, on 26 April 1999, by [section 7(a)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 144(4)(b): amended, on 26 April 1999, by [section 7(a)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 144(4)(c): amended, on 26 April 1999, by [section 7(a)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 144(5): amended, on 26 April 1999, by [section 7(b)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 144(5)(a): amended, on 26 April 1999, by [section 7(c)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 144(5)(b): substituted, on 1 July 1994, by [section 7(3)](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327479) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 144(5)(b): replaced, on 1 July 1994, by [section 7(3)](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327479) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 144(5)(b): amended, on 26 April 1999, by [section 7(c)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 144(6)(a): amended, on 26 April 1999, by [section 7(d)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 144(6)(b): amended, on 26 April 1999, by [section 7(e)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23520) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
@@ -4246,7 +4252,7 @@ subject to statutory management, shall cease to be subject to statutory manageme
 
 <details><summary>Amendment history</summary>
 
-- Section 145: substituted, on 21 August 2003, by [section 38](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202614) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 145: replaced, on 21 August 2003, by [section 38](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202614) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4285,8 +4291,8 @@ Except as otherwise provided in this Part, no registered bank, associated person
 <details><summary>Amendment history</summary>
 
 - Section 148(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 148(2): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 148(3): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 148(2): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 148(3): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4294,11 +4300,18 @@ Except as otherwise provided in this Part, no registered bank, associated person
 
 #### 149 Advances to statutory manager and members of advisory committee
 
-(1) With the consent of the Minister, there may be advanced out of the Crown Bank Account, without further appropriation than this section, to a statutory manager of a registered bank or a member of an advisory committee, such amounts as the Minister may approve in respect of costs, charges, and expenses (including remuneration) due to, or incurred by, that person.
+(1) With the consent of the Minister, there may be advanced out of a Crown Bank Account, without further appropriation than this section, to a statutory manager of a registered bank or a member of an advisory committee, such amounts as the Minister may approve in respect of costs, charges, and expenses (including remuneration) due to, or incurred by, that person.
 
-(2) All money so advanced to that person shall be refunded to the Crown out of money payable to that person, and the Crown shall have all the rights of the person to whom the advance was made to receive and recover that money. Money refunded to the Crown shall be credited upon receipt to the Crown Bank Account.
+(2) All money so advanced to that person shall be refunded to the Crown out of money payable to that person, and the Crown shall have all the rights of the person to whom the advance was made to receive and recover that money. Money refunded to the Crown shall be credited upon receipt to a Crown Bank Account.
 
 1989 No 11 [s 66](11-corporations-investigation-and-management-act-1989.md#DLM145323)
+
+<details><summary>Amendment history</summary>
+
+- Section 149(1): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 149(2): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM201536"></a>
 
@@ -4320,7 +4333,7 @@ Except as otherwise provided in this Part, no registered bank, associated person
 
 - Section 150(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 150(2): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 150(5): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 150(5): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4390,13 +4403,13 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 <details><summary>Amendment history</summary>
 
-- Section 153: substituted, on 1 July 1994, by [section 9](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327481) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 153: replaced, on 1 July 1994, by [section 9](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327481) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 153(1): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(2): repealed, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(3): repealed, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 153(4): amended, on 18 June 2007, by [section 17](../2006/62-companies-amendment-act-no-2-2006.md#DLM392177) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 153(8): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 153(9): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 153(9): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4422,10 +4435,10 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 
 <details><summary>Amendment history</summary>
 
-- Section 154(1): substituted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 154(1): replaced, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 154(4): amended, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 154(4): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 154(8): added, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 154(8): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 </details>
 
@@ -4541,7 +4554,7 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 - (f) [section 89A](#DLM200717) (which relates to publishing a disclosure statement that includes information that is false or misleading):
 - (g) [section 89C(1)(a)](#DLM200721) (which relates to failing to publish a disclosure statement that does not contain false or misleading information after being required to do so under [section 83](#DLM200700)):
 - (h) [section 89C(1)(b)](#DLM200721) (which relates to failing to publish a disclosure statement that contains information that was previously omitted after being required to do so under [section 83](#DLM200700)):
-- (i) [8section 9C(1)(c)](#DLM200721) (which relates to failing to take the corrective action specified by the Bank in a notice given under [section 83](#DLM200700) after being required to do so under that section):
+- (i) [section 9C(1)(c)](#DLM200721) (which relates to failing to take the corrective action specified by the Bank in a notice given under [section 83](#DLM200700) after being required to do so under that section):
 - (j) [section 95](#DLM200742) (which relates to failing to supply a report required by the Bank):
 - (k) [section 95A](#DLM200744) (which relates to failing to forward a report prepared under [section 95](#DLM200742) as required by the Bank):
 - (l) [section 99(4)](#DLM200760) (which relates to failing to comply with a requirement from the Bank to supply information for the purposes of an inspection and to supplying information that is false or misleading in a material particular):
@@ -4835,7 +4848,7 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 
 <details><summary>Amendment history</summary>
 
-- Part 5C: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Part 5C: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -4843,7 +4856,7 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Heading: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -4865,7 +4878,7 @@ Nothing in any Act, other than this Act or the [Official Information Act 1982](.
 
 <details><summary>Amendment history</summary>
 
-- Section 156K: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156K: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 156K(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -4881,7 +4894,7 @@ For the purposes of this Part, the FMA may exercise its powers under subpart 1 o
 
 <details><summary>Amendment history</summary>
 
-- Section 156L: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156L: replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -4972,7 +4985,7 @@ For the purposes of this Part, the FMA may exercise its powers under subpart 1 o
 
 <details><summary>Amendment history</summary>
 
-- Section 156M: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156M: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 156M(1) **Commission**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 156M(1) **joint regulators** paragraph (b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -5017,7 +5030,7 @@ For the purposes of this Part, the FMA may exercise its powers under subpart 1 o
 
 <details><summary>Amendment history</summary>
 
-- Section 156N: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156N: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 156N(5): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 156N(6)(a): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
@@ -5039,7 +5052,7 @@ The procedure set out in [sections 156Y to 156ZA](#DLM202051) must be followed b
 
 <details><summary>Amendment history</summary>
 
-- Section 156O: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156O: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5080,7 +5093,7 @@ The procedure set out in [sections 156Y to 156ZA](#DLM202051) must be followed b
 
 <details><summary>Amendment history</summary>
 
-- Section 156P: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156P: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 156P(1)(e): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 156P(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -5104,7 +5117,7 @@ The procedure set out in [sections 156Y to 156ZA](#DLM202051) must be followed b
 
 <details><summary>Amendment history</summary>
 
-- Section 156Q: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156Q: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5128,7 +5141,7 @@ The procedure set out in [sections 156Y to 156ZA](#DLM202051) must be followed b
 
 <details><summary>Amendment history</summary>
 
-- Section 156R: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156R: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5158,7 +5171,7 @@ The procedure set out in [sections 156Y to 156ZA](#DLM202051) must be followed b
 
 <details><summary>Amendment history</summary>
 
-- Section 156S: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156S: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5170,7 +5183,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Section 156T: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156T: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5190,7 +5203,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Section 156U: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156U: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5233,7 +5246,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Section 156V: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156V: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5250,7 +5263,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Section 156W: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156W: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5273,7 +5286,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Section 156X: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156X: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5281,7 +5294,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Heading: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5304,7 +5317,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Section 156Y: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156Y: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5332,7 +5345,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Section 156Z: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156Z: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5352,7 +5365,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Section 156ZA: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZA: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5374,7 +5387,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Section 156ZB: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZB: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5398,7 +5411,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Section 156ZC: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZC: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5406,7 +5419,7 @@ If the rules of a designated settlement system provide for netting, any netting 
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Heading: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5423,7 +5436,7 @@ The Governor-General may, by Order in Council, on the advice of both the Ministe
 
 <details><summary>Amendment history</summary>
 
-- Section 156ZD: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZD: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -5435,7 +5448,7 @@ The Governor-General may, by Order in Council, on the advice of both the Ministe
 
 <details><summary>Amendment history</summary>
 
-- Section 156ZE: substituted, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZE: replaced, on 24 November 2009, by [section 6](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474034) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
 
@@ -6946,7 +6959,7 @@ Regulations made under [section 157K](#DLM1607356), [157P](#DLM1607365), [157S](
 
 <details><summary>Amendment history</summary>
 
-- Part 6 heading: substituted, on 10 September 2008, by [section 21](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106341) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Part 6 heading: replaced, on 10 September 2008, by [section 21](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106341) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -6958,7 +6971,7 @@ The Bank's financial year ends on the day on which the Government's financial ye
 
 <details><summary>Amendment history</summary>
 
-- Section 157: substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 157: replaced, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -7000,7 +7013,7 @@ The Bank's financial year ends on the day on which the Government's financial ye
 
 <details><summary>Amendment history</summary>
 
-- Section 159(1): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 159(1): replaced, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 159(1)(da): inserted, on 10 September 2008, by [section 19](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411021) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
@@ -7053,7 +7066,7 @@ Every funding agreement shall be in writing and—
 
 <details><summary>Amendment history</summary>
 
-- Section 162: substituted, on 10 September 2008, by [section 20](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411022) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162: replaced, on 10 September 2008, by [section 20](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1411022) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -7165,13 +7178,13 @@ The Bank must, in each financial year, provide to the Minister a statement of in
 <details><summary>Amendment history</summary>
 
 - Section 162B: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 162B(1)(c): substituted, on 10 September 2008, by [section 24(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 162B(1)(d): substituted, on 10 September 2008, by [section 24(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(c): replaced, on 10 September 2008, by [section 24(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(d): replaced, on 10 September 2008, by [section 24(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)(da): inserted, on 10 September 2008, by [section 24(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 162B(1)(g): added, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 162B(1)(h): added, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 162B(1)(i): added, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 162B(1)(j): added, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(g): inserted, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(h): inserted, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(i): inserted, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(j): inserted, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -7189,7 +7202,7 @@ The Bank must, in each financial year, provide to the Minister a statement of in
 <details><summary>Amendment history</summary>
 
 - Section 162C: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 162C(2): added, on 10 September 2008, by [section 25](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106349) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162C(2): inserted, on 10 September 2008, by [section 25](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106349) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -7254,7 +7267,7 @@ A final statement of intent and any amendments to it that have been provided to 
 
 <details><summary>Amendment history</summary>
 
-- Section 163: substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 163: replaced, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 163(2)(aaa): inserted, on 10 September 2008, by [section 27](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106351) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
@@ -7349,7 +7362,7 @@ The Bank is a public entity as defined in [section 4](../2001/10-public-audit-ac
 
 <details><summary>Amendment history</summary>
 
-- Section 166: substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 166: replaced, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
@@ -7375,7 +7388,7 @@ The Bank is a public entity as defined in [section 4](../2001/10-public-audit-ac
 
 <details><summary>Amendment history</summary>
 
-- Section 167(3): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 167(3): replaced, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
 
@@ -7586,9 +7599,9 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ma
 
 <details><summary>Amendment history</summary>
 
-- Section 179: substituted, on 21 August 2003, by [section 46](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202694) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 179: replaced, on 21 August 2003, by [section 46](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202694) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 179(1)(c): amended, on 1 November 2006, by [section 9](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385209) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
-- Section 179(1)(d): added, on 1 November 2006, by [section 9](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385209) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 179(1)(d): inserted, on 1 November 2006, by [section 9](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385209) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 
 </details>
 
@@ -7607,7 +7620,7 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ma
 - (e) the Bank:
 - (f) every director of the Bank.
 
-(3) Any money required for the purposes of this section must be paid out of the Crown Bank Account without further appropriation than this section.
+(3) Any money required for the purposes of this section must be paid out of a Crown Bank Account without further appropriation than this section.
 
 (4) The indemnity conferred by subsection (1) extends to legal costs incurred in defending a proceeding.
 
@@ -7616,7 +7629,8 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ma
 <details><summary>Amendment history</summary>
 
 - Section 179A: inserted, on 21 August 2003, by [section 47](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202696) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 179A(2)(f): added, on 1 November 2006, by [section 10](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385210) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 179A(2)(f): inserted, on 1 November 2006, by [section 10](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM385210) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 179A(3): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -7957,7 +7971,7 @@ The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Ze
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: added, on 10 September 2008, by [section 30](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106356) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Schedule 3: inserted, on 10 September 2008, by [section 30](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106356) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 </details>
 
@@ -8130,6 +8144,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
 [Reserve Bank of New Zealand Amendment Act 2013](../2013/62-reserve-bank-of-new-zealand-amendment-act-2013.md#DLM5560800) (2013 No 62)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
@@ -8143,8 +8159,6 @@ Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financ
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 [Reserve Bank of New Zealand Amendment Act 2009](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474000) (2009 No 53)
-
-Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 15](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056)
 
@@ -8211,3 +8225,5 @@ Companies Amendment Act 1993 (1993 No 108): section 63
 Reserve Bank of New Zealand Amendment Act 1992 (1992 No 32)
 
 Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](44-public-finance-act-1989.md#DLM162942)
