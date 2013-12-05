@@ -9,9 +9,9 @@ assent: "1968-11-25"
 
 # Estate and Gift Duties Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2011-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/35-estate-and-gift-duties-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/35/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2011
+**Version as at:** 5 December 2013
 
 **Assent:** 25 November 1968
 
@@ -1603,12 +1603,13 @@ No payment, distribution, or transaction (whether in money or money's worth) mad
 
 (1) No gift shall constitute a dutiable gift where the donor is an amalgamating company (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007), the donee is the amalgamated company (as so defined), and the gift occurs as part of the amalgamation (as so defined).
 
-(2) No gift shall constitute a dutiable gift where the donor is a shareholder in an amalgamating company, the donee is the amalgamated company or a company which directly or indirectly wholly owns the amalgamated company, the gift occurs as part of the amalgamation, and the amalgamation occurs under [section 222](../1993/105-companies-act-1993.md#DLM321146) of the Companies Act 1993 or section 209D of the Companies Act 1955.
+(2) No gift shall constitute a dutiable gift where the donor is a shareholder in an amalgamating company, the donee is the amalgamated company or a company which directly or indirectly wholly owns the amalgamated company, the gift occurs as part of the amalgamation, and the amalgamation occurs under [section 222](../1993/105-companies-act-1993.md#DLM321146) of the Companies Act 1993.
 
 <details><summary>Amendment history</summary>
 
 - Section 74C: inserted (with effect on 1 July 1994), on 14 September 1994, by section 5 of the Estate and Gift Duties Amendment Act 1994 (1994 No 78).
 - Section 74C(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 74C(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -2966,6 +2967,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [section 245](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389086)
 
