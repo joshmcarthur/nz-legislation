@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2013-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 September 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 25 October 1956
 
@@ -2192,8 +2192,6 @@ In this Part, unless the context otherwise requires,—
 
 **potable**, in relation to drinking water, means water that does not contain or exhibit any determinands to any extent that exceeds the maximum acceptable values (other than aesthetic guideline values) specified in the drinking-water standards
 
-**public health risk management plan** means a plan prepared and operated by a drinking-water supplier or other person under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285)
-
 **raw water**—
 
 - (a) means water intended for domestic and food preparation use that has been taken from a source of water but—
@@ -2251,6 +2249,8 @@ In this Part, unless the context otherwise requires,—
   - (iv) by any means other than by pipes connecting the place where the supply is to the other property or properties to which the water is delivered from the place where the supply is to another property; but
 - (b) does not include any other person or class of person declared by regulations made under [section 69ZZY](#DLM1410346) not to be a water carrier
 
+**water safety plan** means a plan prepared and operated by a drinking-water supplier or other person under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285)
+
 **wholesome**, in relation to drinking water, means—
 
 - (a) being potable; and
@@ -2261,6 +2261,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 69G: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69G **public health risk management plan**: repealed, on 5 December 2013, by [section 4(1)](../2013/119-health-amendment-act-2013.md#DLM5622408) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69G **water safety plan**: inserted, on 5 December 2013, by [section 4(2)](../2013/119-health-amendment-act-2013.md#DLM5622408) of the Health Amendment Act 2013 (2013 No 119).
 
 </details>
 
@@ -2648,7 +2650,7 @@ If any drinking-water supplier considers that its ability to maintain an adequat
 
 (1) Every drinking-water supplier must take all practicable steps to ensure that the drinking water supplied by that supplier complies with the drinking-water standards.
 
-(2) A drinking-water supplier complies with subsection (1) if the supplier implements those provisions of the supplier's approved public health risk management plan relating to the drinking-water standards.
+(2) A drinking-water supplier complies with subsection (1) if the supplier implements those provisions of the supplier's approved water safety plan relating to the drinking-water standards.
 
 (3) Subsection (2) does not limit the ways in which a drinking-water supplier is able to comply with subsection (1).
 
@@ -2659,6 +2661,7 @@ If any drinking-water supplier considers that its ability to maintain an adequat
 <details><summary>Amendment history</summary>
 
 - Section 69V: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69V(2): amended, on 5 December 2013, by [section 5](../2013/119-health-amendment-act-2013.md#DLM5622412) of the Health Amendment Act 2013 (2013 No 119).
 
 </details>
 
@@ -2708,14 +2711,14 @@ Before connecting a new source of raw water to the drinking-water supply, a drin
 
 <a id="DLM1410284"></a>
 
-#### 69Z Duty to prepare and implement public health risk management plan
+#### 69Z Duty to prepare and implement water safety plan
 
 (1) Every drinking-water supplier must, on or before the date on which this section begins to apply to that drinking-water supplier, prepare in writing either or both of the following, whichever is applicable:
 
-- (a) a public health risk management plan in relation to that drinking-water supplier's drinking-water supply:
-- (b) in the case of a drinking-water supplier who is a water carrier, a public health risk management plan in relation to that water carrier's method of transporting raw water or drinking water.
+- (a) a water safety plan in relation to that drinking-water supplier's drinking-water supply:
+- (b) in the case of a drinking-water supplier who is a water carrier, a water safety plan in relation to that water carrier's method of transporting raw water or drinking water.
 
-(2) A public health risk management plan prepared under subsection (1) must,—
+(2) A water safety plan prepared under subsection (1) must,—
 
 - (a) if prepared by a drinking-water supplier in relation to that drinking-water supplier's drinking-water supply,—
   - (i) identify the public health risks (if any) associated with that drinking-water supply; and
@@ -2725,7 +2728,7 @@ Before connecting a new source of raw water to the drinking-water supply, a drin
     - (B) reducing and eliminating those risks if they do arise; and
   - (iv) include information about the estimated costs and benefits of the mechanisms referred to in subparagraph (iii); and
   - (v) set out a timetable for managing the public health risks that have been identified as being associated with that drinking-water supply; and
-  - (vi) comply with any additional requirements imposed by the Director-General by notice in writing given to the supplier, as to the content and format of public health risk management plans:
+  - (vi) comply with any additional requirements imposed by the Director-General by notice in writing given to the supplier, as to the content and format of water safety plans:
 - (b) if prepared by a water carrier in relation to that water carrier's method of transporting raw water or drinking water,—
   - (i) identify the public health risks (if any) associated with that method of transporting raw water or drinking water; and
   - (ii) identify critical points in that method of transporting raw water or drinking water; and
@@ -2733,44 +2736,57 @@ Before connecting a new source of raw water to the drinking-water supply, a drin
     - (A) preventing public health risks arising from that method of transportation; and
     - (B) reducing and eliminating those risks if they do arise; and
   - (iv) set out a timetable for managing the public health risks that have been identified as being associated with that method of transportation; and
-  - (v) comply with any additional requirements imposed by the Director-General by notice in writing given to the water carrier as to the content and format of public health risk management plans (including, without limitation, any requirement contained in a model plan issued by the Director-General).
+  - (v) comply with any additional requirements imposed by the Director-General by notice in writing given to the water carrier as to the content and format of water safety plans (including, without limitation, any requirement contained in a model plan issued by the Director-General).
 
-(3) A public health risk management plan may incorporate other material by reference if that incorporation helps the plan to comply with the requirements of subsection (2).
+(3) A water safety plan may incorporate other material by reference if that incorporation helps the plan to comply with the requirements of subsection (2).
 
-(4) Every drinking-water supplier's public health risk management plan must be submitted by the drinking-water supplier to a drinking-water assessor for approval.
+(4) Every drinking-water supplier's water safety plan must be submitted by the drinking-water supplier to a drinking-water assessor for approval.
 
 (5) A drinking-water assessor—
 
-- (a) must, within 20 working days after receiving a public health risk management plan submitted under subsection (4),—
+- (a) must, within 20 working days after receiving a water safety plan submitted under subsection (4),—
   - (i) decide to approve it or disapprove it; or
   - (ii) require its alteration within a specified period; or
   - (iii) require the provision of more information within a specified period; and
-- (b) if the assessor issues a requirement under paragraph (a)(ii) or (iii), may, after any alteration to the public health risk management plan that is considered necessary by the assessor and made by agreement with the supplier or the water carrier, as the case may be, approve that plan.
+- (b) if the assessor issues a requirement under paragraph (a)(ii) or (iii), may, after any alteration to the water safety plan that is considered necessary by the assessor and made by agreement with the supplier or the water carrier, as the case may be, approve that plan.
 
 (6) The period of 20 working days referred to in subsection (5)(a) ceases to run during any specified period referred to in subsection (5)(a)(ii) or (iii).
 
-(7) If a drinking-water assessor does not approve a public health risk management plan, the assessor must notify the drinking-water supplier and give reasons for the non-approval.
+(7) If a drinking-water assessor does not approve a water safety plan, the assessor must notify the drinking-water supplier and give reasons for the non-approval.
 
 (8) Every drinking-water supplier must—
 
-- (a) take all practicable steps to ensure that the supplier's public health risk management plan is approved under subsection (5) within a 12-month period after the date on which this section begins to apply to the supplier (excluding any specified period referred to in subsection (5)(a)(ii) or (iii)):
-- (b) start to implement a public health risk management plan within 1 month after the date on which that risk management plan is approved under subsection (5).
+- (a) take all practicable steps to ensure that the supplier's water safety plan is approved under subsection (5) within a 12-month period after the date on which this section begins to apply to the supplier (excluding any specified period referred to in subsection (5)(a)(ii) or (iii)):
+- (b) start to implement a water safety plan within 1 month after the date on which that risk management plan is approved under subsection (5).
 
 (9) This section does not apply to a drinking-water supplier who supplies drinking water from a small drinking-water supply or a neighbourhood drinking-water supply.
 
 <details><summary>Amendment history</summary>
 
 - Section 69Z: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69Z heading: amended, on 5 December 2013, by [section 6(1)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(1)(a): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(1)(b): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(2): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(2)(a)(vi): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(2)(b)(v): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(3): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(4): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(5)(a): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(5)(b): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(7): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(8)(a): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69Z(8)(b): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
 
 </details>
 
 <a id="DLM1410285"></a>
 
-#### 69ZA Medical officer of health may require preparation and implementation of public health risk management plan
+#### 69ZA Medical officer of health may require preparation and implementation of water safety plan
 
-(1) Despite [section 69Z(9)](#DLM1410284), a medical officer of health may, if he or she considers it to be in the interests of public health to do so, require a drinking-water supplier who supplies drinking water from a small drinking-water supply, a neighbourhood drinking-water supply, or a temporary drinking-water supplier, to prepare and implement a public health risk management plan in relation to that supplier's drinking-water supply.
+(1) Despite [section 69Z(9)](#DLM1410284), a medical officer of health may, if he or she considers it to be in the interests of public health to do so, require a drinking-water supplier who supplies drinking water from a small drinking-water supply, a neighbourhood drinking-water supply, or a temporary drinking-water supplier, to prepare and implement a water safety plan in relation to that supplier's drinking-water supply.
 
-(2) A public health risk management plan under subsection (1) must—
+(2) A water safety plan under subsection (1) must—
 
 - (a) identify the public health risks (if any) associated with that drinking-water supply; and
 - (b) identify critical points in that drinking-water supply; and
@@ -2778,9 +2794,9 @@ Before connecting a new source of raw water to the drinking-water supply, a drin
   - (i) preventing public health risks arising in that drinking-water supply; and
   - (ii) reducing and eliminating those risks if they do arise; and
 - (d) set out a timetable for managing the public health risks that have been identified as being associated with that drinking-water supply; and
-- (e) comply with any additional requirements imposed by the Director-General and notified to the supplier in accordance with subsection (3), as to the content and format of public health risk management plans.
+- (e) comply with any additional requirements imposed by the Director-General and notified to the supplier in accordance with subsection (3), as to the content and format of water safety plans.
 
-(3) If a medical officer of health requires a supplier of the kind referred to in subsection (1) to prepare and implement an approved public health risk management plan, that requirement must—
+(3) If a medical officer of health requires a supplier of the kind referred to in subsection (1) to prepare and implement an approved water safety plan, that requirement must—
 
 - (a) be made by notice in writing; and
 - (b) specify the date by which the supplier must prepare and submit a draft plan to a drinking-water assessor for approval; and
@@ -2798,6 +2814,11 @@ Before connecting a new source of raw water to the drinking-water supply, a drin
 <details><summary>Amendment history</summary>
 
 - Section 69ZA: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZA heading: amended, on 5 December 2013, by [section 7(1)](../2013/119-health-amendment-act-2013.md#DLM5622414) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZA(1): amended, on 5 December 2013, by [section 7(2)](../2013/119-health-amendment-act-2013.md#DLM5622414) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZA(2): amended, on 5 December 2013, by [section 7(2)](../2013/119-health-amendment-act-2013.md#DLM5622414) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZA(2)(e): amended, on 5 December 2013, by [section 7(2)](../2013/119-health-amendment-act-2013.md#DLM5622414) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZA(3): amended, on 5 December 2013, by [section 7(2)](../2013/119-health-amendment-act-2013.md#DLM5622414) of the Health Amendment Act 2013 (2013 No 119).
 
 </details>
 
@@ -2805,7 +2826,7 @@ Before connecting a new source of raw water to the drinking-water supply, a drin
 
 #### 69ZB Duration of plans
 
-A public health risk management plan approved under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285) remains in force—
+A water safety plan approved under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285) remains in force—
 
 - (a) for the period of time stated in the plan; or
 - (b) if the period of time stated in the plan exceeds 5 years from the date of completion or approval or if no period is stated in the plan, until the date that is 5 years after the date on which the plan is completed or approved or most recently reviewed or approved, whichever occurs later.
@@ -2813,6 +2834,7 @@ A public health risk management plan approved under [section 69Z](#DLM1410284) o
 <details><summary>Amendment history</summary>
 
 - Section 69ZB: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZB: amended, on 5 December 2013, by [section 8](../2013/119-health-amendment-act-2013.md#DLM5622415) of the Health Amendment Act 2013 (2013 No 119).
 
 </details>
 
@@ -2820,22 +2842,26 @@ A public health risk management plan approved under [section 69Z](#DLM1410284) o
 
 #### 69ZC Review and renewal of plans
 
-(1) Not later than 2 months before a public health risk management plan approved under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285) is due to expire, the drinking-water supplier who prepared the plan must—
+(1) Not later than 2 months before a water safety plan approved under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285) is due to expire, the drinking-water supplier who prepared the plan must—
 
 - (a) review it, to assess whether it needs to be altered for any reason or replaced with a new plan; and
 - (b) submit the existing, revised, or new plan to a drinking-water assessor under [section 69Z(4)](#DLM1410284).
 
 (2) The provisions of [sections 69Z(4) to (8)](#DLM1410284) and [69ZA](#DLM1410285) apply in respect of any existing, revised, or new plan submitted to a drinking-water assessor under section 69Z(4), in accordance with this section.
 
-(3) This section does not apply in respect of any person who, as at the date when the relevant public health risk management plan expires, has ceased to be—
+(3) This section does not apply in respect of any person who, as at the date when the relevant water safety plan expires, has ceased to be—
 
 - (a) a drinking-water supplier; or
-- (b) a drinking-water supplier of a kind who is required to prepare and implement a public health risk management plan; or
-- (c) in the case of a temporary drinking-water supplier who was required to prepare and implement a public health risk management plan, a temporary drinking-water supplier.
+- (b) a drinking-water supplier of a kind who is required to prepare and implement a water safety plan; or
+- (c) in the case of a temporary drinking-water supplier who was required to prepare and implement a water safety plan, a temporary drinking-water supplier.
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZC: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZC(1): amended, on 5 December 2013, by [section 9](../2013/119-health-amendment-act-2013.md#DLM5622416) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZC(3): amended, on 5 December 2013, by [section 9](../2013/119-health-amendment-act-2013.md#DLM5622416) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZC(3)(b): amended, on 5 December 2013, by [section 9](../2013/119-health-amendment-act-2013.md#DLM5622416) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZC(3)(c): amended, on 5 December 2013, by [section 9](../2013/119-health-amendment-act-2013.md#DLM5622416) of the Health Amendment Act 2013 (2013 No 119).
 
 </details>
 
@@ -2843,12 +2869,12 @@ A public health risk management plan approved under [section 69Z](#DLM1410284) o
 
 #### 69ZD Duty to keep records and make them available
 
-(1) Every drinking-water supplier and every temporary drinking-water supplier who is required to prepare a public health risk management plan under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285) must—
+(1) Every drinking-water supplier and every temporary drinking-water supplier who is required to prepare a water safety plan under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285) must—
 
 - (a) keep records that contain sufficient information to enable a drinking-water assessor to ascertain whether or not that drinking-water supplier or temporary drinking-water supplier is complying with the requirements of—
   - (i) this Part; and
   - (ii) the drinking-water standards; and
-  - (iii) that drinking-water supplier's or temporary drinking-water supplier's public health risk management plan; and
+  - (iii) that drinking-water supplier's or temporary drinking-water supplier's water safety plan; and
 - (b) keep records of any other risk management plan relevant to that supplier's supply.
 
 (2) Without limiting subsection (1), in the case of a drinking-water supplier, the records kept must include details of—
@@ -2874,6 +2900,8 @@ A public health risk management plan approved under [section 69Z](#DLM1410284) o
 <details><summary>Amendment history</summary>
 
 - Section 69ZD: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZD(1): amended, on 5 December 2013, by [section 10](../2013/119-health-amendment-act-2013.md#DLM5622417) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZD(1)(a)(iii): amended, on 5 December 2013, by [section 10](../2013/119-health-amendment-act-2013.md#DLM5622417) of the Health Amendment Act 2013 (2013 No 119).
 
 </details>
 
@@ -3025,13 +3053,13 @@ Every drinking-water supplier who becomes aware that the drinking water supplied
 - (a) to assess the performance of drinking-water suppliers to determine whether or not they are—
   - (i) complying with the requirements of this Part; and
   - (ii) complying with the requirements of the drinking-water standards; and
-  - (iii) implementing their public health risk management plans; and
+  - (iii) implementing their water safety plans; and
 - (b) to notify designated officers and drinking-water suppliers of any non-compliance with those requirements; and
 - (c) to ensure that records from which compliance, or non-compliance, with those requirements may be ascertained are provided to the Director-General; and
 - (d) to provide information to the Director-General in relation to the compliance of drinking-water suppliers with those requirements; and
-- (e) to assess the competence of persons to analyse samples of raw water or drinking water, to calibrate equipment used to treat or monitor raw water or drinking water, or to undertake any other task required to ensure compliance with this Part, the drinking-water standards, or a public health risk management plan; and
-- (f) to authorise persons with sufficient competence to undertake 1 or more of those tasks for the purposes of ensuring compliance with this Part, the drinking-water standards, and any public health risk management plan; and
-- (g) to verify the adequacy of, and, where appropriate, approve public health risk management plans prepared by drinking-water suppliers or other persons and to certify the implementation of those plans; and
+- (e) to assess the competence of persons to analyse samples of raw water or drinking water, to calibrate equipment used to treat or monitor raw water or drinking water, or to undertake any other task required to ensure compliance with this Part, the drinking-water standards, or a water safety plan; and
+- (f) to authorise persons with sufficient competence to undertake 1 or more of those tasks for the purposes of ensuring compliance with this Part, the drinking-water standards, and any water safety plan; and
+- (g) to verify the adequacy of, and, where appropriate, approve water safety plans prepared by drinking-water suppliers or other persons and to certify the implementation of those plans; and
 - (h) to check that complaints received by drinking-water suppliers are recorded and responded to appropriately; and
 - (i) to provide to the Director-General information of a kind specified by the Director-General that is obtained under this Act; and
 - (j) to carry out—
@@ -3045,6 +3073,10 @@ Every drinking-water supplier who becomes aware that the drinking water supplied
 <details><summary>Amendment history</summary>
 
 - Section 69ZL: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZL(1)(a)(iii): amended, on 5 December 2013, by [section 11](../2013/119-health-amendment-act-2013.md#DLM5622418) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZL(1)(e): amended, on 5 December 2013, by [section 11](../2013/119-health-amendment-act-2013.md#DLM5622418) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZL(1)(f): amended, on 5 December 2013, by [section 11](../2013/119-health-amendment-act-2013.md#DLM5622418) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZL(1)(g): amended, on 5 December 2013, by [section 11](../2013/119-health-amendment-act-2013.md#DLM5622418) of the Health Amendment Act 2013 (2013 No 119).
 - Section 69ZL(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -3131,7 +3163,7 @@ The functions of designated officers are—
 - (c) require a drinking-water supplier to supply any information or answer any question relating to that drinking-water supplier's—
   - (i) compliance with this Part; and
   - (ii) compliance with the drinking-water standards; and
-  - (iii) implementation of that drinking-water supplier's public health risk management plan; and
+  - (iii) implementation of that drinking-water supplier's water safety plan; and
 - (d) require, by notice in writing, any person who has possession or control of information, records, or documents of the kind described in paragraphs (b) and (c) to supply to the drinking-water assessor or the designated officer, in a manner specified in the notice, all or any of that information, or all or any of those records or documents; and
 - (e) conduct any inspections, surveys, inquiries, tests, and measurements in relation to raw water taken by a drinking-water supplier or drinking water supplied by a drinking-water supplier or any source of water used by a drinking-water supplier that are reasonably necessary, and do all things that are reasonably necessary to enable those inspections, surveys, inquiries, tests, and measurements to be carried out (including the marking or photographing of any thing or article); and
 - (f) direct any drinking-water supplier to conduct any inspections, surveys, inquiries, tests, and measurements that are reasonably necessary; and
@@ -3151,6 +3183,7 @@ The functions of designated officers are—
 <details><summary>Amendment history</summary>
 
 - Section 69ZP: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZP(1)(c)(iii): amended, on 5 December 2013, by [section 12](../2013/119-health-amendment-act-2013.md#DLM5622419) of the Health Amendment Act 2013 (2013 No 119).
 
 </details>
 
@@ -3288,8 +3321,8 @@ If any thing is seized by a drinking-water assessor or designated officer under 
 
 (1) A drinking-water supplier may request a review by the Director-General of any of the following decisions by a drinking-water assessor:
 
-- (a) a finding, assessment, or recommendation in relation to the compliance of that drinking-water supplier with the requirements of this Part, that drinking-water supplier's public health risk management plan, or the drinking-water standards; or
-- (b) a refusal to approve that drinking-water supplier's public health risk management plan, or to certify its implementation.
+- (a) a finding, assessment, or recommendation in relation to the compliance of that drinking-water supplier with the requirements of this Part, that drinking-water supplier's water safety plan, or the drinking-water standards; or
+- (b) a refusal to approve that drinking-water supplier's water safety plan, or to certify its implementation.
 
 (2) Any request for a review made under this section must be forwarded to the Director-General within 2 months after the date when the decision of the drinking-water assessor is made known to the drinking-water supplier.
 
@@ -3298,6 +3331,8 @@ If any thing is seized by a drinking-water assessor or designated officer under 
 <details><summary>Amendment history</summary>
 
 - Section 69ZW: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZW(1)(a): amended, on 5 December 2013, by [section 13](../2013/119-health-amendment-act-2013.md#DLM5622420) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZW(1)(b): amended, on 5 December 2013, by [section 13](../2013/119-health-amendment-act-2013.md#DLM5622420) of the Health Amendment Act 2013 (2013 No 119).
 
 </details>
 
@@ -3821,8 +3856,8 @@ Every compliance order must state—
 - (a) [section 69U](#DLM1410279) (duty to protect source of drinking water):
 - (b) [section 69V](#DLM1410280) (duty to take all practicable steps to comply with drinking-water standards):
 - (c) [section 69Y](#DLM1410283) (duty to monitor drinking water):
-- (d) [section 69Z](#DLM1410284) (duty to prepare and implement public health risk management plan):
-- (e) [section 69ZA(5)](#DLM1410285) (duty of certain drinking-water suppliers or temporary drinking-water suppliers to prepare and implement a public health risk management plan if required to do so):
+- (d) [section 69Z](#DLM1410284) (duty to prepare and implement water safety plan):
+- (e) [section 69ZA(5)](#DLM1410285) (duty of certain drinking-water suppliers or temporary drinking-water suppliers to prepare and implement a water safety plan if required to do so):
 - (f) [section 69ZF](#DLM1410290) (duty to take remedial action if drinking-water standards breached):
 - (g) [section 69ZZD(3)](#DLM1410321) (duty to comply with requirements of a designated officer acting under emergency powers).
 
@@ -3854,6 +3889,8 @@ Every compliance order must state—
 <details><summary>Amendment history</summary>
 
 - Section 69ZZR: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZR(1)(d): amended, on 5 December 2013, by [section 14](../2013/119-health-amendment-act-2013.md#DLM5622421) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZZR(1)(e): amended, on 5 December 2013, by [section 14](../2013/119-health-amendment-act-2013.md#DLM5622421) of the Health Amendment Act 2013 (2013 No 119).
 
 </details>
 
@@ -3885,13 +3922,14 @@ Every compliance order must state—
 - (c) falsifies, removes, suppresses, or tampers with any samples, test procedures, test results, or evidence taken by a drinking-water assessor in the exercise of that drinking-water assessor's functions or powers under this Part; or
 - (d) falsifies, removes, suppresses, or tampers with any samples, test procedures, or test results taken under, or for the purposes of,—
   - (i) the drinking-water standards; or
-  - (ii) a drinking-water supplier's public health risk management programme.
+  - (ii) a drinking-water supplier's water safety plan.
 
 (2) Every person who commits an offence against subsection (1) is liable on conviction to the penalty set out in [section 69ZZV(1)](#DLM1410342).
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZZT: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZT(1)(d)(ii): amended, on 5 December 2013, by [section 15](../2013/119-health-amendment-act-2013.md#DLM5622422) of the Health Amendment Act 2013 (2013 No 119).
 - Section 69ZZT(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -7523,7 +7561,7 @@ Brucellosis
 
 Creutzfeldt Jakob Disease and other spongiform encephalopathies
 
-*Cronobacter*  species
+*Cronobacter* species
 
 Diphtheria
 
@@ -8242,6 +8280,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Health Amendment Act 2013](../2013/119-health-amendment-act-2013.md#DLM5622400) (2013 No 119)
 
 [Infectious and Notifiable Diseases Order 2013](../../../secondary-legislation/pco-drafted/2013/355-infectious-and-notifiable-diseases-order-2013.md#DLM5553700) (SR 2013/355)
 
