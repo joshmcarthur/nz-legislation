@@ -9,19 +9,19 @@ assent: "2010-04-19"
 
 # Unit Titles Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 5 December 2013
 
 **Assent:** 19 April 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Justice, Department of Building and Housing, and Land Information New Zealand.
+This Act is administered by the Ministry of Justice, Ministry of Business, Innovation, and Employment, and Land Information New Zealand.
 
 <a id="DLM1160443"></a>
 
@@ -147,7 +147,10 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 (1) In this Act, unless the context otherwise requires,—
 
-**access lot** means a separate allotment that was created or currently exists to provide access to or from a unit title development (whether alone or together with other allotments outside the unit title development) and an existing road
+**access lot** means a separate allotment that was created or currently exists to provide access between an existing road and—
+
+- (a) a unit title development; or
+- (b) a unit in a unit title development
 
 **accessory unit** means a unit that is designed for use with any principal unit (including, without limitation, a garden, garage, car parking space, storage space, swimming pool, laundry, stairway, or passage) and that is shown on a unit plan as an accessory unit
 
@@ -305,6 +308,12 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 - (a) a reference to a subdivision of land means a subdivision of a parcel of land under [subpart 1](#DLM1160572) of Part 2 to create a unit title development and (if it is done in stages) in accordance with [subpart 3](#DLM1160591) of Part 2; and
 - (b) a reference to a subdivision of a principal unit means a subdivision of a principal unit and the whole accessory unit (if any) to create a subsidiary unit title development under [subpart 2](#DLM1160581) of Part 2 and (if it is done in stages) in accordance with [subpart 3](#DLM1160591) of Part 2.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **access lot**: replaced, on 5 December 2013, by [section 4](../2013/140-unit-titles-amendment-act-2013.md#DLM5265533) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM2319225"></a>
 
@@ -692,7 +701,7 @@ For the purposes of [section 35(b) and (c)](#DLM2319254), it is sufficient if ev
 (1) This section applies to any alteration to a proposed unit development plan other than one—
 
 - (a) required under [section 57](#DLM1160621) or [59](#DLM2319262); or
-- (b) required in relation to a redevelopment under any of [sections 65 to 71](#DLM2319263).
+- (b) required in relation to a redevelopment under [subpart 10](#DLM1160634) of this Part.
 
 (2) The body corporate may, by special resolution, agree to make an application to deposit a substituted proposed unit development plan.
 
@@ -715,6 +724,12 @@ For the purposes of [section 35(b) and (c)](#DLM2319254), it is sufficient if ev
 (7) In addition to the provisions referred to in [section 31(2)(a)](#DLM2319250), [sections 32(2)(a) and (b)](#DLM2319251), and [35 to 37](#DLM2319254) apply in respect of a substituted proposed unit development plan.
 
 (8) In addition to the matters required to be included in the certificate referred to in [section 216](#DLM1160854), the body corporate must also certify that any consent under subsection (5)(b) has been given.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1)(b): amended, on 5 December 2013, by [section 5](../2013/140-unit-titles-amendment-act-2013.md#DLM5265537) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM2319249"></a>
 
@@ -853,12 +868,21 @@ No territorial authority, authorised officer of a territorial authority, member 
 
 (1) Before a unit plan is deposited under [section 17(1)](#DLM1160574), [21(1)](#DLM1160585), or [24(2)(a)](#DLM1160593), every principal unit and every accessory unit must be assigned a utility interest.
 
-(2) The utility interest is the same as the ownership interest fixed under [section 38(2)](#DLM1160600) unless otherwise shown on any documentation required to be lodged with the unit plan deposited under [section 17(1)](#DLM1160574), [21(1)](#DLM1160585), or [24(2)(a)](#DLM1160593) or reassessed under [section 41](#DLM1160603).
+(2) The utility interest for a principal unit or accessory unit is the same as the ownership interest fixed under [section 38(2)](#DLM1160600), unless the utility interest—
+
+- (a) is fair and equitable, having regard to the relevant benefits and the costs to units, and is shown on documentation required to be lodged with the unit plan deposited under [section 17(1)](#DLM1160574), [21(1)](#DLM1160585), or [24(2)(a)](#DLM1160593); or
+- (b) has been reassessed under [section 41](#DLM1160603).
 
 (3) The utility interest is used to determine a range of matters including, but not limited to,—
 
 - (a) the extent of the obligation of the owner of the principal unit in respect of contributions levied by the body corporate under [section 121](#DLM1160704) in respect of the long-term maintenance fund, the optional contingency fund, and the operating account:
 - (b) the rights of the owner of the principal unit in relation to a distribution of any surplus money in the long-term maintenance fund, the optional contingency fund, or the operating account, or personal property of the body corporate under [section 131](#DLM1160714).
+
+<details><summary>Amendment history</summary>
+
+- Section 39(2): replaced, on 5 December 2013, by [section 6](../2013/140-unit-titles-amendment-act-2013.md#DLM5265538) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160602"></a>
 
@@ -1074,24 +1098,30 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 (1) This section applies if—
 
-- (a) the base land to which a unit plan relates has an access lot to or from it; and
+- (a) the base land to which a unit plan relates has an access lot associated with it; and
 - (b) a share of the access lot is owned by the person who is, immediately before the unit plan is deposited, the registered proprietor of the base land.
 
 (2) On the deposit of the unit plan, the access lot, or share of the access lot, owned by the registered proprietor of the base land becomes part of the common property.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(1)(a): replaced, on 5 December 2013, by [section 7](../2013/140-unit-titles-amendment-act-2013.md#DLM5265539) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160620"></a>
 
 #### 56 Sale, lease, or licence of common property
 
-(1) The body corporate may, after a special resolution to do so, grant a lease or licence over part of the common property.
+(1) The body corporate may, after a special resolution to do so, grant a lease or licence over the whole or any part of the common property.
 
-(2) Before granting a lease or licence over part of the common property, a subsidiary body corporate must obtain the consent to the dealing by special resolution from—
+(2) Before granting a lease or licence over the whole or any part of the common property, a subsidiary body corporate must obtain the consent to the dealing by special resolution from—
 
 - (a) the body corporate for its parent unit title development; and
 - (b) the body corporate for any unit title development located between the subsidiary unit title development and its head unit title development; and
 - (c) the body corporate for its head unit title development.
 
-(3) A body corporate, other than a subsidiary body corporate, may, after a special resolution to do so, sell part of the common property.
+(3) A body corporate, other than a subsidiary body corporate, may, after a special resolution to do so, sell the whole or any part of the common property.
 
 (4) [Sections 212 to 216](#DLM1160848) (which provide for an objection process) apply to a resolution under this section.
 
@@ -1104,6 +1134,14 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 (8) Without limiting subsection (6), the body corporate may, with the consent of the owner of a principal unit, offset the payment to that owner against current or future levies payable in respect of that owner’s principal unit.
 
 (9) For the purposes of any sale of common property, the owner of a future development unit that is in use as a place of residence or business or otherwise, in whole or in part, is to be treated as a member of the body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Section 56(1): amended, on 5 December 2013, by [section 8(1)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265541) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 56(2): amended, on 5 December 2013, by [section 8(1)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265541) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 56(3): amended, on 5 December 2013, by [section 8(2)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265541) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160621"></a>
 
@@ -1188,9 +1226,15 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 (2) Despite [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, the Registrar must require any easements and covenants referred to in subsection (1) to be recorded (by diagram, words, or otherwise) on the supplementary record sheet, and must not note them on any computer register created under [section 43](#DLM1160606).
 
-(3) If there is a layered unit title development on the base land, the supplementary record sheet referred to in subsection (2) is that for the head unit title development and any subsidiary unit title development affected by the easement.
+(3) If there is a layered unit title development on the base land, the supplementary record sheet referred to in subsection (2) is that for the head unit title development and any subsidiary unit title development affected by the easement or covenant.
 
 1972 No 15 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 60(3): amended, on 5 December 2013, by [section 9](../2013/140-unit-titles-amendment-act-2013.md#DLM5265542) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160626"></a>
 
@@ -1665,9 +1709,15 @@ An owner of a principal unit—
 - (a) fails to sign the document within 10 working days after being served with the notice; or
 - (b) refuses to sign the document.
 
-(5) If the body corporate signs any document pursuant to subsection (3), the body corporate must certify in writing that it has complied with subsections (1) to (4) and give a copy of the certificate to the Registrar when lodging the document for registration.
+(5) If the body corporate signs any document pursuant to subsection (4), the body corporate must certify in writing that it has complied with subsections (1) to (4) and give a copy of the certificate to the Registrar when lodging the document for registration.
 
 (6) The Registrar may rely on the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 86(5): amended, on 5 December 2013, by [section 10](../2013/140-unit-titles-amendment-act-2013.md#DLM5265543) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160663"></a>
 
@@ -1695,13 +1745,22 @@ An owner of a principal unit—
 
 #### 89 Requirement for annual general meeting
 
-(1) The first annual general meeting of a body corporate must be held as soon as practicable and in any event within 6 months after the date of the deposit of a unit plan or after the settlement date of the first sale of a unit, whichever is the later.
+(1) The first annual general meeting of a body corporate must be held as soon as practicable, and in any event within 6 months after the earlier of the following dates:
+
+- (a) the date of the deposit of the unit plan:
+- (b) the date of the settlement of the first sale of a unit.
 
 (2) At the first annual general meeting the body corporate must nominate and elect a chairperson in accordance with the regulations.
 
 (3) Subsequent annual general meetings must be held once every calendar year and not later than 15 months after the previous annual general meeting.
 
 1972 No 15 [Schedule 2 cl 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1): replaced, on 5 December 2013, by [section 11](../2013/140-unit-titles-amendment-act-2013.md#DLM5265544) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160667"></a>
 
@@ -1867,11 +1926,17 @@ An owner of a principal unit—
 
 (2) One vote only may be exercised for each principal unit and only those who voted on the motion under [section 97](#DLM1160676) or [98](#DLM1160677) are entitled to vote.
 
-(3) For the motion to pass by ordinary resolution where a poll is requested, 50% of the ownership interest represented by those voting must vote in favour of the motion.
+(3) For the motion to pass by ordinary resolution where a poll is requested, a majority of the ownership interest represented by those voting must vote in favour of the motion.
 
 (4) For the motion to pass by special resolution where a poll is requested, 75% of the ownership interest represented by those voting must vote in favour of the motion.
 
 (5) The result of any poll is the resolution of the general meeting.
+
+<details><summary>Amendment history</summary>
+
+- Section 100(3): amended, on 5 December 2013, by [section 12](../2013/140-unit-titles-amendment-act-2013.md#DLM5265545) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160680"></a>
 
@@ -1917,7 +1982,13 @@ An owner of a principal unit—
 
 (2) Notice of the resolution must be given to eligible voters in accordance with the regulations.
 
-(3) A resolution in writing signed by not less than 50% of eligible voters in respect of an ordinary resolution or 75% of eligible voters in respect of a special resolution is as valid as if it had been passed at a meeting of those voters.
+(3) A resolution in writing signed by a majority of eligible voters in respect of an ordinary resolution, and not less than 75% of eligible voters in respect of a special resolution, is as valid as if it had been passed at a meeting of those voters.
+
+<details><summary>Amendment history</summary>
+
+- Section 104(3): amended, on 5 December 2013, by [section 13](../2013/140-unit-titles-amendment-act-2013.md#DLM5265546) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 ### Body corporate operational rules
 
@@ -2192,11 +2263,17 @@ The body corporate may enter into an agreement with the owner of a future develo
 
 #### 127 Recovery of money expended where person at fault
 
-(1) This section applies if the body corporate does any repair, work, or act that it is required or authorised to do, by or under this Act, or by or under any other Act, and the repair, work, or act was rendered necessary by reason of any wilful or negligent act or omission on the part of, or any breach of the Act, the body corporate rules, or any regulations by, any unit owner or his or her tenant, lessee, licensee, or invitee.
+(1) This section applies if the body corporate does any repair, work, or act that it is required or authorised to do, by or under this Act, or by or under any other Act, and the repair, work, or act was rendered necessary by reason of any wilful or negligent act or omission on the part of, or any breach of the Act, the body corporate operational rules, or any regulations by, any unit owner or his or her tenant, lessee, licensee, or invitee.
 
 (2) Any expense incurred by the body corporate in doing the repair, work, or act, together with any reasonable costs incurred in collecting the expense, is recoverable as a debt due to the body corporate (less any amount already paid) by the person who was the unit owner at the time the expense became payable or by the person who is the unit owner at the time proceedings are instituted.
 
 1972 No 15 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 127(1): amended, on 5 December 2013, by [section 14](../2013/140-unit-titles-amendment-act-2013.md#DLM5265547) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160711"></a>
 
@@ -2382,18 +2459,34 @@ The body corporate may distribute money or personal property in its possession a
 
 #### 138 Body corporate duties of repair and maintenance
 
-(1) The body corporate must manage, maintain, and keep in a good state of repair the common property and any assets owned by the body corporate or designed for use in connection with the common property.
+(1) The body corporate must repair and maintain—
 
-(2) The body corporate must maintain, repair, or renew all building elements and all infrastructure that relate to or serve more than 1 unit.
+- (a) the common property; and
+- (b) any assets designed for use in connection with the common property; and
+- (c) any other assets owned by the body corporate; and
+- (d) any building elements and infrastructure that relate to or serve more than 1 unit.
+
+(2) *\[Repealed\]*
 
 (3) The body corporate may access at all reasonable hours any unit to enable it to carry out repairs and maintenance under this section.
 
-(4) Any costs incurred by the body corporate that relate to repairs to building elements and infrastructure contained in a principal unit are recoverable by the body corporate from the owner of that unit as a debt due to the body corporate (less any amount already paid) by the person who was the unit owner at the time the expense was incurred or by the person who is the unit owner at the time the proceedings are instituted.
+(4) Any costs incurred by the body corporate that relate to repairs to or maintenance of building elements and infrastructure contained in a principal unit are recoverable by the body corporate from the owner of that unit as a debt due to the body corporate (less any amount already paid) by the person who was the unit owner at the time the expense was incurred or by the person who is the unit owner at the time the proceedings are instituted.
 
 (5) For the purposes of this section,—
 
 - (a) a subsidiary body corporate is to be treated as the unit owner of the principal unit that was subdivided to create the subsidiary unit title development; and
-- (b) a reference in subsection (4) to a **principal unit** includes the common property and units of that subsidiary unit title development.
+- (b) a reference in subsection (4) to a **principal unit** includes the common property and units of that subsidiary unit title development; and
+- (c) the duty to repair and maintain includes (without limitation) a duty to manage (for the purpose of repair and maintenance), to keep in a good state of repair, and to renew where necessary.
+
+<details><summary>Amendment history</summary>
+
+- Section 138(1): replaced, on 5 December 2013, by [section 15(1)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265548) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 138(2): repealed, on 5 December 2013, by [section 15(1)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265548) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 138(4): amended, on 5 December 2013, by [section 15(2)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265548) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 138(5)(b): amended, on 5 December 2013, by [section 15(3)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265548) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 138(5)(c): inserted, on 5 December 2013, by [section 15(4)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265548) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 ### Review of service contracts
 
@@ -2526,12 +2619,20 @@ In this subpart,—
 
 **buyer** includes a prospective buyer
 
+**contain**, in relation to information or any certificate to be contained in any disclosure statement, includes attaching the information or certificate to, or in any other way incorporating it so it forms part of, the disclosure statement
+
 **seller** means the seller of a unit
 
 **settlement date** means—
 
 - (a) the date on which the buyer pays to the seller the purchase price, or the balance of the purchase price, in exchange for the documents of title; or
 - (b) any other settlement date that may be specified in the agreement for sale and purchase.
+
+<details><summary>Amendment history</summary>
+
+- Section 144 **contain**: inserted, on 5 December 2013, by [section 16](../2013/140-unit-titles-amendment-act-2013.md#DLM5265549) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160758"></a>
 
@@ -2558,15 +2659,21 @@ A provision in any agreement to exclude or limit the obligation to disclose unde
 (3) The pre-settlement disclosure statement—
 
 - (a) must contain the prescribed information; and
-- (b) must contain or be accompanied by a certificate given by the body corporate certifying that the information in the statement is correct.
+- (b) must contain a certificate given by the body corporate certifying that the information in the statement is correct.
 
 (4) A body corporate may withhold a certificate referred to in subsection (3)(b) if any debt that is due to the body corporate by the unit owner is unpaid.
+
+<details><summary>Amendment history</summary>
+
+- Section 147(3)(b): amended, on 5 December 2013, by [section 17](../2013/140-unit-titles-amendment-act-2013.md#DLM5265552) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160763"></a>
 
 #### 148 Buyer may request additional disclosure
 
-(1) A buyer may request an **additional disclosure statement**.
+(1) A buyer may request an **additional disclosure statement** or may request some, but not all, of the information required to be in an additional disclosure statement (**specific prescribed information**).
 
 (2) The request may be made at any time before whichever of the following dates occurs first:
 
@@ -2575,9 +2682,17 @@ A provision in any agreement to exclude or limit the obligation to disclose unde
 
 (3) If a buyer makes a request in accordance with subsections (1) and (2), the seller must provide the additional disclosure statement to the buyer no later than the fifth working day after the date on which the request was made.
 
-(4) The additional disclosure statement must contain the prescribed information.
+(4) The additional disclosure statement must contain the prescribed information or, if the buyer has requested only specific prescribed information, the specific prescribed information requested.
 
-(5) The buyer must pay to the seller all reasonable costs incurred by the seller in providing the additional disclosure statement, but the non-payment of these costs does not justify the seller withholding disclosure.
+(5) The buyer must pay to the seller all reasonable costs incurred by the seller in providing the additional disclosure statement or specific prescribed information, but the non-payment of these costs does not justify the seller withholding disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Section 148(1): amended, on 5 December 2013, by [section 18(1)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265553) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 148(4): amended, on 5 December 2013, by [section 18(2)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265553) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 148(5): amended, on 5 December 2013, by [section 18(3)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265553) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160765"></a>
 
@@ -2817,18 +2932,18 @@ Except as provided in [sections 30(5)(b)](#DLM2319248) and [68(3)](#DLM1160639),
 
 #### 166 Expiry of lease
 
-(1) Despite [section 50(c)](#DLM1160614), the term of the lease or any renewed or extended term is deemed not to have expired until the unit plan has been cancelled or a certificate of expiry has been registered in accordance with subsection (3).
+(1) The term of the lease or any renewed or extended term is deemed not to have expired until the unit plan has been cancelled or a certificate of expiry has been registered in accordance with subsection (3).
 
 (2) On the cancellation of the unit plan the term of the lease is deemed to expire unless the lessor, in writing, has consented to the cancellation of the plan and agreed that the lease is to continue in force according to its tenor.
 
-(3) Despite [section 50(c)](#DLM1160614), at any time after the date on which the lease or any extended or renewed term is by the relevant instrument expressed to expire, the following persons may lodge with the Registrar a certificate of expiry in the prescribed form:
+(3) At any time after the date on which the lease or any extended or renewed term is by the relevant instrument expressed to expire, the following persons may lodge with the Registrar a certificate of expiry in the prescribed form:
 
 - (a) the lessor; or
 - (b) any persons who are together entitled to exercise more than 25% of the votes on an ordinary resolution of the body corporate.
 
 (4) The person or persons intending to lodge a certificate under subsection (3) must give 14 days’ notice in writing to the body corporate before lodging the certificate.
 
-(5) The Registrar, on receiving the certificate, if the Registrar is satisfied that the term of the lease or any extended or renewed term has expired, and subject to the provisions of subsection (6), must—
+(5) On receiving a certificate of expiry, if the Registrar is satisfied that the term of the lease or any extended or renewed term has expired, he or she must—
 
 - (a) cancel the unit plan; and
 - (b) cancel the computer register for each of the units; and
@@ -2836,12 +2951,18 @@ Except as provided in [sections 30(5)(b)](#DLM2319248) and [68(3)](#DLM1160639),
 
 (6) If the body corporate has applied to the court for any relief under [section 264](../2007/91-property-law-act-2007.md#DLM969472) of the Property Law Act 2007, it may serve a copy of the application on the Registrar.
 
-(7) If a copy of an application has been served on the Registrar under subsection (6), the Registrar must not register a certificate of expiry unless—
-
-- (a) the High Court orders that it can be registered; or
-- (b) the owners who are together entitled to exercise more than 25% of the votes on an ordinary resolution of the body corporate request the Registrar in writing to do so.
+(7) If the Registrar is served with a copy of an application under subsection (6), the Registrar may not take any action referred to in subsection (5) unless or until the Registrar is satisfied that the application for relief has been withdrawn or refused.
 
 1972 No 15 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 166(1): amended, on 5 December 2013, by [section 19(1)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265554) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 166(3): amended, on 5 December 2013, by [section 19(2)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265554) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 166(5): amended, on 5 December 2013, by [section 19(3)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265554) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 166(7): replaced, on 5 December 2013, by [section 19(4)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265554) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160789"></a>
 
@@ -2924,6 +3045,8 @@ The owner of a future development unit in a unit title development to which this
 
 (1) Except as provided in this section, a Tenancy Tribunal (a **Tribunal**) constituted under [section 67](../1986/120-residential-tenancies-act-1986.md#DLM95547) of the Residential Tenancies Act 1986 has jurisdiction to hear and determine all disputes arising between any persons of the kind listed in subsection (2) in relation to a unit title development (a **unit title dispute**).
 
+(1A) To avoid doubt, and without limiting subsection (1), a unit title dispute may relate to a claim for unpaid levies.
+
 (2) The persons mentioned in subsection (1) are—
 
 - (a) the owner of a principal unit or a former owner of a principal unit:
@@ -2940,6 +3063,12 @@ The owner of a future development unit in a unit title development to which this
 - (l) the chief executive.
 
 (3) Any person listed in subsection (2) may, by notice in writing to the Tribunal, appoint an agent to act on his or her or its behalf in relation to a dispute.
+
+(3A) Without limiting the provisions of the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) that apply to a Tenancy Tribunal by virtue of [section 176](#DLM1160800) of this Act, a Tenancy Tribunal may, in relation to a unit title dispute within its jurisdiction under this section, do any of the following:
+
+- (a) order any party to do anything necessary to remedy a breach by that party of an obligation arising under this Act, the body corporate operational rules, or any agreement that is binding on the party and relevant to the unit title dispute:
+- (b) order any party to refrain from doing anything that would constitute a breach of an obligation arising under this Act, the body corporate operational rules, or any agreement that is binding on the party and relevant to the unit title dispute:
+- (c) make any supplementary orders of a consequential or ancillary nature necessary to exercise or perfect the exercise of any of its jurisdiction.
 
 (4) The Tribunal does not have jurisdiction—
 
@@ -2960,6 +3089,13 @@ The owner of a future development unit in a unit title development to which this
 (8) The Tribunal has jurisdiction to hear and determine any claim arising under any unit title dispute that is a claim for the balance, not exceeding $50,000, after a set-off or any counterclaim made by the other party to the dispute against the claimant arising out of the same dispute, being a counterclaim admitted by the claimant.
 
 (9) A cause of action must not be divided into 2 or more claims for the purpose of bringing it within the jurisdiction of the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 171(1A): inserted, on 5 December 2013, by [section 20(1)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265555) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 171(3A): inserted, on 5 December 2013, by [section 20(2)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265555) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160797"></a>
 
@@ -2982,7 +3118,15 @@ The owner of a future development unit in a unit title development to which this
 - (a) the order sought requires any person or body to pay any sum, or to do any work to a value, or otherwise incur expenditure, in excess of $200,000; or
 - (b) the dispute relates to the title of land.
 
+(1A) In addition to the jurisdiction conferred under subsection (1), the High Court also has jurisdiction to hear and determine a unit title dispute relating to the application of insurance money under [section 136(4)](#DLM1160729) for amounts in excess of $50,000.
+
 (2) Any provision of any agreement that purports to exclude or limit the jurisdiction of the High Court is of no effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 173(1A): inserted, on 5 December 2013, by [section 21](../2013/140-unit-titles-amendment-act-2013.md#DLM5265556) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160799"></a>
 
@@ -3562,9 +3706,17 @@ If a local authority, public body, or person authorised by it has a right under 
 
 (1) In any case where this Act requires a resolution and the resolution is passed, any person who voted against the resolution may apply to the appropriate decision-maker for relief on the grounds that the effect of the resolution would be unjust or inequitable for the minority.
 
+(1A) Subsection (1) does not apply if the resolution is a designated resolution.
+
 (2) An application for relief under subsection (1) must be made within 28 days of the passing of the resolution.
 
 1972 No 15 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 210(1A): inserted, on 5 December 2013, by [section 22](../2013/140-unit-titles-amendment-act-2013.md#DLM5265557) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM2319292"></a>
 
@@ -3572,9 +3724,17 @@ If a local authority, public body, or person authorised by it has a right under 
 
 (1) In any case where this Act requires a special resolution and the resolution is not passed but 65% of the eligible voters have voted in favour of the resolution, any eligible voter who voted in favour of the resolution may apply to the appropriate decision-maker to have the resolution confirmed on the grounds that the effect of the failure of the resolution to be passed would be unjust or inequitable on the majority.
 
+(1A) An application for relief under subsection (1) must be made within 28 days of the close of voting on the resolution. (However, this subclause does not apply if the close of voting was before this subsection comes into force.)
+
 (2) The appropriate decision-maker may make an order confirming the resolution, subject to any terms and conditions it sees fit, if it is satisfied that it is just and equitable to do so.
 
 (3) If the appropriate decision-maker confirms the resolution, the body corporate may proceed to carry out the resolution subject to any terms and conditions imposed by the appropriate decision-maker under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 211(1A): inserted, on 5 December 2013, by [section 23](../2013/140-unit-titles-amendment-act-2013.md#DLM5265558) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM1160848"></a>
 
@@ -3612,9 +3772,15 @@ For the purposes of this subpart, **designated resolution** means a resolution r
 
 (4) Despite subsection (3), no person may object under that subsection in respect of an easement or covenant of a kind that will, under [section 180(2)(b) or (c)](#DLM2319285) or [181(2)(b)](#DLM2319286), continue after the cancellation of the unit plan.
 
-(5) If a person served with a notice under subsection (1) has made an application for relief under [section 210](#DLM1160847) or has filed an application to have a matter relating to the resolution heard and determined under [subpart 1](#DLM1319510) of Part 4, he or she must, by written notice to the appropriate decision-maker, withdraw that application before giving a notice of objection under this section.
+(5) If a person served with a notice under subsection (1) has filed an application to have a matter relating to the resolution heard and determined under [subpart 1](#DLM1319510) of Part 4, he or she must, by written notice to the appropriate decision-maker, withdraw that application before giving a notice of objection under this section.
 
 (6) A mortgagee or other person with a registered interest in, or caveat or notice of claim entered on the register over, all or part of a secured property is to be treated as having consented to a resolution if that mortgagee or other person does not object to the resolution or does not file an objection in time or made an objection but the appropriate decision-maker confirmed the resolution.
+
+<details><summary>Amendment history</summary>
+
+- Section 213(5): amended, on 5 December 2013, by [section 24](../2013/140-unit-titles-amendment-act-2013.md#DLM5265559) of the Unit Titles Amendment Act 2013 (2013 No 140).
+
+</details>
 
 <a id="DLM2319293"></a>
 
@@ -4261,49 +4427,22 @@ Clause 2 of [Schedule 3](../../private/1981/5-anglican-church-trusts-act-1981.md
 
 Clause 3 of [Schedule 1](../../private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md#DLM121973): omit “Unit Titles Act 1972” and substitute “Unit Titles Act 2010”.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Unit Titles Act 2010. The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Unit Titles Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Unit Titles Amendment Act 2013](../2013/140-unit-titles-amendment-act-2013.md#DLM5265560) (2013 No 140)
 
 [Unit Titles Act 2010 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/121-unit-titles-act-2010-commencement-order-2011.md#DLM3697900) (SR 2011/121)
