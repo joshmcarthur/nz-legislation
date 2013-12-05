@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 19 December 2001
 
@@ -2353,13 +2353,14 @@ if the parties were—
 - (a) be recorded in writing and be executed by Telecom and Chorus; and
 - (b) be on arm's-length terms between Telecom and Chorus; and
 - (c) be unlikely to harm competition in any telecommunications market; and
-- (d) ensure the protection of confidential commercial and customer information.
+- (d) ensure the protection of confidential commercial information or customer confidential information.
 
 (2) Telecom and Chorus must not enter into a sharing arrangement unless the arrangement meets the requirements in subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 69E: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 69E(1)(d): amended, on 5 December 2013, by [section 4](../2013/136-telecommunications-amendment-act-2013.md#DLM5628008) of the Telecommunications Amendment Act 2013 (2013 No 136).
 
 </details>
 
@@ -2589,7 +2590,7 @@ Telecom and Chorus must each collect and retain information relating to the oper
 
 (4) The Commission must give public notice of the application as soon as practicable after receiving it.
 
-(5) The Commission must, within 15 working days of receiving the application, enter the name of the user on the register if the Commission is satisfied that Chorus would not breach [section 69O](#DLM4187645) by supplying to that person.
+(5) The Commission must, within 15 working days of public notice of the application, enter the name of the user on the register if the Commission is satisfied that Chorus would not breach [section 69O](#DLM4187645) by supplying to that person.
 
 (6) At separation day, the register must include all of Chorus's existing unbundled copper local loop customers and unbundled bitstream access customers as at separation day, as notified to the Commission by Chorus before separation day.
 
@@ -2598,6 +2599,7 @@ Telecom and Chorus must each collect and retain information relating to the oper
 <details><summary>Amendment history</summary>
 
 - Section 69P: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 69P(5): amended, on 5 December 2013, by [section 5](../2013/136-telecommunications-amendment-act-2013.md#DLM5628009) of the Telecommunications Amendment Act 2013 (2013 No 136).
 
 </details>
 
@@ -3198,7 +3200,7 @@ The purpose of this subpart is to ensure that––
 - (a) the relevant ChorusCo share or shares are treated as part of the relevant Telecom Corporation of New Zealand Limited share or shares for the purposes of the definitions of identical share, original share, returning share transfer, and share-lending arrangement in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
 - (b) subsection (3) applies to the share supplier as if the share supplier were the person referred to in that subsection.
 
-(9) In this section, **available subscribed capital, dividend, identical share, original share, returning share transfer, share-lending arrangement, share supplier,** and **share user** have the same meanings as in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+(9) In this section, **available subscribed capital**, **dividend**, **identical share**, **original share**, **returning share transfer**, **share-lending arrangement**, **share supplier**, and **share user** have the same meanings as in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 <details><summary>Amendment history</summary>
 
@@ -3216,7 +3218,7 @@ The purpose of this subpart is to ensure that––
 
 (3) If it is necessary for a tax invoice, a credit note, or a debit note (the **document**) to be issued by or to a Telecom company in respect of a supply made by or to a Telecom company before the appointed day, the document may be issued by or to a Chorus company if the supply was in respect of or in relation to designated assets and liabilities. The Chorus company and the Telecom company are treated as if, in relation to that supply, they were the same person for the purposes of any requirement in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) that the Telecom company holds, has previously been issued with, or has issued to a person, a tax invoice, a debit note, or a credit note for the supply.
 
-(4) In this section, **credit note, debit note, input tax, supply, tax**, and **tax invoice** have the same meanings as in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+(4) In this section, **credit note**, **debit note**, **input tax**, **supply, tax**, and **tax invoice** have the same meanings as in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
 <details><summary>Amendment history</summary>
 
@@ -5821,7 +5823,7 @@ In this subpart, unless the context otherwise requires,—
 **owner**, in relation to any part of a multi-unit complex, means any 1 or more of the following:
 
 - (a) a person who has a freehold or a leasehold interest in that part of the complex:
-- (b) any body corporate under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) or the registered proprietor of the complex to which the unit plan relates:
+- (b) any body corporate under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) or the registered proprietor of the complex to which the unit plan relates:
 - (c) any other person who has a legal right to grant access to the building or to approve the performance of work in the building
 
 **preliminary notice** means a notice that complies with [section 155F](#DLM3874947)
@@ -5831,6 +5833,7 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 155B: inserted, on 1 July 2011, by [section 23](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729207) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 155B **owner** paragraph (b): amended, on 5 December 2013, by [section 6](../2013/136-telecommunications-amendment-act-2013.md#DLM5628010) of the Telecommunications Amendment Act 2013 (2013 No 136).
 
 </details>
 
@@ -7544,11 +7547,11 @@ Despite any enactment or rule of law, any requirements under [Part 2](#DLM125773
 
 <a id="DLM127745"></a>
 
-### Part 1 Preliminary
+## Part 1 Preliminary
 
 <a id="DLM127746"></a>
 
-#### Subpart 1 Interpretation and application provisions
+### Subpart 1 Interpretation and application provisions
 
 <a id="DLM127747"></a>
 
@@ -7649,7 +7652,7 @@ In applying an applicable initial pricing principle or an applicable final prici
 
 <a id="DLM127767"></a>
 
-#### Subpart 2 Standard access principles for designated access services and specified services
+### Subpart 2 Standard access principles for designated access services and specified services
 
 <a id="DLM127768"></a>
 
@@ -7694,11 +7697,11 @@ The following standard access principles apply to designated access services and
 
 <a id="DLM127773"></a>
 
-### Part 2 Designated services
+## Part 2 Designated services
 
 <a id="DLM127774"></a>
 
-#### Subpart 1 Designated access services
+### Subpart 1 Designated access services
 
 |  |  |
 | --- | --- |
@@ -7864,7 +7867,7 @@ The following standard access principles apply to designated access services and
 
 <a id="DLM127797"></a>
 
-#### Subpart 2 Designated multinetwork services
+### Subpart 2 Designated multinetwork services
 
 |  |  |
 | --- | --- |
@@ -7906,7 +7909,7 @@ The following standard access principles apply to designated access services and
 
 <a id="DLM128200"></a>
 
-### Part 3 Specified services
+## Part 3 Specified services
 
 |  |  |
 | --- | --- |
@@ -9458,6 +9461,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Telecommunications Amendment Act 2013](../2013/136-telecommunications-amendment-act-2013.md#DLM5628000) (2013 No 136)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
