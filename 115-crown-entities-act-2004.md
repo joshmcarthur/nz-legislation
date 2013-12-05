@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2013-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 21 December 2004
 
@@ -3366,7 +3366,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Government Superannuation Fund Authority | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | Guardians of New Zealand Superannuation |  |  |  |  |  |
 | Museum of New Zealand Te Papa Tongarewa Board |  |  |  |  |  |
-| New Zealand Artificial Limb Board |  |  |  |  |  |
+| New Zealand Artificial Limb Service |  |  |  |  |  |
 | New Zealand Film Commission |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | New Zealand Historic Places Trust (Pouhere Taonga) |  |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
 | New Zealand Lotteries Commission | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |  |  |  | ![Image](115-crown-entities-act-2004/crownsch1tick.jpg) |
@@ -3385,6 +3385,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Schedule 1 Part 2 Environmental Risk Management Authority: repealed, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
+- Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
 
@@ -4182,6 +4183,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
 [Crown Entities (Crown Irrigation Investments Limited) Order 2013](../../../secondary-legislation/pco-drafted/2013/290-crown-entities-crown-irrigation-investments-limited-order-2013.md#DLM5314100) (SR 2013/290)
 
