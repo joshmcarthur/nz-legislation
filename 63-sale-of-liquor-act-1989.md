@@ -9,17 +9,17 @@ assent: "1989-08-17"
 
 # Sale of Liquor Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 17 August 1989
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -177,16 +177,16 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **generally accepted accounting practice** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2 **guardian**: inserted, on 1 December 1999, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 2 **guardian**: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 2 **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2 **Minister**: substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2 **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **Minister**: replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2 **naval ship**: amended, on 1 April 1990, pursuant to [section 105(2)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2 **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2 **pharmacist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2 **prohibited persons** paragraph (a): amended, on 1 December 1999, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 2 **public notice**: substituted, on 1 October 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 2 **public notice**: replaced, on 1 October 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 2 **restricted area**: amended, on 1 December 1999, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 2 **supervised area**: substituted, on 1 December 1999, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 2 **supervised area**: replaced, on 1 December 1999, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -263,8 +263,8 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 5(3)(b): substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 5(3)(c): substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 5(3)(b): replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 5(3)(c): replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 5(3)(f): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 5(3)(f): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 5(3)(g): amended, on 1 April 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -319,7 +319,7 @@ An on-licence authorises the holder of the licence—
 
 <details><summary>Amendment history</summary>
 
-- Section 7: substituted, on 1 April 2000, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 7: replaced, on 1 April 2000, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -344,7 +344,7 @@ An on-licence authorises the holder of the licence—
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1)(b): substituted, on 1 April 2000, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 8(1)(b): replaced, on 1 April 2000, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 8(1)(ba): inserted, on 1 April 2000, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 8(1)(bb): inserted, on 1 April 2000, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 8(1)(f): amended, on 1 April 2000, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -376,8 +376,8 @@ An on-licence authorises the holder of the licence—
 <details><summary>Amendment history</summary>
 
 - Section 9(1)(e): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 9(5): added, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 9(6): added, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 9(5): inserted, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 9(6): inserted, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -426,9 +426,9 @@ An on-licence authorises the holder of the licence—
 
 <details><summary>Amendment history</summary>
 
-- Section 12: substituted, on 1 April 2000, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 12: replaced, on 1 April 2000, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 12(3)(d): amended, on 6 April 2004, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 12(3)(e): added, on 6 April 2004, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 12(3)(e): inserted, on 6 April 2004, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 
 </details>
 
@@ -478,12 +478,12 @@ An on-licence authorises the holder of the licence—
 
 <details><summary>Amendment history</summary>
 
-- Section 14(2): substituted, on 1 December 1999, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 14(4): substituted, on 1 April 2000, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 14(5): substituted, on 1 April 2000, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 14(6): substituted, on 1 April 2000, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 14(7): substituted, on 1 April 2000, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 14(8): added, on 1 April 2000, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(2): replaced, on 1 December 1999, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(4): replaced, on 1 April 2000, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(5): replaced, on 1 April 2000, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(6): replaced, on 1 April 2000, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(7): replaced, on 1 April 2000, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 14(8): inserted, on 1 April 2000, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -497,7 +497,7 @@ An on-licence authorises the holder of the licence—
 
 <details><summary>Amendment history</summary>
 
-- Section 15(2): substituted, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
+- Section 15(2): replaced, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
 
 </details>
 
@@ -525,7 +525,7 @@ An on-licence authorises the holder of the licence—
 
 <details><summary>Amendment history</summary>
 
-- Section 16(1): substituted, on 1 April 2000, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 16(1): replaced, on 1 April 2000, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 16(2A): inserted, on 1 April 2000, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 16(2B): inserted, on 1 April 2000, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 16(3): amended, on 1 April 2000, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -573,8 +573,8 @@ An on-licence authorises the holder of the licence—
 <details><summary>Amendment history</summary>
 
 - Section 18(2)(da): inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 18(4): added, on 1 April 2000, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 18(5): added, on 1 April 2000, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 18(4): inserted, on 1 April 2000, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 18(5): inserted, on 1 April 2000, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -630,8 +630,8 @@ the District Licensing Agency shall renew the licence for a further period of 3 
 <details><summary>Amendment history</summary>
 
 - Section 21(1): amended, on 6 April 2004, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 21(1)(c): added, on 6 April 2004, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 21(1)(d): added, on 6 April 2004, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 21(1)(c): inserted, on 6 April 2004, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 21(1)(d): inserted, on 6 April 2004, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 21(1A): inserted, on 6 April 2004, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 21(3)(d): amended, on 1 April 2000, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
@@ -756,7 +756,7 @@ In considering any application for the renewal of an on-licence, the Licensing A
 
 <details><summary>Amendment history</summary>
 
-- Section 29(3): added, on 1 April 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 29(3): inserted, on 1 April 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -783,7 +783,7 @@ In considering any application for the renewal of an on-licence, the Licensing A
 
 <details><summary>Amendment history</summary>
 
-- Section 30(1)(b): substituted, on 1 April 2000, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 30(1)(b): replaced, on 1 April 2000, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 30(1)(ba): inserted, on 1 April 2000, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 30(1)(bb): inserted, on 1 April 2000, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 30(1)(f): amended, on 1 April 2000, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -813,8 +813,8 @@ In considering any application for the renewal of an on-licence, the Licensing A
 <details><summary>Amendment history</summary>
 
 - Section 31(1)(e): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 31(4): added, on 1 April 2000, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 31(5): added, on 1 April 2000, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 31(4): inserted, on 1 April 2000, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 31(5): inserted, on 1 April 2000, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -863,9 +863,9 @@ In considering any application for the renewal of an on-licence, the Licensing A
 
 <details><summary>Amendment history</summary>
 
-- Section 34: substituted, on 1 April 2000, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 34: replaced, on 1 April 2000, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 34(3)(d): amended, on 6 April 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 34(3)(e): added, on 6 April 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 34(3)(e): inserted, on 6 April 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 
 </details>
 
@@ -914,7 +914,7 @@ In considering any application for the renewal of an on-licence, the Licensing A
 
 - Section 36(1)(d)(ii): amended, on 6 April 2004, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 36(2): amended, on 1 April 2000, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 36(5): substituted, on 6 April 2004, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 36(5): replaced, on 6 April 2004, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 36(6): repealed, on 1 April 2000, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -964,15 +964,15 @@ In considering any application for the renewal of an on-licence, the Licensing A
 
 <details><summary>Amendment history</summary>
 
-- Section 37(1): substituted, on 1 December 1999, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 37(1A): substituted, on 6 April 2004, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 37(2): substituted, on 6 April 2004, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 37(3): substituted, on 1 July 1996, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
+- Section 37(1): replaced, on 1 December 1999, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 37(1A): replaced, on 6 April 2004, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 37(2): replaced, on 6 April 2004, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 37(3): replaced, on 1 July 1996, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md) of the Food Amendment Act 1996 (1996 No 41).
 - Section 37(3)(e): amended, on 1 December 1999, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 37(3)(f): added, on 1 December 1999, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 37(3)(f): inserted, on 1 December 1999, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 37(3A): inserted, on 6 April 2004, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 37(4): amended, on 1 April 2000, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 37(4)(d): added, on 1 April 2000, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 37(4)(d): inserted, on 1 April 2000, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 37(5): amended, on 1 April 2000, by [section 30(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 37(5A): inserted, on 1 April 2000, by [section 30(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 37(6): amended, on 1 April 2000, by [section 30(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -989,7 +989,7 @@ In considering any application for the renewal of an on-licence, the Licensing A
 
 <details><summary>Amendment history</summary>
 
-- Section 38(2): substituted, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
+- Section 38(2): replaced, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
 
 </details>
 
@@ -1017,7 +1017,7 @@ In considering any application for the renewal of an on-licence, the Licensing A
 
 <details><summary>Amendment history</summary>
 
-- Section 39(1): substituted, on 1 April 2000, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 39(1): replaced, on 1 April 2000, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 39(2A): inserted, on 1 April 2000, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 39(2B): inserted, on 1 April 2000, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 39(3): amended, on 1 April 2000, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -1065,8 +1065,8 @@ In considering any application for the renewal of an on-licence, the Licensing A
 <details><summary>Amendment history</summary>
 
 - Section 41(2)(da): inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 41(4): added, on 1 April 2000, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 41(5): added, on 1 April 2000, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 41(4): inserted, on 1 April 2000, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 41(5): inserted, on 1 April 2000, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -1122,9 +1122,9 @@ the District Licensing Agency shall renew the licence for a further period of 3 
 <details><summary>Amendment history</summary>
 
 - Section 44(1): amended, on 6 April 2004, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 44(1)(b): substituted, on 1 April 2000, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 44(1)(c): added, on 6 April 2004, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 44(1)(d): added, on 6 April 2004, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 44(1)(b): replaced, on 1 April 2000, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 44(1)(c): inserted, on 6 April 2004, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 44(1)(d): inserted, on 6 April 2004, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 44(1A): inserted, on 6 April 2004, by [section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 44(3)(d): amended, on 1 April 2000, by section 35(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
@@ -1231,7 +1231,7 @@ In considering any application for the renewal of an off-licence, the Licensing 
 
 <details><summary>Amendment history</summary>
 
-- Section 51(1): substituted, on 6 April 2004, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 51(1): replaced, on 6 April 2004, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 51(1A): inserted, on 6 April 2004, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 51(3): amended, on 1 April 2000, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
@@ -1253,9 +1253,9 @@ In considering any application for the renewal of an off-licence, the Licensing 
 
 <details><summary>Amendment history</summary>
 
-- Section 52(1): substituted, on 1 April 2000, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 52(1): replaced, on 1 April 2000, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 52(1A): inserted, as section 52(2), on 1 April 2000, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 52(1A) subsection number: substituted, on 6 April 2004, by section 17 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 52(1A) subsection number: replaced, on 6 April 2004, by section 17 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 52(4): amended, on 1 April 2000, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -1303,8 +1303,8 @@ A club licence may be held by any club.
 <details><summary>Amendment history</summary>
 
 - Section 55(1)(e): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 55(4): added, on 1 April 2000, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 55(5): added, on 1 April 2000, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 55(4): inserted, on 1 April 2000, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 55(5): inserted, on 1 April 2000, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -1353,7 +1353,7 @@ A club licence may be held by any club.
 
 <details><summary>Amendment history</summary>
 
-- Section 58: substituted, on 1 April 2000, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 58: replaced, on 1 April 2000, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 58(3)(e): amended, on 6 April 2004, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 
 </details>
@@ -1406,7 +1406,7 @@ A club licence may be held by any club.
 <details><summary>Amendment history</summary>
 
 - Section 60(1)(b): amended, on 1 April 2000, by [section 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 60(2): substituted, on 1 April 2000, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 60(2): replaced, on 1 April 2000, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 60(2A): inserted, on 1 April 2000, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 60(2B): inserted, on 1 April 2000, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 60(3): amended, on 1 April 2000, by [section 45(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -1425,7 +1425,7 @@ A club licence may be held by any club.
 
 <details><summary>Amendment history</summary>
 
-- Section 61(2): substituted, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
+- Section 61(2): replaced, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
 
 </details>
 
@@ -1453,7 +1453,7 @@ A club licence may be held by any club.
 
 <details><summary>Amendment history</summary>
 
-- Section 62(1): substituted, on 1 April 2000, by [section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 62(1): replaced, on 1 April 2000, by [section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 62(2A): inserted, on 1 April 2000, by [section 46(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 62(2B): inserted, on 1 April 2000, by [section 46(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 62(3): amended, on 1 April 2000, by [section 46(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -1501,8 +1501,8 @@ A club licence may be held by any club.
 <details><summary>Amendment history</summary>
 
 - Section 64(2)(da): inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 64(4): added, on 1 April 2000, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 64(5): added, on 1 April 2000, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 64(4): inserted, on 1 April 2000, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 64(5): inserted, on 1 April 2000, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -1558,8 +1558,8 @@ the District Licensing Agency shall renew the licence for a further period of 3 
 <details><summary>Amendment history</summary>
 
 - Section 67(1): amended, on 6 April 2004, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 67(1)(c): added, on 6 April 2004, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 67(1)(d): added, on 6 April 2004, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 67(1)(c): inserted, on 6 April 2004, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 67(1)(d): inserted, on 6 April 2004, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 67(1A): inserted, on 6 April 2004, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 67(3)(d): amended, on 1 April 2000, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
@@ -1638,7 +1638,7 @@ A special licence authorises the holder of the licence to sell and supply liquor
 
 <details><summary>Amendment history</summary>
 
-- Section 73: substituted, on 1 April 2000, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 73: replaced, on 1 April 2000, by [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -1674,7 +1674,7 @@ A special licence may be held by—
 
 <details><summary>Amendment history</summary>
 
-- Section 75(b): substituted, on 1 April 2000, by [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 75(b): replaced, on 1 April 2000, by [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 75(ba): inserted, on 1 April 2000, by [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 75(bb): inserted, on 1 April 2000, by [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 75(f): amended, on 1 April 2000, by [section 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -1700,7 +1700,7 @@ A special licence may be held by—
 
 <details><summary>Amendment history</summary>
 
-- Section 76(4): substituted, on 1 April 2000, by [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 76(4): replaced, on 1 April 2000, by [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -1771,8 +1771,8 @@ A special licence may be held by—
 - Section 80(2)(ba): inserted, on 1 April 2000, by [section 59(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 80(2)(bb): inserted, on 1 April 2000, by [section 59(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 80(2)(bc): inserted, on 1 April 2000, by [section 59(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 80(2)(g): added, on 1 April 2000, by [section 59(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 80(3)(b): substituted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 80(2)(g): inserted, on 1 April 2000, by [section 59(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 80(3)(b): replaced, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 
 </details>
 
@@ -1786,7 +1786,7 @@ A special licence may be held by—
 
 <details><summary>Amendment history</summary>
 
-- Section 81(2): substituted, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
+- Section 81(2): replaced, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
 
 </details>
 
@@ -2039,8 +2039,8 @@ The principal functions of a District Licensing Agency shall be as follows:
 
 <details><summary>Amendment history</summary>
 
-- Section 100(a): substituted, on 1 April 2000, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 100(b): substituted, on 1 April 2000, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 100(a): replaced, on 1 April 2000, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 100(b): replaced, on 1 April 2000, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -2130,7 +2130,7 @@ For the purposes of this Act, the chief executive of the local authority shall b
 
 <details><summary>Amendment history</summary>
 
-- Section 106(2): substituted, on 1 April 2000, by [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 106(2): replaced, on 1 April 2000, by [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 106(3)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2270,7 +2270,7 @@ Every decision of the Licensing Authority or of a District Licensing Agency, and
 
 <details><summary>Amendment history</summary>
 
-- Section 115: substituted, on 1 April 2006, by [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 115: replaced, on 1 April 2006, by [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -2284,7 +2284,7 @@ No person is to be appointed as a manager of any licensed premises for the purpo
 
 <details><summary>Amendment history</summary>
 
-- Section 116: substituted, on 1 April 2006, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 116: replaced, on 1 April 2006, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -2300,7 +2300,7 @@ No person is to be appointed as a manager of any licensed premises for the purpo
 
 <details><summary>Amendment history</summary>
 
-- Section 117: substituted, on 1 April 2006, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 117: replaced, on 1 April 2006, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 117(3): amended, on 1 April 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 
 </details>
@@ -2318,7 +2318,7 @@ No person is to be appointed as a manager of any licensed premises for the purpo
 
 <details><summary>Amendment history</summary>
 
-- Section 117A: substituted, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 117A: replaced, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 
 </details>
 
@@ -2361,10 +2361,10 @@ No person is to be appointed as a manager of any licensed premises for the purpo
 <details><summary>Amendment history</summary>
 
 - Section 119(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 119(2): substituted, on 1 April 2000, by [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 119(3): substituted, on 1 April 2000, by [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 119(4): added, on 1 April 2000, by [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 119(5): added, on 1 April 2000, by [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 119(2): replaced, on 1 April 2000, by [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 119(3): replaced, on 1 April 2000, by [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 119(4): inserted, on 1 April 2000, by [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 119(5): inserted, on 1 April 2000, by [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -2383,7 +2383,7 @@ No person is to be appointed as a manager of any licensed premises for the purpo
 
 <details><summary>Amendment history</summary>
 
-- Section 120: substituted, on 1 April 2000, by [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 120: replaced, on 1 April 2000, by [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -2410,8 +2410,8 @@ No person is to be appointed as a manager of any licensed premises for the purpo
 
 <details><summary>Amendment history</summary>
 
-- Section 121: substituted, on 1 April 2000, by [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 121(1): substituted, on 1 April 2006, by [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 121: replaced, on 1 April 2000, by [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 121(1): replaced, on 1 April 2006, by [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -2468,10 +2468,10 @@ No person is to be appointed as a manager of any licensed premises for the purpo
 <details><summary>Amendment history</summary>
 
 - Section 124(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Sections 124(2): substituted, on 1 April 2000, by [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Sections 124(3): substituted, on 1 April 2000, by [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Sections 124(4): added, on 1 April 2000, by [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Sections 124(5): added, on 1 April 2000, by [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Sections 124(2): replaced, on 1 April 2000, by [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Sections 124(3): replaced, on 1 April 2000, by [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Sections 124(4): inserted, on 1 April 2000, by [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Sections 124(5): inserted, on 1 April 2000, by [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -2537,8 +2537,8 @@ In considering any application for the renewal of a manager's certificate, the L
 
 <details><summary>Amendment history</summary>
 
-- Section 127(3): added, on 6 April 2004, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 127(4): added, on 6 April 2004, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 127(3): inserted, on 6 April 2004, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 127(4): inserted, on 6 April 2004, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 
 </details>
 
@@ -2587,7 +2587,7 @@ In considering any application for the renewal of a manager's certificate, the L
 
 <details><summary>Amendment history</summary>
 
-- Section 130(1): substituted, on 1 April 2000, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 130(1): replaced, on 1 April 2000, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 130(1A): inserted, on 1 April 2000, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 130(1A)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 130(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -2640,7 +2640,7 @@ In considering any application for the renewal of a manager's certificate, the L
 <details><summary>Amendment history</summary>
 
 - Section 131A: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 131A heading: substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 131A heading: replaced, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 131A(1): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 131A(2): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
@@ -2887,7 +2887,7 @@ To avoid doubt, an offence committed under [Part 5](https://github.com/joshmcart
 
 <details><summary>Amendment history</summary>
 
-- Section 136A: inserted, on 20 December 2010, by [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) of the  Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123).
+- Section 136A: inserted, on 20 December 2010, by [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) of the Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123).
 
 </details>
 
@@ -2996,7 +2996,7 @@ provided that the High Court may in its discretion rehear the whole or any part 
 - (c) the question of law to be resolved; and
 - (d) the grounds of the appeal, which grounds shall be specified with such reasonable particularity as to give full advice to both the court and the other parties of the issues involved.
 
-(5) The Secretary of the Licensing Authority shall, as soon as is practicable after receiving a copy of the notice of appeal, send a copy of the whole of the determination appealed from to the Registrar of the High Court .
+(5) The Secretary of the Licensing Authority shall, as soon as is practicable after receiving a copy of the notice of appeal, send a copy of the whole of the determination appealed from to the Registrar of the High Court.
 
 <details><summary>Amendment history</summary>
 
@@ -3058,7 +3058,7 @@ The High Court may dismiss any appeal under [section 139](#DLM166307)—
 
 #### 144 Appeal in respect of additional points of law
 
-(1) Where any party to an appeal under [section 139](#DLM166307) other than the appellant wishes to contend at the hearing of the appeal that the determination appealed from is erroneous in point of law other than those set out in the notice of appeal, that party shall, within 20 working days after the date of the service on that party of a copy of the notice of appeal, lodge a notice to that effect with the Registrar of the High Court .
+(1) Where any party to an appeal under [section 139](#DLM166307) other than the appellant wishes to contend at the hearing of the appeal that the determination appealed from is erroneous in point of law other than those set out in the notice of appeal, that party shall, within 20 working days after the date of the service on that party of a copy of the notice of appeal, lodge a notice to that effect with the Registrar of the High Court.
 
 (2) The provisions of [section 139](#DLM166307), subsections (2) to (4) of [section 140](#DLM166308), and [sections 142](#DLM166313), [143](#DLM166315), [145](#DLM166318), and [146](#DLM166319) shall apply, with such modifications as may be necessary, to any notice lodged under this section as if it were a notice of appeal.
 
@@ -3078,7 +3078,7 @@ The High Court or a Judge of the High Court may, on the application of the appel
 
 #### 146 Date of hearing
 
-When any party to the appeal notifies the Registrar of the High Court —
+When any party to the appeal notifies the Registrar of the High Court—
 
 - (a) that the notice of appeal has been served on all parties to the proceedings; and
 - (b) either—
@@ -3106,7 +3106,7 @@ the appeal shall be, in all respects, ready for hearing and the Registrar shall 
 
 <details><summary>Amendment history</summary>
 
-- Section 147: substituted, on 2 September 1996, by section 9(1) of the Sale of Liquor Amendment Act 1996 (1996 No 143).
+- Section 147: replaced, on 2 September 1996, by section 9(1) of the Sale of Liquor Amendment Act 1996 (1996 No 143).
 
 </details>
 
@@ -3324,7 +3324,7 @@ Subsections (1) and (2) of [section 155](#DLM166343) do not apply to the supply 
 
 <details><summary>Amendment history</summary>
 
-- Section 157: substituted, on 1 December 1999, by [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 157: replaced, on 1 December 1999, by [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -3395,7 +3395,7 @@ Subsections (1) and (2) of [section 155](#DLM166343) do not apply to the supply 
   - (ii) cleaning, repairing, maintaining, altering, or restocking the area or any equipment in the area; or
   - (iii) removing or replacing any such equipment; or
   - (iv) stocktaking; or
-  - (v) checking or removing cash; or
+  - (v) checking or removing cash.
 - (b) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
@@ -3430,7 +3430,7 @@ Subsections (1) and (2) of [section 155](#DLM166343) do not apply to the supply 
 - Section 162(2): repealed, on 1 December 1999, by [section 90(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 162(3): repealed, on 1 December 1999, by [section 90(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 162(4): repealed, on 1 December 1999, by [section 90(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 162(5): added, on 6 April 2004, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 162(5): inserted, on 6 April 2004, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 162(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3533,13 +3533,13 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 <details><summary>Amendment history</summary>
 
-- Section 163(1): substituted, on 1 December 1999, by [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 163(1): replaced, on 1 December 1999, by [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 163(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 163(2): substituted, on 1 December 1999, by [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 163(2): replaced, on 1 December 1999, by [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 163(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 163(3)(c): repealed, on 1 December 1999, by [section 92(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 163(3)(d): added, on 1 December 1999, by [section 92(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 163(4): added, on 6 April 2004, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 163(3)(d): inserted, on 1 December 1999, by [section 92(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 163(4): inserted, on 6 April 2004, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 163(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3586,7 +3586,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 - Section 165(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 165(1): amended, on 1 December 1999, by [section 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 165(2): added, on 1 December 1999, by [section 94(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 165(2): inserted, on 1 December 1999, by [section 94(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -3615,7 +3615,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 - Section 166(1): amended, on 1 December 1999, by [section 95(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 166(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 166(2): amended, on 1 December 1999, by [section 95(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 166(4): added, on 1 December 1999, by [section 95(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 166(4): inserted, on 1 December 1999, by [section 95(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -3637,7 +3637,7 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 - Section 167(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 167(1): amended, on 1 December 1999, by [section 96(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 167(2): added, on 1 December 1999, by [section 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 167(2): inserted, on 1 December 1999, by [section 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -3705,8 +3705,8 @@ All infringement fees paid in respect of infringement offences must be paid into
 - Section 170(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 170(1): amended, on 1 December 1999, by [section 99(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 170(2)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 170(2)(d)(iv): substituted, on 1 December 1999, by [section 99(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 170(2)(e): added, on 1 December 1999, by [section 99(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 170(2)(d)(iv): replaced, on 1 December 1999, by [section 99(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 170(2)(e): inserted, on 1 December 1999, by [section 99(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -3811,7 +3811,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 - Section 174(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 174(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 174(3): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 174(4): substituted, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 174(4): replaced, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 174(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 174(6): amended, on 1 December 1999, by [section 104(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 174(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -3850,7 +3850,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 - Section 175(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 175(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 175(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 175(4): substituted, on 2 September 1996, by section 10 of the Sale of Liquor Amendment Act 1996 (1996 No 143).
+- Section 175(4): replaced, on 2 September 1996, by section 10 of the Sale of Liquor Amendment Act 1996 (1996 No 143).
 - Section 175(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 175(4): amended, on 1 December 1999, by [section 105(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 175(4)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -4117,7 +4117,7 @@ The members of a licensing trust shall be elected by the residents of the trust 
 
 <details><summary>Amendment history</summary>
 
-- Section 192: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 192: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -4150,7 +4150,7 @@ The members of a licensing trust shall be elected by the residents of the trust 
 
 <details><summary>Amendment history</summary>
 
-- Section 194: substituted, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
+- Section 194: replaced, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
 
 </details>
 
@@ -4250,11 +4250,11 @@ If on the day appointed for the first or any subsequent election of members of a
 
 <details><summary>Amendment history</summary>
 
-- Section 200(1)(a): substituted, on 1 July 1991, by section 4 of the Sale of Liquor Amendment Act 1991 (1991 No 52).
+- Section 200(1)(a): replaced, on 1 July 1991, by section 4 of the Sale of Liquor Amendment Act 1991 (1991 No 52).
 - Section 200(1)(b): repealed, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
 - Section 200(1)(c): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 200(1)(d): amended, on 1 January 2002, by [section 68](../2001/96-human-rights-amendment-act-2001.md#DLM122575) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 200(1)(e): substituted, on 10 September 2008, by [section 17(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404060) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 200(1)(e): replaced, on 10 September 2008, by [section 17(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404060) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 200(1A): inserted, on 1 July 1994, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/61-sale-of-liquor-amendment-act-1994.md) of the Sale of Liquor Amendment Act 1994 (1994 No 61).
 - Section 200(1A): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 200(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -4279,7 +4279,7 @@ If on the day appointed for the first or any subsequent election of members of a
 
 <details><summary>Amendment history</summary>
 
-- Section 201(2): added, on 10 September 2008, by [section 17(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404060) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 201(2): inserted, on 10 September 2008, by [section 17(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404060) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
 
@@ -4353,7 +4353,7 @@ A licensing trust shall cause books to be provided and kept, and true and regula
 
 <a id="DLM166698"></a>
 
-#### 207 Yearly statement of financial position and statements
+#### 207 Yearly balance sheet and statements
 
 (1) On or before 30 June in each year, a licensing trust must prepare—
 
@@ -4371,18 +4371,15 @@ A licensing trust shall cause books to be provided and kept, and true and regula
 
 (2) Every licensing trust is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
-(3) The yearly statement of financial position, statement of financial performance, and statements, when duly audited, shall be open for public inspection.
+(3) The yearly balance sheet, profit and loss account, and statements, when duly audited, shall be open for public inspection.
 
 (4) A licensing trust shall, at least once in each year, publish in a newspaper or newspapers circulating in the trust district a summary of the audited accounts, together with a list of all the grants made during the financial year pursuant to [section 189](#DLM166662).
 
 <details><summary>Amendment history</summary>
 
-- Section 207 heading: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 207(1): substituted, on 1 April 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 207(1): replaced, on 1 April 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 207(1A): inserted, on 1 April 2005, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 207(2): substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
-- Section 207(3): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 207(3): amended, on 1 October 1997, pursuant to [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 207(2): replaced, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
@@ -4415,7 +4412,7 @@ A licensing trust has the power to enter into any compromise or arrangement with
 
 <details><summary>Amendment history</summary>
 
-- Section 208: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/119-sale-of-liquor-amendment-act-1993.md) of the Sale of Liquor Amendment Act 1993 (1993 No 119).
+- Section 208: replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/119-sale-of-liquor-amendment-act-1993.md) of the Sale of Liquor Amendment Act 1993 (1993 No 119).
 
 </details>
 
@@ -4498,7 +4495,7 @@ there shall be a general election of all the members of the trust on a day to be
 
 <details><summary>Amendment history</summary>
 
-- Section 212: substituted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/119-sale-of-liquor-amendment-act-1993.md) of the Sale of Liquor Amendment Act 1993 (1993 No 119).
+- Section 212: replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/119-sale-of-liquor-amendment-act-1993.md) of the Sale of Liquor Amendment Act 1993 (1993 No 119).
 
 </details>
 
@@ -4510,7 +4507,7 @@ Where the High Court puts a licensing trust into liquidation, any net surplus, w
 
 <details><summary>Amendment history</summary>
 
-- Section 213: substituted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/119-sale-of-liquor-amendment-act-1993.md) of the Sale of Liquor Amendment Act 1993 (1993 No 119).
+- Section 213: replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/119-sale-of-liquor-amendment-act-1993.md) of the Sale of Liquor Amendment Act 1993 (1993 No 119).
 
 </details>
 
@@ -4556,7 +4553,7 @@ Unless and until the competition proposal is carried in respect of any licensing
 - (c) no licence shall be granted in respect of any premises outside the trust district, or in respect of any conveyance operated in whole or in part outside the trust district, to—
   - (i) the licensing trust; or
   - (ii) any person on behalf of the licensing trust or in respect of any premises or conveyance in which the licensing trust has any estate or interest; or
-  - (iii) any company registered under the Companies Act 1955 in which the licensing trust holds any of the equity share capital (within the meaning of section 158(5) of that Act); or
+  - (iii) *\[Repealed\]*
   - (iiia) any company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) in which the licensing trust holds any of the issued shares (other than shares that carry no right to participate beyond a specified amount in the distribution of either profits or capital); or
   - (iiib) any company in which the licensing trust has the power to appoint any director; or
   - (iv) any trustee or trustees of a trust in respect of which the licensing trust has the power to appoint any trustee; or
@@ -4565,7 +4562,7 @@ Unless and until the competition proposal is carried in respect of any licensing
 
 <details><summary>Amendment history</summary>
 
-- Section 216(c)(iii): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 216(c)(iii): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 216(c)(iiia): inserted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 216(c)(iiib): inserted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
@@ -5053,14 +5050,16 @@ The following persons are not capable of being elected or of holding office as a
   - (i) who has not obtained a final order of discharge; or
   - (ii) whose order of discharge has been suspended for a term not yet expired or is subject to a condition not yet fulfilled:
 - (b) a person who has been convicted within the last 3 years of a criminal offence punishable by imprisonment:
-- (c) a person who would be subject to an order under section 189 of the Companies Act 1955 (as in force immediately before the commencement of the Companies Amendment Act 1993) but for the repeal of that section:
-- (d) a person to whom an order made under section 199L of the Companies Act 1955 applies (or would apply but for the repeal of that Act) or to whom an order made under [section 383](../1993/105-companies-act-1993.md#DLM323252) of the Companies Act 1993 applies:
+- (c) *\[Repealed\]*
+- (d) a person to whom an order made under [section 383](../1993/105-companies-act-1993.md#DLM323252) of the Companies Act 1993 applies:
 - (e) *\[Repealed\]*
 - (f) any person who is the subject of an order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
 <details><summary>Amendment history</summary>
 
 - Section 219W: inserted, on 1 October 2004, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 219W(c): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 219W(d): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 219W(e): repealed, on 10 September 2008, by [section 17(5)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404060) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
@@ -5346,7 +5345,7 @@ An extract of any register or record kept by the Secretary of the Licensing Auth
 
 <details><summary>Amendment history</summary>
 
-- Section 225: substituted, on 2 September 1996, by section 11 of the Sale of Liquor Amendment Act 1996 (1996 No 143).
+- Section 225: replaced, on 2 September 1996, by section 11 of the Sale of Liquor Amendment Act 1996 (1996 No 143).
 - Section 225(5): amended, on 1 December 1999, by [section 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
@@ -5399,7 +5398,7 @@ If the Secretary of the Licensing Authority or the District Licensing Agency is 
 
 <details><summary>Amendment history</summary>
 
-- Section 226: substituted, on 1 April 2000, by [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 226: replaced, on 1 April 2000, by [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -5466,10 +5465,10 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Section 229(aa): substituted, on 6 April 2004, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 229(aa): replaced, on 6 April 2004, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 229(ab): inserted, on 6 April 2004, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 229(ea): inserted, on 1 September 1999, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Section 229(eb): substituted, on 6 April 2004, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 229(eb): replaced, on 6 April 2004, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 - Section 229(ec): inserted, on 1 September 1999, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 229(ed): inserted, on 1 September 1999, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 229(ee): inserted, on 1 September 1999, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
@@ -5644,7 +5643,7 @@ shall continue to apply notwithstanding the passing of this Act, and shall be in
 
 <details><summary>Amendment history</summary>
 
-- Section 242(8): added, on 1 April 2000, by [section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 242(8): inserted, on 1 April 2000, by [section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 </details>
 
@@ -6643,50 +6642,23 @@ Constituted by clause 2 of the Wiri Licensing Trust Constitution Notice 1969 (*G
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Sale of Liquor Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sale of Liquor Act 1989 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 418(1), (2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985)
 
@@ -6703,8 +6675,6 @@ Disability (United Nations Convention on the Rights of Persons with Disabilities
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Evidence Act 2006 (2006 No 69): section 216
-
-[Sale of Liquor Amendment Act 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/69-sale-of-liquor-amendment-act-2005.md) (2005 No 69)
 
 [Sale of Liquor Amendment Act 1999 Commencement Order 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/26-sale-of-liquor-amendment-act-1999-commencement-order-2005.md) (SR 2005/26)
 
@@ -6728,8 +6698,6 @@ Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.
 
 Human Rights Amendment Act 2001 (2001 No 96): [sections 68](../2001/96-human-rights-amendment-act-2001.md#DLM122575), [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
 
-[Sale of Liquor Amendment Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/79-sale-of-liquor-amendment-act-2001.md) (2001 No 79)
-
 Local Electoral Act 2001 (2001 No 35): [section 151](../2001/35-local-electoral-act-2001.md#DLM95330)
 
 Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
@@ -6737,8 +6705,6 @@ Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-200
 [Sale of Liquor Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) (1999 No 92)
 
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
-
-Financial Reporting Amendment Act 1997 (1997 No 17): [section 6](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
 
 Sale of Liquor Amendment Act 1996 (1996 No 143)
 
