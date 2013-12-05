@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 28 April 1986
 
@@ -231,14 +231,14 @@ and **supply** as a noun, **supplied**, and **supplier** have corresponding mean
 
 (7) For the purposes of this Act, any 2 bodies corporate are to be treated as **interconnected** if—
 
-- (a) one of them is a body corporate of which the other is a subsidiary (within the meaning of sections 158 and 158A of the Companies Act 1955 or [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993, as the case may be); or
-- (b) both of them are subsidiaries (within the meaning of those sections) of the same body corporate; or
+- (a) one of them is a body corporate of which the other is a subsidiary (within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993); or
+- (b) both of them are subsidiaries (within the meaning of that section) of the same body corporate; or
 - (ba) both of them are entities referred to by any of the paragraphs (other than paragraph (e)) of the definition of transferor in [section 2(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993; or
 - (c) both of them are interconnected with bodies corporate that, in accordance with paragraph (a) or paragraph (b), are interconnected—
 
 and **interconnected bodies corporate** has a corresponding meaning.
 
-(7A) For the purposes of subsection (7)(a) and (b), no body corporate shall be regarded as a subsidiary (within the meaning of sections 158 and 158A of the Companies Act 1955 or [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993, as the case may be) of the Crown.
+(7A) For the purposes of subsection (7)(a) and (b), no body corporate may be regarded as a subsidiary (within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993) of the Crown.
 
 (8) For the purposes of this Act—
 
@@ -278,11 +278,10 @@ and **interconnected bodies corporate** has a corresponding meaning.
 - Section 2(1A): inserted, on 1 January 1991, by [section 2(5)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 2(1A): amended, on 26 May 2001, by [section 9(2)](../2001/32-commerce-amendment-act-2001.md#DLM92240) of the Commerce Amendment Act 2001 (2001 No 32).
 - Section 2(7): substituted, on 1 January 1991, by [section 2(6)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
-- Section 2(7)(a): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 2(7)(b): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(7)(a): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(7)(b): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(7)(ba): inserted, on 1 January 2001, by [section 107(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2(7A): inserted, on 9 December 1994, by section 2(1) of the Commerce Amendment Act 1994 (1994 No 135).
-- Section 2(7A): amended, on 1 January 2001, by [section 107(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(7A): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -7982,6 +7981,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
 [Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2013](../../../secondary-legislation/pco-drafted/2013/145-commerce-part-4-regulationgas-pipeline-services-order-2013.md#DLM5141105) (SR 2013/145)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
@@ -8023,8 +8024,6 @@ New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 107](ht
 Commerce Amendment Act 1996 (1996 No 113)
 
 Copyright Act 1994 (1994 No 143): [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117)
-
-Commerce Amendment Act 1994 (1994 No 135)
 
 Layout Designs Act 1994 (1994 No 116): [section 42(1)](../1994/116-layout-designs-act-1994.md#DLM342184)
 
