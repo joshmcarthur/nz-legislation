@@ -9,13 +9,23 @@ assent: "1993-09-28"
 
 # Companies Act Repeal Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/126-companies-act-repeal-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/126-companies-act-repeal-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/126/en/1997-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/126-companies-act-repeal-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/126-companies-act-repeal-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/126/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 December 2013
 
 **Assent:** 28 September 1993
 
 **Commencement:** see section 1(2)
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
 This Act is administered by the Department of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Companies Act Repeal Act 1993: repealed, on 5 December 2013, by [section 13(a)](../2013/111-companies-amendment-act-2013.md#DLM5620821) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
 
 An Act to repeal the Companies Act 1955
 
@@ -95,3 +105,17 @@ An Act to repeal the Companies Act 1955
 - Schedule: amended, on 1 July 1994, by [section 2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/8-companies-act-repeal-amendment-act-1994.md) to [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/8-companies-act-repeal-amendment-act-1994.md) of the Companies Act Repeal Amendment Act 1994 (1994 No 8) by omitting the items relating to “Companies Amendment Act 1971”, “Companies Amendment Act 1977”, “[Official Information Amendment Act 1987](../1987/8-official-information-amendment-act-1987.md#DLM101320)”, and “Companies Amendment Act 1988”.
 
 </details>
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Companies Act Repeal Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 13(a)](../2013/111-companies-amendment-act-2013.md#DLM5620821)
