@@ -9,9 +9,13 @@ assent: "1939-10-07"
 
 # Statutes Amendment Act 1939
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1939/39-statutes-amendment-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/39-statutes-amendment-act-1939.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1939/39-statutes-amendment-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/39/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1939/39-statutes-amendment-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/39-statutes-amendment-act-1939.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1939/39-statutes-amendment-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/39/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 December 2013
 
 **Assent:** 7 October 1939
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 An Act to amend certain Acts of the General Assembly of New Zealand.
 
@@ -50,7 +54,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 <details><summary>Amendment history</summary>
 
 - Subsections (1) and (2) were repealed, as from 1 November 1950, by section 160(1) Royal New Zealand Air Force Act 1950 (1950 No 40).
-- Subsection (3) was impliedly repealed, as from 1 February 1982, by section [51(2)](../1981/113-summary-offences-act-1981.md#DLM53759) Summary Offences Act 1981 (1981 No 113).
+- Subsection (3) was impliedly repealed, as from 1 February 1982, by [section 51(2)](../1981/113-summary-offences-act-1981.md#DLM53759) Summary Offences Act 1981 (1981 No 113).
 - Subsection (4) was impliedly repealed, as from 8 November 1974, by section 2(1) Military Decorations and Distinctive Badges Amendment Act 1974 (1974 No 105).
 
 </details>
@@ -99,7 +103,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was repealed, as from 1 May 2002, by section [192(1)](../1999/126-personal-property-securities-act-1999.md#DLM47640) Personal Property Securities Act 1999 (1999 No 126). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115713) [Personal Property Securities Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115708) (SR 2002/60).
+- Section 6 was repealed, as from 1 May 2002, by [section 192(1)](../1999/126-personal-property-securities-act-1999.md#DLM47640) Personal Property Securities Act 1999 (1999 No 126). *See* [clause 2](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115713) [Personal Property Securities Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md#DLM115708) (SR 2002/60).
 
 </details>
 
@@ -160,7 +164,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 <details><summary>Amendment history</summary>
 
 - Sections 9 - 12 were repealed, as from 1 January 1957, by section 474(1) Companies Act 1955 (1955 No 63).
-- The reference to “two hundred dollars” was substituted, as from 10 July 1967, for a reference to “one hundred pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The reference to “two hundred dollars” was substituted, as from 10 July 1967, for a reference to “one hundred pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -216,7 +220,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Section 14 was repealed, as from 1 January 1953, by section [23(1)](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265898) Deaths by Accidents Compensation Act 1952 (1952 No 35)
+- Section 14 was repealed, as from 1 January 1953, by [section 23(1)](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265898) Deaths by Accidents Compensation Act 1952 (1952 No 35)
 
 </details>
 
@@ -264,8 +268,8 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Section 17 was repealed, as from 15 October 1965, by section [204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) Education Act 1964 (1964 No 135).
-- The reference to “Maori” was substituted, as from 27 November 1947, for a reference to “Native” pursuant to section [2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59).
+- Section 17 was repealed, as from 15 October 1965, by [section 204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) Education Act 1964 (1964 No 135).
+- The reference to “Maori” was substituted, as from 27 November 1947, for a reference to “Native” pursuant to [section 2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59).
 
 </details>
 
@@ -277,7 +281,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <a id="DLM228280"></a>
 
-#### 18 This section and next three sections to form part of [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
+#### 18 This section and next three sections to form part of Evidence Act 1908
 
 <details><summary>Amendment history</summary>
 
@@ -294,7 +298,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 <details><summary>Amendment history</summary>
 
 - Sections 18 to 20 were repealed, as from 1 January 1981, by section 28 Evidence Amendment Act (No 2) 1980.
-- The reference to “fifty cents” was substituted, as from 10 July 1967, for a reference to “five shillings” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The reference to “fifty cents” was substituted, as from 10 July 1967, for a reference to “five shillings” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -318,7 +322,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was repealed, as from 1 April 1958, by section [32(1)](../1957/88-oaths-and-declarations-act-1957.md#DLM316164) Oaths and Declarations Act 1957.
+- Section 21 was repealed, as from 1 April 1958, by [section 32(1)](../1957/88-oaths-and-declarations-act-1957.md#DLM316164) Oaths and Declarations Act 1957.
 
 </details>
 
@@ -334,7 +338,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 22 and 23 were repealed, as from 26 October 1955, by section [16(1)](../1955/88-family-protection-act-1955.md#DLM292025) Family Protection Act 1955 (1955 No 88).
+- Sections 22 and 23 were repealed, as from 26 October 1955, by [section 16(1)](../1955/88-family-protection-act-1955.md#DLM292025) Family Protection Act 1955 (1955 No 88).
 
 </details>
 
@@ -346,7 +350,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 22 and 23 were repealed, as from 26 October 1955, by section [16(1)](../1955/88-family-protection-act-1955.md#DLM292025) Family Protection Act 1955 (1955 No 88).
+- Sections 22 and 23 were repealed, as from 26 October 1955, by [section 16(1)](../1955/88-family-protection-act-1955.md#DLM292025) Family Protection Act 1955 (1955 No 88).
 
 </details>
 
@@ -362,7 +366,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 24 to 29 were repealed, as from 1 January 1950, by section [73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
+- Sections 24 to 29 were repealed, as from 1 January 1950, by [section 73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
 
 </details>
 
@@ -374,7 +378,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 24 to 29 were repealed, as from 1 January 1950, by section [73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
+- Sections 24 to 29 were repealed, as from 1 January 1950, by [section 73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
 
 </details>
 
@@ -386,7 +390,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 24 to 29 were repealed, as from 1 January 1950, by section [73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
+- Sections 24 to 29 were repealed, as from 1 January 1950, by [section 73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
 
 </details>
 
@@ -398,7 +402,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 24 to 29 were repealed, as from 1 January 1950, by section [73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
+- Sections 24 to 29 were repealed, as from 1 January 1950, by [section 73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
 
 </details>
 
@@ -410,7 +414,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 24 to 29 were repealed, as from 1 January 1950, by section [73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
+- Sections 24 to 29 were repealed, as from 1 January 1950, by [section 73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
 
 </details>
 
@@ -422,7 +426,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 24 to 29 were repealed, as from 1 January 1950, by section [73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
+- Sections 24 to 29 were repealed, as from 1 January 1950, by [section 73(1)](../1949/19-forests-act-1949.md#DLM257423) Forests Act 1949 (1949 No 19).
 
 </details>
 
@@ -470,7 +474,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Section 32 was repealed, as from 1 January 1956, by section [68(1)](../1955/108-impounding-act-1955.md#DLM294252) Impounding Act 1955 (1955 No 108).
+- Section 32 was repealed, as from 1 January 1956, by [section 68(1)](../1955/108-impounding-act-1955.md#DLM294252) Impounding Act 1955 (1955 No 108).
 
 </details>
 
@@ -486,26 +490,25 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 (1) This section shall be read together with and deemed part of the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) (in this section referred to as the principal Act).
 
-(2) Notwithstanding anything to the contrary in section [4](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144446) of the principal Act, a society shall not be registered under the principal Act unless it is shown to the satisfaction of the Registrar—
+(2) Notwithstanding anything to the contrary in [section 4](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144446) of the principal Act, a society shall not be registered under the principal Act unless it is shown to the satisfaction of the Registrar—
 
 - (a) That the society is a *bona fide* co-operative society; or
 - (b) That, in view of the fact that the business of the society is being, or is intended to be, conducted—
   - (i) Mainly for the purpose of improving the conditions of living, or otherwise promoting the social well-being, of members of the working classes; or
   - (ii) Otherwise for the benefit of the community,—
 
-  there are special reasons why the society should be registered under the principal Act rather than as a company under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+  there are special reasons why the society should be registered under the principal Act rather than as a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 (3) In this section the term **co-operative society** does not include a society which carries on, or intends to carry on, business with the object of making profits mainly for the payment of interest, dividends, or bonuses on money invested or deposited with, or lent to, the society or any other person.
 
 (4) Where it is shown to the satisfaction of the Registrar that a society is a *bona fide* co-operative society the name by which that society may be registered under the principal Act may include the word “co-operative”.
 
-(5) If a society so registered has its registration cancelled, or if the Registrar notifies any such society that, in his opinion, it has ceased to be a *bona fide* co-operative society, subsection [(4)](#DLM228617) of this section shall cease to apply to it.
+(5) If a society so registered has its registration cancelled, or if the Registrar notifies any such society that, in his opinion, it has ceased to be a *bona fide* co-operative society, subsection (4) of this section shall cease to apply to it.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 22 October 2003, by section [4(2)](../2003/78-industrial-and-provident-societies-amendment-act-2003.md#DLM217097) Industrial and Provident Societies Amendment Act 2003 (2003 No 78) by substituting the words “section 4 of the principal Act” for the words “section 2 of the Industrial and Provident Societies Amendment Act 1923”.
-- In subsection (2)(b) the reference to the Companies Act 1955 was substituted, as from 1 January 1957, for a reference to the Companies Act 1933 pursuant to section 474(1) Companies Act 1955 (1955 No 63).
-- Subsection (2)(b) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words “or the Companies Act 1993”.
+- Subsection (2) was amended, as from 22 October 2003, by [section 4(2)](../2003/78-industrial-and-provident-societies-amendment-act-2003.md#DLM217097) Industrial and Provident Societies Amendment Act 2003 (2003 No 78) by substituting the words “section 4 of the principal Act” for the words “section 2 of the Industrial and Provident Societies Amendment Act 1923”.
+- Section 33(2)(b): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Subsections (4) and (5) were inserted, as from 27 October 1965, by section 2 Industrial and Provident Societies Amendment Act 1965 (1965 No 89).
 
 </details>
@@ -520,7 +523,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Section 34 was repealed, as from 27 October 1955, by section [30(1)](../1955/93-adoption-act-1955.md#DLM293343) Adoption Act 1955 (1955 No 93).
+- Section 34 was repealed, as from 27 October 1955, by [section 30(1)](../1955/93-adoption-act-1955.md#DLM293343) Adoption Act 1955 (1955 No 93).
 
 </details>
 
@@ -536,7 +539,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 35-38 were impliedly repealed, as from 1 May 1982, by section [37](../1981/23-juries-act-1981.md#DLM44849) Juries Act 1981 (1981 No 23).
+- Sections 35-38 were impliedly repealed, as from 1 May 1982, by [section 37](../1981/23-juries-act-1981.md#DLM44849) Juries Act 1981 (1981 No 23).
 
 </details>
 
@@ -548,7 +551,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 35-38 were impliedly repealed, as from 1 May 1982, by section [37](../1981/23-juries-act-1981.md#DLM44849) Juries Act 1981 (1981 No 23).
+- Sections 35-38 were impliedly repealed, as from 1 May 1982, by [section 37](../1981/23-juries-act-1981.md#DLM44849) Juries Act 1981 (1981 No 23).
 
 </details>
 
@@ -560,8 +563,8 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 35-38 were impliedly repealed, as from 1 May 1982, by section [37](../1981/23-juries-act-1981.md#DLM44849) Juries Act 1981 (1981 No 23).
-- The reference to the “High Court” was substituted, as from 1 April 1980, for a reference to the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Sections 35-38 were impliedly repealed, as from 1 May 1982, by [section 37](../1981/23-juries-act-1981.md#DLM44849) Juries Act 1981 (1981 No 23).
+- The reference to the “High Court” was substituted, as from 1 April 1980, for a reference to the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -573,7 +576,7 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Sections 35-38 were impliedly repealed, as from 1 May 1982, by section [37](../1981/23-juries-act-1981.md#DLM44849) Juries Act 1981 (1981 No 23).
+- Sections 35-38 were impliedly repealed, as from 1 May 1982, by [section 37](../1981/23-juries-act-1981.md#DLM44849) Juries Act 1981 (1981 No 23).
 
 </details>
 
@@ -621,8 +624,8 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- Section 41 was repealed, as from 1 April 1956, by section [67(1)](../1955/92-marriage-act-1955.md#DLM292636) Marriage Act 1955 (1955 No 92).
-- The reference to “Maori” was substituted, as from 27 November 1947, for a reference to “Native” pursuant to section [2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59).
+- Section 41 was repealed, as from 1 April 1956, by [section 67(1)](../1955/92-marriage-act-1955.md#DLM292636) Marriage Act 1955 (1955 No 92).
+- The reference to “Maori” was substituted, as from 27 November 1947, for a reference to “Native” pursuant to [section 2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59).
 
 </details>
 
@@ -740,9 +743,9 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <details><summary>Amendment history</summary>
 
-- The words “Supreme Court” were substituted, as from 1 December 1961, for the words “Court of Review” pursuant to section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/91-mortgagors-and-lessees-rehabilitation-amendment-act-1961.md) Mortgagors and Lessees Rehabilitation Amendment Act 1961 (1961 No 91). These words were in turn substituted, as from 1 April 1980, by the words “High Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Subsection (2) was amended, as from 27 November 1947, by section [45](../1947/60-statutes-amendment-act-1947.md#DLM246609) Statutes Amendment Act 1947 (1947 No 60) by substituting the words “on an application made not later than the 31st day of December 1949” for the words “on the application of”.
-- Subsection (2) was further amended, as from 21 October 1949, by section [36(1)](../1949/51-statutes-amendment-act-1949.md#DLM260516) Statutes Amendment Act 1949 (1949 No 51) by substituting the words “on an application made not later than the 31st day of December 1950 by” for the words “on an application made not later than the 31st day of December 1949 by”.
+- The words “Supreme Court” were substituted, as from 1 December 1961, for the words “Court of Review” pursuant to [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/91-mortgagors-and-lessees-rehabilitation-amendment-act-1961.md) Mortgagors and Lessees Rehabilitation Amendment Act 1961 (1961 No 91). These words were in turn substituted, as from 1 April 1980, by the words “High Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Subsection (2) was amended, as from 27 November 1947, by [section 45](../1947/60-statutes-amendment-act-1947.md#DLM246609) Statutes Amendment Act 1947 (1947 No 60) by substituting the words “on an application made not later than the 31st day of December 1949” for the words “on the application of”.
+- Subsection (2) was further amended, as from 21 October 1949, by [section 36(1)](../1949/51-statutes-amendment-act-1949.md#DLM260516) Statutes Amendment Act 1949 (1949 No 51) by substituting the words “on an application made not later than the 31st day of December 1950 by” for the words “on an application made not later than the 31st day of December 1949 by”.
 
 </details>
 
@@ -752,9 +755,9 @@ This Act may be cited as the Statutes Amendment Act 1939.
 
 <a id="DLM228668"></a>
 
-#### 50 Certain applications under [National Expenditure Adjustment Act 1932](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/8-national-expenditure-adjustment-act-1932.md), not to be referred to Adjustment Commissions
+#### 50 Certain applications under National Expenditure Adjustment Act 1932, not to be referred to Adjustment Commissions
 
-Section [forty](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/8-national-expenditure-adjustment-act-1932.md) of the [National Expenditure Adjustment Act 1932](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/8-national-expenditure-adjustment-act-1932.md), is hereby repealed.
+[Section forty](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/8-national-expenditure-adjustment-act-1932.md) of the [National Expenditure Adjustment Act 1932](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/8-national-expenditure-adjustment-act-1932.md), is hereby repealed.
 
 <a id="DLM228669"></a>
 
@@ -786,7 +789,7 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 
 <details><summary>Amendment history</summary>
 
-- Section 53 was repealed, as from 26 August 1943, by section 23(4) Statutes Amendment Act 1943 (1943 No 20).
+- Section 53 was repealed, as from 26 August 1943, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1943/20-statutes-amendment-act-1943.md) Statutes Amendment Act 1943 (1943 No 20).
 
 </details>
 
@@ -818,7 +821,7 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 
 <details><summary>Amendment history</summary>
 
-- Section 55 was impliedly repealed, as from 1 April 1993, by section [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 55 was impliedly repealed, as from 1 April 1993, by [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) Health and Safety in Employment Act 1992 (1992 No 96).
 
 </details>
 
@@ -834,7 +837,7 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 
 <details><summary>Amendment history</summary>
 
-- Sections 56-59 were impliedly repealed, as from 1 February 1982, by section [51(2)](../1981/113-summary-offences-act-1981.md#DLM53759) Summary Offences Act 1981 (1981 No 113).
+- Sections 56-59 were impliedly repealed, as from 1 February 1982, by [section 51(2)](../1981/113-summary-offences-act-1981.md#DLM53759) Summary Offences Act 1981 (1981 No 113).
 
 </details>
 
@@ -846,8 +849,8 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 
 <details><summary>Amendment history</summary>
 
-- Sections 56-59 were impliedly repealed, as from 1 February 1982, by section [51(2)](../1981/113-summary-offences-act-1981.md#DLM53759) Summary Offences Act 1981 (1981 No 113).
-- The reference to “one hundred dollars” was substituted, as from 10 July 1967, for a reference to “fifty pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Sections 56-59 were impliedly repealed, as from 1 February 1982, by [section 51(2)](../1981/113-summary-offences-act-1981.md#DLM53759) Summary Offences Act 1981 (1981 No 113).
+- The reference to “one hundred dollars” was substituted, as from 10 July 1967, for a reference to “fifty pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -859,7 +862,7 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 
 <details><summary>Amendment history</summary>
 
-- Sections 56-59 were impliedly repealed, as from 1 February 1982, by section [51(2)](../1981/113-summary-offences-act-1981.md#DLM53759) Summary Offences Act 1981 (1981 No 113).
+- Sections 56-59 were impliedly repealed, as from 1 February 1982, by [section 51(2)](../1981/113-summary-offences-act-1981.md#DLM53759) Summary Offences Act 1981 (1981 No 113).
 
 </details>
 
@@ -871,8 +874,8 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 
 <details><summary>Amendment history</summary>
 
-- Sections 56-59 were impliedly repealed, as from 1 February 1982, by section [51(2)](../1981/113-summary-offences-act-1981.md#DLM53759) Summary Offences Act 1981 (1981 No 113).
-- The reference to “forty dollars” and “twenty dollars” was substituted, as from 10 July 1967, for a reference to “twenty pounds”, and “ten pounds” pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Sections 56-59 were impliedly repealed, as from 1 February 1982, by [section 51(2)](../1981/113-summary-offences-act-1981.md#DLM53759) Summary Offences Act 1981 (1981 No 113).
+- The reference to “forty dollars” and “twenty dollars” was substituted, as from 10 July 1967, for a reference to “twenty pounds”, and “ten pounds” pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -888,7 +891,7 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 
 <details><summary>Amendment history</summary>
 
-- Sections 60-64 were impliedly repealed, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
+- Sections 60-64 were impliedly repealed, as from 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
 
 </details>
 
@@ -900,7 +903,7 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 
 <details><summary>Amendment history</summary>
 
-- Sections 60-64 were impliedly repealed, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
+- Sections 60-64 were impliedly repealed, as from 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
 
 </details>
 
@@ -912,7 +915,7 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 
 <details><summary>Amendment history</summary>
 
-- Sections 60-64 were impliedly repealed, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
+- Sections 60-64 were impliedly repealed, as from 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
 
 </details>
 
@@ -924,8 +927,8 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 
 <details><summary>Amendment history</summary>
 
-- Sections 60-64 were impliedly repealed, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
-- The reference to the “High Court” was substituted, as from 1 April 1980, for a reference to the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Sections 60-64 were impliedly repealed, as from 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
+- The reference to the “High Court” was substituted, as from 1 April 1980, for a reference to the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -937,7 +940,7 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 
 <details><summary>Amendment history</summary>
 
-- Sections 60-64 were impliedly repealed, as from 1 February 1982, by section [248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
+- Sections 60-64 were impliedly repealed, as from 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) Public Works Act 1981 (1981 No 35).
 
 </details>
 
@@ -986,7 +989,7 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 <details><summary>Amendment history</summary>
 
 - Section 67 was repealed, as from 23 November 1951, by section 7 Shorthand Reporter's Amendment Act 1951 (1951 No 16).
-- The words “District Court” and “District Court Judge” were substituted for the words “Magistrates Court” and “Magistrate”, as from 1 April 1980, pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- The words “District Court” and “District Court Judge” were substituted for the words “Magistrates Court” and “Magistrate”, as from 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -1039,3 +1042,17 @@ Section eighteen of the New Zealand Centennial Act 1938, is hereby amended by in
 </details>
 
 *\[Repealed\]*
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Statutes Amendment Act 1939 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
