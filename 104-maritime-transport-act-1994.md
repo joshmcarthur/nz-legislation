@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 17 November 1994
 
@@ -7194,7 +7194,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) a New Zealand citizen; or
 - (b) a person who is ordinarily resident in New Zealand; or
-- (c) a company registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+- (c) a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
 **radioactive waste or other radioactive matter** means any waste or other matter containing any radioactive material within the meaning of the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md)
 
@@ -7207,6 +7207,7 @@ In this Part, unless the context otherwise requires,—
 - Section 257 **dumping**: substituted, on 9 June 1999, by [section 27](../1999/68-maritime-transport-amendment-act-1999.md#DLM30580) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 257 **incinerated at sea**: inserted, on 9 June 1999, by [section 27](../1999/68-maritime-transport-amendment-act-1999.md#DLM30580) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 257 **incineration**: repealed, on 9 June 1999, by [section 27](../1999/68-maritime-transport-amendment-act-1999.md#DLM30580) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 257 **New Zealand marine incineration facility** paragraph (c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -14258,6 +14259,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 [Maritime Transport Amendment Act 2013](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698442) (2013 No 84)
 
