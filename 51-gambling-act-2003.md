@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2013-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 September 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 18 September 2003
 
@@ -2628,7 +2628,7 @@ On request from a territorial authority, the Secretary must provide—
 
 **generally accepted accounting practice** means—
 
-- (a) relevant  financial reporting standards; and
+- (a) relevant financial reporting standards; and
 - (b) in relation to matters for which no provision is made in financial reporting standards and that are not subject to any applicable rule of law, accounting policies that—
   - (i) are appropriate to the corporate society; and
   - (ii) have authoritative support within the accounting profession in New Zealand.
@@ -5830,11 +5830,20 @@ On receipt of any determination of a distribution committee or the Minister unde
 
 #### 286 Bank accounts
 
-(1) For the purposes of this subpart and subpart 2, the Secretary may open at any bank 1 or more accounts under the names that the Secretary thinks fit.
+(1) For the purposes of this subpart and [subpart 2](#DLM209728), the Secretary may open at any bank 1 or more accounts under the names that the Secretary thinks fit.
 
-(2) The accounts may be operated only by cheque signed by any 2 officers of the Department who are authorised by the Secretary for the purpose.
+(2) The accounts may be operated by any 2 officers of the Department who are authorised by the Secretary for the purpose.
+
+(3) Cash may not be withdrawn from an account referred to in subsections (1) and (2).
 
 1977 No 84 s 116U
+
+<details><summary>Amendment history</summary>
+
+- Section 286(2): amended, on 5 December 2013, by [section 4(1)](../2013/118-gambling-amendment-act-2013.md#DLM5622307) of the Gambling Amendment Act 2013 (2013 No 118).
+- Section 286(3): inserted, on 5 December 2013, by [section 4(2)](../2013/118-gambling-amendment-act-2013.md#DLM5622307) of the Gambling Amendment Act 2013 (2013 No 118).
+
+</details>
 
 <a id="DLM210210"></a>
 
@@ -6495,12 +6504,6 @@ If a person is convicted under [section 301(1)](#DLM210235) or [section 302(1)](
 - (b) if made on or after 1 July in any year, expire on 31 December in the following year except in so far as they are expressly confirmed by Act of Parliament passed before the end of that following year.
 
 (5) The expiry of regulations under subsection (4) does not affect the validity of an act done pursuant to, or in accordance with, the regulations before the date on which the regulations expire.
-
-2014-06-30
-
-[Gambling (Problem Gambling Levy) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/190-gambling-problem-gambling-levy-regulations-2013.md)
-
-These regulations deemed expired on 30 June 2014 unless confirmed prior to that date.
 
 <a id="DLM210258"></a>
 
@@ -8870,6 +8873,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Gambling Amendment Act 2013](../2013/118-gambling-amendment-act-2013.md#DLM5622300) (2013 No 118)
 
 [Gambling (Gambling Harm Reduction) Amendment Act 2013](../2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md#DLM3224800) (2013 No 71)
 
