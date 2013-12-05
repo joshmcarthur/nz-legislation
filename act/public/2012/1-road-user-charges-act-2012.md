@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 20 February 2012
 
@@ -188,7 +188,7 @@ The purpose of this Act is to—
 
 **owner** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
-**permit** means a permit issued by a road controlling authority under section 5 of Part 1 of the VDAM Rule 2002
+**permit** means a permit issued by a road controlling authority under section 5 of Part 1 of the VDAM Rule 2002 for a RUC vehicle that exceeds the mass limits prescribed in section 4 of that rule
 
 **petrol**—
 
@@ -281,6 +281,12 @@ The purpose of this Act is to—
 **working day** means a day of the week except a Saturday, Sunday, or a public holiday (as specified in the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386)).
 
 (2) For the purposes of this Act, a trailer (whether attached to another motor vehicle or not) must be treated as a separate RUC vehicle, except for the purpose of issuing an additional licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **permit**: amended, on 5 December 2013, by [section 4](../2013/130-road-user-charges-amendment-act-2013.md#DLM5624208) of the Road User Charges Amendment Act 2013 (2013 No 130).
+
+</details>
 
 <a id="DLM3394951"></a>
 
@@ -408,7 +414,7 @@ The Agency must—
 (4) An additional licence specified in subsection (2)(b) must—
 
 - (a) cover the difference between—
-  - (i) the RUC vehicle's maximum allowable mass under section 4.5(1) of Part 1 of the VDAM Rule 2002; and
+  - (i) the maximum allowable mass under section 4.5(1) of Part 1 of the VDAM Rule 2002 for the RUC vehicle and any trailers towed by the RUC vehicle; and
   - (ii) the maximum mass specified in the permit under which the RUC vehicle is operating; and
 - (b) contain the information prescribed by regulations made under [section 89](#DLM3758337) and be displayed in accordance with regulations made under that section.
 
@@ -418,6 +424,12 @@ The Agency must—
 
 - (a) in the case of an individual, to a fine not exceeding $3,000:
 - (b) in the case of a body corporate, to a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(4)(a)(i): replaced, on 5 December 2013, by [section 5](../2013/130-road-user-charges-amendment-act-2013.md#DLM5624210) of the Road User Charges Amendment Act 2013 (2013 No 130).
+
+</details>
 
 ### Other offences relating to distance recorders
 
@@ -1721,12 +1733,6 @@ In this subpart,—
 
 1977 No 124 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)
 
-2014-01-01
-
-[Road User Charges (Rates) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/135-road-user-charges-rates-regulations-2013.md)
-
-This regulation deemed expired on the close of 31 December 2013 unless confirmed prior to that date
-
 <a id="DLM3395072"></a>
 
 #### 86 Licence for heavy RUC vehicle invalid 1 month after road user charges rate increased
@@ -2257,6 +2263,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Road User Charges Amendment Act 2013](../2013/130-road-user-charges-amendment-act-2013.md#DLM5624200) (2013 No 130)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
