@@ -9,17 +9,17 @@ assent: "1988-07-28"
 
 # Disputes Tribunals Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 28 July 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -219,7 +219,7 @@ This Act binds the Crown.
 - (a) that person is capable, by reason of that person's personal attributes, knowledge, and experience, of performing the functions of a Referee; and
 - (b) that person has been recommended for appointment or reappointment, as the case may require, in accordance with [section 8](#DLM133632).
 
-(3) Subject to subsection (4), every person appointed as a Referee shall hold office for a term of 3 years and, subject to subsection (2), may, from time to time, be reappointed.
+(3) Subject to subsection (4), every person appointed as a Referee shall hold office for a term not exceeding 5 years and, subject to subsection (2), may, from time to time, be reappointed.
 
 (4) A Referee may at any time be removed from office by the Governor-General for disability affecting the performance of duty, bankruptcy, neglect of duty, inability, or misconduct, proved to the satisfaction of the Governor-General, or may at any time resign the office of Referee by notice in writing addressed to the Minister.
 
@@ -239,6 +239,7 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 <details><summary>Amendment history</summary>
 
+- Section 7(3): amended, on 5 December 2013, by [section 4](../2013/113-disputes-tribunals-amendment-act-2013.md#DLM5621307) of the Disputes Tribunals Amendment Act 2013 (2013 No 113).
 - Section 7(4): amended, on 3 July 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
 - Section 7(6)(b): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -764,12 +765,12 @@ the Tribunal or a Registrar shall, on the application of the applicant's insurer
 
 #### 30 Insurer may abandon rights of subrogation
 
-(1) In any acknowledgement lodged with a Tribunal under [section 29(1)](#DLM133674)  an insurer may, in respect of such sum as is specified in the acknowledgement, abandon the exercise of its rights of subrogation in relation to the cause of action that is the subject of the claim.
+(1) In any acknowledgement lodged with a Tribunal under [section 29(1)](#DLM133674) an insurer may, in respect of such sum as is specified in the acknowledgement, abandon the exercise of its rights of subrogation in relation to the cause of action that is the subject of the claim.
 
 (2) Where, pursuant to subsection (1), an insurer abandons its rights of subrogation in respect of a specified sum,—
 
 - (a) the applicant shall be deemed to have abandoned so much of the applicant's claim as is equal to that specified sum; and
-- (b) the approval of an agreed settlement under [section 18(3)](#DLM133656)  or, as the case may require, an order of the Tribunal under this Act or any other enactment, in relation to the claim, shall operate to discharge from liability in respect of the amount so abandoned—
+- (b) the approval of an agreed settlement under [section 18(3)](#DLM133656) or, as the case may require, an order of the Tribunal under this Act or any other enactment, in relation to the claim, shall operate to discharge from liability in respect of the amount so abandoned—
   - (i) the applicant, so far as the applicant might otherwise be liable to the applicant's insurer for that amount; and
   - (ii) any other person who is a party to that agreed settlement, or against whom the claim and the subsequent order are made, as the case may require.
 
@@ -777,7 +778,7 @@ the Tribunal or a Registrar shall, on the application of the applicant's insurer
 
 #### 31 Applicant to control conduct of case where insurer a party
 
-Where, in any proceedings before a Tribunal, a claim for relief to which [section 28](#DLM133673)  applies is made, the applicant shall, subject to [section 27](#DLM133670) and [sections 32 to 34](#DLM133677), be entitled to control the conduct of the applicant's case, notwithstanding that the applicant's insurer becomes a party to those proceedings pursuant to section 28(4) or (5) or [section 29(3)](#DLM133674).
+Where, in any proceedings before a Tribunal, a claim for relief to which [section 28](#DLM133673) applies is made, the applicant shall, subject to [section 27](#DLM133670) and [sections 32 to 34](#DLM133677), be entitled to control the conduct of the applicant's case, notwithstanding that the applicant's insurer becomes a party to those proceedings pursuant to section 28(4) or (5) or [section 29(3)](#DLM133674).
 
 <a id="DLM133677"></a>
 
@@ -801,7 +802,7 @@ the applicant's insurer shall, subject to this Act, be entitled—
 
 - (a) a claim for relief to which [section 28](#DLM133673) applies is made; and
 - (b) the applicant's insurer becomes a party to those proceedings pursuant to [section 28(4) or (5)](#DLM133673) or [section 29(3)](#DLM133674); and
-- (c) the Tribunal makes an order under [section 19(1)(a)](#DLM133657)  that a party to the proceedings pay money to any other party,—
+- (c) the Tribunal makes an order under [section 19(1)(a)](#DLM133657) that a party to the proceedings pay money to any other party,—
 
 the Tribunal, where the evidence before it enables it to do so, shall indicate in that order what part of that amount relates to loss for which the applicant has not been indemnified by the applicant's insurer.
 
@@ -938,7 +939,7 @@ any person who is, or has been, enrolled as a barrister and solicitor, or who, i
 
 (8) Where a Tribunal appoints any person under [section 27(2)(a)](#DLM133670) or approves any person under subsection (2) or subsection (3) or subsection (5) of this section, the Tribunal may impose in respect of any such appointment or approval such conditions as it considers necessary to ensure that any other party to the proceedings is not substantially disadvantaged by that appointment or approval.
 
-1976 No 35 s 24;  1986 No 120 [s 93](../1986/120-residential-tenancies-act-1986.md#DLM95903)
+1976 No 35 s 24; 1986 No 120 [s 93](../1986/120-residential-tenancies-act-1986.md#DLM95903)
 
 <a id="DLM133689"></a>
 
@@ -1719,50 +1720,23 @@ Motor Vehicle Securities Act 1989
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Disputes Tribunals Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Disputes Tribunals Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Disputes Tribunals Amendment Act 2013](../2013/113-disputes-tribunals-amendment-act-2013.md#DLM5621300) (2013 No 113)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
