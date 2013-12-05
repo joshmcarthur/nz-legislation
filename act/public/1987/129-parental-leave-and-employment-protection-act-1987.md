@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 10 July 1987
 
@@ -71,7 +71,7 @@ The purpose of this Act is to—
 
 **chief executive** means the chief executive of the department
 
-**company** has the same meaning as in the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be; and includes an overseas company within the meaning of the Companies Act 1993
+**company** has the same meaning as in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993; and includes an overseas company within the meaning of that Act
 
 **court** means the Employment Court constituted under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
 
@@ -154,7 +154,7 @@ the provisions of the Schedule shall apply.
 
 - Section 2(1): substituted, on 15 May 1991, by section 2(1) of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 - Section 2(1) **chief executive**: inserted, on 1 July 2002, by [section 7(4)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) **company**: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) **company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **contract of employment**: repealed, on 1 July 2002, by [section 22](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134957) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) **court**: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) **department**: inserted, on 1 July 2002, by [section 7(4)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134912) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
@@ -1961,7 +1961,7 @@ In this Part, unless the context otherwise requires,—
 - (a) for a self-employed person who has been self-employed for at least an average of 10 hours a week over—
   - (i) the 12 months immediately preceding the expected date of delivery (or, in the case of adoption, the date on which the self-employed person assumes the care of the child with a view to adoption), it means one fifty-second of the self-employed person's net income during that period; or
   - (ii) the 6 months immediately preceding the expected date of delivery (or, in the case of adoption, the date on which the self-employed person assumes the care of the child with a view to adoption), it means one twenty-sixth of the self-employed person's net income during that period; but
-- (b) the divisor of 52 or 26 must be reduced by the number of complete weeks during which the self-employed person was not working in a circumstance described in [section 71CB(1A)](#DLM121542).
+- (b) the divisor of 52 or 26 must be reduced by the number of complete weeks during which the self-employed person was not working in a circumstance described in [section 71CB(2)](#DLM121542).
 
 <details><summary>Amendment history</summary>
 
@@ -1974,6 +1974,7 @@ In this Part, unless the context otherwise requires,—
 - Section 71C **ordinary weekly pay**: inserted, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C **parental leave**: substituted, on 1 July 2006, by [section 22(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71C **self-employed person's average weekly earnings**: added, on 1 July 2006, by [section 22(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373260) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71C **self-employed person's average weekly earnings** paragraph (b): amended, on 5 December 2013, by [section 4](../2013/126-parental-leave-and-employment-protection-amendment-act-2013.md#DLM5623607) of the Parental Leave and Employment Protection Amendment Act 2013 (2013 No 126).
 
 </details>
 
@@ -3052,23 +3053,17 @@ For the purposes of [clause 5](#DLM122201), any 2 employers are to be treated as
 
 see section 2
 
-<a id="DLM3890211"></a>
-
 #### 1 Title
 
 (1) This Act is the [Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134349).
 
 (2) In this Act, the Parental Leave and Employment Protection Act 1987 is called “the principal Act”.
 
-<a id="DLM3890212"></a>
-
 #### 2 Commencement
 
 (1) Section 5 comes into force on the day after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on 1 July 2002.
-
-<a id="DLM3890213"></a>
 
 #### 3 Application
 
@@ -3091,15 +3086,11 @@ see section 2
 
 see section 2
 
-<a id="DLM3857865"></a>
-
 #### 1 Title
 
 (1) This Act is the [Parental Leave and Employment Protection Amendment Act 2004](#DLM120103).
 
 (2) In this Act, the Parental Leave and Employment Protection Act 1987 is called “the principal Act”.
-
-<a id="DLM3857868"></a>
 
 #### 2 Commencement
 
@@ -3111,8 +3102,6 @@ see section 2
 
 ## Part 1 Amendments that come into force on 1 December 2004
 
-<a id="DLM3857876"></a>
-
 #### 3 Purpose of this Part
 
 The purpose of this Part is—
@@ -3123,8 +3112,6 @@ The purpose of this Part is—
 - (d) to provide an entitlement to 1 week of unpaid partner's/paternity leave for employees who have worked for their employer for at least an average of 10 hours a week for the immediately preceding 6 months; however these employees are not entitled to extended leave; and
 - (e) to allow extended partner's/paternity leave for the period of parental leave payments for certain employees who have worked for their employer for at least an average of 10 hours a week for the immediately preceding 6 months; and
 - (f) to increase, for the period from 1 December 2004 to 30 November 2005, the duration of parental leave payments from 12 to 13 weeks.
-
-<a id="DLM3857877"></a>
 
 #### 4 Application of this Part
 
@@ -3146,8 +3133,6 @@ The purpose of this Part is—
 
 </details>
 
-<a id="DLM3894000"></a>
-
 #### 23 Giving of notice: transitional provision
 
 (1) This section applies to an employee who is entitled to parental leave as a result of the commencement of this Part and who is unable to give the notice required under—
@@ -3162,16 +3147,12 @@ The purpose of this Part is—
 
 ## Part 2 Amendments that come into force on 1 December 2005
 
-<a id="DLM3857883"></a>
-
 #### 25 Purpose of this Part
 
 The purpose of this Part is to increase, from 1 December 2005,—
 
 - (a) the duration of maternity leave from 13 to 14 weeks for employees who have worked for their employer for at least an average of 10 hours a week for the immediately preceding 6 months; however, these employees are not entitled to extended leave; and
 - (b) the duration of parental leave payments from 13 to 14 weeks.
-
-<a id="DLM3857884"></a>
 
 #### 26 Application of this Part
 
@@ -3198,13 +3179,9 @@ The purpose of this Part is to increase, from 1 December 2005,—
 
 see section 2
 
-<a id="DLM3890200"></a>
-
 #### 1 Title
 
 This Act is the [Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134349).
-
-<a id="DLM3890201"></a>
 
 #### 2 Commencement
 
@@ -3212,11 +3189,7 @@ This Act is the [Parental Leave and Employment Protection (Paid Parental Leave f
 
 (2) The rest of this Act comes into force on 1 July 2006.
 
-<a id="DLM3890206"></a>
-
 ## Part 1 Preliminary provisions
-
-<a id="DLM3890207"></a>
 
 #### 4 Purpose
 
@@ -3227,8 +3200,6 @@ This Act is the [Parental Leave and Employment Protection (Paid Parental Leave f
 - (a) reducing, from 12 months to 6 months, the minimum period before an employee is entitled to a subsequent period of parental leave and a parental leave payment; and
 - (b) adding a power for the department to accept an application for parental leave payments despite an irregularity in the application; and
 - (c) allowing a right of review by the Employment Relations Authority in respect of entitlement to a parental leave payment.
-
-<a id="DLM3890208"></a>
 
 #### 5 Application of this Act
 
@@ -3256,6 +3227,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Parental Leave and Employment Protection Amendment Act 2013](../2013/126-parental-leave-and-employment-protection-amendment-act-2013.md#DLM5623600) (2013 No 126)
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2012 (SR 2012/104): [regulations 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/104-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/104-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md)
@@ -3266,7 +3241,7 @@ Holidays Amendment Act 2010 (2010 No 126): [section 18](../2010/126-holidays-ame
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
-Income Tax Act 2007 (2007 No 97): [sections ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174), [2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+Income Tax Act 2007 (2007 No 97): [sections ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174), [ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373221) (2006 No 20)
 
@@ -3285,8 +3260,6 @@ Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)
 [Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134349) (2002 No 7)
 
 Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-relations-act-2000.md#DLM61487)
-
-Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
 
 Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28)
 
