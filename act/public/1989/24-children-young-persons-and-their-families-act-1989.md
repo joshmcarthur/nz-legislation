@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 27 May 1989
 
@@ -243,6 +243,23 @@ but nothing in this subsection shall—
 - Section 2(3): added, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(4): added, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+
+</details>
+
+<a id="DLM5801106"></a>
+
+#### 2A Transitional and savings provisions relating to amendments to this Act
+
+(1) [Schedule 1AA](#DLM5801132) contains transitional and savings provisions—
+
+- (a) relating to amendments made to this Act on or after the commencement of the [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002); and
+- (b) that affect other provisions of this Act (*see* subsection (2)).
+
+(2) The transitional and savings provisions set out in [Schedule 1AA](#DLM5801132), which relate to amendments made to this Act on or after the commencement of the [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002), have effect for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 5 December 2013, by [section 4](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621008) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
 
 </details>
 
@@ -1583,7 +1600,7 @@ Any fees charged by any counsellor in respect of any counselling carried out pur
 
 <details><summary>Amendment history</summary>
 
-- Section 76: amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 76: amended, on 25 January 2005, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -3336,7 +3353,7 @@ A barrister or solicitor appointed under [section 159](#DLM151084) or [section 1
 
 <details><summary>Amendment history</summary>
 
-- Section 162(1): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 162(1): amended, on 25 January 2005, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163176) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -3392,7 +3409,7 @@ for such purpose as the court may specify.
 
 <details><summary>Amendment history</summary>
 
-- Section 165(1): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 165(1): amended, on 25 January 2005, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163176) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -3983,7 +4000,7 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 
 - Section 199(1): amended, on 1 October 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 199(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
-- Section 199(6): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 199(6): amended, on 25 January 2005, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -5741,7 +5758,13 @@ Nothing in [section 238](#DLM152948) limits the inherent jurisdiction of the Hig
 
 1974 No 72 s 43(11); 1982 No 135 s 10
 
-### Powers under Immigration Act 1987 not affected
+### Powers under Immigration Act 2009 not affected
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 29 November 2010, pursuant to [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
 
 <a id="DLM152967"></a>
 
@@ -7122,7 +7145,6 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 - Section 294: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 294: amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 294(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 294(b): amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 
 </details>
 
@@ -7678,11 +7700,11 @@ Where a court finds a charge against a young person proved, and that young perso
 
 <a id="DLM153483"></a>
 
-#### 302 Application of Injury Prevention, Rehabilitation, and Compensation Act 2001 to young persons performing work under community work order
+#### 302 Application of Accident Compensation Act 2001 to young persons performing work under community work order
 
 When a young person performs any service or does any work for the purposes of a community work order, the following provisions apply:
 
-- (a) if the young person suffers any personal injury for which he or she has cover under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) arising out of and in the course of performing that service or doing that work,—
+- (a) if the young person suffers any personal injury for which he or she has cover under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) arising out of and in the course of performing that service or doing that work,—
   - (i) the personal injury is deemed, for the purposes of [section 97](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101448) of that Act only, to be a work-related personal injury; and
   - (ii) the Crown is liable to pay compensation to which the young person is entitled under that section:
 - (b) the cost of all other entitlements of the young person under that Act must be met from the Earners' Account in the case of a young person who is an earner and from the Non-Earners' Account in all other cases.
@@ -7690,9 +7712,9 @@ When a young person performs any service or does any work for the purposes of a 
 <details><summary>Amendment history</summary>
 
 - Section 302: substituted, on 1 April 2000, by section 9(1) of the Accident Insurance Amendment Act 2000 (2000 No 6).
-- Section 302 heading: amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 302(a): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 302(a)(i): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 302 heading: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 302(a): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 302(a)(i): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 
 </details>
 
@@ -7932,7 +7954,9 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 (2A) If a Youth Court makes an order under subsection (1) in respect of a young person, the court must—
 
-- (a) adjourn the proceedings to a date before two-thirds of the period of the order under subsection (1) will have elapsed and on which it will consider early release; and
+- (a) adjourn the proceedings to a date on which it will consider early release under [section 314](#DLM154012), and that is—
+  - (i) the date on which two-thirds of the period of the order under subsection (1) will have elapsed; or
+  - (ii) if it is not practicable to hold a hearing on that date, a date not more than 7 working days before that date; and
 - (b) make an order under [section 283(k)](#DLM153436) placing that young person under the supervision of the chief executive for a period of not less than 6 months and not more than 12 months.
 
 (3) The order required by subsection (2A)(b) must be made either at the same time as the order made under subsection (1) or after that time but before the earlier of the following:
@@ -7949,6 +7973,7 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 <details><summary>Amendment history</summary>
 
 - Section 311: substituted, on 1 October 2010, by [section 36](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837995) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 311(2A)(a): replaced, on 5 December 2013, by [section 5](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621010) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
 
 </details>
 
@@ -8001,17 +8026,20 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 #### 314 Court must in certain cases release young person from custody before expiry of supervision with residence order
 
-(1) The court must release a young person from the custody of the chief executive pursuant to an order under [section 311](#DLM154005) if the young person has been in that custody for at least two-thirds of the period of that order (as fixed under section 311(1)) and the court is satisfied that during the period that the young person has been in that custody—
+(1) The court must on the date on which under [section 311(2A)(a)](#DLM154005) it will consider early release under this section release a young person from the custody of the chief executive pursuant to an order under [section 311](#DLM154005) if satisfied that during the period that the young person has been in that custody—
 
 - (a) the young person has neither absconded nor committed any further offences; and
 - (b) either the young person's behaviour and compliance with any obligations placed on the young person by the plan prepared under [section 335](#DLM154056) in respect of the order have been satisfactory or any misbehaviour and non-compliance of the young person have been minor; and
 - (c) the young person has complied satisfactorily with any condition of the order that the young person undertake any specified programme or activity.
 
-(2) The chief executive must, as soon as practicable before the expiry of two-thirds of the period of that order, prepare for, and furnish to, the court a report addressing the matters specified in subsection (1)(a) to (c).
+(2) The chief executive must, as soon as practicable before the date on which under [section 311(2A)(a)](#DLM154005) the court will consider early release under this section, prepare for, and furnish to, the court a report addressing the matters specified in subsection (1)(a) to (c).
 
 <details><summary>Amendment history</summary>
 
 - Section 314: substituted, on 1 October 2010, by [section 38](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837997) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 314(1): amended, on 5 December 2013, by [section 6(1)](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621011) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
+- Section 314(1): amended, on 5 December 2013, by [section 6(2)](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621011) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
+- Section 314(2): amended, on 5 December 2013, by [section 6(3)](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621011) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
 
 </details>
 
@@ -8054,7 +8082,15 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 #### 317 When supervision with residence order ceases to have effect
 
-(1) Every order made under [section 311(1)](#DLM154005) shall cease to have effect when the term of the order expires or the young person is sooner released from the custody of the chief executive pursuant to [section 314](#DLM154012).
+(1) Every order made under [section 311(1)](#DLM154005) shall cease to have effect when the order's period elapses or the young person is sooner released from the custody of the chief executive pursuant to [section 314](#DLM154012).
+
+(1A) If the period of an order made under [section 311(1)](#DLM154005) elapses on a day that is a non-release day, the expiry of the order must for all purposes be treated as occurring instead on the nearest preceding day that is not a non-release day.
+
+(1B) **Non-release day**, in subsection (1A), means a day that is—
+
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, or Waitangi Day; or
+- (b) a day in the period commencing with 25 December in a year and ending with 15 January in the following year; or
+- (c) in respect of release from a particular place, the anniversary day of the region in which that place is situated.
 
 (2) Where an order made under [section 311(1)](#DLM154005) expires or is cancelled pursuant to [section 316](#DLM154016), custody of the young person shall revert to the person having custody of the young person immediately before the order was made.
 
@@ -8062,7 +8098,10 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 317(1): amended, on 5 December 2013, by [section 7(1)](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621012) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
 - Section 317(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 317(1A): inserted, on 5 December 2013, by [section 7(2)](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621012) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
+- Section 317(1B): inserted, on 5 December 2013, by [section 7(2)](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621012) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
 
 </details>
 
@@ -8305,7 +8344,7 @@ that youth advocate shall, if the young person agrees, be entitled to represent 
 
 <details><summary>Amendment history</summary>
 
-- Section 325(1): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 325(1): amended, on 25 January 2005, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -8848,11 +8887,12 @@ Any parent or guardian or other person having the care of a young person may app
 
 (2) Notice of any application or direction under subsection (1) shall be given by the Registrar to the principal manager of the department for the area in which the court is situated.
 
-(3) Where a direction is given under subsection (1) in respect of any order, the term of the order shall cease to run from the date of the direction.
+(3) Where a direction is given under subsection (1) in respect of any order, the period of the order shall cease to run from the date of the direction.
 
 <details><summary>Amendment history</summary>
 
 - Section 356(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 356(3): amended, on 5 December 2013, by [section 8](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621014) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
 
 </details>
 
@@ -11451,6 +11491,33 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 *\[Repealed\]*
 
+<a id="DLM5801132"></a>
+
+## Schedule 1AA Transitional and savings provisions relating to amendments to this Act
+
+[s 2A](#DLM5801106)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 5 December 2013, by [section 9](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621015) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
+
+</details>
+
+<a id="DLM5801133"></a>
+
+#### 1 Application of sections 311, 314, and 317 (supervision with residence orders: early release from custody)
+
+[Sections 311](#DLM154005), [314](#DLM154012), and [317](#DLM154018), as those sections are amended by the [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002), apply to a supervision with residence order under section 311(1)—
+
+- (a) made, and that has not expired, before that Act's commencement; or
+- (b) made after that Act's commencement.
+
+<a id="DLM5801134"></a>
+
+#### 2 Adjournment date of pre-commencement supervision with residence orders
+
+[Section 314](#DLM154012) as amended by the [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002) applies to an order specified in clause (1)(a) as if the adjournment date under section 311(2A)(a) (as in force before that Act's commencement) were the adjournment date under [section 311(2A)(a)](#DLM154005) (as in force after that commencement).
+
 <a id="DLM155340"></a>
 
 ## Schedule 1 Provisions applied to Youth Courts and to proceedings in such courts
@@ -11720,6 +11787,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002) (2013 No 110)
+
 Bail Amendment Act 2013 (2013 No 66): [section 41](../2013/66-bail-amendment-act-2013.md#DLM4454301)
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 109](../2013/53-psychoactive-substances-act-2013.md#DLM5043147)
@@ -11758,8 +11827,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
-Land Transport Management Amendment Act 2004 (2004 No 97): [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838)
-
 Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-children-act-2004.md#DLM317988)
 
 Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
@@ -11784,7 +11851,7 @@ Sentencing Act 2002 (2002 No 9): [sections 163](../2002/9-sentencing-act-2002.md
 
 Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905)
 
-Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117)
+Accident Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117)
 
 [Children, Young Persons, and Their Families Amendment Act 2001](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85908) (2001 No 3)
 
@@ -11808,8 +11875,6 @@ District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/
 
 Guardianship Amendment Act 1998 (1998 No 48): section 8
 
-District Courts Amendment Act 1996 (1996 No 119): section 3(4)
-
 Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112)
 
 Medical Practitioners Act 1995 (1995 No 95): section 143(1)
@@ -11832,4 +11897,4 @@ Social Welfare (Transitional Provisions) Act 1990 (1990 No 26): [sections 33(2)(
 
 Children, Young Persons, and Their Families Amendment Act 1989 (1989 No 70)
 
-Public Finance Act 1989 (1989 No 44): [section 65R(3)](44-public-finance-act-1989.md#DLM162942)
+Public Finance Act 1989 (1989 No 44): [section 83(7)](44-public-finance-act-1989.md#DLM163167)
