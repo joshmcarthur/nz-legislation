@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2013
+**Version as at:** 5 December 2013
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -1569,9 +1569,12 @@ This Part uses and defines the following key terms:
   - (i) occurred after the decision to decline the earlier claim (whether before or after 1 July 2005); and
   - (ii) arises out of the circumstances on which the earlier claim was based.
 
+(5) To avoid doubt, a claim for cover for personal injury caused by medical misadventure before 1 July 2005 that is lodged for the first time on or after 1 July 2005 must be determined under the relevant provisions in force on or after 1 July 2005 (that is, it is to be determined as if it were a treatment injury).
+
 <details><summary>Amendment history</summary>
 
 - Section 34: substituted, on 1 July 2005, by [section 13](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347084) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 34(5): inserted, on 5 December 2013, by [section 4](../2013/105-accident-compensation-amendment-act-no-2-2013.md#DLM5265201) of the Accident Compensation Amendment Act (No 2) 2013 (2013 No 105).
 
 </details>
 
@@ -5321,7 +5324,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 - (a) motor vehicles:
 - (b) registered owners of motor vehicles:
-- (c) persons who hold trade licences under [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+- (c) persons who hold trade plates under [section 262(3)](../1998/110-land-transport-act-1998.md#DLM3705507) of the Land Transport Act 1998.
 
 (3) Subsection (2) does not limit subsection (1).
 
@@ -5332,7 +5335,8 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 - Section 216(1)(b): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 216(1)(c): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 216(1)(d): added, on 1 July 2003, by [section 7](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198337) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
-- Section 216(2): added, on 3 March 2010, pursuant to [section 26](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417540) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 216(2): added, on 3 March 2010, by [section 26](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417540) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 216(2)(c): amended, on 5 December 2013, by [section 5](../2013/105-accident-compensation-amendment-act-no-2-2013.md#DLM4607209) of the Accident Compensation Amendment Act (No 2) 2013 (2013 No 105).
 - Section 216(3): added, on 3 March 2010, by [section 26](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417540) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
@@ -5341,7 +5345,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 #### 217 Collection of levies
 
-(1) The levies payable under [section 214(1)](#DLM102821) or (2) are payable on application for a motor vehicle licence under [section 244](../1998/110-land-transport-act-1998.md#DLM3701424) of the Land Transport Act 1998 or on application for a trade plate under [section 262](../1998/110-land-transport-act-1998.md#DLM3705507) of that Act (as the case may require) or in any other prescribed manner.
+(1) The levies payable under [section 214(1) or (2)](#DLM102821) are payable on application for a motor vehicle licence under [section 244](../1998/110-land-transport-act-1998.md#DLM3701424) of the Land Transport Act 1998 or on application for a trade plate under [section 262](../1998/110-land-transport-act-1998.md#DLM3705507) of that Act (as the case may require) or in any other prescribed manner.
 
 (2) The levy payable under [section 213(2)(c)](#DLM102817) on any fuel is payable—
 
@@ -6379,7 +6383,7 @@ Except as otherwise specified in this Act or as required by virtue of any delega
 
 #### 264 Money expended or received for injury prevention to be managed through Accounts
 
-All money received by the Corporation for injury prevention purposes under [section 263(3)(b)](#DLM103143) and (c), and the expenditure of any money under section 263, must be allocated and managed through the Account or Accounts maintained and operated by the Corporation under [section 166](#DLM101864) in respect of which a reduction in levy rates or expenditure is expected.
+All money received by the Corporation for injury prevention purposes under [section 263(3)(b) and (c)](#DLM103143), and the expenditure of any money under section 263, must be allocated and managed through the Account or Accounts maintained and operated by the Corporation under [section 166](#DLM101864) in respect of which a reduction in levy rates or expenditure is expected.
 
 <a id="DLM103145"></a>
 
@@ -7758,6 +7762,8 @@ A person who commits an offence against this Act or any regulations made under i
 - (d) prescribing the conditions that must be met, and the matters that must be taken into account:
 - (e) prescribing the persons to whom those payments may be made.
 
+(1A) Regulations made under subsection (1) may also prescribe the costs and payments that the Corporation is liable to pay or contribute to in relation to the transport, by ambulance, of the body of a person who has died at the scene of an accident (in which case subsection (1) applies with all necessary modifications).
+
 (2) The Minister must not make any recommendation under subsection (1) without first consulting the persons or organisations the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
 (3) Without limiting the matters that may be prescribed by regulations, regulations made under subsection (1) may—
@@ -7777,6 +7783,12 @@ A person who commits an offence against this Act or any regulations made under i
   - (vi) the responsibilities of the person in relation to their own rehabilitation:
   - (vii) the geographic location in which the person lives:
 - (c) provide that the Corporation is to make payments only if specified service thresholds have been exceeded.
+
+<details><summary>Amendment history</summary>
+
+- Section 325(1A): inserted, on 5 December 2013, by [section 6](../2013/105-accident-compensation-amendment-act-no-2-2013.md#DLM5265202) of the Accident Compensation Amendment Act (No 2) 2013 (2013 No 105).
+
+</details>
 
 <a id="DLM103491"></a>
 
@@ -8380,6 +8392,14 @@ This Part does not apply to claims for cover or entitlement in respect of person
 
 - (a) the claimant would have had cover under this Act, had the injury occurred on or after 1 April 2002; and
 - (b) the claimant would have had cover under the Act that was in force at the time that the person suffered the injury.
+
+(3) This section is subject to [section 34](#DLM100945).
+
+<details><summary>Amendment history</summary>
+
+- Section 360(3): inserted, on 5 December 2013, by [section 7](../2013/105-accident-compensation-amendment-act-no-2-2013.md#DLM5265203) of the Accident Compensation Amendment Act (No 2) 2013 (2013 No 105).
+
+</details>
 
 <a id="DLM104165"></a>
 
@@ -10634,7 +10654,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 #### 53 Election for purposes of clause 52
 
-(1) A claimant must make an election under [clause 52(5)](#DLM105404) or (8) within the period that is the later of the following:
+(1) A claimant must make an election under [clause 52(5) or (8)](#DLM105404) within the period that is the later of the following:
 
 - (a) within 1 month before the date on which the election would take effect; or
 - (b) within 1 month after the claimant has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or a District Court, whichever is applicable in the claimant's case.
@@ -11206,7 +11226,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 #### 73 Election for purposes of clause 72
 
-(1) The other dependant must make an election under [clause 72(5)](#DLM105448) or (8) within the period that is the latest of the following:
+(1) The other dependant must make an election under [clause 72(5) or (8)](#DLM105448) within the period that is the latest of the following:
 
 - (a) within 1 month before the date on which the election would take effect; or
 - (b) within 1 month after the other dependant has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or a District Court, whichever is applicable in the other dependant's case; or
@@ -11387,9 +11407,8 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 [s 21(2)](#DLM100693)
 
-|  |  |
-| --- | --- |
 | **Section** |  |
+| --- | --- |
 | [128B(1)](../1961/43-crimes-act-1961.md#DLM329064) | Sexual violation |
 | [129(1)](../1961/43-crimes-act-1961.md#DLM329070) | Attempted sexual violation |
 | [129(2)](../1961/43-crimes-act-1961.md#DLM329070) | Assault with intent to commit sexual violation |
@@ -11724,9 +11743,7 @@ For the purposes of this schedule, **combined tax and earner-related payment**, 
 
 [s 269](#DLM103161)
 
-<a id="DLM2708929"></a>
-
-##### Members
+### Members
 
 <details><summary>Amendment history</summary>
 
@@ -11806,11 +11823,7 @@ For the purposes of this schedule, **combined tax and earner-related payment**, 
 
 *\[Repealed\]*
 
-<a id="DLM2708930"></a>
-
-##### Meetings of Board
-
-*\[Repealed\]*
+### Meetings of Board
 
 <details><summary>Amendment history</summary>
 
@@ -11926,9 +11939,7 @@ For the purposes of this schedule, **combined tax and earner-related payment**, 
 
 *\[Repealed\]*
 
-<a id="DLM2708931"></a>
-
-##### Documents
+### Documents
 
 <details><summary>Amendment history</summary>
 
@@ -11948,9 +11959,7 @@ For the purposes of this schedule, **combined tax and earner-related payment**, 
 
 *\[Repealed\]*
 
-<a id="DLM2708932"></a>
-
-##### Employment
+### Employment
 
 <a id="DLM106180"></a>
 
@@ -12056,9 +12065,7 @@ The Corporation must ensure that all employees maintain proper standards of inte
 
 *\[Repealed\]*
 
-<a id="DLM2708933"></a>
-
-##### Delegations
+### Delegations
 
 <a id="DLM106197"></a>
 
@@ -12084,241 +12091,241 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 <a id="DLM106301"></a>
 
-###### Administration Act 1969 (1969 No 52)
+#### Administration Act 1969 (1969 No 52)
 
 *Amendment(s) incorporated in the [Act(s)](../1969/52-administration-act-1969.md#DLM393030).*
 
 <a id="DLM106302"></a>
 
-###### Armed Forces Discipline Act 1971 (1971 No 53)
+#### Armed Forces Discipline Act 1971 (1971 No 53)
 
 *Amendment(s) incorporated in the [Act(s)](../1971/53-armed-forces-discipline-act-1971.md#DLM403873).*
 
 <a id="DLM106303"></a>
 
-###### Carriage by Air Act 1967 (1967 No 151)
+#### Carriage by Air Act 1967 (1967 No 151)
 
 *Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM106304"></a>
 
-###### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
+#### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
 *Amendment(s) incorporated in the [Act(s)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153483).*
 
 <a id="DLM106305"></a>
 
-###### Civil Defence Act 1983 (1983 No 46)
+#### Civil Defence Act 1983 (1983 No 46)
 
 *Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM106306"></a>
 
-###### Corporations (Investigation and Management) Act 1989 (1989 No 11)
+#### Corporations (Investigation and Management) Act 1989 (1989 No 11)
 
 *Amendment(s) incorporated in the [Act(s)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144996).*
 
 <a id="DLM2708934"></a>
 
-###### Criminal Justice Act 1985 (1985 No 120)
+#### Criminal Justice Act 1985 (1985 No 120)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)*.
 
 <a id="DLM106310"></a>
 
-###### Customs and Excise Act 1996 (1996 No 27)
+#### Customs and Excise Act 1996 (1996 No 27)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).*
 
 <a id="DLM106312"></a>
 
-###### Deaths by Accident Compensation Act 1952 (1952 No 35)
+#### Deaths by Accident Compensation Act 1952 (1952 No 35)
 
 *Amendment(s) incorporated in the [Act(s)](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265858).*
 
 <a id="DLM106313"></a>
 
-###### Disabled Persons Community Welfare Act 1975 (1975 No 122)
+#### Disabled Persons Community Welfare Act 1975 (1975 No 122)
 
 *Amendment(s) incorporated in the [Act(s)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437001).*
 
 <a id="DLM106314"></a>
 
-###### Disputes Tribunals Act 1988 (1988 No 110)
+#### Disputes Tribunals Act 1988 (1988 No 110)
 
 *Amendment(s) incorporated in the [Act(s)](../1988/110-disputes-tribunals-act-1988.md#DLM134112).*
 
 <a id="DLM106315"></a>
 
-###### District Courts Act 1947 (1947 No 16)
+#### District Courts Act 1947 (1947 No 16)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).*
 
 <a id="DLM106316"></a>
 
-###### Employment Relations Act 2000 (2000 No 24)
+#### Employment Relations Act 2000 (2000 No 24)
 
 *Amendment(s) incorporated in the [Act(s)](../2000/24-employment-relations-act-2000.md#DLM59960).*
 
 <a id="DLM106317"></a>
 
-###### Fair Trading Act 1986 (1986 No 121)
+#### Fair Trading Act 1986 (1986 No 121)
 
 *Amendment(s) incorporated in the [Act(s)](../1986/121-fair-trading-act-1986.md#DLM97304).*
 
 <a id="DLM106318"></a>
 
-###### Family Proceedings Act 1980 (1980 No 94)
+#### Family Proceedings Act 1980 (1980 No 94)
 
 *Amendment(s) incorporated in the [Act(s)](../1980/94-family-proceedings-act-1980.md#DLM39728).*
 
 <a id="DLM106319"></a>
 
-###### Financial Reporting Act 1993 (1993 No 106)
+#### Financial Reporting Act 1993 (1993 No 106)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).*
 
 <a id="DLM106320"></a>
 
-###### Fire Service Act 1975 (1975 No 42)
+#### Fire Service Act 1975 (1975 No 42)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md).*
 
 <a id="DLM106321"></a>
 
-###### Forest and Rural Fires Act 1977 (1977 No 52)
+#### Forest and Rural Fires Act 1977 (1977 No 52)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md).*
 
 <a id="DLM106322"></a>
 
-###### Health and Disability Commissioner Act 1994 (1994 No 88)
+#### Health and Disability Commissioner Act 1994 (1994 No 88)
 
 *Amendment(s) incorporated in the [Act(s)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334112).*
 
 <a id="DLM106323"></a>
 
-###### Health and Disability Services Act 1993 (1993 No 22)
+#### Health and Disability Services Act 1993 (1993 No 22)
 
 *Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM106325"></a>
 
-###### Health and Safety in Employment Act 1992 (1992 No 96)
+#### Health and Safety in Employment Act 1992 (1992 No 96)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).*
 
 <a id="DLM2708935"></a>
 
-###### Holidays Act 1981 (1981 No 15)
+#### Holidays Act 1981 (1981 No 15)
 
 *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM106340"></a>
 
-###### Housing Restructuring Act 1992 (1992 No 76)
+#### Housing Restructuring Act 1992 (1992 No 76)
 
 *Amendment(s) incorporated in the [Act(s)](../1992/76-housing-restructuring-act-1992.md#DLM269821).*
 
 <a id="DLM106345"></a>
 
-###### Human Rights Act 1993 (1993 No 82)
+#### Human Rights Act 1993 (1993 No 82)
 
 *Amendment(s) incorporated in the [Act(s)](../1993/82-human-rights-act-1993.md#DLM304475).*
 
 <a id="DLM106346"></a>
 
-###### Insolvency Act 1967 (1967 No 54)
+#### Insolvency Act 1967 (1967 No 54)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).*
 
 <a id="DLM106347"></a>
 
-###### Judicature Act 1908 (1908 No 9)
+#### Judicature Act 1908 (1908 No 9)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).*
 
 <a id="DLM106348"></a>
 
-###### Maritime Transport Act 1994 (1994 No 104)
+#### Maritime Transport Act 1994 (1994 No 104)
 
 *Amendment(s) incorporated in the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM336205).*
 
 <a id="DLM2708936"></a>
 
-###### Medical Practitioners Act 1995 (1995 No 95)
+#### Medical Practitioners Act 1995 (1995 No 95)
 
 *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM106351"></a>
 
-###### Minors' Contracts Act 1969 (1969 No 41)
+#### Minors' Contracts Act 1969 (1969 No 41)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).*
 
 <a id="DLM2708937"></a>
 
-###### Penal Institutions Act 1954 (1954 No 51)
+#### Penal Institutions Act 1954 (1954 No 51)
 
 *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM106354"></a>
 
-###### Privacy Act 1993 (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
 
 <a id="DLM2708938"></a>
 
-###### Public Bodies Contracts Act 1959 (1959 No 98)
+#### Public Bodies Contracts Act 1959 (1959 No 98)
 
 *Amendment(s) incorporated in the [Act(s)](../1959/98-public-bodies-contracts-act-1959.md#DLM324284)*.
 
 <a id="DLM106358"></a>
 
-###### Sharemilking Agreements Act 1937 (1937 No 37)
+#### Sharemilking Agreements Act 1937 (1937 No 37)
 
 *Amendment(s) incorporated in the [Act(s)](../1937/37-share-milking-agreements-act-1937.md#DLM222520).*
 
 <a id="DLM106359"></a>
 
-###### Social Security Act 1964 (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).*
 
 <a id="DLM2708939"></a>
 
-###### Social Welfare (Transitional Provisions) Act 1990 (1990 No 26)
+#### Social Welfare (Transitional Provisions) Act 1990 (1990 No 26)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)*.
 
 <a id="DLM106369"></a>
 
-###### Statutory Land Charges Registration Act 1928 (1928 No 18)
+#### Statutory Land Charges Registration Act 1928 (1928 No 18)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md).*
 
 <a id="DLM106370"></a>
 
-###### Summary Proceedings Act 1957 (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
 *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM311866).*
 
 <a id="DLM106371"></a>
 
-###### Te Ture Whenua Maori Act 1993 (1993 No 4)
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 *Amendment(s) incorporated in the [Act(s)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290975).*
 
 <a id="DLM106372"></a>
 
-###### Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6)
+#### Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md).*
 
 <a id="DLM106373"></a>
 
-###### Trustee Companies Act 1967 (1967 No 35)
+#### Trustee Companies Act 1967 (1967 No 35)
 
 *Amendment(s) incorporated in the [Act(s)](../1967/35-trustee-companies-act-1967.md#DLM381446).*
 
@@ -12328,13 +12335,13 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 <a id="DLM106375"></a>
 
-###### District Courts Rules 1992 (SR 1992/109)
+#### District Courts Rules 1992 (SR 1992/109)
 
 *Amendment(s) incorporated in the [rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).*
 
 <a id="DLM106376"></a>
 
-###### Health Entitlement Cards Regulations 1993 (SR 1993/169)
+#### Health Entitlement Cards Regulations 1993 (SR 1993/169)
 
 *Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM177247).*
 
@@ -12346,19 +12353,19 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 <a id="DLM106378"></a>
 
-###### Goods and Services Tax Act 1985 (1985 No 141)
+#### Goods and Services Tax Act 1985 (1985 No 141)
 
 *Amendment(s) incorporated in the [Act(s)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877).*
 
 <a id="DLM2708940"></a>
 
-###### Income Tax Act 1994 (1994 No 164)
+#### Income Tax Act 1994 (1994 No 164)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md)*.
 
 <a id="DLM106381"></a>
 
-###### Tax Administration Act 1994 (1994 No 166)
+#### Tax Administration Act 1994 (1994 No 166)
 
 *Amendment(s) incorporated in the [Act(s)](../1994/166-tax-administration-act-1994.md#DLM348353).*
 
@@ -12370,51 +12377,51 @@ Despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of 
 
 <a id="DLM106393"></a>
 
-###### Accident Compensation (Increased Amounts) Order 1992 (SR 1992/112)
+#### Accident Compensation (Increased Amounts) Order 1992 (SR 1992/112)
 
 <a id="DLM106394"></a>
 
-###### Accident Compensation (Increased Amounts) Order (No 2) 1992 (SR 1992/151)
+#### Accident Compensation (Increased Amounts) Order (No 2) 1992 (SR 1992/151)
 
 <a id="DLM106395"></a>
 
-###### Accident Insurance (Forms for Contracts) Regulations 1999 (SR 1999/134)
+#### Accident Insurance (Forms for Contracts) Regulations 1999 (SR 1999/134)
 
 <a id="DLM106396"></a>
 
-###### Accident Insurance (Independence Allowance—Transitional Application Form) Regulations 1999 (SR 1999/116)
+#### Accident Insurance (Independence Allowance—Transitional Application Form) Regulations 1999 (SR 1999/116)
 
 <a id="DLM106397"></a>
 
-###### Accident Insurance (Insurers' Payments for Public Health Acute Services) Regulations 1999 (SR 1999/103)
+#### Accident Insurance (Insurers' Payments for Public Health Acute Services) Regulations 1999 (SR 1999/103)
 
 <a id="DLM106398"></a>
 
-###### Accident Insurance (Prescriptions and Laboratory Test Requests) Regulations 1999 (SR 1999/165)
+#### Accident Insurance (Prescriptions and Laboratory Test Requests) Regulations 1999 (SR 1999/165)
 
 <a id="DLM106399"></a>
 
-###### Accident Insurance (Purchase of Weekly Compensation by Non-Earners Form) Regulations 1999 (SR 1999/133)
+#### Accident Insurance (Purchase of Weekly Compensation by Non-Earners Form) Regulations 1999 (SR 1999/133)
 
 <a id="DLM106700"></a>
 
-###### Accident Insurance (Registration Forms) Regulations 1999 (SR 1999/39)
+#### Accident Insurance (Registration Forms) Regulations 1999 (SR 1999/39)
 
 <a id="DLM106701"></a>
 
-###### Accident Insurance (Total Gross Premiums) Regulations 1999 (SR 1999/195)
+#### Accident Insurance (Total Gross Premiums) Regulations 1999 (SR 1999/195)
 
 <a id="DLM106702"></a>
 
-###### Accident Rehabilitation and Compensation Insurance (Complex Personal Injury) Interim Regulations 1994 (SR 1994/116)
+#### Accident Rehabilitation and Compensation Insurance (Complex Personal Injury) Interim Regulations 1994 (SR 1994/116)
 
 <a id="DLM106703"></a>
 
-###### Accident Rehabilitation and Compensation Insurance (Earnings Definitions) Regulations 1992 (SR 1992/64)
+#### Accident Rehabilitation and Compensation Insurance (Earnings Definitions) Regulations 1992 (SR 1992/64)
 
 <a id="DLM106704"></a>
 
-###### Accident Rehabilitation and Compensation Insurance (Experience Rating) Regulations 1993 (SR 1993/310)
+#### Accident Rehabilitation and Compensation Insurance (Experience Rating) Regulations 1993 (SR 1993/310)
 
 **Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003**
 
@@ -12780,6 +12787,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Accident Compensation Amendment Act (No 2) 2013](../2013/105-accident-compensation-amendment-act-no-2-2013.md#DLM4607200) (2013 No 105)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
