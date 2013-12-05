@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 20 December 1994
 
@@ -7032,7 +7032,7 @@ The nominated company for a consolidated group shall, in respect of that consoli
 
 Where an amalgamation occurs, the amalgamated company shall, within 63 working days of the date upon which—
 
-- (a) documents evidencing the amalgamation are delivered to the Registrar of Companies for registration under Part 5A or Part 5C of the Companies Act 1955 or [Part 13](../1993/105-companies-act-1993.md#DLM321142) or [Part 15](../1993/105-companies-act-1993.md#DLM321178) of the Companies Act 1993; or
+- (a) documents evidencing the amalgamation are delivered to the Registrar of Companies for registration under [Part 13](../1993/105-companies-act-1993.md#DLM321142) or [Part 15](../1993/105-companies-act-1993.md#DLM321178) of the Companies Act 1993; or
 - (ab) in the case of an amalgamation of building societies, the notice of the transfer of all engagements is registered under [section 34(3)](../1965/22-building-societies-act-1965.md#DLM371649) of the Building Societies Act 1965 or the [Taxation (Tax Administration and Remedial Matters) Act 2011](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388802) receives the Royal assent (whichever is later); or
 - (b) in the case of any amalgamation under section 24A of the Co-operative Dairy Companies Act 1949, the extraordinary resolution referred to in subsection (3)(g) of that section is passed; or
 - (c) in the case of any amalgamation occurring under foreign law, the equivalent procedure occurs under foreign law,—
@@ -7049,6 +7049,7 @@ give notice to the Commissioner, in such form as the Commissioner may approve, d
 <details><summary>Amendment history</summary>
 
 - Section 75: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 75(a): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 75(ab): inserted (with effect on 30 September 2010), on 29 August 2011, by [section 160(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945139) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(e): amended (with effect on 30 September 2010), on 29 August 2011, by [section 160(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945139) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -7058,7 +7059,7 @@ give notice to the Commissioner, in such form as the Commissioner may approve, d
 
 #### 76 Amalgamated company to assume rights and obligations of amalgamating company
 
-Where any amalgamating company ceases to exist on an amalgamation, the amalgamated company shall, in accordance with section 209G of the Companies Act 1955 or [section 225](../1993/105-companies-act-1993.md#DLM321155) of the Companies Act 1993,—
+Where any amalgamating company ceases to exist on an amalgamation, the amalgamated company shall, in accordance with [section 225](../1993/105-companies-act-1993.md#DLM321155) of the Companies Act 1993,—
 
 - (a) comply with all obligations of and meet all liabilities of, and be entitled to all rights, powers and privileges of, the amalgamating company under the Inland Revenue Acts with respect to the tax year in which the amalgamation occurs and all preceding tax years; and
 - (b) in particular but without limitation, make a return of income in respect of the amalgamating company and the tax year in which the amalgamation takes place.
@@ -7067,6 +7068,7 @@ Where any amalgamating company ceases to exist on an amalgamation, the amalgamat
 
 <details><summary>Amendment history</summary>
 
+- Section 76: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 76(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 76(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
@@ -8852,12 +8854,12 @@ the Commissioner may take action under subsection (6).
 
 (4) For the purpose of this section, where the Commissioner has information relating to the person, the Commissioner may supply to an authorised officer—
 
-- (a) any of the following information held by the Commissioner if that information is of a type specified in the agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990:
+- (a) any of the following information held by the Commissioner if that information is of a type specified in the agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990:
   - (i) the street address of the person; and
   - (ii) the name and street address of the last known employer of the person; and
   - (iii) where the result of a comparison carried out under subsection (3) indicates that the person is receiving, or has, during the previous tax year, received, any income from any source, the details of that income; and
   - (iv) where the Commissioner knows the names and dates of birth of any dependent children of the person, those names and dates; and
-- (b) any other information held by the Commissioner that is of a type specified in the agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990.
+- (b) any other information held by the Commissioner that is of a type specified in the agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
 (5) Where the Commissioner has supplied information under subsection (4) to an authorised officer of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the department may supply that information to the competent institution of the Government of the other country in accordance with the mutual assistance provision of the social security agreement.
 
@@ -8871,13 +8873,16 @@ the Commissioner may take action under subsection (6).
 
 **social security agreement** means an agreement or Convention or alteration to an agreement or Convention—
 
-- (a) in respect of which an Order in Council has been made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990; and
+- (a) in respect of which an Order in Council has been made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990; and
 - (b) that contains a mutual assistance provision of a kind referred to in [section 19A(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 85B: inserted, on 23 November 2000, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 85B(4)(a): amended, on 5 December 2013, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 85B(4)(a)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 85B(4)(b): amended, on 5 December 2013, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 85B(7) **social security agreement** paragraph (a): amended, on 5 December 2013, by [section 16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
 
@@ -12502,7 +12507,7 @@ The Commissioner must make an income tax assessment for a tax year for a taxpaye
 
 - (a) the term **tax already assessed**, in [section 113](#DLM354948), included qualifying company election tax and any late payment penalty already assessed under this section; and
 - (b) the term **taxpayer**, in [sections 109](#DLM354925), [111](#DLM354936), and [113](#DLM354948), included a company which is chargeable with qualifying company election tax; and
-- (c) the term **income tax** for any year in [section 108(1)](#DLM354691) included an amount assessed under this section, and the term **property** were substituted for the term  **income** in section 108(2).
+- (c) the term **income tax** for any year in [section 108(1)](#DLM354691) included an amount assessed under this section, and the term **property** were substituted for the term **income** in section 108(2).
 
 (3) An assessment made under subsection (1) is subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act applies accordingly.
 
@@ -18084,7 +18089,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 (2C) For the purpose of applying this section to a person acting as a PAYE intermediary, a reference to an employer is to be read as a reference to a person acting as a PAYE intermediary.
 
-(3) This section shall apply notwithstanding anything in any other Act, and in particular section 308 of the Companies Act 1955 shall apply subject to this section.
+(3) This section shall apply notwithstanding anything in any other Act.
 
 (4) In this section—
 
@@ -18111,6 +18116,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 - Section 167(2B)(b)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 167(2B)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 167(2C): inserted (with effect on 26 March 2003), on 25 November 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 136(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232917) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 167(3): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 167(4) **floating charge**: repealed, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 167(4) **tax deduction** or **combined tax and earner-related payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 167(4) **tax deduction** or **combined tax and earner-related payment**: amended, on 26 July 1996, by [section 49](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393202) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -18221,7 +18227,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 (2) The provisions of [section 167(2)](#DLM357456) shall apply to any amount of RWT made in accordance with the RWT rules by any person as if it were tax to which that section refers and as if the person were the employer to which that section refers.
 
-(3) This section shall apply notwithstanding anything in any other Act, and in particular section 308 of the Companies Act 1955 shall apply subject to this section.
+(3) This section shall apply notwithstanding anything in any other Act.
 
 1976 No 65 s 327Q
 
@@ -18230,6 +18236,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 - Section 170 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 170(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 170(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 170(3): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -21529,6 +21536,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 107](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166101), [108](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166102), [109](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166103), [110](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166104), [111](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256415), [113](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417), [115–118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166109)
 
