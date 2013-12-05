@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 3 October 1981
 
@@ -2691,7 +2691,7 @@ and all persons concerned shall be bound by any such order.
 - (a) *\[Repealed\]*
 - (b) a network operator within the meaning of [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001; or
 - (ba) a network utility operator within the meaning of [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991 which has approval as a requiring authority under [section 167](../1991/69-resource-management-act-1991.md#DLM236219) of that Act; or
-- (c) the Airways Corporation of New Zealand Limited, a company incorporated under the Companies Act 1955 pursuant to the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376).
+- (c) the Airways Corporation of New Zealand Limited, a company that is a State enterprise under the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376).
 
 (2) Where a developer wishes to undertake a survey or other investigation on any land for the purpose of gathering information necessary for any application for any right, designation, consent, or permit, or for the preparation of any report, required for any proposed development, the developer may, upon giving the owner and occupier of the land not less than 10 working days' notice of its intention to do so, apply to the District Court for an order under this section.
 
@@ -2720,6 +2720,7 @@ and all persons concerned shall be bound by any such order.
 - Section 111A(1)(a): repealed, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
 - Section 111A(1)(b): substituted, on 20 December 2001, by [section 158](../2001/103-telecommunications-act-2001.md#DLM127740) of the Telecommunications Act 2001 (2001 No 103).
 - Section 111A(1)(ba): inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 111A(1)(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 111A(2): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -4998,7 +4999,7 @@ It shall be lawful and shall be deemed to have always been lawful for the Crown 
 
 #### 226 Shares in building-unit companies
 
-(1) In this section, **building-unit company** means a company registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) the articles of association or the constitution, as the case may be, of which provides that the registered holder of specified shares in the company is entitled, by virtue of being the holder of those shares, to occupy a specified portion of a building owned by the company.
+(1) In this section, **building-unit company** means a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) the constitution of which provides that the registered holder of specified shares in the company is entitled, by virtue of being the holder of those shares, to occupy a specified portion of a building owned by the company.
 
 (2) On behalf of the Crown the Minister of Lands may purchase and shall be deemed always to have had the power to purchase any shares in the capital of any building-unit company, and may hold, sell, or otherwise dispose of the shares.
 
@@ -5009,6 +5010,7 @@ It shall be lawful and shall be deemed to have always been lawful for the Crown 
 <details><summary>Amendment history</summary>
 
 - Section 226(1): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 226(1): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 226(2): amended, on 1 April 1988, by section 72 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 226(3): amended, on 1 April 1988, by section 72 of the Public Works Amendment Act 1988 (1988 No 43).
 
@@ -6092,6 +6094,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
