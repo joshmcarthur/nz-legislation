@@ -9,19 +9,19 @@ assent: "1996-06-04"
 
 # Co-operative Companies Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/24-co-operative-companies-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/24/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/24-co-operative-companies-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/24-co-operative-companies-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/24/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 4 June 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to reform the law relating to co-operative companies and, in particular—
 
@@ -63,11 +63,7 @@ and to repeal the Co-operative Companies Act 1956 and certain other Acts
 - (a) a company, the principal activity of which is, and is stated in its constitution as being, a co-operative activity and in which not less than 60% of the voting rights are held by transacting shareholders:
 - (b) a company—
   - (i) that is a subsidiary of a company referred to in paragraph (a); and
-  - (ii) the principal activity of which is, and is stated in its constitution as being, a co-operative activity
-
-**existing company** means a body corporate registered under Part 2 or Part 8 or Part 10 of the Companies Act 1955, or under the Companies Act 1933, the Companies Act 1908, the Companies Act 1903, the Companies Act 1882, or the Joint Stock Companies Act 1860
-
-**existing co-operative company** means an existing company registered under the Co-operative Dairy Companies Act 1949, the Co-operative Companies Act 1956, the Co-operative Freezing Companies Act 1960, or the Co-operative Forestry Companies Act 1978.
+  - (ii) the principal activity of which is, and is stated in its constitution as being, a co-operative activity.
 
 (2) For the purposes of the definition of the term co-operative company in subsection (1),—
 
@@ -79,6 +75,13 @@ and to repeal the Co-operative Companies Act 1956 and certain other Acts
 (3) For the purposes of subsection (2), the provisions of [section 8](../1993/105-companies-act-1993.md#DLM320104) of the Companies Act 1993 shall apply in determining whether one company is the subsidiary of another company.
 
 (4) Any term or expression that is not defined in this Act, but that is defined in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), has the meaning given to it by the Companies Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **existing company**: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) **existing co-operative company**: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
 
 <a id="DLM376826"></a>
 
@@ -185,54 +188,25 @@ This Act binds the Crown.
 
 #### 8 Simultaneous registration under this Act and reregistration under Companies Act 1993 of existing co-operative companies
 
-(1) Every existing co-operative company may apply for registration as a co-operative company under this Act at the same time as it applies, under the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md), for reregistration under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+<details><summary>Amendment history</summary>
 
-(2) An application under subsection (1) must be—
+- Section 8: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
-- (a) in the prescribed form; and
-- (b) signed by a person acting with the express or implied authority of the company; and
-- (c) accompanied by a statutory declaration made by each director stating that, in the opinion of the director, the company is a co-operative company within the meaning of this Act and the grounds for that opinion.
+</details>
 
-(3) Every application must be accompanied by a copy of a special resolution of the company authorising the making of the application.
-
-(4) As soon as the Registrar receives a properly completed application for registration of an existing co-operative company as a co-operative company under subsection (1), the Registrar must, upon reregistration of the company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and if satisfied that the company will, upon that reregistration, be a co-operative company,—
-
-- (a) register the company as a co-operative company under this Act; and
-- (b) issue a certificate of registration.
-
-(5) If the Registrar declines to register an existing co-operative company as a co-operative company on the ground that the Registrar is not satisfied that the company will, upon reregistration under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), be a co-operative company, the Registrar must give notice in writing to the applicant setting out the Registrar's reasons.
-
-(6) A certificate issued under this section is conclusive evidence that—
-
-- (a) all the requirements of this Act as to registration have been complied with; and
-- (b) on the date of registration stated in the certificate, the company ceased to be an existing co-operative company; and
-- (c) on and from the date of registration stated in the certificate, the company is registered under this Act.
+*\[Repealed\]*
 
 <a id="DLM376836"></a>
 
 #### 9 Simultaneous registration under this Act and reregistration under Companies Act 1993 of existing companies
 
-(1) An application for registration of an existing company as a co-operative company under this Act may be sent or delivered to the Registrar together with an application, under the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) for reregistration of the company as a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+<details><summary>Amendment history</summary>
 
-(2) An application under subsection (1) must be—
+- Section 9: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
-- (a) in the prescribed form; and
-- (b) signed by a person acting with the express or implied authority of the company; and
-- (c) accompanied by a statutory declaration made by each director stating that, in the opinion of the director, the company is a co-operative company within the meaning of this Act and the grounds for that opinion.
+</details>
 
-(3) Every application must be accompanied by a copy of a special resolution of the company authorising the making of the application.
-
-(4) As soon as the Registrar receives a properly completed application for registration of an existing company as a co-operative company under subsection (1), the Registrar must, upon reregistration of the company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and if satisfied that the company will, upon that reregistration, be a co-operative company,—
-
-- (a) register the company as a co-operative company under this Act; and
-- (b) issue a certificate of registration.
-
-(5) If the Registrar declines to register an existing company as a co-operative company on the ground that the Registrar is not satisfied that the company will, upon reregistration under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), be a co-operative company, the Registrar must give notice in writing to the applicant setting out the Registrar's reasons.
-
-(6) A certificate issued under this section is conclusive evidence that—
-
-- (a) all the requirements of this Act as to registration have been complied with; and
-- (b) on and from the date of registration stated in the certificate, the company is registered under this Act.
+*\[Repealed\]*
 
 <a id="DLM376837"></a>
 
@@ -751,13 +725,25 @@ An application for registration of a company as a co-operative dairy company und
 
 #### 37 Simultaneous registration of existing co-operative companies
 
-An existing co-operative company may apply for registration as a co-operative dairy company under this Part at the same time as it applies, under the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md), for reregistration under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and, in any such case, the provisions of [section 8](#DLM376835) of this Act shall apply, with such modifications as may be necessary, in relation to the application.
+<details><summary>Amendment history</summary>
+
+- Section 37: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM376888"></a>
 
 #### 38 Registration of existing companies
 
-An application for registration of an existing company as a co-operative dairy company under this Part may be sent or delivered to the Registrar together with an application under the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) for reregistration of the company as a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and, in any such case, the provisions of [section 9](#DLM376836) of this Act shall apply, with such modifications as may be necessary, in relation to the application.
+<details><summary>Amendment history</summary>
+
+- Section 38: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM376889"></a>
 
@@ -1225,50 +1211,23 @@ This Act is the [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industr
 
 (3) This section is additional to the requirements in section 12 of the Co-operative Companies Act 1996.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Co-operative Companies Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Co-operative Companies Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
