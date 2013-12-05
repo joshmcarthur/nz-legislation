@@ -10,7 +10,9 @@ gazetted: "2008-08-07"
 
 # Armed Forces Discipline Rules of Procedure 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/237/en/2008-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/237/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 December 2013
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 4th day of August 2008
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the New Zealand Defence Force.
 
 Pursuant to [section 150](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403659) of the Armed Forces Discipline Act 1971, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
 
@@ -2619,7 +2627,7 @@ I, the applicant named above, apply for bail under section 49 of the Court Marti
 
 - (1) I am accused of committing the following offence(s) against the Armed Forces Discipline Act 1971: \[*specify*\].
 - (2) I am currently being held in the following prison/service penal establishment\*: \[*specify name of prison/establishment*\].
-- (3) In making this application, I rely on the following: \[*set out the grounds for your application, which should address the issues in section 49(4) of the Court Martial Act 2007, including the considerations in section 8(1) and (3) of the Bail Act 2000 and any considerations in section 8(2) of that Act that you wish the Judge to take into account, and be supported by relevant details*\].
+- (3) In making this application, I rely on the following: \[*set out the grounds for your application, which should address the issues in section 49(4) of the Court Martial Act 2007, including the considerations in section 8(1) and (4) of the Bail Act 2000 and any considerations in section 8(2) of that Act that you wish the Judge to take into account, and be supported by relevant details*\].
 
 |  |
 | --- |
@@ -2634,6 +2642,12 @@ I give answers as follows to the following questions:
 Date: \[*day/month/year*\]
 
 Signature of applicant:
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 8: amended, on 5 December 2013, by [section 5](../../../act/public/2013/108-armed-forces-discipline-amendment-act-2013.md#DLM5619808) of the Armed Forces Discipline Amendment Act 2013 (2013 No 108).
+
+</details>
 
 <a id="DLM1462666"></a>
 
@@ -2899,22 +2913,24 @@ Signature:
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM1462674"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 July 2009, replace the Armed Forces Discipline Rules of Procedure 1983 and provide for matters arising from the Armed Forces Discipline Amendment Act (No 2) 2007, and the Court Martial Act 2007. They set out rules of procedure for proceedings and inquiries under the Armed Forces Discipline Act 1971 and the Court Martial Act 2007 including—
-
-- proceedings before a disciplinary officer:
-- proceedings in the Summary Appeal Court:
-- proceedings before the Court Martial:
-- proceedings of the Reconsidering Authority:
-- inquiries by courts of inquiry.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 August 2008.
 
-These rules are administered by the New Zealand Defence Force.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Armed Forces Discipline Rules of Procedure 2008 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Armed Forces Discipline Amendment Act 2013 (2013 No 108): [section 5](../../../act/public/2013/108-armed-forces-discipline-amendment-act-2013.md#DLM5619808)
