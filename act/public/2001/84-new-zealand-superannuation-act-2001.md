@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2013
+**Version as at:** 5 December 2013
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -164,7 +164,7 @@ The purpose of this Act is—
 **New Zealand superannuation**—
 
 - (a) means the entitlements to New Zealand superannuation under [Part 1](#DLM113985), including both the standard and non-standard entitlements; and
-- (b) includes, for the avoidance of doubt in [Part 2](#DLM114280) and [Schedule 3](#DLM115023), entitlements to New Zealand superannuation under [Part 1](#DLM113985) as modified under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (adoption of reciprocity agreement with other countries)
+- (b) includes, for the avoidance of doubt in [Part 2](#DLM114280) and [Schedule 3](#DLM115023), entitlements to New Zealand superannuation under [Part 1](#DLM113985) as modified under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (adoption of reciprocity agreement with other countries)
 
 **required annual capital contribution** has the same meaning as in [section 43](#DLM114296)
 
@@ -179,6 +179,7 @@ The purpose of this Act is—
 
 - Section 5(1) **board**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **net cost**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 5(1) **New Zealand superannuation** paragraph (b): amended, on 5 December 2013, by [section 13(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 5(1) **subsidiary** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 5(2): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
@@ -511,7 +512,7 @@ SR 1993/250 cl 4
 
 (9) This section does not entitle a single person or a couple who are married or in a civil union or in a de facto relationship to receive a greater amount of New Zealand superannuation, as a result of hospitalisation, than would otherwise have been payable.
 
-(10) This section applies despite anything to the contrary in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or in the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).
+(10) This section applies despite anything to the contrary in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or in the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).
 
 1964 No 136 [s 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -530,6 +531,7 @@ SR 1993/250 cl 4
 - Section 19(7)(b): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(9): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(9): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 19(10): amended, on 5 December 2013, by [section 13(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
 
@@ -565,12 +567,13 @@ SR 1993/250 cl 4
 
 #### 21 Effect of absence from New Zealand on New Zealand superannuation
 
-A person is not entitled to New Zealand superannuation while that person is absent from New Zealand except as provided in [sections 22 to 35](#DLM114252) or in any agreement or convention adopted under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990.
+A person is not entitled to New Zealand superannuation while that person is absent from New Zealand except as provided in [sections 22 to 35](#DLM114252) or in any agreement or convention adopted under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
 1990 No 26 [s 17A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 21: amended, on 5 December 2013, by [section 13(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 21: amended, on 5 January 2010, by [section 4](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609411) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
 
 </details>
@@ -643,7 +646,7 @@ If a person who is absent from New Zealand would have become entitled to New Zea
 
 (1) This subsection—
 
-- (a) applies to a country if it is not a country with whose government New Zealand has a reciprocal agreement or convention, in force under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990, that relates to New Zealand superannuation; and
+- (a) applies to a country if it is not a country with whose government New Zealand has a reciprocal agreement or convention, in force under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, that relates to New Zealand superannuation; and
 - (b) applies to a person if he or she has left New Zealand at a time when he or she was—
   - (i) intending to reside for a period longer than 26 weeks in a country (or any 2 or more countries) to which this subsection applies, but not intending to reside for a period longer than 52 weeks in a specified Pacific country (within the meaning of [section 30(1)](#DLM114268)); or
   - (ii) intending to travel for a period longer than 26 weeks, but not intending to reside in any country other than New Zealand.
@@ -679,6 +682,7 @@ If a person who is absent from New Zealand would have become entitled to New Zea
 <details><summary>Amendment history</summary>
 
 - Section 26: substituted, on 5 January 2010, by [section 6](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609413) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
+- Section 26(1)(a): amended, on 5 December 2013, by [section 13(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
 
@@ -800,7 +804,7 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 (1) In [sections 31 to 35](#DLM114270), **specified Pacific country** means a country or territory—
 
 - (a) that is listed in [Schedule 2](#DLM115022); and
-- (b) that is not a country with which New Zealand has a reciprocal agreement in force under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990, which relates to the portability of New Zealand superannuation.
+- (b) that is not a country with which New Zealand has a reciprocal agreement in force under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, which relates to the portability of New Zealand superannuation.
 
 (2) The Governor-General may from time to time, by Order in Council, amend [Schedule 2](#DLM115022) by—
 
@@ -814,6 +818,12 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 (5) [Section 61H(3) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)(a) as if it had been made under that section.
 
 1990 No 26 [s 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1)(b): amended, on 5 December 2013, by [section 13(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+
+</details>
 
 <a id="DLM114270"></a>
 
@@ -2956,6 +2966,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
