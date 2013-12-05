@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 18 December 2012
 
@@ -930,6 +930,17 @@ A special licence must not be issued in circumstances where (in the opinion of t
 (1) The holder of a licence must ensure that no alcohol is sold or supplied on the premises outside the permitted trading hours.
 
 (2) Subsection (1) is subject to [section 173](../2003/51-gambling-act-2003.md#DLM209352) of the Gambling Act 2003.
+
+(3) Subsection (1) does not apply where any alcohol previously placed in an area or unit (commonly known as a mini-bar) of a hotel room is, in that room, sold or supplied to—
+
+- (a) a person (a **guest**) who is, under an agreement, entitled to occupy that room; or
+- (b) a person whom that guest permits, consistently with that agreement, to be in that room.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(3): inserted, on 5 December 2013, by [section 4](../2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md#DLM5627308) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).
+
+</details>
 
 <a id="DLM3339519"></a>
 
@@ -5580,11 +5591,12 @@ Two or more licensing trusts may be amalgamated into 1 new trust in accordance w
 
 #### 350 Monopoly provisions continue to apply
 
-Unless and until a competition proposal is carried in respect of a licensing trust to which this section applies, then, despite any of the other provisions of this Act,—
+(1) Unless and until a competition proposal is carried in respect of a licensing trust to which this section applies, then, despite any of the other provisions of this Act,—
 
 - (a) an on-licence must not be issued to any person other than the licensing trust for any hotel or tavern in the trust district:
 - (b) an off-licence must not be issued for any premises in the trust district, except—
   - (i) to the licensing trust; or
+  - (ia) for premises for which a licence to which subsection (4) applies is held; or
   - (ii) for any premises on which any kind of alcohol is made:
 - (c) a licence must not be issued for any premises outside the trust district, or for any conveyance operated in whole or in part outside the trust district, to—
   - (i) the licensing trust; or
@@ -5594,6 +5606,27 @@ Unless and until a competition proposal is carried in respect of a licensing tru
   - (v) any trustee or trustees of a trust in respect of which the licensing trust has the power to appoint any trustee; or
   - (vi) any other person, body corporate, or trustee, if the licensing committee or the licensing authority is satisfied that the application by that person, body corporate, or trustees is made pursuant to an arrangement designed to enable the trust to evade the prohibitions set out in subparagraphs (i) to (v):
 - (d) the licensing trust must not spend or distribute any of its net profits under [section 307](#DLM3339839) outside the trust district.
+
+(2) Every off-licence issued under subsection (1)(b)(ia) must be issued subject to a condition that alcohol must not be sold or delivered on or from the premises for which the licence is held unless it is alcohol of a kind that, immediately before the commencement of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), could have been sold or delivered under a wine reseller's licence granted under the Sale of Liquor Act 1962.
+
+(3) A licence must, if renewed, be renewed subject to a condition that alcohol must not be sold or delivered on or from the premises for which the licence is held unless it is alcohol of a kind that, immediately before the commencement of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), could have been sold or delivered under a wine reseller's licence granted under the Sale of Liquor Act 1962, if it is—
+
+- (a) an off-licence issued under subsection (1)(b)(ia) of this section or [section 216(b)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989; or
+- (b) a licence to which subsection (4) applies.
+
+(4) This subsection applies to a licence if—
+
+- (a) it was granted as a wine reseller's licence under the Sale of Liquor Act 1962; or
+- (b) it is an off-licence granted in substitution for a wine reseller's licence granted under the Sale of Liquor Act 1962.
+
+<details><summary>Amendment history</summary>
+
+- Section 350(1)(b)(ia): inserted, on 5 December 2013, by [section 5(1)](../2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md#DLM5673800) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).
+- Section 350(2): inserted, on 5 December 2013, by [section 5(2)](../2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md#DLM5673800) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).
+- Section 350(3): inserted, on 5 December 2013, by [section 5(2)](../2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md#DLM5673800) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).
+- Section 350(4): inserted, on 5 December 2013, by [section 5(2)](../2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md#DLM5673800) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).
+
+</details>
 
 <a id="DLM3951587"></a>
 
@@ -6487,7 +6520,21 @@ Before recommending the making of regulations under [section 397(1)(b) or (c)](#
 - (a) are the default maximum national trading hours stated by [section 43](#DLM3339514) for the relevant kind of licence, in any case where, immediately before the commencement of this section, the same or longer trading hours were permitted for those premises:
 - (b) in every other case, are the shorter trading hours permitted under that licence.
 
+(2A) The trading hours permitted for premises to which an off-licence endorsed to indicate that [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 applies to it—
+
+- (a) are the default maximum national trading hours stated by [section 43](#DLM3339514) for an on-licence, in any case where, immediately before the commencement of this section, the same or longer trading hours were permitted for those premises; and
+- (b) are the shorter trading hours permitted under the licence, in every other case.
+
+(2B) Subsection (2A) overrides subsection (2).
+
 (3) Subsection (1) is subject to [section 406](#DLM4925352).
+
+<details><summary>Amendment history</summary>
+
+- Section 409(2A): inserted, on 5 December 2013, by [section 6](../2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md#DLM5673801) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).
+- Section 409(2B): inserted, on 5 December 2013, by [section 6](../2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md#DLM5673801) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).
+
+</details>
 
 <a id="DLM3339975"></a>
 
@@ -7142,5 +7189,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Sale and Supply of Alcohol Amendment Act 2013](../2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md#DLM5627301) (2013 No 131)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
