@@ -9,17 +9,17 @@ assent: "1967-10-26"
 
 # Trustee Companies Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 26 October 1967
 
 **Commencement:** 26 October 1967
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -363,15 +363,17 @@ provided that the company may, if it thinks fit so to do, and with the consent o
 
 #### 17 Restriction on registration of transfers of shares
 
-(1) Notwithstanding anything to the contrary in the articles of association of the company, no transfer of shares in any trustee company (whether the transfer has been executed before or is executed after the commencement of this Act) shall be registered unless and until the transfer has been approved by the directors of the company, and subject to the provisions of any trustee company Act the said directors shall have an absolute discretion to register or refuse to register any such transfer and shall not be bound to assign any reason for refusing to register any such transfer nor shall the exercise of any such discretion be called in question in any proceedings whatsoever.
+(1) Notwithstanding anything to the contrary in the constitution of the company, no transfer of shares in any trustee company (whether the transfer has been executed before or is executed after the commencement of this Act) shall be registered unless and until the transfer has been approved by the directors of the company, and subject to the provisions of any trustee company Act the said directors shall have an absolute discretion to register or refuse to register any such transfer and shall not be bound to assign any reason for refusing to register any such transfer nor shall the exercise of any such discretion be called in question in any proceedings whatsoever.
 
-(2) If any trustee company is deemed, for the purposes of the Companies Act 1955, to be a subsidiary of another company incorporated in New Zealand, the provisions of subsection (1) shall, so far as they are applicable and with the necessary modifications, apply to transfers of shares in that other company.
+(2) If any trustee company is deemed, for the purposes of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), to be a subsidiary of another company incorporated in New Zealand, the provisions of subsection (1) shall, so far as they are applicable and with the necessary modifications, apply to transfers of shares in that other company.
 
 1934–35 No 52 s 5
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 17(1): amended, on 13 October 1972, by section 2(1) of the Trustee Companies Amendment Act 1972 (1972 No 28).
+- Section 17(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -516,7 +518,13 @@ Notice shall be taken judicially without further proof of—
 
 #### 25 Charges created by trustee companies in a fiduciary capacity
 
-Section 102 of the Companies Act 1955 shall not apply to any charge on any real or personal property created by a trustee company in a fiduciary capacity.
+<details><summary>Amendment history</summary>
+
+- Section 25: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM381486"></a>
 
@@ -526,11 +534,17 @@ Section 102 of the Companies Act 1955 shall not apply to any charge on any real 
 
 (2) A company shall not be entitled to object to enter the name of a trustee company in its register of shareholders by reason only that the trustee company is a trustee or is a corporation.
 
-(3) Notwithstanding anything to the contrary in the Companies Act 1955 or any other enactment or rule of law, a trustee company may enter its own name, or the name of any company of which it is a subsidiary, in its register of shareholders in respect of any shares to which the trustee company is entitled in a fiduciary capacity; and the trustee company may hold any such shares:
+(3) Notwithstanding anything to the contrary in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or any other enactment or rule of law, a trustee company may enter its own name, or the name of any company of which it is a subsidiary, in its register of shareholders in respect of any shares to which the trustee company is entitled in a fiduciary capacity; and the trustee company may hold any such shares:
 
 provided that no regard shall be had to this subsection in determining whether any such shares are an authorised investment in any case.
 
 1957 No 36 s 126(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(3): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
 
 <a id="DLM381487"></a>
 
@@ -942,7 +956,7 @@ Every application for shares in a trustee company to which this Part applies, an
 
 (1) At any general meeting of shareholders in a trustee company to which this Part applies, the chairman of the meeting may, before calling for a show of hands or taking a poll, require each shareholder or any shareholder or shareholders present in person to sign and lodge with him a certificate in writing in [form 2](#DLM381759) of Schedule 2. No shareholder who, upon being required by the chairman of the meeting to sign and lodge such a certificate, refuses or neglects so to do, or refrains from so doing, shall be entitled to vote either upon a show of hands or upon a poll on any resolution submitted to that meeting.
 
-(2) No vote by any person acting on behalf of any shareholder at any general meeting of shareholders in a trustee company to which this Part applies shall be valid unless the vote is given under the authority of a proxy in writing under the hand of that shareholder complying with the articles of association of the trustee company, accompanied by a certificate by that shareholder in [form 3](#DLM381761) of Schedule 2.
+(2) No vote by any person acting on behalf of any shareholder at any general meeting of shareholders in a trustee company to which this Part applies shall be valid unless the vote is given under the authority of a proxy in writing under the hand of that shareholder complying with the constitution of the trustee company, accompanied by a certificate by that shareholder in [form 3](#DLM381761) of Schedule 2.
 
 (3) In the case of shares in a trustee company to which this Part applies belonging to the estate of any deceased person, or to any estate which is being administered under the Mental Health Act 1969, or the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), the registered holder or other persons entitled to vote in respect of the shares shall not be deemed, for the purposes of any certificate to be signed by him under this section, to have given any undertaking or to be under any obligation to the beneficiary or beneficiaries of the estate as to the exercise of his voting or other rights or powers in respect of the shares.
 
@@ -952,6 +966,7 @@ Every application for shares in a trustee company to which this Part applies, an
 
 <details><summary>Amendment history</summary>
 
+- Section 46(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 46(3): amended, on 1 October 1988, pursuant to [section 113](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128103) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Section 46(3): amended, on 1 April 1970, pursuant to section 129(1) of the Mental Health Act 1969 (1969 No 16).
 - Section 46(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1191,50 +1206,23 @@ see section 2
 
 (5) The making of initial disclosure in respect of any existing funds does not authorise the charging of a management fee in relation to services rendered in respect of those existing funds during any period prior to the date of the initial disclosure, except as otherwise provided in the disclosure regulations.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Trustee Companies Act 1967. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trustee Companies Act 1967 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
