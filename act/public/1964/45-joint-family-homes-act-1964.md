@@ -9,9 +9,9 @@ assent: "1964-11-11"
 
 # Joint Family Homes Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 11 November 1964
 
@@ -47,7 +47,7 @@ In this Act, unless the context otherwise requires,—
 
 **applicant**, in relation to any application to settle any land as a joint family home, includes the executor or administrator of a deceased applicant
 
-**constitution**, in relation to a company within the meaning of section 2 of the Companies Act 1993, has the same meaning as in that section; and, in relation to a company within the meaning of section 2 of the Companies Act 1955, means the articles of association of the company
+**constitution**, in relation to a company within the meaning of section 2 of the Companies Act 1993, has the same meaning as in that section
 
 **flat** means a part of a building that is used as a separate dwelling; but does not include any right, easement, or appurtenance which is held and enjoyed with the flat
 
@@ -78,23 +78,21 @@ In this Act, unless the context otherwise requires,—
 
 **share certificate**, in relation to any relative shares, means a share certificate in respect of those shares
 
-**share register**, in relation to—
-
-- (a) a company within the meaning of section 2 of the Companies Act 1955, means the company's register of members:
-- (b) a company within the meaning of [section 2](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, means the company's share register.
+**share register**, in relation to a company within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, means the company's share register.
 
 1950 No 43 s 2; 1955 No 84 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 2 **constitution**: inserted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 **constitution**: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 **flat-owning company**: replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 **husband and wife**: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2 **land**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 **registered proprietor**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 **relative shares**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 **share certificate**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 2 **share register**: inserted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 **share register**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -275,13 +273,13 @@ provided that no such extension shall be granted unless the application for exte
 
 - (a) the Registrar shall, in writing addressed to the secretary of the company concerned and sent by registered post to the registered office of the company, advise the company of the settlement and of the text of the memoranda entered on the said lease or licence and on the share certificate respectively and of the numbers of the relative shares, and shall request the company to amend its share register accordingly:
 - (b) on receipt of any such written advice the company shall amend its share register to show that the husband and wife are the joint holders of the relative shares subject to the provisions of this Act; and an appropriate endorsement to evidence the settlement shall also be made by the company on any office copy of the relative share certificate, and of the lease or licence:
-- (c) notwithstanding, in the case of a company within the meaning of section 2 of the Companies Act 1955, section 90 of that Act or the articles of association of the company, or in the case of a company within the meaning of [section 2](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, the constitution of the company, except as provided in this section, no fresh certificate shall be issued for any relative shares included in the settlement, and the share certificates for all such shares with the memorandum signed by the Registrar endorsed on them shall continue in effect until the settlement is cancelled or a fresh certificate is issued:
+- (c) notwithstanding the constitution of the company, except as provided in this section, no fresh certificate shall be issued for any relative shares included in the settlement, and the share certificates for all such shares with the memorandum signed by the Registrar endorsed on them shall continue in effect until the settlement is cancelled or a fresh certificate is issued:
 - (d) where a share certificate with the memorandum signed by the Registrar endorsed thereon is lost, defaced, or destroyed, a fresh certificate may be issued in place thereof, and shall be issued in the name of the settlor; and, before any such fresh certificate is presented to the persons entitled, it shall be delivered duly signed, together with a notice of the circumstances, to the Registrar, who shall endorse and sign a memorandum to the same effect as the one signed by him on the lost, defaced, or destroyed share certificate; and an entry by the company shall be made on any office duplicate of the fresh share certificate similar to the one that was made on the lost, defaced, or destroyed certificate:
 - (e) on the death of either the husband or the wife named in the memorandum endorsed and signed as aforesaid on a share certificate, a fresh share certificate may be issued in the name of the survivor, and in any such case the share certificate shall state that the shares are held by the survivor subject to the provisions of this Act.
 
 (2) Notwithstanding anything to the contrary in the constitution of the company or elsewhere, the persons named in the memorandum endorsed and signed by the Registrar on a share certificate pursuant to paragraph (c) of subsection (1) of [section 7](#DLM353020) or paragraph (d) of subsection (1) of this section shall be the holders of the shares enumerated therein, notwithstanding that they may not have been entered as such in the share register of the company concerned.
 
-(3) For the purposes of section 91 of the Companies Act 1955, the persons named in a memorandum which, pursuant to paragraph (c) of subsection (1) of [section 7](#DLM353020) or paragraph (d) of subsection (1) of this section, is endorsed on a share certificate and signed by the Registrar shall be deemed to be the members in whose names the certificate was issued.
+(3) *\[Repealed\]*
 
 (3A) For the purposes of [section 89](../1993/105-companies-act-1993.md#DLM320450) of the Companies Act 1993, the persons named in a memorandum which, pursuant to paragraph (c) of subsection (1) of [section 7](#DLM353020) or paragraph (d) of subsection (1) of this section, is endorsed on a share certificate and signed by the Registrar shall be deemed to be the registered holders of the shares.
 
@@ -299,8 +297,9 @@ provided that no such extension shall be granted unless the application for exte
 - Section 8(1)(a): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(1)(b): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(1)(c): replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(1)(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 8(2): replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 8(3): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 8(3): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 8(3A): inserted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(4): replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 8(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -546,11 +545,11 @@ the property shall, without transfer or conveyance but subject to all mortgages,
 
 #### 13 Power of court to rectify share register
 
-The provisions of section 124 of the Companies Act 1955, or [section 91](../1993/105-companies-act-1993.md#DLM320452) of the Companies Act 1993, as the case may be, shall apply to any action of, or omission by, the company in complying with the requirements of [section 12](#DLM353053).
+[Section 91](../1993/105-companies-act-1993.md#DLM320452) of the Companies Act 1993 applies to any action of, or omission by, the company in complying with the requirements of [section 12](#DLM353053).
 
 <details><summary>Amendment history</summary>
 
-- Section 13: replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 13: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -916,6 +915,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
