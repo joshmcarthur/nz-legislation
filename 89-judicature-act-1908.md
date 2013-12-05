@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 November 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 4 August 1908
 
@@ -555,7 +555,7 @@ The court shall also have within New Zealand all the jurisdiction and control ov
 (1) In this section, **association** includes any partnership, company, or other body corporate, or unincorporated body of persons other than—
 
 - (a) a company or an overseas company, as defined in section 2 of the Companies Act 1993; or
-- (b) a company as defined in section 2 of the Companies Act 1955; or
+- (b) *\[Repealed\]*
 - (c) a body corporate that may be put into liquidation in accordance with the provisions of any Act under which it is constituted.
 
 (2) The court has jurisdiction to appoint a named person or an Official Assignee for a named district as the liquidator of an association.
@@ -571,6 +571,7 @@ The court shall also have within New Zealand all the jurisdiction and control ov
 <details><summary>Amendment history</summary>
 
 - Section 17A: inserted, on 1 July 1994, by section 2 of the Judicature Amendment Act 1993 (1993 No 117).
+- Section 17A(1)(b): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -878,11 +879,11 @@ The Governor-General in Council may from time to time appoint special sittings o
 - (c) appeals against determinations of the Commerce Commission:
 - (d) proceedings under any of the provisions of [sections 80](../1986/5-commerce-act-1986.md#DLM89442), [81](../1986/5-commerce-act-1986.md#DLM89466), [82](../1986/5-commerce-act-1986.md#DLM89467), and [89](../1986/5-commerce-act-1986.md#DLM89495) of the Commerce Act 1986:
 - (e) cases stated by the Financial Markets Authority, and civil proceedings under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
-- (f) the following proceedings in relation to companies registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be:
+- (f) the following proceedings in relation to companies registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
   - (i) applications for directions by liquidators and receivers:
-  - (ii) defended applications under section 209ZG of the Companies Act 1955 or [section 174](../1993/105-companies-act-1993.md#DLM320835) of the Companies Act 1993:
+  - (ii) defended applications under [section 174](../1993/105-companies-act-1993.md#DLM320835) of the Companies Act 1993:
   - (iii) disputes relating to takeovers:
-  - (iv) disputes between shareholders or classes of shareholders of companies (other than companies registered under Part 8 of the Companies Act 1955 and companies registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and having not more than 25 shareholders):
+  - (iv) disputes between shareholders or classes of shareholders of companies (other than companies having not more than 25 shareholders):
 - (g) proceedings of a commercial nature required or permitted to be entered on a commercial list by or under any Act or by or under the High Court Rules or any rules made under [section 51C](#DLM146607) of this Act.
 
 (2) Where any appeal belonging to the class of appeals described in subsection (1)(c) is entered on a commercial list,—
@@ -903,7 +904,7 @@ The Governor-General in Council may from time to time appoint special sittings o
 - Section 24B(1)(b): amended, on 1 July 1997, pursuant to [section 20](../1996/99-arbitration-act-1996.md#DLM405710) of the Arbitration Act 1996 (1996 No 99).
 - Section 24B(1)(e): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 24B(1)(e): amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 24B(1)(f): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 24B(1)(f): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 24B(2): replaced, on 10 July 1987, by section 2 of the Judicature Amendment Act (No 2) 1987 (1987 No 147).
 
 </details>
@@ -1234,9 +1235,9 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 (2) An Associate Judge shall have and may exercise all the jurisdiction and powers which are vested in the court or a Judge by the following enactments:
 
 - (a) [article 11](../1996/99-arbitration-act-1996.md#DLM405731) of Schedule 1 of the Arbitration Act 1996:
-- (b) sections 205 to 207 of the Companies Act 1955, as applied to compromises and arrangements by section 35 of the Companies Amendment Act 1993:
-- (c) sections 220 to 222, 226, 231(4), 233 to 237, 239, 240(1)(a), 246 to 249, 250 to 263, 265 to 267, 311A, 311B, 312, and 332 of the Companies Act 1955, as applied in relation to the winding up of a company by section 42(1) of the Companies Amendment Act 1993:
-- (d) sections 139, 168, 209N to 209P, 209R to 209T, 209X to 209ZA, 209ZF, 211, 213, 216 to 218, 220, 231(2), 235(5), 240, 243, 258, 260, 264, 265, 268 to 270, 281, 288, and 467 of the Companies Act 1955, as continued in force by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the Companies Act Repeal Act 1993:
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 - (e) [sections 123](../1993/105-companies-act-1993.md#DLM320623), [154](../1993/105-companies-act-1993.md#DLM320697), [165 to 168](../1993/105-companies-act-1993.md#DLM320825), [173](../1993/105-companies-act-1993.md#DLM320834), [179](../1993/105-companies-act-1993.md#DLM320842), [232 to 234](../1993/105-companies-act-1993.md#DLM321175), [236 to 238](../1993/105-companies-act-1993.md#DLM321187), [Part 15A](../1993/105-companies-act-1993.md#DLM321191), [Part 16](../1993/105-companies-act-1993.md#DLM321666), and [section 329](../1993/105-companies-act-1993.md#DLM322857) of the Companies Act 1993:
 - (f) rules 39, 41, 71, 87 to 89, 91, 94, 95, 96, 111, 125(3), 136, 137, 141 to 143, 190, and 191 of the Companies (Winding Up) Rules 1956, as continued in force by section 42(7) of the Companies Amendment Act 1993:
 - (g) [section 42(2)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948) of the Corporations (Investigation and Management) Act 1989:
@@ -1244,7 +1245,7 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - (ha) the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) (except [sections 150](../2006/55-insolvency-act-2006.md#DLM386480), [166(3)](../2006/55-insolvency-act-2006.md#DLM386907), [180](../2006/55-insolvency-act-2006.md#DLM386924), and [236(2)](../2006/55-insolvency-act-2006.md#DLM387217)):
 - (hb) any regulations or rules made under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298):
 - (i) rules 41 and 43 of the Insolvency Rules 1970:
-- (j) any regulations relating to liquidations made under the Companies Act 1955 or under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (j) any regulations relating to liquidations made under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (k) [sections 118](../1999/126-personal-property-securities-act-1999.md#DLM47113), [128](../1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../1999/126-personal-property-securities-act-1999.md#DLM47197), [170](../1999/126-personal-property-securities-act-1999.md#DLM47603), [179](../1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../1999/126-personal-property-securities-act-1999.md#DLM47633) of the Personal Property Securities Act 1999:
 - (l) the Model Law on Cross-Border Insolvency as set out in [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Insolvency (Cross-border) Act 2006.
 
@@ -1270,13 +1271,14 @@ For the purpose of providing a superannuation fund or retiring allowance for per
 - Section 26I(2): replaced, on 1 July 1994, by section 2 of the Judicature Amendment Act 1994 (1994 No 42).
 - Section 26I(2): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 26I(2)(a): replaced, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
-- Section 26I(2)(c): amended, on 8 May 1999, by [section 2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
-- Section 26I(2)(d): amended, on 8 May 1999, by [section 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
-- Section 26I(2)(d): amended, on 8 May 1999, by [section 2(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) of the Judicature Amendment Act 1999 (1999 No 36).
+- Section 26I(2)(b): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 26I(2)(c): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 26I(2)(d): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 26I(2)(e): replaced, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 26I(2)(e): amended, on 25 February 2012, by [section 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/11-judicature-amendment-act-2012.md) of the Judicature Amendment Act 2012 (2012 No 11).
 - Section 26I(2)(ha): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 26I(2)(hb): inserted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 26I(2)(j): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 26I(2)(k): inserted, on 15 December 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
 - Section 26I(2)(l): inserted, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
 - Section 26I(3): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
@@ -30094,6 +30096,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
 [High Court Amendment Rules (No 3) 2013](../../../secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618660) (SR 2013/425)
 
 [High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502035) (SR 2013/351)
@@ -30200,8 +30204,6 @@ Judicature (Rules Committee and Technical Advisers) Amendment Act 1999 (1999 No 
 
 [Judicature Amendment Act (No 2) 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/87-judicature-amendment-act-no-2-1999.md) (1999 No 87)
 
-[Judicature Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/36-judicature-amendment-act-1999.md) (1999 No 36)
-
 Immigration Amendment Act 1999 (1999 No 16): [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/16-immigration-amendment-act-1999.md)
 
 [Judicature Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) (1998 No 52)
@@ -30213,8 +30215,6 @@ Arbitration Act 1996 (1996 No 99): [sections 17](../1996/99-arbitration-act-1996
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
 Judicature Amendment Act 1994 (1994 No 42)
-
-Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
 
 Judicature Amendment Act 1993 (1993 No 117)
 
