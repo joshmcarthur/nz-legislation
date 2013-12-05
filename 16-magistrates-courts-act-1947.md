@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 24 October 1947
 
@@ -2360,9 +2360,17 @@ provided that if the judgment or order is one which may be appealed against with
 
 (1) No judgment or order of the court more than 6 years old shall be enforced without the leave of the court unless some payment has been made into court by or on behalf of the party liable therefor within the 12 months immediately before the issue of the proceedings for enforcement.
 
+(1A) A judgment that is an arbitral award entered as a judgment is more than 6 years old for the purposes of this section if 6 years have elapsed since the date on which the award became enforceable by action in New Zealand.
+
 (2) The court may, if it thinks fit, grant such leave on an *ex parte* application.
 
 1928 No 14 s 119
+
+<details><summary>Amendment history</summary>
+
+- Section 80(1A): inserted, on 5 December 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/114-district-courts-amendment-act-2013.md) of the District Courts Amendment Act 2013 (2013 No 114).
+
+</details>
 
 <a id="DLM243941"></a>
 
@@ -4054,6 +4062,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Courts Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/114-district-courts-amendment-act-2013.md) (2013 No 114)
 
 Bail Amendment Act 2013 (2013 No 66): [section 43](../2013/66-bail-amendment-act-2013.md#DLM4869225)
 
