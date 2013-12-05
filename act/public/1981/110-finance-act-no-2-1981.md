@@ -9,17 +9,17 @@ assent: "1981-10-22"
 
 # Finance Act (No 2) 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/110-finance-act-no-2-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/110-finance-act-no-2-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/110-finance-act-no-2-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/110/en/1989-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/110-finance-act-no-2-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/110-finance-act-no-2-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/110-finance-act-no-2-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/110/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 1989
+**Version as at:** 5 December 2013
 
 **Assent:** 22 October 1981
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Treasury.
 
@@ -96,34 +96,13 @@ An Act to make provision with respect to public finances and other matters
 
 #### 6 Premiums on shares issued in respect of mergers
 
-(1) In this section,—
+<details><summary>Amendment history</summary>
 
-**Act** means the Companies Act 1955
+- Section 6: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
-**company** means a company within the meaning of the Act
+</details>
 
-**equity share capital**, in relation to any company, means its issued capital excluding any part thereof which, neither as respects dividends nor as respects capital, carries any right to participate beyond a specified amount in a distribution
-
-**holding company** means a company formed for the purpose (among others) of acquiring control of 2 or more other companies
-
-**merged company**, in relation to any holding company, means a company—
-
-- (a) for the purpose (among others) of acquiring control of which that holding company was formed; and
-- (b) control of 90% or more of the equity share capital of which has, before 1 January 1983, been acquired by that holding company by virtue of the issue to members or former members of the merged company of shares in the holding company.
-
-(2) For the purposes of this section, a company shall be deemed to have acquired control of 90% or more of the equity share capital of any other company if it and any of its subsidiary companies (within the meaning of the Act) together hold 90% or more of the equity share capital of that other company.
-
-(3) Except to the extent that the transfer of any amount into a share premium account is, or was,—
-
-- (a) a term of any scheme sanctioned by the High Court pursuant to section 205 of the Act, under which a holding company acquires, or acquired, control of 90% or more of the equity share capital of a merged company; or
-- (b) a condition subject to which the sanction of the High Court to any such scheme is, or was, obtained; or
-- (c) a condition subject to which a holding company, pursuant to any scheme, arrangement, or agreement, under which it acquires, or acquired, control of 90% or more of the equity share capital of a merged company, issues, or issued, to members or former members of the merged company shares in the holding company,—
-
-section 64(1) of the Act shall not apply, and shall be deemed never to have applied, to the amount or value of the premium on any share in the holding company issued by the holding company to a shareholder or former shareholder of the merged company pursuant to that scheme, arrangement, or agreement.
-
-(4) Notwithstanding section 64(1) of, and paragraph 16(5) of Schedule 8 of, the Act, but subject to subsection (3), to the extent that any amount received by a holding company by way of dividend paid by a merged company has been paid by that merged company out of profits made by it before it became a merged company in relation to that holding company, that amount shall be available for distribution to the shareholders of the holding company.
-
-(5) Nothing in this section shall derogate from section 153(1) of the Act.
+*\[Repealed\]*
 
 <a id="DLM53312"></a>
 
@@ -195,50 +174,23 @@ section 64(1) of the Act shall not apply, and shall be deemed never to have appl
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Finance Act (No 2) 1981. The reprint incorporates all the amendments to the Act as at 31 July 1989, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Finance Act (No 2) 1981 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Land Tax Amendment Act 1989 (1989 No 50): section 10
 
