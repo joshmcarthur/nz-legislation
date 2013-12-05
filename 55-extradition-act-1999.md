@@ -9,9 +9,9 @@ assent: "1999-05-20"
 
 # Extradition Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 20 May 1999
 
@@ -2375,7 +2375,7 @@ An extradition treaty made between New Zealand and another country after the com
 
 (1) For the purposes of this Act and any Order in Council in force under [section 15](#DLM26205) or [section 104](#DLM27321), the following offences are deemed to be offences described in any extradition treaty concluded before the commencement of [section 6](../2002/21-extradition-amendment-act-2002.md#DLM145470) of the Extradition Amendment Act 2002 and for the time being in force between New Zealand and any foreign country that is a party to a convention or protocol referred to in subsection (5):
 
-- (a) every offence against any of [sections 98A](../1961/43-crimes-act-1961.md#DLM328596), [98C](../1961/43-crimes-act-1961.md#DLM328720), [98D](../1961/43-crimes-act-1961.md#DLM328722), [100](../1961/43-crimes-act-1961.md#DLM328743), [101](../1961/43-crimes-act-1961.md#DLM328744), [102](../1961/43-crimes-act-1961.md#DLM328746), [103](../1961/43-crimes-act-1961.md#DLM328748), [104](../1961/43-crimes-act-1961.md#DLM328751), [105](../1961/43-crimes-act-1961.md#DLM328753), [116](../1961/43-crimes-act-1961.md#DLM329005), [117](../1961/43-crimes-act-1961.md#DLM329007), and [257A](../1961/43-crimes-act-1961.md#DLM330448) of the Crimes Act 1961:
+- (a) every offence against any of [sections 98A](../1961/43-crimes-act-1961.md#DLM328596), [98C](../1961/43-crimes-act-1961.md#DLM328720), [98D](../1961/43-crimes-act-1961.md#DLM328722), [100](../1961/43-crimes-act-1961.md#DLM328743), [101](../1961/43-crimes-act-1961.md#DLM328744), [102](../1961/43-crimes-act-1961.md#DLM328746), [103](../1961/43-crimes-act-1961.md#DLM328748), [104](../1961/43-crimes-act-1961.md#DLM328751), [105](../1961/43-crimes-act-1961.md#DLM328753), [116](../1961/43-crimes-act-1961.md#DLM329005), [117](../1961/43-crimes-act-1961.md#DLM329007), and [243](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961:
 - (b) every offence against any of [sections 29A](../1992/92-passports-act-1992.md#DLM278086), [30](../1992/92-passports-act-1992.md#DLM278094), [30A](../1992/92-passports-act-1992.md#DLM278097), [31(1)](../1992/92-passports-act-1992.md#DLM278099), [31(2)](../1992/92-passports-act-1992.md#DLM278099), and [32](../1992/92-passports-act-1992.md#DLM278310) of the Passports Act 1992:
 - (c) any offence against any enactment if—
   - (i) it is punishable by imprisonment for a term of 4 years or more; and
@@ -2406,6 +2406,7 @@ An extradition treaty made between New Zealand and another country after the com
 - Section 101B: inserted, by [section 6](../2002/21-extradition-amendment-act-2002.md#DLM145469) of the Extradition Amendment Act 2002 (2002 No 21).
 - Section 101B: brought into force, so far as it implements the TOC convention, on 29 September 2003, by [clause 2](../../../secondary-legislation/pco-drafted/2003/238-extradition-amendment-act-commencement-order-2003.md#DLM211103) of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
 - Section 101B: brought into force, so far as it implements the migrants protocol and trafficking protocol, on 1 January 2004, by [clause 3](../../../secondary-legislation/pco-drafted/2003/238-extradition-amendment-act-commencement-order-2003.md#DLM211104) of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
+- Section 101B(1)(a): amended, on 5 December 2013, by [section 4](../2013/116-extradition-amendment-act-2013.md#DLM5621907) of the Extradition Amendment Act 2013 (2013 No 116).
 
 </details>
 
@@ -2972,6 +2973,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Extradition Amendment Act 2013](../2013/116-extradition-amendment-act-2013.md#DLM5621900) (2013 No 116)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
