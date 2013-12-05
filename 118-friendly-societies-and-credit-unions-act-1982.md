@@ -9,17 +9,17 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 1 December 1982
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -1689,7 +1689,7 @@ shall be decided in the manner directed by the rules of the society or branch (i
 (4) Where, in accordance with subsection (3), there is sent to the Registrar a copy of a special resolution passed at a meeting of a registered friendly society for the purpose of—
 
 - (a) amalgamating with another registered society or societies; or
-- (b) transferring its engagements to another registered society or company registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be—
+- (b) transferring its engagements to another registered society or company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)—
 
 the Registrar shall not register the copy before the expiry of a period of 6 weeks commencing with the day on which he receives it, or, where objection has been made under [section 85](#DLM60260), he shall not register the copy until the period specified in subsection (3) of that section has expired.
 
@@ -1697,7 +1697,7 @@ the Registrar shall not register the copy before the expiry of a period of 6 wee
 
 <details><summary>Amendment history</summary>
 
-- Section 82(4)(b): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 82(4)(b): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -1711,7 +1711,7 @@ the Registrar shall not register the copy before the expiry of a period of 6 wee
 
 (2) A registered society may by special resolution transfer its engagements to any other registered society which may (by special resolution or in such other manner as may be authorised by its rules) undertake to fulfil the engagements of that society.
 
-(3) A registered society may by special resolution determine to transfer its engagements to a company registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be.
+(3) A registered society may by special resolution determine to transfer its engagements to a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 (4) A society which has branches shall not amalgamate or transfer its engagements pursuant to this section except with the consent of the central body of the society.
 
@@ -1727,9 +1727,9 @@ the Registrar shall not register the copy before the expiry of a period of 6 wee
 - (c) the compensation or other consideration (if any) proposed to be paid to the officers of the relevant society, and of the other society or societies or company concerned:
 - (d) the payments (if any) to be made to the members of the relevant society, and of the other society or societies concerned, in consideration of the union or transfer of engagements.
 
-(7) Subject to [section 97](#DLM60279), where a registered society transfers all its engagements to a company registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, the registration of that society under this Act and the registration of its branches shall thereupon become void and shall be cancelled by the Registrar.
+(7) Subject to [section 97](#DLM60279), where a registered society transfers all its engagements to a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the registration of that society under this Act and the registration of its branches shall thereupon become void and shall be cancelled by the Registrar.
 
-(8) Where a registered society transfers part of its engagements to a company registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, then, notwithstanding anything to the contrary in [section 52](#DLM59888), the society may, with the approval of the Registrar, hold shares in that company subject to such conditions as the Registrar thinks fit.
+(8) Where a registered society transfers part of its engagements to a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), then, notwithstanding anything to the contrary in [section 52](#DLM59888), the society may, with the approval of the Registrar, hold shares in that company subject to such conditions as the Registrar thinks fit.
 
 (9) No amalgamation or transfer of engagements shall prejudice any right of a creditor of either or any society which is a party thereto.
 
@@ -1737,9 +1737,9 @@ the Registrar shall not register the copy before the expiry of a period of 6 wee
 
 <details><summary>Amendment history</summary>
 
-- Section 83(3): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 83(7): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 83(8): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 83(3): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 83(7): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 83(8): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -1908,15 +1908,13 @@ or of his own volition in respect of any particular registered society or branch
 
 #### 90A Transitional provisions applying to liquidation of societies
 
-(1) Nothing in [section 90](#DLM60266) shall apply to or affect the winding up of a society commenced before the commencement of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) or anything done by or in relation to a society under Part 6 of the Companies Act 1955 before the commencement of that Act, and section 90 of this Act and Part 6 of the Companies Act 1955, as in force before the commencement of that Act, shall continue in force in relation thereto as if that Act had not been passed.
-
-(2) In the liquidation of a society under [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993, nothing in any of [sections 292 to 299](../1993/105-companies-act-1993.md#DLM321975) of that Act applies in relation to any transaction entered into by a society, or any matter that arose, before the commencement of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md), but sections 309, 310, 311, 311A, 311B, and 311C of the Companies Act 1955, as in force before the commencement of that Act, shall continue to apply in respect of that transaction or matter as if that Act had not been passed.
-
 <details><summary>Amendment history</summary>
 
-- Section 90A: inserted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 90A: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60270"></a>
 
@@ -3103,15 +3101,13 @@ On the application of the Registrar, the High Court may appoint a liquidator of 
 
 #### 138A Transitional provisions applying to liquidation of credit unions
 
-(1) Nothing in [section 138](#DLM60874) shall apply to or affect the winding up of a credit union commenced before the commencement of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) or anything done by or in relation to a credit union under Part 6 of the Companies Act 1955 before the commencement of that Act, and section 138 of this Act and Part 6 of the Companies Act 1955, as in force before the commencement of that Act, shall continue in force in relation thereto as if that Act had not been passed.
-
-(2) In the liquidation of a credit union under [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993, nothing in any of [sections 292 to 299](../1993/105-companies-act-1993.md#DLM321975) of that Act applies in relation to any transaction entered into by a credit union, or any matter that arose, before the commencement of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md), but sections 309, 310, 311, 311A, 311B, and 311C of the Companies Act 1955, as in force before the commencement of that Act, shall continue to apply in respect of that transaction or matter as if that Act had not been passed.
-
 <details><summary>Amendment history</summary>
 
-- Section 138A: inserted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 138A: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60879"></a>
 
@@ -3861,50 +3857,23 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 Every application, investigation, proceeding, action, or other matter concerning a common bond that was commenced under section 135(4)(b), 138(c), or 140(1)(c)(ii) before the commencement of this Act may continue as if this Act had not been passed.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Friendly Societies and Credit Unions Act 1982. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Friendly Societies and Credit Unions Act 1982 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this eprint (most recent first)
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 [Friendly Societies and Credit Unions Amendment Act 2012](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444306) (2012 No 64)
 
