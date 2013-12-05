@@ -9,15 +9,13 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 4 August 1908
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered in the Ministry of Commerce.
 
@@ -368,7 +366,7 @@ With respect to the property and funds of registered societies the following pro
   - (iii) in any debentures, bonds, or Treasury bills issued by or on behalf of the Government under the authority of any Act:
   - (iv) upon any other security expressly directed by the rules of the society:
 - (b) the rules may provide for the advancing of money by the society to members on the security of real or personal property:
-- (c) the society may, if its rules so allow, invest any part of its capital in the shares or on the security of any other society registered under this Act or under the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767), or of any company registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or incorporated by Act or by charter, provided that no such investments shall be made in the shares of any society or company other than one with limited liability; and a society so investing may make such investment in its registered name, and shall be deemed to be a person within the meaning of those Acts:
+- (c) the society may, if its rules so allow, invest any part of its capital in the shares or on the security of any other society registered under this Act or under the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767), or of any company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or incorporated by Act or by charter, provided that no such investments shall be made in the shares of any society or company other than one with limited liability; and a society so investing may make such investment in its registered name, and shall be deemed to be a person within the meaning of those Acts:
 - (d) any other body corporate may, if its regulations permit, hold shares by its corporate name in a society:
 - (e) in the rules or any schedules thereto may be set forth the forms of conveyance, surrender, mortgage, transfer, agreement, bond, or other instrument necessary for carrying the purposes of the society into effect:
 - (f) the profits of the society may be applied to any lawful purpose:
@@ -382,6 +380,7 @@ With respect to the property and funds of registered societies the following pro
 
 - Paragraph (a)(ii) was substituted, as from 21 November 1973, by section 2 Industrial and Provident Societies Amendment Act 1973 (1973 No 68).
 - Paragraph (c) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 10(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Paragraph (h) was amended, as from 1 January 1953, by substituting the Land Transfer Act 1952 (1952 No 52) for the repealed Land Transfer Act 1908.
 - Section 10(i): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -660,7 +659,7 @@ provided that, to the extent that an appeal or application in respect of any suc
 
 (5) A society may, by special resolution, determine to apply to be registered as a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-(6) A society may, by special resolution, determine to amalgamate with or transfer its engagements to a company registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be.
+(6) A society may, by special resolution, determine to amalgamate with or transfer its engagements to a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 (7) A copy of every special resolution passed for any of the purposes referred to in subsections (1), (3), (4), or (6), signed by the chairperson of the meeting and countersigned by the secretary of the society, shall be sent to the Registrar, and be registered, and until it is registered, the special resolution shall not take effect.
 
@@ -669,6 +668,7 @@ provided that, to the extent that an appeal or application in respect of any suc
 <details><summary>Amendment history</summary>
 
 - Section 14 was substituted and sections 14A and 14B were inserted, as from 1 September 1996, by [section 51](../1996/24-co-operative-companies-act-1996.md#DLM377310) Co-operative Companies Act 1996 (1996 No 24). *See* [clause 2](../../../secondary-legislation/pco-drafted/1996/211-co-operative-companies-act-commencement-order-1996.md#DLM217302) Co-operative Companies Act Commencement Order 1996 (SR 1996/211).
+- Section 14A(6): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -1065,19 +1065,19 @@ E F, Registrar.
 
 \[*Seal or stamp of Registrar.*\]
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Industrial and Provident Societies Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Industrial and Provident Societies Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
