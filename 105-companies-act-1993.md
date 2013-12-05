@@ -9,17 +9,17 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 28 September 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -219,7 +219,7 @@ the document may be delivered or that thing may be done to that District Registr
 
 and **related company** has a corresponding meaning.
 
-(4) For the purposes of subsection (3), a company within the meaning of section 2 of the Companies Act 1955 is related to another company if, were it a company within the meaning of subsection (1) of this section, it would be related to that other company.
+(4) *\[Repealed\]*
 
 (5) A reference in this Act to an **address** means,—
 
@@ -231,16 +231,17 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **concise annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 16](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 2(1) **exempt company**: substituted, on 22 November 2006, by [section 4(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 2(1) **exempt company**: replaced, on 22 November 2006, by [section 4(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **financial markets participant**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **receiver**: inserted, on 1 November 2007, by [section 4(1)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 2(1) **relative** paragraph (a): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) **relative** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **relative** paragraph (a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **relative** paragraph (b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **relative** paragraph (ba): inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) **spouse**: substituted, on 1 November 2007, by [section 4(2)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 2(1) **spouse**: replaced, on 1 November 2007, by [section 4(2)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(3)(b): amended, on 15 April 2004, by [section 3](../2004/24-companies-amendment-act-no-2-2004.md#DLM244126) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 2(4): repealed, on 5 December 2013, by [section 4](../2013/111-companies-amendment-act-2013.md#DLM5620807) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -271,9 +272,9 @@ and **related company** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
-- Section 3(3): added, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
-- Section 3(4): added, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
-- Section 3(5): added, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
+- Section 3(3): inserted, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
+- Section 3(4): inserted, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
+- Section 3(5): inserted, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
 
 </details>
 
@@ -328,7 +329,13 @@ Corporations Act 1989 s 46 (Aust)
 
 #### 6 Extended meaning of subsidiary
 
-For the purposes of this Act, a company within the meaning of section 2 of the Companies Act 1955 is a **subsidiary** of another company if, were it a company within the meaning of [section 2](#DLM319576) of this Act, it would be a subsidiary of that other company.
+<details><summary>Amendment history</summary>
+
+- Section 6: repealed, on 5 December 2013, by [section 5](../2013/111-companies-amendment-act-2013.md#DLM5620808) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM320102"></a>
 
@@ -534,8 +541,8 @@ The registered name of a company must end with the word “Limited” or the wor
 (2) The Registrar must not reserve a name—
 
 - (a) the use of which would contravene an enactment; or
-- (b) that is identical or almost identical to the name of another company or another company under the Companies Act 1955; or
-- (c) that is identical or almost identical to a name that the Registrar has already reserved under this Act or the Companies Act 1955 and that is still available for registration; or
+- (b) that is identical or almost identical to the name of another company; or
+- (c) that is identical or almost identical to a name that the Registrar has already reserved under this Act and that is still available for registration; or
 - (d) that, in the opinion of the Registrar, is offensive.
 
 (3) The Registrar must advise the applicant by notice in writing—
@@ -545,6 +552,8 @@ The registered name of a company must end with the word “Limited” or the wor
 
 <details><summary>Amendment history</summary>
 
+- Section 22(2)(b): amended, on 5 December 2013, by [section 6(1)](../2013/111-companies-amendment-act-2013.md#DLM5620809) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 22(2)(c): amended, on 5 December 2013, by [section 6(2)](../2013/111-companies-amendment-act-2013.md#DLM5620809) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 23(3)(b): amended, on 1 July 1994, by section 2 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
@@ -769,7 +778,7 @@ A share in a company is personal property.
 
 <details><summary>Amendment history</summary>
 
-- Section 37(2)(a): substituted, on 1 July 1994, by section 5 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 37(2)(a): replaced, on 1 July 1994, by section 5 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -807,7 +816,7 @@ A contract or deed under which a company is or may be required to issue shares, 
 
 <details><summary>Amendment history</summary>
 
-- Section 40: substituted, on 3 May 2001, by [section 4](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90178) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 40: replaced, on 3 May 2001, by [section 4](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90178) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 
 </details>
 
@@ -1164,7 +1173,7 @@ the reduction of liability effected by the amalgamation is to be treated for the
 
 <details><summary>Amendment history</summary>
 
-- Section 59(3)(b): substituted, on 1 July 1994, by section 8 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 59(3)(b): replaced, on 1 July 1994, by section 8 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -1249,7 +1258,7 @@ the reduction of liability effected by the amalgamation is to be treated for the
 
 <details><summary>Amendment history</summary>
 
-- Section 61(7): substituted, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 61(7): replaced, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 61(7)(b): amended, on 24 November 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md) of the Securities Markets Amendment Act 2009 (2009 No 54).
 
 </details>
@@ -1361,7 +1370,7 @@ For the purposes of [section 61](#DLM320184), a disclosure document is a documen
 
 <details><summary>Amendment history</summary>
 
-- Section 65(2): substituted, on 1 July 1994, by section 11(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 65(2): replaced, on 1 July 1994, by section 11(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 65(2A): repealed, on 31 August 2012, by [section 4(1)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443908) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 - Section 65(2B): inserted, on 1 July 1994, by section 11(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 65(3): amended, on 31 August 2012, by [section 4(2)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443908) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
@@ -1383,7 +1392,7 @@ For the purposes of [section 61](#DLM320184), a disclosure document is a documen
 
 <details><summary>Amendment history</summary>
 
-- Section 66(1): substituted, on 1 July 1994, by section 2 of the Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82).
+- Section 66(1): replaced, on 1 July 1994, by section 2 of the Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82).
 - Section 66(1): amended, on 17 September 2008, by [section 5](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036525) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 
 </details>
@@ -1486,7 +1495,7 @@ For the purposes of this Act, a share is **redeemable** if—
 
 <details><summary>Amendment history</summary>
 
-- Section 68: substituted, on 3 June 1998, by [section 2](../1998/31-companies-amendment-act-1998.md#DLM426271) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 68: replaced, on 3 June 1998, by [section 2](../1998/31-companies-amendment-act-1998.md#DLM426271) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -1683,10 +1692,10 @@ For the purposes of [section 71](#DLM320413), a **disclosure document** is a doc
 <details><summary>Amendment history</summary>
 
 - Section 77(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 77(6): substituted, on 1 July 1994, by section 12 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 77(6): replaced, on 1 July 1994, by section 12 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 77(6) **assets**: amended, on 15 April 2004, by [section 5(a)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244128) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 77(6) **liabilities**: amended, on 15 April 2004, by [section 5(b)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244128) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 77(7): added, on 1 July 1994, by section 12 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 77(7): inserted, on 1 July 1994, by section 12 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -1816,7 +1825,7 @@ For the purposes of [section 78](#DLM320432), a disclosure document is a documen
 
 <details><summary>Amendment history</summary>
 
-- Section 83(2)(d): substituted, on 30 June 1997, by [section 6](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409544) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 83(2)(d): replaced, on 30 June 1997, by [section 6](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409544) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -1873,7 +1882,7 @@ For the purposes of [section 78](#DLM320432), a disclosure document is a documen
 
 <details><summary>Amendment history</summary>
 
-- Section 85(1)(c): substituted, on 3 May 2001, by [section 5](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90180) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 85(1)(c): replaced, on 3 May 2001, by [section 5](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90180) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 85(1A): inserted, on 24 November 2009, by [section 17(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 85(2): amended, on 24 November 2009, by [section 17(2)(a)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 85(2): amended, on 24 November 2009, by [section 17(2)(b)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166014) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
@@ -2042,7 +2051,7 @@ No notice of a trust, whether express, implied, or constructive, may be entered 
 
 <details><summary>Amendment history</summary>
 
-- Section 95(2): substituted, on 24 November 2009, by [section 18](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166015) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 95(2): replaced, on 24 November 2009, by [section 18](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166015) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 95(6A): inserted, on 1 July 1994, by section 13 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
@@ -2186,10 +2195,10 @@ In this Act, the term **shareholder**, in relation to a company, means—
 
 <details><summary>Amendment history</summary>
 
-- Section 98(6)(a): substituted, on 26 April 1999, by [section 2(1)](../1999/19-companies-amendment-act-1999.md#DLM22769) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 98(6)(a): replaced, on 26 April 1999, by [section 2(1)](../1999/19-companies-amendment-act-1999.md#DLM22769) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 98(6)(b): amended, on 26 April 1999, by [section 2(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22769) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 98(6)(b): amended, on 3 June 1998, by [section 3](../1998/31-companies-amendment-act-1998.md#DLM426272) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 98(6)(c): added, on 3 June 1998, by [section 3](../1998/31-companies-amendment-act-1998.md#DLM426272) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 98(6)(c): inserted, on 3 June 1998, by [section 3](../1998/31-companies-amendment-act-1998.md#DLM426272) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 98(6)(c): amended, on 26 April 1999, by [section 2(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22769) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
@@ -2464,7 +2473,7 @@ give a written notice to the company requiring the company to purchase those sha
 
 <details><summary>Amendment history</summary>
 
-- Section 112: substituted, on 17 September 2008, by [section 7](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036527) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+- Section 112: replaced, on 17 September 2008, by [section 7](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036527) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 
 </details>
 
@@ -2687,7 +2696,7 @@ The taking of action by a company affecting the rights attached to shares is not
 
 <details><summary>Amendment history</summary>
 
-- Section 120: substituted, on 2 September 1996, by section 3(1) of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
+- Section 120: replaced, on 2 September 1996, by section 3(1) of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
 - Section 120(1)(a): repealed, on 3 June 1998, by [section 4](../1998/31-companies-amendment-act-1998.md#DLM426273) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
@@ -2744,10 +2753,10 @@ is made in accordance with this Act or the constitution of the company.
 
 <details><summary>Amendment history</summary>
 
-- Section 122(1): substituted, on 30 June 1997, by [section 8(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 122(1): replaced, on 30 June 1997, by [section 8(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 - Section 122(3A): inserted, on 30 June 1997, by [section 8(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 - Section 122(3A): amended, on 3 May 2001, by [section 8](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90183) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
-- Section 122(5): substituted, on 17 September 2008, by [section 9](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1582200) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+- Section 122(5): replaced, on 17 September 2008, by [section 9](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1582200) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 
 </details>
 
@@ -2800,8 +2809,8 @@ are,—
 
 <details><summary>Amendment history</summary>
 
-- Section 125(1)(c): substituted, on 30 June 1997, by [section 9(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409547) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Section 125(1)(e): substituted, on 30 June 1997, by [section 9(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409547) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 125(1)(c): replaced, on 30 June 1997, by [section 9(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409547) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 125(1)(e): replaced, on 30 June 1997, by [section 9(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409547) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -2904,7 +2913,7 @@ In this Act, the terms **board** and **board of directors**, in relation to a co
 
 <details><summary>Amendment history</summary>
 
-- Section 129(2) **major transaction**: substituted, on 1 July 1994, by section 17(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 129(2) **major transaction**: replaced, on 1 July 1994, by section 17(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 129(2) **major transaction** paragraph (c): amended, on 15 April 2004, by [section 8(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244131) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 129(2A): inserted, on 1 July 1994, by section 17(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 129(2A): amended, on 3 May 2001, by [section 10](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90185) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
@@ -3271,9 +3280,9 @@ A company must have at least 1 director.
 
 - (a) a person who is under 18 years of age:
 - (b) a person who is an undischarged bankrupt:
-- (ba) a person who would, but for the repeal of section 188A or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company within the meaning of that Act:
-- (c) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under section 199K or section 199L of the Companies Act 1955 or who would be so prohibited but for the repeal of that Act:
-- (d) a person who is prohibited from being an officer or promoter of or being concerned or taking part in the management of a company under section 199N of the Companies Act 1955 or who would be so prohibited but for the repeal of that Act:
+- (ba) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 - (e) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259):
 - (ea) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (eb) a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a prescribed country, State, or territory outside New Zealand:
@@ -3289,7 +3298,9 @@ A company must have at least 1 director.
 
 <details><summary>Amendment history</summary>
 
-- Section 151(2)(ba): inserted, on 1 July 1994, by section 18 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 151(2)(ba): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 151(2)(c): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 151(2)(d): repealed, on 5 December 2013, by [section 7](../2013/111-companies-amendment-act-2013.md#DLM5620810) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 151(2)(ea): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 151(2)(eb): inserted, on 18 June 2007, by [section 5(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392158) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
@@ -3496,7 +3507,7 @@ the director or employee is personally liable to the company for the cost of eff
 
 <details><summary>Amendment history</summary>
 
-- Section 162(5)(c): substituted, on 3 June 1998, by [section 5](../1998/31-companies-amendment-act-1998.md#DLM426274) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 162(5)(c): replaced, on 3 June 1998, by [section 5](../1998/31-companies-amendment-act-1998.md#DLM426274) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -3804,7 +3815,7 @@ the court may make an order requiring the company to supply the information.
 
 <details><summary>Amendment history</summary>
 
-- Section 180(1A): substituted, on 30 June 1997, by [section 14](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409552) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 180(1A): replaced, on 30 June 1997, by [section 14](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409552) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -3820,7 +3831,7 @@ the court may make an order requiring the company to supply the information.
 
 <details><summary>Amendment history</summary>
 
-- Section 181(3): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 181(3): replaced, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -4189,8 +4200,8 @@ the Registrar may appoint an auditor.
 <details><summary>Amendment history</summary>
 
 - Section 196(1A): inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
-- Section 196(2): substituted, on 30 June 1997, by [section 15](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409553) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Section 196(3): substituted, on 20 April 2010, by [section 4(1)](../2010/13-companies-amendment-act-2010.md#DLM2853003) of the Companies Amendment Act 2010 (2010 No 13).
+- Section 196(2): replaced, on 30 June 1997, by [section 15](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409553) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 196(3): replaced, on 20 April 2010, by [section 4(1)](../2010/13-companies-amendment-act-2010.md#DLM2853003) of the Companies Amendment Act 2010 (2010 No 13).
 - Section 196(3A): inserted, on 15 April 2004, by [section 10](../2004/24-companies-amendment-act-no-2-2004.md#DLM244134) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 196(3B): inserted, on 15 April 2004, by [section 10](../2004/24-companies-amendment-act-no-2-2004.md#DLM244134) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 196(8): repealed, on 20 April 2010, by [section 4(2)](../2010/13-companies-amendment-act-2010.md#DLM2853003) of the Companies Amendment Act 2010 (2010 No 13).
@@ -4222,7 +4233,7 @@ The fees and expenses of an auditor of a company shall be fixed,—
 
 <details><summary>Amendment history</summary>
 
-- Section 197(d): added, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 197(d): inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
 
@@ -4280,8 +4291,8 @@ The fees and expenses of an auditor of a company shall be fixed,—
 
 <details><summary>Amendment history</summary>
 
-- Section 199(1): substituted, on 16 September 1996, by section 4(1) of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
-- Section 199(1)(a): substituted, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Section 199(1): replaced, on 16 September 1996, by section 4(1) of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
+- Section 199(1)(a): replaced, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - Section 199(1)(a): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 199(1)(ab): inserted, on 1 July 2012, by [section 82](../2011/21-auditor-regulation-act-2011.md#DLM3231525) of the Auditor Regulation Act 2011 (2011 No 21).
 - Section 199(1)(b): repealed, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
@@ -4345,7 +4356,7 @@ The fees and expenses of an auditor of a company shall be fixed,—
 <details><summary>Amendment history</summary>
 
 - Section 203 heading: amended, on 15 April 2004, by [section 11(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244135) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 203(1): substituted, on 15 April 2004, by [section 11(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244135) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 203(1): replaced, on 15 April 2004, by [section 11(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244135) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -4418,7 +4429,7 @@ as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Section 208: substituted, on 2 September 1996, by section 5 of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
+- Section 208: replaced, on 2 September 1996, by section 5 of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
 
 </details>
 
@@ -4464,7 +4475,7 @@ as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Section 209: substituted, on 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 209: replaced, on 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -4562,8 +4573,8 @@ as the case may be.
 - Section 211(1)(f): amended, on 3 June 1998, by [section 6(1)(b)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 211(1)(h): amended, on 3 June 1998, by [section 6(1)(c)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 211(2): amended, on 3 June 1998, by [section 6(2)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 211(3): substituted, on 3 June 1998, by [section 6(3)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 211(4): added, on 3 June 1998, by [section 6(3)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 211(3): replaced, on 3 June 1998, by [section 6(3)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 211(4): inserted, on 3 June 1998, by [section 6(3)](../1998/31-companies-amendment-act-1998.md#DLM426275) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -4596,7 +4607,7 @@ If, under [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guid
 <details><summary>Amendment history</summary>
 
 - Section 212: amended, on 18 June 2007, by [section 10(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392168) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
-- Section 212(2): added, on 18 June 2007, by [section 10(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392168) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 212(2): inserted, on 18 June 2007, by [section 10(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392168) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -4819,10 +4830,10 @@ Two or more companies may amalgamate, and continue as 1 company, which may be on
 <details><summary>Amendment history</summary>
 
 - Section 222(1)(b)(iii): amended, on 30 June 1997, by [section 16(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Section 222(1)(b)(iv): added, on 30 June 1997, by [section 16(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 222(1)(b)(iv): inserted, on 30 June 1997, by [section 16(1)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 - Section 222(2): amended, on 3 June 1998, by [section 8](../1998/31-companies-amendment-act-1998.md#DLM426277) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 222(2)(b)(iii): amended, on 30 June 1997, by [section 16(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
-- Section 222(2)(b)(iv): added, on 30 June 1997, by [section 16(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 222(2)(b)(iv): inserted, on 30 June 1997, by [section 16(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 - Section 222(5): amended, on 30 June 1997, by [section 16(3)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409554) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
@@ -4863,7 +4874,7 @@ For the purpose of effecting an amalgamation the following documents must be del
 <details><summary>Amendment history</summary>
 
 - Section 224(1)(a): amended, on 1 July 1994, by section 26(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Section 224(1)(b)(ii): substituted, on 1 July 1994, by section 26(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 224(1)(b)(ii): replaced, on 1 July 1994, by section 26(2) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -4948,7 +4959,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 227 **company**: inserted, on 1 November 2007, by [section 5](../2006/56-companies-amendment-act-2006.md#DLM387959) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 227 **creditor**: substituted, on 1 July 1994, by section 28 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 227 **creditor**: replaced, on 1 July 1994, by section 28 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -5093,7 +5104,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 235 **creditor**: substituted, on 1 July 1994, by section 29 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 235 **creditor**: replaced, on 1 July 1994, by section 29 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -5452,7 +5463,7 @@ Corporations Act 2001 s 436C (Aust)
 
 - Section 239L: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 239L(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 239L(3): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 239L(3): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -7788,7 +7799,7 @@ Corporations Act 2001 s 447B (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239ADP: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 239ADP(1): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 239ADP(1): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
 
@@ -8473,7 +8484,7 @@ For the purposes of the single administration of a pool, the pool companies may 
 
 <details><summary>Amendment history</summary>
 
-- Section 240(1) **creditor**: substituted, on 1 July 1994, by section 30 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 240(1) **creditor**: replaced, on 1 July 1994, by section 30 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 240(1) **Official Assignee**: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
@@ -8532,13 +8543,13 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 
 <details><summary>Amendment history</summary>
 
-- Section 241(2): substituted, on 1 November 2007, by [section 7](../2006/56-companies-amendment-act-2006.md#DLM389207) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 241(2): replaced, on 1 November 2007, by [section 7](../2006/56-companies-amendment-act-2006.md#DLM389207) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 241(2)(c)(va): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 241(2)(c)(vii): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 241(2)(c)(vii): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 241(2)(c)(vii): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 241(2)(c)(viii): inserted, on 25 February 2012, by [regulation 4(1)](../2012/7-companies-amendment-act-2012.md#DLM4013907) of the Companies Amendment Act 2012 (2012 No 7).
 - Section 241(2A): inserted, on 25 February 2012, by [regulation 4(2)](../2012/7-companies-amendment-act-2012.md#DLM4013907) of the Companies Amendment Act 2012 (2012 No 7).
-- Section 241(5): substituted, on 26 April 1999, by [section 3](../1999/19-companies-amendment-act-1999.md#DLM22770) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 241(5): replaced, on 26 April 1999, by [section 3](../1999/19-companies-amendment-act-1999.md#DLM22770) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -8576,7 +8587,7 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 <details><summary>Amendment history</summary>
 
 - Section 241A: inserted, on 26 April 1999, by [section 4](../1999/19-companies-amendment-act-1999.md#DLM22771) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 241A(1)(d): added, on 1 November 2007, by [section 8](../2006/56-companies-amendment-act-2006.md#DLM389208) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 241A(1)(d): inserted, on 1 November 2007, by [section 8](../2006/56-companies-amendment-act-2006.md#DLM389208) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -8632,10 +8643,10 @@ Where 2 or more persons are appointed as liquidators of a company, those persons
 - Section 243(1)(a): amended, on 3 June 1998, by [section 9(1)(a)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 243(1)(b): amended, on 3 June 1998, by [section 9(1)(b)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 243(1A): inserted, on 3 June 1998, by [section 9(2)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 243(2): substituted, on 1 November 2007, by [section 16](../2006/56-companies-amendment-act-2006.md#DLM389219) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 243(2): replaced, on 1 November 2007, by [section 16](../2006/56-companies-amendment-act-2006.md#DLM389219) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 243(4): amended, on 3 June 1998, by [section 9(4)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 243(4A): inserted, on 3 June 1998, by [section 9(5)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 243(11): added, on 1 November 2007, by [section 9](../2006/56-companies-amendment-act-2006.md#DLM389209) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 243(11): inserted, on 1 November 2007, by [section 9](../2006/56-companies-amendment-act-2006.md#DLM389209) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -8669,7 +8680,7 @@ forthwith call a meeting of the creditors of the company for the purpose specifi
 
 <details><summary>Amendment history</summary>
 
-- Section 245(2): substituted, on 1 November 2007, by [section 17](../2006/56-companies-amendment-act-2006.md#DLM389220) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 245(2): replaced, on 1 November 2007, by [section 17](../2006/56-companies-amendment-act-2006.md#DLM389220) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -8742,9 +8753,9 @@ Corporations Act 2001 s 600A (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 246(4): added, on 26 April 1999, by [section 5](../1999/19-companies-amendment-act-1999.md#DLM22772) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 246(5): added, on 26 April 1999, by [section 5](../1999/19-companies-amendment-act-1999.md#DLM22772) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 246(6): added, on 26 April 1999, by [section 5](../1999/19-companies-amendment-act-1999.md#DLM22772) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 246(4): inserted, on 26 April 1999, by [section 5](../1999/19-companies-amendment-act-1999.md#DLM22772) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 246(5): inserted, on 26 April 1999, by [section 5](../1999/19-companies-amendment-act-1999.md#DLM22772) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 246(6): inserted, on 26 April 1999, by [section 5](../1999/19-companies-amendment-act-1999.md#DLM22772) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
 
@@ -8827,7 +8838,7 @@ as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Section 250(2): substituted, on 1 November 2007, by [section 10](../2006/56-companies-amendment-act-2006.md#DLM389210) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 250(2): replaced, on 1 November 2007, by [section 10](../2006/56-companies-amendment-act-2006.md#DLM389210) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 250(2)(ea): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 250(2A): inserted, on 1 November 2007, by [section 10](../2006/56-companies-amendment-act-2006.md#DLM389210) of the Companies Amendment Act 2006 (2006 No 56).
 
@@ -8980,8 +8991,8 @@ on such terms and conditions as the court thinks fit.
 <details><summary>Amendment history</summary>
 
 - Section 255(2)(a)(ii): amended, on 26 April 1999, by [section 6(a)](../1999/19-companies-amendment-act-1999.md#DLM22773) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 255(2)(c)(i): substituted, on 1 November 2007, by [section 19(1)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 255(2)(c)(ii)(C): added, on 1 November 2007, by [section 19(2)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 255(2)(c)(i): replaced, on 1 November 2007, by [section 19(1)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 255(2)(c)(ii)(C): inserted, on 1 November 2007, by [section 19(2)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 255(2)(d): amended, on 26 April 1999, by [section 6(b)](../1999/19-companies-amendment-act-1999.md#DLM22773) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 255(3)(a): amended, on 1 November 2007, by [section 12](../2006/56-companies-amendment-act-2006.md#DLM389212) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 255(5): repealed, on 1 November 2007, by [section 19(3)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
@@ -9081,7 +9092,7 @@ on such terms and conditions as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 258A: substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 258A: replaced, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -9314,10 +9325,10 @@ to do any of the things specified in subsection (3).
 
 <details><summary>Amendment history</summary>
 
-- Section 269(2): substituted, on 26 April 1999, by [section 7](../1999/19-companies-amendment-act-1999.md#DLM22774) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 269(2)(a)(ii): substituted, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 269(2)(a)(iii): added, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 269(2)(b): substituted, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 269(2): replaced, on 26 April 1999, by [section 7](../1999/19-companies-amendment-act-1999.md#DLM22774) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 269(2)(a)(ii): replaced, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 269(2)(a)(iii): inserted, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 269(2)(b): replaced, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 269(2)(b)(iii): amended, on 24 November 2009, by [section 19](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498404) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
@@ -9501,9 +9512,9 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 - (f) a person in respect of whom an order has been made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
 - (g) a person in respect of whom an order has been made under [section 286(5)](#DLM321964):
 - (h) a person in respect of whom an order has been made under [section 37(6)](122-receiverships-act-1993.md#DLM327767) of the Receiverships Act 1993:
-- (ha) a person who would, but for the repeal of section 188A or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company within the meaning of that Act:
-- (i) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under section 199K or section 199L of the Companies Act 1955 or who would be so prohibited but for the repeal of that Act:
-- (j) a person who is prohibited from being an officer or promoter of, or being concerned or taking part in the management of, a company under section 199N of the Companies Act 1955 or who would be so prohibited but for the repeal of that Act:
+- (ha) *\[Repealed\]*
+- (i) *\[Repealed\]*
+- (j) *\[Repealed\]*
 - (k) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249) or [section 383](#DLM323252) or [section 385](#DLM323259):
 - (ka) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (l) a person who is prohibited under [section 299(1)(c)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
@@ -9521,12 +9532,14 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 
 - Section 280(1)(ca): inserted, on 1 November 2007, by [section 24(1)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 280(1)(cb): inserted, on 1 November 2007, by [section 24(1)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 280(1)(ha): inserted, on 1 July 1994, by section 33 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 280(1)(ha): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 280(1)(i): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 280(1)(j): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 280(1)(ka): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 280(1)(l): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Section 280(1)(m): added, on 1 November 2007, by [section 24(2)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 280(1)(m): inserted, on 1 November 2007, by [section 24(2)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 280(1A): inserted, on 1 November 2007, by [section 24(3)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 280(4): added, on 1 November 2007, by [section 24(4)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 280(4): inserted, on 1 November 2007, by [section 24(4)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -9605,7 +9618,7 @@ and **comply**, **compliance**, and **failed to comply** have corresponding mean
 
 <details><summary>Amendment history</summary>
 
-- Section 285(2): added, on 1 November 2007, by [section 25](../2006/56-companies-amendment-act-2006.md#DLM389242) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 285(2): inserted, on 1 November 2007, by [section 25](../2006/56-companies-amendment-act-2006.md#DLM389242) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -9664,7 +9677,7 @@ is, in the absence of special reasons to the contrary, evidence of persistent fa
 <details><summary>Amendment history</summary>
 
 - Section 286(1)(f): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 286(5): substituted, on 1 November 2007, by [section 26(1)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 286(5): replaced, on 1 November 2007, by [section 26(1)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 286(7): amended, on 1 November 2007, by [section 26(2)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
@@ -9810,25 +9823,25 @@ then—
 
 <details><summary>Amendment history</summary>
 
-- Section 292 heading: substituted, on 1 November 2007, by [section 27(1)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 292(1): substituted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 292(2): substituted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 292(3): substituted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 292(4): substituted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292 heading: replaced, on 1 November 2007, by [section 27(1)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(1): replaced, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(2): replaced, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(3): replaced, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 292(4): replaced, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 292(4): amended, on 31 August 2012, by [section 7](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443911) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 - Section 292(4A): inserted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 292(4B): inserted, on 1 November 2007, by [section 27(2)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 292(5): amended, on 1 November 2007, by [section 27(3)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 292(5)(a): substituted, on 26 April 1999, by [section 8(1)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 292(5)(a): replaced, on 26 April 1999, by [section 8(1)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 292(5)(b): amended, on 26 April 1999, by [section 8(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 292(5)(b): amended, on 3 June 1998, by [section 12(1)](../1998/31-companies-amendment-act-1998.md#DLM426281) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 292(5)(c): added, on 3 June 1998, by [section 12(1)](../1998/31-companies-amendment-act-1998.md#DLM426281) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 292(5)(c): inserted, on 3 June 1998, by [section 12(1)](../1998/31-companies-amendment-act-1998.md#DLM426281) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 292(5)(c): amended, on 26 April 1999, by [section 8(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 292(6): amended, on 1 November 2007, by [section 27(4)](#DLM389246) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 292(6)(a): substituted, on 26 April 1999, by [section 8(3)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 292(6)(a): replaced, on 26 April 1999, by [section 8(3)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 292(6)(b): amended, on 26 April 1999, by [section 8(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 292(6)(b): amended, on 3 June 1998, by [section 12(2)](../1998/31-companies-amendment-act-1998.md#DLM426281) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 292(6)(c): added, on 3 June 1998, by [section 12(2)](../1998/31-companies-amendment-act-1998.md#DLM426281) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 292(6)(c): inserted, on 3 June 1998, by [section 12(2)](../1998/31-companies-amendment-act-1998.md#DLM426281) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 292(6)(c): amended, on 26 April 1999, by [section 8(4)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
@@ -9884,22 +9897,22 @@ then—
 
 <details><summary>Amendment history</summary>
 
-- Section 293(1): substituted, on 1 November 2007, by [section 28(1)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 293(1): replaced, on 1 November 2007, by [section 28(1)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 293(1A): inserted, on 1 November 2007, by [section 28(1)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 293(3): amended, on 1 November 2007, by [section 28(2)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 293(5): amended, on 1 November 2007, by [section 28(3)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 293(6)(a): substituted, on 26 April 1999, by [section 9(1)](../1999/19-companies-amendment-act-1999.md#DLM22776) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 293(6)(a): replaced, on 26 April 1999, by [section 9(1)](../1999/19-companies-amendment-act-1999.md#DLM22776) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 293(6)(a): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 293(6)(b): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 293(6)(b): amended, on 26 April 1999, by [section 9(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22776) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 293(6)(b): amended, on 3 June 1998, by [section 13(1)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 293(6)(c): added, on 3 June 1998, by [section 13(1)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 293(6)(c): inserted, on 3 June 1998, by [section 13(1)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 293(6)(c): amended, on 1 November 2007, by [section 28(4)](../2006/56-companies-amendment-act-2006.md#DLM389250) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 293(6)(c): amended, on 26 April 1999, by [section 9(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 293(7)(a): substituted, on 26 April 1999, by [section 9(3)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 293(7)(a): replaced, on 26 April 1999, by [section 9(3)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 293(7)(b): amended, on 26 April 1999, by [section 9(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 293(7)(b): amended, on 3 June 1998, by [section 13(2)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 293(7)(c): added, on 3 June 1998, by [section 13(2)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 293(7)(c): inserted, on 3 June 1998, by [section 13(2)](../1998/31-companies-amendment-act-1998.md#DLM426282) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 293(7)(c): amended, on 26 April 1999, by [section 9(4)(b)](../1999/19-companies-amendment-act-1999.md#DLM22775) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
@@ -9934,7 +9947,7 @@ then—
 
 <details><summary>Amendment history</summary>
 
-- Section 294: substituted, on 1 November 2007, by [section 29](../2006/56-companies-amendment-act-2006.md#DLM389251) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 294: replaced, on 1 November 2007, by [section 29](../2006/56-companies-amendment-act-2006.md#DLM389251) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -9958,7 +9971,7 @@ Corporations Act 2001 s 588FF(1)(a)–(d) (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 295: substituted, on 1 November 2007, by [section 30](../2006/56-companies-amendment-act-2006.md#DLM389253) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 295: replaced, on 1 November 2007, by [section 30](../2006/56-companies-amendment-act-2006.md#DLM389253) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -9988,7 +10001,7 @@ Corporations Act 2001 s 588FF(1)(a)–(d) (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 296(3): substituted, on 1 November 2007, by [section 31](../2006/56-companies-amendment-act-2006.md#DLM389255) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 296(3): replaced, on 1 November 2007, by [section 31](../2006/56-companies-amendment-act-2006.md#DLM389255) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -10024,15 +10037,15 @@ Corporations Act 2001 s 588FF(1)(a)–(d) (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 297(1): substituted, on 1 November 2007, by [section 32(1)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 297(2): substituted, on 1 November 2007, by [section 32(1)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 297(3)(a): substituted, on 1 November 2007, by [section 32(2)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 297(3)(b)(i): substituted, on 26 April 1999, by [section 10(1)](../1999/19-companies-amendment-act-1999.md#DLM22777) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 297(1): replaced, on 1 November 2007, by [section 32(1)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 297(2): replaced, on 1 November 2007, by [section 32(1)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 297(3)(a): replaced, on 1 November 2007, by [section 32(2)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 297(3)(b)(i): replaced, on 26 April 1999, by [section 10(1)](../1999/19-companies-amendment-act-1999.md#DLM22777) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 297(3)(b)(i): amended, on 1 November 2007, by [section 32(3)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 297(3)(b)(ii): amended, on 1 November 2007, by [section 32(3)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 297(3)(b)(ii): amended, on 26 April 1999, by [section 10(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22777) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 297(3)(b)(ii): amended, on 3 June 1998, by [section 14](../1998/31-companies-amendment-act-1998.md#DLM426283) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 297(3)(b)(iii): added, on 3 June 1998, by [section 14](../1998/31-companies-amendment-act-1998.md#DLM426283) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 297(3)(b)(iii): inserted, on 3 June 1998, by [section 14](../1998/31-companies-amendment-act-1998.md#DLM426283) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 297(3)(b)(iii): amended, on 1 November 2007, by [section 32(3)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 297(3)(b)(iii): amended, on 26 April 1999, by [section 10(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22777) of the Companies Amendment Act 1999 (1999 No 19).
 
@@ -10079,10 +10092,10 @@ the liquidator may recover from the person, relative, company, or related compan
 
 <details><summary>Amendment history</summary>
 
-- Section 298(4)(a): substituted, on 26 April 1999, by [section 11(1)](../1999/19-companies-amendment-act-1999.md#DLM22778) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 298(4)(a): replaced, on 26 April 1999, by [section 11(1)](../1999/19-companies-amendment-act-1999.md#DLM22778) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 298(4)(b): amended, on 26 April 1999, by [section 11(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22778) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 298(4)(b): amended, on 3 June 1998, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 298(4)(c): added, on 3 June 1998, by [section 15](../1998/31-companies-amendment-act-1998.md#DLM426284) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 298(4)(c): inserted, on 3 June 1998, by [section 15](../1998/31-companies-amendment-act-1998.md#DLM426284) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 298(4)(c): amended, on 26 April 1999, by [section 11(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22778) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
@@ -10172,7 +10185,7 @@ the court, on the application of the liquidator, may, if it thinks it proper to 
 - Section 301(1): amended, on 1 November 2007, by [section 14(1)](../2006/56-companies-amendment-act-2006.md#DLM389214) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 301(1)(a): amended, on 1 November 2007, by [section 14(1)](../2006/56-companies-amendment-act-2006.md#DLM389214) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 301(3): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Section 301(4): added, on 1 November 2007, by [section 14(2)](../2006/56-companies-amendment-act-2006.md#DLM389214) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 301(4): inserted, on 1 November 2007, by [section 14(2)](../2006/56-companies-amendment-act-2006.md#DLM389214) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -10208,7 +10221,7 @@ and all persons who in any such case would be entitled to make claims and receiv
 
 <details><summary>Amendment history</summary>
 
-- Section 303: substituted, on 1 July 1994, by section 34 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 303: replaced, on 1 July 1994, by section 34 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -10297,7 +10310,7 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
 
 <details><summary>Amendment history</summary>
 
-- Section 305(4): substituted, on 1 July 1994, by section 35 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 305(4): replaced, on 1 July 1994, by section 35 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -10403,15 +10416,15 @@ the period of 6 months before the making of the application to the court togethe
 
 <details><summary>Amendment history</summary>
 
-- Section 310(6)(a): substituted, on 26 April 1999, by [section 14(1)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 310(6)(a): replaced, on 26 April 1999, by [section 14(1)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 310(6)(b): amended, on 26 April 1999, by [section 14(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 310(6)(b): amended, on 3 June 1998, by [section 16(1)](../1998/31-companies-amendment-act-1998.md#DLM426285) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 310(6)(c): added, on 3 June 1998, by [section 16(1)](../1998/31-companies-amendment-act-1998.md#DLM426285) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 310(6)(c): inserted, on 3 June 1998, by [section 16(1)](../1998/31-companies-amendment-act-1998.md#DLM426285) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 310(6)(c): amended, on 26 April 1999, by [section 14(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 310(7)(a): substituted, on 26 April 1999, by [section 14(3)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 310(7)(a): replaced, on 26 April 1999, by [section 14(3)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 310(7)(b): amended, on 26 April 1999, by [section 14(4)(a)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 310(7)(b): amended, on 3 June 1998, by [section 16(2)](../1998/31-companies-amendment-act-1998.md#DLM426285) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 310(7)(c): added, on 3 June 1998, by [section 16(2)](../1998/31-companies-amendment-act-1998.md#DLM426285) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 310(7)(c): inserted, on 3 June 1998, by [section 16(2)](../1998/31-companies-amendment-act-1998.md#DLM426285) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 310(7)(c): amended, on 26 April 1999, by [section 14(4)(b)](../1999/19-companies-amendment-act-1999.md#DLM22781) of the Companies Amendment Act 1999 (1999 No 19).
 
 </details>
@@ -10776,7 +10789,7 @@ the liquidator must refer the matter to the court which may make such decision a
 
 <details><summary>Amendment history</summary>
 
-- Section 314(2)(c): substituted, on 1 July 1994, by section 37 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 314(2)(c): replaced, on 1 July 1994, by section 37 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -10842,7 +10855,7 @@ the liquidator must refer the matter to the court which may make such decision a
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 30 June 1997, by [section 17](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409555) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Heading: replaced, on 30 June 1997, by [section 17](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409555) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -10850,13 +10863,13 @@ the liquidator must refer the matter to the court which may make such decision a
 
 #### 316A Transitional provision in relation to voidable transactions
 
-Where an existing company that reregisters as a company under this Act is put into liquidation, nothing in [sections 292 to 299](#DLM321975) shall apply in relation to any transaction entered into by the company before the commencement of this Act; but sections 309, 310, 311, 311A, 311B, and 311C of the Companies Act 1955, as in force immediately before the commencement of this Act, shall continue to apply in respect of the transaction or matter as if this Act had not been passed.
-
 <details><summary>Amendment history</summary>
 
-- Section 316A: inserted, on 1 July 1994, by section 38 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 316A: repealed, on 5 December 2013, by [section 9](../2013/111-companies-amendment-act-2013.md#DLM5620812) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM322823"></a>
 
@@ -10936,10 +10949,10 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 <details><summary>Amendment history</summary>
 
-- Section 318(1)(d)(i): substituted, on 1 July 1994, by section 39 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
-- Section 318(1)(e): substituted, on 3 June 1998, by [section 18](../1998/31-companies-amendment-act-1998.md#DLM426287) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 318(1)(d)(i): replaced, on 1 July 1994, by section 39 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 318(1)(e): replaced, on 3 June 1998, by [section 18](../1998/31-companies-amendment-act-1998.md#DLM426287) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 318(1)(e)(ii): amended, on 15 April 2004, by [section 15(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 318(1)(f): added, on 15 April 2004, by [section 15(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 318(1)(f): inserted, on 15 April 2004, by [section 15(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 318(3A): inserted, on 15 April 2004, by [section 15(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244140) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
@@ -10974,7 +10987,7 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 - Section 319 heading: amended, on 15 April 2004, by [section 16(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 319(1): amended, on 15 April 2004, by [section 16(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 319(1)(b): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 319(1)(b): replaced, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 319(2)(ab): inserted, on 15 April 2004, by [section 16(3)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 319(2)(b): amended, on 15 April 2004, by [section 16(4)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244141) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 319(3)(a): amended, on 30 June 1997, by [section 19](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409557) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
@@ -11004,8 +11017,8 @@ A company is removed from the New Zealand register when a notice signed by the R
 <details><summary>Amendment history</summary>
 
 - Section 320(1): amended, on 15 April 2004, by [section 17(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244142) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 320(2): substituted, on 15 April 2004, by [section 17(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244142) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 320(3)(b): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 320(2): replaced, on 15 April 2004, by [section 17(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244142) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 320(3)(b): replaced, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 320(4)(a): amended, on 30 June 1997, by [section 20](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409558) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
@@ -11038,7 +11051,7 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 <details><summary>Amendment history</summary>
 
-- Section 321(3): added, on 15 April 2004, by [section 18](../2004/24-companies-amendment-act-no-2-2004.md#DLM244143) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Section 321(3): inserted, on 15 April 2004, by [section 18](../2004/24-companies-amendment-act-no-2-2004.md#DLM244143) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -11203,7 +11216,7 @@ may make an application under subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 328(3): substituted, on 30 June 1997, by [section 21](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409559) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
+- Section 328(3): replaced, on 30 June 1997, by [section 21](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409559) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 
 </details>
 
@@ -11303,7 +11316,7 @@ Corporations Act 1989 s 21(2), (3) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 332(b)(ix): amended, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 332(b)(x): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 332(b)(x): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
 
@@ -11329,7 +11342,7 @@ Corporations Act 1989 s 21(2), (3) (Aust)
 
 (1) An overseas company must not carry on business in New Zealand on or after the commencement of this Act unless the name of the overseas company has been reserved.
 
-(2) Subsection (1) does not apply to an overseas company that, immediately before the commencement of this Act, is registered under Part 12 of the Companies Act 1955.
+(2) *\[Repealed\]*
 
 (3) An overseas company registered under this Part that carries on business in New Zealand must not change its name unless the name has first been reserved.
 
@@ -11341,6 +11354,12 @@ Corporations Act 1989 s 21(2), (3) (Aust)
 - (b) every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 1955 No 63 s 396A; 1983 No 53 s 23
+
+<details><summary>Amendment history</summary>
+
+- Section 333(2): repealed, on 5 December 2013, by [section 10](../2013/111-companies-amendment-act-2013.md#DLM5620813) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
 
 <a id="DLM322866"></a>
 
@@ -11432,7 +11451,7 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 
 <details><summary>Amendment history</summary>
 
-- Section 339(1): substituted, on 1 July 1994, by section 42 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 339(1): replaced, on 1 July 1994, by section 42 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -11487,7 +11506,7 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 
 <details><summary>Amendment history</summary>
 
-- Section 341(2): substituted, on 1 July 1994, by section 43 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 341(2): replaced, on 1 July 1994, by section 43 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
 
@@ -11527,7 +11546,7 @@ is conclusive evidence of those facts.
 
 <details><summary>Amendment history</summary>
 
-- Section 343(1): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 343(1): replaced, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
 
@@ -12024,8 +12043,8 @@ must not disclose that document, information, or report except—
 
 <details><summary>Amendment history</summary>
 
-- Section 366(1)(c): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 366(1)(d): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 366(1)(c): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 366(1)(d): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
@@ -12053,7 +12072,7 @@ must not disclose that document, information, or report except—
 
 <details><summary>Amendment history</summary>
 
-- Section 367(1): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 367(1): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
@@ -12241,12 +12260,12 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - Section 373(1)(2): amended, on 1 July 1994, by section 46 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 373(1)(27A): inserted, on 1 November 2007, by [section 39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 373(1)(27B): inserted, on 1 November 2007, by [section 39(1)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 373(2)(ma): substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 373(3)(a): substituted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
-- Section 373(3)(b): substituted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
-- Section 373(3)(c): added, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(2)(ma): replaced, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 373(3)(a): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(3)(b): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 373(3)(c): inserted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(4)(i): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 373(4)(j): added, on 1 November 2007, by [section 39(2)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 373(4)(j): inserted, on 1 November 2007, by [section 39(2)](../2006/56-companies-amendment-act-2006.md#DLM389294) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -12312,8 +12331,8 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 - Section 374(2)(1): repealed, on 1 July 1994, by section 47 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 374(2)(16A): inserted, on 15 April 2004, by [section 21(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244149) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Section 374(2)(21): substituted, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
-- Section 374(2)(22): substituted, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 374(2)(21): replaced, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 374(2)(22): replaced, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 374(2)(22A): inserted, on 18 June 2007, by [section 13](../2006/62-companies-amendment-act-no-2-2006.md#DLM392173) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
@@ -12436,7 +12455,7 @@ commits an offence and is liable on conviction to the penalties set out in [sect
 
 <details><summary>Amendment history</summary>
 
-- Section 380(3): added, on 1 November 2007, by [section 33](../2006/56-companies-amendment-act-2006.md#DLM389264) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 380(3): inserted, on 1 November 2007, by [section 33](../2006/56-companies-amendment-act-2006.md#DLM389264) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -12455,7 +12474,7 @@ Any person who, not being incorporated with limited liability, whether alone or 
 (1) Where—
 
 - (a) a person has been convicted under any of subparagraphs (g) to (j) of [section 373(4)](#DLM323231) of any offence in connection with the promotion, formation, or management of a company; or
-- (b) a person has been convicted of an offence under any of [sections 377 to 380](#DLM323244) or of any crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961; or
+- (b) a person has been convicted of an offence under any of [sections 377 to 380](#DLM323244) or of any crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961,—
 - (c) *\[Repealed\]*
 
 that person shall not, during the period of 5 years after the conviction or the judgment, be a director or promoter of, or in any way, whether directly or indirectly, be concerned or take part in the management of, a company, unless that person first obtains the leave of the court which may be given on such terms and conditions as the court thinks fit.
@@ -12522,10 +12541,10 @@ the court may make an order that the person must not, without the leave of the c
 <details><summary>Amendment history</summary>
 
 - Section 383(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 383(1)(c)(i): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 383(1)(c)(i): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 383(1)(ca): inserted, on 22 November 2006, by [section 14](../2006/62-companies-amendment-act-no-2-2006.md#DLM392174) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 383(1)(d): repealed, on 29 February 2008, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 383(3): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 383(3): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 383(3A): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 383(3B): inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 383(4A): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
@@ -12593,11 +12612,11 @@ Every such notice shall be published in the *Gazette*.
 <details><summary>Amendment history</summary>
 
 - Section 385 heading: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 385(1)(g): added, on 1 November 2007, by [section 34](../2006/56-companies-amendment-act-2006.md#DLM389266) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 385(1)(g): inserted, on 1 November 2007, by [section 34](../2006/56-companies-amendment-act-2006.md#DLM389266) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 385(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 385(4)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 385(4)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 385(5): substituted, on 3 May 2001, by [section 15](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90191) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 385(5): replaced, on 3 May 2001, by [section 15](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90191) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 385(5): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 385(5)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 385(5)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -12801,7 +12820,7 @@ Insolvency Rules 1986 rule 4.230 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 387(1)(e): amended, on 3 June 1998, by [section 19](../1998/31-companies-amendment-act-1998.md#DLM426288) of the Companies Amendment Act 1998 (1998 No 31).
-- Section 387(1)(f): added, on 3 June 1998, by [section 19](../1998/31-companies-amendment-act-1998.md#DLM426288) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 387(1)(f): inserted, on 3 June 1998, by [section 19](../1998/31-companies-amendment-act-1998.md#DLM426288) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -12949,7 +12968,7 @@ and the documents are returned unclaimed 3 consecutive times, the liquidator nee
 <details><summary>Amendment history</summary>
 
 - Section 393(4): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 393(6): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 393(6): replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 </details>
 
@@ -12987,7 +13006,7 @@ A requirement imposed by any provision of this Act that directors of a company m
 - Section 395(1)(cb): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 395(1)(cc): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 395(1)(cd): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
-- Section 395(2): added, on 22 November 2006, by [section 15(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 395(2): inserted, on 22 November 2006, by [section 15(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 
 </details>
 
@@ -13017,7 +13036,57 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 <details><summary>Amendment history</summary>
 
-- Section 398: added, on 1 November 2010, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 398: inserted, on 1 November 2010, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+
+</details>
+
+<a id="DLM5800112"></a>
+
+#### 399 Companies Act 1955 continues to apply for limited purposes
+
+(1) The Companies Act 1955 continues to apply in respect of every winding up or liquidation of a company commenced before the close of 30 June 1997.
+
+(2) Section 42(3) to (7) of the Companies Amendment Act 1993 continue to apply in respect of every company to which those subsections applied immediately before the repeal of the Companies Act 1955.
+
+(3) Part 6A of the Companies Act 1955 continues to apply in respect of every company that, immediately before the repeal of that Act, was subject to any action under that Part of that Act to remove the company from the register, or had been removed from the register.
+
+(4) Subsections (1) to (3) apply despite the repeal of the Companies Act 1955 by the [Companies Act Repeal Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md).
+
+(5) Nothing in subsection (1) applies in relation to section 290 of the Companies Act 1955.
+
+(6) In this section and section 400, **company** and **register** have the same meanings as those terms had under the Companies Act 1955 immediately before its repeal.
+
+1993 No 126 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 399: inserted, on 5 December 2013, by [section 11](../2013/111-companies-amendment-act-2013.md#DLM5620814) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
+
+<a id="DLM5800115"></a>
+
+#### 400 Companies restored to register or that have ceased to be in liquidation may be reregistered
+
+(1) This section applies to a company that, but for the repeal of the Companies Reregistration Act 1993, would have been deemed to have been reregistered under this Act in accordance with [section 13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) or [13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) of the Companies Reregistration Act 1993 (which relate to companies that have been restored to the register or that have ceased to be in liquidation).
+
+(2) [Sections 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) and [13A to 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) and the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) of the Companies Reregistration Act 1993 continue to apply to the company as if the [Companies Amendment Act 2013](../2013/111-companies-amendment-act-2013.md#DLM5620800) had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Section 400: inserted, on 5 December 2013, by [section 11](../2013/111-companies-amendment-act-2013.md#DLM5620814) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
+
+<a id="DLM5800116"></a>
+
+#### 401 References to companies incorporated under Companies Act 1955
+
+A reference in any enactment to a company incorporated under the Companies Act 1955 or to which that Act applies must, unless the context otherwise requires, be read as including a company registered under this Act or to which this Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 401: inserted, on 5 December 2013, by [section 11](../2013/111-companies-amendment-act-2013.md#DLM5620814) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -13058,7 +13127,7 @@ A requirement imposed by any provision of this Act that directors of a company m
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 2(2)(b): amended, on 17 September 2008, by [section 10](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036535) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
-- Schedule 1 clause 2(2)(c): added, on 17 September 2008, by [section 10](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036535) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+- Schedule 1 clause 2(2)(c): inserted, on 17 September 2008, by [section 10](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036535) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 - Schedule 1 clause 2(3A): inserted, on 1 July 1994, by section 49 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
 </details>
@@ -13132,7 +13201,7 @@ A meeting of shareholders may be held by a quorum of the shareholders—
 
 - Schedule 1 clause 5(2): amended, on 31 August 2012, by [section 11(3)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 - Schedule 1 clause 5(4)(c): amended, on 3 June 1998, by [section 20(1)](../1998/31-companies-amendment-act-1998.md#DLM426289) of the Companies Amendment Act 1998 (1998 No 31).
-- Schedule 1 clause 5(4)(d): added, on 3 June 1998, by [section 20(1)](../1998/31-companies-amendment-act-1998.md#DLM426289) of the Companies Amendment Act 1998 (1998 No 31).
+- Schedule 1 clause 5(4)(d): inserted, on 3 June 1998, by [section 20(1)](../1998/31-companies-amendment-act-1998.md#DLM426289) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -13230,7 +13299,7 @@ A meeting of shareholders may be held by a quorum of the shareholders—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 9(4): amended, on 15 April 2004, by [section 22(1)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244150) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
-- Schedule 1 clause 9(6): substituted, on 15 April 2004, by [section 22(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244150) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Schedule 1 clause 9(6): replaced, on 15 April 2004, by [section 22(2)](../2004/24-companies-amendment-act-no-2-2004.md#DLM244150) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -13416,28 +13485,26 @@ Except as provided in this schedule, the board may regulate its own procedure.
   - (i) the names and addresses of all the shareholders of the company:
   - (ii) the names and addresses of all persons who ceased to be shareholders of the company—
     - (A) since the date of the last annual return; or
-    - (B) in the case of the first annual return of a company registered under this Act, since the date of registration; or
-    - (C) in the case of the first annual return of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that was not required to file an annual return under the Companies Act 1955, since the date of incorporation under that Act; or
-    - (D) in the case of the first annual return of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that was required to file an annual return under the Companies Act 1955, since the date of that return:
+    - (B) in the case of the first annual return of a company registered under this Act, since the date of registration:
+    - (C) *\[Repealed\]*
+    - (D) *\[Repealed\]*
   - (iii) the number of shares held by each shareholder:
   - (iv) the shares transferred by existing shareholders or past shareholders (including the dates of registration of the transfers)—
     - (A) since the last annual return; or
-    - (B) in the case of the first annual return of a company registered under this Act, since the date of registration; or
-    - (C) in the case of the first annual return of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that was not required to file an annual return under the Companies Act 1955, since the date of incorporation under that Act; or
-    - (D) in the case of the first annual return of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that was required to file an annual return under the Companies Act 1955, since the date of that return:
+    - (B) in the case of the first annual return of a company registered under this Act, since the date of registration:
+    - (C) *\[Repealed\]*
+    - (D) *\[Repealed\]*
 - (j) a statement whether, at any time,—
   - (i) since the last annual return; or
-  - (ii) in the case of the first annual return of a company registered under this Act, since the date of registration; or
-  - (iii) in the case of the first annual return of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that was not required to file an annual return under the Companies Act 1955, since the date of incorporation under that Act; or
-  - (iv) in the case of the first annual return of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that was required to file an annual return under the Companies Act 1955, since the date of that return,—
+  - (ii) in the case of the first annual return of a company registered under this Act, since the date of registration,—
+  - (iii) *\[Repealed\]*
+  - (iv) *\[Repealed\]*
 
-  [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applied to the company or the company was a code company within the meaning of section 2A of the Takeovers Act 1993:
+  [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) or [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 applied to the company or the company was a code company within the meaning of [section 2A](107-takeovers-act-1993.md#DLM4721602) of the Takeovers Act 1993:
 
 - (k) in the case of a company which has passed a resolution under [section 196(2)](#DLM320877) that no auditor be appointed, the text and date of the resolution:
-- (l) the date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under [section 122](#DLM320619), the date on which the resolution was passed:
-- (m) in the case of a company reregistered under this Act in accordance with the [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) that has not been required to hold an annual meeting under this Act,—
-  - (i) the date of the last annual general meeting held under the Companies Act 1955; or
-  - (ii) if the company avoided the need for an annual general meeting by doing everything required to be done at that meeting by entry in its minute book under section 362(2) of the Companies Act 1955, the date on which the last thing required to be done at that meeting was done under section 362(2) of the Companies Act 1955.
+- (l) the date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under [section 122](#DLM320619), the date on which the resolution was passed.
+- (m) *\[Repealed\]*
 
 <a id="DLM2529700"></a>
 
@@ -13451,8 +13518,18 @@ The information required under paragraph (i) need relate only to persons who hav
 
 - Schedule 4 paragraph (h): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Schedule 4 paragraph (i): amended, on 1 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/44-securities-markets-amendment-act-2002.md) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Schedule 4 paragraph (i)(ii)(B): replaced, on 5 December 2013, by [section 12(1)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 4 paragraph (i)(ii)(C): repealed, on 5 December 2013, by [section 12(1)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 4 paragraph (i)(ii)(D): repealed, on 5 December 2013, by [section 12(1)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 4 paragraph (i)(iv)(B): replaced, on 5 December 2013, by [section 12(2)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 4 paragraph (i)(iv)(C): repealed, on 5 December 2013, by [section 12(2)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 4 paragraph (i)(iv)(D): repealed, on 5 December 2013, by [section 12(2)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 4 paragraph (j): amended, on 31 August 2012, by [section 10(2)](../2012/68-takeovers-amendment-act-2012.md#DLM4444824) of the Takeovers Amendment Act 2012  (2012 No 68).
 - Schedule 4 paragraph (j): amended, on 7 July 2010, by [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Schedule 4 paragraph (j)(ii): replaced, on 5 December 2013, by [section 12(3)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 4 paragraph (j)(iii): repealed, on 5 December 2013, by [section 12(3)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 4 paragraph (j)(iv): repealed, on 5 December 2013, by [section 12(3)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 4 paragraph (m): repealed, on 5 December 2013, by [section 12(4)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 4 notes: amended, on 31 August 2012, by [section 10(3)](../2012/68-takeovers-amendment-act-2012.md#DLM4444824) of the Takeovers Amendment Act 2012  (2012 No 68).
 
 </details>
@@ -13509,7 +13586,7 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 2(2)(c): amended, on 3 June 1998, by [section 21(1)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
-- Schedule 5 clause 2(2)(d): added, on 3 June 1998, by [section 21(1)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
+- Schedule 5 clause 2(2)(d): inserted, on 3 June 1998, by [section 21(1)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -13527,7 +13604,7 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 3(2): substituted, on 3 June 1998, by [section 21(2)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
+- Schedule 5 clause 3(2): replaced, on 3 June 1998, by [section 21(2)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
 - Schedule 5 clause 3(2A): inserted, on 3 June 1998, by [section 21(2)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
@@ -13647,7 +13724,7 @@ Except as provided in this schedule and in any regulations made under this Act, 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 11: added, on 3 June 1998, by [section 21(4)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
+- Schedule 5 clause 11: inserted, on 3 June 1998, by [section 21(4)](../1998/31-companies-amendment-act-1998.md#DLM426290) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -13680,7 +13757,7 @@ A liquidator of a company has power to—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 paragraph (o): added, on 15 April 2004, by [section 24](../2004/24-companies-amendment-act-no-2-2004.md#DLM244152) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
+- Schedule 6 paragraph (o): inserted, on 15 April 2004, by [section 24](../2004/24-companies-amendment-act-no-2-2004.md#DLM244152) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 
 </details>
 
@@ -13692,7 +13769,7 @@ A liquidator of a company has power to—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7: substituted, on 1 November 2007, by [section 40(1)](#DLM389296) of the Companies Amendment Act 2006 (2006 No 56).
+- Schedule 7: replaced, on 1 November 2007, by [section 40(1)](#DLM389296) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
@@ -14060,50 +14137,23 @@ This Part amends the Companies Act 1993.
 
 The amendments in Part 1 do not apply to any special resolution passed under section 106(1) of the Companies Act 1993 before this Act comes into force.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Companies Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Companies Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Companies Amendment Act 2013](../2013/111-companies-amendment-act-2013.md#DLM5620800) (2013 No 111)
 
 Companies (Maximum Priority Amount) Order 2012 (SR 2012/252): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/252-companies-maximum-priority-amount-order-2012.md)
 
@@ -14206,7 +14256,5 @@ Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](htt
 Income Tax Act 1994 (1994 No 164): section YB 1
 
 Companies Act 1993 Amendment Act (No 2) 1994 (1994 No 82)
-
-Companies Act 1993 Amendment Act 1994 (1994 No 6)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
