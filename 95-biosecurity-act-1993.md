@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 26 August 1993
 
@@ -5577,24 +5577,6 @@ A management agency must not spend funds to meet the costs of implementing a pla
 
 (4) The order is deemed to have been revoked at the close of 31 December in the year after the year in which it was made unless it has been confirmed by an Act of Parliament passed before or on that day.
 
-2014-07-01
-
-[Biosecurity (Psa—Kiwifruit Levy) Order 2013](../../../secondary-legislation/pco-drafted/2013/140-biosecurity-psa-vkiwifruit-levy-order-2013.md#DLM5179000)
-
-This order deemed to be revoked at the close of 30 June 2014 unless it is confirmed by prior to that date.
-
-2014-07-01
-
-[Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md)
-
-This order deemed to be revoked at the close of 30 June 2014 unless it is confirmed prior to that date.
-
-2014-07-01
-
-[Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md)
-
-This order deemed to be revoked at the close of 30 June 2014 unless confirmed by an Act of Parliament prior to that date.
-
 <details><summary>Amendment history</summary>
 
 - Section 100S: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -7545,12 +7527,6 @@ it shall be deemed to have been revoked with the close of 30 June in that next y
 
 it shall be deemed to have been revoked with the close of 31 December in the year after the year in which it was made, unless it has been confirmed by an Act of Parliament passed on or before that day.
 
-2014-07-01
-
-[Biosecurity (System Entry Levy) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md)
-
-This Order deemed revoked on close of 30 June 2014 unless confirmed prior to that date. (refer to Section 138(1) above)
-
 <a id="DLM316376"></a>
 
 #### 139 Restrictions on levies
@@ -8447,7 +8423,7 @@ The purpose of this Part is to provide for the effective prevention, eradication
 
 (1) The Minister may, in the area or areas in which a declaration of biosecurity emergency is in force, take such measures, and do all such acts and things and give all such directions, and require all such acts to be done or not to be done, as the Minister believes on reasonable grounds to be necessary or desirable for the purpose of eradicating or managing the organism in respect of which the emergency has been declared.
 
-(2) Without prejudice to the generality of the powers conferred by subsection (1), the Minister, or any person authorised by the Minister for the purpose, may require the owner of any goods or premises or craft (being a craft registered in New Zealand, or chartered by a company formed and registered under the Companies Act 1955 or under any of the enactments referred to in the definition in section 2(1) of that Act of the term existing company) that is anywhere in New Zealand and that the Minister or person authorised by the Minister believes on reasonable grounds to be necessary or would be of assistance in eradicating or limiting the spread of the organism to transfer the goods to or permit the premises or craft to be used for a specified period by the Minister or any other person.
+(2) Without prejudice to the generality of the powers conferred by subsection (1), the Minister, or any person authorised by the Minister for the purpose, may require the owner of any goods or premises or craft (being a craft registered in New Zealand, or chartered by a company (within the meaning of [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993)) that is anywhere in New Zealand and that the Minister or person authorised by the Minister believes on reasonable grounds to be necessary or would be of assistance in eradicating or limiting the spread of the organism to transfer the goods to or permit the premises or craft to be used for a specified period by the Minister or any other person.
 
 1967 No 50 ss 30, 31; 1970 No 151 [s 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md)
 
@@ -8455,6 +8431,7 @@ The purpose of this Part is to provide for the effective prevention, eradication
 
 - Section 145(1): amended, on 18 September 2012, by [section 62(1)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388454) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 145(1): amended, on 26 November 1997, by [section 98](../1997/89-biosecurity-amendment-act-1997.md#DLM416598) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 145(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 145(2): amended, on 18 September 2012, by [section 62(2)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388454) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 145(2): amended, on 26 November 1997, by [section 98](../1997/89-biosecurity-amendment-act-1997.md#DLM416598) of the Biosecurity Amendment Act 1997 (1997 No 89).
 
@@ -11447,6 +11424,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Game Animal Council Act 2013 (2013 No 98): [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
