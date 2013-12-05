@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 24 December 2002
 
@@ -7014,15 +7014,13 @@ Financial reporting standards incorporated by reference in regulations made unde
 
 #### 259J Application of Regulations (Disallowance) Act 1989 to standards incorporated by reference
 
-(1) Nothing in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 requires financial reporting standards that are incorporated by reference in regulations made under [section 259(1)(dc)](#DLM174083) to be presented to the House of Representatives.
-
-(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of section 4 of that Act made by subsection (1) of this section, applies to regulations made under [section 259(1)(dc)](#DLM174083) that incorporate financial reporting standards by reference.
-
 <details><summary>Amendment history</summary>
 
-- Section 259J: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 259J: repealed, on 5 December 2013, by [section 4](../2013/124-local-government-act-2002-amendment-act-2013.md#DLM5623508) of the Local Government Act 2002 Amendment Act 2013 (2013 No 124).
 
 </details>
+
+*\[Repealed\]*
 
 ### Other Orders in Council
 
@@ -9177,9 +9175,7 @@ In this schedule, unless the context otherwise requires,—
 
 **transaction** means a matter referred to in [clause 17(2)](#DLM175603).
 
-<a id="DLM1909070"></a>
-
-##### Members
+### Members
 
 <a id="DLM175185"></a>
 
@@ -9259,9 +9255,7 @@ In this schedule, unless the context otherwise requires,—
 
 The members are to be paid remuneration by way of fees, allowances, or expenses (as determined by the Minister) out of money appropriated by Parliament for the purpose.
 
-<a id="DLM1909071"></a>
-
-##### Meetings of members
+### Meetings of members
 
 <a id="DLM175192"></a>
 
@@ -9320,9 +9314,7 @@ A meeting of the Commission may be held either—
 - (a) by a number of the members constituting a quorum assembling together at the place, date, and time appointed for the meeting; or
 - (b) by means of audio, or audio and visual, or electronic communication by which all members participating and constituting a quorum can simultaneously communicate with each other throughout the meeting.
 
-<a id="DLM1909072"></a>
-
-##### Procedure
+### Procedure
 
 <a id="DLM175198"></a>
 
@@ -9366,9 +9358,7 @@ The Commission must appoint the times and places for all its ordinary meetings.
 
 1974 No 66 [Schedule 3A cls 5, 6](../1974/66-local-government-act-1974.md#DLM425456)
 
-<a id="DLM1909073"></a>
-
-##### Interested members
+### Interested members
 
 <a id="DLM175603"></a>
 
@@ -9448,9 +9438,7 @@ A member is **interested** in a transaction to which the Commission is a party i
 
 The validity of a transaction entered into by the Commission is not affected by the fact that a member fails to comply with the disclosure requirements in [clauses 17 to 22](#DLM175603).
 
-<a id="DLM1909074"></a>
-
-##### Delegations
+### Delegations
 
 <a id="DLM175613"></a>
 
@@ -9498,9 +9486,7 @@ A delegation—
 - (b) continues in force according to its terms until it is revoked; and
 - (c) does not prevent the Commission from performing a function or exercising a delegated power.
 
-<a id="DLM1909075"></a>
-
-##### Miscellaneous provisions
+### Miscellaneous provisions
 
 <a id="DLM175619"></a>
 
@@ -9844,11 +9830,9 @@ In deciding whether or not to constitute a community, the territorial authority 
 
 <a id="DLM175644"></a>
 
-### Part 1 Provisions relating to local authorities and their members
+## Part 1 Provisions relating to local authorities and their members
 
-<a id="DLM1909076"></a>
-
-##### Vacation of office by members
+### Vacation of office by members
 
 <a id="DLM175646"></a>
 
@@ -9953,9 +9937,7 @@ In deciding whether or not to constitute a community, the territorial authority 
 
 </details>
 
-<a id="DLM1909077"></a>
-
-##### Remuneration of members
+### Remuneration of members
 
 <a id="DLM175653"></a>
 
@@ -10144,9 +10126,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 - (a) salary, wages, and other payments in return for services; and
 - (b) monetary and non-monetary benefits and emoluments in return for services.
 
-<a id="DLM1909078"></a>
-
-##### Conduct of members
+### Conduct of members
 
 <a id="DLM175666"></a>
 
@@ -10224,9 +10204,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 </details>
 
-<a id="DLM1909080"></a>
-
-##### Election and removal of chairperson, deputy chairperson, and deputy mayor
+### Election and removal of chairperson, deputy chairperson, and deputy mayor
 
 <a id="DLM175671"></a>
 
@@ -10274,9 +10252,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 1974 No 66 [s 101V](../1974/66-local-government-act-1974.md#DLM417837)
 
-<a id="DLM1909081"></a>
-
-##### Calling of meetings
+### Calling of meetings
 
 <a id="DLM175674"></a>
 
@@ -10388,9 +10364,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 1974 No 66 [ss 114F](../1974/66-local-government-act-1974.md#DLM418217), [114G](../1974/66-local-government-act-1974.md#DLM418221)
 
-<a id="DLM1909082"></a>
-
-##### Conduct of meetings
+### Conduct of meetings
 
 <a id="DLM175683"></a>
 
@@ -10505,9 +10479,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 </details>
 
-<a id="DLM1909083"></a>
-
-##### Procedures at meetings
+### Procedures at meetings
 
 <a id="DLM175695"></a>
 
@@ -10546,9 +10518,7 @@ An act or proceeding of a local authority or committee, or of a person acting as
 
 1974 No 66 [s 114O](../1974/66-local-government-act-1974.md#DLM418248)
 
-<a id="DLM1909084"></a>
-
-##### Subordinate decision-making structures
+### Subordinate decision-making structures
 
 <a id="DLM175699"></a>
 
@@ -10620,9 +10590,7 @@ An act or proceeding of a local authority or committee, or of a person acting as
 
 1974 No 66 [s 114R](../1974/66-local-government-act-1974.md#DLM418259)
 
-<a id="DLM1909085"></a>
-
-##### Delegations
+### Delegations
 
 <a id="DLM176004"></a>
 
@@ -10726,9 +10694,7 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 
 </details>
 
-<a id="DLM1909086"></a>
-
-##### Employment of staff
+### Employment of staff
 
 <a id="DLM176016"></a>
 
@@ -10834,7 +10800,7 @@ The local authority must, in making an appointment under [section 42](#DLM171859
 
 <a id="DLM176021"></a>
 
-### Part 2 Provisions relating to community boards and their members
+## Part 2 Provisions relating to community boards and their members
 
 <a id="DLM176022"></a>
 
@@ -16493,65 +16459,6 @@ A local authority is not required to comply with, or complete the compliance wit
 
 (2) A policy specified in subsection (1) is to be treated as having been last reviewed on the date that the local authority adopted its long-term plan for the period beginning on 1 July 2009.
 
-**Building Amendment Act 2012**
-
-2012-03-12
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Building Amendment Act 2012](../2012/23-building-amendment-act-2012.md#DLM3387706).
-
-#### 2 Commencement
-
-(1) The following provisions come into force on the day after the date of Royal assent:
-
-- (a) sections 1 to 5:
-- (b) section 6(4) to (6), and (9) to (11):
-- (c) sections 8 to 10:
-- (d) sections 13 and 14:
-- (e) sections 18 to 20:
-- (f) sections 23 to 27:
-- (g) section 29:
-- (h) sections 36(3) and 39 to 51:
-- (i) sections 53 and 54:
-- (j) section 56:
-- (k) section 57(1) and (2):
-- (l) sections 59, 61, 62(2), and 63 to 65:
-- (m) sections 67 to 71:
-- (n) sections 74 and 75:
-- (o) sections 81 to 83:
-- (p) sections 87 and 88(2):
-- (q) sections 90 to 92, 93(5), and 94.
-
-(2) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
-
-#### 3 Principal Act amended
-
-This Act amends the Building Act 2004.
-
-## Part 2 Miscellaneous provisions
-
-#### 92 Transitional provisions for section 91
-
-(1) In this section, **transition period** means—
-
-- (a) the period of 18 months from the commencement of this section; or
-- (b) a shorter period than 18 months from the commencement of this section ending on a date determined by the Minister of Conservation (the **Minister**) and notified in the *Gazette*.
-
-(2) During the transition period, the following provisions of the Building Act 2004 do not apply to the Minister in his or her capacity as a territorial authority under section 22 of the Local Government Act 2002:
-
-- (a) section 212:
-- (b) section 215.
-
-(3) During the transition period, none of the following persons is liable, and no proceeding may be brought against any of them, for any thing done or omitted to be done under the Building Act 2004 from the commencement of that Act until the close of the transition period on or in relation to the islands referred to in section 22(2) of the Local Government Act 2002 after amendment by this Act:
-
-- (a) the Minister:
-- (b) the Minister of Local Government:
-- (c) the Department of Conservation:
-- (d) any employee or agent of the Department of Conservation.
-
 **Local Government Act 2002 Amendment Act 2012**
 
 2012-12-04
@@ -16599,6 +16506,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government Act 2002 Amendment Act 2013](../2013/124-local-government-act-2002-amendment-act-2013.md#DLM5623500) (2013 No 124)
 
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
