@@ -9,9 +9,13 @@ assent: "1993-09-28"
 
 # Land Transfer Amendment Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/124-land-transfer-amendment-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/124-land-transfer-amendment-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/124/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/124-land-transfer-amendment-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/124-land-transfer-amendment-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/124/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 December 2013
 
 **Assent:** 28 September 1993
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered in the Department of Justice.
 
@@ -45,15 +49,30 @@ The Companies Amendment Act 1964 is hereby repealed.
 
 #### 5 Special provisions applying to implied term of grant of right to use land or buildings by company to shareholder
 
-(1) The term implied by section 80A(2) of the Companies Act 1955 in a grant by a company to a shareholder of the right to occupy any specified land owned by the company or any specified building or part of a building owned by the company ceases to have effect on the close of the 30th day of June 1997.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding subsection [(1)](#DLM328319) of this section or the repeal of the Companies Act 1955 by the [Companies Act Repeal Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md), any such grant may be forfeited if—
+- Section 5: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
-- (a) Leave has been granted to a liquidator or creditor of the company under section 80A(2) of the Companies Act 1955 before the repeal of that Act to forfeit the grant; or
-- (b) An application has been made to the Court by a liquidator or creditor of the company under section 80A(2) of the Companies Act 1955 for leave to forfeit the grant before the repeal of that Act and the Court grants leave to do so.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM328320"></a>
 
 ## Schedule Enactments repealed
 
 Section [4](#DLM328318)
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Land Transfer Amendment Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
