@@ -9,9 +9,9 @@ assent: "1988-04-29"
 
 # Port Companies Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/91-port-companies-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/91-port-companies-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/91-port-companies-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/91/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 29 April 1988
 
@@ -91,7 +91,7 @@ An Act to promote and improve efficiency, economy, and performance in the manage
 
 **rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
-**subsidiary** has the same meaning as in sections 158 and 158A of the Companies Act 1955 or [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993, as the case may be
+**subsidiary** has the same meaning as in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
@@ -103,7 +103,7 @@ An Act to promote and improve efficiency, economy, and performance in the manage
 - Section 2(1) **local authority trading enterprise**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **port company**: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) **regional council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **subsidiary**: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) **subsidiary**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(2): added, on 31 August 1990, by section 2(4) of the Port Companies Amendment Act 1990 (1990 No 120).
 
@@ -141,11 +141,12 @@ This Act shall bind the Crown.
 
 #### 4 Amendment of documents constituting port companies
 
-No amendment shall be made to the memorandum or articles or the constitution of a port company at any time without the prior written approval of the Minister.
+No amendment shall be made to the constitution of a port company at any time without the prior written approval of the Minister.
 
 <details><summary>Amendment history</summary>
 
 - Section 4: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 4: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -171,7 +172,7 @@ The principal objective of every port company shall be to operate as a successfu
 
 #### 6 Directors of port companies
 
-(1) The articles of association or constitution of every port company shall provide—
+(1) The  constitution of every port company shall provide—
 
 - (a) that there shall be no fewer than 6 directors of the port company; and
 - (b) that not more than 2 members or employees of the Harbour Board or any other Harbour Board, territorial authority, regional council or united council that holds any equity securities in the company of any class that confer rights to vote at any meeting of the company may be directors of the port company.
@@ -186,6 +187,7 @@ The principal objective of every port company shall be to operate as a successfu
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 6(1): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 6(1)(b): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
@@ -209,7 +211,7 @@ The principal objective of every port company shall be to operate as a successfu
 
 #### 7A Restrictions on holding equity securities
 
-(1) No port company shall have in its memorandum or articles of association or in its constitution, as the case may be, any provision providing for the class of shares referred to in [section 7(1)](#DLM132145) (as repealed by section 4 of the Port Companies Amendment Act 1990), or any provisions permitted by subsection (2) of that section (as so repealed).
+(1) No port company shall have in its constitution any provision providing for the class of shares referred to in [section 7(1)](#DLM132145) (as repealed by section 4 of the Port Companies Amendment Act 1990), or any provisions permitted by subsection (2) of that section (as so repealed).
 
 (2) Where a port company does not comply with subsection (1), the Minister may, in accordance with this section, make such alterations to the memorandum of association and articles of association or the constitution of the port company as the Minister considers appropriate in order to achieve the purpose of subsection (1).
 
@@ -217,16 +219,13 @@ The principal objective of every port company shall be to operate as a successfu
 
 (4) The Minister shall specify a date, which shall be not earlier than 14 days after the sending of the last of the notices referred to in subsection (3), on which those alterations shall take effect.
 
-(5) Every alteration shall have effect as if it was an alteration to—
-
-- (a) the memorandum of association or articles of association of the company made in accordance with the Companies Act 1995; or
-- (b) the constitution of the company made in accordance with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569),—
-
-as the case may be, and, for the purposes of those Acts, the notice of the alteration given to the port company by the Minister under subsection (3) shall be deemed to be a special resolution of the port company concerned made on the date on which the last of the notices was sent under the subsection.
+(5) Every alteration has effect as if it were an alteration to the constitution of the company made in accordance with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), and, for the purposes of that Act, the notice of the alteration given to the port company by the Minister under subsection (3) is deemed to be a special resolution of the port company concerned made on the date on which the last of the notices was sent under that subsection.
 
 <details><summary>Amendment history</summary>
 
 - Section 7A: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 7A(1): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 7A(5): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -428,7 +427,7 @@ Despite [sections 196 to 203](../1993/105-companies-act-1993.md#DLM320877) of th
 
 (1) Subject to subsection (2), [sections 4](#DLM132137) (except subsections (1), (3), (6), and (7)), [5](#DLM132141), [6](#DLM132142), [7](#DLM132145), [15](#DLM132161), and [18](#DLM132164) shall apply to every company that is—
 
-- (a) a related company (as defined in section 2(5) of the Companies Act 1955 or [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, as the case may be,) to a port company; or
+- (a) a related company (as defined in [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993) to a port company; or
 - (b) a company that consists substantially of the same shareholders as the port company, or is under the control of the same persons—
 
 as if that company were a port company within the meaning of this Act.
@@ -440,7 +439,7 @@ as if that company were a port company within the meaning of this Act.
 <details><summary>Amendment history</summary>
 
 - Section 20: substituted, on 31 August 1990, by section 8 of the Port Companies Amendment Act 1990 (1990 No 120).
-- Section 20(1)(a): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 20(1)(a): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -1059,6 +1058,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
