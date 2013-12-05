@@ -9,15 +9,19 @@ assent: "1927-11-23"
 
 # Rural Intermediate Credit Act 1927
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1927/45-rural-intermediate-credit-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1927/45-rural-intermediate-credit-act-1927.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1927/45-rural-intermediate-credit-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/public/1927/45/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1927/45-rural-intermediate-credit-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1927/45-rural-intermediate-credit-act-1927.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1927/45-rural-intermediate-credit-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/public/1927/45/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 23 November 1927
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** 1 January 1928
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered in the Treasury.
 
 An Act to provide facilities for affording financial assistance by the making of loans for terms not exceeding 5 years to farmers and other persons engaged in primary production
 
@@ -43,7 +47,19 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 
 ## Part 1 Rural Intermediate Credit Board
 
-### Constitution and Procedure of Board
+<details><summary>Amendment history</summary>
+
+- Part 1: repealed, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+
+</details>
+
+### Constitution and procedure of Board
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+
+</details>
 
 <a id="DLM203222"></a>
 
@@ -155,7 +171,7 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 
 <a id="DLM203240"></a>
 
-#### 12 Minutes of proceedings to be kept
+#### 12 Rules of procedure
 
 <details><summary>Amendment history</summary>
 
@@ -202,6 +218,12 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 *\[Repealed\]*
 
 ### Funds of the Board
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+
+</details>
 
 <a id="DLM203248"></a>
 
@@ -252,6 +274,12 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 *\[Repealed\]*
 
 ### Debentures issued by Board
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+
+</details>
 
 <a id="DLM203256"></a>
 
@@ -375,7 +403,7 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 
 <a id="DLM203276"></a>
 
-#### 30 Trust funds and public moneys may be invested in debentures issued bv Board
+#### 30 Trust funds and public moneys may be invested in debentures issued by Board
 
 <details><summary>Amendment history</summary>
 
@@ -397,7 +425,13 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 
 *\[Repealed\]*
 
-### Rights of Debenture·holders.
+### Rights of debenture holders.
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+
+</details>
 
 <a id="DLM203280"></a>
 
@@ -437,6 +471,12 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 
 ### Rural Intermediate Credit Account.
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+
+</details>
+
 <a id="DLM203286"></a>
 
 #### 35 Establishment of Rural Intermediate Credit Account
@@ -451,7 +491,7 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 
 <a id="DLM203288"></a>
 
-#### 36 Application of moneys in Rural Intermediate Credit Account. Temporary investment of surplus funds
+#### 36 Application of moneys in Rural Intermediate Credit Account
 
 <details><summary>Amendment history</summary>
 
@@ -511,14 +551,14 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 
 (2) At least 25 shares must be issued to each person named in the application for registration as a shareholder.
 
-(3) Every person named in the application for registration as a shareholder shall, when required by the Corporation (being not later than 1 year after the incorporation of the association and before the grant to the shareholder of a loan under this Act), pay in cash not less than 5 percent of the amount required to be paid under the constitution or by the terms of issue of the shares for the shares issued to that person.
+(3) Every person named in the application for registration as a shareholder shall, when required by the Corporation (being not later than 1 year after the incorporation of the association and before the grant to the shareholder of a loan under this Act), pay in cash not less than 5% of the amount required to be paid under the constitution or by the terms of issue of the shares for the shares issued to that person.
 
 (4) It shall not be necessary to state in the constitution, the number of shares with which the association proposes to be registered.
 
 (5) The directors of the association may issue additional shares at any time to any—
 
-- (a) Shareholder of the association; or
-- (b) Any person who is not a member or a shareholder, as the case may be, in accordance with [section 51](#DLM203436) of this Act.
+- (a) shareholder of the association; or
+- (b) any person who is not a member or a shareholder, as the case may be, in accordance with [section 51](#DLM203436).
 
 (6) No association shall be registered under this section except with the consent of the Corporation.
 
@@ -532,7 +572,7 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 
 #### 41 First directors of association
 
-(1) 4 persons who shall be named as directors in an application for registration shall be the first directors of the association.
+(1) Four persons who shall be named as directors in an application for registration shall be the first directors of the association.
 
 (2) Notwithstanding anything in the constitution of the association, the District Intermediate Credit Supervisor appointed by the Corporation for the district in which the registered office of the association is situated shall, by virtue of his or her office, be and continue to be a director of the association.
 
@@ -548,21 +588,21 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 
 (1) The constitution shall be delivered to the Registrar, who shall retain and register the same.
 
-(2) A statutory declaration by the District Intermediate Credit Supervisor to the effect that the requirements of the Companies Act 1993 or of this Act in respect of registration and of matters precedent or incidental thereto have been complied with shall be produced to the Registrar, who may accept the same as sufficient evidence of such compliance
+(2) A statutory declaration by the District Intermediate Credit Supervisor to the effect that the requirements of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or of this Act in respect of registration and of matters precedent or incidental thereto have been complied with shall be produced to the Registrar, who may accept the same as sufficient evidence of such compliance.
 
-(3) On the incorporation of any association under this Part of this Act the Registrar shall cause a notice thereof to be published in the *Gazette*.
+(3) On the incorporation of any association under this Part the Registrar shall cause a notice thereof to be published in the *Gazette*.
 
 (4) No fees shall be charged by the Registrar in respect of any matter or thing arising out of the requirements of this section.
 
-(5) The Registrar shall keep as part of the Register of Companies under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, but in a separate list, a register of all associations registered under this Part of the Act.
+(5) The Registrar shall keep as part of the Register of Companies under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), but in a separate list, a register of all associations registered under this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 42(1): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 42(2): amended, on 1 January 1972, by [section 100](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401039) of the Stamp and Cheque Duties Act 1971 (1971 No 51).
 - Section 42(2): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 42(2): amended, on 1 January 1972, by [section 100](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401039) of the Stamp and Cheque Duties Act 1971 (1971 No 51).
 - Section 42(4): amended, on 1 January 1972, by [section 100](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401039) of the Stamp and Cheque Duties Act 1971 (1971 No 51).
-- Section 42(5): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 42(5): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -576,7 +616,7 @@ This Act may be cited as the Rural Intermediate Credit Act 1927, and shall come 
 
 (2) The Corporation may from time to time appoint a member or shareholder of the association to be an additional director who shall hold office at the pleasure of the Corporation.
 
-(3) Nothing in this section limits or affects [section 41(2)](#DLM203403) of this Act.
+(3) Nothing in this section limits or affects [section 41(2)](#DLM203403).
 
 <details><summary>Amendment history</summary>
 
@@ -596,7 +636,7 @@ The directors elected or appointed as provided in the last preceding section sha
 
 (1) The directors may appoint a suitable person, whether a director or not, to be the secretary and treasurer of the association, or may appoint 1 such person as secretary and another such person as treasurer:
 
-provided that not more than one person shall be paid any salary or other remuneration in respect of the duties of the secretary and the treasurer.
+provided that not more than 1 person shall be paid any salary or other remuneration in respect of the duties of the secretary and the treasurer.
 
 (2) The secretary of the association shall forthwith send written notice to the Corporation of all appointments made pursuant to this or the last preceding section, and of all subsequent appointments that may thereafter be made.
 
@@ -610,23 +650,23 @@ provided that not more than one person shall be paid any salary or other remuner
 
 #### 46 Expenses of directors
 
-Except as provided in the last preceding section, no director of an association shall be entitled to receive any payment from the association other than a refund of travelling expenses actually and reasonably incurred by him in attending meetings of the directors or otherwise in attending to the business of the association.
+Except as provided in the last preceding section, no director of an association shall be entitled to receive any payment from the association other than a refund of travelling expenses actually and reasonably incurred by him or her in attending meetings of the directors or otherwise in attending to the business of the association.
 
 <a id="DLM203422"></a>
 
-#### 47 Regulations for incorporated associations
+#### 47 Uniform regulations for incorporated associations
 
 (1) The Corporation may from time to time prepare and promulgate model regulations and bylaws applicable to all associations incorporated under this Act.
 
 (2) Every such association, when required by the Corporation so to do, shall by resolution adopt such regulations or bylaws, with such variations (if any) as may be approved by the Corporation, having regard in any particular case to the special circumstances of the association.
 
-(3) Notwithstanding anything to the contrary in the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, the regulations of an association incorporated under this Act shall not come into force or be amended except with the approval of the Corporation.
+(3) Despite anything to the contrary in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the regulations of an association incorporated under this Act may not come into force or be amended except with the approval of the Corporation.
 
 <details><summary>Amendment history</summary>
 
-- Section 47: amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
-- Section 47(3): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 47(3): amended, on 1 January 1957, pursuant to section 474(1) of the Companies Act 1955 (1955 No 63).
+- Section 47(1): amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 47(2): amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 47(3): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -634,7 +674,7 @@ Except as provided in the last preceding section, no director of an association 
 
 <a id="DLM203427"></a>
 
-#### 48 Objects of associations incorporated under Act
+#### 48 Objects of associations incorporated under this Act
 
 The principal object of an association incorporated under this Act shall be to borrow money from the Corporation, or from any bank or other approved financial institution, and to lend such money to its shareholders on the security of mortgages or other charges on land or chattels, or on approved personal security, for any of the following purposes, namely:
 
@@ -647,6 +687,7 @@ The principal object of an association incorporated under this Act shall be to b
 <details><summary>Amendment history</summary>
 
 - Section 48: amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 48(e): amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
 
 </details>
 
@@ -656,7 +697,7 @@ The principal object of an association incorporated under this Act shall be to b
 
 <details><summary>Amendment history</summary>
 
-- Section 49: repealed, on 10 March 1933, by section 31(4) of the Finance (No 2) Act 1932 (1932-33 No 45).
+- Section 49: repealed, on 10 March 1933, by section 31(4) of the Finance Act (No 2) 1932–33 (1932–33 No 45).
 
 </details>
 
@@ -666,18 +707,17 @@ The principal object of an association incorporated under this Act shall be to b
 
 #### 50 Amount of loans which may be granted
 
-No person shall be entitled to receive under the provisions of this Part of this Act any loan or loans so that the amount for the time being outstanding in respect thereof exceeds an amount—
+No person shall be entitled to receive under the provisions of this Part any loan or loans so that the amount for the time being outstanding in respect thereof exceeds an amount—
 
 - (a) fixed from time to time by the Minister by notice in the *Gazette*; or
-- (b) 10 times the amount,—
-  - (i) in the case of a company registered under the Companies Act 1955, of the nominal value of the person's shares in the association; or
-  - (ii) in the case of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), owing under the constitution of the association or the terms of issue for that person's shares in the association,—
+- (b) 10 times the amount owing under the constitution of the association or the terms of issue for that person's shares in the association,—
 
 whichever is the lesser.
 
 <details><summary>Amendment history</summary>
 
 - Section 50: replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 50(b): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -685,18 +725,15 @@ whichever is the lesser.
 
 #### 51 Applications for loans by persons other than shareholders
 
-(1) If application for a loan is made to an association by any person who is not a member or shareholder of the association, such application shall be deemed to include an application for shares in the association,—
+(1) If application for a loan is made to an association by any person who is not a member or shareholder of the association, the application is deemed to include an application for shares in the association on which the amount payable under the constitution or by the terms of issue equals 10% of the amount of the loan, but in no case less than 25 shares.
 
-- (a) in the case of a company registered under the Companies Act 1955, of a nominal value equal to 10 percent of the amount of the loan; or
-- (b) in the case of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), on which the amount payable under the constitution or by the terms of issue equals 10 percent of the amount of the loan,—
-
-but in no case less than 25 shares.
-
-(2) Before any such application is approved the applicant shall be required to pay to the association in respect of his or her shares an amount not less than 5 percent of the nominal value of the shares or the amount payable under the constitution or by the terms of issue, as the case may be.
+(2) Before any such application is approved the applicant shall be required to pay to the association in respect of his or her shares an amount not less than 5% of  the amount payable under the constitution or by the terms of issue, as the case may be.
 
 <details><summary>Amendment history</summary>
 
 - Section 51: replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 51(1): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 51(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -704,7 +741,7 @@ but in no case less than 25 shares.
 
 #### 52 Procedure on application for loans under this Part
 
-(1) Applications for loans from any association under this Part of this Act shall be in writing in the prescribed form, addressed to the secretary of the association.
+(1) Applications for loans from any association under this Part shall be in writing in the prescribed form, addressed to the secretary of the association.
 
 (2) On receipt of any such application the directors shall proceed to consider the same, and if the application is approved shall apply to the Corporation to advance to the association the amount required to enable it to comply with the application:
 
@@ -712,15 +749,15 @@ provided that where the application is for a loan for a term not exceeding 6 mon
 
 provided further that where the application is for a longer term than 6 months the association, with the approval of the Corporation, may make temporary arrangements with any such bank or financial institution as aforesaid, and may defer application for an advance from the Corporation so long as satisfactory arrangements can be made with such bank or financial institution.
 
-(3) The association shall not grant any application for a loan under this Part of this Act except on such security and subject to such terms and conditions as the Corporation may approve.
+(3) The association shall not grant any application for a loan under this Part except on such security and subject to such terms and conditions as the Corporation may approve.
 
-(4) All advances made by a bank or other financial institution to an association for the purposes of this Part of this Act shall be secured in such manner as the bank or other institution aforesaid may require.
+(4) All advances made by a bank or other financial institution to an association for the purposes of this Part shall be secured in such manner as the bank or other institution aforesaid may require.
 
-(5) All advances made by the Corporation to an association for the purposes of this Part of this Act shall be secured in such manner as the Corporation may require.
+(5) All advances made by the Corporation to an association for the purposes of this Part shall be secured in such manner as the Corporation may require.
 
-(6) Without limiting the foregoing provisions of this section, the Corporation, or any bank or other financial institution as aforesaid, may require an association to assign or hypothecate, as security for any advance made to it as aforesaid, any securities given or to be given to the association by any of its shareholders in respect of loans under this Part of this Act.
+(6) Without limiting the foregoing provisions of this section, the Corporation, or any bank or other financial institution as aforesaid, may require an association to assign or hypothecate, as security for any advance made to it as aforesaid, any securities given or to be given to the association by any of its shareholders in respect of loans under this Part.
 
-(7) All securities given to an association by a shareholder therein in respect of any loan granted under this section out of money borrowed by the association from the Corporation shall be delivered to the District Intermediate Credit Supervisor and forwarded by him to the Corporation for safe custody.
+(7) All securities given to an association by a shareholder therein in respect of any loan granted under this section out of moneys borrowed by the association from the Corporation shall be delivered to the District Intermediate Credit Supervisor and forwarded by him or her to the Corporation for safe custody.
 
 (8) Save as provided in this section, an association shall have no power to borrow money or to create any charge or encumbrance on its assets.
 
@@ -728,7 +765,12 @@ provided further that where the application is for a longer term than 6 months t
 
 <details><summary>Amendment history</summary>
 
-- Section 52: amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 52(2): amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 52(2) first proviso: amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 52(2) second proviso: amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 52(3): amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 52(5): amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 52(6): amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
 - Section 52(7): amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
 - Section 52(9): amended, on 10 August 1978, by [section 2(1)](../1978/14-rural-intermediate-credit-amendment-act-1978.md#DLM21202) of the Rural Intermediate Credit Amendment Act 1978 (1978 No 14).
 
@@ -748,15 +790,15 @@ Every loan granted under this Act by the Corporation or an association may be ma
 
 <a id="DLM203443"></a>
 
-#### 53 Application of money repaid
+#### 53 Repayment of loans
 
 (1) *\[Repealed\]*
 
-(2) All money received by an association in repayment of any loan shall be forthwith applied in reduction of the indebtedness of the association incurred in respect of the money out of which such loan was granted.
+(2) All moneys received by an association in repayment of any loan shall be forthwith applied in reduction of the indebtedness of the association incurred in respect of the moneys out of which such loan was granted.
 
 <details><summary>Amendment history</summary>
 
-- Section 53(1): repealed, on 10 March 1933, by section 31(4) of the Finance (No 2) Act 1932 (1932-33 No 45).
+- Section 53(1): repealed, on 10 March 1933, by section 31(4) of the Finance Act (No 2) 1932–33 (1932–33 No 45).
 
 </details>
 
@@ -784,13 +826,14 @@ provided that where the association is indebted to the Corporation in respect of
 Any profits derived by an association in carrying out its objects under this Act may be applied as follows:
 
 - (a) firstly, in accumulating a reserve of such amount as the Corporation may approve or require, to be invested in the same manner as the paid up capital of the association:
-- (b) secondly, in payment of dividends to the shareholders, not exceeding in any case 7 percent of the paid up capital:
+- (b) secondly, in payment of dividends to the shareholders, not exceeding in any case 7% of the paid up capital:
 
   provided that no such dividend shall be paid by an association until any loan made by the Corporation to that association towards the preliminary expenses incidental to its incorporation has been repaid.
 
 <details><summary>Amendment history</summary>
 
-- Section 55: amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 55(a): amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+- Section 55(b) proviso: amended, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
 
 </details>
 
@@ -798,9 +841,9 @@ Any profits derived by an association in carrying out its objects under this Act
 
 <a id="DLM203450"></a>
 
-#### 56 Right of shareholder to surrender shares in association
+#### 56 On repayment of loan, shareholder may surrender his shares in association
 
-(1) If any shareholder intimates to the association by notice in writing that he does not wish to obtain a loan from the association, or if the application for a loan duly made by a shareholder is declined by the association, or when any shareholder of an association has repaid to the association the full amount of his loan, with interest and other charges (if any) thereon, he shall be entitled to surrender his shares and to receive from the association out of its assets such amount as, with the approval of the Corporation, is agreed upon between the association and the shareholder by way of consideration for such surrender, and upon the acceptance of such surrender by the association the shareholder shall cease to be a member of the association:
+(1) If any shareholder intimates to the association by notice in writing that he or she does not wish to obtain a loan from the association, or if the application for a loan duly made by a shareholder is declined by the association, or when any shareholder of an association has repaid to the association the full amount of his or her loan, with interest and other charges (if any) thereon, he or she shall be entitled to surrender his or her shares and to receive from the association out of its assets such amount as, with the approval of the Corporation, is agreed upon between the association and the shareholder by way of consideration for such surrender, and upon the acceptance of such surrender by the association the shareholder shall cease to be a member of the association:
 
 provided that no surrender of shares shall be accepted under this section so as to reduce the number of shareholders remaining in the association below 20:
 
@@ -820,7 +863,7 @@ provided also that no shareholder shall be entitled to surrender any shares unle
 
 #### 57 Transfer of shares
 
-No shares in an association under this Part of this Act shall be assigned or transferred except with the precedent approval of the Corporation.
+No shares in an association under this Part shall be assigned or transferred except with the precedent approval of the Corporation.
 
 <details><summary>Amendment history</summary>
 
@@ -830,25 +873,32 @@ No shares in an association under this Part of this Act shall be assigned or tra
 
 <a id="DLM203455"></a>
 
-#### 58 Association not to issue share certificate
+#### 58 Association not to issue share certificate in respect of shares
 
-No share certificate shall be made or issued in respect of any shares in an association under this Part of this Act.
+No share certificate shall be made or issued in respect of any shares in an association under this Part.
 
 <a id="DLM203456"></a>
 
 #### 59 Exemption from company fees
 
-Every association under this Part of this Act is exempt from all fees payable by companies under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be.
+Every association under this Part is exempt from all fees payable by companies under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 <details><summary>Amendment history</summary>
 
 - Section 59: replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 59: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
 <a id="DLM203461"></a>
 
 ## Part 3 Advances to farmers without intervention of associations
+
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+
+</details>
 
 <a id="DLM203462"></a>
 
@@ -916,7 +966,7 @@ Every association under this Part of this Act is exempt from all fees payable by
 
 <details><summary>Amendment history</summary>
 
-- Section 65: repealed, on 10 March 1933, by section 31(4) of the Finance (No 2) Act 1932 (1932-33 No 45).
+- Section 65: repealed, on 10 March 1933, by section 31(4) of the Finance Act (No 2) 1932–33 (1932-33 No 45).
 
 </details>
 
@@ -950,6 +1000,12 @@ Every association under this Part of this Act is exempt from all fees payable by
 
 ## Part 4 Loans to co-operative societies
 
+<details><summary>Amendment history</summary>
+
+- Part 4: repealed, on 1 October 1946, by [section 11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) of the Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+
+</details>
+
 <a id="DLM203479"></a>
 
 #### 68 Application of this Part
@@ -964,7 +1020,7 @@ Every association under this Part of this Act is exempt from all fees payable by
 
 <a id="DLM203481"></a>
 
-#### 69 Board to compile a register of co-operative societies to which this Part of this Act is societies to which this Part of this Act is
+#### 69 Board to compile a register of co-operative societies to which this Part is applicable
 
 <details><summary>Amendment history</summary>
 
@@ -1018,7 +1074,7 @@ Every association under this Part of this Act is exempt from all fees payable by
 
 #### 73 When securities over chattels may take priority over existing securities
 
-Despite anything to the contrary in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), any security interest within the meaning of that Act given for the purpose of securing a loan granted by the Corporation, or by any association under this Act, has priority over any security interest that has previously been perfected by registration (as defined in that Act), comprising in whole or in part any of the same chattels, as regards the title to or right to the possession of those chattels, if the secured party under the previously perfected security interest agrees that the security interest given for the purposes of this Act has priority over the previously perfected security interest.
+Despite anything to the contrary in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), any security interest within the meaning of that Act given for the purpose of securing a loan granted by the Corporation, or by any association under this Act, has priority over any security interest that has previously been perfected by registration (as defined in that Act), comprising in whole or in part any of the same chattels, as regards the title to or right to the possession of those chattels, if the secured party under the previously perfected security interest agrees that the security interest given for the purposes of this Act has priority over that previously perfected security interest.
 
 <details><summary>Amendment history</summary>
 
@@ -1028,11 +1084,11 @@ Despite anything to the contrary in the [Personal Property Securities Act 1999](
 
 <a id="DLM203493"></a>
 
-#### 74 Books of associations, etc, to be open for inspection by officers of Corporation
+#### 74 Books of associations and co-operative societies to be open for inspection by officers of Board
 
 (1) Any officer of the Corporation shall at all reasonable times have full and free access to all lands, buildings, places, books, and documents being the property of or in the possession of any association indebted to the Corporation in respect of a loan under this Act for the purpose of inspecting the same, and for that purpose may make extracts from or copies of any such books or documents.
 
-(2) Every person who obstructs any such officer in the exercise of his powers under this section commits an offence, and is liable on conviction to a fine of 50 pounds.
+(2) Every person who obstructs any such officer in the exercise of his or her powers under this section commits an offence, and is liable on conviction to a fine of £50.
 
 <details><summary>Amendment history</summary>
 
@@ -1095,18 +1151,161 @@ The Rural Credit Associations Act 1922 is hereby repealed.
 
 *\[Repealed\]*
 
-**Notes**
+**Rural Intermediate Credit Amendment Act 1946**
+
+1946-08-30
+
+1 October 1946
+
+<a id="LMS24446"></a>
+
+#### 1 Short title
+
+(1) This Act may be cited as the [Rural Intermediate Credit Amendment Act 1946](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240167), and shall be read together with and deemed part of the Rural Intermediate Credit Act 1927 (hereinafter referred to as the principal Act).
+
+(2) This Act shall come into force on 1 October 1946.
+
+<a id="LMS24457"></a>
+
+#### 2 Interpretation
+
+For the purposes of this Act and the principal Act, unless the context otherwise requires,—
+
+**association** means a co-operative rural intermediate credit association established under and for the purposes of the principal Act and incorporated under the Companies Act 1993
+
+**Corporation** means the National Bank of New Zealand Limited
+
+**District Intermediate Credit Supervisor** means an officer of the Corporation appointed by the Corporation to exercise in respect of any district the functions of a District Intermediate Credit Supervisor under the principal Act
+
+**Minister** means the Minister of Finance
+
+**Registrar** means the Registrar of Companies, and includes an Assistant Registrar of Companies.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **association**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2 **Corporation**: replaced, on 1 July 1994, by [section 14](../../private/1994/3-national-bank-of-new-zealand-limited-act-1994.md#DLM116928) of the National Bank of New Zealand Limited Act 1994 (1994 No 3 (P)).
+
+</details>
+
+<a id="LMS24458"></a>
+
+#### 3 Abolition of Rural Intermediate Credit Board
+
+(1) The Rural Intermediate Credit Board established under the principal Act is hereby dissolved.
+
+(2) The functions conferred on that Board by the principal Act shall hereafter be exercised by the Corporation.
+
+<a id="LMS24459"></a>
+
+#### 4 Transfer of securities to Corporation
+
+(1) On the commencement of this Act all mortgages, charges, and other instruments whatsoever given to secure or evidencing loans made by the Rural Intermediate Credit Board under the principal Act and vested in the Board shall be deemed to be transferred to and vested in the Corporation without the necessity of any instrument of assignment, transfer, or other assurance, and thereupon the Corporation shall have in respect of the mortgages, charges, and other instruments and in respect of the property charged thereby all the rights, powers, privileges, and discretions formerly vested in the Board.
+
+(2) After the commencement of this Act all moneys which, if this Act had not been passed, would thereafter be payable to the Rural Intermediate Credit Board shall be paid to the Corporation.
+
+(3) All the other property of the Board, except the moneys in the Rural Intermediate Credit Account, is hereby vested in the Corporation.
+
+(4) As consideration for the mortgages, charges, instruments, and other property vested in it pursuant to the foregoing provisions of this section the Corporation shall pay to the Public Account such sum as may be mutually agreed to by the Corporation and the Minister of Finance.
+
+<a id="LMS24460"></a>
+
+#### 5 Rural Intermediate Credit Account abolished
+
+(1) The Rural Intermediate Credit Account established under the principal Act is hereby abolished.
+
+(2) All moneys in the Rural Intermediate Credit Account on the commencement of this Act shall, without further authority than this section, be transferred to the Public Account.
+
+<a id="LMS24461"></a>
+
+#### 6 Application of moneys paid and transferred to Public Account
+
+(1) The liability of the Rural Intermediate Credit Board in respect of advances made to it before the date of the commencement of this Act by the Minister shall be deemed to be discharged on that date.
+
+(2) The Minister of Finance shall out of the moneys paid or transferred to the Public Account pursuant to the last two preceding sections pay and discharge any other unsatisfied liabilities of the Board.
+
+(3) The balance of the moneys paid or transferred to the Public Account pursuant to the last two preceding sections, after deducting the amount of the liabilities referred to in the last preceding subsection, shall be credited to the Loans Redemption Account and be used for the redemption of securities charged upon the public revenues of New Zealand.
+
+<a id="LMS24462"></a>
+
+#### 7 Loans by Corporation for purposes of principal Act
+
+(1) In order to enable associations to render financial assistance to their members in accordance with the principal Act, the Corporation may make advances to associations.
+
+(2) *\[Repealed\]*
+
+(3) *\[Repealed\]*
+
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): repealed, on 19 October 1965, by [section 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 7(3): repealed, on 19 October 1965, by [section 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 7(4): repealed, on 19 October 1965, by [section 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
+
+<a id="LMS24463"></a>
+
+#### 10 Regulations
+
+(1) The Governor-General may from time to time by Order in Council make all such regulations as may in his or her opinion be necessary or expedient for giving full effect to the provisions of the principal Act and for the due administration thereof.
+
+(2) Without limiting the general power hereinbefore conferred, it is hereby declared that regulations may be made under this section for all or any of the following purposes:
+
+- (a) regulating the management of the affairs of associations:
+- (b) prescribing the forms of accounts to be kept by associations for the purposes of the principal Act:
+- (c) excluding any provisions of the Companies Act 1993 from operation in relation to any association:
+- (d) prescribing the conditions on which loans may be granted by the Corporation for the purposes of the principal Act to any person or association:
+- (e) prescribing maximum legal charges that may be made for the preparation of securities or otherwise in respect of any business of the Corporation under the principal Act.
+
+(3) *\[Repealed\]*
+
+(4) This section is in substitution for section 77 of the principal Act and that section is hereby accordingly repealed:
+
+provided that all regulations made pursuant to the said section 77 and in force on the commencement of this Act shall, in so far as they are not inconsistent with the provisions of this Act, continue in force as if they had been made under this section.
+
+(5) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2)(c): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 10(3): repealed, on 10 August 1978, by [section 4](../1978/14-rural-intermediate-credit-amendment-act-1978.md#DLM21204) of the Rural Intermediate Credit Amendment Act 1978 (1978 No 14).
+- Section 10(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+**Reprints notes**
 
 ### 1 General
 
-This is an eprint of the Rural Intermediate Credit Act 1927. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Rural Intermediate Credit Act 1927 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 About this eprint
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+### 3 Editorial and format changes
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
+
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
+
+Rural Intermediate Credit Amendment Act 1978 (1978 No 14)
+
+Stamp and Cheque Duties Act 1971 (1971 No 51): [section 100](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401039), [101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040)
+
+Rural Intermediate Credit Amendment Act 1946 (1946 No 5)
+
+Finance Act (No 2) 1932–33 (1932–33 No 45): section 31(4)
+
+Rural Intermediate Credit Amendment Act 1929 (1929 No 27)
