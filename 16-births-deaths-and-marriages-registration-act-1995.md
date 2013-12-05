@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 5 December 2013
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -1832,7 +1832,7 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 **employee** and **officer** have the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) of the New Zealand Security Intelligence Service Act 1969
 
-**undercover Police officer**  means a person who is a member of the Police or a corresponding overseas law enforcement agency and whose identity is concealed for the purpose of an undercover investigation approved by the Commissioner of Police.
+**undercover Police officer** means a person who is a member of the Police or a corresponding overseas law enforcement agency and whose identity is concealed for the purpose of an undercover investigation approved by the Commissioner of Police.
 
 <details><summary>Amendment history</summary>
 
@@ -3075,11 +3075,20 @@ Nothing in this Act limits access to information that is recorded under this Act
 
 (2) If allowing a transaction to be conducted electronically, the Registrar-General may dispense with a requirement that a signature be provided.
 
+(2A) A requirement for a court or its Registrar to give notice (in the case of [section 23](#DLM364142)), or to send a certificate (in the case of [section 59](#DLM364197), [60](#DLM364198), [62E](#DLM364711), or [62F](#DLM364713)), to the Registrar-General is satisfied by the Ministry of Justice providing the Registrar-General with the required information by electronic means.
+
+(2B) To avoid doubt,—
+
+- (a) the Ministry of Justice satisfies the requirements of subsection (2A) by providing the information required in the notice or certificate (as the case may be), and is not required to provide the actual notice or certificate (whether by electronic means or otherwise):
+- (b) the obligation for a court or its Registrar to give the notice or certificate referred to in subsection (2A) ceases only when the Ministry of Justice has provided the information in accordance with that subsection.
+
 (3) In this section, **transaction** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
 
 <details><summary>Amendment history</summary>
 
 - Section 89A: inserted, on 24 January 2009, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89A(2A): inserted, on 5 December 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/109-births-deaths-marriages-and-relationships-registration-amendment-act-no-2-2013.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013 (2013 No 109).
+- Section 89A(2B): inserted, on 5 December 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/109-births-deaths-marriages-and-relationships-registration-amendment-act-no-2-2013.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013 (2013 No 109).
 
 </details>
 
@@ -3193,6 +3202,7 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 |  | Death information | To identify deceased claimants |
 | Board of Trustees of National Provident Fund | Birth information, marriage information, civil union information, name change information, and death information | To verify the identity of a member or beneficiary of the National Provident Fund, and the eligibility or continuing eligibility of a member or beneficiary for payments under the Fund |
 | Department of Internal Affairs | Birth information, marriage information, civil union information, name change information, and death information | To verify whether a person is eligible—<br>- (a) to hold a New Zealand passport:<br>- (b) for New Zealand citizenship |
+|  | Death information | To identify deceased holders of New Zealand travel documents |
 | Department of Labour | Birth information and name change information | To—<br>- (a) verify a person's citizenship status:<br>- (b) verify a person's entitlement to reside in New Zealand:<br>- (c) update and verify immigration records |
 |  | Marriage information and civil union information | To verify the marriage or civil union of a person to a New Zealand citizen |
 |  | Death information | To identify deceased holders of temporary entry class visas |
@@ -3212,6 +3222,7 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 5 December 2013, by [section 5](../2013/127-passports-amendment-act-2013.md#DLM5623912) of the Passports Amendment Act 2013 (2013 No 127).
 - Schedule 1A : amended, on 13 June 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Schedule 1A: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Schedule 1A: amended, on 24 January 2009, pursuant to [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Transport Management Amendment Act 2008 (2008 No 47).
@@ -3391,6 +3402,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Passports Amendment Act 2013 (2013 No 127): [section 5](../2013/127-passports-amendment-act-2013.md#DLM5623912)
+
+[Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/109-births-deaths-marriages-and-relationships-registration-amendment-act-no-2-2013.md) (2013 No 109)
 
 Education Amendment Act 2013 (2013 No 34): [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
