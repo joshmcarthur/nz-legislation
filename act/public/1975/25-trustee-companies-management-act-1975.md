@@ -9,17 +9,17 @@ assent: "1975-08-15"
 
 # Trustee Companies Management Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 15 August 1975
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -80,11 +80,12 @@ An Act to make special provision for the protection of persons who have benefici
 
 (2) This Act may be applied to any trustee company or company that is associated with a trustee company notwithstanding that it has been dissolved or struck off the register; and no trustee company to which this Act applies shall be struck off the register after the commencement of this Act unless the prior consent in writing of the board of directors for the time being of the trustee company is given to the Registrar of Companies.
 
-(3) Where it is desirable for the protection of any beneficiary under any trust administered by any trustee company or by any company that is associated with a trustee company to which this Act applies or is being applied, or for the protection of any depositors, or creditors (whether secured or unsecured) of any such trustee company or associated company, or it is otherwise in the public interest, that the provisions of this Act should apply to the trustee company or associated company and the said beneficiaries, depositors, or creditors, or the public interest cannot be adequately protected under the Companies Act 1955 or under any other enactment or law, the Governor-General, on the advice of the Minister, may by Order in Council declare that from the date specified therein the provisions of this Act shall apply to that trustee company or associated company, whether it is incorporated in New Zealand or elsewhere; and in this subsection the terms **trustee company** and **company** include, as the case requires, any trustee company or company that has been dissolved or struck off the register.
+(3) Where it is desirable for the protection of any beneficiary under any trust administered by any trustee company or by any company that is associated with a trustee company to which this Act applies or is being applied, or for the protection of any depositors, or creditors (whether secured or unsecured) of any such trustee company or associated company, or it is otherwise in the public interest, that the provisions of this Act should apply to the trustee company or associated company and the said beneficiaries, depositors, or creditors, or the public interest cannot be adequately protected under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or under any other enactment or law, the Governor-General, on the advice of the Minister, may by Order in Council declare that from the date specified therein the provisions of this Act shall apply to that trustee company or associated company, whether it is incorporated in New Zealand or elsewhere; and in this subsection the terms **trustee company** and **company** include, as the case requires, any trustee company or company that has been dissolved or struck off the register.
 
 <details><summary>Amendment history</summary>
 
 - Section 3(1): amended, on 1 April 1988, pursuant to [section 4(1)](../../private/1988/1-amp-perpetual-trustee-company-act-1988.md#DLM113252) of the AMP Perpetual Trustee Company Act 1988 (1988 No 1 (P)).
+- Section 3(3): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -233,13 +234,15 @@ forthwith after the passing of this Act in the case of the trustee company speci
 
 (3) If any person fails to comply with the requirements of subsection (1), the board concerned may at any time certify the failure to the court (whether or not an offence has been committed under subsection (2)), and the court may thereupon inquire into the matter of the failure and, after hearing any witnesses who may be produced against or by or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender in like manner as if he had been guilty of contempt of court.
 
-(4) It shall be no defence to any proceedings under this section that the person in possession or control of any property as aforesaid is or was a trustee of the property for any trustee company or associated company incorporated in New Zealand to which this Act applies or entitled to a lien or other charge over the property, or was a receiver or manager of the property appointed under Part 7 of the Companies Act 1955.
+(4) It shall be no defence to any proceedings under this section that the person in possession or control of any property as aforesaid is or was a trustee of the property for any trustee company or associated company incorporated in New Zealand to which this Act applies or entitled to a lien or other charge over the property, or was a receiver appointed in accordance with the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640).
 
-(5) The rights of any person who, in accordance with this section, delivers any property to the board in respect of any trustee company or associated company incorporated in New Zealand to which this Act applies or its authorised agent shall continue while this Act continues to apply to the trustee company or associated company as if the person had not so delivered the property; and when this Act ceases to apply to the trustee company or associated company, subject to the provisions of this Act and unless the court otherwise orders, the property shall be returned to the person who delivered it or to someone who derives a right to possession of the property from that person. The provisions of this subsection shall apply whether the person who delivers the property is a receiver or manager appointed under Part 7 of the Companies Act 1955, or a person entitled to a lien or charge in respect of the property, or any other person having any rights whatsoever in respect thereof.
+(5) The rights of any person who, in accordance with this section, delivers any property to the board in respect of any trustee company or associated company incorporated in New Zealand to which this Act applies or its authorised agent shall continue while this Act continues to apply to the trustee company or associated company as if the person had not so delivered the property; and when this Act ceases to apply to the trustee company or associated company, subject to the provisions of this Act and unless the court otherwise orders, the property shall be returned to the person who delivered it or to someone who derives a right to possession of the property from that person. The provisions of this subsection shall apply whether the person who delivers the property is a receiver appointed in accordance with the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640), or a person entitled to a lien or charge in respect of the property, or any other person having any rights whatsoever in respect thereof.
 
 <details><summary>Amendment history</summary>
 
 - Section 13(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13(4): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 13(5): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -435,15 +438,24 @@ If it appears to the board of any trustee company or associated company to which
 
 <a id="DLM432110"></a>
 
-#### 24 Application of Companies Act 1955
+#### 24 Application of Companies Act 1993
 
 (1) The board in respect of any trustee company or associated company to which this Act applies shall notify the Registrar of Companies of the commencement and termination of the application of this Act to the trustee company or associated company.
 
-(2) Notwithstanding anything to the contrary in the Companies Act 1955, it shall not be obligatory on the board of any trustee company or associated company to which this Act applies to furnish in respect of that trustee company or associated company any annual or other return required by that Act.
+(2) Nothing in [sections 120](../1993/105-companies-act-1993.md#DLM320614), [196 to 209B](../1993/105-companies-act-1993.md#DLM320877), and [214](../1993/105-companies-act-1993.md#DLM321131) of the Companies Act 1993 applies to a trustee company or an associated company to which this Act applies.
 
-(3) Subject to the provisions of this Act, all the provisions of the Companies Act 1955 and all rules and regulations under that Act, shall, so far as they are applicable, and with the necessary modifications, apply to any trustee company or associated company to which this Act applies:
+(3) Nothing in the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) applies to a trustee company or an associated company to which this Act applies.
 
-provided that, except as otherwise provided in this Act, the provisions of the Companies Act 1955 specified in the Schedule shall not apply.
+(4) Nothing in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) requires the board of a trustee company or an associated company to which this Act applies to file any annual or other return under that Act in respect of that company.
+
+<details><summary>Amendment history</summary>
+
+- Section 24 heading: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 24(2): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 24(3): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 24(4): inserted, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
 
 <a id="DLM432111"></a>
 
@@ -472,52 +484,31 @@ The [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislatio
 
 ## Schedule Provisions of Companies Act 1955 which do not apply to companies to which this Act applies
 
-Sections 130 to 135 (both inclusive) and 152 to 162 (both inclusive), and Part 7.
+<details><summary>Amendment history</summary>
 
-**Notes**
+- Schedule: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
+
+*\[Repealed\]*
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Trustee Companies Management Act 1975. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Trustee Companies Management Act 1975 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
