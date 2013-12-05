@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Legislation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 11 December 2012
 
@@ -1602,35 +1602,67 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 #### [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (1993 No 95)
 
-[Section 68(3)](../1993/95-biosecurity-act-1993.md#DLM315704): repeal and substitute:
+Replace [section 57(9)](../1993/95-biosecurity-act-1993.md#DLM315375) with:
 
-> (3) The strategy rules in an Order in Council made under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+> (9) The national policy direction is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-[Section 88(12)](../1993/95-biosecurity-act-1993.md#DLM315787): repeal and substitute:
+Replace [section 58(4)](../1993/95-biosecurity-act-1993.md#DLM315382) with:
 
-> (12) An order made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+> (4) An amendment under subsection (1) or (2) or a replacement direction under subsection (3) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-Section 88A(2): repeal and substitute:
+Replace [section 66(2)](../1993/95-biosecurity-act-1993.md#DLM315701) with:
 
-> (2) An order made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+> (2) The order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-[Section 90(2)](../1993/95-biosecurity-act-1993.md#DLM315795): repeal and substitute:
+Replace [section 67(9)](../1993/95-biosecurity-act-1993.md#DLM315703) with:
 
-> (2) An order made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+> (9) An exemption is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-[Section 91](../1993/95-biosecurity-act-1993.md#DLM315797): omit “the Regulations (Disallowance) Act 1989” in each place where it appears and substitute in each case “Part 3 of the Legislation Act 2012”.
+Replace [section 86(2)](../1993/95-biosecurity-act-1993.md#DLM315785) with:
 
-[Section 121B(5)](../1993/95-biosecurity-act-1993.md#DLM316328): repeal and substitute:
+> (2) The order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+Replace [section 87(11)](../1993/95-biosecurity-act-1993.md#DLM315786) with:
+
+> (11) An exemption is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+Replace [section 100G(3)](../1993/95-biosecurity-act-1993.md#DLM4758104) with:
+
+> (3) The order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+Replace [section 100L(7)](../1993/95-biosecurity-act-1993.md#DLM4758114) with:
+
+> (7) The order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+In [section 100S](../1993/95-biosecurity-act-1993.md#DLM4758121), replace “section 5 of the Regulations (Disallowance) Act 1989” with “Part 3 of the Legislation Act 2012” in each place.
+
+Replace [section 100ZB(9)](../1993/95-biosecurity-act-1993.md#DLM4758148) with:
+
+> (9) A levy order is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+In [section 100ZH](../1993/95-biosecurity-act-1993.md#DLM4758154), replace “section 5 of the Regulations (Disallowance) Act 1989” with “Part 3 of the Legislation Act 2012” in each place.
+
+Replace [section 121B(5)](../1993/95-biosecurity-act-1993.md#DLM316328) with:
 
 > (5) An order made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-[Section 137(2)](../1993/95-biosecurity-act-1993.md#DLM316373): repeal and substitute:
+Replace [section 137(2)](../1993/95-biosecurity-act-1993.md#DLM316373) with:
 
 > (2) A levy order made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-[Section 138](../1993/95-biosecurity-act-1993.md#DLM316375): omit “the Regulations (Disallowance) Act 1989” in each place where it appears and substitute in each case “Part 3 of the Legislation Act 2012”.
+In [section 138](../1993/95-biosecurity-act-1993.md#DLM316375), replace “the Regulations (Disallowance) Act 1989” with “Part 3 of the Legislation Act 2012” in each place.
 
-[Section 151](../1993/95-biosecurity-act-1993.md#DLM316707): omit “the Regulations (Disallowance) Act 1989” in each place where it appears and substitute in each case “Part 3 of the Legislation Act 2012”.
+Replace [section 142S(1) and (2)](../1993/95-biosecurity-act-1993.md#DLM4759439) with:
+
+> (1) Part 2 of the Legislation Act 2012 does not apply to material incorporated in a biosecurity document.
+>
+> (2) Subpart 1 of Part 3 of the Legislation Act 2012 applies to regulations that incorporate material, but the requirement in section 41 to present a disallowable instrument to the House of Representatives does not apply to material incorporated in regulations.
+
+Replace [section 146(7)](../1993/95-biosecurity-act-1993.md#DLM316399) with:
+
+> (7) An extension under subsection (2)(b) or a revocation under subsection (5)(b) must be published as provided in section 47 of the Legislation Act 2012.
+
+In [section 151](../1993/95-biosecurity-act-1993.md#DLM316707), replace “the Regulations (Disallowance) Act 1989” with “Part 3 of the Legislation Act 2012” in each place.
 
 <a id="DLM2998652"></a>
 
@@ -2828,12 +2860,6 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 [Section 4(1)](../1918/3-military-decorations-and-distinctive-badges-act-1918.md#DLM190409): omit “gazetted” and substitute “published in the *Gazette*”.
 
-<a id="DLM2998761"></a>
-
-#### [Military Manoeuvres Act 1915](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/42-military-manoeuvres-act-1915.md) (1915 No 42)
-
-[Section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/42-military-manoeuvres-act-1915.md): omit “gazetted” and substitute “published in the *Gazette*”.
-
 <a id="DLM2998762"></a>
 
 #### [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) (1975 No 116)
@@ -3709,6 +3735,8 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 5 December 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/122-legislation-amendment-act-2013.md) of the Legislation Amendment Act 2013 (2013 No 122).
+- Schedule: amended, on 5 December 2013, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/122-legislation-amendment-act-2013.md) of the Legislation Amendment Act 2013 (2013 No 122).
 - Schedule: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
@@ -3728,6 +3756,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](#DLM2998532) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Legislation Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/122-legislation-amendment-act-2013.md) (2013 No 122)
 
 [Legislation Act Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/242-legislation-act-commencement-order-2013.md) (SR 2013/242)
 
