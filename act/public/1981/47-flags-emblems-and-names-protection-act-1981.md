@@ -9,9 +9,9 @@ assent: "1981-10-15"
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2013-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 November 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 15 October 1981
 
@@ -401,6 +401,45 @@ Flags Act 1953 s 7 (Aust)
 
 </details>
 
+<a id="DLM5799800"></a>
+
+#### 18A Unauthorised use of words and emblems relating to 28th Māori Battalion
+
+(1) Subject to subsection (3), every person commits an offence against this Act who, in any business, trade, or occupation and in order to obtain money (or other property) or credit, displays, exhibits, or otherwise uses any of the following in such a manner as to be likely to cause anyone to believe that the display, exhibition, or use is under the authority, sanction, approval, appointment, or patronage of an association described in subsection (3)(b)(i) or (iii):
+
+- (a) an emblem in [Schedule 2A](#DLM52266); or
+- (b) an emblem that so closely resembles one of the emblems in [Schedule 2A](#DLM52266) as to be likely to deceive or confuse any person; or
+- (c) any of the following combinations of words:
+  - (i) “28th Māori Battalion”:
+  - (ii) “28 Māori Battalion”:
+  - (iii) “Māori Battalion”:
+  - (iv) “28th Māori Battalion Association”:
+  - (v) “28th Maori Battalion (NZ) Association Incorporated”:
+  - (vi) “Te Ope Hōia Māori 28”:
+  - (vii) “Te Ope Taua Māori 28”:
+  - (viii) “Te Hokowhitu Māori 28”; or
+- (d) words that so closely resemble the combinations of words quoted in paragraph (c) as to be likely to deceive or confuse any person.
+
+(2) Subject to subsection (3),—
+
+- (a) every person commits an offence against this Act who causes an incorporated or unincorporated body to be formed under any name, title, style, or designation that includes any of the combinations of words referred to in subsection (1)(c) or (d); and
+- (b) every association (whether incorporated or unincorporated) commits an offence against this Act that carries on its activities under any name, title, style, or designation that includes any of the combinations of words referred to in subsection (1)(c) or (d).
+
+(3) Subsections (1) and (2) do not apply to the use of any emblem, words, name, title, style, or designation—
+
+- (a) that has been authorised by the Governor-General by Order in Council; or
+- (b) by any of the following:
+  - (i) the 28th Maori Battalion (NZ) Association Incorporated; or
+  - (ii) a person or class of persons or an association that has been approved in writing for the purposes of this section by the 28th Maori Battalion (NZ) Association Incorporated; or
+  - (iii) any association that has been approved in writing for the purposes of this section by the 28th Maori Battalion (NZ) Association Incorporated as the successor of the 28th Maori Battalion (NZ) Association Incorporated; or
+  - (iv) a person or class of persons or an association that has been approved in writing for the purposes of this section by the successor of the 28th Maori Battalion (NZ) Association Incorporated referred to in subparagraph (iii).
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 5 December 2013, by [section 4](../2013/117-flags-emblems-and-names-protection-amendment-act-2013.md#DLM5622207) of the Flags, Emblems, and Names Protection Amendment Act 2013 (2013 No 117).
+
+</details>
+
 <a id="DLM52232"></a>
 
 #### 19 Protection of names, uniforms, etc, of Girl Guides Association and Toc H, Incorporated
@@ -659,15 +698,19 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 
 <a id="DLM52266"></a>
 
-## Schedule 2A Olympic Games and Commonwealth Games emblems, words, and names
+## Schedule 2A Emblems of 28th Maori Battalion (NZ) Association Incorporated
 
-[s 20A](#DLM52236)
+[s 18A](#DLM5799800)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2A: repealed, on 29 August 2007, by [section 83](../2007/35-major-events-management-act-2007.md#DLM413255) of the Major Events Management Act 2007 (2007 No 35).
+- Schedule 2A: replaced, on 5 December 2013, by [section 5](../2013/117-flags-emblems-and-names-protection-amendment-act-2013.md#DLM5622209) of the Flags, Emblems, and Names Protection Amendment Act 2013 (2013 No 117).
 
 </details>
+
+![Emblem of the 28th Maori Battalion](47-flags-emblems-and-names-protection-act-1981/emblem10.jpg)
+
+![Emblem of the 28th Maori Battalion](47-flags-emblems-and-names-protection-act-1981/emblem20.jpg)
 
 <a id="DLM52294"></a>
 
@@ -814,6 +857,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Flags, Emblems, and Names Protection Amendment Act 2013](../2013/117-flags-emblems-and-names-protection-amendment-act-2013.md#DLM5622200) (2013 No 117)
 
 New Zealand International Convention Centre Act 2013 (2013 No 92): [section 19](../2013/92-new-zealand-international-convention-centre-act-2013.md#DLM5362252)
 
