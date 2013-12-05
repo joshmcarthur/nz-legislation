@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 16 October 2009
 
@@ -239,7 +239,7 @@ In this Act, unless the context otherwise requires,—
 - (a) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
 - (b) a Crown entity under [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; or
 - (c) the Reserve Bank, the Parliamentary Counsel Office, the New Zealand Police, and the New Zealand Security Intelligence Service; or
-- (d) any international counterpart of the entities in paragraphs (a) to (c)
+- (d) any overseas country's counterpart of any of the entities in paragraphs (a) to (c)
 
 **identity information** means information obtained under [sections 15](#DLM2140853), [19](#DLM2140858), [23](#DLM2140863), and [27(1) and (2)](#DLM2140866) and any other information relating to identity prescribed by [sections 29(2)(g)](#DLM2140869) and [30(b)](#DLM2140873)
 
@@ -254,7 +254,7 @@ In this Act, unless the context otherwise requires,—
   - (i) any offence under this Act; or
   - (ii) a money laundering offence; or
   - (iii) any offence under [section 143B](../1994/166-tax-administration-act-1994.md#DLM356684) of the Tax Administration Act 1994; or
-  - (iv) any serious offence (within the meaning of [section 243(1)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961)
+  - (iv) any serious offence (within the meaning of [section 243(1)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961):
 - (c) the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the [Criminal Proceeds (Recovery) Act 2009](8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (d) the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
 - (e) the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
@@ -369,6 +369,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 **designated business group** paragraph (d)(v): amended, on 12 December 2012, by [section 4](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989301) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
 - Section 5 **financial institution** paragraph (a)(xii): substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 **government agency** paragraph (d): replaced, on 5 December 2013, by [section 4](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621507) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 5 **life insurance policy**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
 </details>
@@ -505,7 +506,7 @@ A reporting entity must obtain the following identity information in relation to
 
 (1) A reporting entity must—
 
-- (a) take reasonable steps to satisfy itself that the information provided under [section 15](#DLM2140853) is correct; and
+- (a) take reasonable steps to satisfy itself that the information obtained under [section 15](#DLM2140853) is correct; and
 - (b) according to the level of risk involved, take reasonable steps to verify any beneficial owner's identity so that the reporting entity is satisfied that it knows who the beneficial owner is; and
 - (c) if a person is acting on behalf of the customer, according to the level of risk involved, take reasonable steps to verify the person's identity and authority to act on behalf of the customer so that the reporting entity is satisfied it knows who the person is and that the person has authority to act on behalf of the customer; and
 - (d) verify any other information prescribed by regulations.
@@ -517,6 +518,12 @@ A reporting entity must obtain the following identity information in relation to
 - (a) it is essential not to interrupt normal business practice; and
 - (b) money laundering and financing of terrorism risks are effectively managed through procedures of transaction limitations and account monitoring; and
 - (c) verification of identity is completed as soon as is practicable once the business relationship has been established.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(a): amended, on 5 December 2013, by [section 5](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621509) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+
+</details>
 
 <a id="DLM2140855"></a>
 
@@ -537,7 +544,7 @@ A reporting entity must also obtain—
 
 - (a) it establishes a business relationship with one of the customers specified in subsection (2); or
 - (b) one of the customers specified in subsection (2) conducts an occasional transaction through the reporting entity; or
-- (c) a customer conducts a transaction or provides a product or service specified in regulations through the reporting entity.
+- (c) a customer conducts a transaction or obtains a product or service specified in regulations through the reporting entity.
 
 (2) The following are customers for the purposes of subsection (1):
 
@@ -554,6 +561,12 @@ A reporting entity must also obtain—
 - (b) the reporting entity has conducted one of the specified types of customer due diligence on the customer in accordance with this Act and regulations (if any).
 
 (4) For the avoidance of doubt, nothing in this subpart requires identification or verification of identity of a beneficial owner of a customer in respect of whom a reporting entity may conduct simplified customer due diligence.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1)(c): amended, on 5 December 2013, by [section 6](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621510) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+
+</details>
 
 <a id="DLM2140858"></a>
 
@@ -688,9 +701,15 @@ In the circumstances described in [section 22(1)(a), 22(2)(a), and 22(5)(a)](#DL
 - (a) use effective risk-based procedures for handling wire transfers that are not accompanied by all the information specified in subsection (1); and
 - (b) consider whether the wire transfers constitute a suspicious transaction.
 
-(6) Any information obtained by a reporting entity that is an intermediary institution must be maintained by that reporting entity with the wire transfer accompanying the information.
+(6) Any information about the originator obtained by a reporting entity that is an intermediary institution must be provided by that reporting entity to the beneficiary institution as soon as practicable.
 
 (7) For the purposes of this section, a **domestic wire transfer** is a wire transfer where the ordering institution, the intermediary institution, and the beneficiary institution are all in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(6): replaced, on 5 December 2013, by [section 7](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621511) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+
+</details>
 
 <a id="DLM2140868"></a>
 
@@ -698,10 +717,16 @@ In the circumstances described in [section 22(1)(a), 22(2)(a), and 22(5)(a)](#DL
 
 (1) The ordering institution must, according to the level of risk involved,—
 
-- (a) verify the originator's identity so that the reporting entity is satisfied that the information provided under [section 27](#DLM2140866) is current and correct; and
+- (a) verify the originator’s identity so that the reporting entity is satisfied that the information obtained under [section 27](#DLM2140866) is correct; and
 - (b) verify any other information prescribed by regulations.
 
 (2) Verification of the originator's identity must be carried out before the wire transfer is ordered.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1)(a): replaced, on 5 December 2013, by [section 8](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621512) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+
+</details>
 
 <a id="DLM2140869"></a>
 
@@ -2339,7 +2364,7 @@ In this subpart, unless the context otherwise requires,—
 
 (1) The AML/CFT supervisors are as follows:
 
-- (a) for banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (**Reserve Bank**) is the relevant AML/CFT supervisor:
+- (a) for registered banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (**Reserve Bank**) is the relevant AML/CFT supervisor:
 - (b) for issuers of securities, trustee companies, futures dealers, collective investment schemes, brokers, and financial advisers, the Financial Markets Authority is the relevant AML/CFT supervisor:
 - (c) for casinos, non-deposit-taking lenders, money changers, and other reporting entities that are not covered by paragraph (a) or (b), the Department of Internal Affairs is the relevant AML/CFT supervisor.
 
@@ -2359,6 +2384,7 @@ In this subpart, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 130(1)(a): amended, on 5 December 2013, by [section 9](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621513) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 130(1)(b): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -2417,7 +2443,7 @@ The functions of an AML/CFT supervisor are to—
 (1) An AML/CFT supervisor may delegate the following function and powers to a person who, by reason of his or her training or experience, is suitably qualified to perform that function and exercise those powers:
 
 - (a) its function under [section 131(d)](#DLM2141037) of investigating the reporting entities it supervises:
-- (b) its powers under [section 132(2)(a) and (b)](#DLM2141038), for the purpose only of performing the function of investigation under section 131(b).
+- (b) its powers under [section 132(2)(a) and (b)](#DLM2141038), for the purpose only of performing the function of investigation under [section 131(d)](#DLM2141037).
 
 (2) A delegation under subsection (1)—
 
@@ -2430,6 +2456,12 @@ The functions of an AML/CFT supervisor are to—
 - (a) may, unless the delegation provides otherwise, perform the function or exercise the power in the same manner, and with the same effect, as if the delegate were the AML/CFT supervisor; and
 - (b) must disclose to the AML/CFT supervisor and manage appropriately any conflict of interest that might arise in relation to the performance of the function or exercise of the power; and
 - (c) must not disclose any information obtained under subsection (1) other than to the AML/CFT supervisor.
+
+<details><summary>Amendment history</summary>
+
+- Section 134(1)(b): amended, on 5 December 2013, by [section 10](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621514) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+
+</details>
 
 <a id="DLM2353136"></a>
 
@@ -2774,6 +2806,12 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013](../../../secondary-legislation/pco-drafted/2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211162) [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013](../../../secondary-legislation/pco-drafted/2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211350)
 
 Any regulation made under section 54 expire on the day that is 5 years after the date on which regulation come into force.
+
+2019-12-02
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2014](../../../secondary-legislation/pco-drafted/2014/323-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM6287220)
+
+Any regulation made under section 154(5) expire on the day that is 5 years after the date on which regulation come into force.
 
 <details><summary>Amendment history</summary>
 
@@ -3174,6 +3212,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621500) (2013 No 106)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
