@@ -9,9 +9,9 @@ assent: "1996-07-01"
 
 # Inspector-General of Intelligence and Security Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2013-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 1 July 1996
 
@@ -71,8 +71,8 @@ An Act to increase the level of oversight and review of intelligence and securit
   - (iii) an unincorporated body of persons, being a body of which more than 50% of the members are New Zealand persons under subparagraph (i) or subparagraph (ii); or
   - (iv) a body corporate which is incorporated in New Zealand; but
 - (b) does not include—
-  - (i) any company within the meaning of the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, that is, for the purposes of the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), a subsidiary of any company or body corporate incorporated outside New Zealand; or
-  - (ii) any company within the meaning of the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, or building society, in which—
+  - (i) any company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that is, for the purposes of that Act, a subsidiary of any body corporate incorporated outside New Zealand; or
+  - (ii) any company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or building society, in which—
     - (A) 25% or more of any class of shares is held by any overseas person or overseas persons; or
     - (B) the right to exercise or control the exercise of 25% or more of the voting power at any meeting of the company or building society is held by any overseas person or overseas persons; or
   - (iii) any nominee of an overseas person, whether or not the nominee is also an overseas person
@@ -104,6 +104,8 @@ An Act to increase the level of oversight and review of intelligence and securit
 - Section 2(1) **advisory panel**: inserted, on 26 September 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 2(1) **Deputy Inspector-General**: inserted, on 26 September 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 2(1) **Intelligence and Security Committee**: inserted, on 26 September 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 2(1) **New Zealand person** paragraph (b)(i): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) **New Zealand person** paragraph (b)(ii): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **overseas person**: amended, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
@@ -849,6 +851,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 [Inspector-General of Intelligence and Security Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) (2013 No 58)
 
