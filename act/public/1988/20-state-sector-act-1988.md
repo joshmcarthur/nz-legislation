@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 30 March 1988
 
@@ -1481,11 +1481,11 @@ for the time being appointed by the Commissioner to exercise and perform them, w
 - (a) is subject to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the chief executive's functions or powers; but
 - (b) shall not limit any power of delegation conferred on the chief executive by any other Act.
 
-(4A) Where a chief executive or a delegate of the chief executive uses a written document to inform any other person of an action taken by a delegate of the chief executive, the document must—
+(4A) Where a written document is used to inform a person of an action taken by a delegate described in subsection (2A), the document must—
 
-- (a) state that the action was taken by a delegate of the chief executive; and
+- (a) state that the action was taken by a delegate outside the Public Service; and
 - (b) give the delegate's name and office; and
-- (c) inform the other person that a copy of the instrument of delegation may be inspected at the chief executive's office.
+- (c) state that a copy of the instrument of delegation may be inspected at the chief executive's office.
 
 (5) Every person purporting to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
@@ -1505,7 +1505,7 @@ for the time being appointed by the Commissioner to exercise and perform them, w
 - Section 41(2E): inserted, on 18 July 2013, by [section 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 41(2F): inserted, on 18 July 2013, by [section 37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 41(3): amended, on 18 July 2013, by [section 37(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 41(4A): inserted, on 18 July 2013, by [section 37(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 41(4A): replaced, on 5 December 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/133-state-sector-amendment-act-no-2-2013.md) of the State Sector Amendment Act (No 2) 2013 (2013 No 133).
 
 </details>
 
@@ -4290,6 +4290,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[State Sector Amendment Act (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/133-state-sector-amendment-act-no-2-2013.md) (2013 No 133)
 
 [State Sector Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) (2013 No 49)
 
