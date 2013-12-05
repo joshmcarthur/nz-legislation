@@ -9,17 +9,17 @@ assent: "1969-10-02"
 
 # Administration Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 5 December 2013
 
 **Assent:** 2 October 1969
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -62,11 +62,11 @@ An Act to consolidate and amend certain enactments relating to the administratio
   - (ii) a sale and loan arrangement under which a person lends money on the security of any goods that have been bought or are to be bought if the whole or part of the purchase price is paid out of the proceeds of the loan, and the loan is made by the seller or is arranged by the seller and made by a third party who is engaged in the business of lending money or who habitually lends money in the course of the third party's business (in which case the arrangement is a hire purchase agreement made at the time of the making of the loan); but
 - (b) does not include, subject to paragraph (a), any agreement under which property in the goods passes absolutely to the person who agrees to purchase them at the time of the agreement or upon or at any time before delivery of the goods
 
-**intestate** includes a person who leaves a will but dies intestate as to some beneficial interest in his real or personal estate
+**intestate** includes a person who leaves a will but dies intestate as to some beneficial interest in his or her real or personal estate
 
 **Maori** means a Maori within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
 
-**personal chattels**, in relation to any person who has died, means all vehicles, boats, and aircraft and their accessories, garden effects, horses, stable furniture and effects, domestic animals, plate, plated articles, linen, china, glass, books, pictures, prints, furniture, jewellery, articles of household or personal use or ornament, musical and scientific instruments and apparatus, wines, liquors, and consumable stores, which immediately before his death were owned by him or in which immediately before his death he had an interest as debtor under a security interest as defined in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), or as purchaser under a hire purchase agreement; but does not include any chattels used exclusively or principally at the death of the deceased for business purposes or money or securities for money
+**personal chattels**, in relation to any person who has died, means all vehicles, boats, and aircraft and their accessories, garden effects, horses, stable furniture and effects, domestic animals, plate, plated articles, linen, china, glass, books, pictures, prints, furniture, jewellery, articles of household or personal use or ornament, musical and scientific instruments and apparatus, wines, liquors, and consumable stores, which immediately before his or her death were owned by him or her or in which immediately before his or her death he or she had an interest as debtor under a security interest as defined in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), or as purchaser under a hire purchase agreement; but does not include any chattels used exclusively or principally at the death of the deceased for business purposes or money or securities for money
 
 **real estate** means lands, tenements, and hereditaments, corporeal or incorporeal, and whether in possession, reversion, remainder, or expectancy; and any estate or interest in them or any of them, whether freehold or chattel interests; and any possibility, right, or title of entry or action in or concerning them or any of them
 
@@ -86,14 +86,14 @@ An Act to consolidate and amend certain enactments relating to the administratio
 
 References to a child or issue living at the death of any person include a child or issue who is conceived but not born at the death but who is subsequently born alive.
 
-(2) Nothing in this Act shall affect any special provision in any Act for the time being in force relating to the wills of Maoris or to the obtaining of administration of the estate of a deceased Maori or the distribution of the estate of a deceased Maori.
+(2) Nothing in this Act shall affect any special provision in any Act for the time being in force relating to the wills of Maori or to the obtaining of administration of the estate of a deceased Maori or the distribution of the estate of a deceased Maori.
 
 1952 No 56 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **court**: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 2(1) **de facto relationship**: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 4](../2001/6-administration-amendment-act-2001.md#DLM88121) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 2(1) **de facto relationship**: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 4](../2001/6-administration-amendment-act-2001.md#DLM88121) of the Administration Amendment Act 2001 (2001 No 6).
 - Section 2(1) **goods**: inserted, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) **hire purchase agreement**: inserted, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) **Maori**: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
@@ -101,8 +101,7 @@ References to a child or issue living at the death of any person include a child
 - Section 2(1) **personal chattels**: amended, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 2(1) **personal chattels**: amended, on 1 January 1971, by section 2 of the Administration Amendment Act 1970 (1970 No 45).
 - Section 2(1) **Registrar**: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 2(1) **surviving de facto partner**: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 4](../2001/6-administration-amendment-act-2001.md#DLM88121) of the Administration Amendment Act 2001 (2001 No 6).
-- Section 2(1) **trustee corporation**: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 2(1) **surviving de facto partner**: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 4](../2001/6-administration-amendment-act-2001.md#DLM88121) of the Administration Amendment Act 2001 (2001 No 6).
 - Section 2(1) **trustee corporation**: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -164,7 +163,7 @@ A person who is a killer of a victim for the purposes of the Succession (Homicid
 
 (1) In granting letters of administration with or without a will annexed, or an order to administer with or without a will annexed, in respect of the estate of any deceased person or any part thereof, the court shall have regard to the rights of all persons interested in the estate of the deceased person or the proceeds of sale thereof, and, in particular, administration with a will annexed may be granted to a devisee or legatee; and any such administration may be limited in any way the court thinks fit:
 
-provided that, subject to the provisions of subsection (2), where the deceased died wholly intestate as to his estate, administration shall be granted to some 1 or more persons beneficially interested in the estate of the deceased, if they make an application for the purpose.
+provided that, subject to the provisions of subsection (2), where the deceased died wholly intestate as to his or her estate, administration shall be granted to some 1 or more persons beneficially interested in the estate of the deceased, if they make an application for the purpose.
 
 (2) Where by reason of the insolvency of the estate or other special circumstances the court thinks it necessary or expedient to do so, it may—
 
@@ -173,18 +172,18 @@ provided that, subject to the provisions of subsection (2), where the deceased d
 
 (3) A grant may be made under subsection (2) notwithstanding that any person excluded from the grant would be competent to take it.
 
-(4) Before determining to exclude from any such grant any person who, apart from this section, would by law be entitled to, or be included in, the grant, and wishes to have, or to be so included in, the grant, the court shall have regard to his competency and solvency, his ability effectively to administer the estate, the rights of all persons interested in the estate, and any changes in circumstances between the making of the will (if any) and the time when the court is asked to make the grant.
+(4) Before determining to exclude from any such grant any person who, apart from this section, would by law be entitled to, or be included in, the grant, and wishes to have, or to be so included in, the grant, the court shall have regard to his or her competency and solvency, his or her ability effectively to administer the estate, the rights of all persons interested in the estate, and any changes in circumstances between the making of the will (if any) and the time when the court is asked to make the grant.
 
 (5) The court may, in its discretion, make any grant of administration (other than the probate of a will) conditional upon the person to whom the grant is made giving such security as the court may require for the due collection, getting in, and administration of the estate of the deceased:
 
-provided that the court shall not require any trustee corporation, or any person obtaining administration to the use or for the benefit of Her Majesty, to give any such security.
+provided that the court shall not require any trustee corporation, or any person obtaining administration to the use or for the benefit of the Sovereign, to give any such security.
 
 (6) The court shall not exercise its powers under subsection (5) unless it is satisfied that, in the special circumstances of the case, the imposition of the requirement of security would be expedient having regard to the following matters:
 
 - (a) the value of the estate:
 - (b) the financial position of the proposed administrator:
-- (c) the extent of his interest (if any) in the estate:
-- (d) whether or not he is a creditor in the estate:
+- (c) the extent of his or her interest (if any) in the estate:
+- (d) whether or not he or she is a creditor in the estate:
 - (e) whether or not there are any minor beneficiaries or beneficiaries under any other disability:
 - (f) such other matters as the court thinks relevant.
 
@@ -204,7 +203,7 @@ Supreme Court of Judicature (Consolidation) Act 1925 s 162 (UK)
 
 #### 7 Administration pending legal proceedings
 
-(1) Where any legal proceedings touching the validity of the will of a deceased person, or for obtaining, recalling, or revoking any grant of administration, are pending, the court may grant administration of the estate of the deceased to a temporary administrator, who shall, until he is discharged or removed under [section 21](#DLM392831), have all the rights and powers of a general administrator, other than the right of distributing the balance of the estate remaining after payment of debts, funeral and testamentary expenses, duties, and fees, and every such temporary administrator shall be subject to the immediate control of the court and act under its direction.
+(1) Where any legal proceedings touching the validity of the will of a deceased person, or for obtaining, recalling, or revoking any grant of administration, are pending, the court may grant administration of the estate of the deceased to a temporary administrator, who shall, until he or she is discharged or removed under [section 21](#DLM392831), have all the rights and powers of a general administrator, other than the right of distributing the balance of the estate remaining after payment of debts, funeral and testamentary expenses, duties, and fees, and every such temporary administrator shall be subject to the immediate control of the court and act under its direction.
 
 (2) The court may, out of the estate of the deceased, grant to a temporary administrator appointed under this section such reasonable remuneration as the court thinks fit.
 
@@ -214,7 +213,7 @@ Supreme Court of Judicature (Consolidation) Act 1925 s 163 (UK)
 
 #### 8 Grant of special administration where administrator is out of New Zealand
 
-(1) If at any time after the death of a person any administrator of his estate is residing out of New Zealand, the court may, on the application of any creditor or person interested in the estate, grant to him or some other person special administration of the estate of the deceased in such form and with such powers as the court may direct or approve. Unless the court otherwise directs, every grant of special administration shall continue until the administrator to whom the grant is made is discharged or removed under [section 21](#DLM392831).
+(1) If at any time after the death of a person any administrator of his or her estate is residing out of New Zealand, the court may, on the application of any creditor or person interested in the estate, grant to him or her or some other person special administration of the estate of the deceased in such form and with such powers as the court may direct or approve. Unless the court otherwise directs, every grant of special administration shall continue until the administrator to whom the grant is made is discharged or removed under [section 21](#DLM392831).
 
 (2) While a grant of special administration of the estate of a deceased person remains in force the previously subsisting administration of that estate shall be deemed to be suspended, and the administrator thereunder shall not be liable for acts and things done by the administrator under the grant of special administration.
 
@@ -230,22 +229,22 @@ Supreme Court of Judicature (Consolidation) Act 1925 s 164 (UK)
 
 #### 9 Administration during minority of executor
 
-(1) Where a person who is sole executor of a will is at the date of the testator's death a minor who is not entitled to a grant of probate under subsection (3), administration with the will annexed may be granted to such person as the court thinks fit, until the minor becomes entitled to and obtains a grant of probate to him; and on his attaining full age or sooner becoming entitled to a grant of probate under that subsection and not before, probate of the will may be granted to him.
+(1) Where a person who is sole executor of a will is at the date of the testator's death a minor who is not entitled to a grant of probate under subsection (3), administration with the will annexed may be granted to such person as the court thinks fit, until the minor becomes entitled to and obtains a grant of probate to him or her; and on his or her attaining full age or sooner becoming entitled to a grant of probate under that subsection and not before, probate of the will may be granted to him or her.
 
-(2) Where a testator by his will appoints a person who at his death is a minor who is not entitled to a grant of probate under subsection (3) to be an executor, the appointment shall not operate to transfer any interest in the estate of the deceased to the minor or to constitute him an administrator for any purpose, unless and until probate is granted to him under this section.
+(2) Where a testator by his or her will appoints a person who at his or her death is a minor who is not entitled to a grant of probate under subsection (3) to be an executor, the appointment shall not operate to transfer any interest in the estate of the deceased to the minor or to constitute him or her an administrator for any purpose, unless and until probate is granted to him or her under this section.
 
-(3) Where a testator by his will appoints a person who is a minor to be an executor, probate of the will may be granted to the person if, at the date of the grant,—
+(3) Where a testator by his or her will appoints a person who is a minor to be an executor, probate of the will may be granted to the person if, at the date of the grant,—
 
 - (a) the person has attained full age; or
 - (b) the person has attained the age of 18 years and is or has been married or in a civil union.
 
-(4) A minor to whom probate is granted under paragraph (b) of subsection (3) shall have the same rights, powers, duties, and obligations as executor as he would have if he were of full age, and shall be liable accordingly for his acts and omissions as executor.
+(4) A minor to whom probate is granted under paragraph (b) of subsection (3) shall have the same rights, powers, duties, and obligations as executor as he or she would have if he or she were of full age, and shall be liable accordingly for his or her acts and omissions as executor.
 
 Supreme Court of Judicature (Consolidation) Act 1925 s 165 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 9(3)(b): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 4](../2005/4-administration-amendment-act-2005.md#DLM334749) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 9(3)(b): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 4](../2005/4-administration-amendment-act-2005.md#DLM334749) of the Administration Amendment Act 2005 (2005 No 4).
 
 </details>
 
@@ -339,7 +338,6 @@ the court must remove that attorney as administrator under [section 21](#DLM3928
 <details><summary>Amendment history</summary>
 
 - Section 9B: inserted, on 3 July 1998, by [section 2](../1998/82-administration-amendment-act-no-2-1998.md#DLM428150) of the Administration Amendment Act (No 2) 1998 (1998 No 82).
-- Section 9B(4)(c): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 9B(4)(c): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -364,9 +362,9 @@ Supreme Court of Judicature (Consolidation) Act 1925 s 166 (UK)
 
 his rights in respect of the executorship shall wholly cease, and the representation to the testator and the administration of the testator's estate shall devolve and be committed as if that person had not been appointed executor.
 
-(2) Where a person is appointed by a will to be both executor and trustee and his rights in respect of the executorship wholly cease under subsection (1), his rights in respect of the trusteeship shall also wholly cease and the trusteeship shall devolve or be determined as if he had not been appointed as trustee:
+(2) Where a person is appointed by a will to be both executor and trustee and his or her rights in respect of the executorship wholly cease under subsection (1), his or her rights in respect of the trusteeship shall also wholly cease and the trusteeship shall devolve or be determined as if he or she had not been appointed as trustee:
 
-provided that nothing in this subsection shall prevent his subsequent appointment as trustee.
+provided that nothing in this subsection shall prevent his or her subsequent appointment as trustee.
 
 Administration of Estates Act 1925 s 5 (UK)
 
@@ -389,7 +387,7 @@ Administration of Estates Act 1925 s 6 (UK)
 
 (1) An executor of a sole or last surviving executor of a testator shall be the executor of that testator:
 
-provided that for the purposes of the foregoing provisions of this subsection a person who does not prove the will of his testator shall be deemed not to be an executor notwithstanding his appointment as such by the will, and in the case of an executor who on his death leaves surviving him some other executor of his testator who at the time of the testator's death has not proved but who afterwards proves the will of that testator, it shall cease to apply when probate to the surviving executor is granted.
+provided that for the purposes of the foregoing provisions of this subsection a person who does not prove the will of his or her testator shall be deemed not to be an executor notwithstanding his or her appointment as such by the will, and in the case of an executor who on his or her death leaves surviving him or her some other executor of his or her testator who at the time of the testator's death has not proved but who afterwards proves the will of that testator, it shall cease to apply when probate to the surviving executor is granted.
 
 (2) So long as the chain of representation is unbroken, the last executor in the chain is the executor of every preceding testator.
 
@@ -404,7 +402,7 @@ but is not broken by a temporary grant of administration if probate is subsequen
 (4) Every person in the chain of representation to a testator—
 
 - (a) has the same rights in respect of the estate of that testator as the original executor would have had if living; and
-- (b) is, to the extent to which the estate of that testator has come to his hands, answerable as if he were an original executor.
+- (b) is, to the extent to which the estate of that testator has come to his or her hands, answerable as if he or she were an original executor.
 
 Administration of Estates Act 1925 s 7 (UK)
 
@@ -456,21 +454,21 @@ Every administration of a will or with a will annexed shall be evidence of that 
 
 #### 18 Certificates of administration
 
-(1) Subject to the provisions of subsection (2), at any time after the grant of the relevant administration the Registrar may, on the request of the administrator, issue under his hand and the seal of the court such number of certificates of administration, in the form set out in [Schedule 1](#DLM393349), as may be required.
+(1) Subject to the provisions of subsection (2), at any time after the grant of the relevant administration the Registrar may, on the request of the administrator, issue under his or her hand and the seal of the court such number of certificates of administration, in the form set out in [Schedule 1](#DLM393349), as may be required.
 
 (2) *\[Repealed\]*
 
-(3) Every such certificate shall, in the absence of proof to the contrary, be sufficient evidence of the death and the date of death of the testator or intestate and of the grant of administration to the administrator for all purposes including registering the administrator as proprietor of any estate or interest in any land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or of any mining privilege under the Mining Act 1926, or of any securities issued by or property in any bank or company or body or association. No District Land Registrar or Mining Registrar or bank or company or body or association to which any such certificate is produced shall be concerned to inquire concerning the trusts on which the administrator holds any such land or mining privilege or securities or property, or (except where a caveat has been lodged under the authority of the Land Transfer Act 1952) as to his authority to transfer or deal with the same.
+(3) Every such certificate shall, in the absence of proof to the contrary, be sufficient evidence of the death and the date of death of the testator or intestate and of the grant of administration to the administrator for all purposes including registering the administrator as proprietor of any estate or interest in any land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or of any mining privilege under the Mining Act 1926, or of any securities issued by or property in any bank or company or body or association. No District Land Registrar or Mining Registrar or bank or company or body or association to which any such certificate is produced shall be concerned to inquire concerning the trusts on which the administrator holds any such land or mining privilege or securities or property, or (except where a caveat has been lodged under the authority of the Land Transfer Act 1952) as to his or her authority to transfer or deal with the same.
 
-(4) The fee payable to the Registrar in respect of each such certificate shall be $1 or such other amount as may from time to time be prescribed by the Governor-General by Order in Council.
+(4) The fee payable to the Registrar in respect of each such certificate shall be $30 or such other amount as may from time to time be prescribed by the Governor-General by Order in Council.
 
 1952 No 56 s 8A; 1957 No 38 s 2(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 18(1): amended, on 1 January 1986, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- Section 18(2): repealed, on 24 May 1999 (applying on and after 24 May 1999), by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 18(4): $18.10 is the fee payable to the Registrar for the purposes of section 18(4), on 1 July 2011, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/330-administration-fee-regulations-1997.md) of the Administration (Fee) Regulations 1997 (SR 1997/330).
+- Section 18(2): repealed, on 24 May 1999, by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 18(4): amended, on 1 July 2013, by [regulation 5(1)](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md#DLM5196144) of the High Court Fees Regulations 2013 (SR 2013/226).
 
 </details>
 
@@ -492,12 +490,9 @@ Every administration of a will or with a will annexed shall be evidence of that 
 
 <details><summary>Amendment history</summary>
 
-- Section 19(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 19(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 19(3): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 19(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 19(4): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 19(5): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 19(5): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -508,14 +503,14 @@ Every administration of a will or with a will annexed shall be evidence of that 
 
 (1) Immediately on the grant of probate under subsection (4) of section 19—
 
-- (a) all the powers, rights, discretions, and duties of Public Trust or the Māori Trustee (except those conferred or imposed by the [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998) or the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) and except also the rights reserved by this section) in relation to the testator's estate, and all liability of Public Trust or the Māori Trustee under any contract or agreement entered into by him, or otherwise affecting or relating to the estate or any part thereof, shall pass to the executor obtaining probate:
+- (a) all the powers, rights, discretions, and duties of Public Trust or the Māori Trustee (except those conferred or imposed by the [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998) or the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) and except also the rights reserved by this section) in relation to the testator's estate, and all liability of Public Trust or the Māori Trustee under any contract or agreement entered into by him or her, or otherwise affecting or relating to the estate or any part thereof, shall pass to the executor obtaining probate:
 - (b) no claim shall thereafter lie against Public Trust or the Māori Trustee in respect of any such liability:
 
   provided that nothing in this paragraph shall apply where Public Trust is one of the executors named in the will:
 
 - (c) subject to and on the allowance and payment of all money due for commission, necessary outlay, disbursements, costs, charges, and expenses affecting the estate, including the costs of and incidental to the application for probate, and consequent thereon, and subject also to the provisions of this section and [section 19](#DLM392828), such portion of the estate as is then unadministered by Public Trust or the Māori Trustee shall vest in the executor obtaining probate.
 
-(2) Nothing in this section shall relieve Public Trust or the Māori Trustee from the consequences of his own devastavit.
+(2) Nothing in this section shall relieve Public Trust or the Māori Trustee from the consequences of his or her own devastavit.
 
 1952 No 56 s 10
 
@@ -527,9 +522,7 @@ Every administration of a will or with a will annexed shall be evidence of that 
 - Section 20(1)(a): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 20(1)(b): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 20(1)(b): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 20(1)(c): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 20(1)(c): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 20(2): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 20(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -538,11 +531,11 @@ Every administration of a will or with a will annexed shall be evidence of that 
 
 #### 21 Discharge or removal of administrator
 
-(1) Where an administrator is absent from New Zealand for 12 months without leaving a lawful attorney, or desires to be discharged from the office of administrator, or becomes incapable of acting as administrator or unfit to so act, or where it becomes expedient to discharge or remove an administrator, the court may discharge or remove that administrator, and may if it thinks fit appoint any person to be administrator in his place, on such terms and conditions in all respects as the court thinks fit.
+(1) Where an administrator is absent from New Zealand for 12 months without leaving a lawful attorney, or desires to be discharged from the office of administrator, or becomes incapable of acting as administrator or unfit to so act, or where it becomes expedient to discharge or remove an administrator, the court may discharge or remove that administrator, and may if it thinks fit appoint any person to be administrator in his or her place, on such terms and conditions in all respects as the court thinks fit.
 
 (2) The administrator so removed or discharged shall, from the date of that order, cease to be liable for acts and things done after that date.
 
-(3) Upon any administrator being discharged or removed as aforesaid (whether or not any other administrator is appointed) all the estate and rights of the previous administrator or administrators which were vested in him or them as such shall become and be vested in the continuing administrator or administrators (including any administrator appointed under subsection (1)) who shall have the same powers, authorities, discretions, and duties, and may in all respects act, as if he or they had been originally appointed as the administrator or administrators.
+(3) Upon any administrator being discharged or removed as aforesaid (whether or not any other administrator is appointed) all the estate and rights of the previous administrator or administrators which were vested in him or her or them as such shall become and be vested in the continuing administrator or administrators (including any administrator appointed under subsection (1)) who shall have the same powers, authorities, discretions, and duties, and may in all respects act, as if he or she or they had been originally appointed as the administrator or administrators.
 
 (4) This section shall, with all necessary modifications, extend to the case where an administrator dies, and the powers and authorities hereby conferred may be exercised and shall take effect accordingly.
 
@@ -556,7 +549,7 @@ Every administration of a will or with a will annexed shall be evidence of that 
 
 #### 22 Interim vesting of estate where no executor appointed
 
-(1) Subject to the provisions of this Act and any other Act, where a person dies without leaving a will that effectively appoints an executor, his estate shall, until administration is granted in respect thereof, vest in the Crown in the same manner and to the same extent as formerly in England in the case of personal property it vested in the ordinary.
+(1) Subject to the provisions of this Act and any other Act, where a person dies without leaving a will that effectively appoints an executor, his or her estate shall, until administration is granted in respect thereof, vest in the Crown in the same manner and to the same extent as formerly in England in the case of personal property it vested in the ordinary.
 
 (2) While any estate remains vested in the Crown in accordance with this section, the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) shall apply to the service on the Crown of notices and documents relating to the estate as if they related to civil proceedings instituted against the Crown.
 
@@ -574,11 +567,11 @@ Administration of Estates Act 1925 s 15 (UK)
 
 #### 24 Estate to vest in administrator
 
-(1) Immediately upon the grant of administration of the estate of any deceased person, all the estate then unadministered of that person, whether held by him beneficially or held by him in trust, shall vest in the administrator to whom the administration is granted for all the estate therein of that person:
+(1) Immediately upon the grant of administration of the estate of any deceased person, all the estate then unadministered of that person, whether held by him or her beneficially or held by him or her in trust, shall vest in the administrator to whom the administration is granted for all the estate therein of that person:
 
 provided that nothing in this section shall affect the earlier vesting in an executor by operation of law.
 
-(2) The title of every administrator to any part of the estate of a deceased person, whether he has died before or after the commencement of this Act, shall relate back to and be deemed to have arisen immediately upon the death of the deceased person, as if there had been no interval of time between the death and the grant of administration.
+(2) The title of every administrator to any part of the estate of a deceased person, whether he or she has died before or after the commencement of this Act, shall relate back to and be deemed to have arisen immediately upon the death of the deceased person, as if there had been no interval of time between the death and the grant of administration.
 
 (3) If there are concurrently more administrators than 1 of any part of the estate that part shall vest in them as joint tenants.
 
@@ -600,7 +593,7 @@ Subject to the provisions of this Act, the administrator shall hold—
 
 #### 26 Estate to be assets for payment of debts, etc
 
-The whole of the estate of every deceased person shall be assets in the hands of his administrator for the payment of all duties and fees payable under any Act imposing or charging duties or fees on the estates of deceased persons, and for the payment in the ordinary course of administration of his debts and of debts properly incurred by his administrator; and for those purposes the administrator may, in as full and effectual a manner in law as the testator or intestate could have done in his lifetime, sell, lease (with or without an optional or compulsory purchasing clause), or mortgage (with or without a power of sale), the estate, or any part thereof.
+The whole of the estate of every deceased person shall be assets in the hands of his or her administrator for the payment of all duties and fees payable under any Act imposing or charging duties or fees on the estates of deceased persons, and for the payment in the ordinary course of administration of his or her debts and of debts properly incurred by his or her administrator; and for those purposes the administrator may, in as full and effectual a manner in law as the testator or intestate could have done in his or her lifetime, sell, lease (with or without an optional or compulsory purchasing clause), or mortgage (with or without a power of sale), the estate, or any part thereof.
 
 1952 No 56 s 14
 
@@ -608,7 +601,7 @@ The whole of the estate of every deceased person shall be assets in the hands of
 
 #### 27 Power of sale on intestacy
 
-(1) On the death of a person intestate as to any real or personal estate, his administrator shall have power to sell that real estate and to call in, sell, and convert into money such part of that personal estate as may not consist of money, with power to postpone the sale, calling in, and conversion for such a period as the administrator, without being liable to account, may think proper, and so that, unless required for purposes of administration owing to want of other assets, personal chattels be not sold under this section except for special reason.
+(1) On the death of a person intestate as to any real or personal estate, his or her administrator shall have power to sell that real estate and to call in, sell, and convert into money such part of that personal estate as may not consist of money, with power to postpone the sale, calling in, and conversion for such a period as the administrator, without being liable to account, may think proper, and so that, unless required for purposes of administration owing to want of other assets, personal chattels be not sold under this section except for special reason.
 
 (2) This section shall have effect notwithstanding that the administrator has ceased to hold the real or personal estate as administrator and holds it as trustee.
 
@@ -632,7 +625,7 @@ provided also that land of any value may be sold or leased under [section 26](#D
 
 #### 29 Administrator to represent real estate
 
-In all actions concerning the real estate of a deceased person, his administrator shall represent his real estate and the persons interested therein in the same manner and to the same extent as, in actions concerning personal estate, the administrator represents that estate and the persons interested therein.
+In all actions concerning the real estate of a deceased person, his or her administrator shall represent his or her real estate and the persons interested therein in the same manner and to the same extent as, in actions concerning personal estate, the administrator represents that estate and the persons interested therein.
 
 1952 No 56 s 18
 
@@ -640,7 +633,7 @@ In all actions concerning the real estate of a deceased person, his administrato
 
 #### 30 Rights and duties of administrator as to real estate
 
-The administrator of any deceased person shall have the same rights and be subject to the same duties and liabilities with respect to the real estate of that person as he has and is subject to with respect to the personal estate of that person, and shall perform the duties imposed on the administrator by any Act imposing or charging duties or fees or liabilities on the estates of deceased persons.
+The administrator of any deceased person shall have the same rights and be subject to the same duties and liabilities with respect to the real estate of that person as he or she has and is subject to with respect to the personal estate of that person, and shall perform the duties imposed on the administrator by any Act imposing or charging duties or fees or liabilities on the estates of deceased persons.
 
 1952 No 56 s 20
 
@@ -648,7 +641,7 @@ The administrator of any deceased person shall have the same rights and be subje
 
 #### 31 Payment of claims where estate insufficient
 
-Where the estate within the meaning of [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of the Insolvency Act 2006 of any deceased person is insufficient to pay his debts, funeral, and testamentary expenses in full, it shall be lawful for the administrator to apply that estate in accordance with the priorities that would be applicable if it were being administered under that Part, without the administrator being under any obligation to have recourse to that Part or to administer that estate thereunder, and any surplus shall be held for the person or persons lawfully entitled thereto.
+Where the estate within the meaning of [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of the Insolvency Act 2006 of any deceased person is insufficient to pay his or her debts, funeral, and testamentary expenses in full, it shall be lawful for the administrator to apply that estate in accordance with the priorities that would be applicable if it were being administered under that Part, without the administrator being under any obligation to have recourse to that Part or to administer that estate thereunder, and any surplus shall be held for the person or persons lawfully entitled thereto.
 
 1957 No 36 s 104
 
@@ -662,7 +655,7 @@ Where the estate within the meaning of [Part 6](../2006/55-insolvency-act-2006.m
 
 #### 32 Administration suits
 
-(1) In any case where the assets of any deceased person are being administered by the court (whether the person has died before or after the commencement of this Act) if his estate proves to be insufficient for the payment in full of his debts and liabilities, the same rules shall apply and be observed as would be applicable if the estate were being administered under [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of the Insolvency Act 2006, and all persons who in any such case would be entitled to prove for and receive dividends out of the estate of the deceased person may come in under the decree or order for the administration of the estate and make such claims against it as they may respectively be entitled to by virtue of that Part and this Act.
+(1) In any case where the assets of any deceased person are being administered by the court (whether the person has died before or after the commencement of this Act) if his or her estate proves to be insufficient for the payment in full of his or her debts and liabilities, the same rules shall apply and be observed as would be applicable if the estate were being administered under [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of the Insolvency Act 2006, and all persons who in any such case would be entitled to prove for and receive dividends out of the estate of the deceased person may come in under the decree or order for the administration of the estate and make such claims against it as they may respectively be entitled to by virtue of that Part and this Act.
 
 (2) In any action or other proceeding for the administration by the court of the estate of any deceased person, no court shall have jurisdiction to order or allow payment of costs out of the estate to the party responsible for the commencement or continuance of the action or proceeding, unless the court first certifies that there were reasonable grounds for the action being commenced or continued, and then only to the extent to which the continuance was necessary.
 
@@ -680,7 +673,7 @@ Where the estate within the meaning of [Part 6](../2006/55-insolvency-act-2006.m
 
 Subject to the provisions of this Act and of any other Act, in the administration of the estate of every person who has died, whether before or after the commencement of this Act, no debt or liability of the person shall be entitled to any priority or preference by reason merely that it arises under a bond, deed, or instrument under seal; but all the creditors of that person shall be treated as standing in equal degree and be paid accordingly out of the assets of the deceased person, whether those assets are legal or equitable:
 
-provided that nothing in this section shall prejudice or affect any lien, charge, mortgage, or other security which any creditor may hold or be entitled to for payment of his debt or liability.
+provided that nothing in this section shall prejudice or affect any lien, charge, mortgage, or other security which any creditor may hold or be entitled to for payment of his or her debt or liability.
 
 1952 No 56 s 21
 
@@ -688,13 +681,13 @@ provided that nothing in this section shall prejudice or affect any lien, charge
 
 #### 34 Charges on property of deceased to be paid primarily out of the property charged
 
-(1) Where a person dies possessed of, or entitled to, or under a general power of appointment by his will disposes of, an interest in property, or where an interest in property passes by survivorship on the death of a person, and at the time of his death the interest is charged with the payment of money, whether by way of mortgage, charge, or otherwise, and the deceased has not by will, deed, or other document signified a contrary or other intention, the interest so charged shall, as between the different persons claiming through the deceased, be primarily liable for payment of all amounts charged thereon; and every part of the said interest, according to its value, shall bear a proportionate part of the amounts charged on the whole thereof.
+(1) Where a person dies possessed of, or entitled to, or under a general power of appointment by his or her will disposes of, an interest in property, or where an interest in property passes by survivorship on the death of a person, and at the time of his or her death the interest is charged with the payment of money, whether by way of mortgage, charge, or otherwise, and the deceased has not by will, deed, or other document signified a contrary or other intention, the interest so charged shall, as between the different persons claiming through the deceased, be primarily liable for payment of all amounts charged thereon; and every part of the said interest, according to its value, shall bear a proportionate part of the amounts charged on the whole thereof.
 
 (1A) However, subsection (1) does not apply to an interest in any personal chattels if a person dies possessed of or entitled to the interest and it passes under the will or on the intestacy of the person to the person's husband, wife, or civil union partner, or to a surviving de facto partner of the person.
 
 (2) Such a contrary or other intention shall not be deemed to be signified—
 
-- (a) by a general direction for payment of debts or of all the debts of the testator out of his personal estate, or his residuary real and personal estate, or his residuary real estate, or his residuary personal estate; or
+- (a) by a general direction for payment of debts or of all the debts of the testator out of his or her personal estate, or his or her residuary real and personal estate, or his or her residuary real estate, or his or her residuary personal estate; or
 - (b) by a charge of debts upon any such estate—
 
 unless that intention is further signified by words expressly or by necessary implication referring to all or some part of the charge on the interest in property.
@@ -705,9 +698,9 @@ unless that intention is further signified by words expressly or by necessary im
 
 <details><summary>Amendment history</summary>
 
-- Section 34(1) proviso: repealed, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 5(1)](../2001/6-administration-amendment-act-2001.md#DLM88126) of the Administration Amendment Act 2001 (2001 No 6).
-- Section 34(1A): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 5(2)](../2001/6-administration-amendment-act-2001.md#DLM88126) of the Administration Amendment Act 2001 (2001 No 6).
-- Section 34(1A): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 5](../2005/4-administration-amendment-act-2005.md#DLM334750) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 34(1) proviso: repealed, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 5(1)](../2001/6-administration-amendment-act-2001.md#DLM88126) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 34(1A): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 5(2)](../2001/6-administration-amendment-act-2001.md#DLM88126) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 34(1A): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 5](../2005/4-administration-amendment-act-2005.md#DLM334750) of the Administration Amendment Act 2005 (2005 No 4).
 
 </details>
 
@@ -715,9 +708,9 @@ unless that intention is further signified by words expressly or by necessary im
 
 #### 35 Articles held under hire purchase agreement
 
-(1) Where any person, immediately before his death, had an interest as purchaser under a hire purchase agreement of any goods, if the person has by his will made a bequest in terms that would have included the goods if he had owned them immediately before his death, the bequest shall take effect, unless the context otherwise requires, as if he then owned the goods.
+(1) Where any person, immediately before his or her death, had an interest as purchaser under a hire purchase agreement of any goods, if the person has by his or her will made a bequest in terms that would have included the goods if he or she had owned them immediately before his or her death, the bequest shall take effect, unless the context otherwise requires, as if he or she then owned the goods.
 
-(2) Where any person, immediately before his death, had an interest as purchaser under a hire purchase agreement of any goods, the provisions of [section 34](#DLM392845) shall apply as if he then owned the goods and as if any amount payable by the purchaser under the agreement (including, in any case where the agreement confers on the purchaser an option to purchase the goods, any amount payable in the event of the exercise of that option) and not already paid were a charge on the goods.
+(2) Where any person, immediately before his or her death, had an interest as purchaser under a hire purchase agreement of any goods, the provisions of [section 34](#DLM392845) shall apply as if he or she then owned the goods and as if any amount payable by the purchaser under the agreement (including, in any case where the agreement confers on the purchaser an option to purchase the goods, any amount payable in the event of the exercise of that option) and not already paid were a charge on the goods.
 
 (3) The provisions of this section are without prejudice to the rights of the vendor of the goods under or by virtue of the hire purchase agreement.
 
@@ -751,7 +744,7 @@ unless that intention is further signified by words expressly or by necessary im
 
 <details><summary>Amendment history</summary>
 
-- Section 36A: repealed, on 24 May 1999 (applying on and after 24 May 1999), by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 36A: repealed, on 24 May 1999, by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -761,7 +754,7 @@ unless that intention is further signified by words expressly or by necessary im
 
 #### 37 Liability of specific devise or bequest where estate primarily liable is insufficient
 
-If any testator's estate primarily liable for the payment of his debts is insufficient for that purpose, each of his specifically devised or bequeathed estates (if more than 1) shall be liable to make good the deficiency, in the proportion that the value of each of those estates bears to the aggregate value of the specifically devised or bequeathed estates of the testator.
+If any testator's estate primarily liable for the payment of his or her debts is insufficient for that purpose, each of his or her specifically devised or bequeathed estates (if more than 1) shall be liable to make good the deficiency, in the proportion that the value of each of those estates bears to the aggregate value of the specifically devised or bequeathed estates of the testator.
 
 1952 No 56 s 22
 
@@ -805,7 +798,7 @@ Administration of Estates Act 1925 s 8 (UK)
 
 #### 40 No right of retainer by administrator
 
-No person, being a creditor in his own right or as a trustee of any estate of which he is administrator, shall, by virtue of his office as administrator, have any right of retainer in priority to the other creditors of the estate in respect of any debt due to him; but every such creditor or administrator shall rank with other creditors, but without prejudice to any preferential claim or security which as a creditor he might have been able to enforce if he had not been the administrator.
+No person, being a creditor in his or her own right or as a trustee of any estate of which he or she is administrator, shall, by virtue of his or her office as administrator, have any right of retainer in priority to the other creditors of the estate in respect of any debt due to him or her; but every such creditor or administrator shall rank with other creditors, but without prejudice to any preferential claim or security which as a creditor he or she might have been able to enforce if he or she had not been the administrator.
 
 1952 No 56 s 26
 
@@ -813,7 +806,7 @@ No person, being a creditor in his own right or as a trustee of any estate of wh
 
 #### 41 Rights and liabilities of administrator
 
-Every person to whom administration of the estate of a deceased person is granted, other than an executor, shall, subject to the limitations contained in the grant, have the same rights and liabilities and be accountable in like manner as if he were the executor of the deceased.
+Every person to whom administration of the estate of a deceased person is granted, other than an executor, shall, subject to the limitations contained in the grant, have the same rights and liabilities and be accountable in like manner as if he or she were the executor of the deceased.
 
 Administration of Estates Act 1925 s 21 (UK)
 
@@ -821,7 +814,7 @@ Administration of Estates Act 1925 s 21 (UK)
 
 #### 42 Liability of agent of administrator
 
-No person appointed an administrator upon an application made by him as the attorney or agent for an administrator absent from New Zealand shall be liable to account or pay money, or transfer property, to any one in respect of his administratorship excepting only to the administrator whose attorney or agent he was, or to any person who, after his appointment as administrator upon an application so made, is appointed administrator of the same estate.
+No person appointed an administrator upon an application made by him or her as the attorney or agent for an administrator absent from New Zealand shall be liable to account or pay money, or transfer property, to any one in respect of his or her administratorship excepting only to the administrator whose attorney or agent he or she was, or to any person who, after his or her appointment as administrator upon an application so made, is appointed administrator of the same estate.
 
 1952 No 56 s 27
 
@@ -849,11 +842,11 @@ Every administrator shall, when required by the court so to do, exhibit on oath 
 
 #### 45 Protection of persons acting on administration
 
-(1) Every administrator or person who makes any payment or disposition or assumes any liability, or who permits any payment or disposition to be made, or who does any act, or who permits any act to be done, in good faith under an administration shall, notwithstanding any defect or circumstances whatsoever affecting the validity of the administration or its subsequent revocation, have the same indemnity and protection in so doing and in respect of all commission and remuneration earned by him in so doing, as he would if the administration were valid and not revoked.
+(1) Every administrator or person who makes any payment or disposition or assumes any liability, or who permits any payment or disposition to be made, or who does any act, or who permits any act to be done, in good faith under an administration shall, notwithstanding any defect or circumstances whatsoever affecting the validity of the administration or its subsequent revocation, have the same indemnity and protection in so doing and in respect of all commission and remuneration earned by him or her in so doing, as he or she would if the administration were valid and not revoked.
 
-(2) Where an administration is revoked, all payments and dispositions made in good faith to an administrator before the revocation thereof shall be valid discharges to the person making the same; and the administrator who acted under the revoked administration may retain and reimburse himself out of the estate that comes into his hands in respect of any acts, payments, dispositions, liabilities, commission, and remuneration in respect of which he is indemnified as aforesaid or which the person to whom administration is afterwards granted might have properly made.
+(2) Where an administration is revoked, all payments and dispositions made in good faith to an administrator before the revocation thereof shall be valid discharges to the person making the same; and the administrator who acted under the revoked administration may retain and reimburse himself or herself out of the estate that comes into his or her hands in respect of any acts, payments, dispositions, liabilities, commission, and remuneration in respect of which he or she is indemnified as aforesaid or which the person to whom administration is afterwards granted might have properly made.
 
-(3) Nothing in subsection (1) shall affect or prejudice the rights of any person entitled to any money or property that has been the subject of a payment or disposition to which that subsection relates against any person (other than the administrator in that capacity) to whom the payment or disposition has been made, but the person so entitled shall have the same remedy against the person (other than the administrator in that capacity) to whom the payment or disposition was made as he would have had against the administrator if the payment or disposition had not been made.
+(3) Nothing in subsection (1) shall affect or prejudice the rights of any person entitled to any money or property that has been the subject of a payment or disposition to which that subsection relates against any person (other than the administrator in that capacity) to whom the payment or disposition has been made, but the person so entitled shall have the same remedy against the person (other than the administrator in that capacity) to whom the payment or disposition was made as he or she would have had against the administrator if the payment or disposition had not been made.
 
 (4) Nothing in this section shall restrict [section 51](#DLM392886).
 
@@ -888,14 +881,14 @@ In [sections 47 to 50](#DLM392877)—
 - (ea) under the Succession (Homicide) Act 2007:
 - (f) arising out of contracts to make a will containing certain provisions or not to revoke an existing will or specified provision therein or not to make a will.
 
-(2) No action shall lie against the administrator or trustee of the estate of any deceased person by reason of his having distributed any part of the estate, and no application or order to which this section applies shall disturb the distribution, if it was properly made, in accordance with subsection (2) of section 48, by the administrator or trustee for the purpose of providing for the maintenance, support, or education of any person who was totally or partially dependent on the deceased immediately before the death of the deceased, whether or not the administrator or trustee had notice at the time of the distribution of any application or intention to make any application that would affect the estate, being an application to which this section applies.
+(2) No action shall lie against the administrator or trustee of the estate of any deceased person by reason of his or her having distributed any part of the estate, and no application or order to which this section applies shall disturb the distribution, if it was properly made, in accordance with subsection (2) of section 48, by the administrator or trustee for the purpose of providing for the maintenance, support, or education of any person who was totally or partially dependent on the deceased immediately before the death of the deceased, whether or not the administrator or trustee had notice at the time of the distribution of any application or intention to make any application that would affect the estate, being an application to which this section applies.
 
-(3) No person who may have made or may be entitled to make an application to which this section applies shall be entitled to bring an action against the administrator or trustee by reason of his having distributed any part of the estate if the distribution was properly made, in accordance with subsection (2) of section 48, by the administrator or trustee after the person (being of full legal capacity) has advised the administrator or trustee in writing or acknowledged in any document that the person either—
+(3) No person who may have made or may be entitled to make an application to which this section applies shall be entitled to bring an action against the administrator or trustee by reason of his or her having distributed any part of the estate if the distribution was properly made, in accordance with subsection (2) of section 48, by the administrator or trustee after the person (being of full legal capacity) has advised the administrator or trustee in writing or acknowledged in any document that the person either—
 
 - (a) consents to the distribution; or
 - (b) does not intend to make any application that would affect the proposed distribution.
 
-(4) No action shall lie against the administrator or trustee by reason of his having distributed any part of the estate if the distribution was properly made, in accordance with subsection (2) of section 48, by the administrator or trustee after the expiration of 6 months from the date of the grant in New Zealand of administration in the estate of the deceased, and before service on him of any application, and without notice in writing of any application or intention to make an application that would affect the estate, being an application to which this section applies.
+(4) No action shall lie against the administrator or trustee by reason of his or her having distributed any part of the estate if the distribution was properly made, in accordance with subsection (2) of section 48, by the administrator or trustee after the expiration of 6 months from the date of the grant in New Zealand of administration in the estate of the deceased, and before service on him or her of any application, and without notice in writing of any application or intention to make an application that would affect the estate, being an application to which this section applies.
 
 (5) Subsection (4) does not apply to protect an administrator who, at the time of making a distribution, had reason to suspect that the death of the deceased was a homicide and the person to whom the distribution was made was a killer of the deceased.
 
@@ -904,8 +897,8 @@ In [sections 47 to 50](#DLM392877)—
 <details><summary>Amendment history</summary>
 
 - Section 47(1): replaced, on 1 July 1992, by [section 242(1)](../1991/142-child-support-act-1991.md#DLM257399) of the Child Support Act 1991 (1991 No 142).
-- Section 47(1)(ca): repealed, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 6](../2001/6-administration-amendment-act-2001.md#DLM88127) of the Administration Amendment Act 2001 (2001 No 6).
-- Section 47(1)(d): replaced, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 6](../2001/6-administration-amendment-act-2001.md#DLM88127) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 47(1)(ca): repealed, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 6](../2001/6-administration-amendment-act-2001.md#DLM88127) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 47(1)(d): replaced, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 6](../2001/6-administration-amendment-act-2001.md#DLM88127) of the Administration Amendment Act 2001 (2001 No 6).
 - Section 47(1)(ea): inserted, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
 - Section 47(5): inserted, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
 
@@ -915,13 +908,13 @@ In [sections 47 to 50](#DLM392877)—
 
 #### 48 Notices and distributions
 
-(1) For the purposes of this section and of [section 47](#DLM392877), notice in writing to an administrator or trustee of an intention to make any application to which [section 47](#DLM392877) applies shall lapse and shall be incapable of being renewed, so as to impose liability on the administrator or trustee in respect of a distribution thereafter, and the administrator or trustee may act as if he had not received the notice, unless, before the expiration of 3 months after the date on which he first receives notice in writing of the intention to make the application, the administrator or trustee is served with a copy of the application or receives notice in writing that the application has been made to the court:
+(1) For the purposes of this section and of [section 47](#DLM392877), notice in writing to an administrator or trustee of an intention to make any application to which [section 47](#DLM392877) applies shall lapse and shall be incapable of being renewed, so as to impose liability on the administrator or trustee in respect of a distribution thereafter, and the administrator or trustee may act as if he or she had not received the notice, unless, before the expiration of 3 months after the date on which he or she first receives notice in writing of the intention to make the application, the administrator or trustee is served with a copy of the application or receives notice in writing that the application has been made to the court:
 
 provided that nothing in this subsection shall prevent the subsequent making of the application within the period allowed by law.
 
 (2) Notwithstanding the provisions of [section 8](../1955/88-family-protection-act-1955.md#DLM292001) of the Family Protection Act 1955, for the purposes of [sections 47](#DLM392877) and [51](#DLM392886), a distribution by an administrator or trustee of any part of the estate shall be deemed to be properly made if it is made in accordance with any trust, power, or authority which is subsisting when the distribution is made and would justify the distribution if each application to which [section 47](#DLM392877) applies in connection with the estate (being an application on which no order had been made before the distribution) were disallowed by the court:
 
-provided that nothing in this subsection shall restrict the provisions in subsection (4) of section 47 requiring that the distribution shall have been made before service on him of a copy of any application and without notice in writing of the matters specified in that subsection.
+provided that nothing in this subsection shall restrict the provisions in subsection (4) of section 47 requiring that the distribution shall have been made before service on him or her of a copy of any application and without notice in writing of the matters specified in that subsection.
 
 1952 No 56 s 30A(6), (7); 1960 No 100 s 2
 
@@ -931,9 +924,9 @@ provided that nothing in this subsection shall restrict the provisions in subsec
 
 (1) In any case where an administrator or trustee has made a distribution of any assets forming part of the estate of any deceased person or subject to any trust and there is nothing in any Act to prevent the distribution from being disturbed, the court may—
 
-- (a) make, subject to such terms and conditions as it thinks fit, in respect of any interest in any such assets that is for the time being retained by the person to whom those assets were distributed or his administrator or any person who has received any interest in those assets from either of them otherwise than in good faith and for full valuable consideration, any order to which [section 47](#DLM392877) applies, or an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, or an order requiring the transfer or payment of any such interest in any such assets to the administrator of the deceased or the trustee or to any person who in accordance with any enactment or rule of law has a right to follow the assets:
-- (b) order that any person to whom any assets were so distributed or his administrator shall pay to any applicant for an order to which [section 47](#DLM392877) applies or for an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, or to the administrator of the deceased or the trustee or to any person who in accordance with any enactment or rule of law has a right to follow the assets a sum not exceeding the net value of the assets at the date of distribution, or in a case where full valuable consideration has not been given a sum not exceeding the amount by which that net value exceeds the value of the consideration at that date, together (if the court thinks equitable) with interest thereon from that date until the date of the order at such rate as the court may specify:
-- (c) order that any person who has received any interest in any such assets from the person to whom they were distributed or his administrator, otherwise than in good faith and for full valuable consideration, shall pay to any applicant for an order to which [section 47](#DLM392877) applies, or for an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, or to the administrator of the deceased or the trustee, or to any person who in accordance with any enactment or rule of law has a right to follow the assets, a sum not exceeding the net value of that interest at the date of the distribution, or in a case where full valuable consideration has not been given a sum not exceeding the amount by which that net value exceeds the value of the consideration at that date, together (if the court thinks equitable) with interest thereon from that date until the date of the order at such rate as the court may specify:
+- (a) make, subject to such terms and conditions as it thinks fit, in respect of any interest in any such assets that is for the time being retained by the person to whom those assets were distributed or his or her administrator or any person who has received any interest in those assets from either of them otherwise than in good faith and for full valuable consideration, any order to which [section 47](#DLM392877) applies, or an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, or an order requiring the transfer or payment of any such interest in any such assets to the administrator of the deceased or the trustee or to any person who in accordance with any enactment or rule of law has a right to follow the assets:
+- (b) order that any person to whom any assets were so distributed or his or her administrator shall pay to any applicant for an order to which [section 47](#DLM392877) applies or for an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, or to the administrator of the deceased or the trustee or to any person who in accordance with any enactment or rule of law has a right to follow the assets a sum not exceeding the net value of the assets at the date of distribution, or in a case where full valuable consideration has not been given a sum not exceeding the amount by which that net value exceeds the value of the consideration at that date, together (if the court thinks equitable) with interest thereon from that date until the date of the order at such rate as the court may specify:
+- (c) order that any person who has received any interest in any such assets from the person to whom they were distributed or his or her administrator, otherwise than in good faith and for full valuable consideration, shall pay to any applicant for an order to which [section 47](#DLM392877) applies, or for an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, or to the administrator of the deceased or the trustee, or to any person who in accordance with any enactment or rule of law has a right to follow the assets, a sum not exceeding the net value of that interest at the date of the distribution, or in a case where full valuable consideration has not been given a sum not exceeding the amount by which that net value exceeds the value of the consideration at that date, together (if the court thinks equitable) with interest thereon from that date until the date of the order at such rate as the court may specify:
 - (d) in making any such order fix such terms and conditions as the court thinks fit, and for the purpose of giving effect to any such order, make such further order as it thinks fit.
 
 (2) The remedies given to any person by subsection (1) are in addition to all other rights and remedies (if any) available to that person, and nothing in that subsection shall restrict any such other rights and remedies.
@@ -944,12 +937,12 @@ provided that nothing in this subsection shall restrict the provisions in subsec
 
   provided that, in the case of an application for an order under the Family Protection Act 1955 made by an administrator on behalf of a person who is not of full age or mental capacity, an application for an order under the said subsection (1) may be made within 2 years from the date of the grant in New Zealand of administration in the estate:
 
-- (b) in the case of an application to which subparagraph (i) of paragraph (b) of [section 50](#DLM392885) applies, unless the application is made within 1 year after the satisfaction by the administrator or trustee of any claim in respect of any right or remedy against him:
-- (c) in any other case, unless the application for an order under the said subsection (1) is made within the time within which the applicant could have enforced his claim in respect of the estate without special leave of the court if the assets had not been distributed:
+- (b) in the case of an application to which subparagraph (i) of paragraph (b) of [section 50](#DLM392885) applies, unless the application is made within 1 year after the satisfaction by the administrator or trustee of any claim in respect of any right or remedy against him or her:
+- (c) in any other case, unless the application for an order under the said subsection (1) is made within the time within which the applicant could have enforced his or her claim in respect of the estate without special leave of the court if the assets had not been distributed:
 
-provided that, with the special leave of the court, the application may be heard by the court on an application made within the time within which the applicant could have enforced his claim in respect of the estate with special leave of the court if the assets had not been distributed.
+provided that, with the special leave of the court, the application may be heard by the court on an application made within the time within which the applicant could have enforced his or her claim in respect of the estate with special leave of the court if the assets had not been distributed.
 
-(4) Notwithstanding anything to the contrary in subsection (3), in any case where an administrator or trustee has made a distribution of any assets forming part of the estate of any deceased person or subject to any trust, and any person who is entitled to apply for an order under subsection (1) has, within the time specified in the said subsection (3), made an application to the court for any order to which [section 47](#DLM392877) applies or an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, and that person was not aware of the distribution at the time when he made that application, that person, or any other person on whose behalf that application is deemed to be made, may apply to the court under the said subsection (1), and the application may be heard by the court after the expiration of the period prescribed by the said subsection (3) if it is made within 6 months after the date on which that person first became aware of the distribution.
+(4) Notwithstanding anything to the contrary in subsection (3), in any case where an administrator or trustee has made a distribution of any assets forming part of the estate of any deceased person or subject to any trust, and any person who is entitled to apply for an order under subsection (1) has, within the time specified in the said subsection (3), made an application to the court for any order to which [section 47](#DLM392877) applies or an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, and that person was not aware of the distribution at the time when he or she made that application, that person, or any other person on whose behalf that application is deemed to be made, may apply to the court under the said subsection (1), and the application may be heard by the court after the expiration of the period prescribed by the said subsection (3) if it is made within 6 months after the date on which that person first became aware of the distribution.
 
 1952 No 56 s 30B(1)–(4); 1960 No 100 s 2
 
@@ -959,10 +952,10 @@ provided that, with the special leave of the court, the application may be heard
 
 Notwithstanding any rule of law to the contrary, in any case where an administrator or trustee has made a distribution of any assets forming part of the estate of any deceased person or subject to any trust—
 
-- (a) any person may exercise the remedies (if any) given to him by subsection (1) of [section 49](#DLM392884) and all other rights and remedies available to him (including all rights which he may have to follow assets and any money or property into which they have been converted) without first exercising the rights and remedies (if any) available to him against the administrator or the trustee in consequence of the making of the distribution:
+- (a) any person may exercise the remedies (if any) given to him or her by subsection (1) of [section 49](#DLM392884) and all other rights and remedies available to him or her (including all rights which he or she may have to follow assets and any money or property into which they have been converted) without first exercising the rights and remedies (if any) available to him or her against the administrator or the trustee in consequence of the making of the distribution:
 - (b) if any person exercises any right or remedy available against the administrator or the trustee in consequence of the distribution of any such assets, the administrator or trustee may—
   - (i) apply to the court for any order which may be made under subsection (1) of [section 49](#DLM392884):
-  - (ii) in any proceedings against him in respect of the exercise of any such right or remedy, by leave of the court and in accordance with the rules of court relating to such notices, issue a third party notice against any person against whom he may apply for an order under subparagraph (i).
+  - (ii) in any proceedings against him or her in respect of the exercise of any such right or remedy, by leave of the court and in accordance with the rules of court relating to such notices, issue a third party notice against any person against whom he or she may apply for an order under subparagraph (i).
 
 1952 No 56 s 30B(1)–(5); 1960 No 100 s 2
 
@@ -972,7 +965,7 @@ Notwithstanding any rule of law to the contrary, in any case where an administra
 
 In any case where an administrator or trustee has made a distribution of any assets forming part of the estate of any deceased person or subject to any trust, relief (whether under subsection (1) of [section 49](#DLM392884) or in equity or otherwise) against any person other than the administrator or trustee or in respect of any interest of any such person in any assets so distributed and in any money or property into which they have been converted, may be denied wholly or in part, if—
 
-- (a) the person from whom relief is sought received the assets or interest in good faith and has altered his position in the reasonably held belief that the distribution was properly made and would not be set aside; and
+- (a) the person from whom relief is sought received the assets or interest in good faith and has altered his or her position in the reasonably held belief that the distribution was properly made and would not be set aside; and
 - (b) in the opinion of the court it is inequitable to grant relief or to grant relief in full, as the case may be.
 
 1952 No 56 s 30B(6); 1960 No 100 s 2
@@ -981,10 +974,10 @@ In any case where an administrator or trustee has made a distribution of any ass
 
 #### 52 Liability of person fraudulently obtaining or retaining estate of deceased
 
-If any person other than the administrator, to the defrauding of creditors or without full valuable consideration, obtains or receives or holds any part of the estate of a deceased person or effects the release of any debt or liability due to the estate of the deceased, he shall be charged as executor in his own wrong to the extent of the estate received or coming into his hands, or the debt or liability released, after deducting—
+If any person other than the administrator, to the defrauding of creditors or without full valuable consideration, obtains or receives or holds any part of the estate of a deceased person or effects the release of any debt or liability due to the estate of the deceased, he or she shall be charged as executor in his or her own wrong to the extent of the estate received or coming into his or her hands, or the debt or liability released, after deducting—
 
-- (a) any debt for valuable consideration and without fraud due to him from the deceased person at the time of his death which might properly be retained by an administrator; and
-- (b) any payment made by him which might properly be made by an administrator.
+- (a) any debt for valuable consideration and without fraud due to him or her from the deceased person at the time of his or her death which might properly be retained by an administrator; and
+- (b) any payment made by him or her which might properly be made by an administrator.
 
 Administration of Estates Act 1925 s 28 (UK)
 
@@ -1002,7 +995,7 @@ Supreme Court of Judicature (Consolidation) Act 1925 s 159 (UK)
 
 #### 54 Production of instruments purporting to be testamentary
 
-The court may, whether any suit or other proceeding is or is not pending with respect to any administration, order any person to produce any paper or writing, being or purporting to be testamentary, which may be shown to be in the possession or under the control of that person; and if it is not shown that any such paper or writing is in the possession or under the control of any person, but it appears that there are reasonable grounds for believing that he has knowledge of any such paper or writing, the court may direct that person to attend for the purpose of being examined in open court, or upon interrogatories, respecting the same; and that person shall be bound to answer any such questions or interrogatories, and, if so ordered, to produce and bring in any such paper or writing, and shall be subject to the like process of contempt in case of default in not attending or in not answering any such questions or interrogatories, or not bringing in any such paper or writing, as he would have been subject to in case he had been a party to a suit in the court and had made any such default; and the costs of any such suit or proceeding shall be in the discretion of the court.
+The court may, whether any suit or other proceeding is or is not pending with respect to any administration, order any person to produce any paper or writing, being or purporting to be testamentary, which may be shown to be in the possession or under the control of that person; and if it is not shown that any such paper or writing is in the possession or under the control of any person, but it appears that there are reasonable grounds for believing that he or she has knowledge of any such paper or writing, the court may direct that person to attend for the purpose of being examined in open court, or upon interrogatories, respecting the same; and that person shall be bound to answer any such questions or interrogatories, and, if so ordered, to produce and bring in any such paper or writing, and shall be subject to the like process of contempt in case of default in not attending or in not answering any such questions or interrogatories, or not bringing in any such paper or writing, as he or she would have been subject to in case he or she had been a party to a suit in the court and had made any such default; and the costs of any such suit or proceeding shall be in the discretion of the court.
 
 Court of Probate Act 1857 s 26 (UK)
 
@@ -1010,7 +1003,7 @@ Court of Probate Act 1857 s 26 (UK)
 
 #### 55 Continuance of legal proceedings after revocation of temporary administration
 
-If, while any legal proceeding is pending in any court by or against an administrator to whom a temporary administration has been granted, that administration is revoked, the court may order that the proceeding be continued by or against the new administrator in like manner as if the same had been originally commenced by or against him, but subject to such conditions and variations, if any, as that court directs.
+If, while any legal proceeding is pending in any court by or against an administrator to whom a temporary administration has been granted, that administration is revoked, the court may order that the proceeding be continued by or against the new administrator in like manner as if the same had been originally commenced by or against him or her, but subject to such conditions and variations, if any, as that court directs.
 
 Administration of Estates Act 1925 s 17 (UK)
 
@@ -1042,9 +1035,7 @@ Whenever the court grants an order to Public Trust (either alone or together wit
 
 <details><summary>Amendment history</summary>
 
-- Section 58 heading: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 58 heading: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 58: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 58: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -1078,7 +1069,7 @@ The power to make rules of court under [section 51C](https://github.com/joshmcar
 
 #### 60 Caveat may be lodged
 
-(1) Any person may lodge with the Registrar a caveat against any application for administration at any time previous to the granting of administration, and every such caveat shall set forth the name of the person lodging it, and an address within New Zealand at which notices may be served on him.
+(1) Any person may lodge with the Registrar a caveat against any application for administration at any time previous to the granting of administration, and every such caveat shall set forth the name of the person lodging it, and an address within New Zealand at which notices may be served on him or her.
 
 (2) Every such caveat shall, unless application for administration is sooner made, lapse upon the expiration of 1 year from the date of the lodging of the caveat.
 
@@ -1109,7 +1100,7 @@ In every case where a caveat has been lodged and has neither lapsed nor been wit
 - (aa) in any case where, pursuant to subparagraph (i) of paragraph (a), the court makes an order for the discharge of the caveat, it may also make an order—
   - (i) for the payment of costs by the caveator:
   - (ii) prohibiting the caveator from lodging a subsequent caveat:
-- (b) every such order nisi, and every order enlarging the same, shall be served on the caveator by delivering a copy of the same at the address mentioned in his caveat:
+- (b) every such order nisi, and every order enlarging the same, shall be served on the caveator by delivering a copy of the same at the address mentioned in his or her caveat:
 - (c) if before the day named in the order nisi or the day to which the order is enlarged the caveat is withdrawn, the order nisi may be made absolute at any time thereafter:
 - (d) in any case to which paragraph (c) does not apply, if on the day named in the order nisi, or on the day to which the order is enlarged, the caveator does not appear, the order nisi may be made absolute, upon an affidavit of service; but if the caveator appears, the hearing shall be conducted in the same manner as nearly as may be as in an ordinary action, and the court may order—
   - (i) that the order nisi be made absolute or discharged; or
@@ -1118,7 +1109,7 @@ In every case where a caveat has been lodged and has neither lapsed nor been wit
   and any order made under subparagraph (i) or subparagraph (ii) may be with or without costs, as may be just, and, if the court so directs, those costs may be paid out of the estate:
 
 - (e) at any hearing under paragraph (d), the parties may, subject to the rules, verify their cases in whole or in part by affidavit, but so that the deponent in every such affidavit shall, on the application of the opposite party, be subject to be cross-examined by or on behalf of the opposite party orally in open court, and after cross-examination may be re-examined orally in open court by or on behalf of the party by whom the affidavit was filed:
-- (f) in any case where a caveat is lodged by Public Trust, the court may, if it thinks fit, order costs to be paid to him out of the estate, whether the order nisi is discharged or not.
+- (f) in any case where a caveat is lodged by Public Trust, the court may, if it thinks fit, order costs to be paid to him or her out of the estate, whether the order nisi is discharged or not.
 
 1952 No 56 s 39; 1965 No 43 s 3
 
@@ -1155,8 +1146,8 @@ In every case where a caveat has been lodged and has neither lapsed nor been wit
 <details><summary>Amendment history</summary>
 
 - Section 62(2A): inserted, on 1 January 1981, by [section 14(1)](../1976/17-domicile-act-1976.md#DLM438780) of the Domicile Act 1976 (1976 No 17).
-- Section 62(3): amended, on 24 May 1999 (applying on and after 24 May 1999), by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 62(4): repealed, on 24 May 1999 (applying on and after 24 May 1999), by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 62(3): amended, on 24 May 1999, by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 62(4): repealed, on 24 May 1999, by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -1181,10 +1172,10 @@ In every case where a caveat has been lodged and has neither lapsed nor been wit
 
 #### 64 Devolution of loan stock without administration
 
-(1) Where any person has died, whether before or after the commencement of this section, and at the time of his death the person was the registered holder of government stock of a nominal value not exceeding the prescribed amount, or of local authorities stock of a nominal value not exceeding the prescribed amount, or of both, the registrar of such stock may, in its discretion and without requiring any person to obtain administration, register as holder of the stock any person who proves to its satisfaction:
+(1) Where any person has died, whether before or after the commencement of this section, and at the time of his or her death the person was the registered holder of government stock of a nominal value not exceeding the prescribed amount, or of local authorities stock of a nominal value not exceeding the prescribed amount, or of both, the registrar of such stock may, in its discretion and without requiring any person to obtain administration, register as holder of the stock any person who proves to its satisfaction:
 
-- (a) that the registered holder has died and administration of his estate has not been obtained in New Zealand; and
-- (b) that he is either—
+- (a) that the registered holder has died and administration of his or her estate has not been obtained in New Zealand; and
+- (b) that he or she is either—
   - (i) beneficially entitled to the stock under the will or on the intestacy of the deceased stockholder; or
   - (ii) entitled to obtain in New Zealand administration of the estate of the deceased stockholder.
 
@@ -1212,12 +1203,7 @@ In every case where a caveat has been lodged and has neither lapsed nor been wit
 
 #### 64A Vesting of shares or debentures without administration
 
-(1) This section applies to—
-
-- (a) a company within the meaning of section 2 of the Companies Act 1955; or
-- (b) a company within the meaning of [section 2](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993—
-
-that has issued shares or debentures.
+(1) This section applies to a company within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993 that has issued shares or debentures.
 
 (2) In this section, **value**, in relation to shares, means the amount paid up on the shares and, in relation to debentures, means the amount owing under the debentures.
 
@@ -1231,9 +1217,10 @@ that has issued shares or debentures.
 <details><summary>Amendment history</summary>
 
 - Section 64A: inserted, on 1 July 1994, by section 2(1) of the Administration Amendment Act 1993 (1993 No 109).
+- Section 64A(1): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 64A(3): amended, on 3 June 1998, by [section 3](../1998/24-administration-amendment-act-1998.md#DLM426210) of the Administration Amendment Act 1998 (1998 No 24).
-- Section 64A(3)(c): amended, on 24 May 1999 (applying on and after 24 May 1999), by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 64A(3)(d): repealed, on 24 May 1999 (applying on and after 24 May 1999), by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 64A(3)(c): amended, on 24 May 1999, by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 64A(3)(d): repealed, on 24 May 1999, by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -1251,7 +1238,7 @@ that has issued shares or debentures.
 
 **trustees of a superannuation fund** means the trustees or administering body of any pension plan or superannuation fund; and includes the Government Superannuation Fund Authority and the Board of Trustees of the National Provident Fund.
 
-(2) In the event of the death of any person to whom any sum of money not exceeding the prescribed amount is payable by the trustees of a superannuation fund, a society, a bank, an employer of the deceased person at or within 6 months before the date of his death, a local authority, a trustee corporation, Housing New Zealand Corporation the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the Crown respectively, whether the death occurred before or after the commencement of this section, it shall be lawful for the trustees of the superannuation fund, society, bank, employer, local authority, trustee corporation, Housing New Zealand Corporation the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the Crown, as the case may be, without requiring administration of the estate of that deceased person to be obtained in New Zealand, and on receiving such evidence as it considers satisfactory that the person has died and that administration of his estate has not been obtained in New Zealand, to pay the sum or any part thereof to any of the following persons:
+(2) In the event of the death of any person to whom any sum of money not exceeding the prescribed amount is payable by the trustees of a superannuation fund, a society, a bank, an employer of the deceased person at or within 6 months before the date of his or her death, a local authority, a trustee corporation, Housing New Zealand Corporation, the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the Crown respectively, whether the death occurred before or after the commencement of this section, it shall be lawful for the trustees of the superannuation fund, society, bank, employer, local authority, trustee corporation, Housing New Zealand Corporation, the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the Crown, as the case may be, without requiring administration of the estate of that deceased person to be obtained in New Zealand, and on receiving such evidence as it considers satisfactory that the person has died and that administration of his or her estate has not been obtained in New Zealand, to pay the sum or any part thereof to any of the following persons:
 
 - (a) the widow, widower, surviving civil union partner, or children of the deceased person:
 - (aa) a surviving de facto partner of the deceased person:
@@ -1260,17 +1247,17 @@ that has issued shares or debentures.
 - (d) any person related by blood or marriage or civil union to the deceased person who undertakes to maintain the children of that person who are minors or any of them:
 - (e) any person who has and is exercising the role of providing day-to-day care for any of the children of the deceased person who are minors:
 
-provided that no payment shall be made to any person unless he applies for or consents to receive that payment.
+provided that no payment shall be made to any person unless he or she applies for or consents to receive that payment.
 
-(3) It shall be lawful for the trustees of a superannuation fund, a society, a bank, an employer of the deceased person at or within 6 months before the date of his death, a local authority, a trustee corporation, Housing New Zealand Corporation the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the Crown, respectively, out of the money to which subsection (2) applies, to pay the funeral expenses of a deceased person, or to refund the amount of those expenses to any person who has paid them, in any case where no person has applied for or consented to receive payment of the money under subsection (2).
+(3) It shall be lawful for the trustees of a superannuation fund, a society, a bank, an employer of the deceased person at or within 6 months before the date of his or her death, a local authority, a trustee corporation, Housing New Zealand Corporation, the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the Crown, respectively, out of the money to which subsection (2) applies, to pay the funeral expenses of a deceased person, or to refund the amount of those expenses to any person who has paid them, in any case where no person has applied for or consented to receive payment of the money under subsection (2).
 
 (4) Where money is payable by a bank in the event of the death of any person and comprises money in a separate investment account under the National Savings Act 1940 and also other money, the provisions of subsections (2) and (3) shall apply separately to the amount of money in the investment account and to the amount of other money as if each such amount was the only amount payable by the bank in the event of the death of that person.
 
-(5) Where, by virtue of a policy or policies of insurance within the meaning of the [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542), a sum of money not exceeding the prescribed amount (including profits but not including any money that may be payable to or deductible by the company liable under the policy or policies) has become payable to the administrator of a deceased person, whether before or after the commencement of this section, it shall be lawful for the company, without requiring administration of the estate of the deceased person to be obtained in New Zealand, and upon receiving such evidence as it considers satisfactory that the person has died and that administration of his estate has not been obtained in New Zealand, to make payment of the sum or any part thereof to any of the persons to whom payment may be made under paragraphs (a) to (e) of subsection (2).
+(5) Where, by virtue of a policy or policies of insurance within the meaning of the [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542), a sum of money not exceeding the prescribed amount (including profits but not including any money that may be payable to or deductible by the company liable under the policy or policies) has become payable to the administrator of a deceased person, whether before or after the commencement of this section, it shall be lawful for the company, without requiring administration of the estate of the deceased person to be obtained in New Zealand, and upon receiving such evidence as it considers satisfactory that the person has died and that administration of his or her estate has not been obtained in New Zealand, to make payment of the sum or any part thereof to any of the persons to whom payment may be made under paragraphs (a) to (e) of subsection (2).
 
-(6) Any payment made in good faith pursuant to this section to a person to whom the maker of the payment has reasonable grounds to believe that payment may be made under this section shall be valid against all persons whomsoever, and the maker of the payment shall be absolutely discharged from all liability in respect of money paid by him under this section.
+(6) Any payment made in good faith pursuant to this section to a person to whom the maker of the payment has reasonable grounds to believe that payment may be made under this section shall be valid against all persons whomsoever, and the maker of the payment shall be absolutely discharged from all liability in respect of money paid by him or her under this section.
 
-(7) Every person to whom money is paid pursuant to this section shall be liable to apply the money in due course of administration, and the maker of the payment may, if he thinks fit, without being liable to see to the application of the money, require any such person to give sufficient undertakings, by bond or otherwise, that the money so paid will be so applied.
+(7) Every person to whom money is paid pursuant to this section shall be liable to apply the money in due course of administration, and the maker of the payment may, if he or she thinks fit, without being liable to see to the application of the money, require any such person to give sufficient undertakings, by bond or otherwise, that the money so paid will be so applied.
 
 1952 No 56 s 43B; [1964 No 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md)
 
@@ -1286,20 +1273,16 @@ provided that no payment shall be made to any person unless he applies for or co
 - Section 65(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 65(2): amended, on 3 June 1998, by [section 4](../1998/24-administration-amendment-act-1998.md#DLM426211) of the Administration Amendment Act 1998 (1998 No 24).
 - Section 65(2): amended, on 1 April 1983, pursuant to section 122(8) of the Accident Compensation Act 1982 (1982 No 181).
-- Section 65(2): amended, on 11 October 1978, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 65(2): amended, on 6 August 1976, by section 11(3) of the Superannuation Schemes Act 1976 (1976 No 3).
-- Section 65(2): amended, on 1 April 1974, by section 184 of the Accident Compensation Act 1972 (1972 No 43).
-- Section 65(2)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 6(1)](../2005/4-administration-amendment-act-2005.md#DLM334751) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 65(2)(aa): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 7](../2001/6-administration-amendment-act-2001.md#DLM88128) of the Administration Amendment Act 2001 (2001 No 6).
-- Section 65(2)(d): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 6(2)](../2005/4-administration-amendment-act-2005.md#DLM334751) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 65(2)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 6(1)](../2005/4-administration-amendment-act-2005.md#DLM334751) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 65(2)(aa): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 7](../2001/6-administration-amendment-act-2001.md#DLM88128) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 65(2)(d): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 6(2)](../2005/4-administration-amendment-act-2005.md#DLM334751) of the Administration Amendment Act 2005 (2005 No 4).
 - Section 65(2)(e): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 65(3): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 65(3): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 65(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 65(3): amended, on 1 April 1983, pursuant to section 122(8) of the Accident Compensation Act 1982 (1982 No 181).
-- Section 65(3): amended, on 11 October 1978, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 65(3): amended, on 6 August 1976, by section 11(3) of the Superannuation Schemes Act 1976 (1976 No 3).
-- Section 65(3): amended, on 1 April 1974, by section 184 of the Accident Compensation Act 1972 (1972 No 43).
 - Section 65(5): amended, on 3 June 1998, by [section 4](../1998/24-administration-amendment-act-1998.md#DLM426211) of the Administration Amendment Act 1998 (1998 No 24).
 
 </details>
@@ -1310,7 +1293,7 @@ provided that no payment shall be made to any person unless he applies for or co
 
 Nothing in [section 65](#DLM393030) shall prevent any person to whom the money to which that section applies or any part thereof ought to have been paid from pursuing and exercising any remedy for recovery thereof against the person or persons to whom the money has been paid.
 
-1952 No 56 s 43B(8); [1964 No 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md)
+1952 No 56 s 43B(8); 1964 No 24 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md)
 
 <a id="DLM393067"></a>
 
@@ -1320,7 +1303,7 @@ Nothing in [section 65](#DLM393030) shall prevent any person to whom the money t
 
 (2) Nothing in this Act, other than [Part 1A](#DLM393074), shall affect the power of any building society, friendly society, industrial and provident society, trustee savings bank, private savings bank, or the Post Office Bank Limited, to make payment of any money or to transfer any property in accordance with a nomination made by any person pursuant to any other enactment.
 
-1952 No 56 s 43(3); [1964 No 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md), [4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md)
+1952 No 56 s 43(3); 1964 No 24 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md), [4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1353,7 +1336,7 @@ Every person who, in the capacity of bondsman or surety for another, receives mo
 
 #### 68A Interpretation
 
-In this Part, unless the context otherwise requires, the term **nomination** means the nomination by any person (in this Part referred to as the **nominator**), pursuant to any enactment, of any person or persons (in this Part referred to as the nominee or nominees) to whom any amount standing to the credit of the nominator in any account at the time of his death is to be paid on his death.
+In this Part, unless the context otherwise requires, the term **nomination** means the nomination by any person (in this Part referred to as the nominator), pursuant to any enactment, of any person or persons (in this Part referred to as the nominee or nominees) to whom any amount standing to the credit of the nominator in any account at the time of his or her death is to be paid on his or her death.
 
 <details><summary>Amendment history</summary>
 
@@ -1389,7 +1372,7 @@ In this Part, unless the context otherwise requires, the term **nomination** mea
 
 (2) Subject to subsection (3), every nomination shall have effect as if it were a specific legacy bequeathed by will.
 
-(3) All money in any account that is subject to a nomination at the death of the nominator shall, notwithstanding the nomination, form part of his estate, and shall devolve and be subject to all claims against that estate, whether arising under any enactment or contract or otherwise, in the same manner and to the same extent as if it were a specific legacy bequeathed by will.
+(3) All money in any account that is subject to a nomination at the death of the nominator shall, notwithstanding the nomination, form part of his or her estate, and shall devolve and be subject to all claims against that estate, whether arising under any enactment or contract or otherwise, in the same manner and to the same extent as if it were a specific legacy bequeathed by will.
 
 (4) Notwithstanding [section 24](#DLM392835), it shall not be necessary to pay to the administrator of a deceased nominator any money in an account that is subject to a nomination by reason only that it forms part of the deceased nominator's estate pursuant to subsection (3).
 
@@ -1411,7 +1394,7 @@ In this Part, unless the context otherwise requires, the term **nomination** mea
 (3) Without limiting subsection (1) or subsection (2),—
 
 - (a) every general revocation by a nominator of all former testamentary dispositions shall be deemed to include the revocation of the nomination, unless the nomination is expressly preserved:
-- (b) every general testamentary disposition of the nominator's whole estate, or of the whole of his residuary estate, made subsequent to the nomination shall be deemed to revoke the nomination, unless the nomination is expressly preserved.
+- (b) every general testamentary disposition of the nominator's whole estate, or of the whole of his or her residuary estate, made subsequent to the nomination shall be deemed to revoke the nomination, unless the nomination is expressly preserved.
 
 <details><summary>Amendment history</summary>
 
@@ -1429,7 +1412,7 @@ In this Part, unless the context otherwise requires, the term **nomination** mea
 
 For the purposes of this Part,—
 
-**probate or letters of administration** includes an exemplification of any probate or letters of administration, or a duplicate thereof sealed with the seal of the court granting the same, or a copy thereof certified as correct by or under the authority of the court granting the same, and also includes an exemplification or a copy certified by or under the authority of any court, or a duplicate sealed under the seal of any court, of any instrument which is filed in or issued out of that court and which within the jurisdiction of that court operates to make any person the administrator of any property of a deceased person as if probate or letters of administration had been granted to him by that court:
+**probate or letters of administration** includes an exemplification of any probate or letters of administration, or a duplicate thereof sealed with the seal of the court granting the same, or a copy thereof certified as correct by or under the authority of the court granting the same, and also includes an exemplification or a copy certified by or under the authority of any court, or a duplicate sealed under the seal of any court, of any instrument which is filed in or issued out of that court and which within the jurisdiction of that court operates to make any person the administrator of any property of a deceased person as if probate or letters of administration had been granted to him or her by that court:
 
 the filing in or the issuing out of any court of any instrument which operates to make any person an administrator as aforesaid shall be deemed to be equivalent to the granting of probate or letters of administration by that court to that person.
 
@@ -1543,21 +1526,21 @@ If a person (the **intestate**) dies intestate as to any real or personal estate
 |  |  | • | anything that remains of the residue is held in trust as follows: |  |
 |  |  |  | • | a third for the husband, wife, civil union partner, or surviving de facto partner absolutely; and |
 |  |  |  | • | two-thirds on the statutory trusts for the issue of the intestate |
-| 3 | Husband, wife, civil union partner, or surviving de facto partner, no issue, but 1 or both parents | **Personal chattels (as defined in section 2(1)):**<br>the husband, wife, civil union partner, or surviving de facto partner takes these absolutely, except that any that are subject to a hire purchase agreement, are taken subject to the vendor's rights under that agreement |  |  |
+| 3 | Husband, wife, civil union partner, or surviving de facto partner, no issue, but one or both parents | **Personal chattels (as defined in section 2(1)):**<br>the husband, wife, civil union partner, or surviving de facto partner takes these absolutely, except that any that are subject to a hire purchase agreement, are taken subject to the vendor's rights under that agreement |  |  |
 |  |  | **Residue of the estate:** |  |  |
 |  |  | • | this stands charged with the payment to the husband, wife, civil union partner, or surviving de facto partner of the prescribed amount, plus interest (at the rate prescribed by or under [section 39](#DLM392858)) on that amount from the date of the death until that amount is paid or appropriated |  |
 |  |  | • | anything that remains of the residue is held in trust as follows: |  |
 |  |  |  | • | two-thirds for the husband, wife, civil union partner, or surviving de facto partner absolutely; and |
-|  |  |  | • | a third for the father and mother in equal shares absolutely or, if the intestate leaves only 1 parent, for that parent absolutely |
+|  |  |  | • | a third for the father and mother in equal shares absolutely or, if the intestate leaves only one parent, for that parent absolutely |
 | 4 | Issue but no husband, wife, civil union partner, or surviving de facto partner | All of the estate is held on the statutory trusts for the issue of the intestate |  |  |
-| 5 | No husband, wife, civil union partner, or surviving de facto partner, and no issue, but 1 or both parents | All of the estate is held in trust in equal shares for the parents, but if the intestate leaves only 1 parent, for that parent |  |  |
+| 5 | No husband, wife, civil union partner, or surviving de facto partner, and no issue, but one or both parents | All of the estate is held in trust in equal shares for the parents, but if the intestate leaves only one parent, for that parent |  |  |
 | 6 | No husband, wife, civil union partner, or surviving de facto partner, no issue, and no parents, but 1 or more brothers or sisters (whether of full or half blood) | All of the estate is held on the statutory trusts for the 1 or more brothers or sisters |  |  |
-| 7 | No one who takes an absolutely vested interest under the trusts referred to in items 1 to 6, but 1 or both maternal or paternal grandparents, or 1 or more maternal or paternal uncles or aunts (whether of full or half blood) | All of the estate is held in trust as follows:<br>**as to half:** |  |  |
-|  |  | • | in equal shares for the maternal grandparents, but if the intestate leaves only 1 such grandparent, for that grandparent; or |  |
+| 7 | No one who takes an absolutely vested interest under the trusts referred to in items 1 to 6, but one or both maternal or paternal grandparents, or 1 or more maternal or paternal uncles or aunts (whether of full or half blood) | All of the estate is held in trust as follows:<br>**as to half:** |  |  |
+|  |  | • | in equal shares for the maternal grandparents, but if the intestate leaves only one such grandparent, for that grandparent; or |  |
 |  |  | • | if the intestate leaves no maternal grandparent, then on the statutory trusts for the maternal uncles and aunts; or |  |
 |  |  | • | if no maternal grandparent or maternal uncle or aunt takes an absolutely vested interest under those trusts, then on the trusts on which the other half of the estate must be held |  |
 |  |  | **as to the other half:** |  |  |
-|  |  | • | in equal shares for the paternal grandparents, but if the intestate leaves only 1 such grandparent, for that grandparent; or |  |
+|  |  | • | in equal shares for the paternal grandparents, but if the intestate leaves only one such grandparent, for that grandparent; or |  |
 |  |  | • | if the intestate leaves no paternal grandparent, then on the statutory trusts for the paternal uncles and aunts; or |  |
 |  |  | • | if no paternal grandparent or paternal uncle or aunt takes an absolutely vested interest under those trusts, then on the trusts on which the first half of the estate must be held |  |
 | 8 | No one who takes an absolute interest under items 1 to 7 | All of the estate belongs to the Crown as *bona vacantia*, and the Crown may (without prejudice to any other powers), out of all or any part of the estate, provide for— |  |  |
@@ -1566,19 +1549,19 @@ If a person (the **intestate**) dies intestate as to any real or personal estate
 
 <details><summary>Amendment history</summary>
 
-- Section 77: replaced, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 8](../2001/6-administration-amendment-act-2001.md#DLM88129) of the Administration Amendment Act 2001 (2001 No 6).
-- Section 77 table item 1: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 77 table item 1: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 7(2)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 77: replaced, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 8](../2001/6-administration-amendment-act-2001.md#DLM88129) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 77 table item 1: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 77 table item 1: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 7(2)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
 - Section 77 table item 1: amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 77 table item 2: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 77 table item 2: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 7(2)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 77 table item 2: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 77 table item 2: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 7(2)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
 - Section 77 table item 2: amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 77 table item 3: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 77 table item 3: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 7(2)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 77 table item 3: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 77 table item 3: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 7(2)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
 - Section 77 table item 3: amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 77 table item 4: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 77 table item 5: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 77 table item 6: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 77 table item 4: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 77 table item 5: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 77 table item 6: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 7(1)](../2005/4-administration-amendment-act-2005.md#DLM334752) of the Administration Amendment Act 2005 (2005 No 4).
 
 </details>
 
@@ -1590,7 +1573,7 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 <details><summary>Amendment history</summary>
 
-- Section 77A: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 8](../2001/6-administration-amendment-act-2001.md#DLM88129) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 77A: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 8](../2001/6-administration-amendment-act-2001.md#DLM88129) of the Administration Amendment Act 2001 (2001 No 6).
 
 </details>
 
@@ -1611,7 +1594,7 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 <details><summary>Amendment history</summary>
 
-- Section 77B: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 8](../2001/6-administration-amendment-act-2001.md#DLM88129) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 77B: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 8](../2001/6-administration-amendment-act-2001.md#DLM88129) of the Administration Amendment Act 2001 (2001 No 6).
 
 </details>
 
@@ -1631,7 +1614,7 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 <details><summary>Amendment history</summary>
 
-- Section 77C: replaced, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 8](../2005/4-administration-amendment-act-2005.md#DLM334753) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 77C: replaced, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 8](../2005/4-administration-amendment-act-2005.md#DLM334753) of the Administration Amendment Act 2005 (2005 No 4).
 
 </details>
 
@@ -1641,11 +1624,11 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 (1) Where under this Act the estate of an intestate, or any part thereof, is directed to be held on the statutory trusts for the issue of the intestate, the same shall be held upon the following trusts, namely:
 
-- (a) in trust, in equal shares if more than 1, for all or any the children or child of the intestate, living at the death of the intestate, who attain full age or marry or enter into a civil union under that age, and for all or any of the issue living at the death of the intestate who attain full age or marry or enter into a civil union under that age of any child of the intestate who predeceases the intestate, the said issue to take through all degrees, according to their stocks, in equal shares if more than 1, the share which their parent would have taken if living at the death of the intestate, and so that no issue shall take whose parent takes an absolutely vested interest:
+- (a) in trust, in equal shares if more than 1, for all or any children or child of the intestate, living at the death of the intestate, who attain full age or marry or enter into a civil union under that age, and for all or any of the issue living at the death of the intestate who attain full age or marry or enter into a civil union under that age of any child of the intestate who predeceases the intestate, the said issue to take through all degrees, according to their stocks, in equal shares if more than 1, the share which their parent would have taken if living at the death of the intestate, and so that no issue shall take whose parent takes an absolutely vested interest:
 
   provided that if any person capable of taking under this paragraph (including this proviso) dies before taking an absolutely vested interest leaving any child or children who shall be living at the expiration of 21 years from the death of the intestate or who shall sooner attain full age or marry or enter into a civil union under that age, that child or those children shall take, in equal shares if more than 1, the share which his, her, or their parent would have taken if he or she had not so died:
 
-- (b) the statutory power of advancement, and the statutory provisions which relate to maintenance, education, and benefit, and the accumulation of surplus income, shall apply, and when a person becomes entitled to a vested share or interest under the statutory trusts, that person shall be entitled on attaining the age of 18 years or sooner marrying or entering into a civil union to give a valid receipt for his share or interest:
+- (b) the statutory power of advancement, and the statutory provisions which relate to maintenance, education, and benefit, and the accumulation of surplus income, shall apply, and when a person becomes entitled to a vested share or interest under the statutory trusts, that person shall be entitled on attaining the age of 18 years or sooner marrying or entering into a civil union to give a valid receipt for his or her share or interest:
 - (c) the administrator may permit any minor who has a vested or contingent interest in any personal chattels to have the use and enjoyment of the chattels in such manner and subject to such conditions (if any) as the administrator may consider reasonable, and without being liable to account for any consequential loss.
 
 (2) If the trusts in favour of the issue of the intestate fail by reason of no child or other issue attaining an absolutely vested interest—
@@ -1662,11 +1645,11 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 <details><summary>Amendment history</summary>
 
-- Section 78(1)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 9(1)](../2005/4-administration-amendment-act-2005.md#DLM334755) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 78(1)(a) proviso: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 9(1)](../2005/4-administration-amendment-act-2005.md#DLM334755) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 78(1)(b): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 9(2)](../2005/4-administration-amendment-act-2005.md#DLM334755) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 78(2)(d): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 9](../2001/6-administration-amendment-act-2001.md#DLM88136) of the Administration Amendment Act 2001 (2001 No 6).
-- Section 78(2)(e): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 9](../2001/6-administration-amendment-act-2001.md#DLM88136) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 78(1)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 9(1)](../2005/4-administration-amendment-act-2005.md#DLM334755) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 78(1)(a) proviso: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 9(1)](../2005/4-administration-amendment-act-2005.md#DLM334755) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 78(1)(b): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 9(2)](../2005/4-administration-amendment-act-2005.md#DLM334755) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 78(2)(d): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 9](../2001/6-administration-amendment-act-2001.md#DLM88136) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 78(2)(e): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 9](../2001/6-administration-amendment-act-2001.md#DLM88136) of the Administration Amendment Act 2001 (2001 No 6).
 
 </details>
 
@@ -1674,7 +1657,7 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 #### 79 Application to cases of partial intestacy
 
-(1) Where any person dies leaving a will effectively disposing of part of his estate, the provisions of this Part shall have effect in respect of the part of his estate not so disposed of, subject to the provisions of the will and of subsection (2).
+(1) Where any person dies leaving a will effectively disposing of part of his or her estate, the provisions of this Part shall have effect in respect of the part of his or her estate not so disposed of, subject to the provisions of the will and of subsection (2).
 
 (2) Where the deceased leaves a husband, wife, civil union partner, or surviving de facto partner who acquires a beneficial interest under the will of the deceased,—
 
@@ -1686,17 +1669,17 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 - (a) as including a reference to a beneficial interest acquired by virtue of the exercise by the will of a general power of appointment, but not a special power of appointment:
 - (b) as not including a reference to a beneficial interest in any personal chattels.
 
-(4) For the purposes of the foregoing provisions of this section the administrator may ascertain and fix the value of the said beneficial interest in accordance with [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, and no action shall lie against the administrator if he distributes the estate in accordance with the value that he has honestly and reasonably so fixed.
+(4) For the purposes of the foregoing provisions of this section the administrator may ascertain and fix the value of the said beneficial interest in accordance with [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, and no action shall lie against the administrator if he or she distributes the estate in accordance with the value that he or she has honestly and reasonably so fixed.
 
 1952 No 56 s 59; 1965 No 43 s 5
 
 <details><summary>Amendment history</summary>
 
 - Section 79(2): replaced, on 3 June 1998, by [section 6](../1998/24-administration-amendment-act-1998.md#DLM426213) of the Administration Amendment Act 1998 (1998 No 24).
-- Section 79(2): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 10](../2005/4-administration-amendment-act-2005.md#DLM334756) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 79(2): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 10](../2001/6-administration-amendment-act-2001.md#DLM88137) of the Administration Amendment Act 2001 (2001 No 6).
-- Section 79(2)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after 26 April 2005), by [section 10](../2005/4-administration-amendment-act-2005.md#DLM334756) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 79(2)(a): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after 1 February 2002), by [section 10](../2001/6-administration-amendment-act-2001.md#DLM88137) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 79(2): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 10](../2005/4-administration-amendment-act-2005.md#DLM334756) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 79(2): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 10](../2001/6-administration-amendment-act-2001.md#DLM88137) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 79(2)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 10](../2005/4-administration-amendment-act-2005.md#DLM334756) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 79(2)(a): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 10](../2001/6-administration-amendment-act-2001.md#DLM88137) of the Administration Amendment Act 2001 (2001 No 6).
 
 </details>
 
@@ -1729,18 +1712,18 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 (1) Subject to the provisions of this section, where a successor has become entitled under this Act to an interest as a beneficiary in the whole or any part of the real and personal property which passes on the intestacy of any person,—
 
-- (a) the successor may, by deed delivered to the intestate person's administrator, disclaim that interest if at the date of the disclaimer he has attained full age and is of sound mind:
+- (a) the successor may, by deed delivered to the intestate person's administrator, disclaim that interest if at the date of the disclaimer he or she has attained full age and is of sound mind:
 - (b) the court may, by order, disclaim the interest on behalf of the successor or authorise the disclaimer of the interest by or on behalf of the successor if at the date of the disclaimer the successor has not attained full age or is not of sound mind.
 
 (2) No disclaimer under this section shall be valid unless—
 
-- (a) the disclaimer is made by the successor in his lifetime; and
+- (a) the disclaimer is made by the successor in his or her lifetime; and
 - (b) the disclaimer relates to the whole of the successor's interest as a beneficiary under this Act in the real and personal property which passes on the intestacy of the person, including property which any other person has disclaimed under this section; and
 - (c) the disclaimer is made within 1 year after the date of the first grant in New Zealand of administration in respect of the estate or will of the intestate person (whether that grant was made before or after the commencement of this Act) or within such extended period as may be allowed by the court.
 
 (3) No disclaimer under this section shall be valid if—
 
-- (a) the successor has entered into enjoyment of the whole or any part of the interest to which he has become entitled as aforesaid; or
+- (a) the successor has entered into enjoyment of the whole or any part of the interest to which he or she has become entitled as aforesaid; or
 - (b) the successor has transferred, assigned, mortgaged, settled, or otherwise disposed of that interest or of any part thereof or of any property which would include that interest or any part thereof if it were not disclaimed, or has covenanted or agreed to do any such thing; or
 - (c) there is any valuable consideration for the disclaimer; or
 - (d) the disclaimer provides for any assignment of the disclaimed interest or in any manner provides who is to be entitled to that interest; or
@@ -1753,7 +1736,7 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 (5) Where a disclaimer which complies with all the requirements of this section has been made by or on behalf of any successor and the disclaimer is not void and does not become void by reason of its being deemed under [section 82](#DLM393341) to be a transfer of the disclaimed interest—
 
-- (a) the property which passes on the intestacy of the person shall be distributed as if the successor had died immediately before the intestate person leaving only such issue (if any) as the successor would have left if he had died immediately before the intestate person:
+- (a) the property which passes on the intestacy of the person shall be distributed as if the successor had died immediately before the intestate person leaving only such issue (if any) as the successor would have left if he or she had died immediately before the intestate person:
 - (b) the successor shall be deemed for all purposes neither to have become entitled to nor to have disposed of the disclaimed interest or any part thereof.
 
 (6) Nothing in this section shall affect any right which any successor may have to disclaim any property apart from this section.
@@ -1764,7 +1747,7 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 <details><summary>Amendment history</summary>
 
-- Section 81(5)(a): amended, on 24 May 1999 (applying on and after 24 May 1999), by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 81(5)(a): amended, on 24 May 1999, by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
 
@@ -1772,7 +1755,7 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 #### 82 Effect of bankruptcy on disclaimer on intestacy or under a will and right of administrator to distribute
 
-(1) Where a successor disclaims the interest as a beneficiary to which he is entitled under this Act in any real or personal property which passes on the intestacy of any person, or disclaims any interest as a beneficiary in any real or personal property to which he is entitled under the will of a deceased person, then, for the purposes of the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) and of any other Act or rule of law relating to the protection of creditors,—
+(1) Where a successor disclaims the interest as a beneficiary to which he or she is entitled under this Act in any real or personal property which passes on the intestacy of any person, or disclaims any interest as a beneficiary in any real or personal property to which he or she is entitled under the will of a deceased person, then, for the purposes of the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) and of any other Act or rule of law relating to the protection of creditors,—
 
 - (a) the successor shall be deemed to have accepted the disclaimed interest; and
 - (b) the disclaimer shall be deemed to be a transfer of the disclaimed interest by the successor to the person or persons who become entitled thereto in consequence of the disclaimer.
@@ -1783,7 +1766,7 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 - (b) the administrator has no reason to believe that the successor is about to become bankrupt; and
 - (c) the administrator has no reason to believe that the disclaimer is void or voidable or is about to become void or voidable by reason of its being deemed to be a transfer of the disclaimed interest.
 
-(3) No action shall lie against any such administrator by reason of his distributing any disclaimed interest as aforesaid or by reason of his having failed to make any inquiry as to whether the successor was about to become bankrupt or as to whether the disclaimer was void or voidable or about to become void or voidable by reason of its being deemed to be a transfer of the disclaimed interest; but nothing in this subsection or in subsection (2) shall affect any right which any person may have to follow and recover any property to which the disclaimer relates.
+(3) No action shall lie against any such administrator by reason of his or her distributing any disclaimed interest as aforesaid or by reason of his or her having failed to make any inquiry as to whether the successor was about to become bankrupt or as to whether the disclaimer was void or voidable or about to become void or voidable by reason of its being deemed to be a transfer of the disclaimed interest; but nothing in this subsection or in subsection (2) shall affect any right which any person may have to follow and recover any property to which the disclaimer relates.
 
 1952 No 56 s 63
 
@@ -1816,9 +1799,9 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 <details><summary>Amendment history</summary>
 
 - Section 82A: inserted, on 3 June 1998, by [section 7](../1998/24-administration-amendment-act-1998.md#DLM426214) of the Administration Amendment Act 1998 (1998 No 24).
-- Section 82A(1): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on of after 1 February 2002), by [section 11](../2001/6-administration-amendment-act-2001.md#DLM88138) of the Administration Amendment Act 2001 (2001 No 6).
-- Section 82A(3): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on of after 1 February 2002), by [section 11](../2001/6-administration-amendment-act-2001.md#DLM88138) of the Administration Amendment Act 2001 (2001 No 6).
-- Section 82A(4): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on of after 1 February 2002), by [section 11](../2001/6-administration-amendment-act-2001.md#DLM88138) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 82A(1): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 11](../2001/6-administration-amendment-act-2001.md#DLM88138) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 82A(3): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 11](../2001/6-administration-amendment-act-2001.md#DLM88138) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 82A(4): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 11](../2001/6-administration-amendment-act-2001.md#DLM88138) of the Administration Amendment Act 2001 (2001 No 6).
 
 </details>
 
@@ -1859,7 +1842,7 @@ In the High Court of New Zealand, at \[*place*\]
 
 In the estate of \[*name*\], of \[*address*\], deceased.
 
-Pursuant to section 18 of the Administration Act 1969, I hereby certify that, on \[*date*\], probate of the will \[*or* letters of administration in the estate\]\* of the above-named deceased who died on or about \[*date*\], was \[were\] granted to \[*name*\], of \[*address*\].
+Pursuant to section 18 of the Administration Act 1969, I hereby certify that, on \[*date*\], probate of the will (*or* letters of administration in the estate)\* of the above-named deceased who died on or about \[*date*\], was (were) granted to \[*name*\], of \[*address*\].
 
 Dated at: \[*place, date*\]
 
@@ -1873,7 +1856,7 @@ Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 1 April 1980, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Schedule 1: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Schedule 1: amended, on 1 April 1973, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
 
 </details>
@@ -1886,7 +1869,6 @@ Registrar.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 heading: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendments Act 2009 (2009 No 12).
 - Schedule 2 heading: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -1895,11 +1877,11 @@ In the High Court of New Zealand,
 
 Date:
 
-Upon reading the affidavits of \[*name*\], it is ordered that \[*name*\] shall be administrator of all the real and personal estate of deceased \[*with the will of the said \[name\] annexed*\].
+Upon reading the affidavits of \[*name*\], it is ordered that \[*name*\] shall be administrator of all the real and personal estate of deceased (with the will of the said \[*name*\] annexed).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Schedule 2: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -2017,7 +1999,7 @@ Upon reading the affidavits of \[*name*\], it is ordered that \[*name*\] shall b
 | Statute (*temp. incert.*) | Statute concerning tenants by the Curtesy of England. | The whole statute. |
 | 4 Edw 3, c 7 | Executors shall have an action of trespass for a wrong done to their testator. | The whole chapter. |
 | 25 Edw 3, st 5 c 5 | Executors of executors shall have the same rights and duties as the first executors. | The whole chapter. |
-| 31 Edw 3, st 4 | Probate of testaments | The whole chapter |
+| 31 Edw 3, st 4 | Probate of testaments | The whole chapter. |
 | 31 Edw 3, st 1 c 11 | The ordinary shall commit administration upon an intestacy. The administrators shall have the same rights and charges as executors. | The whole chapter. |
 | 21 Hen 8, c 4 | An Act concerning executors of last wills and testaments. | The whole Act. |
 | 21 Hen 8, c 5 | An Act concerning fines and sums of money to be taken by the Ministers of Bishops and other Ordinaries of Holy Church for the probate of Testaments. | The whole Act. |
@@ -2038,52 +2020,27 @@ Upon reading the affidavits of \[*name*\], it is ordered that \[*name*\] shall b
 | 20 & 21 Vict, c 77 | The Court of Probate Act 1857 | The whole Act. |
 | 21 & 22 Vict, c 95 | The Court of Probate Act 1858 | The whole Act. |
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Administration Act 1969. The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Administration Act 1969 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+High Court Fees Regulations 2013 (SR 2013/226): [regulation 5(1)](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md#DLM5196144)
 
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Māori Trustee Amendment Act 2009 (2009 No 12): [section 30](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
 
@@ -2119,11 +2076,9 @@ Estate Duty Repeal Act 1999 (1999 No 64): [section 15(1)](../1999/64-estate-duty
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
 
-[Administration Amendment (No 2) Act 1998](../1998/82-administration-amendment-act-no-2-1998.md#DLM428144) (1998 No 82)
+[Administration Amendment Act (No 2) 1998](../1998/82-administration-amendment-act-no-2-1998.md#DLM428144) (1998 No 82)
 
 [Administration Amendment Act 1998](../1998/24-administration-amendment-act-1998.md#DLM426203) (1998 No 24)
-
-Administration (Fee) Regulations 1997 (SR 1997/330): [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/330-administration-fee-regulations-1997.md)
 
 Government Superannuation Fund Amendment Act 1995 (1995 No 28): [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271)
 
@@ -2141,7 +2096,7 @@ State-Owned Enterprises Act 1986 (1986 No 124): [section 32(1)](../1986/124-stat
 
 Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
 
-Judicature Amendment (No 2) Act 1985 (1985 No 112): [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md)
+Judicature Amendment Act (No 2) 1985 (1985 No 112): [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md)
 
 Administration Amendment Act 1985 (1985 No 79)
 
@@ -2155,8 +2110,6 @@ Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/jos
 
 [Administration Amendment Act 1979](../1979/38-administration-amendment-act-1979.md#DLM32809) (1979 No 38)
 
-Social Security Amendment Act 1978 (1978 No 58): [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md)
-
 Domicile Act 1976 (1976 No 17): [section 14(1)](../1976/17-domicile-act-1976.md#DLM438780)
 
 Superannuation Schemes Act 1976 (1976 No 3): section 11(3)
@@ -2164,7 +2117,5 @@ Superannuation Schemes Act 1976 (1976 No 3): section 11(3)
 Administration Amendment Act 1973 (1973 No 47)
 
 Judicature Amendment Act 1972 (1972 No 130): [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md)
-
-Accident Compensation Act 1972 (1972 No 43): section 184
 
 Administration Amendment Act 1970 (1970 No 45)
