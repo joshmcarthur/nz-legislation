@@ -9,9 +9,13 @@ assent: "1946-08-30"
 
 # Rural Intermediate Credit Amendment Act 1946
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/5/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/5/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 December 2013
 
 **Assent:** 30 August 1946
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered in the National Bank of New Zealand Ltd.
 
@@ -31,29 +35,22 @@ An Act to abolish the Rural Intermediate Credit Board and transfer its functions
 
 For the purposes of this Act and the principal Act, unless the context otherwise requires,—
 
-**Association** means a co-operative rural intermediate credit association established under and for the purposes of the principal Act, and incorporated under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be
-
-<details><summary>Amendment history</summary>
-
-- Association: The “Companies Act 1908” was repealed and replaced by the “Companies Act 1933”, which was in turn repealed and replaced by the “Companies Act 1955”.
-- Association: amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words “Companies Act 1955 or the Companies Act 1993, as the case may be” for the words “Companies Act 1908 or the Companies Act 1933”.
-
-</details>
+**association** means a co-operative rural intermediate credit association established under and for the purposes of the principal Act and incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
 **Corporation** means The National Bank of New Zealand Ltd
-
-<details><summary>Amendment history</summary>
-
-- Corporation: substituted for the original definition by section 50 of the Rural Banking and Finance Corporation Act 1974.
-- Corporation: further substituted, as from 1 July 1994, by section [14](../../private/1994/3-national-bank-of-new-zealand-limited-act-1994.md#DLM116928) National Bank of New Zealand Limited Act 1994 (Private) (1994 No 3 (P)).
-
-</details>
 
 **District Intermediate Credit Supervisor** means an officer of the Corporation appointed by the Corporation to exercise in respect of any district the functions of a District Intermediate Credit Supervisor under the principal Act
 
 **Minister** means the Minister of Finance
 
 **Registrar** means the Registrar of Companies, and includes an Assistant Registrar of Companies.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **association**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) **Corporation**: substituted, on 1 July 1994, by [section 14](../../private/1994/3-national-bank-of-new-zealand-limited-act-1994.md#DLM116928) of the National Bank of New Zealand Limited Act 1994 (Private) (1994 No 3 (P)).
+
+</details>
 
 <a id="DLM240188"></a>
 
@@ -129,7 +126,7 @@ For the purposes of this Act and the principal Act, unless the context otherwise
 
 - (a) Regulating the management of the affairs of associations:
 - (b) Prescribing the forms of accounts to be kept by associations for the purposes of the principal Act:
-- (c) Excluding any provisions of the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, from operation in relation to any association:
+- (c) excluding any provisions of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) from operation in relation to any association:
 - (d) Prescribing the conditions on which loans may be granted by the Corporation for the purposes of the principal Act to any person or association:
 - (e) Prescribing maximum legal charges that may be made for the preparation of securities or otherwise in respect of any business of the Corporation under the principal Act.
 
@@ -141,8 +138,7 @@ Provided that all regulations made pursuant to the said section [77](../1927/45-
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2)(c) the “Companies Act 1955”, being the corresponding enactment in force, has been substituted for the repealed “Companies Act 1933”.
-- Subsection (2)(c) was further amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) 1994 (1994 No 16), by inserting the words “or the Companies Act 1993, as the case may be,”.
+- Section 10(2)(c): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Subsection (3) was repealed, as from 10 August 1978, by section [4](../1978/14-rural-intermediate-credit-amendment-act-1978.md#DLM21204) Rural Intermediate Credit Amendment Act 1978 (1978 No 14).
 
 </details>
@@ -152,3 +148,17 @@ Provided that all regulations made pursuant to the said section [77](../1927/45-
 #### 11 Miscellaneous amendments
 
 The enactments mentioned in the Schedule hereto are hereby amended in the manner indicated in that Schedule.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Rural Intermediate Credit Amendment Act 1946 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
