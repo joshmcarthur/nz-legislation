@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2013-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 19 December 1989
 
@@ -132,7 +132,7 @@ This Act may be cited as the Radiocommunications Act 1989.
 
 **radio licence** means a licence granted or deemed to have been granted under [Part 13](#DLM197325)
 
-**Radio New Zealand** means the public radio company within the meaning of section 2 of the Radio New Zealand Act 1995 to be known as Radio New Zealand Limited in accordance with [section 19](../1995/52-radio-new-zealand-act-1995.md#DLM368654) of that Act; and includes any subsidiary of that company within the meaning of sections 158 and 158A of the Companies Act 1955 or [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993, as the case may be
+**Radio New Zealand** means the public radio company within the meaning of section 2 of the Radio New Zealand Act 1995 to be known as Radio New Zealand Limited in accordance with [section 19](../1995/52-radio-new-zealand-act-1995.md#DLM368654) of that Act; and includes any subsidiary of that company within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999)of the Companies Act 1993
 
 **radio receiver** means apparatus designed to receive radio waves for the purpose of radiocommunications
 
@@ -188,6 +188,7 @@ This Act may be cited as the Radiocommunications Act 1989.
 - Section 2(1) **inappropriate receiver**: inserted, on 31 October 2006, by [section 5(2)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385242) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) **infringement offence**: substituted, on 31 October 2006, by [section 5(3)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385242) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) **interference**: substituted, on 31 October 2006, by [section 5(4)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385242) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 2(1) **Radio New Zealand**: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **record of management rights**: substituted, on 31 October 2006, by [section 5(5)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385242) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 2(1) **Registrar**: amended, on 20 September 2007, by [section 4](../2007/75-radiocommunications-amendment-act-2007.md#DLM968489) of the Radiocommunications Amendment Act 2007 (2007 No 75).
 - Section 2(1) **Secretary**: substituted, on 31 October 2006, by [section 5(6)](../2006/54-radiocommunications-amendment-act-2006.md#DLM385242) of the Radiocommunications Amendment Act 2006 (2006 No 54).
@@ -4553,6 +4554,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Government Communications Security Bureau Amendment Act 2013 (2013 No 57): [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md)
 
