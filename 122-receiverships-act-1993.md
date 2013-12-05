@@ -9,17 +9,17 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 28 September 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -41,12 +41,7 @@ An Act to reform the law relating to receivers
 
 **account receivable** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
 
-**company** has the same meaning as in—
-
-- (a) section 2 of the Companies Act 1955; or
-- (b) [section 2](105-companies-act-1993.md#DLM319576) of the Companies Act 1993,—
-
-as the case may be; and includes an overseas company
+**company** has the same meaning as in [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993; and includes an overseas company
 
 **court** means the High Court
 
@@ -54,7 +49,7 @@ as the case may be; and includes an overseas company
 
 **director**, in relation to—
 
-- (a) a company within the meaning of section 2 of the Companies Act 1955 or a company within the meaning of [section 2](105-companies-act-1993.md#DLM319576) of the Companies Act 1993, as the case may be, includes—
+- (a) a company within the meaning of [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993, includes—
   - (i) any person occupying the position of director of the company by whatever name called; and
   - (ii) a person in accordance with whose directions or instructions a person referred to in subparagraph (i) may be required or is accustomed to act; and
   - (iii) a person in accordance with whose directions or instructions the board of the company may be required or is accustomed to act:
@@ -74,7 +69,7 @@ but does not include a receiver
 
 **inventory** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
 
-**liquidator** means a liquidator appointed under Part 6 of the Companies Act 1955 or under [Part 16](105-companies-act-1993.md#DLM321666) of the Companies Act 1993, as the case may be; and **liquidation** has a corresponding meaning
+**liquidator** means a liquidator appointed under [Part 16](105-companies-act-1993.md#DLM321666) of the Companies Act 1993; and **liquidation** has a corresponding meaning
 
 **local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -118,7 +113,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 
 **Registrar**, in relation to—
 
-- (a) a company, has the same meaning as in section 2 of the Companies Act 1955 or [section 2](105-companies-act-1993.md#DLM319576) of the Companies Act 1993, as the case may be:
+- (a) a company, has the same meaning as in [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993:
 - (b) a society registered under the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405), means the Registrar of Industrial and Provident Societies:
 - (c) a society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), means the Registrar of Incorporated Societies:
 - (d) a friendly society or a credit union registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), means the Registrar of Friendly Societies and Credit Unions:
@@ -133,7 +128,10 @@ whether or not the person appointed is empowered to sell any of the property in 
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **account receivable**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) **company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) **director** paragraph (a): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **inventory**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) **liquidator**: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **local authority**: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **new value**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) **Official Assignee**: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
@@ -141,6 +139,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 - Section 2(1) **proceeds**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) **purchase money security interest**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) **receiver** paragraph (c): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 2(1) **Registrar** paragraph (a): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **security agreement**: added, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) **security interest**: added, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 
@@ -208,7 +207,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 - (g) a person in respect of whom an order has been made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
 - (h) a person in respect of whom an order has been made under [section 286(5)](105-companies-act-1993.md#DLM321964) of the Companies Act 1993:
 - (i) a person in respect of whom an order has been made under [section 37(6)](#DLM327767):
-- (ia) a person who would, but for the repeal of section 188A or section 189 or section 189A of the Companies Act 1955, be prohibited from being a director or promoter of, or being concerned in the management of, a company within the meaning of that Act:
+- (ia) *\[Repealed\]*
 - (j) *\[Repealed\]*
 - (k) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
 - (l) a person who is prohibited under [section 299(1)(b)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
@@ -220,7 +219,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1)(ia): inserted, on 1 July 1994, by section 3(1) of the Receiverships Amendment Act 1994 (1994 No 14).
+- Section 5(1)(ia): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 5(1)(j): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 5(1)(k): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 5(1)(l): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
@@ -362,13 +361,21 @@ commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (1) A receiver may execute in the name and on behalf of the grantor all documents necessary or incidental to the exercise of the receiver's powers.
 
-(2) A document signed on behalf of a grantor that is a company within the meaning of section 2 of the Companies Act 1955 by a receiver shall be deemed to have been properly executed for the purposes of section 42 of that Act.
+(2) *\[Repealed\]*
 
-(3) A document signed on behalf of a grantor that is a company within the meaning of [section 2](105-companies-act-1993.md#DLM319576) of the Companies Act 1993 by a receiver shall be deemed to have been properly executed for the purposes of [section 180](105-companies-act-1993.md#DLM320845) of that Act.
+(3) A document signed on behalf of a grantor that is a company within the meaning of [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993 by a receiver is deemed to have been properly executed for the purposes of [section 180](105-companies-act-1993.md#DLM320845) of the Companies Act 1993.
 
-(4) Notwithstanding any other enactment or rule of law, or any memorandum or articles of association or other document defining the constitution of a grantor that is a body corporate, where the instrument under which a receiver is appointed empowers the receiver to execute documents and to use the grantor's common seal for that purpose, the receiver may execute the documents in the name and on behalf of the grantor by affixing the grantor's common seal to the documents and attesting the affixing of the common seal.
+(4) Despite any other enactment or rule of law, or any document defining the constitution of a grantor that is a body corporate, if the instrument under which a receiver is appointed empowers the receiver to execute documents (and, if the grantor has a common seal, to use the grantor's common seal for that purpose), the receiver may execute the documents in the name and on behalf of the grantor (and, if the grantor has a common seal, the receiver may affix the common seal to the documents and attest to the affixing of the common seal).
 
 (5) A document executed in the manner prescribed by subsection (4) is deemed to have been properly executed by the grantor.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 13(3): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 13(4): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
 
 <a id="DLM327720"></a>
 
@@ -587,7 +594,7 @@ A person to whom a report must be sent in accordance with [section 26](#DLM32773
 
 (1) A receiver of a grantor that is a company and who considers that the grantor or any director of the grantor has committed an offence that is material to the receivership against—
 
-- (a) the Companies Act 1955; or
+- (a) *\[Repealed\]*
 - (aa) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
 - (b) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
 - (c) the [Companies Act 1993](105-companies-act-1993.md#DLM319569); or
@@ -604,6 +611,7 @@ must report that fact to the Registrar.
 
 - Section 28: substituted, on 1 July 1994, by section 4 of the Receiverships Amendment Act 1994 (1994 No 14).
 - Section 28(1): amended, on 1 May 2002, by [section 4(1)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 28(1)(a): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 28(1)(aa): inserted, on 1 May 2002, by [section 4(2)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 28(1A): inserted, on 1 May 2002, by [section 4(3)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 28(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -663,7 +671,7 @@ must report that fact to the Registrar.
   - (ii) if notice of the termination of that employee's employment is lawfully given to the employee within 14 days after the date of appointment of the receiver or by any later date to which the period for giving notice is extended under [section 32(3)](#DLM327758) of the Receiverships Act 1993, on the day on which the contract of employment is terminated:
 - (e) the reference to before, or because of, the commencement of the liquidation in [clause 1(2)(b) and (c)](105-companies-act-1993.md#DLM323546) is to be read as a reference to before the expiry of 14 days after the date of appointment of the receiver, or because notice of the termination of that employee's employment is lawfully given to the employee within 14 days after the date of appointment of the receiver or by any later date to which the period for giving notice is extended under [section 32(3)](#DLM327758) of the Receiverships Act 1993.
 
-(4) Nothing in this section applies in relation to a grantor in respect of whose property a receiver was appointed before the commencement of this Act and the provisions of section 101 of the Companies Act 1955 shall continue to apply in relation to that grantor notwithstanding the repeal of that section by this Act.
+(4) *\[Repealed\]*
 
 (5) The provisions of this section, as in force immediately before the commencement of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), continue to apply in respect of a company whose property was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
 
@@ -677,6 +685,7 @@ must report that fact to the Registrar.
 - Section 30(2B): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 30(3)(d): added, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(3)(e): added, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(4): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 30(5): added, on 1 May 2002, by [section 5(3)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) of the Receiverships Amendment Act 2001 (2001 No 24).
 
 </details>
@@ -1382,50 +1391,23 @@ Copies of the documents required by [sections 8(3)](#DLM327714), [11(4)](#DLM327
 
 1974 No 123 [s 122ZM(2)(t)](../1974/66-local-government-act-1974.md#DLM418725)
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Receiverships Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Receiverships Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
