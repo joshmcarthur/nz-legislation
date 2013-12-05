@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 1 November 2007
 
@@ -8364,7 +8364,7 @@ employment income , exempt income , foreign-sourced amount , income , transition
 
 - (a) an overseas pension, to the extent of sums subtracted under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, by the department currently responsible for administering that Act, from—
   - (i) a monetary benefit paid under that Act; or
-  - (ii) a monetary benefit, other than New Zealand superannuation or a veteran’s pension, paid under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md):
+  - (ii) a monetary benefit, other than New Zealand superannuation or a veteran’s pension, paid under the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990:
 - (b) an overseas pension to the extent to which it is subject to an arrangement under [section 70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
 
 amount , exempt income , New Zealand superannuation , overseas pension , pay , portable New Zealand superannuation , portable veteran’s pension , veteran’s pension
@@ -8374,6 +8374,7 @@ amount , exempt income , New Zealand superannuation , overseas pension , pay , p
 <details><summary>Amendment history</summary>
 
 - Section CW 28(2)(a)(i): amended, on 17 July 2013, by [section 15(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 28(2)(a)(ii): amended, on 5 December 2013, by [section 12(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section CW 28(2)(b): amended, on 17 July 2013, by [section 15(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 28 list of defined terms **income-tested benefit**: repealed, on 17 July 2013, by [section 15(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
@@ -42459,7 +42460,7 @@ the surety or any person with whom the surety was, during the term of the securi
   - (iii) of a kind that is declared by the Governor-General by Order in Council to be a social assistance suspensory loan; and
 - (d) a financial arrangement is deemed to be remitted where—
   - (i) the issuer has been discharged from making all remaining payments under that financial arrangement without fully adequate consideration; or
-  - (ii) the issuer has been released from making all remaining payments under that financial arrangement by the operation of the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) or the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the laws of any country or territory other than New Zealand, or by any deed or agreement of composition with its creditors; or
+  - (ii) the issuer has been released from making all remaining payments under that financial arrangement by the operation of the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) or the laws of any country or territory other than New Zealand, or by any deed or agreement of composition with its creditors; or
   - (iii) all of the remaining payments under the financial arrangement have become irrecoverable or unenforceable by action through the lapse of time; or
   - (iv) the financial arrangement is a debt that is sold at a discount to a person associated with the debtor under the circumstances described in [section EZ 41](#DLM1516128); and
 - (e) where a person ceases to be a New Zealand resident any financial arrangement in relation to which that person is an issuer or a holder is deemed, in relation to the person, to have been transferred for its market value at that date.
@@ -42469,6 +42470,7 @@ the surety or any person with whom the surety was, during the term of the securi
 <details><summary>Amendment history</summary>
 
 - Section EZ 38(6)(a)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 197(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178530) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 38(8)(d)(ii): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -48900,7 +48902,7 @@ amalgamated company , amalgamating company , amalgamation , amalgamation rules ,
 
 **Amalgamated company assuming rights, obligations, and liabilities**
 
-(2) For the tax year corresponding to the income year of amalgamation and all earlier tax years, the amalgamated company, under section 209G of the Companies Act 1955 or [section 225](../1993/105-companies-act-1993.md#DLM321155) of the Companies Act 1993, or under this section in the case of an amalgamation of building societies,—
+(2) For the tax year corresponding to the income year of amalgamation and all earlier tax years, the amalgamated company, under [section 225](../1993/105-companies-act-1993.md#DLM321155) of the Companies Act 1993, or under this section in the case of an amalgamation of building societies,—
 
 - (a) must comply with the obligations of the amalgamating company under the Inland Revenue Acts; and
 - (b) must meet the liabilities of the amalgamating company under the Inland Revenue Acts; and
@@ -48916,6 +48918,7 @@ amalgamated company , amalgamating company , amalgamation , amalgamation rules ,
 
 <details><summary>Amendment history</summary>
 
+- Section FO 4(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section FO 4(2): amended (with effect on 30 September 2010), on 29 August 2011, by [section 47](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945118) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -67267,7 +67270,7 @@ amount , benchmark dividend , company , imputation credit , maximum permitted ra
 (1) The payment of a supplementary dividend on only some shares in a class of shares does not constitute a breach of—
 
 - (a) [section 53](../1993/105-companies-act-1993.md#DLM320173) of the Companies Act 1993; or
-- (b) the company’s constitution or its articles of association, unless the provision expressly refers to this subsection; or
+- (b) the company’s constitution, unless the provision expressly refers to this subsection; or
 - (c) any other provision.
 
 **Trusts**
@@ -67277,6 +67280,12 @@ amount , benchmark dividend , company , imputation credit , maximum permitted ra
 beneficiary income , company , distribution , dividend , pay , share , supplementary dividend , trustee
 
 2004 No 35 s [LE 2(11), (12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section LP 6(1)(b): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
 
 ### Supplementary dividend holding companies
 
@@ -93517,13 +93526,13 @@ In this Act, unless the context requires otherwise,—
 
 - (a) [section 26(2)(a)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001, or under section 26(2)(b) where the superannuitant is residing in a country to which section 26(1)(a) of that Act applies; or
 - (b) [section 31](../2001/84-new-zealand-superannuation-act-2001.md#DLM114270) of the New Zealand Superannuation and Retirement Income Act 2001; or
-- (c) [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990
+- (c) [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
 
 **portable veteran’s pension** means a veteran's pension paid or payable overseas under—
 
 - (a) [section 74J(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, or under section 74J(2)(b) where the pensioner is residing in a country to which section 74J(1)(a) of that Act applies; or
 - (b) [section 74O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
-- (c) [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990
+- (c) [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
 
 **portfolio allocation period**
 
@@ -95557,7 +95566,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **policyholder net loss**: repealed, on 1 July 2010, by [section 557(153)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **policyholder unvested liabilities**: inserted, on 1 July 2010, by [section 118(19)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **portable New Zealand superannuation**: substituted, on 5 January 2010, by [section 118(20)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **portable New Zealand superannuation** paragraph (c): amended, on 5 December 2013, by [section 12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section YA 1 **portable veteran's pension**: substituted, on 5 January 2010, by [section 118(20)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **portable veteran's pension** paragraph (c): amended, on 5 December 2013, by [section 12(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section YA 1 **portfolio allocation period**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **portfolio calculation period**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **portfolio class fraction**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -119427,6 +119438,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205)
 
