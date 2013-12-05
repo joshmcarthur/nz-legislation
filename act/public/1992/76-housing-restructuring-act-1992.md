@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Housing Restructuring and Tenancy Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2013
+**Version as at:** 5 December 2013
 
 **Former title:** Housing Restructuring Act 1992
 
@@ -118,9 +118,7 @@ An Act to—
 
 **State housing liabilities** means all liabilities of the Crown relating to State housing land within the meaning of [section 2(1)](../1955/51-housing-act-1955.md#DLM291045) of the Housing Act 1955
 
-**statement of corporate intent** means the current statement of corporate intent for the company prepared pursuant to [section 15](#DLM269609)
-
-**subsidiary** has the same meaning as in section 158 of the Companies Act 1955.
+**statement of corporate intent** means the current statement of corporate intent for the company prepared pursuant to [section 15](#DLM269609).
 
 (2) In this Act, a reference to **transfer**, **authorise**, or **grant** includes entering into an agreement to transfer, authorise, or grant, as the case may be.
 
@@ -137,6 +135,7 @@ An Act to—
 - Section 2(1) **responsible Minister**: repealed, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2(1) **rules**: repealed, on 28 November 2013, by [section 4(2)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **shareholding Ministers**: repealed, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) **subsidiary**: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(4): inserted, on 28 November 2013, by [section 4(3)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
@@ -702,11 +701,11 @@ The enactments specified in the [Schedule](#DLM269896) are hereby amended in the
 
 ## Part 5 Income-related rents, housing eligibility, and other matters
 
-2016-04-14
+2014-04-14
 
 [Housing Restructuring and Tenancy Matters Act 1992](#DLM269427)
 
-Part 5 is repealed on the date that Part 7 comes into force (see section 22 of 2013 No 97)
+Part 5 is repealed on the date that Part 7 comes into force (14 April 2014 by SR 2013/480). See section 22 of 2013 No 97.
 
 <details><summary>Amendment history</summary>
 
@@ -1206,11 +1205,11 @@ For the purposes of [section 54](#DLM269846) and [Schedule 3](#DLM270335),—
 
 (3) Every person who is a prospective tenant must promptly advise HNZ of any change in the circumstances of the person or the person's spouse or partner likely to result in the person not or no longer being eligible to be allocated HNZ housing or allocated, assigned, or let any particular HNZ housing.
 
-2016-04-14
+2014-04-14
 
 [Housing Restructuring and Tenancy Matters Act 1992](#DLM269427)
 
-Section 56(2) — If Part 7 is brought into force by OIC and section 56(2) is not in force before this date, then section 56(2) expires and is repealed on the date that Part 7 came into force by OIC (See 2013 No 97, section 2(2)).
+Section 56(2) — Part 7 is brought into force on 14 April 2014 by SR 2013/480. If section 56(2) is not in force before this date, then section 56(2) expires and is repealed on that date (See 2013 No 97, section 2(2)).
 
 <details><summary>Amendment history</summary>
 
@@ -2271,7 +2270,7 @@ The Governor-General may, from time to time, by Order in Council made on the rec
 
 - (a) for the purposes of section 133,—
   - (i) establishing a body to dispose of appeals under that section, prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
-  - (ii) providing that such appeals are to be made to the Social Security Appeal Authority established by the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) as if they were appeals against decisions or determinations under that Act, and providing that [sections 12J to 12N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [section 120A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [sections 12P to 12S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act apply, with or without modification, to the hearing and disposal of appeals; or
+  - (ii) providing that such appeals are to be made to the Social Security Appeal Authority established by the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) as if they were appeals against decisions or determinations under that Act, and providing that [sections 12J to 12N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [section 12OA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [sections 12P to 12S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act apply, with or without modification, to the hearing and disposal of appeals; or
   - (iii) providing, if the agency is not the Ministry, that such appeals are to be made to a District Court, and providing that the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals; or
 - (b) providing for any other matters contemplated by the provisions of this Part (other than sections 107 to 113), necessary for their administration, or necessary for giving them full effect.
 
@@ -3075,6 +3074,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 [Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602) (2013 No 97)
 
