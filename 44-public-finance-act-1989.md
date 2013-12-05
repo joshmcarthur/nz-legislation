@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 26 July 1989
 
@@ -148,7 +148,7 @@ Title
 
 **commitment** means future expenses and liabilities to be incurred on contracts that have been entered into at balance date
 
-**company** means a company within the meaning of the Companies Act 1955, or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be
+**company** means a company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
 **Crown** or **the Sovereign**—
 
@@ -324,7 +324,7 @@ Title
 - (a) the Speaker of the House of Representatives; or
 - (b) on the dissolution or expiration of Parliament until the first meeting of the new Parliament, the person holding the office of Speaker of the House of Representatives at the time of the dissolution or expiration, or, if there was at that time a vacancy in the office of Speaker of the House of Representatives or if the person holding that office at that time dies, the person holding the office of Deputy Speaker at the time of the dissolution or expiration
 
-**subsidiary** has the same meaning as in sections 158 and 158A of the Companies Act 1955 or [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993, as the case may require
+**subsidiary** has the same meaning as in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
 **Supplementary Estimates** means a statement in any form that—
 
@@ -381,6 +381,7 @@ Title
 - Section 2(1) **carrying amount**: inserted, on 25 January 2005, by [section 5(4)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **category**: inserted, on 18 July 2013, by [section 5(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **chief executive** paragraph (aa): inserted, on 18 July 2013, by [section 5(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **contingent liability**: repealed, on 25 January 2005, by [section 5(5)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **cost**: repealed, on 25 January 2005, by [section 5(5)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Crown** or **Her Majesty**: repealed, on 25 January 2005, by [section 5(6)(a)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -433,6 +434,7 @@ Title
 - Section 2(1) **responsible Minister**: replaced, on 18 July 2013, by [section 5(8)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Schedule 4 organisation**: inserted, on 18 July 2013, by [section 5(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Schedule 4A company**: inserted, on 18 July 2013, by [section 5(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **subsidiary**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **Supplementary Estimates**: substituted, on 25 January 2005, by [section 5(25)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **trading revenue**: repealed, on 25 January 2005, by [section 5(26)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **type**: inserted, on 25 January 2005, by [section 5(27)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -5618,6 +5620,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Game Animal Council Act 2013 (2013 No 98): [section 41(1)](../2013/98-game-animal-council-act-2013.md#DLM4105502)
 
