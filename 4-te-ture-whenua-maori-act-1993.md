@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 5 December 2013
 
 **Other title:** Maori Land Act 1993
 
@@ -6539,13 +6539,19 @@ and the court, on being satisfied that sufficient cause has been shown, may remo
 
 (4) The 2 members of the committee of management shall sign the instrument to which the seal is affixed.
 
-(5) The provisions of section 42 of the Companies Act 1955 as to the form of contracts shall apply to a Maori incorporation as if the incorporation were a limited liability company duly incorporated under the provisions of that Act.
+(5) The provisions of [section 180](105-companies-act-1993.md#DLM320845) of the Companies Act 1993 as to the method of contracting apply to a Maori incorporation as if the incorporation were a limited liability company duly incorporated under the provisions of that Act.
 
 (6) The committee of management of a Maori incorporation shall comply with the terms and conditions of any resolution relating to the powers and functions of the incorporation passed at a general meeting of the shareholders of the incorporation.
 
 (7) No loan shall be granted by a Maori incorporation to any person who is a member of its committee of management.
 
 1967 No 124 ss 42(2), (3), 46(5), 48(3), 57(1), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 270(5): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
 
 <a id="DLM292502"></a>
 
@@ -8930,7 +8936,7 @@ Except as provided in subsection (4) of [section 10](../1955/38-maori-reserved-l
 
 *Amendment(s) incorporated in the Act(s)*.
 
-**Te Ture Whenua Maori Amendment Act 2006**
+**Te Ture Whenua Maori Amendment Act 2006<br>Maori Land Amendment Act 2006**
 
 2006-12-12
 
@@ -8994,7 +9000,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Te Ture Whenua Maori Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of Te Ture Whenua Maori Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -9005,6 +9011,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
