@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 18 December 1986
 
@@ -50,12 +50,7 @@ In this Act, unless the context otherwise requires,—
 - (a) in relation to a State enterprise that is a company, the board of directors of the State enterprise:
 - (b) in relation to a State enterprise that is not a company, the persons occupying the positions in or in relation to the State enterprise that are comparable with those of the board of directors of a company
 
-**company** means—
-
-- (a) a company formed and registered under the Companies Act 1955 or an existing company within the meaning of that Act; or
-- (b) a company formed and registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569),—
-
-as the case may be
+**company** has the same meaning as in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
 **Crown** means Her Majesty the Queen in right of New Zealand
 
@@ -67,10 +62,10 @@ as the case may be
 
 **responsible Minister**, in relation to a State enterprise, means the Minister for the time being responsible for that State enterprise
 
-**rules** means—
+**rules** means,—
 
-- (a) in relation to a State enterprise that is a company, the memorandum of association and articles of association or the constitution, as the case may be, of the State enterprise:
-- (b) in relation to a State enterprise that is not a company, the documents relating to the State enterprise that are comparable to the memorandum of association and articles of association or the constitution, as the case may be, of a company
+- (a) in relation to a State enterprise that is a company, the constitution of the State enterprise:
+- (b) in relation to a State enterprise that is not a company, the documents relating to the State enterprise that are comparable to the constitution of a company
 
 **share** means—
 
@@ -88,17 +83,16 @@ and **shareholder** has a corresponding meaning
 
 **statement of corporate intent**, in relation to a State enterprise, means the current statement of corporate intent for the State enterprise prepared pursuant to [section 14](#DLM98050)
 
-**subsidiary** has the same meaning as in sections 158 and 158A of the Companies Act 1955 or [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993, as the case may be.
+**subsidiary** has the same meaning as in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993.
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **company**: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2 **company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 **equity bond**: inserted (with effect on 1 April 1987), on 1 July 1987, by section 2(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 2 **rules** paragraph (a): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 2 **rules** paragraph (b): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2 **rules**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 **share** paragraph (a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 **share** paragraph (a): amended (with effect on 1 April 1987), on 1 July 1987, by section 2(2) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 2 **subsidiary**: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2 **subsidiary**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -252,7 +246,7 @@ Nothing in this Act shall permit the Crown to act in a manner that is inconsiste
 
 - (a) the bonds shall not confer any rights to vote at meetings of shareholders:
 - (b) the bonds shall be transferable in the manner provided by the rules:
-- (c) for the purposes of the Companies Act 1955, the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), and the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) the bonds shall be deemed to be ordinary shares, and the holder of any bonds shall be deemed to be a shareholder:
+- (c) for the purposes of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) the bonds shall be deemed to be ordinary shares, and the holder of any bonds shall be deemed to be a shareholder:
 - (d) for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)—
   - (i) the bonds shall be deemed to be ordinary shares and the holder of any bonds shall be deemed to be a shareholder:
   - (ii) every sum distributed by a company named in [Schedule 2](#DLM98602)  in any manner and under any name to a holder of bonds shall be deemed to be a **dividend** for the purposes of [subpart CD](../2007/97-income-tax-act-2007.md#DLM1512538) of the Income Tax Act 2007:
@@ -263,7 +257,7 @@ Nothing in this Act shall permit the Crown to act in a manner that is inconsiste
 
 - Section 12(1): amended (with effect on 1 April 1987), on 1 July 1987, by section 4(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
 - Section 12(2)(a): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 12(2)(c): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 12(2)(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 12(2)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 12(2)(d)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 12(2)(e): amended (with effect on 1 April 1987), on 1 July 1987, by section 4(2) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
@@ -826,16 +820,15 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 (1) Notwithstanding anything in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or any other enactment or rule of law, a company in which all the shares are applied for by Ministers may be registered under the Companies Act 1993 with a name specified in [Schedule 2](#DLM98602) of this Act (not being a name specified in that schedule before the commencement of the Companies Act 1993); and [sections 20](../1993/105-companies-act-1993.md#DLM320123), [21](../1993/105-companies-act-1993.md#DLM320124), [22](../1993/105-companies-act-1993.md#DLM320125), [23(1) and (2)](../1993/105-companies-act-1993.md#DLM320127), and [24](../1993/105-companies-act-1993.md#DLM320128) of that Act shall not apply to any such company.
 
-(2) In the application of the Companies Act 1955 to a company named in [Schedule 2](#DLM98602) of this Act, the following provisions of that Act shall be construed as if references therein to 7 members were references to 2 members:
+(2) *\[Repealed\]*
 
-- (a) section 41, as to carrying on business when the number of members is reduced below the legal minimum:
-- (b) section 211(4)(c), as to the appointment of a liquidator in the case of a company that is not a private company.
-
-(3) Nothing in sections 31, 32, 32A(1), and 32B of the Companies Act 1955 shall apply to a State enterprise.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 30: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 30(2): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 30(3): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -845,10 +838,7 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 (1) Subject to subsection (2), the Governor-General may from time to time, by Order in Council made on the recommendation of the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act, amend any enactment by omitting from it the name of any State enterprise and substituting some other name.
 
-(2) The Minister shall not recommend the making of an order under subsection (1) in respect of a State enterprise unless satisfied that—
-
-- (a) there has been issued to it under [section 23(3)(b)](../1993/105-companies-act-1993.md#DLM320127) of the Companies Act 1993 or section 32A(2)(b) of the Companies Act 1955 a certificate of incorporation recording a change of its name to the name proposed to be substituted by the order; or
-- (b) there has been published in the *Gazette* under section 32(5) of the Companies Act 1955 a notice of the change of its name to the name proposed to be substituted by the order.
+(2) The Minister must not recommend the making of an order under subsection (1) in respect of a State enterprise unless satisfied that there has been issued to it under [section 23(3)(b)](../1993/105-companies-act-1993.md#DLM320127) of the Companies Act 1993 a certificate of incorporation recording a change of its name to the name proposed to be substituted by the order.
 
 (3) A State enterprise does not cease to be—
 
@@ -861,6 +851,7 @@ by reason only of changing its name.
 <details><summary>Amendment history</summary>
 
 - Section 30A: inserted, on 9 December 1994, by section 3 of the State-Owned Enterprises Amendment Act 1994 (1994 No 140).
+- Section 30A(2): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -2396,6 +2387,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 3](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651234)
 
