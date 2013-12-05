@@ -9,9 +9,9 @@ assent: "1966-10-19"
 
 # Airport Authorities Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 19 October 1966
 
@@ -61,7 +61,7 @@ In this Act, unless the context otherwise requires,—
 
 **airport authority** means a local authority for the time being authorised under [section 3](#DLM379882) to establish, maintain, operate, or manage an airport; and includes any person or association of persons authorised under subsection (3) of that section to exercise the powers of a local authority
 
-**airport company** means a company registered under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be, that is for the time being authorised under [section 3(3)](#DLM379882) to exercise the functions of a local authority under that section
+**airport company** means a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that is for the time being authorised under [section 3(3)](#DLM379882) to exercise the functions of a local authority under that section
 
 **charge** includes a fee or due and also includes rent payable under any lease
 
@@ -105,6 +105,7 @@ but does not include the provision of any space for retail activities
 - Section 2 **aircraft and freight activities**: inserted, on 26 November 1997, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 2 **airfield activities**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 2 **airport company**: replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2 **airport company**: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 **charge**: inserted, on 26 November 1998, by [section 2](../1997/90-airport-authorities-amendment-act-1997.md#DLM417060) of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 2 **debt security**: inserted, on 18 December 1986, by section 2 of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 2 **equity security**: inserted, on 18 December 1986, by section 2 of the Airport Authorities Amendment Act 1986 (1986 No 128).
@@ -262,13 +263,15 @@ Every airport company shall, whenever requested to do so by any person, disclose
 
 <a id="DLM380007"></a>
 
-#### 3C Powers of airport companies under Companies Acts not affected
+#### 3C Powers of airport companies under Companies Act 1993 not affected
 
-Except as provided in [section 3BA](#DLM380005), nothing in this Act shall be construed as limiting or affecting the powers, rights, authorities, duties, and obligations that an airport company has under the Companies Act 1955 or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+Except as provided in [section 3BA](#DLM380005), nothing in this Act shall be construed as limiting or affecting the powers, rights, authorities, duties, and obligations that an airport company has under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 <details><summary>Amendment history</summary>
 
 - Section 3C: replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 3C heading: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 3C: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 3C: amended, on 1 July 2000, by [section 6](../1996/93-airport-authorities-amendment-act-1996.md#DLM403222) of the Airport Authorities Amendment Act 1996 (1996 No 93).
 
 </details>
@@ -277,31 +280,13 @@ Except as provided in [section 3BA](#DLM380005), nothing in this Act shall be co
 
 #### 3CA Application of Companies Act 1955 to airport companies
 
-(1) Notwithstanding the Companies Act 1955, but subject to subsection (3), an airport company may be reconstituted as if the reference to the figure “7” in section 13(1) of the Companies Act 1955 were a reference to the figure “2”.
-
-(2) In the application of the Companies Act 1955 to an airport company, the following provisions of the Companies Act 1955 shall, subject to subsection (3), be construed as if references therein to 7 members were references to 2 members:
-
-- (a) section 41, as to carrying on business when the number of members is reduced below a legal minimum:
-- (b) section 211(4)(c), as to the appointment of a liquidator by the court when, in the case of a company that is not a private company, the number of members is reduced below the legal minimum.
-- (c) *\[Repealed\]*
-
-(3) Subsections (1) and (2) shall have effect only if all equity securities in the airport company are held by—
-
-- (a) a Minister of the Crown or his or her nominee; or
-- (b) a local authority or its nominee; or
-- (c) any combination of persons referred to in paragraphs (a) and (b),—
-
-and shall cease to have effect upon the transfer of any equity securities in the airport company to any other person.
-
 <details><summary>Amendment history</summary>
 
-- Section 3CA: inserted, on 10 August 1992, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 3CA(1): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 3CA(2)(b): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 3CA(2)(c): repealed, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 3CA(3)(b): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 3CA: repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM380017"></a>
 
@@ -585,7 +570,7 @@ provided that an airport authority which is an airport company shall not have th
 
 - (a) the company (as defined in [section 2](../1987/195-auckland-airport-act-1987.md#DLM125376) of the Auckland Airport Act 1987) that operates Auckland International Airport (including any subsidiary of, or successor to, that company that operates all or part of the airport):
 - (b) the company (as defined in [section 2](../1990/56-wellington-airport-act-1990.md#DLM211896) of the Wellington Airport Act 1990) that operates Wellington International Airport (including any subsidiary of, or successor to, that company that operates all or part of the airport):
-- (c) the airport company (as defined in [section 2](#DLM379829) of the Airport Authorities Act 1966) that operates Christchurch International Airport (including any subsidiary of, or successor to, that company that operates all or part of the airport).
+- (c) the airport company (as defined in [section 2](#DLM379829) of this Act) that operates Christchurch International Airport (including any subsidiary of, or successor to, that company that operates all or part of the airport).
 
 (1AAB) After the end of that day, this section does not apply to that company, and references in this section to every airport company are references to every company other than that company.
 
@@ -720,6 +705,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
