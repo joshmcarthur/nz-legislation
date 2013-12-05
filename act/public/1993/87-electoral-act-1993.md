@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 17 August 1993
 
@@ -4731,9 +4731,13 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 
 #### 127A Deposit by party secretary
 
-(1) If a secretary of a political party submits a list under [section 127](#DLM309429), he or she must lodge with the Electoral Commission, no later than noon on nomination day, a deposit of $1,000 (inclusive of goods and services tax).
+(1) If a secretary of a political party submits a list under [section 127](#DLM309429), he or she must pay to the Electoral Commission, no later than noon on nomination day, a deposit of $1,000 (inclusive of goods and services tax).
 
-(2) The deposit must be in the form of a bank draft or bank cheque.
+(2) The deposit must be paid by—
+
+- (a) direct credit to a bank account nominated by the Electoral Commission; or
+- (b) bank cheque; or
+- (c) bank draft.
 
 (3) The deposit is forfeit and must be paid into a Crown Bank Account if the party neither—
 
@@ -4753,7 +4757,9 @@ Whenever Parliament is dissolved or expires, the Governor-General must, not late
 <details><summary>Amendment history</summary>
 
 - Section 127A: inserted, on 28 February 2002, by [section 46](../2002/1-electoral-amendment-act-2002.md#DLM130294) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 127A(1): amended, on 5 December 2013, by [section 4(1)](../2013/115-electoral-amendment-act-2013.md#DLM5621807) of the Electoral Amendment Act 2013 (2013 No 115).
 - Section 127A(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 127A(2): replaced, on 5 December 2013, by [section 4(2)](../2013/115-electoral-amendment-act-2013.md#DLM5621807) of the Electoral Amendment Act 2013 (2013 No 115).
 - Section 127A(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 127A(4)(a): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
 - Section 127A(4)(b): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
@@ -5367,9 +5373,13 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 #### 146F Deposit payable in respect of bulk nomination schedule
 
-(1) If a secretary of a party lodges a bulk nomination schedule under [section 146D](#DLM309613), he or she must lodge with the Electoral Commission, by noon on the day before nomination day, a deposit of $300 (inclusive of goods and services tax) for every constituency candidate nominated in the bulk nomination schedule.
+(1) If a secretary of a party lodges a bulk nomination schedule under [section 146D](#DLM309613), he or she must pay to the Electoral Commission, by noon on the day before nomination day, a deposit of $300 (inclusive of goods and services tax) for every constituency candidate nominated in the bulk nomination schedule.
 
-(2) The deposit must be in the form of 1 bank draft, or 1 bank cheque, for the total amount payable under subsection (1).
+(2) The deposit must be paid in 1 lump sum by—
+
+- (a) direct credit to a bank account nominated by the Electoral Commission; or
+- (b) bank cheque; or
+- (c) bank draft.
 
 (3) If an unsuccessful constituency candidate nominated in a bulk nomination schedule receives in total less than 5% of the total number of votes received by constituency candidates in the district for which the unsuccessful candidate was nominated, the amount of the deposit paid under subsection (1) in respect of that unsuccessful candidate is forfeit and must be paid into a Crown Bank Account.
 
@@ -5378,7 +5388,9 @@ Immediately after receiving a writ requiring an election to be held in a distric
 <details><summary>Amendment history</summary>
 
 - Section 146F: inserted, on 28 February 2002, by [section 57](../2002/1-electoral-amendment-act-2002.md#DLM130611) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 146F(1): amended, on 5 December 2013, by [section 5(1)](../2013/115-electoral-amendment-act-2013.md#DLM5621808) of the Electoral Amendment Act 2013 (2013 No 115).
 - Section 146F(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 146F(2): replaced, on 5 December 2013, by [section 5(2)](../2013/115-electoral-amendment-act-2013.md#DLM5621808) of the Electoral Amendment Act 2013 (2013 No 115).
 - Section 146F(3): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 146F(4): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 146F(4): amended, on 1 March 2009, by [section 14](../2009/1-electoral-amendment-act-2009.md#DLM1833696) of the Electoral Amendment Act 2009 (2009 No 1).
@@ -13460,6 +13472,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electoral Amendment Act 2013](../2013/115-electoral-amendment-act-2013.md#DLM5621800) (2013 No 115)
 
 Electoral (Expenditure Limit) Order 2013 (SR 2013/136): [clauses 3–6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md)
 
