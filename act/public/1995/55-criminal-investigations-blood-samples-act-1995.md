@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -308,7 +308,7 @@ This Act binds the Crown.
 
 #### 4A Detained under sentence of imprisonment
 
-(1) For the purposes of [section 4](#DLM369021) and [Part 3](#DLM369243), a person is **detained under a sentence of imprisonment** if he or she has been convicted of a relevant offence and in relation to that offence he or she is detained under a sentence of imprisonment—
+(1) For the purposes of [section 4](#DLM369021) and [Part 3](#DLM369243), a person is **detained under a sentence of imprisonment** if he or she has been convicted of an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule and in relation to that offence he or she is detained under a sentence of imprisonment—
 
 - (a) in a prison; or
 - (b) in a residence administered by the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
@@ -322,12 +322,12 @@ This Act binds the Crown.
 
 (2) To avoid doubt, a person is detained under a sentence of imprisonment under subsection (1) if he or she is detained in any manner described in that subsection,—
 
-- (a) under cumulative sentences of imprisonment (treated as 1 term under [section 92(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985) or a notional single sentence (as that term is defined under [section 4(1)](../2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002), a sentence of imprisonment within which, or a component of which, is for a relevant offence, whether or not he or she has—
-  - (i) reached the start date of the sentence or component that relates to the relevant offence; or
-  - (ii) passed the release date of the sentence or component that relates to the relevant offence; or
-- (b) under a concurrent sentence of imprisonment imposed on him or her before he or she was released from an earlier sentence of imprisonment imposed for a relevant offence.
+- (a) under cumulative sentences of imprisonment (treated as 1 term under [section 92(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985) or a notional single sentence (as that term is defined under [section 4(1)](../2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002), a sentence of imprisonment within which, or a component of which, is for an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule, whether or not he or she has—
+  - (i) reached the start date of the sentence or component that relates to the offence; or
+  - (ii) passed the release date of the sentence or component that relates to the offence; or
+- (b) under a concurrent sentence of imprisonment imposed on him or her before he or she was released from an earlier sentence of imprisonment imposed for an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule.
 
-(3) To avoid doubt, a person is not detained under a sentence of imprisonment under subsection (1) if he or she has been convicted of a relevant offence and in relation to that offence he or she is—
+(3) To avoid doubt, a person is not detained under a sentence of imprisonment under subsection (1) if he or she has been convicted of an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule and in relation to that offence he or she is—
 
 - (a) serving a sentence of imprisonment by way of home detention; or
 - (ab) subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002
@@ -336,9 +336,15 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 15 April 2004, by [section 8](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221483) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 4A(1): amended, on 5 December 2013, by [section 4(1)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621207) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 4A(1)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4A(1)(c): substituted, on 1 September 2004, by [section 50(3)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224533) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4A(1)(d): added, on 1 September 2004, by [section 50(3)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224533) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 4A(2)(a): amended, on 5 December 2013, by [section 4(2)(a)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621207) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 4A(2)(a)(i): amended, on 5 December 2013, by [section 4(2)(b)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621207) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 4A(2)(a)(ii): amended, on 5 December 2013, by [section 4(2)(b)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621207) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 4A(2)(b): amended, on 5 December 2013, by [section 4(3)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621207) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 4A(3): amended, on 5 December 2013, by [section 4(4)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621207) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 4A(3)(ab): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4A(3)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
@@ -1395,16 +1401,23 @@ There may be maintained (whether in computerised form or otherwise), by or on be
 
 #### 24P Information that may be kept on Part 2B temporary databank
 
-A DNA profile derived from a bodily sample taken under this Part may be stored on a Part 2B temporary databank only if—
+(1) A DNA profile derived from a bodily sample taken under this Part may be stored on a Part 2B temporary databank only if—
 
-- (a) the person from whom the bodily sample was taken has been charged with the triggering offence, or a related relevant offence; and
+- (a) the person from whom the bodily sample was taken has been charged with the triggering offence, or a related offence; and
 - (b) circumstances have not yet arisen where—
   - (i) records of the DNA profile must be destroyed under [section 60A](#DLM3220357); or
   - (ii) the DNA profile may be stored on a DNA profile databank under [section 26(ab) or (ac)](#DLM369247).
 
+(2) In this section, **related offence** means—
+
+- (a) a related imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule, if the bodily sample was taken under [section 24J](#DLM3219801); or
+- (b) a related relevant offence, if the bodily sample was taken under [section 24K](#DLM3219802).
+
 <details><summary>Amendment history</summary>
 
 - Section 24P: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 24P(1)(a): amended, on 5 December 2013, by [section 5(1)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621208) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 24P(2): inserted, on 5 December 2013, by [section 5(2)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621208) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 
 </details>
 
@@ -1827,7 +1840,7 @@ A databank request made to any person may be made in conjunction with a suspect 
 
 are destroyed as soon as practicable.
 
-(2) Nothing in subsection (1) applies in respect of any bodily sample, or any information derived from any analysis of any bodily sample, in any case where, after the sample has been taken, the person from whom the sample was taken has been convicted of a relevant offence (unless that conviction has been quashed).
+(2) Nothing in subsection (1) applies in respect of any bodily sample, or any information derived from any analysis of any bodily sample, in any case where, after the sample has been taken, the person from whom the sample was taken has been convicted of an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule (unless that conviction has been quashed).
 
 (3) Where,—
 
@@ -1841,6 +1854,7 @@ then, notwithstanding anything in subsection (1), that bodily sample and any inf
 
 - Section 36(1): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 36(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 36(2): amended, on 5 December 2013, by [section 6](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621210) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 36(2): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 36(3): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 36(3)(b): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -2081,17 +2095,17 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 (2) If a person to whom a databank compulsion notice relates is serving a sentence of imprisonment by way of home detention or a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002, or is on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002, the place the constable who is of or above the level of position of inspector must specify under subsection (1) must be the residence at which the person is detained or is required to remain, unless the constable who is of or above the level of position of inspector is of the view that it is necessary for the person to give the sample at another place on account of the person’s state of health.
 
-(3) If a person to whom a databank compulsion notice relates is not detained under a sentence of imprisonment for the relevant offence in relation to which the notice is issued at the time the notice is served, the date specified in the notice under subsection (1)—
+(3) If a person to whom a databank compulsion notice relates is not detained under a sentence of imprisonment for the  offence in relation to which the notice is issued at the time the notice is served, the date specified in the notice under subsection (1)—
 
 - (a) must be later than the 14th day after the date on which the notice is served; and
-- (b) must be before the date 6 months after the date the person’s conviction for the relevant offence was entered.
+- (b) must be before the date 6 months after the date the person’s conviction for the offence was entered.
 
-(4) If the person to whom a databank compulsion notice relates is detained under a sentence of imprisonment for the relevant offence in relation to which the notice is issued at the time the notice is served, the date specified in the notice under subsection (1)—
+(4) If the person to whom a databank compulsion notice relates is detained under a sentence of imprisonment for the offence in relation to which the notice is issued at the time the notice is served, the date specified in the notice under subsection (1)—
 
 - (a) must be later than the 14th day after the date on which the notice is served; and
 - (b) must be before the later of the 2 following dates:
-  - (i) the date the person is released from being detained under a sentence of imprisonment for the relevant offence; or
-  - (ii) the date 6 months from the date on which the conviction for the relevant offence was entered.
+  - (i) the date the person is released from being detained under a sentence of imprisonment for the offence; or
+  - (ii) the date 6 months from the date on which the conviction for the offence was entered.
 
 <details><summary>Amendment history</summary>
 
@@ -2099,6 +2113,11 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 - Section 39C(1): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 39C(2): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 39C(2): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 39C(3): amended, on 5 December 2013, by [section 7](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621211) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 39C(3)(b): amended, on 5 December 2013, by [section 7](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621211) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 39C(4): amended, on 5 December 2013, by [section 7](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621211) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 39C(4)(b)(i): amended, on 5 December 2013, by [section 7](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621211) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 39C(4)(b)(ii): amended, on 5 December 2013, by [section 7](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621211) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 
 </details>
 
@@ -2120,9 +2139,9 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 <a id="DLM369296"></a>
 
-#### 40 Databank compulsion notice of no effect if conviction for relevant offence quashed
+#### 40 Databank compulsion notice of no effect if conviction quashed
 
-(1) A databank compulsion notice ceases to have effect if, before a bodily sample is taken pursuant to the notice, the person’s conviction for the relevant offence in relation to which the notice has been issued is quashed.
+(1) A databank compulsion notice ceases to have effect if, before a bodily sample is taken pursuant to the notice, the person’s conviction for the offence in relation to which the notice has been issued is quashed.
 
 (2) If subsection (1) applies, a constable must,—
 
@@ -2135,6 +2154,8 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 <details><summary>Amendment history</summary>
 
 - Section 40: substituted, on 15 April 2004, by [section 23](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222113) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 40 heading: amended, on 5 December 2013, by [section 8(1)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621212) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 40(1): amended, on 5 December 2013, by [section 8(2)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621212) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 40(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2156,18 +2177,18 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 (2) A databank compulsion notice hearing may only be requested on 1 or more of the following grounds:
 
 - (a) that—
-  - (i) the offence in relation to which the databank compulsion notice has been issued is not a relevant offence; or
-  - (ii) the conviction for the relevant offence in relation to which the databank compulsion notice has been issued is not a conviction to which this Part applies:
-- (b) that the conviction for the relevant offence in relation to which the databank compulsion notice has been issued—
+  - (i) the offence in relation to which the databank compulsion notice has been issued is not an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule; or
+  - (ii) the conviction for the offence in relation to which the databank compulsion notice has been issued is not a conviction to which this Part applies:
+- (b) that the conviction for the offence in relation to which the databank compulsion notice has been issued—
   - (i) was quashed before the notice was issued; or
   - (ii) was quashed after the notice was issued but before the sample was taken and the Police have not notified the person that the notice is of no effect under [section 40(2)](#DLM369296):
 - (c) that all 3 methods available for the taking of a bodily sample will cause serious harm to the person’s health on the date specified in the databank compulsion notice as the date on which the person to whom the notice relates is to attend to give a bodily sample:
 - (d) that the date specified in the databank compulsion notice as the date on which the person to whom the notice relates is to attend to give a bodily sample is a date on or before the date that is 14 days after the date on which the notice was served:
 - (e) that the date specified in the databank compulsion notice as the date on which the person to whom the notice relates is to attend to give a bodily sample is,—
-  - (i) if the person is not detained under a sentence of imprisonment for the relevant offence in relation to which the notice is issued at the time the notice is served, a date that is on or after the date 6 months after the date the person’s conviction for the relevant offence was entered; or
-  - (ii) if the person is detained under a sentence of imprisonment for the relevant offence in relation to which the notice is issued at the time the notice is served, a date that is on or after the later of the 2 following dates:
-    - (A) the date the person is to be released from being detained under a sentence of imprisonment for the relevant offence; or
-    - (B) the date 6 months after the date the person’s conviction for the relevant offence was entered:
+  - (i) if the person is not detained under a sentence of imprisonment for the offence in relation to which the notice is issued at the time the notice is served, a date that is on or after the date 6 months after the date the person’s conviction for the offence was entered; or
+  - (ii) if the person is detained under a sentence of imprisonment for the offence in relation to which the notice is issued at the time the notice is served, a date that is on or after the later of the 2 following dates:
+    - (A) the date the person is to be released from being detained under a sentence of imprisonment for the offence; or
+    - (B) the date 6 months after the date the person’s conviction for the offence was entered:
 - (f) that the person to whom the databank compulsion notice relates was not served with the notice:
 - (g) if the person in relation to whom the databank compulsion notice has been issued is under the age of 17 years,—
   - (i) that person was not served with the notice; or
@@ -2175,12 +2196,20 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 (3) If a databank compulsion notice is issued in relation to a person who is under the age of 17 years, that person’s parent or other person having the care of that person may request a hearing under any of the grounds set out in subsection (2).
 
-(4) In this section and [section 41B](#DLM369504), the **appropriate court** is the court before which the person to whom the databank compulsion notice relates was sentenced for the relevant offence, or is due to appear for sentence for the relevant offence, in relation to which the notice has been issued.
+(4) In this section and [section 41B](#DLM369504), the **appropriate court** is the court before which the person to whom the databank compulsion notice relates was sentenced for the offence, or is due to appear for sentence for the offence, in relation to which the notice has been issued.
 
 <details><summary>Amendment history</summary>
 
 - Section 41: substituted, on 15 April 2004, by [section 23](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222113) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 41(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 41(2)(a)(i): amended, on 5 December 2013, by [section 9(1)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621213) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)(a)(ii): amended, on 5 December 2013, by [section 9(2)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621213) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)(b): amended, on 5 December 2013, by [section 9(3)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621213) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)(e)(i): amended, on 5 December 2013, by [section 9(4)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621213) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)(e)(ii): amended, on 5 December 2013, by [section 9(4)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621213) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)(e)(ii)(A): amended, on 5 December 2013, by [section 9(4)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621213) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(2)(e)(ii)(B): amended, on 5 December 2013, by [section 9(4)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621213) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 41(4): amended, on 5 December 2013, by [section 9(5)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621213) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 
 </details>
 
@@ -2322,14 +2351,14 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 (1) Subsection (2) applies if,—
 
-- (a) in the case of a person who was not detained under a sentence of imprisonment in relation to the relevant offence for which a databank compulsion notice was issued at the time the databank compulsion notice was served,—
+- (a) in the case of a person who was not detained under a sentence of imprisonment in relation to the offence for which a databank compulsion notice was issued at the time the databank compulsion notice was served,—
   - (i) that person makes a request for a databank compulsion notice hearing on any of the grounds set out in [section 41(2)](#DLM369500); and
-  - (ii) before an application is made for a databank compulsion notice hearing, after an application is made but before the matter is considered by a Judge, or before consideration of the matter is complete, a date is reached that is 6 months or more since the person’s conviction for the relevant offence in relation to which the databank compulsion notice was issued was entered:
-- (b) in the case of a person who was detained under a sentence of imprisonment for the relevant offence in relation to which a databank compulsion notice was issued at the time a databank compulsion notice was served,—
+  - (ii) before an application is made for a databank compulsion notice hearing, after an application is made but before the matter is considered by a Judge, or before consideration of the matter is complete, a date is reached that is 6 months or more since the person’s conviction for the offence in relation to which the databank compulsion notice was issued was entered:
+- (b) in the case of a person who was detained under a sentence of imprisonment for the offence in relation to which a databank compulsion notice was issued at the time a databank compulsion notice was served,—
   - (i) that person makes a request for a databank compulsion notice hearing on any of the grounds set out in [section 41(2)](#DLM369500); and
   - (ii) before an application is made for a databank compulsion notice hearing, after an application is made but before the matter is considered by a Judge, or before consideration of the matter is complete, the later of the 2 following dates is reached:
-    - (A) the date of the person’s release from detention under a sentence of imprisonment for the relevant offence in relation to which the databank compulsion notice was issued; or
-    - (B) the date that is 6 months from the date on which the conviction for the relevant offence in relation to which the databank compulsion notice was issued was entered.
+    - (A) the date of the person’s release from detention under a sentence of imprisonment for the offence in relation to which the databank compulsion notice was issued; or
+    - (B) the date that is 6 months from the date on which the conviction for the offence in relation to which the databank compulsion notice was issued was entered.
 
 (2) If this subsection applies,—
 
@@ -2345,6 +2374,11 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 <details><summary>Amendment history</summary>
 
 - Section 43A: inserted, on 15 April 2004, by [section 23](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222113) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 43A(1)(a): amended, on 5 December 2013, by [section 10](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621214) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 43A(1)(a)(ii): amended, on 5 December 2013, by [section 10](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621214) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 43A(1)(b): amended, on 5 December 2013, by [section 10](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621214) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 43A(1)(b)(ii)(A): amended, on 5 December 2013, by [section 10](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621214) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 43A(1)(b)(ii)(B): amended, on 5 December 2013, by [section 10](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621214) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 
 </details>
 
@@ -2380,13 +2414,14 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 (1) If a person to whom a databank compulsion notice relates has given a bodily sample pursuant to that notice, a further databank compulsion notice must not be issued in relation to that person for the same conviction without the leave of a Judge of the appropriate court on an application from a constable who is of or above the level of position of sergeant.
 
-(2) In this section, the **appropriate court** is the court before which the person to whom the databank compulsion notice relates was sentenced for the relevant offence in relation to which the notice has been issued, or is due to appear for sentence for the relevant offence in relation to which the notice has been issued.
+(2) In this section, the **appropriate court** is the court before which the person to whom the databank compulsion notice relates was sentenced for the offence in relation to which the notice has been issued, or is due to appear for sentence for the offence in relation to which the notice has been issued.
 
 <details><summary>Amendment history</summary>
 
 - Section 44: substituted, on 15 April 2004, by [section 23](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222113) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 44(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 44(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 44(2): amended, on 5 December 2013, by [section 11](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621215) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 
 </details>
 
@@ -2490,7 +2525,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 (3) For the purposes of subsection (2), the **appropriate court** is,—
 
 - (a) in relation to a compulsion order, the court in which the compulsion order was made; and
-- (b) in relation to a databank compulsion notice, the court before which the person to whom the databank compulsion notice relates was sentenced for the relevant offence, or is due to appear for sentence for the relevant offence, in relation to which the notice has been issued.
+- (b) in relation to a databank compulsion notice, the court before which the person to whom the databank compulsion notice relates was sentenced for the offence, or is due to appear for sentence for the offence, in relation to which the notice has been issued.
 
 (4) A Judge must not direct the issue of a warrant before the date specified in a compulsion order or databank compulsion notice on which the person to whom the order or notice relates is to attend to give a bodily sample, unless the Judge is satisfied by evidence given on oath—
 
@@ -2523,6 +2558,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 - Section 45(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 45(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 45(2): amended, on 15 December 2005, by [section 5](../2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361192) of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
+- Section 45(3)(b): amended, on 5 December 2013, by [section 12](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621216) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 
 </details>
 
@@ -2627,7 +2663,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 (2) For the purposes of subsection (1), the **appropriate court** is,—
 
 - (a) in relation to a compulsion order, the court in which the compulsion order was made; and
-- (b) in relation to a databank compulsion notice, the court before which the person to whom the databank compulsion notice relates was sentenced for the relevant offence, or is due to appear for sentence for the relevant offence, in relation to which the notice has been issued.
+- (b) in relation to a databank compulsion notice, the court before which the person to whom the databank compulsion notice relates was sentenced for the offence, or is due to appear for sentence for the offence, in relation to which the notice has been issued.
 
 (3) An application may be made under this section at any time, whether before or after the date specified in the compulsion order or databank compulsion notice as the date on which the person to whom the order or notice relates is to attend to give a bodily sample.
 
@@ -2645,6 +2681,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 - Section 47: substituted, on 15 April 2004, by [section 24(1)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222135) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 47(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 47(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 47(2)(b): amended, on 5 December 2013, by [section 13](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621217) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 47(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3293,16 +3330,23 @@ is destroyed,—
 
 (3) The Commissioner must ensure that any record referred to in subsection (1)(b) and (c) is destroyed,—
 
-- (a) subject to [section 61](#DLM369802), as soon as practicable after the expiry of the period of 2 months beginning on the date on which the sample is taken, if the person is not charged with the triggering offence, or a related relevant offence, before the expiry of that period; or
+- (a) subject to [section 61](#DLM369802), as soon as practicable after the expiry of the period of 2 months beginning on the date on which the sample is taken, if the person is not charged with the triggering offence, or a related offence, before the expiry of that period; or
 - (b) if the person is charged with such an offence before the expiry of that period, as soon as practicable after the first of the following to occur:
   - (i) the charge is withdrawn; or
   - (ii) the person is acquitted of the offence.
 
 (4) Nothing in this section requires the destruction of a DNA profile that may lawfully be retained in a DNA profile databank.
 
+(5) In this section, **related offence** means—
+
+- (a) a related imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule, if the bodily sample was taken under [section 24J](#DLM3219801); or
+- (b) a related relevant offence, if the bodily sample was taken under [section 24K](#DLM3219802).
+
 <details><summary>Amendment history</summary>
 
 - Section 60A: inserted, on 6 September 2010, by [section 20](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829278) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 60A(3)(a): amended, on 5 December 2013, by [section 14(1)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621218) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
+- Section 60A(5): inserted, on 5 December 2013, by [section 14(2)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621218) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 
 </details>
 
@@ -3325,7 +3369,7 @@ is destroyed,—
 
 (3) An extension or, as the case requires, a further extension of the relevant period may be granted under this section only if the District Court Judge is satisfied—
 
-- (a) that the person from whom the bodily sample was taken has not been charged with the triggering offence, or a related relevant offence; and
+- (a) that the person from whom the bodily sample was taken has not been charged with the triggering offence, or a related offence; and
 - (b) either of the circumstances mentioned in subsection (3A) exists.
 
 (3A) The circumstances referred to in subsection (3) are—
@@ -3346,6 +3390,11 @@ commencing on the day after the day on which the relevant period (or, as the cas
 
 (5) Where an application for the extension or, as the case requires, the further extension of the relevant period is duly made before the expiry of that period (or, as the case requires, of any current extension of that period granted under this section), then, until the application is determined, the sample (in the case of a sample taken under [Part 2](#DLM369033)) and any records to which the application relates may be retained notwithstanding the expiration of that period or, as the case requires, any extension of that period.
 
+(6) In this section, **related offence** means—
+
+- (a) a related imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule, if the bodily sample was taken under [section 24J](#DLM3219801); or
+- (b) a related relevant offence, if the bodily sample was taken under [section 24K](#DLM3219802).
+
 <details><summary>Amendment history</summary>
 
 - Section 61(1): substituted, on 6 September 2010, by [section 21(1)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829280) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
@@ -3354,8 +3403,10 @@ commencing on the day after the day on which the relevant period (or, as the cas
 - Section 61(2)(a): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 61(3): substituted, on 6 September 2010, by [section 21(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829280) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 61(3): amended, on 5 December 2011, by [section 50(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301442) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(3)(a): amended, on 5 December 2013, by [section 15(1)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621220) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 61(3A): inserted, on 6 September 2010, by [section 21(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829280) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 61(5): amended, on 6 September 2010, by [section 21(3)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829280) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(6): inserted, on 5 December 2013, by [section 15(2)](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621220) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 
 </details>
 
@@ -3395,7 +3446,7 @@ commencing on the day after the day on which the relevant period (or, as the cas
 
 (4) Where—
 
-- (a) a bodily sample is taken pursuant to a databank compulsion notice issued in reliance on a person’s conviction of a relevant offence; and
+- (a) a bodily sample is taken pursuant to a databank compulsion notice issued in reliance on a person’s conviction of an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule; and
 - (b) that conviction is subsequently quashed,—
 
 the Commissioner shall ensure that—
@@ -3414,6 +3465,7 @@ are destroyed as soon as practicable after the conviction is quashed.
 - Section 62(1): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 62(2): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 62(3): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 62(4)(a): amended, on 5 December 2013, by [section 16](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621222) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 62(4)(a): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 62(4)(a): amended, on 15 April 2004, by [section 38](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222162) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 62(4)(c): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
@@ -4123,6 +4175,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Criminal Investigations (Bodily Samples) Amendment Act 2013](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621200) (2013 No 112)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
