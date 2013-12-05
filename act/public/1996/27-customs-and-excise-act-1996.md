@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 4 June 1996
 
@@ -2449,12 +2449,6 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 1966 No 19 s 48(2), (3)(a), (4), (5), (6), (12)
 
-2014-01-01
-
-[Customs Import Prohibition (Trout) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/311-customs-import-prohibition-trout-amendment-order-2012.md)
-
-This order deemed expired on close of 31 December 2013 unless confirmed prior to that date. Once confirmed, change the above date to the extended date of expiring on the close of 7 November 2015
-
 2015-01-01
 
 [Customs Import Prohibition (Southern Bluefin Tuna) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/337-customs-import-prohibition-southern-bluefin-tuna-order-2013.md)
@@ -2464,6 +2458,12 @@ This order deemed expired on close of 31 December 2014 unless confirmed prior to
 2015-01-01
 
 [Customs Export Prohibition (Livestock for Slaughter) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/457-customs-export-prohibition-livestock-for-slaughter-order-2013.md)
+
+This order deemed expired on close of 31 December 2014 unless confirmed prior to that date.
+
+2015-01-01
+
+[Customs Import Prohibition (High-power Laser Pointers) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/485-customs-import-prohibition-high-power-laser-pointers-order-2013.md)
 
 This order deemed expired on close of 31 December 2014 unless confirmed prior to that date.
 
@@ -3827,7 +3827,7 @@ where—
 
 #### 96 Meaning of related
 
-For the purposes of [section 97](#DLM378681), one person is **related** to another person,—
+For the purposes of [section 97](#DLM378681), one person is related to another person,—
 
 - (a) where the person is connected to the other person by blood relationship, marriage, civil union, de facto relationship, or adoption, or where the person is a trustee for the other person; and for the purposes of this paragraph—
   - (i) persons are connected by blood relationship if within the fourth degree of relationship traced through a common ancestor:
@@ -3838,14 +3838,16 @@ For the purposes of [section 97](#DLM378681), one person is **related** to anoth
 - (b) if the other person is a company, where the person is a director or officer of the other person, or is related (within the meaning of paragraph (a)) to a director or officer of the other person, or is directly or indirectly able to exercise control over the affairs of the other person:
 - (c) if the person is a company, where the other person is a director or officer of the person, or is related (within the meaning of paragraph (a)) to a director or officer of the person, or is directly or indirectly able to exercise control over the affairs of the person:
 - (d) if the person and the other person are companies,—
-  - (i) where the person is a holding company or a subsidiary of the other person within the meaning of section 158 of the Companies Act 1955 or [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, as the case may be; or
+  - (i) where the person is a holding company or a subsidiary of the other person within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; or
   - (ii) where the person owns or controls shares that in aggregate carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of the other person or the other person owns or controls shares that in aggregate carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of the person; or
-  - (iii) where the person and the other person have the same holding company within the meaning of section 158 of the Companies Act 1955 or [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, or a third person owns or controls shares in each of them that carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of each of them.
+  - (iii) where the person and the other person have the same holding company within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, or a third person owns or controls shares in each of them that carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of each of them.
 
 <details><summary>Amendment history</summary>
 
 - Section 96(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 96(a)(ii): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 96(d)(i): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 96(d)(iii): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -3901,10 +3903,11 @@ the chief executive shall, subject to subsection (7), retain possession of the g
 
 where the unpaid duty is a charge on the goods.
 
-(2) In any case to which [section 99](#DLM378684) applies, the provisions of section 279 of the Companies Act 1955, [section 305](../1993/105-companies-act-1993.md#DLM322329) of the Companies Act 1993, and [sections 243](../2006/55-insolvency-act-2006.md#DLM387226), [244](../2006/55-insolvency-act-2006.md#DLM387230), and [246 to 250](../2006/55-insolvency-act-2006.md#DLM387232) of the Insolvency Act 2006 shall not apply.
+(2) In any case to which [section 99](#DLM378684) applies, the provisions of [section 305](../1993/105-companies-act-1993.md#DLM322329) of the Companies Act 1993 and [sections 243](../2006/55-insolvency-act-2006.md#DLM387226), [244](../2006/55-insolvency-act-2006.md#DLM387230), and [246 to 250](../2006/55-insolvency-act-2006.md#DLM387232) of the Insolvency Act 2006 shall not apply.
 
 <details><summary>Amendment history</summary>
 
+- Section 98(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 98(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
 </details>
@@ -4006,7 +4009,7 @@ the chief executive shall be taken to have surrendered the charge to the Officia
 
 (2) In the case of an individual who is declared bankrupt, the amount of any duty to which this section applies shall be paid in accordance with the requirements of [section 274(5)](../2006/55-insolvency-act-2006.md#DLM387286) of the Insolvency Act 2006.
 
-(3) In the case of a company that is in liquidation, the amount of any duty to which this section applies shall be paid in accordance with the requirements of section 286 of, and Schedule 8C of, the Companies Act 1955, or [section 312](../1993/105-companies-act-1993.md#DLM322807) of, and [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) of, the Companies Act 1993, as the case may be.
+(3) In the case of a company that is in liquidation, the amount of any duty to which this section applies shall be paid in accordance with the requirements of [section 312](../1993/105-companies-act-1993.md#DLM322807) of, and [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) of, the Companies Act 1993.
 
 (4) In the case of a company in respect of the property of which a receiver is appointed in circumstances to which [section 30](../1993/122-receiverships-act-1993.md#DLM327741) of the Receiverships Act 1993 applies, the amount of duty to which this section applies shall be paid in accordance with the requirements of section 30(2) of the Receiverships Act 1993.
 
@@ -4023,6 +4026,7 @@ the chief executive shall be taken to have surrendered the charge to the Officia
 <details><summary>Amendment history</summary>
 
 - Section 101(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 101(3): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
 
@@ -8665,13 +8669,14 @@ In [section 280B](#DLM380103), unless the context otherwise requires,—
 
 **identifying information** means personal information that identifies an individual, which may include the individual's passport number
 
-**social security agreement** means an agreement or convention, or alteration to an agreement or convention, in respect of which an Order in Council has been made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990.
+**social security agreement** means an agreement or convention, or alteration to an agreement or convention, in respect of which an Order in Council has been made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
 1994 No 166 [ss 85B](../1994/166-tax-administration-act-1994.md#DLM352812), [85C](../1994/166-tax-administration-act-1994.md#DLM352822)
 
 <details><summary>Amendment history</summary>
 
 - Section 280A: inserted, on 27 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 280A **social security agreement**: amended, on 5 December 2013, by [section 11(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
 
@@ -8679,7 +8684,7 @@ In [section 280B](#DLM380103), unless the context otherwise requires,—
 
 #### 280B Disclosure of arrival and departure information for purposes of mutual assistance provision contained in social security agreement
 
-(1) The purpose of this section is to facilitate the exchange of information between the Customs and the department for the purpose of giving assistance to the Government of a country with which New Zealand has a social security agreement that contains a mutual assistance provision of the kind referred to in [section 19A(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990, to enable compliance with that agreement.
+(1) The purpose of this section is to facilitate the exchange of information between the Customs and the department for the purpose of giving assistance to the Government of a country with which New Zealand has a social security agreement that contains a mutual assistance provision of the kind referred to in [section 19A(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, to enable compliance with that agreement.
 
 (2) For the purpose of this section, the chief executive of the department may supply to the chief executive of Customs—
 
@@ -8688,7 +8693,7 @@ In [section 280B](#DLM380103), unless the context otherwise requires,—
 
 (3) If, in relation to any person, identifying information is supplied in accordance with subsection (2), the chief executive of the Customs may compare that information with any arrival and departure information held by the Customs that relates to that person.
 
-(4) If the Customs has arrival or departure information relating to a person, the chief executive of the Customs may, for the purpose of this section, supply to an authorised officer any of the following information held by the Customs if that information is of a type specified in an agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990:
+(4) If the Customs has arrival or departure information relating to a person, the chief executive of the Customs may, for the purpose of this section, supply to an authorised officer any of the following information held by the Customs if that information is of a type specified in an agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990:
 
 - (a) the person's full name:
 - (b) the person's date of birth:
@@ -8709,6 +8714,8 @@ In [section 280B](#DLM380103), unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 280B: inserted, on 27 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 280B(1): amended, on 5 December 2013, by [section 11(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 280B(4): amended, on 5 December 2013, by [section 11(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
 
@@ -9526,7 +9533,7 @@ Without limiting any other obligation imposed on the chief executive to give not
 
 (1) A notice by the chief executive or an officer of Customs to a company may be given,—
 
-- (a) in the case of a company within the meaning of section 2 of the Companies Act 1955, by delivery to a person named as a director in the most recent particulars sent to the Registrar under section 200 of that Act; or
+- (a) *\[Repealed\]*
 - (b) in the case of a company within the meaning of [section 2](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, by delivery to a person named as a director of the company on the New Zealand register; or
 - (c) by delivery to an employee of the company at the company's head office or principal place of business; or
 - (d) by leaving it at the company's registered office; or
@@ -9560,6 +9567,7 @@ Without limiting any other obligation imposed on the chief executive to give not
 
 <details><summary>Amendment history</summary>
 
+- Section 284(1)(a): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 284(1)(g): substituted, on 3 June 1998, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
 - Section 284(2)(f): substituted, on 3 June 1998, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
 - Section 284(3)(e): substituted, on 3 June 1998, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
@@ -11795,6 +11803,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 [Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) (2013 No 24)
 
