@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 17 May 1993
 
@@ -4078,7 +4078,6 @@ The income of the Commissioner shall be exempt from income tax.
 | Chartered Professional Engineers of New Zealand Act 2002 | [Sections 16 to 19](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144839) |
 | Civil Union Act 2004 | [Section 29](../2004/102-civil-union-act-2004.md#DLM323445) |
 | Climate Change Response Act 2002 | [Sections 18](../2002/40-climate-change-response-act-2002.md#DLM159540), [20](../2002/40-climate-change-response-act-2002.md#DLM159547), [26](../2002/40-climate-change-response-act-2002.md#DLM159555), [27](../2002/40-climate-change-response-act-2002.md#DLM159556), and [28](../2002/40-climate-change-response-act-2002.md#DLM159557) |
-| Companies Act 1955 | Sections 7, 105, 111, 118, 119, 128, and 200 |
 | Companies Act 1993 | [Sections 87](105-companies-act-1993.md#DLM320447), [88](105-companies-act-1993.md#DLM320448), [189](105-companies-act-1993.md#DLM320862), and [360](105-companies-act-1993.md#DLM323203) |
 | Deeds Registration Act 1908 | [Sections 21](../1908/40-deeds-registration-act-1908.md#DLM141180), [22](../1908/40-deeds-registration-act-1908.md#DLM141181), and [30](../1908/40-deeds-registration-act-1908.md#DLM141191) |
 | Designs Act 1953 | [Sections 25](../1953/65-designs-act-1953.md#DLM281747) and [27](../1953/65-designs-act-1953.md#DLM281749) |
@@ -4124,6 +4123,7 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 2 Part 1: amended, on 31 August 2012, by [section 17](../2012/70-wine-amendment-act-2012.md#DLM4445000) of the Wine Amendment Act 2012 (2012 No 70).
 - Schedule 2 Part 1: amended, on 31 August 2012, by [section 19](../2012/59-animal-products-amendment-act-2012.md#DLM4443803) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Schedule 2 Part 1: amended, on 31 August 2012, by [section 21](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415087) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
@@ -4740,6 +4740,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affairs) Order 2013 (SR 2013/374): [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/374-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md)
 
