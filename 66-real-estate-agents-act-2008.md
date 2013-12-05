@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 16 September 2008
 
@@ -658,9 +658,17 @@ The applicant must advertise the application for a licence in the prescribed man
 
 (3) The notice of objection must include a statement of the grounds relied on and any prescribed matters.
 
+(3A) The notice of objection may include a request for a hearing under [section 42(4)](#DLM1152014).
+
 (4) The Registrar must send a copy of the notice to the applicant.
 
 1976 No 9 [s 20(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 40(3A): inserted, on 5 December 2013, by [section 4](../2013/129-real-estate-agents-amendment-act-2013.md#DLM5624108) of the Real Estate Agents Amendment Act 2013 (2013 No 129).
+
+</details>
 
 <a id="DLM1152013"></a>
 
@@ -670,22 +678,44 @@ The applicant must advertise the application for a licence in the prescribed man
 
 (2) If an applicant sends a written response to the Registrar, the Registrar must send a copy of it to the person who gave notice of an objection.
 
+(3) A written response to the Registrar may include a request for a hearing under [section 42(4)](#DLM1152014).
+
+<details><summary>Amendment history</summary>
+
+- Section 41(3): inserted, on 5 December 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/129-securities-act-overseas-issuersaudit-requirement-exemption-notice-2013.md) of the Real Estate Agents Amendment Act 2013 (2013 No 129).
+
+</details>
+
 <a id="DLM1152014"></a>
 
-#### 42 Registrar to hold hearing if notice of objection made
+#### 42 Procedure in Registrar determining licence application and objection
 
-If notice of an objection to an application is made the Registrar must,—
+(1) This section applies if notice of an objection to an application is made under [section 40](#DLM1152012).
+
+(2) Unless subsection (4) applies, the Registrar may consider the application and notice of objection to that application on the papers or by a hearing in accordance with subsection (5).
+
+(3) If the Registrar considers the application and notice of objection to that application on the papers, he or she must consider any written submission in response that is provided by the applicant under [section 41](#DLM1152013).
+
+(4) If the Registrar has received a request for a hearing under [section 40(3A)](#DLM1152012) or [41(3)](#DLM1152013), the Registrar must hold a hearing in accordance with subsection (5).
+
+(5) If the Registrar elects to hold a hearing under subsection (2) or is required to hold a hearing under subsection (4), the Registrar must,—
 
 - (a) as soon as practicable, appoint a time and place for hearing the application and objection; and
 - (b) give at least 14 days' notice of the hearing to the applicant and to any person objecting to the issue of the licence; and
-- (c) hear the applicant and any person objecting to the issue of the licence, if required to do so; and
+- (c) hear the applicant and any person objecting to the issue of the licence; and
 - (d) consider the evidence put before him or her, including any written submission in response that is provided by the applicant under [section 41](#DLM1152013).
+
+<details><summary>Amendment history</summary>
+
+- Section 42: replaced, on 5 December 2013, by [section 6](../2013/129-real-estate-agents-amendment-act-2013.md#DLM5624110) of the Real Estate Agents Amendment Act 2013 (2013 No 129).
+
+</details>
 
 <a id="DLM1152015"></a>
 
 #### 43 Registrar to license applicant or decline application
 
-(1) The Registrar must grant a licence to the applicant if, after hearing any objection to the issue of a licence, the Registrar is satisfied that the applicant—
+(1) The Registrar must grant a licence to the applicant if, after considering or hearing any objection to the issue of a licence, the Registrar is satisfied that the applicant—
 
 - (a) is entitled to be licensed as an agent, branch manager, or salesperson under [section 36](#DLM1152008); and
 - (b) is not prohibited from being licensed as an agent, branch manager, or salesperson under [section 37](#DLM1152009); and
@@ -711,6 +741,7 @@ If notice of an objection to an application is made the Registrar must,—
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1): amended, on 5 December 2013, by [section 7](../2013/129-real-estate-agents-amendment-act-2013.md#DLM5624112) of the Real Estate Agents Amendment Act 2013 (2013 No 129).
 - Section 43(1)(c): amended, on 12 December 2012, by [section 5](../2012/112-real-estate-agents-amendment-act-2012.md#DLM4991113) of the Real Estate Agents Amendment Act 2012 (2012 No 112).
 
 </details>
@@ -1118,15 +1149,24 @@ For the purposes of this Act, a licensee is guilty of misconduct if the licensee
 
 (1) The Authority must appoint as many Complaints Assessment Committees as, in its opinion, are required to deal effectively with complaints and allegations about licensees.
 
-(2) Each Committee consists of 3 members.
+(2) Each Committee consists of 3 members appointed from the panel maintained under [section 76](#DLM1358223).
 
-(3) One of the members of each Committee must be a member of the Authority.
+(3) *\[Repealed\]*
 
-(4) Two members of each Committee must be appointed from the panel maintained under [section 76](#DLM1358223).
+(4) *\[Repealed\]*
 
-(5) One of the members of each Committee (whether a member of the Authority or appointed from the panel) must be a lawyer of not less than 7 years' legal experience.
+(5) One of the members of each Committee must be a lawyer of not less than 7 years' legal experience.
 
 (6) The Authority must designate one of the members as the chairperson of the Committee, and another member as the deputy chairperson.
+
+<details><summary>Amendment history</summary>
+
+- Section 75(2): amended, on 5 December 2013, by [section 8(1)](../2013/129-real-estate-agents-amendment-act-2013.md#DLM5624113) of the Real Estate Agents Amendment Act 2013 (2013 No 129).
+- Section 75(3): repealed, on 5 December 2013, by [section 8(2)](../2013/129-real-estate-agents-amendment-act-2013.md#DLM5624113) of the Real Estate Agents Amendment Act 2013 (2013 No 129).
+- Section 75(4): repealed, on 5 December 2013, by [section 8(2)](../2013/129-real-estate-agents-amendment-act-2013.md#DLM5624113) of the Real Estate Agents Amendment Act 2013 (2013 No 129).
+- Section 75(5): amended, on 5 December 2013, by [section 8(3)](../2013/129-real-estate-agents-amendment-act-2013.md#DLM5624113) of the Real Estate Agents Amendment Act 2013 (2013 No 129).
+
+</details>
 
 <a id="DLM1358223"></a>
 
@@ -1924,7 +1964,7 @@ As soon as practicable after a person signs a contractual document and gives tha
 (2) The agent or a licensee on the agent’s behalf must have—
 
 - (a) provided the person with a copy of the approved guide; and
-- (b) received a signed acknowledgment from the person that the client has been given the approved guide.
+- (b) received a signed acknowledgment from the person that the person has been given the approved guide.
 
 (3) In this section—
 
@@ -1934,6 +1974,12 @@ As soon as practicable after a person signs a contractual document and gives tha
 - (b) has been approved by the Authority for the purposes of this section.
 
 (4) A contravention of this section does not affect the validity of any contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 133(2)(b): amended, on 5 December 2013, by [section 9](../2013/129-real-estate-agents-amendment-act-2013.md#DLM5624114) of the Real Estate Agents Amendment Act 2013 (2013 No 129).
+
+</details>
 
 <a id="DLM1152130"></a>
 
@@ -2696,6 +2742,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Real Estate Agents Amendment Act 2013](../2013/129-real-estate-agents-amendment-act-2013.md#DLM5624100) (2013 No 129)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
