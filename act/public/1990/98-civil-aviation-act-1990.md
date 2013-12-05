@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 5 December 2013
 
 **Assent:** 8 August 1990
 
@@ -152,7 +152,7 @@ An Act—
 - (b) any Annex or amendment to any Annex accepted under Article 90 of the Convention, to the extent adopted by New Zealand; and
 - (c) the international standards and recommended practices from time to time accepted and amended by the International Civil Aviation Organisation under Article 37 of the Convention, to the extent adopted by New Zealand
 
-**Corporation** means Airways Corporation of New Zealand Limited, a company incorporated under the Companies Act 1955 pursuant to the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)
+**Corporation** means Airways Corporation of New Zealand Limited, a company that is a State enterprise under the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)
 
 **dangerous goods** means articles or substances that are capable of posing risk to health, safety, property, or the environment and—
 
@@ -268,6 +268,7 @@ An Act—
 - Section 2(1) **convener**: inserted, on 1 April 2002, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) **convener**: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **Convention**: substituted, on 1 June 2002, by [section 4(3)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143141) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 2(1) **Corporation**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **dangerous goods**: substituted, on 1 June 2004, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) **deputy convener**: inserted, on 1 April 2002, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) **deputy convener**: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -2720,12 +2721,6 @@ and that the risk to safety will not be significantly increased by the granting 
 (4) Every application under subsection (3)(c) shall be in a form provided for the purpose by the Authority and shall contain such information as the Authority considers necessary to enable the refund to be made in accordance with this section.
 
 (5) The repeal of any Act passed for the purpose of expressly validating or confirming any Orders in Council pursuant to subsection (2) shall not, unless there is any express provision to the contrary, affect the validity or confirmation of those orders.
-
-2014-01-01
-
-[Civil Aviation (Safety) Levies Amendment Order 2012](../../../secondary-legislation/pco-drafted/2012/306-civil-aviation-safety-levies-amendment-order-2012.md#DLM4765800)
-
-This order deemed expired on close of 31 December 2013 unless validated or confirmed prior to that date
 
 <details><summary>Amendment history</summary>
 
@@ -12725,6 +12720,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
