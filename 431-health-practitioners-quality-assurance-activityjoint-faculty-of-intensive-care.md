@@ -10,9 +10,9 @@ gazetted: "2008-11-13"
 
 # Health Practitioners (Quality Assurance Activity—Joint Faculty of Intensive Care Medicine) Notice 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/431-health-practitioners-quality-assurance-activityjoint-faculty-of-intensive-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/431-health-practitioners-quality-assurance-activityjoint-faculty-of-intensive-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/431-health-practitioners-quality-assurance-activityjoint-faculty-of-intensive-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/431/en/2013-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/431-health-practitioners-quality-assurance-activityjoint-faculty-of-intensive-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/431-health-practitioners-quality-assurance-activityjoint-faculty-of-intensive-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/431-health-practitioners-quality-assurance-activityjoint-faculty-of-intensive-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/431/en/2013-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2013
+**Version as at:** 6 December 2013
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
@@ -22,7 +22,7 @@ This notice is administered by the Ministry of Health.
 
 <details><summary>Amendment history</summary>
 
-- Health Practitioners (Quality Assurance Activity—Joint Faculty of Intensive Care Medicine) Notice 2008: expired, on 14 November 2013, pursuant to [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Health Practitioners (Quality Assurance Activity—Joint Faculty of Intensive Care Medicine) Notice 2008: revoked, on 6 December 2013 (after expiring on 14 November 2013), by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/475-health-practitioners-quality-assurance-activitycollege-of-intensive-care.md) of the Health Practitioners (Quality Assurance Activity—College of Intensive Care Medicine of Australia and New Zealand) Notice 2013 (SR 2013/475).
 
 </details>
 
@@ -139,5 +139,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health Practitioners (Quality Assurance Activity—College of Intensive Care Medicine of Australia and New Zealand) Notice 2013 (SR 2013/475): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/475-health-practitioners-quality-assurance-activitycollege-of-intensive-care.md)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852)
