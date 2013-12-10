@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2013-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 10 December 2013
 
 **Assent:** 28 September 1993
 
@@ -8790,6 +8790,14 @@ and the court or Court of Appeal, as the case may be, may stay or restrain the a
 
 (2) Subsection (1) does not affect the right of a secured creditor, subject to [section 305](#DLM322329), to take possession of, and realise or otherwise deal with, property of the company over which that creditor has a charge.
 
+(3) This section is subject to [section 139J(1) to (3)](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456855) of the Reserve Bank of New Zealand Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 248(3): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
 <a id="DLM321698"></a>
 
 #### 249 Completion of liquidation
@@ -9350,7 +9358,15 @@ If a person whose rights would be affected by the disclaimer of onerous property
 
 (2) The court may make such other order or give such directions to facilitate giving effect to an order under subsection (1) as it thinks fit.
 
+(3) This section is subject to [section 139J(4)](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456855) of the Reserve Bank of New Zealand Act 1989.
+
 1955 No 63 ss 315A, 315B; 1980 No 43 s 30
+
+<details><summary>Amendment history</summary>
+
+- Section 271(3): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
 
 <a id="DLM321939"></a>
 
@@ -14056,8 +14072,6 @@ This Act amends the Companies Act 1993.
 
 see section 2
 
-<a id="DLM3400324"></a>
-
 #### 1 Title
 
 This Act is the [Companies Amendment Act (No 2) 2006](../2006/62-companies-amendment-act-no-2-2006.md#DLM392144).
@@ -14082,8 +14096,6 @@ This Act is the [Companies Amendment Act (No 2) 2006](../2006/62-companies-amend
 
 This Act amends the Companies Act 1993.
 
-<a id="DLM3400340"></a>
-
 #### 4 Interpretation
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -14094,8 +14106,6 @@ This Act amends the Companies Act 1993.
 - (b) accounting periods that commence after the commencement of that subsection.
 
 (3) *Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM3400337"></a>
 
 #### 5 Qualifications of directors
 
@@ -14109,13 +14119,9 @@ This Act amends the Companies Act 1993.
 
 see section 2
 
-<a id="DLM3400308"></a>
-
 #### 1 Title
 
 This Act is the [Companies (Minority Buy-out Rights) Amendment Act 2008](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036513).
-
-<a id="DLM3400309"></a>
 
 #### 2 Commencement
 
@@ -14123,15 +14129,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ## Part 1 Amendments to Companies Act 1993
 
-<a id="DLM3511702"></a>
-
 #### 3 Principal Act amended
 
 This Part amends the Companies Act 1993.
 
 ## Part 2 Transitional provision and consequential amendments to other enactments
-
-<a id="DLM3400310"></a>
 
 #### 11 Application of amendments in Part 1
 
@@ -14154,6 +14156,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Companies Amendment Act 2013](../2013/111-companies-amendment-act-2013.md#DLM5620800) (2013 No 111)
+
+Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860)
 
 Companies (Maximum Priority Amount) Order 2012 (SR 2012/252): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/252-companies-maximum-priority-amount-order-2012.md)
 
