@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2013-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2013-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2013
+**Version as at:** 10 December 2013
 
 **Assent:** 7 September 2010
 
@@ -3392,6 +3392,14 @@ When a scheme is approved under [section 166](#DLM2478525)—
 
 (3) If a licensed insurer acquires a subsidiary after it has been declared to be subject to statutory management under subsection (1), the subsidiary is not subject to statutory management unless a further Order in Council is made declaring the subsidiary to be subject to statutory management.
 
+(4) Subsections (1)(b) and (2) are subject to [section 139J(4)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Reserve Bank of New Zealand Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 170(4): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
 <a id="DLM2478532"></a>
 
 #### 171 Statutory management of overseas persons
@@ -5437,6 +5445,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): [section 12](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740)
 
 [Insurance (Prudential Supervision) Amendment Act 2013](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865000) (2013 No 61)
 
