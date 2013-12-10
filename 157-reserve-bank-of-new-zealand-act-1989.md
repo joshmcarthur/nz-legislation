@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2013-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 10 December 2013
 
 **Assent:** 20 December 1989
 
@@ -3536,6 +3536,8 @@ A direction given under [section 113](#DLM201206) may require a registered bank 
 - (b) [section 103](#DLM200773) (which sets out offences in relation to investigations); and
 - (c) [section 104](#DLM200779) (which sets out the requirements that must be complied with by a person carrying out an investigation).
 
+(7) Subsections (1)(a) and (2) are subject to [section 139J(4)](#DLM5828740).
+
 1964 No 134 s 38R(2), (3); 1986 No 131 s 10; 1989 No 11 [s 38](11-corporations-investigation-and-management-act-1989.md#DLM144942)
 
 <details><summary>Amendment history</summary>
@@ -3547,6 +3549,7 @@ A direction given under [section 113](#DLM201206) may require a registered bank 
 - Section 117(4): inserted, on 26 April 1999, by [section 2](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23515) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 117(5): inserted, on 26 April 1999, by [section 2](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23515) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 117(6): inserted, on 21 August 2003, by [section 32(4)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202605) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(7): inserted, on 10 December 2013, by [section 4](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456813) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 
 </details>
 
@@ -3712,6 +3715,8 @@ Subject to [section 142](#DLM201511), every statutory manager of a registered ba
 
 (9) For the purpose of subsection (8), **netted balance** and **netting** have the meanings set out in [section 156L](#DLM202004).
 
+(10) Subsection (1) is subject to [section 139J(1) to (3)](#DLM5828740).
+
 1964 No 134 s 38V; 1986 No 131 s 10; 1989 No 11 [s 42](11-corporations-investigation-and-management-act-1989.md#DLM144948)
 
 <details><summary>Amendment history</summary>
@@ -3729,6 +3734,7 @@ Subject to [section 142](#DLM201511), every statutory manager of a registered ba
 - Section 122(8): amended, on 24 November 2009, by [section 5](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474033) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(8)(b)(i): amended, on 24 November 2009, by [section 5](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474033) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(9): inserted, on 21 August 2003, by [section 35(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(10): inserted, on 10 December 2013, by [section 5](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456814) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 
 </details>
 
@@ -3797,12 +3803,15 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 (3) Nothing in subsection (2) shall prevent the issue of an injunction or the making of any order to prevent any property or assets being removed from New Zealand.
 
+(4) Subsection (1) is subject to [section 139J(1) to (3)](#DLM5828740).
+
 1964 No 134 s 38X; 1986 No 131 s 10; 1989 No 11 [s 43](11-corporations-investigation-and-management-act-1989.md#DLM144953)
 
 <details><summary>Amendment history</summary>
 
 - Section 126(2): replaced, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 126(2A): inserted, on 21 August 2003, by [section 41](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202622) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 126(4): inserted, on 10 December 2013, by [section 6](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456815) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 
 </details>
 
@@ -3821,6 +3830,8 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 (4) Nothing in subsection (1) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with [section 310C](../1993/105-companies-act-1993.md#DLM322371) of the Companies Act 1993 or [section 257](../2006/55-insolvency-act-2006.md#DLM387263) of the Insolvency Act 2006 or [section 156R](#DLM202034), as the case may be. However, subsection (1) applies to the payment of the netted balance.
 
+(5) Subsection (1) is subject to [section 139J(1) to (3)](#DLM5828740).
+
 1964 No 134 s 38Y; 1986 No 131 s 10; 1989 No 11 [s 44](11-corporations-investigation-and-management-act-1989.md#DLM144954)
 
 <details><summary>Amendment history</summary>
@@ -3832,6 +3843,7 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 - Section 127(4): inserted, on 26 April 1999, by [section 4(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23517) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 127(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 127(4): amended, on 21 August 2003, by [section 36(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202611) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 127(5): inserted, on 10 December 2013, by [section 7](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456816) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 
 </details>
 
@@ -3843,11 +3855,14 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 (2) Where a registered bank is declared to be subject to statutory management, it shall not be lawful or competent for any director, manager, or other person to be engaged in the management or conduct of its business, or to act as an officer or as the agent, or servant, of the registered bank, except with the permission of the statutory manager and so far as that permission extends.
 
+(3) Subsection (2) is subject to [section 139J(1) to (3)](#DLM5828740).
+
 1964 No 134 s 38Z; 1986 No 131 s 10; 1989 No 11 [s 45](11-corporations-investigation-and-management-act-1989.md#DLM144958)
 
 <details><summary>Amendment history</summary>
 
 - Section 128(1): amended, on 26 April 1999, by [section 5](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23518) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 128(3): inserted, on 10 December 2013, by [section 8](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456817) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 
 </details>
 
@@ -4084,6 +4099,359 @@ the court may, if it thinks fit, make an order—
 - Section 139(1): amended, on 26 April 1999, by [section 6(1)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23519) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 139(1)(c): replaced, on 26 April 1999, by [section 6(2)](../1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md#DLM23519) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 139(3): inserted, on 20 September 2007, by [section 4(2)](../2007/76-reserve-bank-of-new-zealand-amendment-act-2007.md#DLM968501) of the Reserve Bank of New Zealand Amendment Act 2007 (2007 No 76).
+
+</details>
+
+### Interpretation relating to covered bonds
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+<a id="DLM5828701"></a>
+
+#### 139A Interpretation
+
+In this section and in [sections 139B to 139J](#DLM5828722), unless the context otherwise requires,—
+
+**cover pool**, in relation to a covered bond programme, means assets that—
+
+- (a) are owned by the relevant covered bond SPV; and
+- (b) secure the obligations of that SPV under the covered bond programme
+
+**cover pool monitor** means a person that meets the requirements of [section 139I(1)](#DLM201297)
+
+**covered bond** means a bond, note, or other debt security that has the following features:
+
+- (a) it represents an unsecured obligation of the issuer; and
+- (b) the principal and interest owing under the bond, note, or other debt security are guaranteed by a covered bond SPV; and
+- (c) the obligations under that guarantee are secured by assets that are owned by that SPV
+
+**covered bond programme** means any programme of covered bonds under which, on the security of a single cover pool, covered bonds may be issued
+
+**covered bond SPV** has the meaning given to it by [section 139B](#DLM5828722)
+
+**issuer** has the meaning given to it by [section 139C](#DLM5828725)
+
+**own** includes holding a beneficial, or legal, interest or entitlement, and **owned** and **owner** have corresponding meanings
+
+**registered covered bond programme** means a covered bond programme that has been registered under [section 139G](#DLM5828733)
+
+**SPV** means a special purpose vehicle.
+
+<details><summary>Amendment history</summary>
+
+- Section 139A: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+<a id="DLM5828722"></a>
+
+#### 139B Meaning of covered bond SPV
+
+In [sections 139A to 139J](#DLM5828701), **covered bond SPV** means, in relation to a covered bond programme, a person that—
+
+- (a) is, or will be, the owner of an asset that has been, or will be, sold, assigned, or otherwise transferred to it by, or on behalf of, an issuer or an associated person of an issuer; and
+- (b) has granted, or may grant, a security interest in that asset for the benefit of the secured creditors under the covered bond programme; and
+- (c) carries on a business of acting as covered bond guarantor under the covered bond programme (including any business incidental to that purpose); and
+- (d) (other than as described in paragraph (c)) does not carry on any other kind of business.
+
+<details><summary>Amendment history</summary>
+
+- Section 139B: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+<a id="DLM5828725"></a>
+
+#### 139C Meaning of issuer
+
+(1) For the purposes of [sections 139A to 139J](#DLM5828701), **issuer**—
+
+- (a) means—
+  - (i) a registered bank that issues or intends to issue covered bonds, or guarantees such covered bonds:
+  - (ii) an entity, or a member of a class of entities, specified in regulations made under [section 139F(3)(a)](#DLM5828732) that issues or intends to issue covered bonds, or guarantees such covered bonds; and
+- (b) includes a bank referred to in paragraph (a)(i) that—
+  - (i) has had its registration cancelled under [section 77](#DLM200366); and
+  - (ii) has a registered covered bond programme.
+
+(2) However, if an issuer (**issuer A**) transfers all of the rights and obligations relating to a covered bond programme to another issuer (**issuer B**), issuer B is, from the time of the transfer, the issuer for the purposes of [sections 139A to 139J](#DLM5828701).
+
+(3) To avoid doubt, subsection (2) does not affect the rights or obligations of issuer A before the transfer.
+
+<details><summary>Amendment history</summary>
+
+- Section 139C: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+### Registration of covered bond programmes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+<a id="DLM5828730"></a>
+
+#### 139D Register of registered covered bond programmes
+
+(1) The Bank must keep a public register of registered covered bond programmes.
+
+(2) The Bank—
+
+- (a) must determine the form and content of the register and may amend that form and content as it considers necessary; and
+- (b) may, based on the assets in, or that may be included in, the relevant cover pool, designate registered covered bond programmes to particular classes of registered covered bond programmes, as specified by the Bank.
+
+(3) The Bank must take all reasonable steps to ensure that the information contained in the public register is available to members of the public at all reasonable times.
+
+(4) A registered covered bond programme must remain on the register despite—
+
+- (a) any defects in the registration process; or
+- (b) any failure by an issuer to comply with any of the requirements of [section 139H](#DLM5828734).
+
+(5) However, despite subsection (4), the Bank may remove a registered covered bond programme from the register—
+
+- (a) if—
+  - (i) all obligations under that programme have been fulfilled; or
+  - (ii) the security interest over the cover pool has been enforced; or
+  - (iii) the issuer has requested the removal; and
+- (b) if, in all cases, the Bank has received evidence, acceptable to the Bank, that both the relevant bond trustee and security trustee consent to the removal.
+
+(6) To avoid doubt,—
+
+- (a) registration occurs at the time and date that the Bank enters the details relating to the covered bond programme on the register:
+- (b) a defect in the registration process of a covered bond programme does not affect a person's ability to enforce his, her, or its rights in relation to that covered bond programme or any covered bond issued under that covered bond programme:
+- (c) the failure of an issuer to register a covered bond programme or to comply with any requirement under [section 139H](#DLM5828734) does not affect any other person's ability to enforce his, her, or its rights in relation to that covered bond programme or any covered bond issued under that covered bond programme.
+
+<details><summary>Amendment history</summary>
+
+- Section 139D: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+<a id="DLM5828731"></a>
+
+#### 139E Requirement, and application, for registration of covered bond programme
+
+(1) Only an issuer may apply to the Bank to register a covered bond programme.
+
+(2) An application must be—
+
+- (a) made in the manner specified by the Bank; and
+- (b) accompanied by a fee (if any), as determined by the Bank and approved by the Minister by notice in the *Gazette*.
+
+(3) The issuer must provide the Bank with any information that the Bank requires to enable it to determine the application.
+
+(4) An issuer must not issue, or permit the issue of, a covered bond other than under a registered covered bond programme.
+
+(5) An issuer commits an offence if, without lawful justification or excuse, the issuer—
+
+- (a) issues a covered bond other than under a registered covered bond programme; or
+- (b) permits the issue of a covered bond other than under a registered covered bond programme; or
+- (c) provides information for the purposes of an application that is false or misleading in any material particular.
+
+(6) The penalty for an offence against this section is set out in [section 156AB](#DLM201565).
+
+<details><summary>Amendment history</summary>
+
+- Section 139E: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+<a id="DLM5828732"></a>
+
+#### 139F Determination of application for registration of covered bond programme
+
+(1) The Bank must not register a covered bond programme unless it is satisfied that the requirements set out in subsection (2) are met.
+
+(2) The requirements are as follows:
+
+- (a) that the cover pool assets are, or will be, owned by an identified covered bond SPV that—
+  - (i) is a company (within the meaning given in [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993); or
+  - (ii) is a person or partnership specified in regulations made under subsection (3); and
+- (b) that a cover pool monitor has been appointed; and
+- (c) that a register of cover pool assets will be maintained; and
+- (d) that the covered bond programme specifies, or refers to documents that specify, procedures and internal controls that ensure—
+  - (i) the up-to-date and accurate keeping of that register; and
+  - (ii) that the assets in the cover pool remain consistent with any asset class designation under [section 139D(2)(b)](#DLM5828730); and
+- (e) that the covered bond programme specifies a test, or tests, to determine, in accordance with any procedures specified in that programme, whether the value of the cover pool assets is at least equal to the principal amount outstanding on the covered bonds; and
+- (f) that the covered bond programme provides for the covered bond SPV to perform, or arrange to have performed on its behalf, the requirements of [section 139H(1)(a) and (b)(i)](#DLM5828734)—
+  - (i) in the event that any amounts become due and payable by the covered bond SPV under the covered bond programme; and
+  - (ii) until the security interest over the cover pool assets has been enforced; and
+- (g) that the issuer is in compliance with all other requirements imposed in relation to covered bonds by, or under,—
+  - (i) [section 74](#DLM200360); or
+  - (ii) regulations made under subsection (3).
+
+(3) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations—
+
+- (a) specifying entities, or classes of entities, for the purposes of [section 139C(1)(a)(ii)](#DLM5828725):
+- (b) specifying persons or partnerships, or classes of persons or partnerships, for the purposes of subsection (2)(a)(ii):
+- (c) prescribing additional requirements for the purposes of subsection (2)(g)(ii):
+- (d) prescribing conditions in relation to the entities, persons, or partnerships referred to in paragraphs (a) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Section 139F: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+<a id="DLM5828733"></a>
+
+#### 139G Bank must approve or decline application
+
+(1) Having considered an application made under [section 139E(2)](#DLM5828731), the Bank must either approve or decline the application.
+
+(2) If the Bank is satisfied that an issuer meets the requirements of [section 139F(2)](#DLM5828732), the Bank must approve the application and register the covered bond programme.
+
+(3) The Bank must otherwise decline the application.
+
+(4) If the Bank approves the application, it must give its decision to the issuer—
+
+- (a) in writing; and
+- (b) within 60 working days after receiving all of the information required by the Bank to determine the application.
+
+(5) If the Bank proposes to decline the application, the Bank must, within 60 working days after receiving all of the information required to determine the application,—
+
+- (a) give the issuer notice, in writing, of that proposed decision and the reasons for it; and
+- (b) invite the issuer to provide, within 10 working days after the date of the notice, submissions or further information in response to that proposed decision; and
+- (c) take account of any submissions and further information it receives from the issuer; and
+- (d) give its final decision to the issuer—
+  - (i) in writing; and
+  - (ii) within 5 working days after the expiry of the time specified in paragraph (b) (whether or not the Bank receives any submissions or further information).
+
+(6) Nothing in this section prevents the Bank and the issuer from agreeing to modify the time limits specified in subsections (4) and (5).
+
+<details><summary>Amendment history</summary>
+
+- Section 139G: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+<a id="DLM5828734"></a>
+
+#### 139H Requirements relating to registered covered bond programmes
+
+(1) Every issuer must, in relation to a registered covered bond programme,—
+
+- (a) ensure that the test or tests specified in [section 139F(2)(e)](#DLM5828732) are carried out at intervals of not more than 12 months and notify the Bank if the result of such test or tests is that the value of the cover pool assets is less than the principal amount outstanding on the covered bonds; and
+- (b) ensure that—
+  - (i) a register of cover pool assets is maintained; and
+  - (ii) it complies with the procedures and internal controls referred to in [section 139F(2)(d)](#DLM5828732); and
+- (c) notify the Bank—
+  - (i) of every covered bond issued; and
+  - (ii) of any material changes to the registered covered bond programme that would be likely to result in the registered covered bond programme failing to comply with the requirements of [section 139F(2)](#DLM5828732); and
+  - (iii) if the covered bond programme or the cover pool no longer complies with any asset class designation under [section 139D(2)(b)](#DLM5828730); and
+- (d) provide the Bank with any further information it requests in relation to the covered bond programme; and
+- (e) ensure that—
+  - (i) the registered covered bond programme complies with the requirements of [section 139F(2)](#DLM5828732); and
+  - (ii) the reports referred to in [section 139I(1)(c)(ii)](#DLM5828736) are provided to any bond trustee and security trustee appointed under the covered bond programme; and
+  - (iii) the Bank is provided with a copy of—
+    - (A) every report prepared by the cover pool monitor in accordance with [section 139I(1)(c)(iii) and (iv)](#DLM5828736); and
+    - (B) if requested by the Bank, any other report prepared by the cover pool monitor in accordance with [section 139I(1)(c)(ii)](#DLM5828736).
+
+(2) However, if any amounts become due and payable by the covered bond SPV under the covered bond programme,—
+
+- (a) the issuer is not required to comply with subsection (1); and
+- (b) the covered bond SPV must provide the Bank with any information it requests in relation to that covered bond programme.
+
+(3) If an issuer fails to comply with any of the requirements of subsection (1), the Bank may, by notice in writing to the issuer, require the issuer to take such corrective action as the Bank may specify in the notice.
+
+(4) An issuer commits an offence if the issuer, without lawful justification or excuse, fails to comply with a notice issued under subsection (3).
+
+(5) The penalty for an offence against this section is set out in [section 156AB](#DLM201565).
+
+<details><summary>Amendment history</summary>
+
+- Section 139H: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+### Cover pool monitor
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+<a id="DLM5828736"></a>
+
+#### 139I Cover pool monitor
+
+(1) A **cover pool monitor** must be—
+
+- (a) independent of the issuer; and
+- (b) 1 or more of the following:
+  - (i) a licensed auditor under the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554):
+  - (ii) (if the issuer ensures that appropriate arrangements are in place to ensure that the functions of the cover pool monitor are performed by, or under the supervision of, a licensed auditor) a registered audit firm under the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554):
+  - (iii) a member of any other class of persons or firms that has been approved by the Bank; and
+- (c) required, under its contract of appointment, to—
+  - (i) assess, at a given point in time, and in accordance with any agreed procedures specified in the covered bond programme,—
+    - (A) the arithmetical accuracy of the tests carried out in accordance with [section 139H(1)(a)](#DLM5828734); and
+    - (B) the issuer's compliance with the requirements of [section 139H(1)(b)](#DLM5828734); and
+  - (ii) provide the issuer with reports on the matters required under paragraph (c)(i) at intervals of not more than 12 months; and
+  - (iii) provide reports at intervals of not more than 3 months if the cover pool monitor is not satisfied—
+    - (A) as to the arithmetical accuracy of the tests carried out in accordance with [section 139H(1)(a)](#DLM5828734); or
+    - (B) that the issuer has complied with the requirements of [section 139H(1)(b)](#DLM5828734); and
+  - (iv) if subparagraph (iii) applies, continue to provide 3-monthly reports until the cover pool monitor is satisfied that the issuer has remedied those matters; and
+  - (v) report on any other matters required by regulations made under subsection (2).
+
+(2) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations specifying additional matters that the cover pool monitor must be required to report on, and the information to be provided with such a report, for the purposes of subsection (1)(c)(v).
+
+(3) For the purposes of this section, **independent** means independent of both the issuer and any associated person of the issuer.
+
+(4) However, to avoid doubt, a person's appointment as auditor does not affect his, her, or its independence.
+
+<details><summary>Amendment history</summary>
+
+- Section 139I: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+### Statutory management, etc, of issuer
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+<a id="DLM5828740"></a>
+
+#### 139J Limitation on application of statutory management, etc, provisions to covered bond SPV
+
+(1) Subsections (2) and (3) apply in relation to the following provisions:
+
+- (a) [sections 122(1)](#DLM201245), [126(1)](#DLM201262), [127(1)](#DLM201265), and [128(2)](#DLM201271) of this Act:
+- (b) [section 248](../1993/105-companies-act-1993.md#DLM321697) of the Companies Act 1993:
+- (c) [sections 42(1)](11-corporations-investigation-and-management-act-1989.md#DLM144948), [43(1)](11-corporations-investigation-and-management-act-1989.md#DLM144953), [44(1)](11-corporations-investigation-and-management-act-1989.md#DLM144954), and [45(2)](11-corporations-investigation-and-management-act-1989.md#DLM144958) of the Corporations (Investigation and Management) Act 1989.
+
+(2) Nothing in a provision referred to in subsection (1)—
+
+- (a) prevents the transfer of the legal title to assets in a cover pool from an issuer to a covered bond SPV:
+- (b) prevents the transfer, under a contract, of any documentation or data relating to assets in a cover pool from the issuer to a covered bond SPV or a person acting on behalf of that SPV:
+- (c) prevents a covered bond SPV, or a person acting on behalf of that SPV, from exercising a power of attorney granted by the issuer in relation to assets in a cover pool:
+- (d) affects the issuer's obligation to pay moneys collected on behalf of, and held on trust for, a covered bond SPV, to that SPV:
+- (e) prevents the enforcement of any of the above rights by, or on behalf of, a covered bond SPV.
+
+(3) However, subsection (2) applies only if—
+
+- (a) the covered bond SPV is the owner of the assets in the cover pool; and
+- (b) the covered bond programme is registered under [section 139G](#DLM5828733).
+
+(4) A covered bond SPV is not—
+
+- (a) an associated person for the purposes of [section 117(1)(a)](#DLM201224) of this Act,  [section 38(1)(a)](11-corporations-investigation-and-management-act-1989.md#DLM144942) of the Corporations (Investigation and Management) Act 1989, or [section 170(1)(b)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478531) of the Insurance (Prudential Supervision) Act 2010; or
+- (b) a subsidiary for the purposes of [section 117(2)](#DLM201224) of this Act, [section 38(2)](11-corporations-investigation-and-management-act-1989.md#DLM144942) of the Corporations (Investigation and Management) Act 1989, or [section 170(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478531) of the Insurance (Prudential Supervision) Act 2010; or
+- (c) a related company for the purposes of [section 271](../1993/105-companies-act-1993.md#DLM321938) of the Companies Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 139J: inserted, on 10 December 2013, by [section 9](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456818) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 
 </details>
 
@@ -4527,11 +4895,19 @@ unless the regulations are expressly validated or confirmed by an Act of Parliam
 - (d) [section 93B](#DLM200736) (which relates to a person failing, after being required by a registered bank to do so, to supply the registered bank with information, data, or forecasts relating to that person in order to enable the registered bank to comply with a notice under [section 93](#DLM200732)):
 - (e) [section 93C](#DLM200738) (which relates to a person failing to comply with provisions concerning the supply of information for the purposes of prudential supervision and to supplying information that is false or misleading in a material particular):
 - (f) [section 99(3)](#DLM200760) (which relates to hindering, obstructing, or delaying the conduct of an inspection).
+- (g) [section 139E(5)(a)](#DLM5828731) (which relates to issuing a covered bond other than under a registered covered bond programme):
+- (h) [section 139E(5)(b)](#DLM5828731) (which relates to permitting the issue of a covered bond other than under a registered covered bond programme):
+- (i) [section 139E(5)(c)](#DLM5828731) (which relates to providing false or misleading information to the Bank in relation to an application to register a covered bond programme):
+- (j) [section 139H(4)](#DLM5828734) (which relates to failing to comply with a notice issued by the Bank in relation to the requirements relating to a registered covered bond programme).
 
 <details><summary>Amendment history</summary>
 
 - Section 156AB: inserted, on 21 August 2003, by [section 40](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202617) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 156AB(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 156AB(2)(g): inserted, on 10 December 2013, by [section 10](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456856) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 156AB(2)(h): inserted, on 10 December 2013, by [section 10](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456856) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 156AB(2)(i): inserted, on 10 December 2013, by [section 10](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456856) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 156AB(2)(j): inserted, on 10 December 2013, by [section 10](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456856) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 
 </details>
 
@@ -8128,6 +8504,50 @@ Any authorisations or consents relating to the use of a restricted word that wer
 
 An application for registration as a registered bank under the principal Act that has been made, but not determined or withdrawn, before the date of commencement of this Act must continue to be dealt with in accordance with the principal Act and any regulations made under that Act as if this Act had not been enacted.
 
+**Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013**
+
+2013-12-03
+
+see section 2
+
+<a id="DLM5828949"></a>
+
+#### 1 Title
+
+This Act is the [Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456802).
+
+<a id="DLM5828950"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the 7th day after the date on which it receives the Royal assent.
+
+#### 3 Principal Act
+
+This Act amends the Reserve Bank of New Zealand Act 1989 (the **principal Act**).
+
+<a id="DLM5828952"></a>
+
+## Part 2 Transitional provisions and amendments to other Acts
+
+<a id="DLM5828953"></a>
+
+#### 11 Transitional provisions
+
+(1) The amendments made by this Act apply in relation to existing covered bond programmes and issuers on and from the date that is 9 months after this Act comes into force.
+
+(2) However, despite subsection (1), an issuer may, in relation to an existing covered bond programme, make an application under section 139E of the principal Act (as inserted by section 9 of this Act) at any time on or after the date on which this Act comes into force and, in that case,—
+
+- (a) section 139E(4) and (5)(a) and (b) of the principal Act (as inserted by section 9 of this Act) apply on and from the date on which the application is approved or declined under section 139G of the principal Act (as inserted by section 9 of this Act); and
+- (b) all other amendments made by this Act apply on and from the date of the application.
+
+(3) To avoid doubt, on and from the date specified in subsection (1),—
+
+- (a) all amendments made by this Act apply in relation to existing covered bond programmes; and
+- (b) covered bonds must not be issued under an existing covered bond programme unless the programme is registered under section 139G of the principal Act (as inserted by section 9 of this Act).
+
+(4) In this section, **existing covered bond programme** means a covered bond programme that was established before this Act came into force.
+
 **Reprints notes**
 
 ### 1 General
@@ -8143,6 +8563,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456802) (2013 No 103)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
