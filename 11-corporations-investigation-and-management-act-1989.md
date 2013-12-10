@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2013-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 10 December 2013
 
 **Assent:** 22 March 1989
 
@@ -171,6 +171,8 @@ Nothing in this Act shall be regarded as imposing on the Registrar, or the FMA, 
 
 (1) For the purposes of this section—
 
+**covered bond SPV** has the meaning given to it by [section 139B](157-reserve-bank-of-new-zealand-act-1989.md#DLM5828722) of the Reserve Bank of New Zealand Act 1989
+
 **licensed insurer** means a licensed insurer within the meaning of the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100)
 
 **registered bank** means a registered bank within the meaning of [section 2(1)](157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989.
@@ -181,11 +183,13 @@ Nothing in this Act shall be regarded as imposing on the Registrar, or the FMA, 
 - (b) appointing any person to carry out an investigation of the affairs of any licensed insurer or registered bank under [section 19](#DLM144920):
 - (c) giving a written notice to any licensed insurer or registered bank that it is considered to be a corporation at risk.
 
-(3) The FMA must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under [section 38](#DLM144942) in respect of any licensed insurer or registered bank.
+(3) The FMA must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under [section 38](#DLM144942) in respect of any licensed insurer, registered bank, or covered bond SPV.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 8(1) **covered bond SPV**: inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 8(3): amended, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 8(3): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -697,6 +701,8 @@ If the Registrar or the FMA gives a notice to a corporation under [section 30](#
 
 (4) The date and time as specified must not be earlier than the date on which, and the time at which, the Order in Council is made.
 
+(5) Subsections (1)(a) and (2) are subject to [section 139J(4)](157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Reserve Bank of New Zealand Act 1989.
+
 1964 No 134 s 38R(2), (3); 1986 No 131 s 10
 
 <details><summary>Amendment history</summary>
@@ -704,6 +710,7 @@ If the Registrar or the FMA gives a notice to a corporation under [section 30](#
 - Section 38(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38(3): added, on 26 April 1999, by [section 2](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22794) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 38(4): added, on 26 April 1999, by [section 2](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22794) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 38(5): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 
 </details>
 
@@ -803,6 +810,8 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
   - (i) is provided under the rules of the designated settlement system; and
   - (ii) has been granted to secure, or to assist in securing, the due performance, by that corporation, of obligations entered into by that corporation under those rules.
 
+(8A) Subsection (1) is subject to [section 139J(1) to (3)](157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Reserve Bank of New Zealand Act 1989.
+
 (9) For the purpose of subsection (8), **netted balance**, **netting**, and **rules** have the meanings set out in [section 156M](157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989.
 
 1964 No 134 s 38V; 1986 No 131 s 10
@@ -820,6 +829,7 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 - Section 42(8): added, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 42(8): amended, on 24 November 2009, by [section 13(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 42(8)(b)(i): amended, on 24 November 2009, by [section 13(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 42(8A): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 42(9): added, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 42(9): amended, on 24 November 2009, by [section 13(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
@@ -838,11 +848,14 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 
 (3) Nothing in subsection (2) shall prevent the issue of an injunction or the making of any order to prevent such property or assets being removed from New Zealand.
 
+(4) Subsection (1) is subject to [section 139J(1) to (3)](157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Reserve Bank of New Zealand Act 1989.
+
 1964 No 134 s 38X; 1986 No 131 s 10
 
 <details><summary>Amendment history</summary>
 
 - Section 43(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(4): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 
 </details>
 
@@ -858,6 +871,8 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 
 (4) Nothing in subsection (1) authorises the suspension by the statutory manager of the payment of any amount that would be included in the calculation of a netted balance in accordance with [section 310C](../1993/105-companies-act-1993.md#DLM322371) of the Companies Act 1993 or [section 257](../2006/55-insolvency-act-2006.md#DLM387263) of the Insolvency Act 2006 or [section 156T](157-reserve-bank-of-new-zealand-act-1989.md#DLM202038) of the Reserve Bank of New Zealand Act 1989, as the case may be. However, subsection (1) applies to the payment of the netted balance.
 
+(5) Subsection (1) is subject to [section 139J(1) to (3)](157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Reserve Bank of New Zealand Act 1989.
+
 1964 No 134 s 38Y; 1986 No 131 s 10
 
 <details><summary>Amendment history</summary>
@@ -867,6 +882,7 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 - Section 44(4): amended, on 24 November 2009, by [section 14](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498403) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 44(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 44(4): amended, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 44(5): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 
 </details>
 
@@ -878,11 +894,14 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 
 (2) Where a corporation is declared to be subject to statutory management, it shall not be lawful or competent for any director, manager, or other person to be engaged in the management or conduct of the business of that corporation, or to act as an officer, or as the agent or servant, of the corporation, except with the permission of the statutory manager and so far as that permission extends.
 
+(3) Subsection (2) is subject to [section 139J(1) to (3)](157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Reserve Bank of New Zealand Act 1989.
+
 1964 No 134 s 38Z; 1986 No 131 s 10
 
 <details><summary>Amendment history</summary>
 
 - Section 45(1): amended, on 26 April 1999, by [section 5](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22797) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 45(3): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 
 </details>
 
@@ -1562,6 +1581,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
