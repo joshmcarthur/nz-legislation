@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2013-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 11 December 2013
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 7th day of December 1992
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the New Zealand Police.
 
@@ -110,32 +110,47 @@ The Commissioner may from time to time prescribe the form of a dealer’s licenc
 
 #### 7 Records kept by licensed dealers
 
-(1) Every licensed dealer shall record,—
+(1) This regulation applies to an item if it is a firearm, pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon.
 
-- (a) in respect of every firearm, pistol, military style semi-automatic firearm, or restricted weapon received by the licensed dealer (including every firearm, pistol, military style semi-automatic firearm, or restricted weapon received for sale, repair, or modification)—
-  - (i) particulars of the firearm, pistol, military style semi-automatic firearm, or restricted weapon received (including the serial number, calibre, make, and model); and
-  - (ii) the date of receipt of the firearm, pistol, military style semi-automatic firearm, or restricted weapon; and
-  - (iii) except in the case of a pistol or restricted weapon received under [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, the name and address of the person from whom the firearm, pistol, military style semi-automatic firearm, or restricted weapon is received and the number of that person’s firearms licence:
-- (b) in respect of every firearm, pistol, military style semi-automatic firearm, or restricted weapon manufactured by the licensed dealer,—
-  - (i) particulars of the firearm, pistol, military style semi-automatic firearm, or restricted weapon (including the serial number, calibre, make, and model); and
-  - (ii) the date on which the manufacture of the firearm, pistol, military style semi-automatic firearm, or restricted weapon is completed:
-- (c) in respect of every firearm, pistol, military style semi-automatic firearm, or restricted weapon delivered—
-  - (i) particulars of the firearm, pistol, military style semi-automatic firearm, or restricted weapon; and
-  - (ii) the date of delivery; and
-  - (iii) the name and address of the person to whom it is delivered; and
-  - (iv) the number of the firearms licence of the person to whom it is delivered; and
-  - (v) in the case of a pistol, military style semi-automatic firearm, or restricted weapon delivered to a person who requires a permit to procure it, the date and place of issue of the permit:
-- (d) in respect of every airgun delivered to a person who is between 16 and 18 years of age—
-  - (i) the name and address of that person; and
-  - (ii) the number of that person’s firearms licence.
+(2) Every licensed dealer must record, in respect of every item to which this regulation applies received by the licensed dealer (including every item received for sale, repair, or modification),—
 
-(2) The particulars specified in subclause (1) shall be recorded by the licensed dealer in the book required by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act to be kept by the licensed dealer at the place of business referred to in the licence.
+- (a) particulars of the item (including its serial number, calibre, make, and model); and
+- (b) the date the item was received; and
+- (c) except in the case of a pistol or restricted weapon received under [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, the name and address of the person from whom the item is received; and
+- (d) except in the case of a pistol or restricted weapon received under [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act or a restricted airgun received from a person who is of or over the age of 18 years, the number of the firearms licence of the person from whom the item is received.
 
-(3) The book shall be kept so as to disclose readily the particulars required to be recorded in it.
+(3) Every licensed dealer must record, in respect of every item to which this regulation applies manufactured by the licensed dealer,—
 
-(4) Each entry shall be made at or immediately following the time of the transaction to which it relates.
+- (a) particulars of the item (including the serial number, calibre, make, and model); and
+- (b) the date on which the item's manufacture is completed.
 
-(5) Every book kept under [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act by any licensed dealer shall be retained by that licensed dealer for at least 5 years after the date of the last entry therein.
+(4) Every licensed dealer must record, in respect of every item to which this regulation applies delivered by the licensed dealer,—
+
+- (a) particulars of the item (including the serial number, calibre, make, and model); and
+- (b) the date on which the item is delivered; and
+- (c) the name and address of the person to whom the item is delivered; and
+- (d) except in the case of a restricted airgun delivered to a person who is of or over the age of 18 years, the number of the firearms licence of the person to whom the item is delivered; and
+- (e) in the case of a pistol, military style semi-automatic firearm, or restricted weapon delivered to a person who requires a permit to procure it, the date and place of issue of the permit.
+
+(5) Every licensed dealer must record, in respect of every airgun delivered to a person who is between 16 and 18 years of age,—
+
+- (a) the person's name and address; and
+- (b) the number of the person's firearms licence.
+
+(6) The particulars stated in subclauses (2) to (5) must be recorded by the licensed dealer in the book required by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act to be kept by the licensed dealer at the place of business referred to in the licence.
+
+(7) The book must be so kept as to disclose readily the particulars required to be recorded in it.
+
+(8) Each entry must be made at or immediately following the time of the transaction to which it relates.
+
+(9) Every book kept under [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act by a licensed dealer must be retained by the dealer for at least 5 years after the date of the last entry in it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 11 December 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 7(4)(e): amended, on 11 December 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/465-arms-records-of-licensed-dealers-amendment-regulations-2013.md) of the Arms (Records of Licensed Dealers) Amendment Regulations 2013 (SR 2013/465).
+
+</details>
 
 <a id="DLM169109"></a>
 
@@ -165,40 +180,64 @@ Every dealer’s licence shall be subject to the following conditions:
 
 (3) Any exemption under subclause (1) may be limited to such days or times or both as are specified in it.
 
-### Importation of firearms, pistols, military style semi-automatic firearms, starting pistols, and restricted weapons
+### Importation of firearms, pistols, military style semi-automatic firearms, starting pistols, restricted airguns, and restricted weapons
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 11 December 2013, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+
+</details>
 
 <a id="DLM169112"></a>
 
-#### 10 Permits to import firearms, pistols, military style semi-automatic firearms, starting pistols, or restricted weapons
+#### 10 Permits to import firearms, pistols, military style semi-automatic firearms, starting pistols, restricted airguns, or restricted weapons
 
-(1) Every application for a permit to import any firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon into New Zealand shall be in writing and shall be signed by the applicant.
+(1) Every application for a permit to import any firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon into New Zealand shall be in writing and shall be signed by the applicant.
 
 (2) The application shall state—
 
 - (a) the full name of the applicant; and
 - (b) the address and occupation of the applicant; and
 - (c) the quantity to be imported; and
-- (d) the description and country of origin of the firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon to be imported; and
-- (e) the name of the manufacturer of the firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon; and
-- (f) the place at which the firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon is to be landed in New Zealand; and
-- (g) where the application relates to a pistol, military style semi-automatic firearm, or restricted weapon, the special reasons why the pistol, military style semi-automatic firearm, or restricted weapon should be allowed into New Zealand.
+- (d) the description and country of origin of the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon to be imported; and
+- (e) the name of the manufacturer of the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon; and
+- (f) the place at which the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon is to be landed in New Zealand; and
+- (g) where the application relates to a pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon, the special reasons why the pistol, military style semi-automatic firearm, or restricted weapon should be allowed into New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10 heading: amended, on 11 December 2013, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 10(1): amended, on 11 December 2013, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 10(2)(d): amended, on 11 December 2013, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 10(2)(e): amended, on 11 December 2013, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 10(2)(f): amended, on 11 December 2013, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 10(2)(g): amended, on 11 December 2013, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+
+</details>
 
 <a id="DLM169113"></a>
 
 #### 11 Place of application
 
-Every application for a permit to import any firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon into New Zealand shall be delivered to the Arms Office nearest to the place of business or the place of residence of the applicant or the place at which the firearms are to be landed.
+Every application for a permit to import any firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon into New Zealand shall be delivered to the Arms Office nearest to the place of business or the place of residence of the applicant or the place at which the firearms are to be landed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: amended, on 11 December 2013, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+
+</details>
 
 <a id="DLM169114"></a>
 
 #### 12 Identification numbers
 
-(1) Every person who imports into New Zealand a pistol, military style semi-automatic firearm, or restricted weapon (other than a pistol, military style semi-automatic firearm, or restricted weapon that is an antique firearm) that does not bear a serial number, shall stamp, or cause to be stamped, in clear view on the frame of that pistol, military style semi-automatic firearm, or restricted weapon, within 30 days after the day on which it is imported, a number by which that pistol, military style semi-automatic firearm, or restricted weapon may be identified.
+(1) Every person who imports into New Zealand a pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon (other than a pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon that is an antique firearm) that does not bear a serial number, shall stamp, or cause to be stamped, in clear view on the frame of that pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon, within 30 days after the day on which it is imported, a number by which that pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon may be identified.
 
 (2) Every person commits an offence and is liable on conviction to a fine not exceeding $400 who contravenes subclause (1).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 12(1): amended, on 11 December 2013, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Regulation 12(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -207,16 +246,16 @@ Every application for a permit to import any firearm, pistol, military style sem
 
 #### 13 Notification of importation
 
-(1) Every person who imports any firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon into New Zealand pursuant to a permit issued under [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act shall, within 30 days after the day on which the firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon is so imported, deliver notice in writing of the importation to the Arms Office from which the permit was issued.
+(1) Every person who imports any firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon into New Zealand pursuant to a permit issued under [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act shall, within 30 days after the day on which the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon is so imported, deliver notice in writing of the importation to the Arms Office from which the permit was issued.
 
 (2) The notice shall state—
 
 - (a) the full name of the applicant; and
 - (b) the address and occupation of the applicant; and
 - (c) the quantity imported; and
-- (d) the description and country of origin of the firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon imported, which description shall include the serial number or identification number of the firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon; and
-- (e) the name of the manufacturer of the firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon; and
-- (f) the place at which the firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon was landed in New Zealand; and
+- (d) the description and country of origin of the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon imported, which description shall include the serial number or identification number of the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon; and
+- (e) the name of the manufacturer of the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon; and
+- (f) the place at which the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon was landed in New Zealand; and
 - (g) the date of importation; and
 - (h) the date on which and the place at which the permit under [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act was issued.
 
@@ -224,6 +263,10 @@ Every application for a permit to import any firearm, pistol, military style sem
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13(1): amended, on 11 December 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 13(2)(d): amended, on 11 December 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 13(3)(e): amended, on 11 December 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 13(2)(f): amended, on 11 December 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Regulation 13(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -616,7 +659,7 @@ The Arms Regulations 1984 (SR 1984/121) and the Arms Regulations 1984, Amendment
 | - (b) by any person whose previous firearms licence either—<br>- (i) expired; or<br>- (ii) was deemed to be revoked by [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992, and was not reinstated under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of that Act | 123.75 | 236.25 |
 | - (c) by any other person | 123.75 | 123.75 |
 | Application for replacement of firearms licence | 25.00 | 25.00 |
-| *Dealers licences* |  |  |
+| *Dealers’ licences* |  |  |
 | Application for a dealer’s licence | 200.00 | 200.00 |
 | Application for renewal of a dealer’s licence | 200.00 | 200.00 |
 | Application under [section 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act for consent in respect of a gun show | 50.00 | 50.00 |
@@ -629,50 +672,25 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 10 December 1992.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Arms Regulations 1992. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Arms Regulations 1992 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+[Arms (Records of Licensed Dealers) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/465-arms-records-of-licensed-dealers-amendment-regulations-2013.md) (SR 2013/465)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117): [sections 15–20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
