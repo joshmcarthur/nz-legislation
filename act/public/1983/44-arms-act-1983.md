@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2013-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 11 December 2013
 
 **Assent:** 29 November 1983
 
@@ -37,7 +37,7 @@ An Act to consolidate and amend the law relating to firearms and to promote both
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
 **airgun** includes—
 
@@ -86,12 +86,22 @@ In this Act, unless the context otherwise requires,—
 
 **member of the Police** means a Police employee within the meaning of [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
-**military style semi-automatic firearm** means—
+**military style semi-automatic firearm** means a firearm (other than a pistol) that is—
 
-- (a) a firearm which, after being loaded, fires, ejects, and chambers a cartridge with each pull of the trigger; but
-- (b) does not include—
-  - (i) a pistol; or
-  - (ii) a semi-automatic firearm that, with its magazine (if any), is maintained at all times in a sporting configuration
+- (a) a semi-automatic firearm having 1 or more of the following features:
+  - (i) a folding or telescopic butt:
+  - (ii) a magazine designed to hold 0.22-inch rimfire cartridges that—
+    - (A) is capable of holding more than 15 cartridges; or
+    - (B) is detachable, and by its appearance indicates that it is capable of holding more than 15 cartridges:
+  - (iii) a magazine (other than one designed to hold 0.22-inch rimfire cartridges) that—
+    - (A) is capable of holding more than 7 cartridges; or
+    - (B) is detachable, and by its appearance indicates that it is capable of holding more than 10 cartridges:
+  - (iv) bayonet lugs:
+  - (v) a flash suppressor:
+  - (vi) a component of a kind defined or described by an order under [section 74A](#DLM5829962) as a pistol grip for the purposes of this definition; or
+- (b) a semi-automatic firearm of a make and model declared by an order under [section 74A](#DLM5829962) to be a military style semi-automatic firearm for the purposes of this Act; or
+- (c) a semi-automatic firearm of a description declared by an order under [section 74A](#DLM5829962) to be a military style semi-automatic firearm for the purposes of this Act; or
+- (d) a semi-automatic firearm that has a feature of a kind defined or described in an order under [section 74A](#DLM5829962) as a feature of military style semi-automatic firearms for the purposes of this Act
 
 **part**—
 
@@ -102,6 +112,14 @@ In this Act, unless the context otherwise requires,—
 
 **public place** has the meaning given to it by [section 2](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981
 
+**restricted airgun** means an airgun that,—
+
+- (a) without any of the attachments with which it is customarily used, has the appearance of being a pistol, a restricted weapon, or a military style semi-automatic firearm; or
+- (b) with some or all of the attachments with which it is customarily used, has the appearance of being a pistol, a restricted weapon, or a military style semi-automatic firearm; or
+- (c) is designed for use in airsoft or paintball sports and,—
+  - (i) without any of the attachments with which it is customarily used, has the appearance of being a firearm capable of full automatic fire; or
+  - (ii) with some or all of the attachments with which it is customarily used, has the appearance of being a firearm capable of full automatic fire
+
 **restricted weapon** means any weapon, whether a firearm or not, declared by the Governor-General, by Order in Council made under [section 4](#DLM72685), to be a restricted weapon
 
 **sale** includes—
@@ -109,36 +127,36 @@ In this Act, unless the context otherwise requires,—
 - (a) barter; and
 - (b) offering or attempting to sell, or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or allowing to be sold, offered, or exposed for sale; and **to sell** has a corresponding meaning
 
+**semi-automatic firearm** means a firearm that (if it is loaded), with each pull of the trigger,—
+
+- (a) fires a cartridge and ejects its case; and
+- (b) (unless all cartridges loaded have been fired) chambers another cartridge
+
 **specially dangerous airgun** means any airgun declared by the Governor-General, by Order in Council made under [section 4](#DLM72685), to be a specially dangerous airgun
-
-**sporting configuration**, in relation to a semi-automatic firearm, means being without any of the following features:
-
-- (a) a folding or telescopic butt:
-- (b) a magazine that is capable of holding, or that, by its appearance, indicates that it is capable of holding,—
-  - (i) in the case of a magazine designed to hold .22 inch rimfire cartridges, more than 15 cartridges; or
-  - (ii) in any other case, more than 7 cartridges:
-- (c) bayonet lugs:
-- (d) a military pattern free-standing pistol grip:
-- (e) a flash suppressor
 
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
+(2) For the purposes of the definition of **restricted airgun** in subsection (1), an airgun can have the appearance of a pistol, restricted weapon, military style semi-automatic firearm, or firearm capable of full automatic fire without having the appearance of any particular model of pistol, restricted weapon, military style semi-automatic firearm, or firearm capable of full automatic fire.
+
 1958 No 21 s 2; 1966 No 18 s 2; 1968 No 21 s 2(1); 1971 No 46 s 2; 1974 No 68 s 2; 1976 No 151 s 2; SR 1959/5 r 2; SR 1964/32 r 2; SR 1976/143 r 9(2)
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **anti-personnel mine**: inserted, on 9 December 1998, by [section 28](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17879) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
-- Section 2 **antique firearm**: substituted, on 1 November 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 2 **cluster munition**: inserted, on 1 August 2010, by [section 20(2)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
-- Section 2 **explosive** paragraph (d): substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 2 **member of the Police**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 2 **military style semi-automatic firearm**: inserted, on 1 November 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 2 **part**: inserted, on 1 November 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 2 **sporting configuration**: added, on 1 November 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 2 **working day**: added, on 1 November 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2(1) **anti-personnel mine**: inserted, on 9 December 1998, by [section 28](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17879) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 2(1) **antique firearm**: substituted, on 1 November 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2(1) **cluster munition**: inserted, on 1 August 2010, by [section 20(2)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
+- Section 2(1) **explosive** paragraph (d): substituted, on 2 July 2001, by [section 149](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385160) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 2(1) **member of the Police**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **military style semi-automatic firearm**: replaced, on 11 December 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 2(1) **part**: inserted, on 1 November 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2(1) **restricted airgun**: inserted, on 11 December 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 2(1) **semi-automatic firearm**: inserted, on 11 December 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 2(1) **sporting configuration**: repealed, on 11 December 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 2(1) **working day**: added, on 1 November 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2(2): inserted, on 11 December 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 
 </details>
 
@@ -400,14 +418,12 @@ any firearm, ammunition, airgun, pistol, or restricted weapon.
 
 <a id="DLM72903"></a>
 
-#### 16 Offence to import firearms or parts of firearms without permit
+#### 16 Offence to import firearms, starting pistols, restricted airguns, or restricted weapons, or parts of firearms, starting pistols, or restricted weapons without permit
 
-(1) No person shall bring or cause to be brought or sent into New Zealand—
+(1) A person must not, otherwise than pursuant to a permit issued to the person by a member of the Police, bring or cause to be brought or sent into New Zealand—
 
-- (a) any firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon; or
-- (b) any parts of a firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon,—
-
-otherwise than pursuant to a permit issued to that person by a member of the Police.
+- (a) a firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon; or
+- (b) any part of a firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon.
 
 (2) In this section **New Zealand** does not include the harbours and other territorial waters of New Zealand.
 
@@ -418,7 +434,8 @@ otherwise than pursuant to a permit issued to that person by a member of the Pol
 <details><summary>Amendment history</summary>
 
 - Section 16 heading: substituted, on 1 November 1992, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 16(1): substituted, on 1 November 1992, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 16 heading: amended, on 11 December 2013, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 16(1): replaced, on 11 December 2013, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 16(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -427,33 +444,34 @@ otherwise than pursuant to a permit issued to that person by a member of the Pol
 
 #### 17 Burden of proof
 
-In any proceedings against any person in respect of any offence against [section 16](#DLM72903) of this Act in which it is proved that he did any act in relation to a firearm, pistol, starting pistol, or restricted weapon which would have amounted to an offence if that act were not done pursuant to a permit issued to him by a member of the Police, the burden of proving that he did that act pursuant to any such permit shall lie on him.
+In any proceedings against any person in respect of any offence against [section 16](#DLM72903) of this Act in which it is proved that he did any act in relation to a firearm, pistol, starting pistol, restricted airgun, or restricted weapon (or a part of a firearm, pistol, starting pistol, or restricted weapon) which would have amounted to an offence if that act were not done pursuant to a permit issued to him by a member of the Police, the burden of proving that he did that act pursuant to any such permit shall lie on him.
 
 1958 No 21 s 6(6)
 
 <details><summary>Amendment history</summary>
 
+- Section 17: amended, on 11 December 2013, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 17: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
 <a id="DLM72906"></a>
 
-#### 18 Issue of permits to import firearms or parts of firearms
+#### 18 Issue of permits to import firearms, parts of firearms, or restricted airguns
 
 (1) Any member of the Police to whom application is made for the issue of a permit for the purposes of [section 16(1)](#DLM72903)—
 
-- (a) may require the applicant to produce for examination and testing such samples of any firearms, pistols, military style semi-automatic firearms, starting pistols, or restricted weapons of any kind referred to in the application as the member of the Police may consider necessary; and
+- (a) may require the applicant to produce for examination and testing such samples of any firearms, pistols, military style semi-automatic firearms, starting pistols, restricted airguns, or restricted weapons of any kind referred to in the application as the member of the Police may consider necessary; and
 - (b) may, in the discretion of that member of the Police, refuse to grant the permit with respect to—
-  - (i) any firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon of any kind; or
+  - (i) any firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon of any kind; or
   - (ii) any parts of a firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon of any kind.
 
 (2) Without limiting the discretion conferred by subsection (1)(b), no application for a permit for the purposes of section 16(1) in respect of—
 
-- (a) a pistol, military style semi-automatic firearm, or restricted weapon; or
+- (a) a pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon; or
 - (b) parts of a pistol, military style semi-automatic firearm, or restricted weapon,—
 
-shall be granted otherwise than by the Commissioner who shall first be satisfied that there are special reasons why the pistol, military style semi-automatic firearm, or restricted weapon or parts to which the application relates should be allowed into New Zealand.
+shall be granted otherwise than by the Commissioner who shall first be satisfied that there are special reasons why the pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon or parts to which the application relates should be allowed into New Zealand.
 
 (3) Any permit issued for the purposes of [section 16(1)](#DLM72903) is personal to the person to whom it is issued and may not be transferred to any other person.
 
@@ -464,6 +482,11 @@ shall be granted otherwise than by the Commissioner who shall first be satisfied
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 1 November 1992, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 18 heading: amended, on 11 December 2013, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 18(1)(a): amended, on 11 December 2013, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 18(1)(b)(i): amended, on 11 December 2013, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 18(2): amended, on 11 December 2013, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 18(2)(a): amended, on 11 December 2013, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Section 18(5): added, on 9 December 1998, by [section 30(2)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17883) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 18(5): amended, on 1 August 2010, by [section 20(5)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 
@@ -471,13 +494,14 @@ shall be granted otherwise than by the Commissioner who shall first be satisfied
 
 <a id="DLM72909"></a>
 
-#### 18A Expiration of permits to import firearms or parts of firearms
+#### 18A Expiration of permits to import firearms, starting pistols, restricted airguns, or restricted weapons, or parts of firearms, starting pistols, or restricted weapons
 
 Unless sooner revoked under [section 18(4)](#DLM72906), a permit issued for the purposes of [section 16(1)](#DLM72903) shall expire 12 months after the date on which that permit was issued.
 
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 1 November 1992, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 18A heading: amended, on 11 December 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 
 </details>
 
@@ -485,30 +509,33 @@ Unless sooner revoked under [section 18(4)](#DLM72906), a permit issued for the 
 
 #### 18B Samples
 
-(1) Where an applicant is, pursuant to a requirement made under [section 18(1)(a)](#DLM72906) by a member of the Police, required to produce for examination and testing a sample of any firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon, the applicant shall, as soon as practicable, produce that sample in accordance with that requirement and shall ensure that the sample has not been modified in any way before it is so produced.
+(1) Where an applicant is, pursuant to a requirement made under [section 18(1)(a)](#DLM72906) by a member of the Police, required to produce for examination and testing a sample of any firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon, the applicant shall, as soon as practicable, produce that sample in accordance with that requirement and shall ensure that the sample has not been modified in any way before it is so produced.
 
-(2) Where any firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon which is brought into New Zealand pursuant to a permit issued for the purposes of [section 16(1)](#DLM72903) and which is required by its description in that permit to correspond with a sample produced to a member of the Police does not so correspond and is not otherwise approved for importation into New Zealand, the person who brought the firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon into New Zealand or caused it to be brought or sent into New Zealand shall, within 12 months after being informed in writing by a member of the Police that it does not so correspond and that it is not otherwise approved for importation into New Zealand, export it, or cause it to be exported, from New Zealand.
+(2) Where any firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon which is brought into New Zealand pursuant to a permit issued for the purposes of [section 16(1)](#DLM72903) and which is required by its description in that permit to correspond with a sample produced to a member of the Police does not so correspond and is not otherwise approved for importation into New Zealand, the person who brought the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon into New Zealand or caused it to be brought or sent into New Zealand shall, within 12 months after being informed in writing by a member of the Police that it does not so correspond and that it is not otherwise approved for importation into New Zealand, export it, or cause it to be exported, from New Zealand.
 
-(3) If any firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon to which subsection (2) relates is not exported from New Zealand within the period of 12 months specified in that subsection, that firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon may be disposed of in such manner as the Commissioner may direct.
+(3) If any firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon to which subsection (2) relates is not exported from New Zealand within the period of 12 months specified in that subsection, that firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon may be disposed of in such manner as the Commissioner may direct.
 
 <details><summary>Amendment history</summary>
 
 - Section 18B: inserted, on 1 November 1992, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 18B(1): amended, on 11 December 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 18B(2): amended, on 11 December 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 18B(3): amended, on 11 December 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 
 </details>
 
 <a id="DLM72913"></a>
 
-#### 19 Seizure of illegally imported firearms or parts of firearms
+#### 19 Seizure of illegally imported items
 
-If any member of the Police or officer of the Customs has reasonable grounds to suspect that any firearm or restricted weapon or part of a firearm or restricted weapon has been brought into New Zealand in breach of [section 16(1)](#DLM72903) or has been brought into the harbours or other territorial waters of New Zealand and is intended to be brought into New Zealand in breach of section 16(1), that member or officer—
+A member of the Police or officer of the Customs who suspects on reasonable grounds that a firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon (or a part of a firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon) has been brought into New Zealand in breach of [section 16(1)](#DLM72903), or has been brought into the harbours or other territorial waters of New Zealand and is intended to be brought into New Zealand in breach of section 16(1),—
 
-- (a) may seize that firearm or restricted weapon or part of a firearm or restricted weapon and detain the same; and
-- (b) in effecting the seizure of that firearm or restricted weapon or part of a firearm or restricted weapon, may use such force as is reasonably necessary.
+- (a) may seize and detain it; and
+- (b) in effecting its seizure, may use any reasonably necessary force.
 
 <details><summary>Amendment history</summary>
 
-- Section 19: substituted, on 1 November 1992, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 19: replaced, on 11 December 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 
 </details>
 
@@ -1626,32 +1653,27 @@ may appeal under [section 62](#DLM73319) against the requirement, and that secti
 
 #### 62 Right of appeal from official decisions
 
-(1) Any person—
+(1) This subsection applies to—
 
-- (a) whose application for—
-  - (i) a dealer's licence; or
-  - (ia) consent under [section 7A](#DLM72691); or
-  - (ii) a permit for the purposes of [section 16(1)](#DLM72903); or
-  - (iii) a firearms licence; or
-  - (iv) an endorsement under [section 30](#DLM72938) or [section 30B](#DLM72942) or [section 36](#DLM72964); or
-  - (v) a permit under [section 35](#DLM72961), to procure a pistol, military style semi-automatic firearm, or restricted weapon,—
+- (a) a person who is affected by a determination by the Commissioner that a firearm is a military style semi-automatic firearm; and
+- (b) a person whose application for 1 of the following has been refused:
+  - (i) a dealer's licence:
+  - (ii) consent under [section 7A](#DLM72691):
+  - (iii) a permit for the purposes of [section 16(1)](#DLM72903):
+  - (iv) a firearms licence:
+  - (v) an endorsement under [section 30](#DLM72938), [30B](#DLM72942), or [36](#DLM72964):
+  - (vi) a permit under [section 35](#DLM72961) to procure a pistol, military style semi-automatic firearm, or restricted weapon; and
+- (c) a person who has had 1 of the following issued subject to conditions imposed by a member of the Police or revoked:
+  - (i) a dealer's licence:
+  - (ii) a permit for the purposes of [section 16(1)](#DLM72903):
+  - (iii) a firearms licence:
+  - (iv) an endorsement under [section 30](#DLM72938), [30B](#DLM72942), or [36](#DLM72964):
+  - (v) a permit under [section 35](#DLM72961) to procure a pistol, military style semi-automatic firearm, or restricted weapon; and
+- (d) a person who has been served with a notice under [section 41](#DLM72972) or [59](#DLM73309).
 
-  has been refused; or
+(1A) A person to whom subsection (1) applies may, by way of originating application, appeal to a District Court Judge from the determination, refusal, imposition of conditions, revocation, or service.
 
-- (b) whose—
-  - (i) dealer's licence; or
-  - (ii) permit for the purposes of [section 16(1)](#DLM72903); or
-  - (iii) firearms licence; or
-  - (iv) endorsement under [section 30](#DLM72938) or [section 30B](#DLM72942) or [section 36](#DLM72964); or
-  - (v) permit, under [section 35](#DLM72961), to procure a pistol, military style semi-automatic firearm, or restricted weapon,—
-
-  has been revoked or has been issued subject to conditions imposed by a member of the Police; or
-
-- (c) who has been served with a notice under [section 41](#DLM72972) or [section 59](#DLM73309),—
-
-may, by way of originating application, appeal to a District Court Judge from the refusal to grant any such licence or permit or from the revocation of any such licence or permit or against the imposition of the conditions or against the giving of the notice, as the case may be.
-
-(2) On the hearing of an appeal under subsection (1), the District Court Judge may, subject to subsection (3), confirm, vary, or reverse the decision appealed against.
+(2) On the hearing of an appeal under subsection (1A), the District Court Judge may, subject to subsection (3), confirm, vary, or reverse the decision appealed against.
 
 (3) Where—
 
@@ -1670,11 +1692,9 @@ the District Court Judge may, notwithstanding that he finds any such ground esta
 
 <details><summary>Amendment history</summary>
 
-- Section 62(1)(a)(ia): inserted, on 1 November 1992, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 62(1)(a)(iv): substituted, on 1 November 1992, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 62(1)(a)(v): substituted, on 1 November 1992, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 62(1)(b)(iv): substituted, on 1 November 1992, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
-- Section 62(1)(b)(v): substituted, on 1 November 1992, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 62(1): replaced, on 11 December 2013, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 62(1A): inserted, on 11 December 2013, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Section 62(2): amended, on 11 December 2013, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 
 </details>
 
@@ -2004,6 +2024,49 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
 
 </details>
 
+<a id="DLM5829962"></a>
+
+#### 74A Orders relating to military style semi-automatic firearms
+
+The Governor-General may by Order in Council do any or all of the following things:
+
+- (a) describe a kind of component as a pistol grip for the purposes of the definition in [section 2](#DLM72627) of military style semi-automatic firearm:
+- (b) declare semi-automatic firearms (other than pistols) of a stated make and model to be military style semi-automatic firearms for the purposes of this Act:
+- (c) declare semi-automatic firearms (other than pistols) of a stated description to be military style semi-automatic firearms for the purposes of this Act:
+- (d) define or describe features of a semi-automatic firearm (other than a pistol) as features of a military style semi-automatic firearm for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 74A: inserted, on 11 December 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+
+</details>
+
+<a id="DLM5829963"></a>
+
+#### 74B Certain orders relating to military style semi-automatic firearms to expire unless confirmed
+
+(1) Where an order under [section 74A(b), (c), or (d)](#DLM5829962)—
+
+- (a) has in any year been made on or after 1 January and before 1 July; and
+- (b) has not been revoked with effect on or before 1 July in the next year; and
+- (c) has not ceased, and will not cease, to have effect on or before 1 July in the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
+
+it must be treated as having been revoked with the close of the 30th day of June in that next year unless it has been confirmed by an Act of Parliament passed on or before that day.
+
+(2) Where an order under [section 74A(b), (c), or (d)](#DLM5829962)—
+
+- (a) has in any year been made after 30 June and on or before 31 December; and
+- (b) has not been revoked with effect on or before 1 January in the year after the next year; and
+- (c) has not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md),—
+
+it must be treated as having been revoked with the close of 31 December in that next year unless it has been confirmed by an Act of Parliament passed on or before that day.
+
+<details><summary>Amendment history</summary>
+
+- Section 74B: inserted, on 11 December 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+
+</details>
+
 <a id="DLM73371"></a>
 
 #### 75 Consequential amendment to Summary Proceedings Act 1957
@@ -2183,6 +2246,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) (2012 No 117)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
