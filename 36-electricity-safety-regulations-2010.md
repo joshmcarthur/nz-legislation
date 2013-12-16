@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 16 December 2013
 
 Anand Satyanand, Governor-General
 
@@ -314,7 +314,7 @@ For the purpose of the definition of prescribed electrical work in [section 2(1)
   - (iii) a mains parallel generation system:
   - (iv) a photovoltaic system:
   - (v) an installation that is, or will be, located in a hazardous area:
-  - (vi) an installation located in a mine (as defined in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) of the Health and Safety in Employment (Mining Administration) Regulations 1996):
+  - (vi) an installation located in an alluvial mining operation (as defined in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992) or metalliferous mining operation (as defined in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013:
   - (vii) an installation that is, or is intended, for use with electrical medical devices; or
 - (b) is mains work; or
 - (c) is work on animal stunning appliances or meat conditioning appliances.
@@ -326,6 +326,7 @@ For the purpose of the definition of prescribed electrical work in [section 2(1)
 <details><summary>Amendment history</summary>
 
 - Regulation 6A: inserted, on 1 July 2013, by [regulation 5](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747040) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 6A(2)(a)(vi): replaced, on 16 December 2013, by [regulation 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 
 </details>
 
@@ -642,20 +643,21 @@ SR 1997/60 [r 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) While a person is carrying out prescribed electrical work on an installation, the person must, if there is a reasonable risk associated with the work of injury to any person from electric shock, erect or affix the sign referred to in subclause (2) at each access point to the area in which the work is carried out.
 
-(2) The Secretary must give notice in the *Gazette* of the sign that is required for the purposes of subclause (1).
+(2) WorkSafe must give notice in the *Gazette* of the sign that is required for the purposes of subclause (1).
 
 (3) A person who carries out prescribed electrical work on an installation commits an offence and is liable on conviction to a level 1 penalty if he or she fails to comply with subclause (1).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 18A: inserted, on 1 July 2013, by [regulation 10](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747055) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 18A(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 18A(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
 
 <a id="DLM2763642"></a>
 
-#### 19 Notifying Secretary of danger
+#### 19 Notifying WorkSafe of danger
 
 (1) This regulation applies to a person while engaged in any of the following:
 
@@ -666,7 +668,7 @@ SR 1997/60 [r 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (2) If a person to whom this regulation applies has reasonable grounds to believe that the works, installation, fitting, or appliance presents an immediate danger to life or property, the person must, as soon as practicable, advise both of the following people of the danger:
 
 - (a) the owner or occupier of the property where the danger exists:
-- (b) the Secretary.
+- (b) WorkSafe.
 
 (3) A person commits an offence and is liable on conviction to a level 2 penalty if a person to whom this regulation applies has reasonable grounds to believe that any works, installation, fitting, or appliance presents an immediate danger to life or property and fails to comply with subclause (2).
 
@@ -674,6 +676,8 @@ SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 19 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 19(2)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 19(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 19(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
@@ -1473,9 +1477,16 @@ Every safety management system must provide for the following:
 
 #### 53 Statutory declaration by safety management system operator
 
-(1) Every safety management system operator must, at least once every 5 years, make, and send to the Secretary, a statutory declaration that confirms that the operator's safety management system has a current audit certificate.
+(1) Every safety management system operator must, at least once every 5 years, make, and send to WorkSafe, a statutory declaration that confirms that the operator's safety management system has a current audit certificate.
 
-(2) However, the first statutory declaration made under this regulation must be made and sent to the Secretary within 6 months after the first audit of the safety management system.
+(2) However, the first statutory declaration made under this regulation must be made and sent to WorkSafe within 6 months after the first audit of the safety management system.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 53(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2763684"></a>
 
@@ -1484,13 +1495,15 @@ Every safety management system must provide for the following:
 (1) An accredited auditor must cancel an audit certificate if—
 
 - (a) the auditor, having conducted an audit, is not satisfied about 1 or more of the matters in [regulation 51(1)(a) to (c)](#DLM2763681); or
-- (b) the Secretary requires the accredited auditor to cancel the certificate on the grounds that the Secretary is satisfied that the audited safety management system is not being implemented.
+- (b) WorkSafe requires the accredited auditor to cancel the certificate on the grounds that WorkSafe is satisfied that the audited safety management system is not being implemented.
 
-(2) On cancelling an audit certificate, the accredited auditor must issue a notice of cancellation to the safety management system operator and give a copy of the notice of cancellation to the Secretary.
+(2) On cancelling an audit certificate, the accredited auditor must issue a notice of cancellation to the safety management system operator and give a copy of the notice of cancellation to WorkSafe.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 54(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 54(1)(b): amended, on 10 November 2011, by [regulation 21](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070454) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 54(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -1501,9 +1514,15 @@ Every safety management system must provide for the following:
 (1) For the purpose of [section 61A](../../../act/public/1992/122-electricity-act-1992.md#DLM2858170) of the Act, a person is deemed to be implementing and maintaining a safety management system if—
 
 - (a) the person holds a current audit certificate in respect of an audited safety management system; and
-- (b) the Secretary has received the statutory declaration required by [regulation 53](#DLM2763683) within the time required by that regulation.
+- (b) WorkSafe has received the statutory declaration required by [regulation 53](#DLM2763683) within the time required by that regulation.
 
 (2) However, until the date that is 2 years after the date on which these regulations come into force, an electricity generator or electricity distributor is deemed to comply with [section 61A](../../../act/public/1992/122-electricity-act-1992.md#DLM2858170) of the Act if it complies with all of [regulations 34 to 46](#DLM2763662).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2763686"></a>
 
@@ -2211,7 +2230,7 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 
 (4) A responsible person must, on request by any of the following, provide a copy of the certificate to the requester within 10 working days after the request:
 
-- (a) the Secretary:
+- (a) WorkSafe:
 - (b) the Board:
 - (c) the Registrar:
 - (d) the territorial authority of the place where the prescribed electrical work was done:
@@ -2220,7 +2239,7 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 
 (5) The owner or occupier of an installation to which [regulation 65(7)](#DLM2763697) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 10 working days after the request:
 
-- (a) the Secretary:
+- (a) WorkSafe:
 - (b) the Board:
 - (c) the Registrar:
 - (d) the territorial authority of the place where the installation is located.
@@ -2230,6 +2249,8 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 <details><summary>Amendment history</summary>
 
 - Regulation 74E: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74E(4)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 74E(5)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -2242,11 +2263,12 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 - (a) by the person who inspected the work; and
 - (b) within 20 working days after the date of the record of inspection.
 
-(2) The particular details to be lodged, and the manner in which they must be lodged, are as determined by the Secretary.
+(2) The particular details to be lodged, and the manner in which they must be lodged, are as determined by WorkSafe.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 74F: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74F(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -2261,7 +2283,7 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 
 (2) A person who issues an electrical safety certificate must, on request by any of the following, provide a copy of the certificate to the requester within 7 working days after the request:
 
-- (a) the Secretary:
+- (a) WorkSafe:
 - (b) the Board:
 - (c) the Registrar:
 - (d) the territorial authority of the place where the installation is located:
@@ -2270,7 +2292,7 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 
 (3) The owner or occupier of an installation to which [regulation 74B](#DLM5341137) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 7 working days after the request:
 
-- (a) the Secretary:
+- (a) WorkSafe:
 - (b) the Board:
 - (c) the Registrar:
 - (d) the territorial authority of the place where the installation is located.
@@ -2278,6 +2300,8 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 <details><summary>Amendment history</summary>
 
 - Regulation 74G: inserted, on 1 July 2013, by [regulation 11](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747058) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 74G(2)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 74G(3)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -2345,7 +2369,7 @@ For the purpose of identifying on a certified design, certificate of compliance,
 
 - (a) ensure that the results of the inspection are recorded on the form prescribed in the relevant standard; and
 - (b) give the record of the inspection to the person requesting the inspection; and
-- (c) keep a copy of that record for at least 3 years, or send a copy to the Secretary.
+- (c) keep a copy of that record for at least 3 years, or send a copy to WorkSafe.
 
 (5) A person who owns and retains in service an installation that is required by this regulation to be periodically inspected commits an offence and is liable on conviction to a level 1 penalty if the installation is not inspected in accordance with subclause (1).
 
@@ -2363,6 +2387,7 @@ SR 1997/60 [r 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Regulation 75(1)(e): amended, on 10 November 2011, by [regulation 31(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070466) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 75(1)(f)(ii): amended, on 10 November 2011, by [regulation 31(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070466) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 75(4)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 75(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 75(5): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 75(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
@@ -2427,8 +2452,8 @@ SR 1997/60 [r 97(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (3) A person who issues a warrant of electrical fitness must—
 
 - (a) give it to the person who requests the warrant; and
-- (b) keep a copy of the completed warrant for at least 3 years, or send a copy to the Secretary; and
-- (c) complete a warrant of electrical fitness sticker that is in the form prescribed or approved by the Secretary; and
+- (b) keep a copy of the completed warrant for at least 3 years, or send a copy to WorkSafe; and
+- (c) complete a warrant of electrical fitness sticker that is in the form prescribed or approved by WorkSafe; and
 - (d) affix the sticker in a prominent place on the connectable installation.
 
 (4) A warrant of electrical fitness for a connectable installation expires on the earlier of—
@@ -2439,9 +2464,9 @@ SR 1997/60 [r 97(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (5) Every warrant of electrical fitness must be in a form that is either—
 
 - (a) the form prescribed by the relevant standard referred to in subclause (2); or
-- (b) a form approved by the Secretary.
+- (b) a form approved by WorkSafe.
 
-(6) If the Secretary charges a fee to supply forms of warrants of electrical fitness, the fee must be the fee set out in [Schedule 5](#DLM2763792).
+(6) If WorkSafe charges a fee to supply forms of warrants of electrical fitness, the fee must be the fee set out in [Schedule 5](#DLM2763792).
 
 (7) A person commits an offence and is liable on conviction to a level 1 penalty if he or she—
 
@@ -2455,6 +2480,10 @@ SR 1997/60 [r 97(3), (5)–(7)](https://github.com/joshmcarthur/nz-legislation/b
 
 - Regulation 78(2)(b): amended, on 10 November 2011, by [regulation 32](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070467) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 78(2)(c): added, on 10 November 2011, by [regulation 32](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070467) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 78(3)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 78(3)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 78(5)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 78(6): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 78(7): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 78(7): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
@@ -2555,7 +2584,7 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 83 Supplier declaration of conformity required before sale of declared medium risk articles
 
-(1) The Secretary may, by notice in the *Gazette*, declare that particular low voltage or extra-low voltage fittings or appliances, or particular types or classes of low voltage or extra-low voltage fittings or appliances, are medium risk fittings or appliances (in this regulation called **declared medium risk articles**).
+(1) WorkSafe may, by notice in the *Gazette*, declare that particular low voltage or extra-low voltage fittings or appliances, or particular types or classes of low voltage or extra-low voltage fittings or appliances, are medium risk fittings or appliances (in this regulation called **declared medium risk articles**).
 
 (2) A declared medium risk article may not be sold or offered for sale unless the supplier (being the New Zealand manufacturer or importer) has made a supplier declaration of conformity in respect of the article.
 
@@ -2567,26 +2596,30 @@ SR 1997/60 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) AS/NZS 3820; or
   - (iii) the Conformity Cooperation Agreement; and
 - (c) *\[Revoked\]*
-- (d) be in the form that is prescribed by the Secretary or, if no form is prescribed, comply with ISO/IEC 17050–1.
+- (d) be in the form that is prescribed by WorkSafe or, if no form is prescribed, comply with ISO/IEC 17050–1.
 
 (3A) For the purposes of issuing a certificate of compliance for prescribed electrical work done on an installation or part installation, or for issuing an electrical safety certificate for an installation or part installation, the person issuing the certificate is entitled (if acting in good faith) to rely on the veracity of any supplier declaration of conformity relating to any articles used in or incorporated into the installation.
 
 (4) A person who sells or offers for sale a declared medium risk article commits an offence and is liable on conviction to a level 2 penalty—
 
 - (a) if, at the time of sale or offer to sell, a supplier declaration of conformity for the article has not been made; or
-- (b) if, within 10 days after being asked by the Secretary to provide a test report or other document that shows how the article complies with the relevant standard, the person fails to provide a copy of that report or document; or
-- (c) if, within 10 days after being asked by the Secretary or a purchaser or potential purchaser to provide a copy of the supplier declaration, the person fails to provide a copy of the declaration.
+- (b) if, within 10 days after being asked by WorkSafe to provide a test report or other document that shows how the article complies with the relevant standard, the person fails to provide a copy of that report or document; or
+- (c) if, within 10 days after being asked by WorkSafe or a purchaser or potential purchaser to provide a copy of the supplier declaration, the person fails to provide a copy of the declaration.
 
 SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 83(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 83(1): amended, on 10 November 2011, by [regulation 34(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 83(3)(c): revoked, on 10 November 2011, by [regulation 34(2)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 83(3)(d): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 83(3A): inserted, on 1 July 2013, by [regulation 12](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747110) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 83(4): substituted, on 10 November 2011, by [regulation 34(3)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070469) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 83(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 83(4): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 83(4)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 83(4)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -2594,12 +2627,12 @@ SR 1997/60 [r 101A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 84 Declared high risk articles not to be sold unless approved
 
-(1) The Secretary may, by notice in the *Gazette*, declare that particular low voltage or extra-low voltage fittings or appliances, or particular types or classes of low voltage or extra-low voltage fittings or appliances, are high risk fittings or appliances (in this regulation and [regulations 85](#DLM2763726) and [86](#DLM2763727) called **declared high risk articles**).
+(1) WorkSafe may, by notice in the *Gazette*, declare that particular low voltage or extra-low voltage fittings or appliances, or particular types or classes of low voltage or extra-low voltage fittings or appliances, are high risk fittings or appliances (in this regulation and [regulations 85](#DLM2763726) and [86](#DLM2763727) called **declared high risk articles**).
 
 (2) A declared high risk article may not be sold or offered for sale unless—
 
-- (a) it is approved for sale by the Secretary under [regulation 85](#DLM2763726) and all conditions of the approval are complied with; or
-- (b) it is deemed, under [regulation 86](#DLM2763727), to be approved by the Secretary, and all relevant terms and conditions of the deemed approval are complied with.
+- (a) it is approved for sale by WorkSafe under [regulation 85](#DLM2763726) and all conditions of the approval are complied with; or
+- (b) it is deemed, under [regulation 86](#DLM2763727), to be approved by WorkSafe, and all relevant terms and conditions of the deemed approval are complied with.
 
 (3) A person who sells or offers for sale a declared high risk article commits an offence and is liable on conviction to a level 2 penalty if—
 
@@ -2610,7 +2643,10 @@ SR 1997/60 [r 101(1), (9)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <details><summary>Amendment history</summary>
 
+- Regulation 84(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 84(1): amended, on 10 November 2011, by [regulation 35](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070470) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 84(2)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 84(2)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 84(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 84(3): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
@@ -2618,35 +2654,45 @@ SR 1997/60 [r 101(1), (9)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM2763726"></a>
 
-#### 85 Approval by Secretary for sale of declared high risk articles
+#### 85 Approval by WorkSafe for sale of declared high risk articles
 
-(1) Any person may apply to the Secretary for approval to sell a declared high risk article by applying in a form prescribed by the Secretary and paying the prescribed fee set out in [Schedule 5](#DLM2763792).
+(1) Any person may apply to WorkSafe for approval to sell a declared high risk article by applying in a form prescribed by WorkSafe and paying the prescribed fee set out in [Schedule 5](#DLM2763792).
 
-(2) The Secretary may refer the application to an experienced person for advice on compliance by the declared high risk article with electrical safety requirements.
+(2) WorkSafe may refer the application to an experienced person for advice on compliance by the declared high risk article with electrical safety requirements.
 
-(3) The Secretary must notify the applicant in writing of his or her decision and, if the application is approved, must notify the applicant of any conditions of the approval imposed by the Secretary.
+(3) WorkSafe must notify the applicant in writing of his or her decision and, if the application is approved, must notify the applicant of any conditions of the approval imposed by WorkSafe.
 
-(4) The Secretary may, on giving 10 days' notice in writing to the applicant,—
+(4) WorkSafe may, on giving 10 days' notice in writing to the applicant,—
 
 - (a) vary or withdraw the approval; or
 - (b) vary or revoke any condition, or specify any additional conditions, to which the approval is subject.
 
-SR 1997/60 [r 101(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)–(8)
+SR 1997/60 [r 101(2)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 85 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2763727"></a>
 
-#### 86 Deemed approval by Secretary for sale of declared high risk articles
+#### 86 Deemed approval by WorkSafe for sale of declared high risk articles
 
-(1) A declared high risk article is deemed to have the Secretary's approval if the article—
+(1) A declared high risk article is deemed to have WorkSafe's approval if the article—
 
-- (a) is approved or certified by an organisation or agency, or under a programme or regime, recognised by the Secretary under subclause (2); and
+- (a) is approved or certified by an organisation or agency, or under a programme or regime, recognised by WorkSafe under subclause (2); and
 - (b) complies, as required, with any terms or conditions of the approval or certification.
 
-(2) The Secretary may, by notice in the *Gazette*, recognise an organisation or agency, or a programme or regime of compliance, for the purposes of subclause (1).
+(2) WorkSafe may, by notice in the *Gazette*, recognise an organisation or agency, or a programme or regime of compliance, for the purposes of subclause (1).
 
-(3) The Secretary may, by notice in the *Gazette*, specify conditions to which a deemed approval is subject.
+(3) WorkSafe may, by notice in the *Gazette*, specify conditions to which a deemed approval is subject.
 
-(4) The Secretary may, by notice in the *Gazette*,—
+(4) WorkSafe may, by notice in the *Gazette*,—
 
 - (a) vary or withdraw any deemed approval; or
 - (b) vary or revoke any conditions, or specify additional conditions, to which the deemed approval is subject.
@@ -2655,13 +2701,24 @@ SR 1997/60 [r 101(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 1997/60 [r 101(6)(b), (7)(b), (8), (9), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 86 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 86(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 86(1)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 86(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 86(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 86(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM2763728"></a>
 
 #### 87 Prohibitions relating to fittings and appliances
 
-(1) If the Secretary believes on reasonable grounds that a fitting or appliance is, or may be, electrically unsafe, the Secretary may prohibit all or any of the following activities in relation to the fitting or appliance: its manufacture, importation, sale (including an offer to sell), or use (including installation).
+(1) If WorkSafe believes on reasonable grounds that a fitting or appliance is, or may be, electrically unsafe, WorkSafe may prohibit all or any of the following activities in relation to the fitting or appliance: its manufacture, importation, sale (including an offer to sell), or use (including installation).
 
-(2) If a fitting or appliance is imported into New Zealand in purported compliance with the Conformity Cooperation Agreement but it does not in fact comply with the Conformity Cooperation Agreement, the Secretary may prohibit all or any of the following activities in relation to the fitting or appliance: its importation, sale (including an offer to sell), installation, or use (including installation).
+(2) If a fitting or appliance is imported into New Zealand in purported compliance with the Conformity Cooperation Agreement but it does not in fact comply with the Conformity Cooperation Agreement, WorkSafe may prohibit all or any of the following activities in relation to the fitting or appliance: its importation, sale (including an offer to sell), installation, or use (including installation).
 
 (3) A prohibition under this regulation—
 
@@ -2672,7 +2729,7 @@ SR 1997/60 [r 101(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
   - (i) if subclause (1) applies, is or may be electrically unsafe; or
   - (ii) if subclause (2) applies, does not comply with the Conformity Cooperation Agreement.
 
-(4) If the Secretary knows a New Zealand address of the manufacturer, importer, seller, or user concerned, the Secretary must give notice of the prohibition to that person before the date specified in the notice in the *Gazette* as the date on which the prohibition takes effect.
+(4) If WorkSafe knows a New Zealand address of the manufacturer, importer, seller, or user concerned, WorkSafe must give notice of the prohibition to that person before the date specified in the notice in the *Gazette* as the date on which the prohibition takes effect.
 
 (5) A prohibition made under this regulation may be varied or revoked in the same way that it may be made.
 
@@ -2682,6 +2739,9 @@ SR 1997/60 [r 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 87(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 87(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 87(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 87(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 87(6): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
@@ -2794,7 +2854,7 @@ SR 1997/60 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (3) The person who completes the inspection must—
 
 - (a) give the record of the inspection to the person requesting the inspection; and
-- (b) keep a copy of it for at least 3 years, or send a copy to the Secretary.
+- (b) keep a copy of it for at least 3 years, or send a copy to WorkSafe.
 
 (4) A person who owns an electrical medical device commits an offence and is liable on conviction to a level 1 penalty if the device is not inspected in accordance with subclause (1).
 
@@ -2804,6 +2864,7 @@ SR 1997/60 [r 46(2)(c), (d), (3), (4)](https://github.com/joshmcarthur/nz-legisl
 
 <details><summary>Amendment history</summary>
 
+- Regulation 91(3)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 91(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 91(4): amended, on 1 July 2013, by [regulation 7(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 91(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
@@ -3091,21 +3152,35 @@ SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 ## Part 9 Miscellaneous
 
-### Secretary's powers and obligations
+### WorkSafe's powers and obligations
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2763759"></a>
 
-#### 108 Secretary's power to prescribe forms, etc
+#### 108 WorkSafe's power to prescribe forms, etc
 
-(1) The Secretary may prescribe any form referred to in these regulations as a form prescribed by the Secretary.
+(1) WorkSafe may prescribe any form referred to in these regulations as a form prescribed by WorkSafe.
 
-(2) The Secretary may prescribe the form for warrant of electrical fitness stickers for the purpose of [regulation 78(3)(c)](#DLM2763714).
+(2) WorkSafe may prescribe the form for warrant of electrical fitness stickers for the purpose of [regulation 78(3)(c)](#DLM2763714).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 108 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 108(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 108(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2763760"></a>
 
-#### 109 Secretary's power to exempt from requirements
+#### 109 WorkSafe's power to exempt from requirements
 
-(1) The Secretary may exempt specific works, installations, fittings, appliances, associated equipment, persons, or things from any requirement imposed by or under all or any of the following:
+(1) WorkSafe may exempt specific works, installations, fittings, appliances, associated equipment, persons, or things from any requirement imposed by or under all or any of the following:
 
 - (a) in [Part 2](#DLM2763633), [regulation 21](#DLM2763645):
 - (b) in [Part 3](#DLM2763651), [regulations 27(2)](#DLM2763652), [28](#DLM2763653), [29](#DLM2763654), [31](#DLM2763656), and [33](#DLM2763658):
@@ -3117,7 +3192,7 @@ SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 - (a) specify the precise exemption sought and the reason; and
 - (b) demonstrate how safety, including electrical safety, will be ensured if the exemption is granted; and
-- (c) be made on a form prescribed by the Secretary; and
+- (c) be made on a form prescribed by WorkSafe; and
 - (d) be accompanied by the fee prescribed in [Schedule 5](#DLM2763792).
 
 (3) Every exemption—
@@ -3126,13 +3201,13 @@ SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (b) must specify the period for which it applies; and
 - (c) may impose conditions on the exemption.
 
-(4) The Secretary may amend or revoke an exemption—
+(4) WorkSafe may amend or revoke an exemption—
 
 - (a) if the holder of the exemption asks; or
 - (b) in order to prevent potential serious harm to any person or significant damage to property, but only after giving the holder at least 20 working days' notice of the proposed amendment or revocation; or
-- (c) if the Secretary is satisfied that the holder is not complying, or has not complied, with any conditions on the exemption, in which case the amendment or revocation has effect on the date of, or any later date specified in, the Secretary's notice.
+- (c) if WorkSafe is satisfied that the holder is not complying, or has not complied, with any conditions on the exemption, in which case the amendment or revocation has effect on the date of, or any later date specified in, the Secretary's notice.
 
-(5) The Secretary must give notice of an exemption, and any amendment or revocation of an exemption,—
+(5) WorkSafe must give notice of an exemption, and any amendment or revocation of an exemption,—
 
 - (a) to the applicant; and
 - (b) if the exemption, amendment, or revocation will affect a wider range of people than just the applicant, by notice in the *Gazette*.
@@ -3141,8 +3216,14 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 109 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 109(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 109(1)(d): replaced, on 1 July 2013, by [regulation 14](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747114) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 109(2)(b): amended, on 10 November 2011, by [regulation 42](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070479) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 109(2)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 109(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 109(4)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 109(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -3150,7 +3231,7 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 110 Issuing urgent instructions, orders, or requirements
 
-(1) In any case of urgency, the Secretary may issue instructions, orders, or requirements for securing the protection of persons from injury caused, directly or indirectly, by electricity.
+(1) In any case of urgency, WorkSafe may issue instructions, orders, or requirements for securing the protection of persons from injury caused, directly or indirectly, by electricity.
 
 (2) Any instruction, order, or requirement must be,—
 
@@ -3159,7 +3240,7 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) No instruction, order, or requirement issued under this regulation may remain in force for more than 6 months from its date of issue, whether or not it is amended after its issue.
 
-(4) The Secretary may amend or revoke any instruction, order, or requirement in the same way in which it was originally issued.
+(4) WorkSafe may amend or revoke any instruction, order, or requirement in the same way in which it was originally issued.
 
 (5) A person who fails to comply with an instruction, order, or requirement issued under this regulation commits an offence and is liable on conviction to a level 2 penalty.
 
@@ -3167,6 +3248,8 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 110(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 110(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 110(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 110(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
@@ -3178,10 +3261,17 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 111 *Gazette* notices to be published on Internet site
 
-The Secretary must ensure that a copy of every notice that is published or given in the *Gazette* under these regulations—
+WorkSafe must ensure that a copy of every notice that is published or given in the *Gazette* under these regulations—
 
-- (a) is published at the same time as, or as soon as practicable after, it is published in the *Gazette* on an Internet site maintained by or on behalf of the Secretary; and
+- (a) is published at the same time as, or as soon as practicable after, it is published in the *Gazette* on an Internet site maintained by or on behalf of WorkSafe; and
 - (b) contains a statement that identifies the Internet site on which a copy of the notice may be found.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 111: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 111(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5343643"></a>
 
@@ -3238,7 +3328,7 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 
 #### 112 Details that must be provided in reports of accidents
 
-(1) A person who is required to notify the Secretary of an accident, in accordance with [section 16](../../../act/public/1992/122-electricity-act-1992.md#DLM282438) of the Act, must give a full report in writing that sets out the following matters:
+(1) A person who is required to notify WorkSafe of an accident, in accordance with [section 16](../../../act/public/1992/122-electricity-act-1992.md#DLM282438) of the Act, must give a full report in writing that sets out the following matters:
 
 - (a) the name and contact details of the person giving notice (which should include, if possible, telephone and fax numbers, and an email address):
 - (b) the place, date, and time of the accident:
@@ -3251,11 +3341,19 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 - (i) the condition of any associated equipment involved, including its age:
 - (j) where known, the name, age, sex, occupation, and residential address of the victim.
 
-(2) An accident may initially be notified to the Secretary by telephone, fax, email, or any other electronic means, as long as the full written report is sent to the Secretary within 2 weeks after that initial notification.
+(2) An accident may initially be notified to WorkSafe by telephone, fax, email, or any other electronic means, as long as the full written report is sent to WorkSafe within 2 weeks after that initial notification.
 
-(3) The full written report may be sent to the Secretary by post, fax, email, or any other electronic means.
+(3) The full written report may be sent to WorkSafe by post, fax, email, or any other electronic means.
 
 1997/60 [r 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 112(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 112(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 112(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Recording certificate details
 
@@ -3269,14 +3367,16 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 
 #### 112A Database for recording certificate details on Internet site
 
-The Secretary must ensure that there is included on an Internet site, maintained by or on behalf of the Secretary, a database that records details of the following, in a manner that enables the information to be accessible in accordance with [regulation 112B](#DLM5343651):
+WorkSafe must ensure that there is included on an Internet site, maintained by or on behalf of WorkSafe, a database that records details of the following, in a manner that enables the information to be accessible in accordance with [regulation 112B](#DLM5343651):
 
 - (a) all certificates of compliance (including records of inspection) given for high-risk prescribed electrical work:
-- (b) any other certificates as determined by the Secretary.
+- (b) any other certificates as determined by WorkSafe.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 112A: inserted, on 1 July 2013, by [regulation 16](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747119) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 112A: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 112A(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -3284,15 +3384,17 @@ The Secretary must ensure that there is included on an Internet site, maintained
 
 #### 112B Access to database
 
-(1) The Secretary must ensure that the database referred to in [regulation 112A](#DLM5343650) is accessible to members of the public at all reasonable times.
+(1) WorkSafe must ensure that the database referred to in [regulation 112A](#DLM5343650) is accessible to members of the public at all reasonable times.
 
 (2) The database must be able to be searched by members of the public only by reference to the location (as defined in [regulation 74I](#DLM5341150)) of the relevant installation.
 
-(3) However, the Secretary must ensure that the Secretary and the Board are able to search the database by reference to whatever search criteria the Secretary determines will best enable the Secretary and the Board to fulfil their functions under the Act and these regulations.
+(3) However, WorkSafe must ensure that WorkSafe and the Board are able to search the database by reference to whatever search criteria WorkSafe determines will best enable WorkSafe and the Board to fulfil their functions under the Act and these regulations.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 112B: inserted, on 1 July 2013, by [regulation 16](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747119) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 112B(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 112B(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -3419,9 +3521,9 @@ The revocation of the [Electricity Regulations 1997](https://github.com/joshmcar
 
 #### 119 Arbitrators
 
-(1) The Secretary may from time to time, on request, appoint arbitrators for the purpose of providing opinions on disputes over whether the technical requirements of these regulations have been complied with.
+(1) WorkSafe may from time to time, on request, appoint arbitrators for the purpose of providing opinions on disputes over whether the technical requirements of these regulations have been complied with.
 
-(2) The term of appointment of any arbitrator is 2 years, unless otherwise agreed between the appointee and the Secretary.
+(2) The term of appointment of any arbitrator is 2 years, unless otherwise agreed between the appointee and WorkSafe.
 
 (3) The procedure to be used by the arbitrator in carrying out the functions referred to in subclause (1) may be determined by the arbitrator.
 
@@ -3430,6 +3532,13 @@ The revocation of the [Electricity Regulations 1997](https://github.com/joshmcar
 (5) The person who requested the arbitration must pay the prescribed fee, as set out in [Schedule 5](#DLM2763792), at the completion of the arbitration.
 
 SR 1997/60 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 119(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 119(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Revocation and amendments
 
@@ -3729,7 +3838,7 @@ Offence against \[*specify provision of [Electricity Act 1992](../../../act/publ
 
 ###### Details of informant
 
-Secretary/Registrar\*
+WorkSafe/Secretary/Registrar\*
 
 |  |
 | --- |
@@ -3803,6 +3912,7 @@ Further information about infringement offences and fees is contained in [sectio
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form 1: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Schedule 3 form 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3851,7 +3961,7 @@ Offence against \[*specify provision of [Electricity Act 1992](../../../act/publ
 
 ###### Details of informant
 
-Secretary/Registrar\*
+WorkSafe/Secretary/Registrar\*
 
 |  |
 | --- |
@@ -3931,6 +4041,7 @@ Further information about infringement offences and fees is contained in [sectio
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form 2: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Schedule 3 form 2: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4426,7 +4537,7 @@ Standards apply to lamps as set out in the following table:
 
 <a id="DLM2763792"></a>
 
-## Schedule 5 Prescribed fees payable to Secretary
+## Schedule 5 Prescribed fees payable to WorkSafe
 
 [rr 78](#DLM2763714), [85](#DLM2763726), [109](#DLM2763760), [119](#DLM2763774)
 
@@ -4437,6 +4548,12 @@ Standards apply to lamps as set out in the following table:
 | Application under regulation 109 for exemption from requirements | 400 |
 
 The fee for arbitration (as referred to in [regulation 119](#DLM2763774)) is $80 per hour.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2763794"></a>
 
@@ -4486,7 +4603,7 @@ The fee for arbitration (as referred to in [regulation 119](#DLM2763774)) is $80
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 March 2010.
 
@@ -4554,6 +4671,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483): [regulation 237](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
