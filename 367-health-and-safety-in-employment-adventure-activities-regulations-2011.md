@@ -10,9 +10,9 @@ gazetted: "2011-10-13"
 
 # Health and Safety in Employment (Adventure Activities) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/367/en/2012-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/367/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2012
+**Version as at:** 16 December 2013
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 10th day of October 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -68,22 +68,29 @@ In these regulations, unless the context requires another meaning,—
 - (a) directly provides the activities in person; or
 - (b) indirectly provides the activities through an employee or other person
 
-**recognised registrar** means a person or an organisation recognised by the Secretary under [regulation 17](#DLM3961503)
+**recognised registrar** means a person or an organisation recognised by WorkSafe under [regulation 17](#DLM3961503)
 
 **register** means to register an adventure activity operator under [regulation 15](#DLM3961509) as being authorised to provide certain adventure activities
 
 **registrar** means—
 
 - (a) the recognised registrar (if any); or
-- (b) the Secretary, if there is no recognised registrar
+- (b) WorkSafe, if there is no recognised registrar
 
 **safety audit standard** means a safety audit standard, including any changes to a safety audit standard, published by notice in the *Gazette* under [regulation 20](#DLM3961505)
 
-**safety auditor** means a person or an organisation recognised by the Secretary under [regulation 11](#DLM3961507)
-
-**Secretary** means the chief executive of the Department of Labour
+**safety auditor** means a person or an organisation recognised by WorkSafe under [regulation 11](#DLM3961507)
 
 **serious harm** has the meaning given by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **recognised registrar**: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 3 **registrar** paragraph (b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 3 **safety auditor**: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 3 **Secretary**: revoked, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM3961534"></a>
 
@@ -221,7 +228,13 @@ In these regulations, unless the context requires another meaning,—
 (3) However, this regulation applies to an adventure activity operator only on and from the earlier of—
 
 - (a) 1 November 2014:
-- (b) the day that is 9 months after the day on which the operator receives a written notice from the Secretary under [regulation 9](#DLM3961517).
+- (b) the day that is 9 months after the day on which the operator receives a written notice from WorkSafe under [regulation 9](#DLM3961517).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(3)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM3961519"></a>
 
@@ -229,7 +242,10 @@ In these regulations, unless the context requires another meaning,—
 
 (1) An adventure activity operator who provides an adventure activity to a participant in the period starting on 1 November 2011 and ending on 30 April 2012 must give a written notice to the Secretary on or before 30 April 2012.
 
-(2) Any other adventure activity operator who provides an adventure activity to a participant in the period starting on 1 May 2012 and ending on 31 December 2013 must give a written notice to the Secretary before providing the first such activity.
+(2) Any other adventure activity operator who provides an adventure activity to a participant in the period starting on 1 May 2012 and ending on 31 December 2013 must, before providing the first such activity, give a written notice to—
+
+- (a) the Secretary, if the first such activity is provided in the period starting on 1 May 2012 and ending on 30 November 2013; or
+- (b) WorkSafe, if the first such activity is provided in the period starting on 16 December 2013 and ending on 31 December 2013.
 
 (3) The written notice must—
 
@@ -247,22 +263,37 @@ In these regulations, unless the context requires another meaning,—
 
 (5) An operator whose written notice includes evidence of a safety audit that has been commenced, but not completed, may give a further written notice to the Secretary on or before 31 December 2012 with evidence that the audit has been passed.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 8(2): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM3961517"></a>
 
-#### 9 Secretary may require earlier safety audit and registration
+#### 9 WorkSafe may require earlier safety audit and registration
 
-(1) The Secretary may, in the period starting on 1 May 2012 and ending on 31 December 2013, give a written notice to an adventure activity operator that requires the operator to—
+(1) WorkSafe may, in the period starting on 1 May 2012 and ending on 31 December 2013, give a written notice to an adventure activity operator that requires the operator to—
 
 - (a) initiate a safety audit of the operator's provision of adventure activities with a safety auditor within 3 months after the date on which the operator receives the notice; and
 - (b) pass the safety audit, and become registered as an adventure activity operator authorised to provide the adventure activities, within 6 months after the date on which the audit starts.
 
-(2) A written notice may be given at the Secretary's discretion.
+(2) A written notice may be given at WorkSafe's discretion.
 
-(3) However, the Secretary must not give a written notice if, when the notice is to be given,—
+(3) However, WorkSafe must not give a written notice if, when the notice is to be given,—
 
-- (a) the Secretary has received a notice given under [regulation 8(4)](#DLM3961519) or (5) that includes evidence that the operator has passed a safety audit of the operator's provision of the adventure activities; and
+- (a) the Secretary has received a notice given under [regulation 8(4) or (5)](#DLM3961519) that includes evidence that the operator has passed a safety audit of the operator's provision of the adventure activities; and
 - (b) the safety audit was passed within the last 3 years and any period of validity specified for the safety audit has not ended; and
-- (c) the Secretary considers that the auditor that provided the safety audit had the appropriate experience and qualifications to do so.
+- (c) WorkSafe considers that the auditor that provided the safety audit had the appropriate experience and qualifications to do so.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 9(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 9(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 9(3): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Safety auditors
 
@@ -283,54 +314,81 @@ The functions of a safety auditor are—
 
 #### 11 Recognition as safety auditor
 
-(1) The Secretary may recognise a person or an organisation as a safety auditor only in accordance with this regulation.
+(1) WorkSafe may recognise a person or an organisation as a safety auditor only in accordance with this regulation.
 
-(2) The person or organisation must apply in writing to the Secretary.
+(2) The person or organisation must apply in writing to WorkSafe.
 
-(3) The Secretary must be satisfied that—
+(3) WorkSafe must be satisfied that—
 
 - (a) the person or organisation has the appropriate experience and qualifications to carry out the proposed audits; and
 - (b) the person or organisation is likely to carry out the audits in a way that is objective and that promotes safety and the public interest; and
 - (c) the person or organisation is unlikely to have a conflict of interest that cannot be appropriately managed in carrying out the audits and doing anything else that the person or organisation does or is likely to do; and
 - (d) it is otherwise appropriate to recognise the person or organisation as a safety auditor.
 
-(4) The Secretary must, if granting recognition, give a written notice to the person or organisation that—
+(4) WorkSafe must, if granting recognition, give a written notice to the person or organisation that—
 
 - (a) states that the person or organisation is recognised as a safety auditor; and
 - (b) specifies the period for which the person or organisation is recognised; and
 - (c) specifies the conditions of the recognition (if any) imposed under [regulation 12](#DLM3961524).
 
-(5) The Secretary must, if declining to grant recognition, give a written notice to the person or organisation stating that recognition has not been granted.
+(5) WorkSafe must, if declining to grant recognition, give a written notice to the person or organisation stating that recognition has not been granted.
 
 (6) Recognition may be renewed under this regulation as if it were a new recognition.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 11(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 11(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 11(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 11(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM3961524"></a>
 
 #### 12 Conditions of recognition as safety auditor
 
-(1) The Secretary may, when granting recognition as a safety auditor,—
+(1) WorkSafe may, when granting recognition as a safety auditor,—
 
-- (a) impose any conditions of recognition that the Secretary considers are required in the interests of safety:
+- (a) impose any conditions of recognition that WorkSafe considers are required in the interests of safety:
 - (b) impose, at the Secretary's discretion, a condition of recognition that limits the safety auditor to only specified locations or types of adventure activity or equipment.
 
-(2) The Secretary may, at his or her discretion, withdraw a condition of recognition by written notice to the safety auditor.
+(2) WorkSafe may, at his or her discretion, withdraw a condition of recognition by written notice to the safety auditor.
 
 (3) A safety auditor must comply with the conditions of the auditor's recognition.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 12(1)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 12(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM3961595"></a>
 
 #### 13 Withdrawal of recognition as safety auditor
 
-(1) The Secretary may withdraw a safety auditor's recognition as a safety auditor only in accordance with this regulation.
+(1) WorkSafe may withdraw a safety auditor's recognition as a safety auditor only in accordance with this regulation.
 
-(2) The Secretary must be satisfied on reasonable grounds that—
+(2) WorkSafe must be satisfied on reasonable grounds that—
 
 - (a) the safety auditor has breached a condition of the auditor's recognition; or
 - (b) it is in the interests of safety to withdraw the safety auditor's recognition.
 
-(3) The Secretary must give the safety auditor an opportunity to be heard on the proposal to withdraw recognition.
+(3) WorkSafe must give the safety auditor an opportunity to be heard on the proposal to withdraw recognition.
 
-(4) The Secretary must, if withdrawing recognition, give a written notice to the safety auditor stating that the auditor's recognition as a safety auditor has been withdrawn.
+(4) WorkSafe must, if withdrawing recognition, give a written notice to the safety auditor stating that the auditor's recognition as a safety auditor has been withdrawn.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 13(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 13(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 13(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Registrar and registration
 
@@ -400,50 +458,76 @@ The functions of the registrar are—
 
 #### 17 Recognition as registrar
 
-(1) The Secretary may recognise a person or an organisation as the registrar only in accordance with this regulation.
+(1) WorkSafe may recognise a person or an organisation as the registrar only in accordance with this regulation.
 
-(2) The person or organisation must apply in writing to the Secretary.
+(2) The person or organisation must apply in writing to WorkSafe.
 
-(3) The Secretary must be satisfied that—
+(3) WorkSafe must be satisfied that—
 
 - (a) the person or organisation is likely to carry out registration in a way that is objective and that promotes safety and the public interest; and
 - (b) the person or organisation is unlikely to have a conflict of interest that cannot be appropriately managed in carrying out registration and doing anything else that the person or organisation does or is likely to do; and
 - (c) it is otherwise appropriate to recognise the person or organisation as the registrar.
 
-(4) The Secretary must, if granting recognition, give a written notice to the person or organisation that—
+(4) WorkSafe must, if granting recognition, give a written notice to the person or organisation that—
 
 - (a) states that the person or organisation is recognised as the registrar; and
 - (b) specifies the period for which the person or organisation is recognised; and
 - (c) specifies the conditions of the recognition (if any) imposed under [regulation 18](#DLM3961532).
 
-(5) The Secretary must, if declining to grant recognition, give a written notice to the person or organisation stating that recognition has not been granted.
+(5) WorkSafe must, if declining to grant recognition, give a written notice to the person or organisation stating that recognition has not been granted.
 
 (6) Recognition may be renewed under this regulation as if it were a new recognition.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 17(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 17(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 17(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 17(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM3961532"></a>
 
 #### 18 Conditions of recognition as registrar
 
-(1) The Secretary may, when granting recognition as the registrar, impose any conditions of recognition that the Secretary considers are required in the interests of safety.
+(1) WorkSafe may, when granting recognition as the registrar, impose any conditions of recognition that WorkSafe considers are required in the interests of safety.
 
-(2) The Secretary may, at his or her discretion, withdraw a condition of recognition by written notice to the registrar.
+(2) WorkSafe may, at his or her discretion, withdraw a condition of recognition by written notice to the registrar.
 
 (3) The registrar must comply with the conditions of the registrar's recognition.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 18(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM3961602"></a>
 
 #### 19 Withdrawal of recognition as registrar
 
-(1) The Secretary may withdraw the registrar's recognition as the registrar only in accordance with this regulation.
+(1) WorkSafe may withdraw the registrar's recognition as the registrar only in accordance with this regulation.
 
-(2) The Secretary must be satisfied on reasonable grounds that—
+(2) WorkSafe must be satisfied on reasonable grounds that—
 
 - (a) the registrar has breached a condition of the registrar's recognition; or
 - (b) it is in the interests of safety to withdraw the registrar's recognition.
 
-(3) The Secretary must give the registrar an opportunity to be heard on the proposal to withdraw recognition.
+(3) WorkSafe must give the registrar an opportunity to be heard on the proposal to withdraw recognition.
 
-(4) The Secretary must, if withdrawing recognition, give a written notice to the registrar stating that the registrar's recognition as the registrar has been withdrawn.
+(4) WorkSafe must, if withdrawing recognition, give a written notice to the registrar stating that the registrar's recognition as the registrar has been withdrawn.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 19(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 19(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 19(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Safety audit standards
 
@@ -451,9 +535,9 @@ The functions of the registrar are—
 
 #### 20 Publication of safety audit standards
 
-(1) The Secretary must develop, and continue to review, 1 or more safety audit standards.
+(1) WorkSafe must develop, and continue to review, 1 or more safety audit standards.
 
-(2) The Secretary may publish a safety audit standard, or a change to a safety audit standard, by notice in the *Gazette*.
+(2) WorkSafe may publish a safety audit standard, or a change to a safety audit standard, by notice in the *Gazette*.
 
 (3) Safety audit standards must specify standards or requirements with which adventure activity operators must comply to reduce risks when an operator provides adventure activities.
 
@@ -463,6 +547,8 @@ The functions of the registrar are—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 20(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 20(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 20(3A): inserted, on 15 December 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/343-health-and-safety-in-employment-adventure-activities-amendment-regulations-2012.md) of the Health and Safety in Employment (Adventure Activities) Amendment Regulations 2012 (SR 2012/343).
 
 </details>
@@ -473,7 +559,7 @@ The functions of the registrar are—
 
 #### 21 Exemptions for adventure activity operators
 
-(1) The Secretary may, at his or her discretion, grant an exemption from the requirement in [regulation 7(1)(a)](#DLM3961515) (that an adventure activity operator must not provide an adventure activity to a participant unless, when the activity is provided, the operator is registered to provide it).
+(1) WorkSafe may, at his or her discretion, grant an exemption from the requirement in [regulation 7(1)(a)](#DLM3961515) (that an adventure activity operator must not provide an adventure activity to a participant unless, when the activity is provided, the operator is registered to provide it).
 
 (2) An exemption may apply to—
 
@@ -481,20 +567,30 @@ The functions of the registrar are—
 - (b) 1 or more types of adventure activity operator:
 - (c) any adventure activity operator who provides 1 or more particular adventure activities or types of adventure activity.
 
-(3) The Secretary may, when granting an exemption, impose any conditions of the exemption that the Secretary thinks fit.
+(3) WorkSafe may, when granting an exemption, impose any conditions of the exemption that WorkSafe thinks fit.
 
-(4) The Secretary must, if granting an exemption, publish a notice in the *Gazette* that—
+(4) WorkSafe must, if granting an exemption, publish a notice in the *Gazette* that—
 
 - (a) specifies or describes the adventure activity operators to whom the exemption applies; and
 - (b) states the effect of the exemption; and
 - (c) specifies any conditions of the exemption.
 
-(5) The Secretary may cancel an exemption if the Secretary is satisfied that it is proper to do so.
+(5) WorkSafe may cancel an exemption if WorkSafe is satisfied that it is proper to do so.
 
-(6) The Secretary must, if cancelling an exemption, publish a notice in the *Gazette* that—
+(6) WorkSafe must, if cancelling an exemption, publish a notice in the *Gazette* that—
 
 - (a) specifies the day on which the exemption is cancelled, which must be a reasonable period after the day on which the notice is published; and
 - (b) states the effect of the cancellation of the exemption.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 21(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 21(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 21(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 21(6): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM4080414"></a>
 
@@ -547,53 +643,26 @@ Snow activities (if done outdoors and outside a patrolled ski area) such as the 
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 13 October 2011.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment (Adventure Activities) Regulations 2011. The reprint incorporates all the amendments to the regulations as at 15 December 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health and Safety in Employment (Adventure Activities) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 [Health and Safety in Employment (Adventure Activities) Amendment Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/343-health-and-safety-in-employment-adventure-activities-amendment-regulations-2012.md) (SR 2012/343)
