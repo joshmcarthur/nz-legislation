@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 16 December 2013
 
 **Assent:** 17 May 1993
 
@@ -2970,7 +2970,7 @@ In this Part, unless the context otherwise requires,—
 - (bd) the Ministry of Health:
 - (c) the Ministry of Justice:
 - (d) the Department of Corrections:
-- (e) the Department of Labour:
+- (e) the Ministry of Business, Innovation, and Employment:
 - (f) the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (fa) the Housing New Zealand Corporation established (as the Housing Corporation of New Zealand) by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974:
 - (g) the Inland Revenue Department:
@@ -2981,6 +2981,7 @@ In this Part, unless the context otherwise requires,—
 - (h) the New Zealand Customs Service:
 - (ha) the Registrar of Motor Vehicle Traders:
 - (i) the Regulator, as defined in the Accident Insurance Act 1998:
+- (ia) WorkSafe New Zealand:
 - (j) any tertiary institution, secondary school, or private training establishment (as those terms are defined in the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)) to which [section 226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [section 238B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (k) the Ministry of Education:
 - (l) the New Zealand Teachers Council established under [Part 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
@@ -3002,6 +3003,7 @@ In this Part, unless the context otherwise requires,—
 - Section 97 **specified agency** paragraph (bc): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 **specified agency** paragraph (bd): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 **specified agency** paragraph (c): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 97 **specified agency** paragraph (e): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97 **specified agency** paragraph (fa): inserted, on 1 July 2006, by [section 8(2)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374699) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 **specified agency** paragraph (ga): inserted, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 97 **specified agency** paragraph (gb): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -3009,6 +3011,7 @@ In this Part, unless the context otherwise requires,—
 - Section 97 **specified agency** paragraph (gd): inserted, on 21 April 2005, by [section 16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 97 **specified agency** paragraph (gd): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 **specified agency** paragraph (ha): inserted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 97 **specified agency** paragraph (ia): inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97 **specified agency** paragraph (k): added, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 97 **specified agency** paragraph (l): added, on 20 May 2010, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
@@ -4089,6 +4092,7 @@ The income of the Commissioner shall be exempt from income tax.
 | Fisheries Act 1996 | [Sections 98](../1996/88-fisheries-act-1996.md#DLM396955) and [124](../1996/88-fisheries-act-1996.md#DLM397621) |
 | Friendly Societies and Credit Unions Act 1982 | [Sections 5](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59817), [40](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59863), and [130](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60858) |
 | Gambling Act 2003 | [Section 204](../2003/51-gambling-act-2003.md#DLM209389) |
+| Health and Safety in Employment Act 1992 | section 19ZZB |
 | Health Practitioners Competence Assurance Act 2003 | [Section 137](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204364) |
 | Immigration Advisers Licensing Act 2007 | [Section 77](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407389) |
 | Incorporated Societies Act 1908 | [Section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) |
@@ -4123,6 +4127,7 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 16 December 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
 - Schedule 2 Part 1: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 2 Part 1: amended, on 31 August 2012, by [section 17](../2012/70-wine-amendment-act-2012.md#DLM4445000) of the Wine Amendment Act 2012 (2012 No 70).
 - Schedule 2 Part 1: amended, on 31 August 2012, by [section 19](../2012/59-animal-products-amendment-act-2012.md#DLM4443803) of the Animal Products Amendment Act 2012 (2012 No 59).
@@ -4417,7 +4422,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 | *Registrar of Motor Vehicles records*<br>**Subject** | **Description** | **Access available to** |
 | --- | --- | --- |
-| Motor vehicles register | A national register of all motor vehicles | Ministry of Justice (including for the purpose of enforcing civil debts)<br>Ministry of Transport<br>Police<br>Local authorities authorised under [section 112](#DLM298401)<br>Serious Fraud Office<br>Department of Labour (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing immigration or health and safety in employment legislation)<br>Ministry of Fisheries (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing fisheries legislation and any other enactment that confers enforcement powers on fisheries officers)<br>New Zealand Customs Service (access is limited to obtaining information for the purposes of enforcing legislation for which the Service has enforcement powers)<br>New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Agency by—<br>- (a) [section 95(1)](../2003/118-land-transport-management-act-2003.md#DLM228046) of the Land Transport Management Act 2003:<br>- (b) the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626)<br>Legal Services Commissioner (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter)<br>An enforcement authority under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229). |
+| Motor vehicles register | A national register of all motor vehicles | Ministry of Justice (including for the purpose of enforcing civil debts)<br>Ministry of Transport<br>Police<br>Local authorities authorised under [section 112](#DLM298401)<br>Serious Fraud Office<br>WorkSafe New Zealand (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing the health and safety in employment legislation)<br>Ministry of Business, Innovation, and Employment (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing immigration legislation)<br>Ministry of Fisheries (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing fisheries legislation and any other enactment that confers enforcement powers on fisheries officers)<br>New Zealand Customs Service (access is limited to obtaining information for the purposes of enforcing legislation for which the Service has enforcement powers)<br>New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Agency by—<br>- (a) [section 95(1)](../2003/118-land-transport-management-act-2003.md#DLM228046) of the Land Transport Management Act 2003:<br>- (b) the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626)<br>Legal Services Commissioner (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter)<br>An enforcement authority under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229). |
 
 |  |  |  |
 | --- | --- | --- |
@@ -4432,6 +4437,7 @@ that information shall be destroyed by that agency as soon as practicable after 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Schedule 5: amended, on 1 November 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) of the Privacy Amendment Act 2011 (2011 No 44).
 - Schedule 5: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 5: amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -4742,6 +4748,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Health and Safety in Employment Amendment Act 2013 (2013 No 95): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md)
+
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affairs) Order 2013 (SR 2013/374): [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/374-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md)
 
