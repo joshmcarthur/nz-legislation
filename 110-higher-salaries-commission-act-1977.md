@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 16 December 2013
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -27,7 +27,7 @@ This Act is administered by the Ministry of Business, Innovation, and Employment
 
 <details><summary>Amendment history</summary>
 
-- Act name: substituted, on 1 April 2003, by [section 3(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Act name: replaced, on 1 April 2003, by [section 3(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -75,13 +75,13 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 2: substituted (with effect on 1 April 1985), on 29 October 1985, by [section 2(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM80598) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
+- Section 2: replaced (with effect on 1 April 1985), on 29 October 1985, by [section 2(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM80598) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
 - Section 2 **allowance**: inserted, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 2 **Authority**: inserted, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 2 **Commission**: repealed, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 2 **health service**: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 - Section 2 **junior dental officer**: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
-- Section 2 **remuneration**: substituted, on 1 April 1988, by section 2(2) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
+- Section 2 **remuneration**: replaced, on 1 April 1988, by section 2(2) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 - Section 2 **resident medical officer**: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 
 </details>
@@ -257,7 +257,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 1 April 1988, by section 3 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Section 11: replaced, on 1 April 1988, by section 3 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 11 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 11: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
@@ -270,7 +270,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 (1) The functions of the Authority shall be—
 
 - (a) to consider and determine the following matters:
-  - (i) the salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md):
+  - (i) the salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md):
   - (ii) *\[Repealed\]*
   - (iii) *\[Repealed\]*
   - (iv) *\[Repealed\]*
@@ -289,6 +289,8 @@ There shall from time to time be appointed by the chief executive of the Departm
 - (a) the maximum amount that in any year may be paid by way of superannuation subsidy (which amount must be the same for all members but which may be expressed as a specified monetary amount or as a percentage of an ordinary member's salary as the Authority determines) in respect of those members of the House of Representatives who choose to contribute to any registered superannuation scheme; and
 - (b) the contribution that the member must make to that registered superannuation scheme in order to be entitled to any of the subsidy referred to in paragraph (a), expressed as a ratio of the subsidy to the member's contribution.
 
+(2AB) For the avoidance of doubt, the superannuation subsidy may only be paid in accordance with subsection (2A)(a) if a member makes a contribution in the actual year to which the subsidy relates, and a member may not, in any year, make a lump sum payment of contributions in respect of past years and claim an entitlement to a subsidy in respect of the contributions paid in that year that relates to past years.
+
 (2B) For the avoidance of doubt, it is hereby declared that the Crown's liability to any registered superannuation scheme to which a member referred to in subsection (1)(ba) chooses to contribute shall be limited to payment of such subsidy as may be determined pursuant to subsection (2A).
 
 (2C) In this section **registered superannuation scheme** means any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
@@ -297,22 +299,24 @@ There shall from time to time be appointed by the chief executive of the Departm
 
 <details><summary>Amendment history</summary>
 
-- Section 12: substituted, on 1 April 1988, by section 4 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Section 12: replaced, on 1 April 1988, by section 4 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 12 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12(1)(a)(i): amended, on 16 December 2013, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 12(1)(a)(i): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1)(a)(ii): repealed, on 8 December 2009, by [section 6](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337715) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 12(1)(a)(iii): repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 12(1)(a)(iv): repealed, on 1 November 1989, by [section 2(1)](../1989/35-higher-salaries-commission-amendment-act-1989.md#DLM160805) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
 - Section 12(1)(a)(va): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 12(1)(a)(vi): repealed, on 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 12(1)(b): substituted, on 1 July 1992, by section 2(1) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
-- Section 12(1)(ba): substituted, on 1 October 1995, by [section 32(1)](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366272) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 12(1)(b): replaced, on 1 July 1992, by section 2(1) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 12(1)(ba): replaced, on 1 October 1995, by [section 32(1)](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366272) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 12(1)(bb): inserted, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(2A): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 12(2A): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(2A)(a): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12(2AB): inserted, on 16 December 2013, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 12(2B): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 12(2C): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 
@@ -411,17 +415,17 @@ There shall from time to time be appointed by the chief executive of the Departm
 
 <details><summary>Amendment history</summary>
 
-- Section 12B: substituted, on 1 July 1992, by section 3(1) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 12B: replaced, on 1 July 1992, by section 3(1) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 12B heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 12B(1)(a): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 12B(1)(a): replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 12B(1)(aa): inserted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 12B(1)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 12B(1)(ba): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
-- Section 12B(1)(e): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
-- Section 12B(1)(f): added, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 12B(1)(e): replaced, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 12B(1)(f): inserted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 12B(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 12B(2)(b): substituted, on 1 October 1995, by [section 32(2)](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366272) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 12B(2)(b): replaced, on 1 October 1995, by [section 32(2)](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366272) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 12B(3): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(5): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(9): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -482,7 +486,7 @@ SR 1974/143 r 23(5)
 
 <details><summary>Amendment history</summary>
 
-- Section 14: substituted, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 14: replaced, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -508,7 +512,7 @@ SR 1974/143 r 23(5)
 <details><summary>Amendment history</summary>
 
 - Section 15(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 15(2): substituted (with effect on 1 April 1985), on 29 October 1985, by [section 9(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
+- Section 15(2): replaced (with effect on 1 April 1985), on 29 October 1985, by [section 9(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
 - Section 15(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 15(2)(a): amended, on 8 December 2009, by [section 8](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337717) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 15(2)(a): amended, on 1 November 1989, by [section 2(4)](../1989/35-higher-salaries-commission-amendment-act-1989.md#DLM160805) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
@@ -528,7 +532,8 @@ SR 1974/143 r 23(5)
 - (a) by giving a copy of it to each of the following persons, namely—
   - (i) the Prime Minister:
   - (ii) the Speaker of the House of Representatives:
-  - (iii) the leader of the official Opposition; and
+  - (iii) the leader of the official Opposition:
+  - (iv) the General Manager of the Parliamentary Service; and
 - (b) by publishing it in the *Gazette* not later than 14 days after the date on which a copy of it is given to the Prime Minister.
 
 (2) A determination to which subsection (1) applies is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) but is not required to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act and is not a disallowable instrument for the purposes of that Act.
@@ -537,6 +542,8 @@ SR 1974/143 r 23(5)
 
 - Section 16 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 16(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 16(1)(a)(iii): amended, on 16 December 2013, by [section 61(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 16(1)(a)(iv): inserted, on 16 December 2013, by [section 61(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 16(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -563,7 +570,7 @@ SR 1974/143 r 23(5)
 
 <details><summary>Amendment history</summary>
 
-- Section 17: substituted, on 1 July 1992, by section 5 of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 17: replaced, on 1 July 1992, by section 5 of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 17(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 17(2): amended, on 2 October 2001, by [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 17(3): repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -576,12 +583,18 @@ SR 1974/143 r 23(5)
 
 Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Authority must—
 
-- (a) consult with the Commissioner of Inland Revenue about the taxation consequences of the Authority's proposed determination; and
-- (b) consult with the Speaker of the House of Representatives and the Minister who has, with the authority of the Prime Minister, for the time being assumed responsibility for Ministerial services, about the services for which they have jurisdiction.
+- (a) consult the Speaker of the House of Representatives and the Minister who is, with the authority of the Prime Minister, for the time being responsible for Ministerial Services about the services for which they have jurisdiction, including, for the purposes of [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013, about—
+  - (i) whether any element of personal benefit or potential personal benefit for members of Parliament, Ministers, or their family members arises under an entitlement to a service; and
+  - (ii) in the case of any such benefit arising under directions issued by the Speaker under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) or [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of that Act or a determination made by the Minister Responsible for Ministerial Services under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of that Act, the value of any such benefit assessed by the Speaker or the Minister; and
+- (b) consult the Commissioner of Inland Revenue—
+  - (i) about the taxation consequences of the Authority's proposed determination; and
+  - (ii) as required under [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services Act 2013).
 
 <details><summary>Amendment history</summary>
 
 - Section 17A: inserted, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 17A(a): replaced, on 16 December 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 17A(b): replaced, on 16 December 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
 </details>
 
@@ -604,7 +617,7 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 
 <details><summary>Amendment history</summary>
 
-- Section 18: substituted, on 1 April 1988, by section 7 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Section 18: replaced, on 1 April 1988, by section 7 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 18 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 18(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 18(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
@@ -655,7 +668,7 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 
 <details><summary>Amendment history</summary>
 
-- Section 19: substituted, on 1 April 1988, by section 8(1) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Section 19: replaced, on 1 April 1988, by section 8(1) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 19(1A): inserted, on 1 July 1992, by section 6 of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 19(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
@@ -692,7 +705,7 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 
 <details><summary>Amendment history</summary>
 
-- Section 21: substituted, on 1 April 1988, by section 10 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Section 21: replaced, on 1 April 1988, by section 10 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Section 21 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 21(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 21(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
@@ -729,7 +742,7 @@ Before making a determination under [section 12(1)(a)(i)](#DLM15697), the Author
 
 (1) Where any position is subject to the determination of the Authority under [section 12(1)(a)](#DLM15697) or [section 12B](#DLM16119) and the remuneration for that position is determined by the Authority at a rate that is lower than that being lawfully received by the holder of that position, his remuneration shall not be reduced as a result of that determination.
 
-(2) This principle does not apply to any change in remuneration arising from the [Remuneration Authority (Members of Parliament) Amendment Act 2002](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167436).
+(2) This principle does not apply to any change in remuneration arising from the [Remuneration Authority (Members of Parliament) Amendment Act 2002](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167436) or [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) or [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013.
 
 SR 1974/143 r 29
 
@@ -739,7 +752,8 @@ SR 1974/143 r 29
 - Section 24(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 24(1): amended (with effect on 1 April 1985), on 29 October 1985, by [section 9(1)](../1985/135-higher-salaries-commission-amendment-act-no-2-1985.md#DLM81011) of the Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
 - Section 24(1): amended, on 11 November 1982, by section 4 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
-- Section 24(2): added, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 24(2): inserted, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 24(2): amended, on 16 December 2013, by [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
 </details>
 
@@ -844,7 +858,7 @@ Where any university or the University Grants Committee considers that any remun
 
 <details><summary>Amendment history</summary>
 
-- Section 32: substituted, on 11 November 1982, by section 5 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
+- Section 32: replaced, on 11 November 1982, by section 5 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
 - Section 32 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 32: amended, on 8 December 2009, by [section 10](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337719) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
 - Section 32: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
@@ -948,7 +962,7 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: substituted, on 1 April 1988, by section 14 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Schedule 4: replaced, on 1 April 1988, by section 14 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
 - Schedule 4 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
@@ -1205,6 +1219,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [sections 60–63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
