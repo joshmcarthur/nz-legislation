@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 16 December 2013
 
 **Assent:** 17 December 1992
 
@@ -174,9 +174,9 @@ The purposes of this Act are—
 
 **maintain** includes to repair; and **maintenance** has a corresponding meaning
 
-**Minister**, in any provision of this Act, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of that provision
+**Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**Ministry**, in any provision of this Act, means the department of State that, with the authority of the Prime Minister, is responsible for the administration of that provision
+**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **official standard** means—
 
@@ -237,7 +237,7 @@ The purposes of this Act are—
 
 **roading structure** means any bridge, underpass, overpass, culvert, or tunnel
 
-**Secretary**, in any provision of this Act, means the chief executive of the Ministry responsible for the administration of that provision; and includes any person for the time being authorised by delegation to exercise or perform any of the powers or functions of the Secretary under that provision
+**Secretary** means the chief executive of the Ministry
 
 **serious harm** means—
 
@@ -267,7 +267,9 @@ The purposes of this Act are—
 **works**—
 
 - (a) means any fittings that are used, or designed or intended for use, in or in connection with the generation, conversion, transformation, or conveyance of electricity; but
-- (b) does not include any part of an electrical installation.
+- (b) does not include any part of an electrical installation
+
+**WorkSafe** means WorkSafe New Zealand established by [section 5](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302049) of the WorkSafe New Zealand Act 2013.
 
 (2) *\[Repealed\]*
 
@@ -350,8 +352,8 @@ and, in this definition,—
 - Section 2(1) **level crossing**: substituted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **lines**: inserted, on 18 October 2004, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) of the Electricity Amendment Act 2004 (2004 No 80).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **Minister**: substituted, on 5 December 2006, by [section 6(2)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 2(1) **Ministry**: substituted, on 5 December 2006, by [section 6(2)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) **Minister**: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 2(1) **Ministry**: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) **national grid**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **performance standards**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **place**: inserted, on 1 April 2010, by [section 6(5)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -379,7 +381,7 @@ and, in this definition,—
 - Section 2(1) **road** paragraph (c): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) **rules** and **electricity governance rules**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **Rulings Panel**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
-- Section 2(1) **Secretary**: substituted, on 5 December 2006, by [section 6(3)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) **Secretary**: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) **serious harm**: inserted, on 5 December 2006, by [section 6(1)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **subsidiary**: repealed, on 28 September 1993, by section 2(1) of the Electricity Amendment Act 1993 (1993 No 143).
 - Section 2(1) **supervision**: amended, on 1 April 2010, by [section 6(8)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -390,6 +392,7 @@ and, in this definition,—
 - Section 2(1) **Transpower**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **vehicle**: amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **works** paragraph (b): substituted, on 1 November 2010, by [section 162(2)](../2010/116-electricity-industry-act-2010.md#DLM2634602) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 2(1) **WorkSafe**: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(2): repealed, on 1 April 2010, by [section 6(9)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(3): substituted, on 8 August 2001, by [section 7(3)](../2001/40-electricity-amendment-act-2001.md#DLM97078) of the Electricity Amendment Act 2001 (2001 No 40).
 - Section 2(3) **property** paragraph (c): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2011 No 22).
@@ -448,23 +451,75 @@ This Act binds the Crown.
 
 </details>
 
-### Functions and powers of Secretary
-
-<a id="DLM282422"></a>
-
-#### 5 Functions of Secretary
-
-The functions of the Secretary or Secretaries under this Act are—
-
-- (a) to carry out such enquiries, tests, audits, or investigations as may be necessary to determine whether or not a person is complying with this Act:
-- (b) to take all such lawful steps as may be necessary to ensure the safe supply and use of electricity:
-- (c) to perform such other functions as are provided for under this Act.
-
-1982 No 27 s 5
+### Functions and powers of WorkSafe and Secretary
 
 <details><summary>Amendment history</summary>
 
-- Section 5: amended, on 5 December 2006, by [section 7](../2006/70-electricity-amendment-act-2006.md#DLM394688) of the Electricity Amendment Act 2006 (2006 No 70).
+- Heading: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
+<a id="DLM282422"></a>
+
+#### 5 Functions of WorkSafe
+
+(1) The functions of WorkSafe under this Act are—
+
+- (a) to carry out such inquiries, tests, audits, or investigations as may be necessary to determine whether a person is complying with this Act:
+- (b) to take all such lawful steps as may be necessary to ensure the safe supply and use of electricity:
+- (c) to perform such other functions as are provided for under this Act.
+
+(2) This section is subject to [section 5A](#DLM5834220).
+
+<details><summary>Amendment history</summary>
+
+- Section 5: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
+<a id="DLM5834220"></a>
+
+#### 5A Functions of Secretary
+
+(1) The Secretary—
+
+- (a) must carry out the functions conferred on the Secretary under this Act or regulations made under this Act; and
+- (b) may carry out a function conferred on WorkSafe under a specified provision of this Act or regulations made under this Act in relation to a specified matter.
+
+(2) The Prime Minister may, by notice in the *Gazette*, specify—
+
+- (a) 1 or more matters in relation to which the Secretary may carry out functions conferred on WorkSafe under this Act; and
+- (b) 1 or more provisions of this Act or regulations made under this Act that confer functions on WorkSafe and under which the Secretary may exercise functions in relation to the specified matter.
+
+(3) If the Secretary carries out a function in relation to a specified matter, every reference to WorkSafe in the relevant specified provision must be read as if it were a reference to the Secretary.
+
+(4) Without limiting subsection (3), the Secretary has the powers necessary to carry out the functions in a specified provision in relation to a specified matter in accordance with this Act.
+
+(5) WorkSafe and the Secretary must work co-operatively to ensure that their functions under this Act and any regulations made under this Act are carried out in an effective and efficient manner.
+
+(6) In this section,—
+
+**specified matter** means a matter that is specified in a *Gazette* notice under subsection (2)(a)
+
+**specified provision** means a provision that is specified in a *Gazette* notice under subsection (2)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
+<a id="DLM5834225"></a>
+
+#### 5B WorkSafe and Secretary must share information
+
+(1) WorkSafe must provide information to the Secretary if the information is necessary or desirable for the Secretary to carry out his or her functions under this Act.
+
+(2) The Secretary must provide information to WorkSafe if the information is necessary or desirable for WorkSafe to carry out its functions under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -472,16 +527,16 @@ The functions of the Secretary or Secretaries under this Act are—
 
 #### 6 Inspection of works, etc
 
-(1) For the purposes of performing any of the Secretary's functions under this Act, the Secretary may at any reasonable time inspect the whole or any part of any works, electrical installation, electrical appliance, or associated equipment.
+(1) For the purposes of performing any of WorkSafe's functions under this Act, WorkSafe may at any reasonable time inspect the whole or any part of any works, electrical installation, electrical appliance, or associated equipment.
 
-(2) For the purposes of carrying out an inspection under this section, the Secretary may enter and re-enter any place.
+(2) For the purposes of carrying out an inspection under this section, WorkSafe may enter and re-enter any place.
 
-(3) Before carrying out any inspection under this section, the Secretary shall give to the person who has control of the works, installation, electrical appliance, or associated equipment, and to the occupier of the land affected, reasonable notice of the Secretary's intention to carry out the inspection.
+(3) Before carrying out any inspection under this section, WorkSafe shall give to the person who has control of the works, installation, electrical appliance, or associated equipment, and to the occupier of the land affected, reasonable notice of WorkSafe's intention to carry out the inspection.
 
-(4) Where the Secretary has entered any place under subsection (2), he or she may—
+(4) Where WorkSafe has entered any place under subsection (2), WorkSafe may—
 
 - (a) inspect any fittings or associated equipment:
-- (b) by notice in writing require any person whom the Secretary reasonably believes to be for the time being in charge of the place, or of any fittings or associated equipment in the place, to take any specified action in respect of that place, those fittings, or that equipment that the Secretary reasonably believes is necessary to render that place, those fittings, or that equipment safe:
+- (b) by notice in writing require any person whom WorkSafe reasonably believes to be for the time being in charge of the place, or of any fittings or associated equipment in the place, to take any specified action in respect of that place, those fittings, or that equipment that WorkSafe reasonably believes is necessary to render that place, those fittings, or that equipment safe:
 - (c) require any person who has control of the works, electrical installation, electrical appliance, or associated equipment to produce any document required by this Act or any regulations made under [section 169](#DLM283361) or [section 170](#DLM283374) to be kept by that person, and may examine and make copies of, or take extracts from, any such document.
 
 (5) This section shall apply notwithstanding anything to the contrary in [section 52](../1989/75-transit-new-zealand-act-1989.md#DLM175289) of the Government Roading Powers Act 1989.
@@ -490,6 +545,11 @@ The functions of the Secretary or Secretaries under this Act are—
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 6(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 6(3): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 6(4): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 6(4)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 6(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -510,21 +570,21 @@ Where any inspection is carried out under [section 6](#DLM282424), the person wh
 
 <a id="DLM282426"></a>
 
-#### 8 Special powers of Secretary
+#### 8 Special powers of WorkSafe
 
-(1) The Secretary may at any time, by notice in writing, require any person who has control of any works, electrical installation, or electrical appliance to take apart or dismantle any fittings to facilitate or assist an inspection for the purposes of this Act.
+(1) WorkSafe may at any time, by notice in writing, require any person who has control of any works, electrical installation, or electrical appliance to take apart or dismantle any fittings to facilitate or assist an inspection for the purposes of this Act.
 
-(2) Where the Secretary believes on reasonable grounds—
+(2) Where WorkSafe believes on reasonable grounds—
 
 - (a) that there is a danger or potential danger to the safety of any person or property arising directly or indirectly from any fittings or electrical appliance or electrical installation; or
 - (b) that, because of anything done or omitted to be done, or intended to be done or not to be done, by any person, in relation to any fittings or electrical appliance or electrical installation, there would be a danger or potential danger of injury to any person or of damage to any property,—
 
-the Secretary may do all such things, and require any person to do or refrain from doing all such things, as the Secretary considers necessary to remove or minimise the danger or potential danger.
+WorkSafe may do all such things, and require any person to do or refrain from doing all such things, as WorkSafe considers necessary to remove or minimise the danger or potential danger.
 
-(2A) The Secretary's power to require a person to do a thing under subsection (2) includes the power to require, by written notice, that the person—
+(2A) WorkSafe's power to require a person to do a thing under subsection (2) includes the power to require, by written notice, that the person—
 
-- (a) produce for inspection, within any reasonable period that the Secretary may specify, any document or class of document in the possession or under the control of the person that the Secretary considers would assist the Secretary to remove or minimise a danger or potential danger:
-- (b) supply, within any reasonable period that the Secretary may specify, any information or class of information that the Secretary considers would assist the Secretary to remove or minimise a danger or potential danger.
+- (a) produce for inspection, within any reasonable period that WorkSafe may specify, any document or class of document in the possession or under the control of the person that WorkSafe considers would assist WorkSafe to remove or minimise a danger or potential danger:
+- (b) supply, within any reasonable period that WorkSafe may specify, any information or class of information that WorkSafe considers would assist WorkSafe to remove or minimise a danger or potential danger.
 
 (2B) Every person who is required to produce documents or supply information under this section has the same privileges in relation to the production of the documents or the supply of the information as witnesses have in any court.
 
@@ -534,9 +594,15 @@ the Secretary may do all such things, and require any person to do or refrain fr
 
 <details><summary>Amendment history</summary>
 
+- Section 8 heading: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 8(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 8(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 8(2): amended, on 1 April 2010, by [section 8(1)(a)](../2006/70-electricity-amendment-act-2006.md#DLM394689) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 8(2): amended, on 1 April 2010, by [section 8(1)(b)](../2006/70-electricity-amendment-act-2006.md#DLM394689) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 8(2A): inserted, on 1 April 2010, by [section 8(2)](../2006/70-electricity-amendment-act-2006.md#DLM394689) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 8(2A): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 8(2A)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 8(2A)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 8(2B): inserted, on 1 April 2010, by [section 8(2)](../2006/70-electricity-amendment-act-2006.md#DLM394689) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 8(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -544,19 +610,28 @@ the Secretary may do all such things, and require any person to do or refrain fr
 
 <a id="DLM282427"></a>
 
-#### 9 Objections to Secretary's requirements
+#### 9 Objections to WorkSafe's requirements
 
 (1) Every person who is affected by any notice given under [section 6(4)(b)](#DLM282424) or [section 8(1)](#DLM282426), or any requirement made under section 8(2), may, within 15 working days after receiving the notice or being made subject to the requirement, object to that notice or requirement.
 
-(2) Every objection under subsection (1) shall be made by lodging a written notice of objection with the Registrar of the District Court nearest to the place where the notice was given or the requirement made, or, with the consent of the Secretary, with the Registrar of any other District Court.
+(2) Every objection under subsection (1) shall be made by lodging a written notice of objection with the Registrar of the District Court nearest to the place where the notice was given or the requirement made, or, with the consent of WorkSafe, with the Registrar of any other District Court.
 
 (3) Every notice of objection shall specify the grounds of the objection.
 
-(4) The objector shall cause a copy of the notice of objection to be served on the Secretary, either before or immediately after it is lodged with the Registrar.
+(4) The objector shall cause a copy of the notice of objection to be served on WorkSafe, either before or immediately after it is lodged with the Registrar.
 
-(5) The Registrar of the court shall give notice of the time and place fixed for the hearing of the objection to the objector and the Secretary.
+(5) The Registrar of the court shall give notice of the time and place fixed for the hearing of the objection to the objector and WorkSafe.
 
 1982 No 27 s 11(2)–(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 9 heading: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 9(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 9(4): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 9(5): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM282428"></a>
 
@@ -570,13 +645,19 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 #### 11 Procedure on hearing of objection
 
-(1) On the hearing of an objection under [section 9](#DLM282427), both the objector and the Secretary, either personally or by their counsel, shall be entitled to be present and be heard.
+(1) On the hearing of an objection under [section 9](#DLM282427), both the objector and WorkSafe, either personally or by their counsel, shall be entitled to be present and be heard.
 
 (2) On hearing the objection, the court may by order confirm, reverse, or modify the notice or requirement.
 
 (3) Subject to [section 12](#DLM282430), every order made under subsection (2) shall be final.
 
 1982 No 27 s 11(5), (6)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM282430"></a>
 
@@ -600,13 +681,13 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 <a id="DLM282431"></a>
 
-#### 13 Secretary may require immediate compliance
+#### 13 WorkSafe may require immediate compliance
 
-(1) Notwithstanding [sections 10](#DLM282428) and [12(4)](#DLM282430), where a notice of objection is lodged under [section 9](#DLM282427) by any person in respect of any notice or requirement, the Secretary may advise the objector that the Secretary considers the situation to be one involving immediate danger to life or property, and on being so advised the objector shall immediately take active steps to comply with that notice or requirement.
+(1) Notwithstanding [sections 10](#DLM282428) and [12(4)](#DLM282430), where a notice of objection is lodged under [section 9](#DLM282427) by any person in respect of any notice or requirement, WorkSafe may advise the objector that WorkSafe considers the situation to be one involving immediate danger to life or property, and on being so advised the objector shall immediately take active steps to comply with that notice or requirement.
 
 (2) Every person commits an offence who fails to comply immediately with any notice or requirement to which subsection (1) applies, and every such person shall be liable on conviction to a fine not exceeding $1,000 for every day or part of a day that such failure continues.
 
-(3) Without limiting the liability of any person to be convicted of an offence against subsection (2), both the High Court and any District Court shall each have jurisdiction to restrain any contravention or threatened contravention of subsection (1) by injunction on the application of the Secretary, and to make such order in the matter as to costs and otherwise as it thinks fit.
+(3) Without limiting the liability of any person to be convicted of an offence against subsection (2), both the High Court and any District Court shall each have jurisdiction to restrain any contravention or threatened contravention of subsection (1) by injunction on the application of WorkSafe, and to make such order in the matter as to costs and otherwise as it thinks fit.
 
 (4) No person shall be precluded by any contract or agreement from doing or refraining from doing any such acts as may be necessary to comply with the provisions of this section, or be liable under any contract or agreement to any penalty or forfeiture for doing or refraining from doing any such act.
 
@@ -614,7 +695,10 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 <details><summary>Amendment history</summary>
 
+- Section 13 heading: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 13(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 13(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13(3): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -651,13 +735,19 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 #### 15 Assessors
 
-(1) Where any objection has been lodged under [section 9](#DLM282427), the Secretary or the objector may ask for the objection to be heard with the assistance of 2 assessors, one to be appointed by the Secretary and the other by the objector.
+(1) Where any objection has been lodged under [section 9](#DLM282427), WorkSafe or the objector may ask for the objection to be heard with the assistance of 2 assessors, one to be appointed by WorkSafe and the other by the objector.
 
 (2) No person shall be appointed to act as an assessor unless he or she has special skill or knowledge relevant to the particular matter to be considered by the court.
 
 (3) There shall be paid, out of public money appropriated by Parliament for the purpose, to any assessors appointed under this section remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952); and the provisions of that Act shall apply accordingly as if the assessors were members of a statutory board within the meaning of that Act.
 
 1982 No 27 s 12; 1989 No 44 [s 86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM282438"></a>
 
@@ -672,7 +762,7 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 (2) *\[Repealed\]*
 
-(3) Where any accident to which this section applies occurs in any place, the appropriate person shall notify the Secretary of the particulars of the accident forthwith on becoming aware of the accident.
+(3) Where any accident to which this section applies occurs in any place, the appropriate person shall notify WorkSafe of the particulars of the accident forthwith on becoming aware of the accident.
 
 (4) For the purposes of subsection (3), the **appropriate person** is as follows:
 
@@ -694,6 +784,7 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 - Section 16 heading: amended, on 5 December 2006, by [section 9(1)](../2006/70-electricity-amendment-act-2006.md#DLM394690) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 16(1): substituted, on 5 December 2006, by [section 9(2)](../2006/70-electricity-amendment-act-2006.md#DLM394690) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 16(2): repealed, on 5 December 2006, by [section 9(2)](../2006/70-electricity-amendment-act-2006.md#DLM394690) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 16(3): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 16(4)(b): substituted, on 1 April 2010, by [section 9(3)](../2006/70-electricity-amendment-act-2006.md#DLM394690) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 16(6): added, on 5 December 2006, by [section 9(4)](../2006/70-electricity-amendment-act-2006.md#DLM394690) of the Electricity Amendment Act 2006 (2006 No 70).
 
@@ -703,16 +794,15 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 #### 16A Transfer of accident information
 
-(1) The Secretary must, as soon as practicable after he or she is notified of an accident under [section 16](#DLM282438), provide the notice or information that has been given to the Secretary to—
+(1) In this section, **specified matter** means a matter that is specified in a *Gazette* notice under [section 5A(2)](#DLM5834220).
 
-- (a) the person who must be notified of the particulars of an accident under [section 17(3)](124-gas-act-1992.md#DLM285763) of the Gas Act 1992 if the Secretary is of the opinion that [section 17](124-gas-act-1992.md#DLM285763) of that Act applies to the accident; and
-- (b) the person who must be notified of the occurrence of an accident under [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992 if the Secretary is of the opinion that [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of that Act applies to the accident.
+(2) If WorkSafe is notified of an accident under [section 16](#DLM282438) and the accident relates to a specified matter, WorkSafe must provide the notice and any particulars that WorkSafe has received to the Secretary.
 
-(2) Subsection (1)(a) does not apply if the Secretary and the person who must be notified of the particulars of an accident under [section 17(3)](124-gas-act-1992.md#DLM285763) of the Gas Act 1992 are the same person.
+(3) If an accident relates to a specified matter, a person required to provide notification of any accident under [section 16](#DLM282438) may notify the Secretary in accordance with that section instead of WorkSafe.
 
 <details><summary>Amendment history</summary>
 
-- Section 16A: inserted, on 5 December 2006, by [section 10](../2006/70-electricity-amendment-act-2006.md#DLM394691) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 16A: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -720,9 +810,9 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 #### 17 Interference with scene of accident
 
-(1) No person shall interfere in any way with the scene of any accident to which [section 16](#DLM282438) applies without the permission of the Secretary, or if the Secretary is not present, a constable or a member of a fire brigade, except to the extent that the person believes is necessary to avoid or minimise further injury or damage or to restore the safe supply of electricity.
+(1) No person shall interfere in any way with the scene of any accident to which [section 16](#DLM282438) applies without the permission of WorkSafe, or if WorkSafe is not present, a constable or a member of a fire brigade, except to the extent that the person believes is necessary to avoid or minimise further injury or damage or to restore the safe supply of electricity.
 
-(2) Where any person does interfere in any way with the scene of any accident to which [section 16](#DLM282438) applies, the person shall as soon as practicable notify the Secretary of the action the person has taken.
+(2) Where any person does interfere in any way with the scene of any accident to which [section 16](#DLM282438) applies, the person shall as soon as practicable notify WorkSafe of the action the person has taken.
 
 (3) Nothing in subsection (1) applies in respect of any person who is investigating the accident pursuant to the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
 
@@ -730,7 +820,9 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 17(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 17(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -738,45 +830,69 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 #### 18 Inquiries into accidents
 
-(1) The Secretary may conduct an inquiry into any accident to which [section 16](#DLM282438) applies to establish the cause of the accident.
+(1) WorkSafe may conduct an inquiry into any accident to which [section 16](#DLM282438) applies to establish the cause of the accident.
 
-(2) Where the Secretary believes, on reasonable grounds, that any occurrence may be an accident to which [section 16](#DLM282438) applies, the Secretary may conduct a preliminary inquiry in order to establish whether or not the occurrence is such an accident.
+(2) Where WorkSafe believes, on reasonable grounds, that any occurrence may be an accident to which [section 16](#DLM282438) applies, WorkSafe may conduct a preliminary inquiry in order to establish whether or not the occurrence is such an accident.
 
-(3) Subject to [section 21](#DLM282450), the Secretary may, for the purpose of any inquiry or preliminary inquiry under this section, require any person to supply to the Secretary all such information as that person may have of relevance to the inquiry or preliminary inquiry.
+(3) Subject to [section 21](#DLM282450), WorkSafe may, for the purpose of any inquiry or preliminary inquiry under this section, require any person to supply to WorkSafe all such information as that person may have of relevance to the inquiry or preliminary inquiry.
 
-(4) Where the Secretary conducts an inquiry under this section, the Secretary shall prepare a written report of the findings of the inquiry, and shall make copies of that report available on request to interested parties.
+(4) Where WorkSafe conducts an inquiry under this section, WorkSafe shall prepare a written report of the findings of the inquiry, and shall make copies of that report available on request to interested parties.
 
 1982 No 27 s 14(6), (7)
 
+<details><summary>Amendment history</summary>
+
+- Section 18(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 18(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 18(3): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 18(4): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM282448"></a>
 
-#### 19 Assistance to Secretary
+#### 19 Assistance to WorkSafe
 
-Where the Secretary is performing any duty or exercising any power in respect of any place, or any fittings or associated equipment in any place, the owner or occupier of the place, and any other person who is for the time being in charge of the place, shall provide all such facilities and assistance as the Secretary may reasonably require.
+Where WorkSafe is performing any duty or exercising any power in respect of any place, or any fittings or associated equipment in any place, the owner or occupier of the place, and any other person who is for the time being in charge of the place, shall provide all such facilities and assistance as WorkSafe may reasonably require.
 
 1982 No 27 s 15
 
+<details><summary>Amendment history</summary>
+
+- Section 19 heading: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 19: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM282449"></a>
 
-#### 20 Obstructing Secretary
+#### 20 Obstructing WorkSafe
 
 Every person commits an offence and is liable on conviction to a fine not exceeding $50,000 in the case of an individual, or $250,000 in the case of a body corporate, who—
 
-- (a) intentionally obstructs the Secretary when the Secretary is lawfully carrying out duties under this Act:
+- (a) intentionally obstructs WorkSafe when WorkSafe is lawfully carrying out duties under this Act:
 - (b) refuses or fails without reasonable excuse—
-  - (i) to produce any document when required to do so by the Secretary for the purposes of this Act; or
-  - (ii) to allow the Secretary to examine or make copies of or take extracts from any such document; or
-  - (iii) to supply any information required of the person by the Secretary under this Act; or
-  - (iv) to comply with any other lawful order or requisition given or made by the Secretary:
-- (c) intentionally damages or interferes with any property used by, or supplied for the use or in the possession of, the Secretary for the purposes of this Act:
-- (d) fails without reasonable excuse to notify any accident to which [section 16](#DLM282438) applies when required to do so by subsection (3) of that section, or interferes in any way with the scene of any such accident otherwise than in accordance with [section 17(1)](#DLM282446), or, having interfered in any such scene in accordance with section 17(1), fails without reasonable excuse to notify the Secretary of the steps he or she has taken as required by section 17(2).
+  - (i) to produce any document when required to do so by WorkSafe for the purposes of this Act; or
+  - (ii) to allow WorkSafe to examine or make copies of or take extracts from any such document; or
+  - (iii) to supply any information required of the person by WorkSafe under this Act; or
+  - (iv) to comply with any other lawful order or requisition given or made by WorkSafe:
+- (c) intentionally damages or interferes with any property used by, or supplied for the use or in the possession of, WorkSafe for the purposes of this Act:
+- (d) fails without reasonable excuse to notify any accident to which [section 16](#DLM282438) applies when required to do so by subsection (3) of that section, or interferes in any way with the scene of any such accident otherwise than in accordance with [section 17(1)](#DLM282446), or, having interfered in any such scene in accordance with section 17(1), fails without reasonable excuse to notify WorkSafe of the steps he or she has taken as required by section 17(2).
 
 1982 No 27 s 16
 
 <details><summary>Amendment history</summary>
 
+- Section 20 heading: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 20: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 20: amended, on 1 April 2010, by [section 11(1)](../2006/70-electricity-amendment-act-2006.md#DLM394693) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 20(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 20(b)(i): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 20(b)(ii): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 20(b)(iii): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 20(b)(iv): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 20(c): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 20(d): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 20(d): amended, on 1 April 2010, by [section 11(2)](../2006/70-electricity-amendment-act-2006.md#DLM394693) of the Electricity Amendment Act 2006 (2006 No 70).
 
 </details>
@@ -1251,7 +1367,7 @@ the cost of the work shall be paid by the owner of the works.
 
 #### 36 Issue of electrical code of practice
 
-(1) The Secretary may from time to time issue any instrument (in this Act referred to as an **electrical code of practice**) for the purposes of, or relating to,—
+(1) WorkSafe may from time to time issue any instrument (in this Act referred to as an **electrical code of practice**) for the purposes of, or relating to,—
 
 - (a) the setting or endorsing of standards or specifications concerning the design, construction, installation, importation, or manufacture of works, electrical installations, fittings, electrical appliances, or associated equipment:
 - (b) the setting of standards in respect of electricity that is to be supplied to or used by electricity retailers and consumers:
@@ -1264,17 +1380,24 @@ the cost of the work shall be paid by the owner of the works.
 - (g) the setting or endorsing of standards, specifications, or requirements relating to or concerning the periodic examination of connectable installations of vehicles, relocatable buildings, and pleasure vessels, or any of them, and the issue of warrants of electrical fitness in respect of such installations:
 - (h) the setting or endorsing of standards, controls, or requirements for the whole or any part of any tree or vegetation to prevent the interruption of the supply of electricity or interference with the electrical supply system.
 
-(2) The Secretary may from time to time issue an amendment or revocation of any electrical code of practice.
+(2) WorkSafe may from time to time issue an amendment or revocation of any electrical code of practice.
 
 (3) Every electrical code of practice and every amendment or revocation of an electrical code of practice shall show the date on which it was issued.
 
 1968 No 125 ss 24A, 24B(1), (2); 1983 No 123 s 6
 
+<details><summary>Amendment history</summary>
+
+- Section 36(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 36(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM282494"></a>
 
 #### 37 Code may incorporate official standards by reference
 
-(1) The Secretary may include in any electrical code of practice a reference to—
+(1) WorkSafe may include in any electrical code of practice a reference to—
 
 - (a) an official standard or a specified part of an official standard; or
 - (b) an official standard or a specified part of an official standard with such additions or variations as are specified in the code—
@@ -1285,6 +1408,12 @@ if that official standard or, as the case may be, that part of that official sta
 
 1968 No 125 s 24B(3), (4); 1983 No 123 s 6
 
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM282495"></a>
 
 #### 38 Code to be approved by Minister
@@ -1293,7 +1422,7 @@ if that official standard or, as the case may be, that part of that official sta
 
 (2) Subject to subsection (3), the Minister shall not approve any code, or any amendment or revocation of a code, unless—
 
-- (a) not less than 1 month has elapsed since the publication in the *Gazette* of a notice of the intention of the Secretary to apply for approval; and
+- (a) not less than 1 month has elapsed since the publication in the *Gazette* of a notice of the intention of WorkSafe to apply for approval; and
 - (b) the Minister has consulted such persons as will be affected by the code or amendment or revocation, or representatives of those persons, and they have had the opportunity to consider its possible effects and to comment on those effects to the Minister; and
 - (c) the Minister has considered any comments made to the Minister concerning those effects.
 
@@ -1308,22 +1437,34 @@ if that official standard or, as the case may be, that part of that official sta
 
 1968 No 125 s 24C; 1983 No 123 s 6
 
+<details><summary>Amendment history</summary>
+
+- Section 38(2)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM282496"></a>
 
 #### 39 Availability of codes
 
-(1) The Secretary shall ensure that copies of all electrical codes of practice, and all amendments to such codes, that are for the time being in force are available—
+(1) WorkSafe shall ensure that copies of all electrical codes of practice, and all amendments to such codes, that are for the time being in force are available—
 
 - (a) for inspection by members of the public free of charge; and
 - (b) for purchase by members of the public at a reasonable price.
 
 (2) The notice of approval published in the *Gazette* pursuant to [section 38(4)(a)](#DLM282495) shall show, in relation to the code, or the amendment of a code, to which it relates, a place at which copies of the code or, as the case requires, the amendment are available for inspection free of charge and for purchase.
 
+<details><summary>Amendment history</summary>
+
+- Section 39(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM282497"></a>
 
 #### 40 Emergency amendment of code
 
-(1) If the Secretary considers it essential in the interests of safety or ensuring the continuity of the supply or conveyance of electricity to amend any electrical code of practice forthwith, the Secretary may issue an emergency amendment to the code and promulgate it in such manner as the Secretary thinks fit.
+(1) If WorkSafe considers it essential in the interests of safety or ensuring the continuity of the supply or conveyance of electricity to amend any electrical code of practice forthwith, WorkSafe may issue an emergency amendment to the code and promulgate it in such manner as WorkSafe thinks fit.
 
 (2) Every amendment issued under subsection (1) shall be identified as an emergency amendment issued under this section, and show the date on which it was issued.
 
@@ -1333,15 +1474,20 @@ if that official standard or, as the case may be, that part of that official sta
 
 (5) If any regulation in force under [section 169](#DLM283361) requires compliance with any electrical code of practice that has been amended under this section, that regulation shall, while the emergency amendment remains in force, be deemed to require compliance with the code as so amended notwithstanding the fact that the regulation was made before that amendment to the code came into force.
 
-(6) Notwithstanding anything in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Secretary shall not delegate to any other person the power conferred on the Secretary by this section.
+(6) Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004, WorkSafe must not delegate to any person the power conferred by this section.
 
-(7) In this section, the term **Secretary** includes any person who is authorised, pursuant to a direction given pursuant to [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, to exercise the power conferred on the Secretary by this section.
+(7) Subsection (8) applies if, pursuant to [section 5A(3) and (4)](#DLM5834220), the Secretary may exercise the power conferred by this section in relation to a matter specified in a *Gazette* notice under section 5A(2).
+
+(8) Despite [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Secretary must not delegate to any person the power conferred by this section.
 
 1968 No 125 s 24D; 1983 No 123 s 6
 
 <details><summary>Amendment history</summary>
 
-- Section 40(7): amended, on 1 November 2010, by [section 163(2)](../2010/116-electricity-industry-act-2010.md#DLM2634606) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 40(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 40(6): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 40(7): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 40(8): inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -1349,27 +1495,42 @@ if that official standard or, as the case may be, that part of that official sta
 
 #### 41 Citation of code
 
-In any regulations made under [section 169](#DLM283361), any electrical code of practice or amendment of an electrical code of practice may, without prejudice to any other method of citation, be cited by the title or reference given to it by the Secretary and by its date of issue; and such citation shall be deemed, subject to [section 40(5)](#DLM282497), to include and refer to the latest electrical code of practice or amendment in force when the regulations were made.
+In any regulations made under [section 169](#DLM283361), any electrical code of practice or amendment of an electrical code of practice may, without prejudice to any other method of citation, be cited by the title or reference given to it by WorkSafe and by its date of issue; and such citation shall be deemed, subject to [section 40(5)](#DLM282497), to include and refer to the latest electrical code of practice or amendment in force when the regulations were made.
 
 1968 No 125 s 24E; 1983 No 123 s 6
+
+<details><summary>Amendment history</summary>
+
+- Section 41: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM282800"></a>
 
 #### 42 Proof of code
 
-(1) Without affecting any other method of proof, the production in any proceedings of a copy of any electrical code of practice or amendment or revocation of an electrical code of practice, purporting to have been issued by the Secretary and to have been approved by the Minister, shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of [section 36](#DLM282493) and approved by the Minister, on the date shown on it as the date of approval, under [section 38](#DLM282495).
+(1) Without affecting any other method of proof, the production in any proceedings of a copy of any electrical code of practice or amendment or revocation of an electrical code of practice, purporting to have been issued by WorkSafe and to have been approved by the Minister, shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of [section 36](#DLM282493) and approved by the Minister, on the date shown on it as the date of approval, under [section 38](#DLM282495).
 
 (2) Without affecting any other method of proof, the production in any proceedings of—
 
-- (a) a copy of an emergency amendment of an electrical code of practice purporting to have been issued by the Secretary shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of [section 40](#DLM282497) on the date shown on it as the date of issue:
+- (a) a copy of an emergency amendment of an electrical code of practice purporting to have been issued by WorkSafe shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of [section 40](#DLM282497) on the date shown on it as the date of issue:
 - (b) a certificate under the hand of the Minister that the Minister has continued such an amendment in force until a date specified in the certificate shall, in the absence of proof to the contrary, be sufficient evidence that the amendment has been continued in force until that date under [section 40(3)](#DLM282497).
 
 (3) In any proceedings for an offence against this Act or against any regulations made under [section 169](#DLM283361),—
 
-- (a) any requirement or standard prescribed in an electrical code of practice by reference to any official standard (not being a New Zealand Standard) may be proved by the production of a copy of that official standard certified to be correct by the Secretary:
-- (b) judicial notice shall be taken of the signature of the Secretary.
+- (a) any requirement or standard prescribed in an electrical code of practice by reference to any official standard (not being a New Zealand Standard) may be proved by the production of a copy of that official standard certified to be correct by WorkSafe:
+- (b) judicial notice shall be taken of the signature of WorkSafe.
 
 1968 No 125 s 24F; 1983 No 123 s 6
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 42(2)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 42(3)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 42(3)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM282801"></a>
 
@@ -1381,17 +1542,13 @@ Every electrical code of practice promulgated under the Electricity Act 1968 tha
 
 #### 43A Different Ministries responsible for different codes
 
-(1) In order to allow electrical codes of practice to be administered by the most appropriate Ministry, all Ministers responsible for the administration of any provision of this Act must, by agreement from time to time, identify which particular codes, or codes relating to particular matters, are to be administered by which Ministry (referred to in this section as the **responsible Ministry**).
-
-(2) In [sections 36](#DLM282493) and [37](#DLM282494) and [39 to 42](#DLM282496), in relation to a code, **Secretary** means the Secretary of the responsible Ministry.
-
-(3) In [sections 38](#DLM282495), [40](#DLM282497), and [42](#DLM282800), in relation to a code, **Minister** means the Minister for the time being responsible for the responsible Ministry.
-
 <details><summary>Amendment history</summary>
 
-- Section 43A: inserted, on 1 November 2010, by [section 163(1)](../2010/116-electricity-industry-act-2010.md#DLM2634606) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 43A: repealed, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM282802"></a>
 
@@ -1567,13 +1724,20 @@ Every electrical code of practice promulgated under the Electricity Act 1968 tha
 
 #### 57 Compensation for damage
 
-(1) Every person having any right, title, estate, or interest in any land or property injuriously affected by the exercise from time to time of any powers conferred by [Part 2](#DLM282414) or [Part 3](#DLM282451) on the Secretary or an electricity operator or any other owner of existing works shall be entitled to full compensation for all loss, injury, or damage suffered by that person.
+(1) Every person having any right, title, estate, or interest in any land or property injuriously affected by the exercise from time to time of any powers conferred by [Part 2](#DLM282414) or [Part 3](#DLM282451) on WorkSafe or an electricity operator or any other owner of existing works shall be entitled to full compensation for all loss, injury, or damage suffered by that person.
 
 (2) In default of agreement between the parties, claims for compensation under this section shall be made and determined within the time and in the manner provided by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), and the provisions of that Act shall, as far as they are applicable and with all necessary modifications, apply with respect to claims under this section.
 
-(3) Notwithstanding the provisions of any enactment or any rule of law, the exercise of any power conferred by this Act on the Secretary shall not be curtailed, suspended, or delayed by reason of the fact that any claim for compensation under this section has been made but not determined.
+(3) Notwithstanding the provisions of any enactment or any rule of law, the exercise of any power conferred by this Act on WorkSafe shall not be curtailed, suspended, or delayed by reason of the fact that any claim for compensation under this section has been made but not determined.
 
 1968 No 125 s 16
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 57(3): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM282828"></a>
 
@@ -1587,7 +1751,13 @@ Where any tree or part of a tree or any vegetation or part of any vegetation is 
 
 #### 59 Returns relating to construction of works, etc
 
-Every person who constructs any works or electrical installation shall, where required by regulations made under [section 169](#DLM283361), furnish to the Secretary, in such form and at such time as may be prescribed, such particulars relating to the works or installation as may be prescribed by regulations made under that section.
+Every person who constructs any works or electrical installation shall, where required by regulations made under [section 169](#DLM283361), furnish to WorkSafe, in such form and at such time as may be prescribed, such particulars relating to the works or installation as may be prescribed by regulations made under that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 59: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM282830"></a>
 
@@ -4595,7 +4765,7 @@ The functions of the Board are—
 - (k) to promote, monitor, and review the ongoing competency and safe work practices of registered persons and licence holders:
 - (l) to hear complaints about, and to discipline, persons to whom [Part 11](#DLM283119) applies:
 - (m) to institute prosecutions against persons for the breach of this Act or any regulation relating to prescribed electrical work:
-- (n) to consider any reports that are referred to the Board by the Secretary in respect of accidents to which [section 16](#DLM282438) applies, and to take any action in relation to those reports that the Board thinks fit:
+- (n) to consider any reports that are referred to the Board in respect of accidents to which [section 16](#DLM282438) applies, and to take any action in relation to those reports that the Board thinks fit:
 - (o) to exercise and perform any other functions, duties, and powers as are conferred or imposed on the Board by or under this Act or by or under any other enactment:
 - (p) to do any other things as may, in the Board's opinion, be necessary for the effective administration of this Act:
 - (q) to carry out any functions that are incidental and related to, or consequential on, its functions stated in this section.
@@ -4603,6 +4773,7 @@ The functions of the Board are—
 <details><summary>Amendment history</summary>
 
 - Section 149: substituted, on 1 April 2010, by [section 14](../2006/70-electricity-amendment-act-2006.md#DLM396239) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 149(n): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -5163,11 +5334,12 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice as provided in [section 165B](#DLM2864910).
 
-(2) Despite [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to file a charging document is not necessary if the Secretary, the Registrar, or the Board commences proceedings for an infringement offence by filing a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+(2) Despite [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to file a charging document is not necessary if WorkSafe, the Registrar, or the Board commences proceedings for an infringement offence by filing a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 <details><summary>Amendment history</summary>
 
 - Section 165A: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 165A(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -5175,26 +5347,32 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 165B Infringement notices
 
-(1) The Secretary or the Registrar may issue an infringement notice to a person if—
+(1) WorkSafe or the Registrar may issue an infringement notice to a person if—
 
-- (a) the Secretary or the Registrar believes on reasonable grounds that the person is committing, or has committed, an infringement offence; and
-- (b) the Secretary, the Registrar, or another person has not taken enforcement action against the same defendant in respect of the same matter.
+- (a) WorkSafe or the Registrar believes on reasonable grounds that the person is committing, or has committed, an infringement offence; and
+- (b) WorkSafe, the Registrar, or another person has not taken enforcement action against the same defendant in respect of the same matter.
 
-(2) The Secretary or the Registrar may revoke an infringement notice before the infringement fee is paid, or before an order for payment of a fine is made or deemed to be made by a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+(2) WorkSafe or the Registrar may revoke an infringement notice before the infringement fee is paid, or before an order for payment of a fine is made or deemed to be made by a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
 (3) An infringement notice is revoked by giving written notice to the person to whom it was issued that the notice is revoked.
 
 (4) For the purposes of this section, **enforcement action** means,—
 
-- (a) in relation to the Secretary or the Registrar,—
+- (a) in relation to WorkSafe or the Registrar,—
   - (i) the filing of a charging document under this Act; or
   - (ii) the issuing of an infringement notice under this Act; and
-- (b) in relation to a person other than the Secretary or the Registrar, the filing of a charging document under this Act.
+- (b) in relation to a person other than WorkSafe or the Registrar, the filing of a charging document under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 165B: inserted, on 1 April 2010, by [section 24](../2006/70-electricity-amendment-act-2006.md#DLM396261) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 165B(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 165B(1)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 165B(1)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 165B(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 165B(4)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 165B(4)(a)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 165B(4)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 165B(4)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -5241,11 +5419,12 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 165D Payment of infringement fee
 
-The Secretary and the Registrar must pay all infringement fees received into a Crown Bank Account.
+WorkSafe and the Registrar must pay all infringement fees received into a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
 - Section 165D: inserted, on 1 April 2010, by [section 24](../2006/70-electricity-amendment-act-2006.md#DLM396261) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 165D: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -5323,7 +5502,7 @@ The Secretary and the Registrar must pay all infringement fees received into a C
   - (a) authorising, controlling, and prescribing conditions in respect of the design, construction, installation, maintenance, use, management, inspection, and testing of works, electrical installations, or associated equipment:
   - (b) authorising, controlling, and prescribing conditions in respect of the design, installation, manufacture, maintenance, use, inspection, importation, exportation from New Zealand pursuant to the Conformity Cooperation Agreement, sale, and testing of fittings and electrical appliances used or intended to be used in the application of electricity (including fittings and electrical appliances intended to be used in China after their exportation from New Zealand pursuant to the Conformity Cooperation Agreement):
   - (c) prohibiting, or providing for the prohibition of, the manufacture, importation, exportation from New Zealand pursuant to the Conformity Cooperation Agreement, sale, and use of such fittings and electrical appliances as do not satisfy any prescribed tests, standards, or safety criteria (including fittings and electrical appliances intended to be used in China after their exportation from New Zealand pursuant to the Conformity Cooperation Agreement):
-  - (d) requiring such types or categories of fittings and electrical appliances as are specified in the regulations, or as are from time to time declared by the Secretary by public notice to be subject to the regulations, to be approved by the Secretary before being offered for sale in New Zealand; providing for the giving of such approval, for the specifying by the Secretary of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval; and prescribing circumstances in which types or categories of fittings and electrical appliances are deemed to be approved by the Secretary for the purposes of the regulations:
+  - (d) requiring such types or categories of fittings and electrical appliances as are specified in the regulations, or as are from time to time declared by WorkSafe by public notice to be subject to the regulations, to be approved by WorkSafe before being offered for sale in New Zealand; providing for the giving of such approval, for the specifying by WorkSafe of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval; and prescribing circumstances in which types or categories of fittings and electrical appliances are deemed to be approved by WorkSafe for the purposes of the regulations:
   - (e) authorising, controlling, and prescribing conditions in respect of the design, manufacture, maintenance, use, inspection, and testing of electric fishing devices, including (without limitation)—
     - (i) providing for the issue of certificates of competency to persons who wish to operate electric fishing devices; prescribing the persons or class or classes of persons who may issue such certificates or providing for the designation of such certifying authorities; providing for the specifying of conditions subject to which such certificates may be issued, and for the revocation, variation, and addition of any such condition; and providing for the suspension or cancellation of any such certificate:
     - (ii) providing for the approval of electric fishing devices; prescribing the persons or class or classes of persons who may approve such devices or providing for the designation of such approving authorities; and providing for the specifying of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, and addition of any condition of any such approval:
@@ -5348,18 +5527,18 @@ The Secretary and the Registrar must pay all infringement fees received into a C
   - (b) the levels of electrical or technical qualifications necessary for the carrying out of any specified class or classes of electrical work or for the holding of positions of electrical responsibility in any branch of the electrical industry or in any specified undertakings concerned with the particular application of electricity:
 - (7) prescribing the requirements for standardisation of systems of supply and the preservation of the quality of electricity supplied in New Zealand:
 - (7A) providing that fittings or electrical appliances that are, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement must comply with requirements relating to the preservation of the quality of electricity supplied in China:
-- (8) authorising the Secretary—
+- (8) authorising WorkSafe—
   - (a) in cases of urgency, to issue, in such manner as may be prescribed, instructions, orders, or requirements for securing the protection of persons from injuries caused, directly or indirectly, by electricity:
 
-    provided that any such instruction, order, or requirement shall remain in force for such period, not exceeding 6 months, as may be determined by the Secretary or until its earlier revocation by the Secretary:
+    provided that any such instruction, order, or requirement shall remain in force for such period, not exceeding 6 months, as may be determined by WorkSafe or until its earlier revocation by WorkSafe:
 
   - (aa) in cases of urgency, to issue, in such manner as may be prescribed, instructions, orders, or requirements for securing the protection of persons from injuries caused, directly or indirectly, by electricity to the extent that such injuries are caused by fittings or electrical appliances that are, or may be, exported pursuant to the Conformity Cooperation Agreement:
 
-    provided that any such instruction, order, or requirement must remain in force for such period, not exceeding 6 months, as may be determined by the Secretary or until its earlier revocation by the Secretary:
+    provided that any such instruction, order, or requirement must remain in force for such period, not exceeding 6 months, as may be determined by WorkSafe or until its earlier revocation by WorkSafe:
 
   - (b) *\[Repealed\]*
   - (c) to carry out tests on works, electrical installations, fittings, electrical appliances, and associated equipment (including fittings or electrical appliances that are, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement):
-- (9) authorising the Secretary or the chief executive of the department of State responsible for the administration of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), or both, to exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from requirements imposed by regulations made under paragraphs (1) to (7), subject to any conditions that the Secretary or, as the case may be, the chief executive thinks fit:
+- (9) authorising WorkSafe or the chief executive of the department of State responsible for the administration of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), or both, to exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from requirements imposed by regulations made under paragraphs (1) to (7), subject to any conditions that WorkSafe or, as the case may be, the chief executive thinks fit:
 - (10) providing for the constitution, functions, and powers of arbitrators for the purposes of this Act or any regulations made under this section:
 - (11) requiring the keeping and retention of such records as are necessary for the purposes of establishing and maintaining safety standards in relation to the generation, conversion, transformation, conveyance, and use of electricity, and prescribing the particulars that shall be included in such records:
 
@@ -5403,7 +5582,7 @@ The Secretary and the Registrar must pay all infringement fees received into a C
   - (iv) access to the register:
   - (v) the location of, and hours of access to, the register:
   - (vi) search criteria for the register:
-- (26B) prescribing the forms of applications, certificates, licences, notices, and other documents required under this Act, or authorising the Board or the Secretary to prescribe or approve forms, and requiring the use of those forms:
+- (26B) prescribing the forms of applications, certificates, licences, notices, and other documents required under this Act, or authorising the Board, WorkSafe, or the Secretary to prescribe or approve forms, and requiring the use of those forms:
 - (26C) prescribing infringement offences:
 - (26D) setting the infringement fee for each infringement offence, which,—
   - (i) in the case of an individual, must not exceed $1,000; or
@@ -5412,7 +5591,7 @@ The Secretary and the Registrar must pay all infringement fees received into a C
 - (27) prescribing the manner in which any notice or other document required by this Act to be given or served by, or to or on, any person is to be so given or served:
 - (28) prescribing the matters in respect of which fees are payable under this Act; prescribing the amounts of the fees or the method by which they are to be assessed; and prescribing the persons to whom the fees are to be paid:
 - (29) exempting or providing for the exemption of any person or class of persons from liability to pay any fees payable under this Act:
-- (30) authorising the waiver, refund, or remission, in such circumstances as in accordance with the regulations the Board or the Secretary thinks fit, of the whole or part of any fees payable under this Act:
+- (30) authorising the waiver, refund, or remission, in such circumstances as in accordance with the regulations the Board, WorkSafe, or the Secretary thinks fit, of the whole or part of any fees payable under this Act:
 - (31) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amount of the fine that may be imposed in respect of any such offence, which fine shall be an amount not exceeding $50,000 and, where the offence is a continuing one, a further amount not exceeding $2,000 for every day or part of a day during which the offence has continued:
 - (32) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
@@ -5422,7 +5601,7 @@ The Secretary and the Registrar must pay all infringement fees received into a C
 - (b) provide that proof of compliance with—
   - (i) any electrical code of practice, or any part of such a code; or
   - (ia) any official standard, or any part of an official standard; or
-  - (ii) any approved code of practice for the time being in force pursuant to [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, or any part of any such approved code of practice,—
+  - (ii) any approved code of practice for the time being in force pursuant to section 20A of the Health and Safety in Employment Act 1992, or any part of any such approved code of practice,—
 
   shall be proof of compliance with such provisions of the regulations as are specified in the regulations.
 
@@ -5432,9 +5611,9 @@ The Secretary and the Registrar must pay all infringement fees received into a C
 
 (2C) In subsections (2), (2A), and (2B), **official standard** may be treated as including, for the purposes of subsections (1)(2)(b) and (c), (7A), and (8)(aa) and (c), the Conformity Cooperation Agreement (including any amendments made to that agreement in accordance with it) and any standards or rules referred to in the Conformity Cooperation Agreement.
 
-(3) Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person, or because it authorises the Secretary or any other person—
+(3) Without limiting the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), no regulation made under this section shall be invalid because it leaves any matter to the discretion of WorkSafe, the Secretary, or any other person, or because it authorises WorkSafe, the Secretary, or any other person—
 
-- (a) to give any consent or approval on or subject to conditions to be imposed or approved by the Secretary or any other person; or
+- (a) to give any consent or approval on or subject to conditions to be imposed or approved by WorkSafe, the Secretary, or any other person; or
 - (b) to set any standard.
 
 (4) Notwithstanding [section 1(3)](#DLM281863), and without limiting section 12 of the Acts Interpretation Act 1924, no regulations made under this section may be expressed to come into force before 1 April 1993.
@@ -5449,14 +5628,19 @@ The Secretary and the Registrar must pay all infringement fees received into a C
 - Section 169(1)(2)(b): amended, on 29 July 2008, by [section 7(1)(b)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)(2)(c): amended, on 29 July 2008, by [section 7(2)(a)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)(2)(c): amended, on 29 July 2008, by [section 7(2)(b)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)(2)(d): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)(3A): inserted, on 5 December 2006, by [section 26(1)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)(5): amended, on 1 April 2010, by [section 26(2)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)(6) proviso: repealed, on 1 April 2010, by [section 26(3)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)(7A): inserted, on 29 July 2008, by [section 7(3)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)(8): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(1)(8)(a) proviso: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)(8)(aa): inserted, on 29 July 2008, by [section 7(4)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)(8)(aa) proviso: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)(8)(b): repealed, on 20 September 2007, by [section 4(1)](../2007/53-electricity-amendment-act-2007.md#DLM968225) of the Electricity Amendment Act 2007 (2007 No 53).
 - Section 169(1)(8)(c): amended, on 29 July 2008, by [section 7(5)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)(9): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 169(1)(9): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)(12) heading: amended, on 1 April 2010, by [section 26(4)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)(12): substituted, on 1 April 2010, by [section 26(5)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)(13): substituted, on 1 April 2010, by [section 26(5)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -5476,16 +5660,20 @@ The Secretary and the Registrar must pay all infringement fees received into a C
 - Section 169(1)(26): substituted, on 1 April 2010, by [section 26(7)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)(26A): inserted, on 1 April 2010, by [section 26(7)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)(26B): inserted, on 1 April 2010, by [section 26(7)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 169(1)(26B): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)(26C): inserted, on 1 April 2010, by [section 26(7)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)(26D): inserted, on 1 April 2010, by [section 26(7)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)(26E): inserted, on 1 April 2010, by [section 26(7)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 169(1)(30): amended, on 23 December 2008, by [section 5(3)](../2008/111-electricity-renewable-preference-repeal-act-2008.md#DLM1753311) of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
+- Section 169(1)(30): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(1)(31): amended, on 1 April 2010, by [section 26(8)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(2)(a): amended, on 27 September 2001, by [section 4(1)](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2)(b)(ia): inserted, on 27 September 2001, by [section 4(2)](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2)(b)(ii): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(2A): inserted, on 27 September 2001, by [section 4(3)](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2B): inserted, on 27 September 2001, by [section 4(3)](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2C): inserted, on 29 July 2008, by [section 7(6)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(3): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(3)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 169(5): added, on 29 July 2008, by [section 7(7)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
 
 </details>
@@ -7467,21 +7655,15 @@ No member of the Board shall be personally liable for any act or default done or
 
 see section 2
 
-<a id="DLM3603701"></a>
-
 #### 1 Title
 
 (1) This Act is the [Electricity Amendment Act 2001](../2001/40-electricity-amendment-act-2001.md#DLM97065).
 
 (2) In this Act, the Electricity Act 1992 is called “the principal Act”.
 
-<a id="DLM3603702"></a>
-
 #### 2 Commencement
 
 Except as provided in section 3, this Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="DLM3603706"></a>
 
 #### 10 Rights of entry in respect of existing works
 
@@ -7489,15 +7671,11 @@ Except as provided in section 3, this Act comes into force on the day after the 
 
 (2) The amendment made by subsection (1) does not have the effect of making an activity a permitted use under a district plan or regional plan under the Resource Management Act 1991 if it would not have been a permitted use if subsection (1) had not been enacted.
 
-<a id="DLM3603712"></a>
-
 #### 13 New headings and sections 158A to 158F inserted
 
 (1) *Amendment(s) incorporated in the Act(s)*.
 
 (2) Sections 158C to 158E (as inserted by subsection (1)) apply to a community trust or customer trust for a financial year that begins no sooner than 6 months after the commencement of this section, and for subsequent financial years.
-
-<a id="DLM3603726"></a>
 
 #### 14 Repeal and saving of information disclosure provisions
 
@@ -7506,8 +7684,6 @@ Except as provided in section 3, this Act comes into force on the day after the 
 (2) The Electricity (Information Disclosure) Regulations 1999 continue in force until they are revoked, despite the repeal of section 170.
 
 (3) Sections 171, 171A, and 172 continue in force for the purpose of the continuation of the Electricity (Information Disclosure) Regulations 1999 under subsection (2).
-
-<a id="DLM3603737"></a>
 
 #### 19 Transitional provision for Transpower's pricing methodology on and after 26 July 2001
 
@@ -7536,8 +7712,6 @@ Except as provided in section 3, this Act comes into force on the day after the 
 
 </details>
 
-<a id="DLM3603745"></a>
-
 #### 20 Savings provision for Transpower's pricing methodology before 26 July 2001
 
 (1) No person who owns assets that are directly connected to the national grid may, on or after 26 July 2001,—
@@ -7551,8 +7725,6 @@ Except as provided in section 3, this Act comes into force on the day after the 
 - (b) that is the subject of a genuine dispute relating to the transitional pricing methodology (or a previous pricing methodology relating to grid connection services), which dispute has been notified in writing to Transpower before 26 July 2001.
 
 (3) Subsection (1) applies despite the fact that a person may have paid the amount to Transpower on a without prejudice basis.
-
-<a id="DLM3603748"></a>
 
 #### 21 Validations of actions by persons without electricity operator status
 
@@ -7569,13 +7741,9 @@ Except as provided in section 3, this Act comes into force on the day after the 
 
 see section 2
 
-<a id="DLM2885400"></a>
-
 #### 1 Title
 
 This Act is the [Electricity Amendment Act 2006](../2006/70-electricity-amendment-act-2006.md#DLM394641).
-
-<a id="DLM2885401"></a>
 
 #### 2 Commencement
 
@@ -7585,21 +7753,17 @@ This Act is the [Electricity Amendment Act 2006](../2006/70-electricity-amendmen
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): the rest of this Act brought into force, on 1 April 2010, by the Electricity Amendment Act 2006 Commencement Order 2010 (SR 2010/35).
+- Section 2(2): the rest of this Act brought into force, on 1 April 2010, by the [Electricity Amendment Act 2006 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/35-electricity-amendment-act-2006-commencement-order-2010.md#DLM2759116) (SR 2010/35).
 
 </details>
-
-<a id="DLM3603751"></a>
 
 #### 3 Principal Act amended
 
 This Act amends the Electricity Act 1992.
 
-<a id="DLM3603754"></a>
-
 #### 15 Membership
 
-(1), (2) *Amendment(s) incorporated in the [Act(s)](#DLM283300)*.
+(1), (2) *Amendment(s) incorporated in the Act(s)*.
 
 (3) Every person who, immediately before the commencement of this section, held office as a member of the Board is deemed to be appointed as a member of the Board under section 150 of the principal Act (as amended by this Act).
 
@@ -7609,7 +7773,7 @@ This Act amends the Electricity Act 1992.
 
 (6) The person who, immediately before the commencement of this section, held office as the Deputy Presiding Member of the Board is deemed to be appointed as the Deputy Presiding Member of the Board under clause 1 of Schedule 2 of the principal Act.
 
-(7) *Amendment(s) incorporated in the [Act(s)](#DLM283300)*.
+(7) *Amendment(s) incorporated in the Act(s)*.
 
 #### 17 Heading and sections 154 and 155 repealed
 
@@ -7625,8 +7789,6 @@ This Act amends the Electricity Act 1992.
 
 ### Transitional provisions
 
-<a id="DLM2885431"></a>
-
 #### 29 Exercise of power to prescribe registration and licensing matters before commencement of certain provisions
 
 (1) A power conferred by sections 84 to 90 of the principal Act (as substituted by section 13 of this Act) may be exercised by the Board or, as the case may be, by the Minister before those sections come into force or take effect.
@@ -7634,8 +7796,6 @@ This Act amends the Electricity Act 1992.
 (2) Subsection (1) applies as if the enactment under which the power is exercised and any other enactment that is not in force when the power is exercised were in force when the power is exercised.
 
 (3) This section does not limit section 11 of the Interpretation Act 1999.
-
-<a id="DLM2885432"></a>
 
 #### 30 Board must consider designating classes of registration that replace or correspond to former types of registration
 
@@ -7655,8 +7815,6 @@ This Act amends the Electricity Act 1992.
 
 (3) This section does not limit sections 84 to 90 of the principal Act.
 
-<a id="DLM2885433"></a>
-
 #### 31 Exercise of regulation making powers before commencement of certain provisions
 
 (1) A power conferred by section 169(1)(12) to (14), (19), (20), and (24) to (26E) of the principal Act (as substituted by section 26 of this Act) may be exercised before those provisions come into force or take effect.
@@ -7664,8 +7822,6 @@ This Act amends the Electricity Act 1992.
 (2) Subsection (1) applies as if the enactment under which the power is exercised and any other enactment that is not in force when the power is exercised were in force when the power is exercised.
 
 (3) This section does not limit section 11 of the Interpretation Act 1999.
-
-<a id="DLM2885434"></a>
 
 #### 32 Registered persons continue to be registered persons
 
@@ -7689,8 +7845,6 @@ This Act amends the Electricity Act 1992.
 - (b) exercising any other power in relation to that registration under the principal Act.
 
 (6) Nothing in this section limits sections 74 and 98 of the principal Act (which provide that a registered person is not authorised to do, or assist in doing, prescribed electrical work that the person is otherwise entitled to do by virtue of that person's registration unless the person holds a current practising licence that authorises the person to do, or assist in doing, the work).
-
-<a id="DLM2885435"></a>
 
 #### 33 Registered persons who hold current practising licences under principal Act continue to hold practising licences
 
@@ -7719,8 +7873,6 @@ This Act amends the Electricity Act 1992.
 - (a) cancelling or suspending the registration or practising licence of a person who is deemed to be a registered person who holds a practising licence issued under subpart 1 of Part 10 of the principal Act; or
 - (b) exercising any other power in relation to that registration or licence under the principal Act.
 
-<a id="DLM2885436"></a>
-
 #### 34 Persons holding provisional licences
 
 (1) Every person who, immediately before the commencement of this section, held a provisional licence under section 79 of the principal Act (as in force immediately before the commencement of this section) is, on and from the commencement of this section, deemed to be a person who holds a provisional licence issued under section 93 of the principal Act.
@@ -7735,8 +7887,6 @@ This Act amends the Electricity Act 1992.
 
 - (a) cancelling or suspending the provisional licence that a person is deemed to hold under subsection (1); or
 - (b) exercising any other power in relation to that provisional licence under the principal Act.
-
-<a id="DLM2885437"></a>
 
 #### 35 Persons holding employer licences
 
@@ -7753,8 +7903,6 @@ This Act amends the Electricity Act 1992.
 - (a) cancelling or suspending the employer licence that a person is deemed to hold under subsection (1) in accordance with subpart 2 of Part 10 of the principal Act; or
 - (b) exercising any other power in relation to that employer licence under the principal Act.
 
-<a id="DLM2885438"></a>
-
 #### 36 Board may vary licence or registration or impose conditions, limitations, or restrictions on licence or registration
 
 (1) The Board may at any time, by written notice to a person,—
@@ -7766,13 +7914,11 @@ This Act amends the Electricity Act 1992.
 
 (3) Any decision of the Board under this section may be appealed under section 147ZA of the principal Act.
 
-<a id="DLM2885439"></a>
-
 #### 37 Applications pending at commencement of section
 
-(1) This section applies to an application for, or concerning, registration or a licence under the principal Act that is, immediately before the commencement of this section, pending before the Board, the Registrar, or the Secretary.
+(1) This section applies to an application for, or concerning, registration or a licence under the principal Act that is, immediately before the commencement of this section, pending before the Board, the Registrar, or WorkSafe.
 
-(2) The applicant under an application to which this section applies may, before the application is determined by the Board, the Registrar, or the Secretary, elect to withdraw the application in order to make an application to the Board under Part 10 of the principal Act (as substituted by this Act).
+(2) The applicant under an application to which this section applies may, before the application is determined by the Board, the Registrar, or WorkSafe, elect to withdraw the application in order to make an application to the Board under Part 10 of the principal Act (as substituted by this Act).
 
 (3) If an application to which this section applies is not withdrawn under subsection (2), it must be considered and determined as if this Act had not been enacted.
 
@@ -7782,25 +7928,19 @@ This Act amends the Electricity Act 1992.
 - (b) the issue of a licence to a person, the issue of that licence is deemed to have taken effect immediately before the commencement of this section; and
 - (c) the renewal of a licence of a person, the renewal of that licence is deemed to have taken effect immediately before the commencement of this section.
 
-<a id="DLM2885440"></a>
-
 #### 38 Provisions relating to persons whose registration is suspended
 
 (1) The application of section 33, which deems a person to hold a licence, is not precluded merely by the fact that the person's registration was, immediately before the commencement of that section, suspended.
 
 (2) However, the licence that the person is deemed, by virtue of section 33, to hold is deemed to be suspended until the suspension of that person's registration would have expired if this Act had not been enacted.
 
-<a id="DLM2885441"></a>
-
 #### 39 Continuation of pending investigations, inquiries, and disciplinary proceedings
 
 (1) All investigations, inquiries, and disciplinary proceedings under the principal Act that have been commenced before the commencement of this section and that have not been completed before that commencement are to be continued and completed as if this Act had not been enacted.
 
-(2) The Board, the Secretary, the Registrar, and every committee constituted or appointed under the principal Act in respect of complaints and disciplinary proceedings continues to have and may exercise all of his, her, or its powers, functions, and duties under the principal Act (as in force immediately before the commencement of this section) for the purpose of giving effect to subsection (1).
+(2) The Board, WorkSafe, the Registrar, and every committee constituted or appointed under the principal Act in respect of complaints and disciplinary proceedings continues to have and may exercise all of his, her, or its powers, functions, and duties under the principal Act (as in force immediately before the commencement of this section) for the purpose of giving effect to subsection (1).
 
 (3) However, if a complaint or disciplinary proceeding continued under this section relates to a person who is deemed, under any of sections 32 to 34, to be a registered person or to hold a practising licence or a provisional licence, the Board's power to discipline the person includes the power to make an order under section 147M(1)(a) to (e) of the principal Act (as substituted by this Act) in relation to that registration, practising licence, or provisional licence.
-
-<a id="DLM2885442"></a>
 
 #### 40 Complaints about conduct before commencement of this section
 
@@ -7812,8 +7952,6 @@ This Act amends the Electricity Act 1992.
 
 (4) For the purposes of this section, **former registered person** includes a person who was registered under the principal Act and who would have been deemed to be registered under subpart 1 of Part 10 of the principal Act had the person still been registered under the principal Act on the commencement of section 32.
 
-<a id="DLM2885444"></a>
-
 #### 41 Hearing concerning conduct before commencement of this section
 
 (1) An investigator may report under Part 11 of the principal Act (as substituted by this Act) that a complaint against a person should be considered by the Board in respect of conduct alleged to have occurred before the commencement of this section, but only if the investigator is satisfied that,—
@@ -7824,8 +7962,6 @@ This Act amends the Electricity Act 1992.
 (2) If, after conducting a hearing on a complaint of the kind referred to in subsection (1), the Board finds the person guilty of a disciplinary offence under Part 11 of the principal Act (as substituted by this Act) in respect of conduct that occurred before the commencement of this section, the Board may not impose on that person, in respect of that conduct, any order in the nature of a penalty that could not have been made against that person at the time when the conduct occurred.
 
 (3) However, if a hearing under this section relates to a person who is deemed, under any of sections 32 to 34, to be a registered person or to hold a practising licence or a provisional licence, the Board's power to discipline the person includes the power to make an order under section 147M(1)(a) to (e) of the principal Act (as substituted by this Act) in relation to that registration, practising licence, or provisional licence.
-
-<a id="DLM2885445"></a>
 
 #### 42 Regulations for transitional and savings purposes
 
@@ -7859,15 +7995,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) In this section, **corridor manager**, **transport corridor**, and **utility operator** have the meanings in section 4 of the Utilities Access Act 2010.
 
-### Amendments to Electricity Act 1992
-
-#### 13 Amendments to Electricity Act 1992
-
-Sections 14 to 16 amend the Electricity Act 1992.
-
 ### Transitional provision
-
-<a id="DLM3164412"></a>
 
 #### 28 Transitional provision
 
@@ -7888,6 +8016,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
