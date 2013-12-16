@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 16 December 2013
 
 **Assent:** 17 August 1993
 
@@ -225,7 +225,7 @@ This Act may be cited as the Electoral Act 1993.
 - (bb) does not include an electoral official who has been appointed as a Deputy Electoral Commissioner or Returning Officer; and
 - (c) does not include any person to whom subsection (2) or subsection (3) applies; and
 - (d) does not include—
-  - (i) any person by reason of his or her holding an office for which salary is payable under the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md); or
+  - (i) any person by reason of his or her holding an office for which salary is payable under the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md); or
   - (ii) any person by reason of his or her being employed in any of Her Majesty’s forces except the Royal New Zealand Navy, the Regular Force of the New Zealand Army, or the Regular Air Force of the Royal New Zealand Air Force; or
   - (iii) any person remunerated by fees or commission and not by wages or salary
 
@@ -325,6 +325,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **public servant** paragraph (b)(iii): amended, on 1 October 2010, by [section 5(4)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **public servant** paragraph (ba): inserted, on 1 October 2010, by [section 5(5)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **public servant** paragraph (bb): inserted, on 1 October 2010, by [section 5(5)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 3(1) **public servant** paragraph (d)(i): amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 3(1) **Registrar of Births and Deaths**: inserted, on 28 July 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 - Section 3(1) **Registrar of Births and Deaths**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 3(1) **regulated period**: inserted, on 1 January 2011, by [section 4(3)](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926314) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
@@ -13474,6 +13475,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Electoral Amendment Act 2013](../2013/115-electoral-amendment-act-2013.md#DLM5621800) (2013 No 115)
+
+Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
 Electoral (Expenditure Limit) Order 2013 (SR 2013/136): [clauses 3–6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md)
 
