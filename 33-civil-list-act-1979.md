@@ -9,9 +9,9 @@ assent: "1979-10-26"
 
 # Civil List Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/33-civil-list-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/33-civil-list-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/33/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/33-civil-list-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/33-civil-list-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/33/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 16 December 2013
 
 **Assent:** 26 October 1979
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of the Prime Minister and Cabinet.
+
+<details><summary>Amendment history</summary>
+
+- Civil List Act 1979: repealed, on 16 December 2013, by [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+
+</details>
 
 An Act to consolidate and amend the law relating to the civil list
 
@@ -679,6 +685,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
