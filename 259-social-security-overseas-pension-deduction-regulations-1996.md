@@ -10,7 +10,7 @@ gazetted: "1996-09-19"
 
 # Social Security (Overseas Pension Deduction) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/259-social-security-overseas-pension-deduction-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/259-social-security-overseas-pension-deduction-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/259-social-security-overseas-pension-deduction-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/259/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/259-social-security-overseas-pension-deduction-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/259-social-security-overseas-pension-deduction-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/259-social-security-overseas-pension-deduction-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/259/en/2013-12-16B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 16 December 2013
 
@@ -22,7 +22,7 @@ At Wellington this 16th day of September 1996
 
 Present:<br>The Right Hon Don McKinnon presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -161,7 +161,7 @@ This is a reprint of the Social Security (Overseas Pension Deduction) Regulation
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 ### 3 Editorial and format changes
 
