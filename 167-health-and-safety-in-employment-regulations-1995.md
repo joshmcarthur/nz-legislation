@@ -10,9 +10,9 @@ gazetted: "1995-08-24"
 
 # Health and Safety in Employment Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 16 December 2013
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 21st day of August 1995
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -75,6 +75,8 @@ In these regulations, unless the context otherwise requires,—
 - (c) includes cooking for any person carrying out any agricultural work; but
 - (d) does not include any work on any marine or freshwater farm
 
+**alluvial mining operation** has the meaning given to it in the Act
+
 **basic scaffolding** includes—
 
 - (a) a fall arrest system:
@@ -116,7 +118,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) means felling trees by manual or mechanical means for the purpose of extracting logs, poles, and posts; and
 - (b) includes extracting logs to an area within a forest for processing and loading out
 
-**mine** has the same meaning as it has in the [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md)
+**mining operation** has the meaning given to it in the Act
 
 **noise** includes sound energy of any frequency, whether or not capable of being perceived by the unaided human ear
 
@@ -146,7 +148,7 @@ In these regulations, unless the context otherwise requires,—
 
 **protective equipment** means protective equipment that is to be used or is used in a place of work
 
-**quarry** has the same meaning as it has in the [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md)
+**quarrying operation** has the meaning given to it in the Act
 
 **scaffolding**—
 
@@ -180,17 +182,18 @@ In these regulations, unless the context otherwise requires,—
   - (vi) silviculture:
   - (vii) willow layering and any other work in catchment or soil erosion operations
 
-**tunnel** has the same meaning as it has in the [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md)
-
 **wholesome**, in relation to water, means complying with the drinking-water standards issued or adopted under [section 69O](../../../act/public/1956/65-health-act-1956.md#DLM1410272) of the Health Act 1956.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2 **mine**: substituted, on 12 September 1996, by [regulation 33(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) of the Health and Safety in Employment (Mining Administration) Regulations 1996 (SR 1996/220).
+- Regulation 2 **alluvial mining operation**: inserted, on 16 December 2013, by [regulation 235(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
+- Regulation 2 **mine**: revoked, on 16 December 2013, by [regulation 235(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
+- Regulation 2 **mining operation**: inserted, on 16 December 2013, by [regulation 235(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **notifiable work** paragraph (a): amended, on 14 January 1999, by [regulation 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md) of the Health and Safety in Employment (Asbestos) Regulations 1998 (SR 1998/443).
-- Regulation 2 **quarry**: substituted, on 12 September 1996, by [regulation 33(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) of the Health and Safety in Employment (Mining Administration) Regulations 1996 (SR 1996/220).
+- Regulation 2 **quarry**: revoked, on 16 December 2013, by [regulation 235(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
+- Regulation 2 **quarrying operation**: inserted, on 16 December 2013, by [regulation 235(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **registered engineer**: revoked, on 1 January 2004, by [section 76](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
-- Regulation 2 **tunnel**: substituted, on 12 September 1996, by [regulation 33(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) of the Health and Safety in Employment (Mining Administration) Regulations 1996 (SR 1996/220).
+- Regulation 2 **tunnel**: revoked, on 16 December 2013, by [regulation 235(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **wholesome**: substituted, on 1 July 2008, by [section 19](../../../act/public/2007/92-health-drinking-water-amendment-act-2007.md#DLM970058) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
 </details>
@@ -461,24 +464,33 @@ Where any machinery of a kind listed in column 1 of [Schedule 1](#DLM203145) is 
 - (k) any truck:
 - (l) any van:
 - (m) any machinery that has a mass of 700 kilograms or less:
-- (n) any machinery used in a mine, quarry, or tunnel.
+- (n) any machinery used in an alluvial mining operation, a mining operation, or a quarrying operation.
 
 (3) [Regulation 20](#DLM202750) does not apply to any self-propelled mobile mechanical plant that has been designed to be used on level ground at all times, if the employer takes all practicable steps to ensure that every employee at every place of work under the control of that employer so uses the self-propelled mobile mechanical plant.
 
-(4) The Secretary may, by certificate in writing, subject to such conditions, if any, as may be specified in the certificate, exempt from any or all of the provisions of [regulation 20](#DLM202750)—
+(4) WorkSafe may, by certificate in writing, subject to such conditions, if any, as may be specified in the certificate, exempt from any or all of the provisions of [regulation 20](#DLM202750)—
 
 - (a) any particular kind of machinery; or
 - (b) any machinery or kind of machinery when used in any particular work or in any particular kind of work,—
 
 if satisfied that, having regard to any conditions imposed, the provision or provisions in respect of which the exemption is granted are not reasonably practicable or are not reasonably necessary for the protection of employees using the machinery or, as the case may require, carrying out the work.
 
-(5) The Secretary may at any time cancel a certificate by which an exemption is granted under subclause (4), if satisfied that it is proper to do so.
+(5) WorkSafe may at any time cancel a certificate by which an exemption is granted under subclause (4), if satisfied that it is proper to do so.
 
-(6) Where the Secretary cancels a certificate under subclause (5), the Secretary shall—
+(6) Where WorkSafe cancels a certificate under subclause (5), WorkSafe shall—
 
 - (a) determine a date, being a date allowing a reasonable period after the date of the cancellation, after which the certificate shall cease to have effect:
 - (b) where any such certificate has been issued to any particular person, notify that person of the date of the cancellation and the date after which the certificate shall cease to have effect:
 - (c) where any such certificate has not been issued to any particular person, publish by way of a notice in the *Gazette* the date of the cancellation and the date after which the certificate shall cease to have effect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(2)(n): replaced, on 16 December 2013, by [regulation 235(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
+- Regulation 19(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 19(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 19(6): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM202750"></a>
 
@@ -651,26 +663,43 @@ that—
 
 <a id="DLM202771"></a>
 
-#### 28 Secretary may recognise organisations
+#### 28 WorkSafe may recognise organisations
 
-(1) The Secretary may, on being satisfied that it is appropriate to do so, recognise any organisation as an organisation that may issue certificates of competence of all kinds or of a particular kind.
+(1) WorkSafe may, on being satisfied that it is appropriate to do so, recognise any organisation as an organisation that may issue certificates of competence of all kinds or of a particular kind.
 
-(2) The Secretary may, on being satisfied that it is appropriate to do so, withdraw recognition, in relation to certificates of competence of all kinds or of a particular kind, from any organisation recognised under this regulation.
+(2) WorkSafe may, on being satisfied that it is appropriate to do so, withdraw recognition, in relation to certificates of competence of all kinds or of a particular kind, from any organisation recognised under this regulation.
 
-(3) Where the Secretary has recognised any organisation, or withdrawn recognition from any organisation, under this regulation, the Secretary shall publish a notice to that effect in the *Gazette*.
+(3) Where WorkSafe has recognised any organisation, or withdrawn recognition from any organisation, under this regulation, WorkSafe shall publish a notice to that effect in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 28(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 28(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 28(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM202772"></a>
 
-#### 29 Application for certificate of competence to be made to chief executive or Secretary
+#### 29 Application for certificate of competence to be made to chief executive or WorkSafe
 
 (1) An application for a certificate of competence shall be made—
 
-- (a) to the chief executive of an organisation that has been recognised by the Secretary under [regulation 28](#DLM202771) as an organisation that may issue certificates of the kind to which the application relates, by lodging the application at the head office of the organisation; or
-- (b) if no such organisation has been recognised, to the Secretary, by lodging the application at any office—
+- (a) to the chief executive of an organisation that has been recognised by WorkSafe under [regulation 28](#DLM202771) as an organisation that may issue certificates of the kind to which the application relates, by lodging the application at the head office of the organisation; or
+- (b) if no such organisation has been recognised, to WorkSafe, by lodging the application at any office—
   - (i) that deals with occupational safety and health matters; and
   - (ii) that is an office of the Department.
 
 (2) Every application made under subclause (1) for which a fee is prescribed in [Schedule 2](#DLM203147) shall be accompanied by the fee so prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 29(1)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 29(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM202773"></a>
 
@@ -740,54 +769,87 @@ An applicant for a certificate of competence as a scaffolder shall—
 
 <a id="DLM202781"></a>
 
-#### 36 Investigations by chief executive or Secretary
+#### 36 Investigations by chief executive or WorkSafe
 
-(1) For the purpose of investigating whether an applicant for a certificate of competence is a person to whom [regulation 31](#DLM202774) applies, the chief executive or the Secretary, as the case may be, may—
+(1) For the purpose of investigating whether an applicant for a certificate of competence is a person to whom [regulation 31](#DLM202774) applies, the chief executive or WorkSafe, as the case may be, may—
 
 - (a) request the applicant to supply information on relevant matters; and
-- (b) request any person who the chief executive or the Secretary believes is able to provide relevant information to provide information on relevant matters.
+- (b) request any person who the chief executive or WorkSafe believes is able to provide relevant information to provide information on relevant matters.
 
 (2) A request under subclause (1)—
 
-- (a) shall specify those matters on which the chief executive or the Secretary, as the case may be, seeks information; and
+- (a) shall specify those matters on which the chief executive or WorkSafe, as the case may be, seeks information; and
 - (b) may be made from time to time.
 
 (3) The applicant shall supply information on such matters as may be specified in a request made under subclause (1)(a).
 
 (4) Any person to whom a request is made under subclause (1)(b) shall supply information on such matters as may be specified in the request, if the person holds that information or can reasonably be expected to obtain it.
 
-(5) Every person shall have the same privileges in relation to the giving of information to the chief executive or the Secretary, as the case may be, as witnesses have in any court.
+(5) Every person shall have the same privileges in relation to the giving of information to the chief executive or WorkSafe, as the case may be, as witnesses have in any court.
 
-(6) No person shall be liable to prosecution for any offence against any enactment by reason of that person's compliance with any requirements of the chief executive or the Secretary, as the case may be, under this regulation.
+(6) No person shall be liable to prosecution for any offence against any enactment by reason of that person's compliance with any requirements of the chief executive or WorkSafe, as the case may be, under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 36(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 36(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 36(2)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 36(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 36(6): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM202782"></a>
 
 #### 37 Use of information
 
-For the purpose of determining whether an applicant is a person to whom [regulation 31](#DLM202774) applies, the chief executive or the Secretary, as the case may be, may take into account any information received in response to the exercise of the powers conferred by [regulation 36](#DLM202781).
+For the purpose of determining whether an applicant is a person to whom [regulation 31](#DLM202774) applies, the chief executive or WorkSafe, as the case may be, may take into account any information received in response to the exercise of the powers conferred by [regulation 36](#DLM202781).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM202783"></a>
 
-#### 38 Chief executive or Secretary to issue certificate of competence
+#### 38 Chief executive or WorkSafe to issue certificate of competence
 
-(1) A chief executive or the Secretary, as the case may require, to whom an application for a certificate of competence is made shall issue the certificate of competence sought in the application, if he or she is satisfied—
+(1) A chief executive or WorkSafe, as the case may require, to whom an application for a certificate of competence is made shall issue the certificate of competence sought in the application, if he or she is satisfied—
 
 - (a) that the application was made in accordance with [regulations 29](#DLM202772) and [30](#DLM202773); and
 - (b) that the applicant is a person to whom [regulation 31](#DLM202774) applies.
 
-(2) Where a chief executive or the Secretary, as the case may require, refuses to issue any certificate of competence, he or she shall supply to the applicant a statement of the reasons for the refusal.
+(2) Where a chief executive or WorkSafe, as the case may require, refuses to issue any certificate of competence, he or she shall supply to the applicant a statement of the reasons for the refusal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 38(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 38(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM202784"></a>
 
-#### 39 Secretary to determine duration
+#### 39 WorkSafe to determine duration
 
-(1) The Secretary shall from time to time determine the period for which each kind of certificate of competence, issued after a date to be determined by the Secretary, shall remain in force.
+(1) WorkSafe shall from time to time determine the period for which each kind of certificate of competence, issued after a date to be determined by WorkSafe, shall remain in force.
 
-(2) The Secretary may determine different periods for different kinds of certificates of competence.
+(2) WorkSafe may determine different periods for different kinds of certificates of competence.
 
 (3) A certificate of competence expires at the close of the day that concludes the period that applies to certificates of competence of that kind.
 
 (4) Every certificate of competence shall show on its face the date on which it expires.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 39(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 39(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM202785"></a>
 
@@ -799,16 +861,24 @@ For the purpose of determining whether an applicant is a person to whom [regulat
 - (b) be accompanied by the fee, if any, prescribed in [Schedule 2](#DLM203147); and
 - (c) be made—
   - (i) where the certificate was issued by an organisation recognised under [regulation 28](#DLM202771), to the chief executive of that organisation; or
-  - (ii) where the Secretary has withdrawn recognition from the organisation that issued the certificate or where the organisation has ceased to exist, to the chief executive of any organisation recognised under [regulation 28](#DLM202771) whose functions are substantially similar to those of the organisation that issued the certificate or to the Secretary; or
-  - (iii) where the certificate was issued by the Secretary, to the Secretary.
+  - (ii) where WorkSafe has withdrawn recognition from the organisation that issued the certificate or where the organisation has ceased to exist, to the chief executive of any organisation recognised under [regulation 28](#DLM202771) whose functions are substantially similar to those of the organisation that issued the certificate or to WorkSafe; or
+  - (iii) where the certificate was issued by WorkSafe, to WorkSafe.
 
-(2) Where the Secretary has, after the date on which a certificate of competence was issued, recognised an organisation under [regulation 28](#DLM202771) as an organisation that may issue certificates of competence, the Secretary shall transfer to the organisation any application for a renewal of any certificate of competence that that organisation may issue.
+(2) Where WorkSafe has, after the date on which a certificate of competence was issued, recognised an organisation under [regulation 28](#DLM202771) as an organisation that may issue certificates of competence, WorkSafe shall transfer to the organisation any application for a renewal of any certificate of competence that that organisation may issue.
 
 (3) Where an application is made in accordance with this regulation, the certificate of competence to which the application relates shall be renewed, unless the person to whom the application is made or transferred cancels or suspends the certificate under [regulation 41](#DLM202786).
 
 (4) A certificate of competence may be renewed before or after the day on which the certificate expires, but in each case the renewed certificate shall be in force from the commencement of the day following that day.
 
 (5) Subclauses (3) and (4) of [regulation 39](#DLM202784) apply to a certificate of competence renewed under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1)(c)(ii): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 40(1)(c)(iii): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 40(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM202786"></a>
 
@@ -838,18 +908,26 @@ For the purpose of determining whether an applicant is a person to whom [regulat
 - (a) be accompanied by the fee, if any, prescribed in [Schedule 2](#DLM203147); and
 - (b) be made—
   - (i) where the certificate was issued by an organisation recognised under [regulation 28](#DLM202771), to the chief executive of that organisation; or
-  - (ii) where the Secretary has withdrawn recognition from the organisation that issued the certificate or where the organisation has ceased to exist, to the chief executive of any organisation recognised under [regulation 28](#DLM202771) whose functions are substantially similar to those of the organisation that issued the certificate or to the Secretary; or
-  - (iii) where the certificate was issued by the Secretary, to the Secretary.
+  - (ii) where WorkSafe has withdrawn recognition from the organisation that issued the certificate or where the organisation has ceased to exist, to the chief executive of any organisation recognised under [regulation 28](#DLM202771) whose functions are substantially similar to those of the organisation that issued the certificate or to WorkSafe; or
+  - (iii) where the certificate was issued by WorkSafe, to WorkSafe.
 
-(2) Where the Secretary has, after the date on which a certificate of competence was issued, recognised an organisation under [regulation 28](#DLM202771) as an organisation that may issue certificates of competence, the Secretary shall transfer to the chief executive of that organisation any application for a duplicate of any certificate of competence that that organisation may issue.
+(2) Where WorkSafe has, after the date on which a certificate of competence was issued, recognised an organisation under [regulation 28](#DLM202771) as an organisation that may issue certificates of competence, WorkSafe shall transfer to the chief executive of that organisation any application for a duplicate of any certificate of competence that that organisation may issue.
 
 (3) Where the person to whom an application is made or transferred under this regulation is satisfied that a certificate of competence has been lost or destroyed, that person shall issue a duplicate of that certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(1)(b)(ii): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 42(1)(b)(iii): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 42(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM202789"></a>
 
 #### 43 Register
 
-(1) Every organisation recognised under [regulation 28](#DLM202771) and the Department shall keep a register of the individuals to whom the chief executive or the Secretary, as the case may be, has issued a certificate of competence.
+(1) Every organisation recognised under [regulation 28](#DLM202771) and the Department shall keep a register of the individuals to whom the chief executive or WorkSafe, as the case may be, has issued a certificate of competence.
 
 (2) Every register kept under subclause (1) shall show—
 
@@ -861,6 +939,7 @@ For the purpose of determining whether an applicant is a person to whom [regulat
 
 <details><summary>Amendment history</summary>
 
+- Regulation 43(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 43(2)(e): added, on 12 September 1996, by [regulation 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) of the Health and Safety in Employment (Mining Administration) Regulations 1996 (SR 1996/220).
 
 </details>
@@ -1300,19 +1379,19 @@ Every employer who employs any employee to carry out any agricultural work and w
 
 #### 65 Sufficient compliance with certain duties in this Part
 
-(1) The Secretary may, from time to time, grant recognition to any document containing requirements relating to the duties imposed by any of the following provisions of these regulations:
+(1) WorkSafe may, from time to time, grant recognition to any document containing requirements relating to the duties imposed by any of the following provisions of these regulations:
 
 - (a) [regulation 66(1)](#DLM203137):
 - (b) [regulation 67(1) or (2)](#DLM203138):
 - (c) [regulation 68(1)](#DLM203140):
 - (d) [regulation 69(1), (2), or (3)](#DLM203141).
 
-(2) On granting recognition to a document under subclause (1), the Secretary shall publish a notice in the *Gazette*—
+(2) On granting recognition to a document under subclause (1), WorkSafe shall publish a notice in the *Gazette*—
 
 - (a) specifying the title of the document and the provision or provisions to which the requirements in the document relate; and
 - (b) stating that the document has been granted recognition under subclause (1).
 
-(3) The Secretary may, at any time, withdraw a recognition granted under subclause (1) and, on doing so, shall publish a notice in the *Gazette* to that effect.
+(3) WorkSafe may, at any time, withdraw a recognition granted under subclause (1) and, on doing so, shall publish a notice in the *Gazette* to that effect.
 
 (4) It shall, for all purposes, be sufficient compliance with a provision to which subclause (1) refers if the designer, manufacturer, or supplier, as the case may be, takes all practicable steps to comply with the requirements in a document—
 
@@ -1320,6 +1399,14 @@ Every employer who employs any employee to carry out any agricultural work and w
 - (b) that is the subject of a current recognition granted under subclause (1).
 
 (5) For the purposes of subclause (4)(b), a document shall be deemed, in the absence of evidence to the contrary, to be the subject of a current recognition granted under subclause (1) if its title is specified in a *Gazette* notice published under subclause (2) and no *Gazette* notice notifying the withdrawal of that recognition has been published under subclause (3).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 65(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 65(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Plant
 
@@ -1507,54 +1594,29 @@ it will give adequate protection from the harm against which it is intended to p
 
 Bob MacFarlane,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 August 1995.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health and Safety in Employment Regulations 1995 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483): [regulation 235](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
