@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2013-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2013
+**Version as at:** 16 December 2013
 
 Silvia Cartwright, Governor-General
 
@@ -1727,7 +1727,7 @@ At any place containing class 2.1.1A, 2.1.1B, 2.1.2A, 3.1A, 3.1B, or 3.1C substa
 
 (1) Where any electrical installation or any electrical appliance within the scope of the [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) is located within a hazardous atmosphere zone, the controls imposed on that installation or appliance under the Act are the same controls as are included in those parts of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857), and regulations, codes, and standards made or recognised under that Act, that relate to hazardous areas.
 
-(2) Where any electrical system is located within an underground mine, the controls imposed on that electrical system under the Act are the same controls as are included in those parts of the [Health and Safety in Employment (Mining—Underground) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md) that relate to gassy mines.
+(2) *\[Revoked\]*
 
 (3) Where electrical equipment is installed on a ship, vessel, or boat (other than a pleasure vessel containing connectible installations), the controls imposed on that electrical equipment under the Act are the same controls as are included in those parts of the Maritime Rules made under the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659) that relate to hazardous areas.
 
@@ -1742,11 +1742,13 @@ At any place containing class 2.1.1A, 2.1.1B, 2.1.2A, 3.1A, 3.1B, or 3.1C substa
 
 (7) For the purposes of subclause (1), the terms **electrical installation**, **electrical appliance**, and **hazardous area** have the meanings given to them in the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857).
 
-(8) For the purposes of subclause (2), the terms **electrical system** and **gassy mine** have the meanings given to them in the [Health and Safety in Employment (Mining—Underground) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md).
+(8) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 59(2): revoked, on 16 December 2013, by [regulation 236(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 59(4): substituted, on 1 October 2007, by [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Regulation 59(8): revoked, on 16 December 2013, by [regulation 236(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 
 </details>
 
@@ -2162,7 +2164,7 @@ The person in charge of a class 3.2 or 4.1.3 substance must—
   - (ii) 10 Ω for the dissipation of static electricity from components that have an electrical resistance of less than 10<sup>6</sup> Ω; and
 - (d) the requirements of [regulation 76](#DLM38025) are met.
 
-(2) Compliance with those parts of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) and regulations made under that Act, or of the [Health and Safety in Employment (Mining—Underground) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md) or the Civil Aviation Rules, that relate to the matters described in subclause (1) are a means of meeting the requirements of subclause (1)(b).
+(2) Compliance with those parts of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) and regulations made under that Act, or of the [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) or the Civil Aviation Rules, that relate to the matters described in subclause (1) are a means of meeting the requirements of subclause (1)(b).
 
 (3) One means of meeting the requirements of subclause (1)(d) is by separating the substance from any substance with which it is incompatible by—
 
@@ -2173,6 +2175,7 @@ The person in charge of a class 3.2 or 4.1.3 substance must—
 
 - Regulation 78 heading: amended, on 26 March 2004, by [regulation 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 - Regulation 78(1)(a): substituted, on 26 March 2004, by [regulation 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 78(2): amended, on 16 December 2013, by [regulation 236(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 
 </details>
 
@@ -2295,12 +2298,13 @@ The person in charge of a hazardous substance location where class 3.2 or 4 subs
 - (f) ensure that any electrical equipment at the transit depot is designed and constructed so that in the event of failure of the electrical equipment no resulting ignition source will contact either the substance or its package; and
 - (g) designate and clearly identify with signs that meet the requirements of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) areas for containment, pending disposal, of any leaked or spilled material or damaged packages.
 
-(2) Compliance with those parts of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) and regulations made under that Act, the [Health and Safety of Employment (Mining Underground) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md), or the Civil Aviation Rules that relate to the matter described in subclause (1)(f) are a means of meeting the requirements of subclause (1)(f).
+(2) Compliance with those parts of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) and regulations made under that Act, the [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md), or the Civil Aviation Rules that relate to the matter described in subclause (1)(f) are a means of meeting the requirements of subclause (1)(f).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 83(1)(b): substituted, on 26 March 2004, by [regulation 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 - Regulation 83(1)(d): substituted, on 26 March 2004, by [regulation 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 83(2): amended, on 16 December 2013, by [regulation 236(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 
 </details>
 
@@ -3845,7 +3849,7 @@ r [115](#DLM38828)
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 May 2001.
 
@@ -3864,6 +3868,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483): [regulation 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
 [Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/436-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2013.md) (SR 2013/436)
 
