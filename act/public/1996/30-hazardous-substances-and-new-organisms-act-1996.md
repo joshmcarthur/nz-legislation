@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 16 December 2013
 
 **Assent:** 10 June 1996
 
@@ -367,7 +367,9 @@ and **explosion** has a corresponding meaning
 **working day** means any day except—
 
 - (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
-- (b) a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
+- (b) a day in the period commencing on 20 December in any year and ending with 15 January in the following year
+
+**WorkSafe** means WorkSafe New Zealand established by [section 5](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302049) of the WorkSafe New Zealand Act 2013.
 
 (2) For the purposes of paragraph (a) of the definition of the term substance in [section 2(1)](#DLM381228), the definition of any mixture of elements or mixture of compounds may include a range of percentages of the elements or compounds making up the substance.
 
@@ -427,6 +429,7 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **taxonomic classification**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **test certificate**: substituted, on 7 May 1999, by [section 2(2)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23981) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 2(1) **WorkSafe**: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -4243,8 +4246,8 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 
 (1) The following persons shall ensure the provisions of this Act (including any controls imposed on approvals granted under this Act) are enforced in the following situations:
 
-- (a) the chief executive of the department of State that is for the time being responsible for the administration of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) shall ensure that the provisions of this Act are enforced in any place of work:
-- (b) the chief executive of the department of State that is for the time being responsible for the administration of the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) shall ensure that the provisions of this Act are enforced in, on, at, or around any distribution system, gas installation, or gas appliance:
+- (a) WorkSafe must ensure that the provisions of this Act are enforced in any place of work:
+- (b) WorkSafe must ensure that the provisions of this Act are enforced in, on, at, or around any distribution system, gas installation, or gas appliance:
 - (c) the New Zealand Transport Agency may enforce the provisions of this Act in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
 - (d) the Commissioner of Police (after consultation with the New Zealand Transport Agency) shall ensure that the provisions of this Act are enforced in or on any motor vehicle, on any road, in or on any rail vehicle, or on any railway line:
 - (e) the Director of the Civil Aviation Authority shall ensure that the provisions of this Act are enforced in or on any aircraft:
@@ -4264,6 +4267,8 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 <details><summary>Amendment history</summary>
 
 - Section 97(1): amended, on 30 October 2003, by [section 44](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215489) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 97(1)(a): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97(1)(b): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97(1)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97(1)(c): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 97(1)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -4319,7 +4324,7 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 
 **enforcement agency**—
 
-- (a) means the chief executive of the department responsible for the administration of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md); and
+- (a) means WorkSafe:
 - (b) includes, in relation to a particular industry, sector, or type of work, the chief executive of an agency designated under [section 28B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of that Act to administer that Act for the particular industry, sector, or type of work
 
 **inspector** and **place of work** have the same meanings as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992.
@@ -4327,7 +4332,8 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 <details><summary>Amendment history</summary>
 
 - Section 97B: inserted, on 22 December 2005, by [section 28](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363466) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 97B(3) **enforcement agency**: substituted, on 20 April 2010, by [section 26](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853411) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 97B(3) **enforcement agency**: replaced, on 20 April 2010, by [section 26](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853411) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 97B(3) **enforcement agency** paragraph (a): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -9293,7 +9299,7 @@ Anything done, before the commencement of this Act, in enforcing the principal A
 
 ### 1 General
 
-This is a reprint of the *\[name\]* that incorporates all the amendments to that *\[type\]* as at the date of the last amendment to *\[it/them\]*.
+This is a reprint of the Hazardous Substances and New Organisms Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -9304,6 +9310,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
 
