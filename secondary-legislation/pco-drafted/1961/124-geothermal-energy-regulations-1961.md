@@ -10,9 +10,9 @@ gazetted: "1961-09-28"
 
 # Geothermal Energy Regulations 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1961/124/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1961/124/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 16 December 2013
 
 Cobham, Governor-General
 
@@ -22,9 +22,9 @@ At the Government House at Wellington this 27th day of September 1961
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -81,15 +81,15 @@ Pursuant to the Geothermal Energy Act 1953, His Excellency the Governor-General,
 - (a) an A-grade bore manager:
 - (b) a B-grade bore manager:
 - (c) a services manager:
-- (d) such persons as satisfy the Secretary that, by virtue of their qualifications and experience, they could adequately perform the role of an A-grade bore manager, a B-grade bore manager, or a services manager, as the case may be
+- (d) such persons as satisfy WorkSafe that, by virtue of their qualifications and experience, they could adequately perform the role of an A-grade bore manager, a B-grade bore manager, or a services manager, as the case may be
 
-**Secretary** means the chief executive of the department of State for the time being responsible for the administration of the Act
-
-**services manager** means a manager of geothermal work which does not involve drilling and in respect of which the Secretary considers no particular qualifications are necessary, but, where such geothermal work involves geothermal fluid temperatures in excess of 95°C, the services manager shall have at least 3 years' practical experience relevant to that geothermal work
+**services manager** means a manager of geothermal work which does not involve drilling and in respect of which WorkSafe considers no particular qualifications are necessary, but, where such geothermal work involves geothermal fluid temperatures in excess of 95°C, the services manager shall have at least 3 years' practical experience relevant to that geothermal work
 
 **suspend**, in relation to drilling, means to render a bore temporarily inoperative, but not to the extent of abandonment; and **suspension** has a corresponding meaning
 
-**well-head master valve** means the valve or valves of primary containment in relation to a bore.
+**well-head master valve** means the valve or valves of primary containment in relation to a bore
+
+**WorkSafe** means WorkSafe New Zealand established by [section 5](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302049) of the WorkSafe New Zealand Act 2013.
 
 (2) Nothing in these regulations shall derogate from the provisions of the Construction Act 1959, the Boilers, Lifts, and Cranes Act 1950, and the [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md), and the regulations made thereunder or from the need to appoint a safety supervisor in accordance with the Construction Act 1959.
 
@@ -106,10 +106,13 @@ Pursuant to the Geothermal Energy Act 1953, His Excellency the Governor-General,
 - Regulation 2(1) **grout**: inserted, on 25 June 1992, by regulation 2(1) of the Geothermal Energy Regulations 1961, Amendment No 6 (SR 1992/119).
 - Regulation 2(1) **grouting**: revoked, on 25 June 1992, by regulation 2(1) of the Geothermal Energy Regulations 1961, Amendment No 6 (SR 1992/119).
 - Regulation 2(1) **manager**: inserted, on 25 June 1992, by regulation 2(2) of the Geothermal Energy Regulations 1961, Amendment No 6 (SR 1992/119).
-- Regulation 2(1) **Secretary**: replaced, on 2 January 1990, by [section 7(1)](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM194769) of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
+- Regulation 2(1) **manager** paragraph (d): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 2(1) **Secretary**: revoked, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 2(1) **services manager**: inserted, on 25 June 1992, by regulation 2(2) of the Geothermal Energy Regulations 1961, Amendment No 6 (SR 1992/119).
+- Regulation 2(1) **services manager**: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 2(1) **suspend**: replaced, on 25 June 1992, by regulation 2(1) of the Geothermal Energy Regulations 1961, Amendment No 6 (SR 1992/119).
 - Regulation 2(1) **well-head master valve**: replaced, on 25 June 1992, by regulation 2(1) of the Geothermal Energy Regulations 1961, Amendment No 6 (SR 1992/119).
+- Regulation 2(1) **WorkSafe**: inserted, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -117,17 +120,17 @@ Pursuant to the Geothermal Energy Act 1953, His Excellency the Governor-General,
 
 #### 3 Geothermal Inspectors
 
-(1) For the purposes of the Act and these regulations, there may from time to time be appointed, under the State Services Act 1962, a Chief Geothermal Inspector and such number of persons to be Geothermal Inspectors as may be required.
+(1) For the purposes of the Act and these regulations, WorkSafe may appoint a Chief Geothermal Inspector and as many Geothermal Inspectors as may be required.
 
-(2) The Chief Geothermal Inspector shall have all the powers of and be deemed to be a Geothermal Inspector, and shall have such powers as are specified in the Act or these regulations or as may be reasonably necessary to carry into effect the provisions of the Act or these regulations.
+(2) In addition to the powers of a Geothermal Inspector, the Chief Geothermal Inspector has the powers specified in these regulations or as may be reasonably necessary to carry these regulations into effect.
 
-(2A) There may from time to time be appointed by the Secretary, otherwise than under the State Services Act 1962, such additional number of persons to be Geothermal Inspectors as may be required.
+(2A) WorkSafe must supply the Chief Geothermal Inspector and every Geothermal Inspector with a certificate of appointment.
 
-(2B) No person, by reason only of appointment as a Geothermal Inspector under subclause (2A), shall be regarded as being employed in the State services for the purposes of the State Services Act 1962 or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md#DLM446000).
+(2B) *\[Revoked\]*
 
-(2C) A person may hold office as a Geothermal Inspector in conjunction with any other office, whether within or outside the State services.
+(2C) *\[Revoked\]*
 
-(2D) The Chief Geothermal Inspector and every Geothermal Inspector shall be supplied by the Secretary with a certificate of appointment.
+(2D) *\[Revoked\]*
 
 (2E) Every such certificate of appointment shall contain—
 
@@ -187,12 +190,12 @@ under this regulation as witnesses have in courts of law.
 <details><summary>Amendment history</summary>
 
 - Regulation 3 heading: amended, on 1 April 1987, by regulation 3 of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
-- Regulation 3(1): replaced, on 1 April 1987, by regulation 3(1) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
-- Regulation 3(2): replaced, on 1 April 1987, by regulation 3(1) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
-- Regulation 3(2A): inserted, on 1 April 1987, by regulation 3(1) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
-- Regulation 3(2B): inserted, on 1 April 1987, by regulation 3(1) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
-- Regulation 3(2C): inserted, on 1 April 1987, by regulation 3(1) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
-- Regulation 3(2D): inserted, on 1 April 1987, by regulation 3(1) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
+- Regulation 3(1): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 3(2): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 3(2A): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 3(2B): revoked, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 3(2C): revoked, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 3(2D): revoked, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 3(2E): inserted, on 1 April 1987, by regulation 3(1) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
 - Regulation 3(4A): inserted, on 1 April 1987, by regulation 3(2) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
 - Regulation 3(4B): inserted, on 25 June 1987, by regulation 2(1) of the Geothermal Energy Regulations 1961, Amendment No 4 (SR 1987/157).
@@ -225,14 +228,14 @@ under this regulation as witnesses have in courts of law.
 - (f) the purpose for which the geothermal energy is to be used:
 - (g) evidence of financial and technical ability to complete the proposals in a satisfactory manner.
 
-(4) The applicant shall also supply any further information relating to the application that the Secretary may request.
+(4) The applicant shall also supply any further information relating to the application that WorkSafe may request.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4 heading: amended, on 1 April 1987, by regulation 4 of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
 - Regulation 4(1): revoked, on 1 October 1991, by [section 362](../../../act/public/1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Regulation 4(2): revoked, on 1 October 1991, by [section 362](../../../act/public/1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Regulation 4(4): amended, on 1 April 1987, pursuant to regulation 2(5) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
+- Regulation 4(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 4(4): amended, on 1 April 1987, by regulation 4(3) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
 
 </details>
@@ -313,13 +316,13 @@ Nothing in [regulations 4 to 9](#DLM16047) shall have any application to any aut
 - (f) ground conditions and changes therein:
 - (g) a complete record of material drawn from the bore.
 
-(2) Within 1 month after the commencement of the authority and thereafter at intervals of not more than 1 month, every holder of an authority shall supply to the Secretary information to the satisfaction of the Secretary regarding the nature of the work carried out under the authority, including a detailed record of all surveys and investigations and duplicate certified copies of all logs required under subclause (1).
+(2) Within 1 month after the commencement of the authority and thereafter at intervals of not more than 1 month, every holder of an authority shall supply to WorkSafe information to the satisfaction of WorkSafe regarding the nature of the work carried out under the authority, including a detailed record of all surveys and investigations and duplicate certified copies of all logs required under subclause (1).
 
-(3) The Secretary and every employee in the Government service acting in the administration of the Act and of these regulations, including employees of the Department of Scientific and Industrial Research, shall at all times have full and free right of entry in respect of all lands where any geothermal work is being or has been carried on and may inspect the geothermal work and peruse and copy any records required to be kept under these regulations.
+(3) WorkSafe and every employee in the Government service acting in the administration of the Act and of these regulations, including employees of the Department of Scientific and Industrial Research, shall at all times have full and free right of entry in respect of all lands where any geothermal work is being or has been carried on and may inspect the geothermal work and peruse and copy any records required to be kept under these regulations.
 
-(4) Every holder of an authority shall co-operate with the Secretary and the said employees as far as may be reasonable by carrying out such tests and supplying such information as may be requested and by providing reasonable facilities for them to make scientific observations (including temperature and pressure measurements during drilling) and take samples and specimens.
+(4) Every holder of an authority shall co-operate with WorkSafe and the said employees as far as may be reasonable by carrying out such tests and supplying such information as may be requested and by providing reasonable facilities for them to make scientific observations (including temperature and pressure measurements during drilling) and take samples and specimens.
 
-(5) During drilling operations such drill cores and cuttings shall be taken by the holder of the authority as may be specified by the Secretary or an Inspector or any employee of the Department of Scientific and Industrial Research, such cores and cuttings to be adequately marked and recorded and preserved from the weather.
+(5) During drilling operations such drill cores and cuttings shall be taken by the holder of the authority as may be specified by WorkSafe or an Inspector or any employee of the Department of Scientific and Industrial Research, such cores and cuttings to be adequately marked and recorded and preserved from the weather.
 
 (6) Before it is allowed to discharge, every bore shall be allowed to stand after completion of drilling until at least 3 temperature profiles taken to full depth have become substantially static.
 
@@ -327,15 +330,15 @@ Nothing in [regulations 4 to 9](#DLM16047) shall have any application to any aut
 
 (8) Where it is intended to close any bore permanently the Department of Scientific and Industrial Research shall be informed and shall if it so desires be permitted to install a permanent thermocouple chain before the bore is closed.
 
-(9) Where in the opinion of the Secretary sufficient geological and geophysical data of a particular kind in respect of the area and depth proposed is already on record the Secretary may exempt any holder of an authority in whole or in part from any requirement of this regulation.
+(9) Where in the opinion of WorkSafe sufficient geological and geophysical data of a particular kind in respect of the area and depth proposed is already on record WorkSafe may exempt any holder of an authority in whole or in part from any requirement of this regulation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11(2): amended, on 1 April 1987, pursuant to regulation 2(5) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
-- Regulation 11(3): amended, on 1 April 1987, pursuant to regulation 2(5) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
-- Regulation 11(4): amended, on 1 April 1987, pursuant to regulation 2(5) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
-- Regulation 11(5): amended, on 1 April 1987, pursuant to regulation 2(5) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
-- Regulation 11(9): amended, on 1 April 1987, pursuant to regulation 2(5) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
+- Regulation 11(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 11(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 11(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 11(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 11(9): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -424,13 +427,13 @@ Should the holder of any authority fail to comply with any obligation within 28 
 
 #### 16
 
-(1) Every licensee shall keep records to the satisfaction of the Secretary showing the amount of energy produced each day and the amount thereof used by the licensee, and shall supply to the Secretary each month a return setting out this information in respect of the preceding month. Such records shall be open at all reasonable times to inspection by an Inspector, who may also inspect and test the meters and other instruments from which the records are compiled. The Secretary may exempt any licensee either wholly or in part from the provisions of this subclause.
+(1) Every licensee shall keep records to the satisfaction of the Secretary showing the amount of energy produced each day and the amount thereof used by the licensee, and shall supply to the Secretary each month a return setting out this information in respect of the preceding month. Such records shall be open at all reasonable times to inspection by an Inspector, who may also inspect and test the meters and other instruments from which the records are compiled. WorkSafe may exempt any licensee either wholly or in part from the provisions of this subclause.
 
 (2) In respect of all geothermal works carried out under a licence every licensee shall comply with and be bound by the requirements of [regulation 11](#DLM16062) in so far as that regulation would apply to similar work carried out by the holder of an authority.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16(1): amended, on 1 April 1987, pursuant to regulation 2(5) of the Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73).
+- Regulation 16(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -795,15 +798,17 @@ Bores proposed to be drilled to depths of 150 metres or more shall be constructe
 
 #### 35 Downhole surveys
 
-(1) The Secretary may require bore owners or users, as the case may be, within a reasonable period of time to cause to be carried out a downhole survey of the bore, which survey shall indicate the condition on the last cemented string of casing of the bore.
+(1) WorkSafe may require bore owners or users, as the case may be, within a reasonable period of time to cause to be carried out a downhole survey of the bore, which survey shall indicate the condition on the last cemented string of casing of the bore.
 
-(2) A report on the analysis or interpretation of the survey shall be forwarded to the Secretary by the bore owner or user, as the case may be, within 1 month after the completion of the downhole survey.
+(2) A report on the analysis or interpretation of the survey shall be forwarded to WorkSafe by the bore owner or user, as the case may be, within 1 month after the completion of the downhole survey.
 
 (3) Should the analysis or interpretation of the survey reveal a dangerous casing condition, the bore owner or user, as the case may be, shall cause repairs to be carried out in order to ameliorate the dangerous condition or shall commence work to abandon the bore pursuant to these regulations.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 35: replaced, on 25 June 1992, by regulation 3 of the Geothermal Energy Regulations 1961, Amendment No 6 (SR 1992/119).
+- Regulation 35(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 35(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -978,62 +983,33 @@ The following information shall be required before the Chief Geothermal Inspecto
 
 T J Sherrard,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 September 1961.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Geothermal Energy Regulations 1961. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Geothermal Energy Regulations 1961 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Geothermal Energy Regulations 1961, Amendment No 6 (SR 1992/119)
 
 Resource Management Act 1991 (1991 No 69): [section 362](../../../act/public/1991/69-resource-management-act-1991.md#DLM239393)
-
-Energy (Fuels, Levies, and References) Act 1989 (1989 No 140): [section 7(1)](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM194769)
 
 Geothermal Energy Regulations 1961, Amendment No 4 (SR 1987/157)
 
