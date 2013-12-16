@@ -10,7 +10,9 @@ gazetted: "2013-05-23"
 
 # Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/208/en/2013-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/208/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 December 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister given in accordance with section 21(2) and (3) of that Act, makes the following regulations.
 
@@ -74,7 +82,7 @@ In these regulations, unless the context otherwise requires,—
 
 **independent** has the meaning set out in [regulation 6](#DLM5202513)
 
-**inspection body** means a person or organisation recognised by the Secretary under [regulation 47](#DLM5202515)
+**inspection body** means a person or organisation recognised by WorkSafe under [regulation 47](#DLM5202515)
 
 **inspector** means a health and safety inspector appointed under [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act
 
@@ -130,7 +138,7 @@ In these regulations, unless the context otherwise requires,—
 
 **participating interest** means an undivided share of a permit that is expressed as a percentage recorded on the permit
 
-**permit operator** means the person described in [section 27](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246334) of the Crown Minerals Act 1991
+**permit operator** means the person described in [section 27](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226931) of the Crown Minerals Act 1991
 
 **petroleum**—
 
@@ -217,6 +225,12 @@ In these regulations, unless the context otherwise requires,—
   - (ii) the permit operator has notified the appointed employer in writing that the permit operator is to be treated as the well operator for the purposes of these regulations
 
 **workover operation** means an operation in which a well is re-entered for the purpose of maintaining or repairing it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **inspection body**: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5202510"></a>
 
@@ -427,11 +441,19 @@ This Part applies to non-production installations and production installations o
 (1) Before the design of a production installation is completed, the operator must—
 
 - (a) prepare a design notice in accordance with subclause (2); and
-- (b) give the design notice to the Secretary as soon as practicable after the design concept selection has occurred and before making a final investment decision or commencing detailed design.
+- (b) give the design notice to WorkSafe as soon as practicable after the design concept selection has occurred and before making a final investment decision or commencing detailed design.
 
-(2) The design notice must contain the information required in [Schedule 2](#DLM5202533), but only to the extent that the operator can be reasonably expected to provide the information at the time the design notice is given to the Secretary.
+(2) The design notice must contain the information required in [Schedule 2](#DLM5202533), but only to the extent that the operator can be reasonably expected to provide the information at the time the design notice is given to WorkSafe.
 
-(3) If, before a safety case for the installation is given to the Secretary in accordance with [regulation 26(2)](#DLM5202531), there is a material change to any matter described in the design notice, the operator must notify the Secretary of that change as soon as practicable.
+(3) If, before a safety case for the installation is given to WorkSafe in accordance with [regulation 26(2)](#DLM5202531), there is a material change to any matter described in the design notice, the operator must notify WorkSafe of that change as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 22(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 22(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203360"></a>
 
@@ -440,35 +462,52 @@ This Part applies to non-production installations and production installations o
 (1) Before a production installation is to be moved to, and operated in, a new location, the operator must—
 
 - (a) prepare a relocation notice in accordance with subclause (2); and
-- (b) give the relocation notice to the Secretary within sufficient time to enable the operator to take into account any matter raised by the Secretary within 90 days of being given the notice.
+- (b) give the relocation notice to WorkSafe within sufficient time to enable the operator to take into account any matter raised by WorkSafe within 90 days of being given the notice.
 
 (2) The relocation notice must contain the information required in [Schedule 2](#DLM5202533), but only to the extent that the information is not already contained in an accepted safety case for the installation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5202591"></a>
 
 #### 24 Duty holder must give notice of combined operation
 
-(1) A duty holder must not engage an installation in a combined operation with another installation, unless the duty holder has given the Secretary a notice of combined operation in accordance with this regulation.
+(1) A duty holder must not engage an installation in a combined operation with another installation, unless the duty holder has given WorkSafe a notice of combined operation in accordance with this regulation.
 
 (2) A notice of combined operation must contain the information required in [Schedule 3](#DLM5202536).
 
 (3) The requirement in subclause (1) is satisfied if—
 
 - (a) the duty holders for each installation involved in the combined operation jointly prepare and agree to the notice; and
-- (b) one of them gives the notice to the Secretary.
+- (b) one of them gives the notice to WorkSafe.
 
-(4) The notice must be given to the Secretary by—
+(4) The notice must be given to WorkSafe by—
 
 - (a) the date that is 21 days before the duty holders intend to commence the combined operation; or
-- (b) any later date that the Secretary specifies in writing.
+- (b) any later date that WorkSafe specifies in writing.
 
-(5) If, before the completion of the combined operation, there is a material change in any information contained in the notice of combined operation, the duty holders must notify the Secretary of that change as soon as practicable.
+(5) If, before the completion of the combined operation, there is a material change in any information contained in the notice of combined operation, the duty holders must notify WorkSafe of that change as soon as practicable.
 
 (6) The requirement in subclause (5) is satisfied if done in accordance with subclause (3).
 
-(7) If there is a change in the duty holder of an installation involved in a combined operation, the duty holders must give the Secretary a notice of combined operation in accordance with this regulation.
+(7) If there is a change in the duty holder of an installation involved in a combined operation, the duty holders must give WorkSafe a notice of combined operation in accordance with this regulation.
 
 (8) In this regulation, **combined operation** means an operation where 2 or more installations carry out a temporary operation concurrently at the same location or, in the case of an offshore installation, within 500 metres of each other.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 24(3)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 24(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 24(4)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 24(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 24(7): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Requirement for a safety case
 
@@ -484,12 +523,20 @@ The duty holder of an installation must ensure that the installation is not oper
 
 (1) A duty holder must prepare a safety case for an installation that contains the information required in [Schedule 4](#DLM5202522).
 
-(2) The safety case must be given to the Secretary, together with the prescribed fee,—
+(2) The safety case must be given to WorkSafe, together with the prescribed fee,—
 
 - (a) at least 90 days before the date on which the duty holder intends to commence operating the installation; or
-- (b) by any later date that the Secretary specifies in writing.
+- (b) by any later date that WorkSafe specifies in writing.
 
-(3) In the case of a production installation, the Secretary may agree in writing that the safety case may relate to more than 1 installation.
+(3) In the case of a production installation, WorkSafe may agree in writing that the safety case may relate to more than 1 installation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 26(2)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 26(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5202540"></a>
 
@@ -504,15 +551,21 @@ A duty holder must, when preparing or revising a safety case, ensure there is ef
 
 #### 28 Operator must prepare safety case where production exceeds threshold quantities for lower-tier production installation
 
-If, in relation to an installation that is represented or treated as being a lower-tier installation, the average petroleum production over any continuous 12-month period, or the amount of liquefied flammable gas present, exceeds the applicable threshold quantities specified in paragraphs (a), (b), and (c) of the definition of lower-tier production installation in [regulation 3](#DLM5202538), the operator must, within 90 days (unless otherwise agreed by the Secretary), prepare a safety case for the installation in accordance with [regulations 26](#DLM5202531) and [27](#DLM5202540) and give it to the Secretary.
+If, in relation to an installation that is represented or treated as being a lower-tier installation, the average petroleum production over any continuous 12-month period, or the amount of liquefied flammable gas present, exceeds the applicable threshold quantities specified in paragraphs (a), (b), and (c) of the definition of lower-tier production installation in [regulation 3](#DLM5202538), the operator must, within 90 days (unless otherwise agreed by WorkSafe), prepare a safety case for the installation in accordance with [regulations 26](#DLM5202531) and [27](#DLM5202540) and give it to WorkSafe.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Consideration of and decisions on safety cases
 
 <a id="DLM5202545"></a>
 
-#### 29 Secretary may request further information
+#### 29 WorkSafe may request further information
 
-(1) After receiving a safety case or an amended safety case, the Secretary may request a duty holder to give further information about any matter set out in [Schedule 4](#DLM5202522).
+(1) After receiving a safety case or an amended safety case, WorkSafe may request a duty holder to give further information about any matter set out in [Schedule 4](#DLM5202522).
 
 (2) The request for further information must—
 
@@ -522,31 +575,48 @@ If, in relation to an installation that is represented or treated as being a low
 
 (3) Any information given in response to a request must be treated as if it were part of the original safety case.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 29 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 29(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM5202569"></a>
 
-#### 30 Secretary must notify duty holder of decision
+#### 30 WorkSafe must notify duty holder of decision
 
-(1) Within 90 days of receiving a safety case, or an amended safety case, the Secretary must—
+(1) Within 90 days of receiving a safety case, or an amended safety case, WorkSafe must—
 
 - (a) accept the safety case; or
 - (b) accept the safety case subject to conditions or limitations; or
 - (c) initially reject the safety case; or
 - (d) in the case of an amended safety case, finally reject the safety case.
 
-(2) If the Secretary requests further information under [regulation 29](#DLM5202545), the 90-day period starts on the date the Secretary receives the further information.
+(2) If WorkSafe requests further information under [regulation 29](#DLM5202545), the 90-day period starts on the date WorkSafe receives the further information.
 
-(3) The Secretary must as soon as practicable after making a decision about a safety case notify the duty holder in writing of that decision.
+(3) WorkSafe must as soon as practicable after making a decision about a safety case notify the duty holder in writing of that decision.
 
-(4) If the Secretary is unable to make a decision about a safety case or an amended safety case within 90 days of receiving it, the Secretary must—
+(4) If WorkSafe is unable to make a decision about a safety case or an amended safety case within 90 days of receiving it, WorkSafe must—
 
 - (a) notify the duty holder in writing of that fact as soon as practicable; and
-- (b) give the duty holder a proposed timetable for the Secretary’s consideration of, and decision on, the safety case or amended safety case.
+- (b) give the duty holder a proposed timetable for WorkSafe’s consideration of, and decision on, the safety case or amended safety case.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 30(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 30(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 30(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 30(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5202549"></a>
 
 #### 31 Criteria for acceptance of safety case
 
-The Secretary must accept a safety case for the operation of an installation if satisfied that—
+WorkSafe must accept a safety case for the operation of an installation if satisfied that—
 
 - (a) the safety case contains all the information required in [Schedule 4](#DLM5202522); and
 - (b) when preparing the safety case, the duty holder has consulted with petroleum workers in accordance with [regulation 27](#DLM5202540); and
@@ -554,31 +624,56 @@ The Secretary must accept a safety case for the operation of an installation if 
 - (d) there is no reason to believe that the duty holder will not comply with the safety case; and
 - (e) the safety case is appropriate for the installation and for the activities to be conducted at the installation.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 31: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM5202552"></a>
 
-#### 32 Secretary may impose limits or conditions on safety case
+#### 32 WorkSafe may impose limits or conditions on safety case
 
-The Secretary may, when accepting a safety case, impose limitations or conditions on the safety case that relate to the installation or the activities carried out at the installation.
+WorkSafe may, when accepting a safety case, impose limitations or conditions on the safety case that relate to the installation or the activities carried out at the installation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 32: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5202563"></a>
 
-#### 33 Secretary may reject safety case
+#### 33 WorkSafe may reject safety case
 
-(1) The Secretary must initially reject a safety case if the safety case does not meet the criteria set out in [regulation 31](#DLM5202549).
+(1) WorkSafe must initially reject a safety case if the safety case does not meet the criteria set out in [regulation 31](#DLM5202549).
 
-(2) If the Secretary initially rejects a safety case, the Secretary must—
+(2) If WorkSafe initially rejects a safety case, WorkSafe must—
 
 - (a) notify the duty holder of the reasons for the decision; and
 - (b) give the duty holder a reasonable opportunity to amend the safety case and resubmit it for acceptance.
 
-(3) If the duty holder gives the Secretary an amended safety case, the Secretary must—
+(3) If the duty holder gives WorkSafe an amended safety case, WorkSafe must—
 
-- (a) accept the safety case, if the Secretary is satisfied that it meets all the criteria set out in [regulation 31](#DLM5202549); or
+- (a) accept the safety case, if WorkSafe is satisfied that it meets all the criteria set out in [regulation 31](#DLM5202549); or
 - (b) finally reject the safety case.
 
-(4) If the Secretary accepts the amended safety case, the Secretary may impose limitations or conditions in accordance with [regulation 32](#DLM5202552).
+(4) If WorkSafe accepts the amended safety case, WorkSafe may impose limitations or conditions in accordance with [regulation 32](#DLM5202552).
 
-(5) To avoid doubt, the fact that the Secretary has finally rejected a safety case for an installation does not prevent the duty holder from giving the Secretary a new safety case for that installation in accordance with [regulation 26](#DLM5202531).
+(5) To avoid doubt, the fact that WorkSafe has finally rejected a safety case for an installation does not prevent the duty holder from giving WorkSafe a new safety case for that installation in accordance with [regulation 26](#DLM5202531).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 33(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 33(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 33(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 33(3)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 33(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 33(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Revision of safety cases
 
@@ -586,7 +681,7 @@ The Secretary may, when accepting a safety case, impose limitations or condition
 
 #### 34 Safety case must be revised in certain situations
 
-(1) A duty holder of an installation in respect of which there is an accepted safety case must prepare a revised safety case and give it to the Secretary if—
+(1) A duty holder of an installation in respect of which there is an accepted safety case must prepare a revised safety case and give it to WorkSafe if—
 
 - (a) the technical knowledge relied upon to formulate the safety case, including the knowledge of systems for identifying hazards and evaluating risks of major accidents, is outdated so that the safety case no longer adequately provides the information required in [Schedule 4](#DLM5202522); or
 - (b) the duty holder proposes to modify the installation or decommission the installation, and the proposed modification or decommissioning is not adequately addressed in the safety case; or
@@ -595,17 +690,25 @@ The Secretary may, when accepting a safety case, impose limitations or condition
 - (e) the activities to be carried out at the installation are different from the activities contemplated in the safety case; or
 - (f) there has been a significant increase in the level of risk associated with any major accident hazard.
 
-(2) If any of subclause (1)(a) to (f) apply, a revised safety case must be given to the Secretary as soon as practicable, together with the prescribed fee.
+(2) If any of subclause (1)(a) to (f) apply, a revised safety case must be given to WorkSafe as soon as practicable, together with the prescribed fee.
 
-(3) The Secretary may agree, in writing, that the revised safety case may take the form of revisions to a part or specified parts of the accepted safety case.
+(3) WorkSafe may agree, in writing, that the revised safety case may take the form of revisions to a part or specified parts of the accepted safety case.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 34(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 34(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5202556"></a>
 
-#### 35 Secretary may request revised safety case
+#### 35 WorkSafe may request revised safety case
 
-(1) The duty holder of an installation in respect of which there is an accepted safety case must prepare a revised safety case and give it to the Secretary, together with the prescribed fee, if the Secretary so requests in writing.
+(1) The duty holder of an installation in respect of which there is an accepted safety case must prepare a revised safety case and give it to WorkSafe, together with the prescribed fee, if WorkSafe so requests in writing.
 
-(2) The Secretary may agree in writing that the revised safety case may take the form of revisions to a part or specified parts of the accepted safety case.
+(2) WorkSafe may agree in writing that the revised safety case may take the form of revisions to a part or specified parts of the accepted safety case.
 
 (3) A request under subclause (1) must include—
 
@@ -613,7 +716,7 @@ The Secretary may, when accepting a safety case, impose limitations or condition
 - (b) the date by which the revised safety case must be given, which must not be less than 30 days after the date on which the request is sent; and
 - (c) the grounds for the request.
 
-(4) The duty holder may make a submission to the Secretary, requesting the Secretary to—
+(4) The duty holder may make a submission to WorkSafe, requesting WorkSafe to—
 
 - (a) withdraw the request for a revised safety case; or
 - (b) vary the matters to be addressed by the revised safety case; or
@@ -621,69 +724,110 @@ The Secretary may, when accepting a safety case, impose limitations or condition
 
 (5) A submission under subclause (4) must be in writing, set out the reasons for the request, and be made—
 
-- (a) not more than 21 days after the duty holder receives the request from the Secretary; or
-- (b) by a later date specified in writing by the Secretary.
+- (a) not more than 21 days after the duty holder receives the request from WorkSafe; or
+- (b) by a later date specified in writing by WorkSafe.
 
-(6) If the Secretary receives a submission from the duty holder under subclause (4), the Secretary must—
+(6) If WorkSafe receives a submission from the duty holder under subclause (4), WorkSafe must—
 
 - (a) withdraw the request for a revised safety case; or
 - (b) vary the request, whether in accordance with the submission made by the duty holder or otherwise; or
-- (c) require the revised safety case to be given to the Secretary by a later date specified in writing by the Secretary; or
+- (c) require the revised safety case to be given to WorkSafe by a later date specified in writing by WorkSafe; or
 - (d) reject the submission and confirm the request.
 
-(7) The Secretary must give the duty holder written notice of the Secretary’s decision, including the grounds for the decision if the duty holder’s submission is rejected in whole or in part.
+(7) WorkSafe must give the duty holder written notice of WorkSafe’s decision, including the grounds for the decision if the duty holder’s submission is rejected in whole or in part.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 35(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 35(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 35(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 35(5)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 35(5)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 35(6): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 35(6)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 35(7): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5202560"></a>
 
 #### 36 Duty holder must give revised safety case within 5 years
 
-(1) The duty holder of an installation in respect of which there is an accepted safety case must prepare a revised safety case and give it to the Secretary, together with the prescribed fee, no later than the date that is 5 years after the date on which a safety case for the installation was accepted.
+(1) The duty holder of an installation in respect of which there is an accepted safety case must prepare a revised safety case and give it to WorkSafe, together with the prescribed fee, no later than the date that is 5 years after the date on which a safety case for the installation was accepted.
 
 (2) Subclause (1) applies regardless of whether a revised safety case required under [regulation 34](#DLM5202558) or [35](#DLM5202556) has been accepted within the 5-year period.
 
 (3) The duty holder must comply with [regulations 26](#DLM5202531) and [27](#DLM5202540) when preparing the revised safety case.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 36(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM5203762"></a>
 
 #### 37 Decision on revised safety case
 
-(1) If a duty holder provides a revised safety case to the Secretary under any of [regulations 34](#DLM5202558) to [36](#DLM5202560), [regulations 29](#DLM5202545) to [33](#DLM5202563) apply, except as modified by subclauses (2) and (3).
+(1) If a duty holder provides a revised safety case to WorkSafe under any of [regulations 34](#DLM5202558) to [36](#DLM5202560), [regulations 29](#DLM5202545) to [33](#DLM5202563) apply, except as modified by subclauses (2) and (3).
 
 (2) Any request for further information under [regulation 29](#DLM5202545) must specify the date by which the further information must be provided, which must not be less than 10 days after the date the request is sent.
 
-(3) The Secretary must make a decision, and notify the duty holder of the decision, in accordance with [regulation 30](#DLM5202569) within 30 days of receiving the revised safety case (unless the Secretary acts in accordance with regulation 30(4)).
+(3) WorkSafe must make a decision, and notify the duty holder of the decision, in accordance with [regulation 30](#DLM5202569) within 30 days of receiving the revised safety case (unless WorkSafe acts in accordance with regulation 30(4)).
 
-(4) To avoid doubt, the accepted safety case for the installation continues to have effect if the Secretary finally rejects the revised safety case.
+(4) To avoid doubt, the accepted safety case for the installation continues to have effect if WorkSafe finally rejects the revised safety case.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 37(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 37(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Withdrawal of acceptance of safety case
 
 <a id="DLM5203764"></a>
 
-#### 38 Secretary may withdraw acceptance of safety case
+#### 38 WorkSafe may withdraw acceptance of safety case
 
-(1) The Secretary may withdraw acceptance of an accepted safety case if—
+(1) WorkSafe may withdraw acceptance of an accepted safety case if—
 
 - (a) a duty holder fails to comply with the duty holder’s duty under [regulation 39](#DLM5202571); or
 - (b) a duty holder fails to comply with a notice issued by an inspector under the Act; or
 - (c) a duty holder fails to provide a revised safety case where required under [regulation 34](#DLM5202558), [35](#DLM5202556), or [36](#DLM5202560); or
-- (d) the Secretary has finally rejected a revised safety case.
+- (d) WorkSafe has finally rejected a revised safety case.
 
-(2) Before withdrawing acceptance of a safety case, the Secretary must give the duty holder 30 days’ notice, in writing, of the intention to do so, together with—
+(2) Before withdrawing acceptance of a safety case, WorkSafe must give the duty holder 30 days’ notice, in writing, of the intention to do so, together with—
 
-- (a) the grounds for the Secretary’s proposal to withdraw acceptance of the safety case; and
+- (a) the grounds for WorkSafe’s proposal to withdraw acceptance of the safety case; and
 - (b) notice that the duty holder may make submissions, in writing, on the proposal to withdraw acceptance of the safety case; and
 - (c) a date by which the duty holder must make those submissions; and
 - (d) a date by which the withdrawal will become effective.
 
-(3) The Secretary may provide a copy of the notice to any other person.
+(3) WorkSafe may provide a copy of the notice to any other person.
 
-(4) The duty holder may, by the date specified by the Secretary, make written submissions to the Secretary in relation to the proposed withdrawal.
+(4) The duty holder may, by the date specified by WorkSafe, make written submissions to WorkSafe in relation to the proposed withdrawal.
 
-(5) Before making a final decision to withdraw acceptance of a safety case, the Secretary must have regard to, as applicable,—
+(5) Before making a final decision to withdraw acceptance of a safety case, WorkSafe must have regard to, as applicable,—
 
-- (a) any written submissions made by the duty holder by the date specified by the Secretary:
-- (b) any action taken by the duty holder to address a matter that was a ground for the Secretary’s proposal to withdraw acceptance of the safety case:
-- (c) any action taken by the duty holder to prevent recurrence of a matter that was a ground for the Secretary’s proposal to withdraw acceptance of the safety case.
+- (a) any written submissions made by the duty holder by the date specified by WorkSafe:
+- (b) any action taken by the duty holder to address a matter that was a ground for WorkSafe’s proposal to withdraw acceptance of the safety case:
+- (c) any action taken by the duty holder to prevent recurrence of a matter that was a ground for WorkSafe’s proposal to withdraw acceptance of the safety case.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 38(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 38(1)(d): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 38(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 38(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 38(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 38(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 38(5)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Compliance with safety case requirements
 
@@ -691,22 +835,37 @@ The Secretary may, when accepting a safety case, impose limitations or condition
 
 #### 39 Duty holder must ensure compliance with safety case requirements
 
-(1) The duty holder must, as applicable, operate, modify, maintain, and decommission an installation in a manner that is consistent with the accepted safety case and any conditions or limitations imposed by the Secretary.
+(1) The duty holder must, as applicable, operate, modify, maintain, and decommission an installation in a manner that is consistent with the accepted safety case and any conditions or limitations imposed by WorkSafe.
 
 (2) In subclause (1), a reference to installation includes any part of that installation.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 39(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM5203766"></a>
 
-#### 40 Secretary may consent to conduct of activity otherwise than in accordance with safety case
+#### 40 WorkSafe may consent to conduct of activity otherwise than in accordance with safety case
 
-(1) Despite [regulation 39](#DLM5202571), the Secretary may consent in writing to a duty holder conducting an activity in a manner different from that set out in the accepted safety case for the installation.
+(1) Despite [regulation 39](#DLM5202571), WorkSafe may consent in writing to a duty holder conducting an activity in a manner different from that set out in the accepted safety case for the installation.
 
-(2) Without limiting the generality of subclause (1), the Secretary may give such consent where—
+(2) Without limiting the generality of subclause (1), WorkSafe may give such consent where—
 
 - (a) there has been an accident or emergency on the installation, or other unforeseen circumstances have arisen; and
 - (b) it is in the interests of the health and safety of persons on or near the installation to do so.
 
-(3) The Secretary may not give consent under subclause (1) unless the Secretary is satisfied that the activity will not significantly increase existing risks, or create significant new risks, to the health and safety of persons on or near the installation.
+(3) WorkSafe may not give consent under subclause (1) unless WorkSafe is satisfied that the activity will not significantly increase existing risks, or create significant new risks, to the health and safety of persons on or near the installation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 40(1): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 40(2): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 40(3): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Duty holder to retain records
 
@@ -745,9 +904,15 @@ The Secretary may, when accepting a safety case, impose limitations or condition
 (2) A duty holder of an installation to which this regulation applies—
 
 - (a) is not required to comply with [regulations 25 to 41](#DLM5202580) until 30 June 2016; but
-- (b) must prepare a safety case for the installation in accordance with [regulations 26](#DLM5202531) and [27](#DLM5202540) and give it to the Secretary by 24 December 2014.
+- (b) must prepare a safety case for the installation in accordance with [regulations 26](#DLM5202531) and [27](#DLM5202540) and give it to WorkSafe by 24 December 2014.
 
 (3) Once the duty holder has complied with subclause (2)(b), [regulations 29 to 33](#DLM5202545) apply accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(2)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203537"></a>
 
@@ -774,7 +939,13 @@ This Part applies to non-production installations, and production installations,
 
 (3) Subclause (1) does not apply to a duty holder operating a verification scheme.
 
-(4) The duty holder must ensure that a copy of any certificate of fitness is sent to the Secretary at least 30 days before the commencement of operation of the installation.
+(4) The duty holder must ensure that a copy of any certificate of fitness is sent to WorkSafe at least 30 days before the commencement of operation of the installation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203372"></a>
 
@@ -800,13 +971,19 @@ This Part applies to non-production installations, and production installations,
 
 #### 47 Recognition of inspection bodies
 
-The Secretary may recognise a person or organisation as an inspection body, if satisfied that—
+WorkSafe may recognise a person or organisation as an inspection body, if satisfied that—
 
 - (a) the person or organisation operates an effective and relevant quality assurance programme; and
 - (b) the person or organisation has appropriate experience and background relevant to the certification work; and
 - (c) the person or organisation is currently accredited, to a recognised industry standard, by International Accreditation New Zealand on behalf of the Testing Laboratory Registration Council or by the National Association of Testing Authorities, Australia; and
 - (d) the person or organisation is likely to carry out its inspection work in an objective fashion that promotes safety and the public interest; and
 - (e) there is no reasonably foreseeable conflict of interest between the person's or organisation's verification work, inspection work, and any other work the person or organisation does or is likely to do.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203773"></a>
 
@@ -816,32 +993,59 @@ Recognition of any person or organisation as an inspection body is subject to th
 
 - (a) that any certificate of fitness issued by the inspection body is in the form specified in [Schedule 5](#DLM5202585):
 - (b) that any certificate of fitness issued by the inspection body contains the date on which the certificate expires, which is to be no more than 5 years from the date of issue of the certificate:
-- (c) any other conditions from time to time prescribed by the Secretary in the *Gazette* on the grounds that it is in the interests of safety to do so.
+- (c) any other conditions from time to time prescribed by WorkSafe in the *Gazette* on the grounds that it is in the interests of safety to do so.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5202589"></a>
 
 #### 49 Withdrawal of recognition
 
-(1) The Secretary may withdraw recognition of an inspection body if the Secretary is satisfied that—
+(1) WorkSafe may withdraw recognition of an inspection body if WorkSafe is satisfied that—
 
 - (a) it is appropriate to do so; or
 - (b) the inspection body no longer complies with any provision of [regulation 47](#DLM5202515) or is not complying with any condition imposed by or under [regulation 48](#DLM5203773).
 
-(2) Before withdrawing recognition of an inspection body, the Secretary must put his or her concerns to the inspection body and consider the inspection body's response.
+(2) Before withdrawing recognition of an inspection body, WorkSafe must put its concerns to the inspection body and consider the inspection body's response.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 49(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203774"></a>
 
-#### 50 Secretary must publish recognition or withdrawal of recognition in *Gazette*
+#### 50 WorkSafe must publish recognition or withdrawal of recognition in *Gazette*
 
-If the Secretary has recognised any person or organisation under [regulation 47](#DLM5202515), or withdrawn recognition from any person or organisation under [regulation 49](#DLM5202589), the Secretary must publish a notice to that effect in the *Gazette*.
+If WorkSafe has recognised any person or organisation under [regulation 47](#DLM5202515), or withdrawn recognition from any person or organisation under [regulation 49](#DLM5202589), WorkSafe must publish a notice to that effect in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 50: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203775"></a>
 
 #### 51 Transitional provision relating to recognition of inspection bodies
 
-(1) An inspection body that was recognised by the Secretary under [regulation 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) of the former regulations must be treated as having been recognised under [regulation 47](#DLM5202515) of these regulations.
+(1) An inspection body that was recognised by WorkSafe under [regulation 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) of the former regulations must be treated as having been recognised under [regulation 47](#DLM5202515) of these regulations.
 
-(2) To avoid doubt, the Secretary may withdraw recognition of such an inspection body in accordance with [regulation 49](#DLM5202589).
+(2) To avoid doubt, WorkSafe may withdraw recognition of such an inspection body in accordance with [regulation 49](#DLM5202589).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 51(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5202506"></a>
 
@@ -906,23 +1110,40 @@ If the Secretary has recognised any person or organisation under [regulation 47]
   - (i) the contents of the record referred to in paragraph (a); or
   - (ii) the verification scheme.
 
-(2) In relation to a non-production installation or a new production installation, a copy of the verification scheme must be given to the Secretary at least 90 days (or any shorter period specified by the Secretary) before the date on which the duty holder intends to commence operating the installation.
+(2) In relation to a non-production installation or a new production installation, a copy of the verification scheme must be given to WorkSafe at least 90 days (or any shorter period specified by WorkSafe) before the date on which the duty holder intends to commence operating the installation.
 
-(3) In relation to an existing production installation, a copy of the verification scheme must be given to the Secretary at least 90 days (or any shorter period specified by the Secretary) before the date on which the current certificate of fitness for the installation expires.
+(3) In relation to an existing production installation, a copy of the verification scheme must be given to WorkSafe at least 90 days (or any shorter period specified by WorkSafe) before the date on which the current certificate of fitness for the installation expires.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 55(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203308"></a>
 
 #### 56 Recognition of verification schemes
 
-(1) The Secretary may recognise a verification scheme by allowing a duty holder to operate a verification scheme for a particular installation, if—
+(1) WorkSafe may recognise a verification scheme by allowing a duty holder to operate a verification scheme for a particular installation, if—
 
-- (a) the duty holder has provided the Secretary with a suitable verification scheme for the installation containing the information required in [Schedule 6](#DLM5203303); and
-- (b) the Secretary is satisfied that the examination work will be carried out by an independent and competent person; and
-- (c) the Secretary is satisfied that the verification scheme will be implemented—
+- (a) the duty holder has provided WorkSafe with a suitable verification scheme for the installation containing the information required in [Schedule 6](#DLM5203303); and
+- (b) WorkSafe is satisfied that the examination work will be carried out by an independent and competent person; and
+- (c) WorkSafe is satisfied that the verification scheme will be implemented—
   - (i) in relation to a non-production installation or a new production installation, before the installation commences operations:
   - (ii) in relation to an existing production installation, before the current certificate of fitness expires.
 
-(2) If the Secretary recognises a duty holder’s verification scheme, that duty holder does not have to comply with the certification requirements imposed under [regulation 45](#DLM5203306).
+(2) If WorkSafe recognises a duty holder’s verification scheme, that duty holder does not have to comply with the certification requirements imposed under [regulation 45](#DLM5203306).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 56(1)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 56(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 56(1)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 56(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203310"></a>
 
@@ -935,15 +1156,23 @@ If a verification scheme has been recognised under [regulation 56](#DLM5203308),
 
 <a id="DLM5203320"></a>
 
-#### 58 Secretary may withdraw recognition
+#### 58 WorkSafe may withdraw recognition
 
-(1) The Secretary may withdraw recognition of the verification scheme if—
+(1) WorkSafe may withdraw recognition of the verification scheme if—
 
 - (a) the duty holder does not implement the verification scheme in accordance with [regulation 57](#DLM5203310); or
 - (b) the duty holder does not comply with [regulations 59](#DLM5203314) to [61](#DLM5203312); or
 - (c) the verification scheme has been revised or replaced, and the requirements of [regulation 56(1)](#DLM5203308) are not fulfilled in respect of the revised scheme or the replacement.
 
-(2) Before withdrawing recognition of a verification scheme, the Secretary must put his or her concerns in writing to the duty holder and consider the duty holder’s response.
+(2) Before withdrawing recognition of a verification scheme, WorkSafe must put its concerns in writing to the duty holder and consider the duty holder’s response.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 58(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 58(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203314"></a>
 
@@ -954,7 +1183,13 @@ If a verification scheme has been recognised under [regulation 56](#DLM5203308),
 - (a) the verification scheme is reviewed and, where necessary, revised or replaced by, or in consultation with, an independent and competent person; and
 - (b) a record is kept of any reservations expressed by the independent and competent person in the course of the revision or replacement.
 
-(2) If a verification scheme is revised or replaced, the duty holder must as soon as practicable send a copy of the revision or replacement to the Secretary.
+(2) If a verification scheme is revised or replaced, the duty holder must as soon as practicable send a copy of the revision or replacement to WorkSafe.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203376"></a>
 
@@ -982,7 +1217,13 @@ A duty holder must ensure that, while the installation remains in being, effect 
 
 (1) A verification scheme that was recognised by the Secretary under [regulation 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) of the former regulations must be treated as a verification scheme recognised under [regulation 56(1)](#DLM5203308).
 
-(2) To avoid doubt, the Secretary may withdraw recognition of a verification scheme in accordance with [regulation 58](#DLM5203320).
+(2) To avoid doubt, WorkSafe may withdraw recognition of a verification scheme in accordance with [regulation 58](#DLM5203320).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203539"></a>
 
@@ -1105,7 +1346,7 @@ A well operator must take all practicable steps to ensure that every part of a w
 
 #### 72 Well operator must retain records of well examination scheme
 
-A well operator must make and retain records of the following matters, and store them at an address notified to the Secretary, until the date that is 12 months after the well examination scheme, including any revision, has ceased to be current:
+A well operator must make and retain records of the following matters, and store them at an address notified to WorkSafe, until the date that is 12 months after the well examination scheme, including any revision, has ceased to be current:
 
 - (a) the well examination scheme:
 - (b) any revision of the well examination scheme:
@@ -1114,49 +1355,72 @@ A well operator must make and retain records of the following matters, and store
 - (e) any remedial action recommended:
 - (f) any remedial action performed.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 72: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 ### Notice of well operations
 
 <a id="DLM5203330"></a>
 
-#### 73 Well operator must notify Secretary before well-drilling operations
+#### 73 Well operator must notify WorkSafe before well-drilling operations
 
 (1) This regulation applies to the following well operations only:
 
 - (a) drilling, completion, suspension, and abandonment of a well; and
 - (b) recommencement of drilling after a well has been completed, suspended, or abandoned.
 
-(2) A well operator must not commence well operations to which this regulation applies unless the well operator has given the Secretary notice of well operations.
+(2) A well operator must not commence well operations to which this regulation applies unless the well operator has given WorkSafe notice of well operations.
 
 (3) A notice of well operations—
 
 - (a) must contain the information required in [Schedule 7](#DLM5203325); and
-- (b) must be given to the Secretary at least 21 days (or any shorter period specified by the Secretary) before commencement of the well operation.
+- (b) must be given to WorkSafe at least 21 days (or any shorter period specified by WorkSafe) before commencement of the well operation.
 
-(4) If there is a material change to any of the information provided in a notice of well operations before completion of the relevant well operation, the well operator must notify the Secretary, in writing, of that change as soon as practicable.
+(4) If there is a material change to any of the information provided in a notice of well operations before completion of the relevant well operation, the well operator must notify WorkSafe, in writing, of that change as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 73(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 73(3)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 73(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203328"></a>
 
-#### 74 Well operator must notify Secretary of certain workover and well intervention operations
+#### 74 Well operator must notify WorkSafe of certain workover and well intervention operations
 
 (1) This regulation applies to a workover or well intervention operation that involves—
 
 - (a) an alteration to the construction of a well; or
 - (b) the insertion of a hollow pipe into a well.
 
-(2) A well operator must not commence the well operation unless the operator has given the Secretary a notice of well operations.
+(2) A well operator must not commence the well operation unless the operator has given WorkSafe a notice of well operations.
 
 (3) A notice of well operations under this regulation—
 
 - (a) must contain the information required in [Schedule 7](#DLM5203325); and
-- (b) must be given to the Secretary at least 10 days (or any shorter period specified by the Secretary) before commencement of the well operation.
+- (b) must be given to WorkSafe at least 10 days (or any shorter period specified by WorkSafe) before commencement of the well operation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 74(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 74(3)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203789"></a>
 
-#### 75 Secretary may grant exemptions from notice requirement
+#### 75 WorkSafe may grant exemptions from notice requirement
 
-(1) The Secretary may, in writing, exempt a well operator from the notice requirements of either or both of [regulations 73](#DLM5203330) and [74](#DLM5203328).
+(1) WorkSafe may, in writing, exempt a well operator from the notice requirements of either or both of [regulations 73](#DLM5203330) and [74](#DLM5203328).
 
-(2) The Secretary may grant an exemption under subclause (1) only if the Secretary is satisfied that the well operation will not—
+(2) WorkSafe may grant an exemption under subclause (1) only if WorkSafe is satisfied that the well operation will not—
 
 - (a) create any significant new risks to the health and safety of persons on or near the installation; or
 - (b) significantly increase existing risks to the health and safety of persons on or near the installation.
@@ -1164,14 +1428,24 @@ A well operator must make and retain records of the following matters, and store
 (3) An exemption granted under subclause (1) may be—
 
 - (a) subject to conditions:
-- (b) for a time specified by the Secretary:
-- (c) revoked by the Secretary by notice in writing at any time.
+- (b) for a time specified by WorkSafe:
+- (c) revoked by WorkSafe by notice in writing at any time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 75(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 75(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 75(3)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 75(3)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203398"></a>
 
 #### 76 Well operator must make and retain daily well operation reports
 
-(1) A well operator must make and retain daily reports of any well operation described in subclause (3) and store them at an address notified to the Secretary, until 12 months after the abandonment of the well.
+(1) A well operator must make and retain daily reports of any well operation described in subclause (3) and store them at an address notified to WorkSafe, until 12 months after the abandonment of the well.
 
 (2) Copies of daily reports must be made available to an inspector on request.
 
@@ -1182,6 +1456,12 @@ A well operator must make and retain records of the following matters, and store
 - (c) a workover operation:
 - (d) a suspension or abandonment operation:
 - (e) any other operation involving substantial risk of the unplanned escape of fluids from the well.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 76(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203541"></a>
 
@@ -1199,24 +1479,24 @@ This Part applies to non-production installations and production installations.
 
 #### 78 Duty holder must notify dangerous occurrences
 
-(1) A duty holder must notify the Secretary of any dangerous occurrence as soon as practicable after that occurrence becomes known to the duty holder.
+(1) A duty holder must notify WorkSafe of any dangerous occurrence as soon as practicable after that occurrence becomes known to the duty holder.
 
 (2) A notice required under subclause (1)—
 
 - (a) may be provided orally or in writing; and
 - (b) must include the information required under [Schedule 8](#DLM5203334) to the extent that it is reasonably available to the duty holder at the time of notice.
 
-(3) A duty holder must provide to the Secretary initial written notice of the circumstances of the dangerous occurrence, including the information required under [Part 1](#DLM5203336) of Schedule 8, by the latest of—
+(3) A duty holder must provide to WorkSafe initial written notice of the circumstances of the dangerous occurrence, including the information required under [Part 1](#DLM5203336) of Schedule 8, by the latest of—
 
 - (a) 7 days after the occurrence of the dangerous occurrence; or
 - (b) 7 days after the duty holder becomes aware of the dangerous occurrence; or
-- (c) such other date specified, in writing, by the Secretary.
+- (c) such other date specified, in writing, by WorkSafe.
 
-(4) A duty holder must provide to the Secretary a detailed written report on a dangerous occurrence, including the information required under [Parts 1](#DLM5203336) and [2](#DLM5203339) of Schedule 8, by the latest of—
+(4) A duty holder must provide to WorkSafe a detailed written report on a dangerous occurrence, including the information required under [Parts 1](#DLM5203336) and [2](#DLM5203339) of Schedule 8, by the latest of—
 
 - (a) 30 days after the occurrence of the dangerous occurrence; or
 - (b) 30 days after the duty holder becomes aware of the dangerous occurrence; or
-- (c) such other date specified, in writing, by the Secretary.
+- (c) such other date specified, in writing, by WorkSafe.
 
 (5) In this regulation, **dangerous occurrence** means any of the following events that arose out of or in connection with petroleum operations:
 
@@ -1241,6 +1521,16 @@ This Part applies to non-production installations and production installations.
 - (n) a failure of equipment required to maintain a floating offshore installation on station:
 - (o) an incident involving loss of stability or buoyancy of a floating offshore installation.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 78(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 78(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 78(3)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 78(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 78(4)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 ### Emergency response plan
 
 <a id="DLM5202508"></a>
@@ -1251,7 +1541,7 @@ This Part applies to non-production installations and production installations.
 
 (2) The emergency response plan must take into account the operating and environmental conditions at the intended location of the installation.
 
-(3) The duty holder must give a copy of the emergency response plan to the Secretary as soon as practicable after the plan is developed, and at least 30 days before commencing operations.
+(3) The duty holder must give a copy of the emergency response plan to WorkSafe as soon as practicable after the plan is developed, and at least 30 days before commencing operations.
 
 (4) In this regulation, **emergency response plan** means a plan for responding to emergencies that occur while petroleum workers are working on an installation, and includes—
 
@@ -1263,6 +1553,12 @@ This Part applies to non-production installations and production installations.
 - (d) arrangements for training petroleum workers in the duties they will be expected to perform, and, where necessary, co-ordinating that training with emergency services; and
 - (e) arrangements for auditing the emergency response plan.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 79(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM5203503"></a>
 
 #### 80 Duty holder must regularly review emergency response plan
@@ -1273,7 +1569,13 @@ This Part applies to non-production installations and production installations.
 - (b) test the plan, including by taking reasonable steps to arrange for emergency services to participate in the test to such extent as is necessary; and
 - (c) revise the plan if necessary.
 
-(2) The duty holder must provide any revision to the emergency response plan to the Secretary as soon as practicable after the revision is made.
+(2) The duty holder must provide any revision to the emergency response plan to WorkSafe as soon as practicable after the revision is made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Protection of accommodation
 
@@ -1360,9 +1662,15 @@ A duty holder must ensure that accommodation on every occupied offshore installa
 
 #### 85 Fees
 
-(1) The fees payable to the Secretary for the assessment of a safety case or a revised safety case are set out in [Schedule 9](#DLM5203341).
+(1) The fees payable to WorkSafe for the assessment of a safety case or a revised safety case are set out in [Schedule 9](#DLM5203341).
 
 (2) If the safety case relates to more than 1 installation, the prescribed fee for the safety case is payable for each installation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 85(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Offences
 
@@ -1482,7 +1790,7 @@ The safety management system must—
 [r 26](#DLM5202531)
 
 - (1) The name and address of the duty holder for the installation.
-- (2) A description of how the duty holder has taken into account any matters raised by the Secretary in relation to a notice provided under [regulation 22(1) or (3)](#DLM5202577).
+- (2) A description of how the duty holder has taken into account any matters raised by WorkSafe in relation to a notice provided under [regulation 22(1) or (3)](#DLM5202577).
 - (3) A summary of how the duty holder complied with [regulation 27](#DLM5202540) in the preparation or revision of a safety case.
 
 **Safety management system**
@@ -1547,6 +1855,12 @@ The safety management system must—
   - (e) the arrangements in place for independent and competent persons to verify that safety-critical elements remain effective:
   - (f) the arrangements in place for the periodic assessment of the installation’s integrity.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 item 2: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM5202585"></a>
 
 ## Schedule 5 Form of certificate of fitness
@@ -1575,11 +1889,17 @@ Signature:
 
 Date:
 
-\[*Name of inspection body*\]\* is an inspection body recognised by the Secretary, such recognition being notified in the *Gazette* on \[*date*\], at \[*page number*\].
+\[*Name of inspection body*\]\* is an inspection body recognised by WorkSafe, such recognition being notified in the *Gazette* on \[*date*\], at \[*page number*\].
 
 |  |
 | --- |
 | \*Specify whether it has been Designed (D), Constructed (C), Operated (O), Maintained (MS), Abandoned (A). |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM5203303"></a>
 
@@ -1745,32 +2065,24 @@ Date:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5203806"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 30 June 2013, deal with matters relating to the health and safety of people involved in the operation of installations for petroleum exploration and extraction. These regulations replace the [Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) (the **former regulations**).
-
-*[Part 1](#DLM5203529)* provides for preliminary matters. *[Regulations 3 to 5](#DLM5202538)*, which provide for interpretation of terms, include definitions of new terms such as **duty holder**, **operator**, **production installation**, **non-production installation**, and **major accident**. *[Regulation 8](#DLM5203546)* is new, and allows compliance with these regulations by a previous duty holder or well operator to be counted as compliance by their successor.
-
-*[Part 2](#DLM5203531)* applies to non-production installations and production installations, and imposes duties on duty holders and petroleum workers. Most of those duties are adapted from their counterparts in the former regulations. *[Regulation 10](#DLM5203343)* is new, and requires a duty holder to take all practicable steps to ensure the safety of the installation.
-
-*[Part 3](#DLM5203533)* applies to lower-tier production installations, and requires operators of these installations to establish a major accident prevention policy for the installation.
-
-*[Part 4](#DLM5203535)* sets out notice requirements and safety case requirements that apply to operators and duty holders of non-production installations and production installations (other than lower-tier production installations).
-
-*[Part 5](#DLM5203537)* applies to non-production installations and production installations operating offshore. It requires duty holders of those installations to have a current certificate of fitness for the installation (unless the duty holder operates a verification scheme). *Part 5* also sets out the process for the recognition of inspection bodies and verification schemes.
-
-*[Part 6](#DLM5203539)* applies to well operations, and imposes duties on well operators relating to the safety of the well operation.
-
-*[Part 7](#DLM5203541)* applies to non-production installations and production installations, and imposes duties on the duty holder to have an emergency response plan and to ensure that necessary arrangements are made for protecting accommodation, and for managing emergencies, evacuation, and escape.
-
-*[Part 8](#DLM5203543)* provides for fees payable for the assessment of a safety case or revised safety case (*Schedule 9 refers*), and specifies the provisions of these regulations which are offence provisions for the purposes of [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notice in *Gazette*: 23 May 2013.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
