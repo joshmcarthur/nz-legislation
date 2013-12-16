@@ -10,7 +10,21 @@ gazetted: "2010-07-01"
 
 # Executive Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2009 Amendment Determination 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/187-executive-travel-accommodation-attendance-and-communications-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/187-executive-travel-accommodation-attendance-and-communications-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/187-executive-travel-accommodation-attendance-and-communications-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/187/en/2010-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/187-executive-travel-accommodation-attendance-and-communications-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/187-executive-travel-accommodation-attendance-and-communications-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/187-executive-travel-accommodation-attendance-and-communications-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/187/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 December 2013
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This determination is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Executive Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2009 Amendment Determination 2010: revoked, on 16 December 2013, by [section 65(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+
+</details>
 
 Pursuant to [section 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the Civil List Act 1979, the Minister Responsible for Ministerial Services, after consultation with the Commissioner of Inland Revenue and the Speaker of the House of Representatives, makes the following determination.
 
@@ -88,8 +102,24 @@ The amendment applies 2 additional clauses in that document in the period 1 July
 - allow a member of the Executive, during the Rugby World Cup period, to exceed the maximum daily limit of $350 (or $500, if the occasion involves the attendance by the member of the Executive's spouse or partner in specified circumstances) normally payable for accommodation, meals, and incidental expenses when the member of the Executive travels on ministerial or parliamentary business and is more than a specified distance from his or her primary place of residence. The member of the Executive is entitled to have his or her reasonable travel expenses paid during this period:
 - allow a Minister who stays in a hotel when in Wellington to exceed, during the Rugby World Cup period, the maximum limit of $200 that normally applies in respect of any single night's accommodation. The Minister is entitled to reimbursement of actual and reasonable hotel accommodation costs during this period.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 July 2010.
 
-This determination is administered by the Department of Internal Affairs.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Executive Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2009 Amendment Determination 2010 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 65(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
