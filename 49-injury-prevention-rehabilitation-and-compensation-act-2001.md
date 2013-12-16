@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 16 December 2013
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -525,7 +525,9 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 **Work Account** means the Account described in [section 167](#DLM101870)
 
-**work-related personal injury** has the meaning set out in [sections 28](#DLM100918) and [29(1)](#DLM100925).
+**work-related personal injury** has the meaning set out in [sections 28](#DLM100918) and [29(1)](#DLM100925)
+
+**WorkSafe** means WorkSafe New Zealand established by [section 5](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302049) of the WorkSafe New Zealand Act 2013.
 
 (2) An example used in this Act is only illustrative of the provision it relates to. It does not limit the provision.
 
@@ -604,6 +606,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **vocational independence** paragraph (b): amended, on 1 July 2010, by [section 6(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **weekly compensation**: amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Section 6(1) **Work Account**: inserted, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 6(1) **WorkSafe**: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -6764,7 +6767,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (1) In this section, unless the context otherwise requires, **payment** means any payment under this Act; and includes any provisions in respect of rehabilitation.
 
-(2) The purpose of this section is to facilitate the disclosure of information by the Department of Labour, the Department of Corrections, the New Zealand Customs Service, the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the Ministry of Health, any funder, and any district health board (in this section each called the **Department**) to the Corporation for the purpose of verifying—
+(2) The purpose of this section is to facilitate the disclosure of information by the Ministry of Business, Innovation, and Employment, WorkSafe, the Department of Corrections, the New Zealand Customs Service, the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the Ministry of Health, any funder, and any district health board (in this section each called the **Department**) to the Corporation for the purpose of verifying—
 
 - (a) the entitlement or eligibility of any person to or for any payment; or
 - (b) the amount of any payment to which any person is or was entitled or for which any person is or was eligible.
@@ -6780,6 +6783,12 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 (5) Information supplied under a request made under subsection (3) may be supplied in such form as is determined by agreement between the Corporation and the Department concerned.
 
 1998 No 114 s 353
+
+<details><summary>Amendment history</summary>
+
+- Section 280(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM103402"></a>
 
@@ -6895,25 +6904,26 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 <a id="DLM103412"></a>
 
-#### 286 Corporation to provide information to Department of Labour
+#### 286 Corporation to provide information to Ministry of Business, Innovation, and Employment and to WorkSafe
 
-(1) The Corporation must provide to the chief executive of the Department of Labour any information held by the Corporation under this Act that—
+(1) The Corporation must provide to the chief executive of the Ministry of Business, Innovation, and Employment or to WorkSafe any information held by the Corporation under this Act that—
 
 - (a) relates to—
   - (i) employers; or
   - (ii) workplaces; or
   - (iii) claims for work-related personal injury; and
-- (b) is of a type specified for the purpose of this section in an agreement between the Corporation and the chief executive.
+- (b) is of a type specified for the purpose of this section in an agreement between the Corporation and the chief executive of the Ministry of Business, Innovation, and Employment or WorkSafe as the case may be.
 
-(2) The chief executive may use the information only for 1 or more of the following purposes:
+(2) The chief executive of the Ministry of Business, Innovation, and Employment and WorkSafe may use the information only for 1 or more of the following purposes:
 
-- (a) to support the Department of Labour in its administration of any provisions of the relevant Acts:
-- (b) to support the department's responsibilities for workforce development and employment creation:
-- (c) to ensure appropriate co-ordination of activities with the Corporation and other relevant agencies.
+- (a) to support the Ministry of Business, Innovation, and Employment in its administration of any provisions of the relevant Acts:
+- (b) to support WorkSafe in carrying out its functions under any provisions of the relevant Acts:
+- (c) to ensure appropriate co-ordination of activities with the Corporation and other relevant agencies:
+- (d) in the case of the Ministry of Business, Innovation, and Employment, to support the Ministry’s responsibilities for workforce development and employment creation.
 
-(3) The power conferred on the chief executive by subsection (2) includes (without limitation) power to provide information received under this section to any agency designated under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, but only for the purpose of supporting the agency's functions under that Act.
+(3) The power conferred on the chief executive of the Ministry of Business, Innovation, and Employment and on WorkSafe by subsection (2) includes (without limitation) power to provide information received under this section to any agency designated under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, but only for the purpose of supporting the agency’s functions under that Act.
 
-(4) The Corporation must provide the information in accordance with the agreement with the chief executive.
+(4) The Corporation must provide the information in accordance with the agreement referred to in subsection (1)(b).
 
 (5) In subsection (2), **relevant Acts** means—
 
@@ -6928,12 +6938,19 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 - (i) [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092):
 - (j) [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
 - (k) [Volunteers Employment Protection Act 1973](../1973/25-volunteers-employment-protection-act-1973.md#DLM409765):
-- (l) [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807).
+- (l) [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807):
+- (m) the [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001).
 
 <details><summary>Amendment history</summary>
 
 - Section 286: substituted, on 1 July 2005, by [section 49](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347239) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 286 heading: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 286(1): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 286(2): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 286(3): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 286(4): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 286(5)(g): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 286(5)(m): inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -12789,6 +12806,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Accident Compensation Amendment Act (No 2) 2013](../2013/105-accident-compensation-amendment-act-no-2-2013.md#DLM4607200) (2013 No 105)
+
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
