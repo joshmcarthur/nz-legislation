@@ -9,17 +9,17 @@ assent: "1950-11-23"
 
 # Machinery Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/52-machinery-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/52-machinery-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/52/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/52-machinery-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/52-machinery-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/52/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 16 December 2013
 
 **Assent:** 23 November 1950
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -59,11 +59,11 @@ In this Act, unless the context otherwise requires,—
 
 **prime mover** means an engine, motor, or other appliance which provides mechanical energy derived from steam, water, wind, electricity, gas, gaseous products, compressed air, the combustion of fuel, or any other source
 
-**Secretary** means the Secretary of Labour
-
 **tractor** means a vehicle propelled by mechanical power, controlled by a driver carried thereon, that is designed exclusively or principally for the purposes of traction and not for the carriage thereon of passengers (other than the driver) or of goods; but does not include a traction engine within the meaning of [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
-**transmission machinery** means any shaft, wheel, drum, pulley, system of fast and loose pulleys, gearing, coupling, clutch, driving belt, chain, rope, band, or other device by which the motion of a prime mover is transmitted to or received by any machine or appliance.
+**transmission machinery** means any shaft, wheel, drum, pulley, system of fast and loose pulleys, gearing, coupling, clutch, driving belt, chain, rope, band, or other device by which the motion of a prime mover is transmitted to or received by any machine or appliance
+
+**WorkSafe** means WorkSafe New Zealand established by [section 5](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302049) of the WorkSafe New Zealand Act 2013.
 
 <details><summary>Amendment history</summary>
 
@@ -76,9 +76,11 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **lifting vehicle**: repealed, on 1 April 1993, by [section 62(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992 (1992 No 96).
 - Section 2 **machinery**: replaced, on 6 June 1986, by section 2(2) of the Machinery Amendment Act 1986 (1986 No 15).
 - Section 2 **noise**: repealed, on 1 April 1993, by [section 62(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2 **Secretary**: repealed, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2 **tractor**: inserted, on 6 June 1986, by section 2(3) of the Machinery Amendment Act 1986 (1986 No 15).
 - Section 2 **tractor**: amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2 **winding engine**: repealed, on 1 April 1993, by [section 62(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2 **WorkSafe**: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -137,12 +139,13 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Appointment of Inspectors
 
-(1) There may from time to time be appointed as officers of the Public Service such Inspectors as may be required for the purposes of this Act.
+(1) WorkSafe may appoint any employee of WorkSafe to be an Inspector for the purposes of this Act.
 
 (2) Every Inspector of Factories under the Factories and Commercial Premises Act 1981, every Inspector under the Construction Act 1959, and every Inspector under the Bush Workers Act 1945 shall have all the powers of an Inspector under this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 5(2): amended, on 1 February 1982, pursuant to section 74 of the Factories and Commercial Premises Act 1981 (1981 No 25).
 - Section 5(2): amended, on 15 September 1969, by section 3 of the Machinery Amendment Act 1969 (1969 No 33).
 
@@ -661,14 +664,14 @@ the local authority shall issue a permit in the prescribed form.
 
 **code of practice** means a recommended practice and includes a description of any commodity, phenomenon, process, or practice, by reference to its nature, quality, strength, purity, composition, quantity, dimension, weight, grade, durability, origin, age, intensity, duration, or other characteristic whatsoever, or any 2 or more of them, and may also include a glossary of terms, definitions, and symbols, or any of them.
 
-(2) The Secretary may, from time to time, issue for the purposes of this Act, codes of practice relating to safety in the assembly, maintenance, use or operation of machinery, or any amusement device, and may from time to time amend or revoke any such code of practice.
+(2) WorkSafe may, from time to time, issue for the purposes of this Act, codes of practice relating to safety in the assembly, maintenance, use or operation of machinery, or any amusement device, and may from time to time amend or revoke any such code of practice.
 
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
 - Section 26A(1) **Chief Construction Safety Engineer**: repealed, on 16 October 1989, by section 2(1) of the Machinery Amendment Act 1989 (1989 No 88).
 - Section 26A(1) **Chief Inspector of Factories**: repealed, on 16 October 1989, by section 2(1) of the Machinery Amendment Act 1989 (1989 No 88).
-- Section 26A(2): amended, on 16 October 1989, by section 2(2) of the Machinery Amendment Act 1989 (1989 No 88).
+- Section 26A(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -680,7 +683,7 @@ the local authority shall issue a permit in the prescribed form.
 
 (2) The Minister shall not approve any code of practice or any amendment or revocation of a code of practice unless—
 
-- (a) not less than 1 month has elapsed since the publication in the *Gazette* of a notice of the intention of the Secretary to apply for approval; and
+- (a) not less than 1 month has elapsed since the publication in the *Gazette* of a notice of the intention of WorkSafe to apply for approval; and
 - (b) the Minister has consulted such persons as he considers will be affected thereby, or representatives of those persons, and they have had the opportunity to consider its possible effects and comment on those effects to the Minister; and
 - (c) the Minister has considered any comments made to him concerning those effects.
 
@@ -696,7 +699,7 @@ the local authority shall issue a permit in the prescribed form.
 <details><summary>Amendment history</summary>
 
 - Section 26B: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
-- Section 26B(2)(a): amended, on 16 October 1989, by section 2(3) of the Machinery Amendment Act 1989 (1989 No 88).
+- Section 26B(2)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -704,12 +707,17 @@ the local authority shall issue a permit in the prescribed form.
 
 #### 26C Proof of codes of practice
 
-Without affecting any other method of proof, the production in any proceedings of a copy of any code of practice purporting to be issued after the commencement of the Machinery Amendment Act 1989 by the Secretary or before that commencement by the Chief Inspector of Factories or the Chief Construction Safety Engineer, as the case may be, shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of [section 26A](#DLM261411) and that it has been approved by the Minister under [section 26B](#DLM261422).
+(1) In any proceedings, the production of a copy of a code of practice purporting to be issued by the following persons is sufficient evidence that the code of practice has been issued under [section 26A](#DLM261411) and approved under [section 26B](#DLM261422):
+
+- (a) for a code of practice issued before 16 October 1989, the Chief Inspector of Factories or the Chief Construction Safety Engineer:
+- (b) for a code of practice issued on or after 16 October 1989 and before 16 December 2013, the Secretary of Labour:
+- (c) for a code of practice issued on or after 16 December 2013, WorkSafe.
+
+(2) Subsection (1) does not affect any other method of proof by which it may be established that a code of practice has been issued under [section 26A](#DLM261411) and approved under [section 26B](#DLM261422).
 
 <details><summary>Amendment history</summary>
 
-- Section 26C: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
-- Section 26C: amended, on 16 October 1989, by section 2(4) of the Machinery Amendment Act 1989 (1989 No 88).
+- Section 26C: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -931,15 +939,13 @@ Where a notice, summons, or other process is required to be served upon any owne
 
 #### 41 Act to be administered by Department of Labour
 
-(1) This Act shall be administered by the Department of Labour established under the Labour Department Act 1908.
-
-(2) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 41(2): repealed, on 1 November 1954, by section 17(1) of the Labour Department Act 1954 (1954 No 71).
+- Section 41: repealed, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM261464"></a>
 
@@ -953,50 +959,23 @@ This Act shall bind the Crown.
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Machinery Act 1950. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Machinery Act 1950 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
