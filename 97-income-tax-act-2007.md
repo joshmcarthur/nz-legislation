@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 16 December 2013
 
 **Assent:** 1 November 2007
 
@@ -8427,22 +8427,22 @@ exempt income , New Zealand , pay , tax
 
 <a id="DLM1513236"></a>
 
-#### CW 31 Services for members of Parliament
+#### CW 31 Services for members and former members of Parliament
 
-An amount is exempt income of a person to the extent to which it is income of the person and is not exempt income under another provision of [subpart CW](#DLM1513125), if the amount is travel, accommodation, attendance, and communication services, as defined in [section 20A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the Civil List Act 1979, and—
+An amount is exempt income of a person to the extent that it is income of the person and is not exempt income of the person under another provision of subpart CW, if the amount is—
 
-- (a) the amount is––
-  - (i) referred to in [section 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of that Act:
-  - (ii) paid under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of that Act; and
-- (b) the amount is––
-  - (i) provided to a person to whom any of [section 25(1)(b) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of that Act applies:
-  - (ii) provided to a member of the family of a person described in subparagraph (i).
+- (a) travel, accommodation, or communication services, and is—
+  - (i) paid under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), or [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013; and
+  - (ii) provided to a member of Parliament (including in his or her capacity as a member of the Executive), a qualifying electoral candidate, or a family member of one of those persons:
+- (b) the travel entitlements of a former member of Parliament (including the travel entitlements that apply in respect of a former member's spouse or partner) and is paid under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 after 30 June 2014:
+- (c) the travel entitlements of a former Prime Minister (including the travel entitlements that apply in respect of a former Prime Minister's spouse or partner) and is paid under [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013:
+- (d) international travel, international accommodation, or communications services provided to a member of the Executive.
 
-amount , exempt income , income
+exempt income , family member , pay , qualifying electoral candidate
 
 <details><summary>Amendment history</summary>
 
-- Section CW 31: replaced (with effect on 1 April 2008), on 17 July 2013, by [section 16](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165822) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- CW 31: replaced, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
 </details>
 
@@ -9731,21 +9731,21 @@ arrangement , associated person , employee , employer , employment-related loan 
 
 <a id="DLM1513356"></a>
 
-#### CX 12 Services for members of Parliament
+#### CX 12 Services for members and former members of Parliament
 
 **When fringe benefit arises**
 
-(1) A fringe benefit arises when travel, accommodation, attendance, and communications services are exempt income under [section CW 31](#DLM1513236) (Services for members of Parliament).
+(1) A fringe benefit arises when travel, accommodation, and communications services are exempt income under [section CW 31](#DLM1513236) (services for members and former members of Parliament).
 
 **Relationship with sections CX 5 and CX 28**
 
-(2) This section overrides [sections CX 5](#DLM1513339) and [CX 28](#DLM1513391).
+(2) This section overrides [sections CX 5](#DLM1513339) (relationship with exempt income) and [CX 28](#DLM1513391) (accommodation).
 
 exempt income , fringe benefit
 
 <details><summary>Amendment history</summary>
 
-- Section CX 12: replaced (with effect on 1 April 2008), on 17 July 2013, by [section 19](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165825) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 12: replaced, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
 </details>
 
@@ -10190,13 +10190,14 @@ arrangement , associated person , employee , employer , fringe benefit
 
 #### CX 33B Benefits for members of Parliament
 
-Reasonable estimates may be used to determine, for the purposes of the FBT rules, what benefit provided under the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) to a member of Parliament is a fringe benefit, or excluded from being a fringe benefit, or valued at zero.
+Reasonable estimates may be used to determine, for the purposes of the FBT rules, what benefit provided under the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) to a member of Parliament is a fringe benefit, or excluded from being a fringe benefit, or valued at zero.
 
 FBT rules , fringe benefit
 
 <details><summary>Amendment history</summary>
 
 - Section CX 33B: inserted (with effect on 1 July 2013), on 17 July 2013, by [section 22](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256218) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 33B: amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
 </details>
 
@@ -91461,6 +91462,8 @@ In this Act, unless the context requires otherwise,—
 
 **family credit abatement** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
+**family member** means a family member as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013
+
 **family plus**
 
 **family scheme** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
@@ -93855,6 +93858,8 @@ In this Act, unless the context requires otherwise,—
 - (e) a debenture issued by a forestry company for capitalised interest derived from a debenture described in paragraph (b) or (d); or
 - (f) a debenture issued by a Maori investment company to a shareholder of the company or a trustee for a shareholder
 
+**qualifying electoral candidate** means a qualifying electoral candidate as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013
+
 **qualifying event**
 
 **qualifying foreign equity investor** is defined in [section CW 12(4)](#DLM1513154) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
@@ -95257,6 +95262,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **fair dividend rate method**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(68)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fair value method**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(69)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **family assistance credit**: repealed, on 1 April 2008, by [section 550(16)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **family member**: inserted, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section YA 1 **family plus**: repealed, on 1 April 2008, by [section 550(17)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **family support**: repealed, on 1 April 2008, by [section 550(18)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **FDP rules**: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(70)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -95630,6 +95636,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **public authority** paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **public authority** paragraph (d): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **public authority** paragraph (e): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section YA 1 **qualifying electoral candidate**: inserted, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section YA 1 **qualifying event**: repealed, on 6 October 2009, by [section 557(173)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **quarterly FDR hedging ratio**: inserted, on 17 July 2013, by [section 98(34)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **QCP transitional process**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(37)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -119442,6 +119449,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): [clause 4](../../../secondary-legislation/pco-drafted/2013/435-state-owned-enterprises-genesis-energy-limited-order-2013.md#DLM5651205)
 
