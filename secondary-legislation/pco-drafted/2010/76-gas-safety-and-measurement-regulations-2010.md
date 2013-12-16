@@ -10,9 +10,9 @@ gazetted: "2010-04-01"
 
 # Gas (Safety and Measurement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 16 December 2013
 
 Anand Satyanand, Governor-General
 
@@ -89,7 +89,7 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 
 - (a) a testing laboratory accredited to ISO 17025 by International Accreditation New Zealand for the purposes of [regulation 22](#DLM2359593), [77](#DLM2368302), [79](#DLM2359617), [83](#DLM2359621), [84](#DLM2359622), or [88](#DLM2359640), or GCP 2, as the case may be; or
 - (b) an organisation that is accredited to ISO 17020 either by International Accreditation New Zealand under the Testing Laboratory Registration Act 1972 or by a third-party agency accredited under the agreement negotiated between the Australian and New Zealand Governments entitled Joint Accreditation System of Australia and New Zealand (JAS-ANZ) for the purposes of [regulation 22](#DLM2359593), [79](#DLM2359617), or [83](#DLM2359621), or GCP 2, as the case may be; or
-- (c) any other laboratory or organisation that satisfies the Secretary that it is competent to perform the relevant functions for the purposes of [regulations 22](#DLM2359593), [79](#DLM2359617), or [83](#DLM2359621), or GCP 2, as the case may be
+- (c) any other laboratory or organisation that satisfies WorkSafe that it is competent to perform the relevant functions for the purposes of [regulations 22](#DLM2359593), [79](#DLM2359617), or [83](#DLM2359621), or GCP 2, as the case may be
 
 **connect** means to carry out gasfitting whereby a supply of gas—
 
@@ -128,7 +128,7 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 
 **install**, in relation to a gas installation, includes to construct, alter, relocate, or add to the whole or any part of the installation
 
-**Internet site** means an Internet site maintained by, or on behalf of, the Secretary for the purpose of these regulations
+**Internet site** means an Internet site maintained by, or on behalf of, WorkSafe for the purpose of these regulations
 
 **level 1 penalty** has the meaning given in [regulation 6(1)](#DLM2359567)
 
@@ -193,6 +193,7 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 - Regulation 3(1) **certified design**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **competent organisation** paragraph (a): amended, on 10 November 2011, by [regulation 4(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 3(1) **competent organisation** paragraph (b): amended, on 10 November 2011, by [regulation 4(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 3(1) **competent organisation** paragraph (c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 3(1) **connect**: substituted, on 10 November 2011, by [regulation 4(4)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 3(1) **gas installation**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **gas safety certificate** : inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
@@ -202,6 +203,7 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 - Regulation 3(1) **grade B offence**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **high-risk gasfitting**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **install**: amended, on 1 July 2013, by [regulation 4(4)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **Internet site**: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 3(1) **level 1 penalty**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **level 2 penalty**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **location**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
@@ -434,12 +436,12 @@ In these regulations, unless the context otherwise requires,—
 
 <a id="DLM2359575"></a>
 
-#### 10 Obligation to notify Secretary of danger
+#### 10 Obligation to notify WorkSafe of danger
 
 (1) Any person carrying out gasfitting (including a person acting under an exemption) who has reasonable grounds to believe that any gas installation or gas appliance presents immediate danger to life or property must, as soon as practicable, advise both of the following of the danger:
 
 - (a) the owner or occupier of the property where the danger exists; and
-- (b) the Secretary.
+- (b) WorkSafe.
 
 (2) A person giving advice under subclause (1)(a) must also advise the owner or occupier to inform the gas retailer or gas wholesaler of the danger.
 
@@ -449,6 +451,8 @@ SR 1997/60 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 10(1)(b): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 10(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 10(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -909,9 +913,15 @@ Under section 46A of the Act, every person who owns or operates a gas supply sys
 
 #### 31 How person opts in
 
-(1) An owner or operator of a distribution system who is not required to have an audited safety management system by [regulation 30(1)](#DLM2359660) may opt in to comply with the requirements of these regulations about safety management systems by making a declaration to the Secretary.
+(1) An owner or operator of a distribution system who is not required to have an audited safety management system by [regulation 30(1)](#DLM2359660) may opt in to comply with the requirements of these regulations about safety management systems by making a declaration to WorkSafe.
 
 (2) A declaration may be revoked in the same manner as it was made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2359662"></a>
 
@@ -983,9 +993,16 @@ Every safety management system must provide for the following:
 
 #### 37 Statutory declaration by safety management system operator
 
-(1) Every safety management system operator must, at least once every 5 years, make, and send to the Secretary, a statutory declaration that confirms that the operator's safety management system has an audit certificate that has been issued under [regulation 36](#DLM2359666) and that is still in force.
+(1) Every safety management system operator must, at least once every 5 years, make, and send to WorkSafe, a statutory declaration that confirms that the operator's safety management system has an audit certificate that has been issued under [regulation 36](#DLM2359666) and that is still in force.
 
-(2) However, the first statutory declaration made under this regulation must be made and sent to the Secretary within 6 months after the first audit of the safety management system.
+(2) However, the first statutory declaration made under this regulation must be made and sent to WorkSafe within 6 months after the first audit of the safety management system.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 37(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2359667"></a>
 
@@ -994,9 +1011,16 @@ Every safety management system must provide for the following:
 (1) An accredited auditor must cancel an audit certificate—
 
 - (a) within 10 working days of completing an audit, if the accredited auditor is satisfied that the safety management system, or its implementation by the safety management system operator, does not meet the requirements referred to in [regulation 35(1)](#DLM2359665); or
-- (b) within 10 working days of receiving a notice from the Secretary requiring the accredited auditor to cancel the certificate on the grounds that the Secretary is satisfied that the audited safety management system is not being implemented.
+- (b) within 10 working days of receiving a notice from WorkSafe requiring the accredited auditor to cancel the certificate on the grounds that WorkSafe is satisfied that the audited safety management system is not being implemented.
 
-(2) On cancelling an audit certificate, the accredited auditor must, within 10 working days of cancellation, issue a notice of cancellation to the safety management system operator and give a copy of the notice of cancellation to the Secretary.
+(2) On cancelling an audit certificate, the accredited auditor must, within 10 working days of cancellation, issue a notice of cancellation to the safety management system operator and give a copy of the notice of cancellation to WorkSafe.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 38(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2369603"></a>
 
@@ -1005,9 +1029,15 @@ Every safety management system must provide for the following:
 (1) For the purpose of [section 46A](../../../act/public/1992/124-gas-act-1992.md#DLM2942835) of the Act, a person is deemed to be implementing and maintaining a safety management system if—
 
 - (a) the person holds a current audit certificate in respect of an audited safety management system; and
-- (b) the Secretary has received the statutory declaration required by [regulation 37](#DLM2369602) within the time required by that regulation.
+- (b) WorkSafe has received the statutory declaration required by [regulation 37](#DLM2369602) within the time required by that regulation.
 
 (2) However, until 4 May 2013, a person is deemed to comply with [section 46A](../../../act/public/1992/124-gas-act-1992.md#DLM2942835) of the Act if the person complies with all of [regulations 16 to 28](#DLM2359587).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2359669"></a>
 
@@ -1538,7 +1568,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 
 (4) A responsible person must, on request by any of the following, provide a copy of the certificate to the requester within 10 working days after the request:
 
-- (a) the Secretary:
+- (a) WorkSafe:
 - (b) the Board:
 - (c) the Registrar:
 - (d) the territorial authority of the place where the gasfitting work was done:
@@ -1547,7 +1577,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 
 (5) The owner or operator of a gas installation to which [regulation 46(5)](#DLM2359625) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 10 working days after the request:
 
-- (a) the Secretary:
+- (a) WorkSafe:
 - (b) the Board:
 - (c) the Registrar:
 - (d) the territorial authority of the place where the installation is located.
@@ -1557,6 +1587,8 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 <details><summary>Amendment history</summary>
 
 - Regulation 52G: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52G(4)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 52G(5)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -1569,11 +1601,12 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 - (a) by the person who issued the certificate; and
 - (b) within 20 working days after the date of issue.
 
-(2) The particular details to be lodged, and the manner in which they must be lodged, are as determined by the Secretary.
+(2) The particular details to be lodged, and the manner in which they must be lodged, are as determined by WorkSafe.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 52H: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52H(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -1588,7 +1621,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 
 (2) A person who issues a gas safety certificate must, on request by any of the following, provide a copy of the certificate to the requester within 7 working days after the request:
 
-- (a) the Secretary:
+- (a) WorkSafe:
 - (b) the Board:
 - (c) the Registrar:
 - (d) the territorial authority of the place where the gas installation is located:
@@ -1597,7 +1630,7 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 
 (3) The owner or operator of a gas installation to which [regulation 52D](#DLM5389973) applies must, on request by any of the following, provide a copy of that information, or specified parts of that information, to the requester within 7 working days after the request:
 
-- (a) the Secretary:
+- (a) WorkSafe:
 - (b) the Board:
 - (c) the Registrar:
 - (d) the territorial authority of the place in which the installation is located.
@@ -1605,6 +1638,8 @@ Every person commits an offence and is liable on conviction to a level 2 penalty
 <details><summary>Amendment history</summary>
 
 - Regulation 52I: inserted, on 1 July 2013, by [regulation 13](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751391) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 52I(2)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 52I(3)(a): replaced, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -1680,7 +1715,7 @@ For the purpose of identifying on a certified design, certificate of compliance,
 (1) This regulation applies to—
 
 - (a) every gas appliance that is manufactured in, or imported into, New Zealand on or after 1 July 2013; and
-- (b) fittings that the Secretary, under [regulation 64](#DLM2659027), has specified must be certified under this regulation (**specified fittings**).
+- (b) fittings that WorkSafe, under [regulation 64](#DLM2659027), has specified must be certified under this regulation (**specified fittings**).
 
 (2) Despite subclause (1), this regulation does not apply to—
 
@@ -1699,6 +1734,7 @@ For the purpose of identifying on a certified design, certificate of compliance,
 <details><summary>Amendment history</summary>
 
 - Regulation 54: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 54(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 54(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 54(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 54(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
@@ -1716,11 +1752,12 @@ For the purpose of identifying on a certified design, certificate of compliance,
 - (b) the body certifies the appliance or fittings to the standard, and complying with any conditions, specified in [Schedule 2A](#DLM4169213) for that body and that type of appliance or fittings; and
 - (c) the certification was valid at the time the appliance or fittings were manufactured in, or imported into, New Zealand.
 
-(2) However, in the case of specified fittings for which the Secretary, under [regulation 64](#DLM2659027), has specified an alternative time at which the certification must be valid, the certification must be valid at that time and subclause (1)(c) does not apply.
+(2) However, in the case of specified fittings for which WorkSafe, under [regulation 64](#DLM2659027), has specified an alternative time at which the certification must be valid, the certification must be valid at that time and subclause (1)(c) does not apply.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 55: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 55(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -1745,11 +1782,11 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
 (1) This regulation applies to—
 
 - (a) a small production appliance; and
-- (b) specified fittings that the Secretary, under [regulation 64](#DLM2659027), has specified may be endorsed under this regulation.
+- (b) specified fittings that WorkSafe, under [regulation 64](#DLM2659027), has specified may be endorsed under this regulation.
 
 (2) In this regulation,—
 
-**approved practitioner** means a person approved by the Secretary under [regulation 59](#DLM2659022)
+**approved practitioner** means a person approved by WorkSafe under [regulation 59](#DLM2659022)
 
 **small production appliance** means a gas appliance—
 
@@ -1769,7 +1806,7 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
 
 (5) A copy of every endorsement—
 
-- (a) must be sent to the Secretary within 10 working days of a request being made by the Secretary; and
+- (a) must be sent to WorkSafe within 10 working days of a request being made by WorkSafe; and
 - (b) must be given to the owner or purchaser of the appliance or fittings covered by the endorsement.
 
 (6) [Regulations 54](#DLM2816539) and [72](#DLM2359610) do not apply to an appliance or fittings endorsed in accordance with this regulation.
@@ -1777,6 +1814,9 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
 <details><summary>Amendment history</summary>
 
 - Regulation 57: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 57(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 57(2) **approved practitioner**: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 57(5)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -1809,9 +1849,9 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
 
 #### 59 Approved practitioner regime
 
-(1) The Secretary, on application made on the form approved by the Secretary for the purpose, may grant to the applicant an approval authorising the applicant to issue endorsements for the purposes of [regulation 57](#DLM2659021).
+(1) WorkSafe, on application made on the form approved by WorkSafe for the purpose, may grant to the applicant an approval authorising the applicant to issue endorsements for the purposes of [regulation 57](#DLM2659021).
 
-(2) The Secretary may not approve an application unless the applicant has qualifications and experience in assessing the safety and suitability of gas appliances and fittings as follows:
+(2) WorkSafe may not approve an application unless the applicant has qualifications and experience in assessing the safety and suitability of gas appliances and fittings as follows:
 
 - (a) every applicant must have demonstrated competence, technical knowledge, and relevant experience to assess the suitability of appliances in 1 or more of the cases referred to in [regulation 57](#DLM2659021); and
 - (b) every applicant must have relevant business structures and arrangements including liability insurance; and
@@ -1820,17 +1860,22 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
   - (ii) must be able to undertake or assess testing and commissioning of the appliance or fitting.
 - (d) *\[Revoked\]*
 
-(3) The Secretary may grant an approval subject to any terms and conditions that the Secretary thinks fit, and may revoke an approval at any time.
+(3) WorkSafe may grant an approval subject to any terms and conditions that WorkSafe thinks fit, and may revoke an approval at any time.
 
-(4) The Secretary must publish and maintain a list of approved practitioners on the Internet site at all reasonable times.
+(4) WorkSafe must publish and maintain a list of approved practitioners on the Internet site at all reasonable times.
 
-(5) Every person commits an offence and is liable on conviction to a level 2 penalty if that person issues an endorsement other than in accordance with the terms and conditions of the grant of approval by the Secretary under this regulation.
+(5) Every person commits an offence and is liable on conviction to a level 2 penalty if that person issues an endorsement other than in accordance with the terms and conditions of the grant of approval by WorkSafe under this regulation.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 59(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 59(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 59(2)(c): amended, on 10 November 2011, by [regulation 16(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078180) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 59(2)(c)(ii): substituted, on 10 November 2011, by [regulation 16(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078180) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 59(2)(d): revoked, on 10 November 2011, by [regulation 16(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078180) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 59(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 59(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 59(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 59(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 59(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -1842,12 +1887,12 @@ A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence an
 
 #### 60 Declared articles not to be offered for sale unless approved
 
-(1) The Secretary may, by notice in the *Gazette*, declare that particular types or categories of gas appliances or fittings are declared fittings or appliances (in this regulation and [regulations 61](#DLM2695404) and [62](#DLM2695405), **declared articles**).
+(1) WorkSafe may, by notice in the *Gazette*, declare that particular types or categories of gas appliances or fittings are declared fittings or appliances (in this regulation and [regulations 61](#DLM2695404) and [62](#DLM2695405), **declared articles**).
 
 (2) A declared article may not be offered for sale in New Zealand unless—
 
-- (a) it is approved for sale by the Secretary under [regulation 61](#DLM2695404) and all conditions of the approval are complied with; or
-- (b) it is deemed, under [regulation 62](#DLM2695405), to be approved by the Secretary, and all conditions of the approval are complied with.
+- (a) it is approved for sale by WorkSafe under [regulation 61](#DLM2695404) and all conditions of the approval are complied with; or
+- (b) it is deemed, under [regulation 62](#DLM2695405), to be approved by WorkSafe, and all conditions of the approval are complied with.
 
 (3) A person who offers a declared article for sale in New Zealand commits an offence and is liable on conviction to a level 2 penalty if—
 
@@ -1858,6 +1903,9 @@ SR 1993/76 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 60(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 60(2)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 60(2)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 60(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 60(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -1865,40 +1913,60 @@ SR 1993/76 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM2695404"></a>
 
-#### 61 Approval by Secretary of declared articles
+#### 61 Approval by WorkSafe of declared articles
 
-(1) Any person may apply to the Secretary for approval to offer a declared article for sale in New Zealand by applying in a form prescribed by the Secretary and paying the prescribed fee set out in [Schedule 5](#DLM2359693).
+(1) Any person may apply to WorkSafe for approval to offer a declared article for sale in New Zealand by applying in a form prescribed by WorkSafe and paying the prescribed fee set out in [Schedule 5](#DLM2359693).
 
-(2) The Secretary may refer the application to an experienced person for advice on compliance by the declared article with safety requirements.
+(2) WorkSafe may refer the application to an experienced person for advice on compliance by the declared article with safety requirements.
 
-(3) The Secretary must notify the applicant in writing of his or her decision, and must notify the applicant of any conditions of the approval imposed by the Secretary.
+(3) WorkSafe must notify the applicant in writing of his or her decision, and must notify the applicant of any conditions of the approval imposed by WorkSafe.
 
-(4) The Secretary may, on giving 7 days’ notice in writing to the applicant,—
+(4) WorkSafe may, on giving 7 days’ notice in writing to the applicant,—
 
 - (a) vary or withdraw the approval; or
 - (b) vary or revoke any condition, or specify any additional conditions, to which the approval is subject.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 61 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 61(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 61(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 61(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 61(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM2695405"></a>
 
-#### 62 Deemed approval by Secretary of declared articles
+#### 62 Deemed approval by WorkSafe of declared articles
 
 (1) A declared article is deemed to have the Secretary’s approval to be offered for sale in New Zealand if the article—
 
-- (a) is approved or certified by an organisation or agency, or under a programme or regime, recognised by the Secretary under subclause (3); and
+- (a) is approved or certified by an organisation or agency, or under a programme or regime, recognised by WorkSafe under subclause (3); and
 - (b) complies, as required, with any conditions of the approval or certification.
 
 (2) The conditions of approval must include a requirement for a supplier declaration to be made and must set out the information that must be included in that declaration.
 
-(3) The Secretary may, by notice in the *Gazette*, recognise an organisation or agency, or a programme or regime of compliance, for the purposes of subclause (1).
+(3) WorkSafe may, by notice in the *Gazette*, recognise an organisation or agency, or a programme or regime of compliance, for the purposes of subclause (1).
 
-(4) The Secretary may, by notice in the *Gazette*, specify conditions to which a deemed approval is subject.
+(4) WorkSafe may, by notice in the *Gazette*, specify conditions to which a deemed approval is subject.
 
-(5) The Secretary may, by notice in the *Gazette*,—
+(5) WorkSafe may, by notice in the *Gazette*,—
 
 - (a) vary or withdraw any deemed approval; or
 - (b) vary or revoke any conditions, or specify additional conditions, to which the deemed approval is subject.
 
 (6) A notice given under subclause (4) takes effect on the seventh day after the date of notification in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 62(1)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 62(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 62(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 62(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2659025"></a>
 
@@ -1906,23 +1974,23 @@ SR 1993/76 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) The manufacture, importation, sale (including an offer to sell), or use (including installation) of any gas appliance or fittings is prohibited if—
 
-- (a) the Secretary believes on reasonable grounds that the appliance or fittings are or may be unsafe (having regard to the tests, standards, and safety criteria prescribed by these regulations); and
+- (a) WorkSafe believes on reasonable grounds that the appliance or fittings are or may be unsafe (having regard to the tests, standards, and safety criteria prescribed by these regulations); and
 - (b) a prohibition notice in respect of that appliance or fittings has effect under subclause (3).
 
 (2) The installation of a gas appliance or any fittings used or intended to be used in the application of gas is controlled if—
 
-- (a) the Secretary believes on reasonable grounds that the appliance or fittings are or may be unsafe; and
+- (a) WorkSafe believes on reasonable grounds that the appliance or fittings are or may be unsafe; and
 - (b) a control notice in respect of the appliance or fittings has effect under subclause (3).
 
 (3) A prohibition or control under this regulation—
 
-- (a) must be made by notice in the *Gazette* given by the Secretary; and
+- (a) must be made by notice in the *Gazette* given by WorkSafe; and
 - (b) takes effect on and from the date specified for the purpose in the notice, which date must be later than the date of publication of the notice in the *Gazette*; and
 - (c) must adequately describe the gas appliance or fittings being prohibited or controlled; and
 - (d) may, in the case of a control, be subject to any conditions in respect of the installation of the gas appliance or fittings that are specified in the control notice; and
 - (e) must give brief reasons for the belief that the gas appliance or fittings are or may be unsafe.
 
-(4) Where the Secretary knows the New Zealand address of the manufacturer, importer, seller, or user concerned, the Secretary must give notice of the prohibition or control to that person before the date specified in the notice in the *Gazette* as the date on which the prohibition or control takes effect.
+(4) Where WorkSafe knows the New Zealand address of the manufacturer, importer, seller, or user concerned, WorkSafe must give notice of the prohibition or control to that person before the date specified in the notice in the *Gazette* as the date on which the prohibition or control takes effect.
 
 (5) A notice under this regulation may be varied or revoked in the same manner as it was made.
 
@@ -1932,6 +2000,10 @@ SR 1993/76 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 63(1)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 63(2)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 63(3)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 63(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 63(6): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 63(6): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -1943,22 +2015,24 @@ SR 1993/76 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 64 Specified fittings
 
-(1) The Secretary may, by notice in the *Gazette*, specify fittings that must not be offered for sale, or that must not be installed as part of a gas installation, before those specified fittings have been certified under [regulation 54](#DLM2816539) or endorsed by an approved practitioner under [regulation 57](#DLM2659021).
+(1) WorkSafe may, by notice in the *Gazette*, specify fittings that must not be offered for sale, or that must not be installed as part of a gas installation, before those specified fittings have been certified under [regulation 54](#DLM2816539) or endorsed by an approved practitioner under [regulation 57](#DLM2659021).
 
 (2) The notice—
 
 - (a) must specify whether the specified fittings may be endorsed under [regulation 57](#DLM2659021) instead of certified under [regulation 54](#DLM2816539); and
 - (b) may specify a time, as an alternative to the time referred to in [regulation 55(1)(c)](#DLM2659020), at which a certification must be valid.
 
-(3) Decisions by the Secretary under subclause (1)—
+(3) Decisions by WorkSafe under subclause (1)—
 
 - (a) must be made by notice in the *Gazette*; and
 - (b) may be amended or revoked, at any time, by notice in the *Gazette*.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 64(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 64(1): amended, on 10 November 2011, by [regulation 17(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981434) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 64(2): substituted, on 10 November 2011, by [regulation 17(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981434) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 64(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -1972,7 +2046,7 @@ SR 1993/76 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - (a) gas appliances; and
 - (b) specified fittings (*see* [regulation 64](#DLM2659027)); and
-- (c) any declared articles that the Secretary has specified under [regulation 60](#DLM2659024) to be gas appliances or fittings that require a supplier declaration.
+- (c) any declared articles that WorkSafe has specified under [regulation 60](#DLM2659024) to be gas appliances or fittings that require a supplier declaration.
 
 (2) However, [regulations 66 to 70](#DLM2359602) do not apply to any gas appliances or specified fittings endorsed under [regulation 57](#DLM2659021).
 
@@ -1981,6 +2055,7 @@ SR 1993/76 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 65: substituted, on 10 November 2011, by [regulation 18](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM4078181) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 65(1)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -2015,7 +2090,7 @@ SR 1993/76 [r 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 Every supplier declaration must—
 
-- (a) be in a form prescribed for the purpose by the Secretary (if any) by notice in the *Gazette*; and
+- (a) be in a form prescribed for the purpose by WorkSafe (if any) by notice in the *Gazette*; and
 - (b) specify the full name of the manufacturer or importer and the full name of the person making the declaration; and
 - (c) specify the full address of the manufacturer or importer and the full address of the person making the declaration (including an email address, if any); and
 - (d) identify the gas appliances or specified fittings covered by the declaration; and
@@ -2029,6 +2104,7 @@ SR 1993/76 [r 15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 67(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 67(f): amended, on 10 November 2011, by [regulation 19(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981437) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 67(g): amended, on 10 November 2011, by [regulation 19(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981437) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
@@ -2053,15 +2129,24 @@ Every person commits an offence and is liable on conviction to a level 1 penalty
 
 (1) Every manufacturer or importer who is required to publish a supplier declaration on the Internet site must ensure that the manufacturer or importer has—
 
-- (a) registered with the Secretary so as to enable the manufacturer or importer to publish supplier declarations on the Internet site; and
-- (b) supplied to the Secretary any information reasonably required by the Secretary to register the manufacturer or importer.
+- (a) registered with WorkSafe so as to enable the manufacturer or importer to publish supplier declarations on the Internet site; and
+- (b) supplied to WorkSafe any information reasonably required by WorkSafe to register the manufacturer or importer.
 
-(2) The Secretary—
+(2) WorkSafe—
 
-- (a) may remove from the Internet site any supplier declaration that appears to the Secretary to be incorrect, frivolous, non-complying, incomplete, or outdated; and
+- (a) may remove from the Internet site any supplier declaration that appears to WorkSafe to be incorrect, frivolous, non-complying, incomplete, or outdated; and
 - (b) must promptly send notice of the removal to the manufacturer or importer.
 
 SR 1993/76 [r 15C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69(1)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 69(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 69(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 69(2)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2359607"></a>
 
@@ -2175,19 +2260,21 @@ SR 1993/76 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 73 Supply of documents
 
-(1) Every manufacturer or importer of a gas appliance or specified fittings must, within 10 working days of a request being made by the Secretary, supply to the Secretary a document or documents that demonstrate whether the manufacturer or importer has,—
+(1) Every manufacturer or importer of a gas appliance or specified fittings must, within 10 working days of a request being made by WorkSafe, supply to WorkSafe a document or documents that demonstrate whether the manufacturer or importer has,—
 
 - (a) in the case of a gas appliance, complied with [regulations 53](#DLM2359598), [71](#DLM2359609), and [72](#DLM2359610) in relation to the gas appliance; or
 - (b) in the case of fittings, complied with [regulations 53](#DLM2359598) and [72](#DLM2359610) in relation to the fittings.
 
 (2) The manufacturer or importer must supply, with any document that is supplied, an accurate English translation of the whole or any part of that document if the document or that part is in a language other than English.
 
-(3) Every person commits an offence and is liable on conviction to a level 2 penalty who, being a manufacturer or importer, fails to supply a document or documents to the Secretary in accordance with this regulation.
+(3) Every person commits an offence and is liable on conviction to a level 2 penalty who, being a manufacturer or importer, fails to supply a document or documents to WorkSafe in accordance with this regulation.
 
 SR 1993/76 [r 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 73(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 73(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 73(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 73(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -2354,18 +2441,20 @@ SR 1993/76 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) Every person who owns or installs a CNG station must ensure that every pressure-limiting device and metering unit of a CNG station is sealed.
 
-(2) Only competent organisations or the Secretary may make or break the seal or adjust those fittings.
+(2) Only competent organisations or WorkSafe may make or break the seal or adjust those fittings.
 
 (3) Every person commits an offence and is liable on conviction to a level 2 penalty who owns or installs a CNG station without complying with subclause (1).
 
-(4) Every person, being a person other than the Secretary or a competent organisation, commits an offence and is liable on conviction to a level 1 penalty who fails to comply with subclause (2).
+(4) Every person, being a person other than WorkSafe or a competent organisation, commits an offence and is liable on conviction to a level 1 penalty who fails to comply with subclause (2).
 
 SR 1993/76 [r 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 79(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 79(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 79(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 79(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 79(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 79(4): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -2418,7 +2507,7 @@ SR 1993/76 [r 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) Every operator of a CNG station must ensure that vehicles are filled at the station by or in the presence of a person who has received training in the safety requirements specified in [Schedule 3](#DLM2359690).
 
-(2) The Secretary may exempt a particular CNG station from the requirements of this regulation if the Secretary is satisfied that alternative safety procedures or fittings are in place in the CNG station so as to render compliance with those requirements unnecessary in the particular case.
+(2) WorkSafe may exempt a particular CNG station from the requirements of this regulation if WorkSafe is satisfied that alternative safety procedures or fittings are in place in the CNG station so as to render compliance with those requirements unnecessary in the particular case.
 
 (3) Every person commits an offence and is liable on conviction to a level 1 penalty who, being an owner or operator of a CNG station, fails to ensure that personnel filling or being present for the filling of vehicles with CNG have received the training required by this regulation.
 
@@ -2426,6 +2515,7 @@ SR 1993/76 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 82(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 82(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 82(3): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -2497,20 +2587,20 @@ SR 1993/76 [r 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM2359636"></a>
 
-#### 85 Secretary's power to exempt from requirements
+#### 85 WorkSafe's power to exempt from requirements
 
-(1) The Secretary may exempt any specific gas installation, gas appliance, fittings, person, or thing from any requirement imposed by or under all or any of [regulations 16 to 28](#DLM2359587) and [Parts 4](#DLM2359642), [6](#DLM2369606), or [7](#DLM2369608) if the Secretary is satisfied that safety will be ensured despite the exemption and that the extent of the exemption is not broader than what is reasonably necessary to address the matters that gave rise to the exemption.
+(1) WorkSafe may exempt any specific gas installation, gas appliance, fittings, person, or thing from any requirement imposed by or under all or any of [regulations 16 to 28](#DLM2359587) and [Parts 4](#DLM2359642), [6](#DLM2369606), or [7](#DLM2369608) if WorkSafe is satisfied that safety will be ensured despite the exemption and that the extent of the exemption is not broader than what is reasonably necessary to address the matters that gave rise to the exemption.
 
-(2) The Secretary may exempt any distribution system, gas installation, fittings, or gas appliances from the provisions of [section 46](../../../act/public/1992/124-gas-act-1992.md#DLM286516) of the Act if the Secretary is satisfied that safety will be ensured despite the exemption and that the extent of the exemption is not broader than what is reasonably necessary to address the matters that gave rise to the exemption.
+(2) WorkSafe may exempt any distribution system, gas installation, fittings, or gas appliances from the provisions of [section 46](../../../act/public/1992/124-gas-act-1992.md#DLM286516) of the Act if WorkSafe is satisfied that safety will be ensured despite the exemption and that the extent of the exemption is not broader than what is reasonably necessary to address the matters that gave rise to the exemption.
 
 (3) An application for an exemption must—
 
 - (a) specify the precise exemption sought and the reason; and
 - (b) demonstrate how safety will be ensured if the exemption is granted; and
-- (c) be made on a form prescribed by the Secretary; and
-- (d) be accompanied by the fee prescribed in Schedule [5](#DLM2359693).
+- (c) be made on a form prescribed by WorkSafe; and
+- (d) be accompanied by the fee prescribed in [Schedule 5](#DLM2359693).
 
-(4) The Secretary may refer an application for an exemption to an experienced person in the gas industry for advice.
+(4) WorkSafe may refer an application for an exemption to an experienced person in the gas industry for advice.
 
 (5) Every exemption—
 
@@ -2518,13 +2608,13 @@ SR 1993/76 [r 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) must specify the period for which it applies; and
 - (c) may impose conditions on the exemption.
 
-(6) The Secretary may amend or revoke an exemption—
+(6) WorkSafe may amend or revoke an exemption—
 
 - (a) if the holder of the exemption asks; or
 - (b) in order to prevent any danger or potential danger to any person or property, but only after giving the exemption holder at least 20 working days' notice of the proposed amendment or revocation; or
-- (c) if the Secretary is satisfied that the holder is not complying, or has not complied, with any conditions of the exemption, in which case the amendment or revocation has effect on the date of, or any later date specified in, the Secretary's notice.
+- (c) if WorkSafe is satisfied that the holder is not complying, or has not complied, with any conditions of the exemption, in which case the amendment or revocation has effect on the date of, or any later date specified in, the Secretary's notice.
 
-(7) The Secretary must give notice of an exemption, and any amendment or revocation of an exemption,—
+(7) WorkSafe must give notice of an exemption, and any amendment or revocation of an exemption,—
 
 - (a) to the applicant; and
 - (b) if the exemption, amendment, or revocation will materially affect a wider range of persons than the applicant, by notice in the *Gazette*.
@@ -2535,6 +2625,14 @@ SR 1993/76 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 85 heading: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(3)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(6): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(6)(c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85(7): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 85(8): revoked, on 10 November 2011, by [regulation 25](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981443) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 
 </details>
@@ -2618,13 +2716,14 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 
 #### 85D Database for recording certificate details on Internet site
 
-The Secretary must ensure that there is included on an Internet site, maintained by or on behalf of the Secretary, a database that records details of the following, in a manner that enables the information to be accessible in accordance with [regulation 85E](#DLM5389992):
+WorkSafe must ensure that there is included on an Internet site, maintained by or on behalf of WorkSafe, a database that records details of the following, in a manner that enables the information to be accessible in accordance with [regulation 85E](#DLM5389992):
 
 - (a) all certificates of compliance given for high-risk gasfitting work:
 - (b) any other certificates as determined by the Secretary.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 85D: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 85D: inserted, on 1 July 2013, by [regulation 14](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751528) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -2633,15 +2732,17 @@ The Secretary must ensure that there is included on an Internet site, maintained
 
 #### 85E Access to database
 
-(1) The Secretary must ensure that the database referred to in [regulation 85D](#DLM5389991) is accessible to members of the public at all reasonable times.
+(1) WorkSafe must ensure that the database referred to in [regulation 85D](#DLM5389991) is accessible to members of the public at all reasonable times.
 
 (2) The database must be able to be searched by members of the public only by reference to the location (as defined in [regulation 52K](#DLM5389983)) of the relevant gas installation.
 
-(3) However, the Secretary must ensure that the Secretary and the Board are able to search the database by reference to whatever search criteria the Secretary determines will best enable the Secretary and the Board to fulfil their functions under the Act and these regulations.
+(3) However, WorkSafe must ensure that the Secretary and the Board are able to search the database by reference to whatever search criteria the Secretary determines will best enable the Secretary and the Board to fulfil their functions under the Act and these regulations.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 85E: inserted, on 1 July 2013, by [regulation 14](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751528) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 85E(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 85E(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
 
@@ -2651,16 +2752,16 @@ The Secretary must ensure that there is included on an Internet site, maintained
 
 #### 86 Issuing of urgent instructions
 
-(1) In any case of urgency, the Secretary may issue instructions, orders, or requirements for securing the protection of persons from injuries likely to be caused, directly or indirectly, by the presence, escape, or use of gas.
+(1) In any case of urgency, WorkSafe may issue instructions, orders, or requirements for securing the protection of persons from injuries likely to be caused, directly or indirectly, by the presence, escape, or use of gas.
 
-(2) Any instruction, order, or requirement issued by the Secretary must be,—
+(2) Any instruction, order, or requirement issued by WorkSafe must be,—
 
 - (a) if the instruction, order, or requirement is specific to a particular person or persons, by notice in writing to that person or those persons; or
 - (b) if the instruction, order, or requirement is of more general application, by notice in the *Gazette*.
 
 (3) No instruction, order, or requirement issued under this regulation, whether or not subsequently amended, remains in force later than 6 months after its date of issue.
 
-(4) The Secretary may amend or revoke an instruction, order, or requirement in the same manner as it was made.
+(4) WorkSafe may amend or revoke an instruction, order, or requirement in the same manner as it was made.
 
 (5) Every person commits an offence and is liable on conviction to a level 2 penalty who fails to comply with any instruction, order, or requirement issued under this regulation.
 
@@ -2668,6 +2769,9 @@ SR 1993/76 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 86(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 86(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 86(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 86(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 86(5): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -2677,7 +2781,7 @@ SR 1993/76 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 87 Details to be provided in reporting accidents
 
-(1) Any person who notifies the Secretary of an accident, in accordance with [section 17](../../../act/public/1992/124-gas-act-1992.md#DLM285763) of the Act, must give a full report to the Secretary in writing that sets out the following matters:
+(1) Any person who notifies WorkSafe of an accident, in accordance with [section 17](../../../act/public/1992/124-gas-act-1992.md#DLM285763) of the Act, must give a full report to WorkSafe in writing that sets out the following matters:
 
 - (a) the name and contact details of the person giving notice (which should include, if possible, telephone and fax numbers, and an email address):
 - (b) the place, date, and time of the accident:
@@ -2687,17 +2791,25 @@ SR 1993/76 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (f) possible causative factors (if any are known):
 - (g) if known, the name, age, sex, occupation, and residential address of the victim.
 
-(2) An accident may initially be notified to the Secretary by telephone, fax, email, or any other electronic means, as long as the full written report is sent to the Secretary within 2 weeks after that initial notification.
+(2) An accident may initially be notified to WorkSafe by telephone, fax, email, or any other electronic means, as long as the full written report is sent to WorkSafe within 2 weeks after that initial notification.
 
-(3) The full written report may be sent to the Secretary by post, fax, email, or any other electronic means.
+(3) The full written report may be sent to WorkSafe by post, fax, email, or any other electronic means.
 
 SR 1993/76 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 87(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 87(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 87(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2359640"></a>
 
 #### 88 Competent organisations to supply copies of seals they use
 
-(1) A competent organisation intending to carry out work under [regulation 22](#DLM2359593) or [79](#DLM2359617) must, before carrying out the work, supply to the Secretary a copy of the seal that the competent organisation will use in respect of that work.
+(1) A competent organisation intending to carry out work under [regulation 22](#DLM2359593) or [79](#DLM2359617) must, before carrying out the work, supply to WorkSafe a copy of the seal that the competent organisation will use in respect of that work.
 
 (2) Every competent organisation commits an offence and is liable on conviction to a level 1 penalty that fails to provide a copy of a seal in accordance with this regulation.
 
@@ -2705,6 +2817,7 @@ SR 1993/76 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 88(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 88(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 88(2): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -2739,10 +2852,16 @@ SR 1993/76 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 91 *Gazette* notices to be published on Internet site
 
-The Secretary must ensure that a copy of every notice that is published in the *Gazette* under these regulations—
+WorkSafe must ensure that a copy of every notice that is published in the *Gazette* under these regulations—
 
 - (a) is published at the same time as, or as soon as practicable after, it is published in the *Gazette* on the Internet site; and
 - (b) contains a statement that identifies the Internet site on which a copy of the notice may be found.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 91: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM2359678"></a>
 
@@ -3510,7 +3629,7 @@ Date:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 April 2010.
 
@@ -3579,6 +3698,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
