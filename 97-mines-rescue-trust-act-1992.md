@@ -9,19 +9,25 @@ assent: "1992-10-27"
 
 # Mines Rescue Trust Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/97-mines-rescue-trust-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/97-mines-rescue-trust-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/97-mines-rescue-trust-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/97/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/97-mines-rescue-trust-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/97-mines-rescue-trust-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/97-mines-rescue-trust-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/97/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 16 December 2013
 
 **Assent:** 27 October 1992
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Mines Rescue Trust Act 1992: repealed, on 16 December 2013, by [section 26](../2013/96-mines-rescue-act-2013.md#DLM5709386) of the Mines Rescue Act 2013 (2013 No 96).
+
+</details>
 
 An Act to provide for—
 
@@ -252,49 +258,76 @@ Subject to [section 11(1)](#DLM280612), every amount that immediately before the
 
 (2) Notwithstanding section 234 of the Coal Mines Act 1979, the collection in respect of any part of the period commencing on 1 July 1990 and ending immediately before the appointed day of amounts of levy under that section lower than required by that section is hereby validated and deemed to have been (or, as the case may be, to be) lawful.
 
-**Notes**
+**Mines Rescue Act 2013**
+
+2013-11-18
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Mines Rescue Act 2013](../2013/96-mines-rescue-act-2013.md#DLM5709322).
+
+#### 2 Commencement
+
+This Act comes into force on 16 December 2013.
+
+#### 3 Purpose
+
+(1) The purpose of Part 1 is to provide for the Mines Rescue Trust Board and its role in responding to, and in ensuring capacity and readiness to respond to, emergencies at certain mining operations.
+
+(2) The purpose of Part 2 is to provide for an effective and co-ordinated response in the event of an emergency at an underground mining operation.
+
+## Part 2 Emergency response
+
+#### 25 Application, savings, and transitional provisions
+
+The application, savings, and transitional provisions set out in the Schedule have effect for the purposes of this Act.
+
+## Schedule Application, savings, and transitional provisions
+
+s 25
+
+#### 1 Interpretation
+
+In this schedule, unless the context otherwise requires,—
+
+**appointed day** means the date specified in the notice published in the *Gazette* under section 7
+
+**Trust Board** means the Board approved under section 3 of the Mines Rescue Trust Act 1992.
+
+### Transitional provisions
+
+#### 2 Trust Board continues until appointed day
+
+(1) Until the appointed day, the Trust Board and any other person has, and may perform or exercise, the functions, responsibilities, duties, and powers conferred by the Mines Rescue Trust Act 1992 and the provisions of that Act are deemed to continue in force to the extent necessary for the performance or exercise of those functions, responsibilities, duties, and powers.
+
+(2) On and from the appointed day, neither the Trust Board nor any other person has any functions, responsibilities, duties, or powers under the Mines Rescue Trust Act 1992.
+
+#### 3 Money payable under Mines Rescue Trust Act 1992
+
+(1) Despite the repeal of the Mines Rescue Trust Act 1992 by section 26, sections 7, 8, and 9 of that Act are to be treated as continuing in force until the appointed day.
+
+(2) Any amount of money that immediately before the appointed day was payable to the Trust Board under section 7 of the Mines Rescue Trust Act 1992 is, on and after the appointed day, payable to the board as if it were a levy payable under regulations made under section 10.
+
+(3) Despite the repeal of the Mines Rescue Trust Act 1992, the Trust Board must, within 3 months of the appointed day, give the chief executive independently audited accounts of the Trust Board's income and expenditure under section 7 of the Mines Rescue Trust Act 1992 for the period beginning on the occurrence of 1 April immediately preceding the repeal of that Act and ending at the close of the day before the appointed day.
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Mines Rescue Trust Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mines Rescue Trust Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Mines Rescue Act 2013 (2013 No 96): [section 26](../2013/96-mines-rescue-act-2013.md#DLM5709386)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
