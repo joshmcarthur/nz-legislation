@@ -10,9 +10,9 @@ gazetted: "1999-05-27"
 
 # Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/128/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/128/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 16 December 2013
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 24th day of May 1999
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -84,10 +84,10 @@ In these regulations, the term **controller** means a person who is the owner, l
 
 #### 5 Exemptions for controllers, designers, manufacturers, or suppliers
 
-(1) The Secretary may—
+(1) WorkSafe may—
 
 - (a) grant an exemption to a controller, designer, manufacturer, or supplier from a duty imposed by these regulations; and
-- (b) impose any condition that the Secretary thinks fit on an exemption.
+- (b) impose any condition that WorkSafe thinks fit on an exemption.
 
 (2) An exemption may be granted to—
 
@@ -97,31 +97,49 @@ In these regulations, the term **controller** means a person who is the owner, l
 
 (3) Kinds of controllers, designers, manufacturers, or suppliers may be specified by reference to a kind of equipment controlled, designed, manufactured, or supplied by them.
 
-(4) The Secretary must publish a notice in the *Gazette* indicating the extent and effect of an exemption granted to—
+(4) WorkSafe must publish a notice in the *Gazette* indicating the extent and effect of an exemption granted to—
 
 - (a) all controllers, designers, manufacturers, or suppliers of a kind specified in the exemption; or
 - (b) all controllers, designers, manufacturers, or suppliers.
 
-(5) The Secretary may at any time decide to cancel an exemption, if satisfied that it is proper to do so, and must then—
+(5) WorkSafe may at any time decide to cancel an exemption, if satisfied that it is proper to do so, and must then—
 
 - (a) determine the date on which the cancellation takes effect, which must be a reasonable period after the date on which the decision is made; and
 - (b) publish a notice in the *Gazette* indicating that the exemption is to be cancelled on the date specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 5(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 5(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 5(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM284463"></a>
 
 #### 6 Exemptions for equipment
 
-(1) The Secretary may—
+(1) WorkSafe may—
 
 - (a) exempt equipment from any or all of these regulations; and
-- (b) impose any condition that the Secretary thinks fit on the exemption.
+- (b) impose any condition that WorkSafe thinks fit on the exemption.
 
-(2) The Secretary must publish a notice in the *Gazette* specifying the equipment exempted.
+(2) WorkSafe must publish a notice in the *Gazette* specifying the equipment exempted.
 
-(3) The Secretary may at any time decide to cancel an exemption, if satisfied that it is proper to do so, and must then—
+(3) WorkSafe may at any time decide to cancel an exemption, if satisfied that it is proper to do so, and must then—
 
 - (a) determine the date on which the cancellation takes effect, which must be a reasonable period after the date on which the decision is made; and
 - (b) publish a notice in the *Gazette* indicating that the exemption is to be cancelled on the date specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 6(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 6(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 6(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM284464"></a>
 
@@ -178,11 +196,13 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 
 (3) The actions are—
 
-- (a) notifying the Secretary as soon as possible after the event; and
-- (b) giving the Secretary, within 7 days of the event's occurrence, a detailed written report of an investigation of the circumstances of the event carried out by an inspection body or by a chartered professional engineer (as defined in [section 6](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144826) of the Chartered Professional Engineers of New Zealand Act 2002) with a qualification in mechanical engineering independent of the controller.
+- (a) notifying WorkSafe as soon as possible after the event; and
+- (b) giving WorkSafe, within 7 days of the event's occurrence, a detailed written report of an investigation of the circumstances of the event carried out by an inspection body or by a chartered professional engineer (as defined in [section 6](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144826) of the Chartered Professional Engineers of New Zealand Act 2002) with a qualification in mechanical engineering independent of the controller.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9(3)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 9(3)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 9(3)(b): amended, on 1 January 2004, by [section 76](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
 </details>
@@ -207,9 +227,15 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 - (a) equipment to which [regulation 11(c)](#DLM284473) applies:
 - (b) equipment to which [regulation 13(3)(e)](#DLM284476) applies.
 
-(4) Every controller of a limited attendance boiler or an unattended boiler must notify the Secretary before operating the boiler for the first time.
+(4) Every controller of a limited attendance boiler or an unattended boiler must notify WorkSafe before operating the boiler for the first time.
 
 (5) Every controller of a limited attendance boiler or an unattended boiler must take all practicable steps to ensure that no such boiler is operated unless a quality management system relating to it is in place.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Repairs or alterations
 
@@ -278,10 +304,16 @@ Every controller must take all practicable steps to ensure that, if the controll
   - (i) no more equipment with that type fault is manufactured or supplied; and
   - (ii) equipment with that type fault that has been manufactured or supplied is, at the manufacturer's or supplier's expense, recalled or withdrawn and, as the case requires, adjusted, altered, repaired, or replaced.
 
-(3) Every manufacturer or supplier who determines that equipment has a type fault must take all practicable steps to notify the Secretary—
+(3) Every manufacturer or supplier who determines that equipment has a type fault must take all practicable steps to notify WorkSafe—
 
 - (a) what the fault is; and
 - (b) what measures the manufacturer or supplier is taking to correct it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM284479"></a>
 
@@ -301,9 +333,9 @@ The duties imposed on designers, manufacturers, and suppliers under this Part co
 
 #### 17 Sufficient compliance with duties in regulations 18 to 20
 
-(1) The Secretary may, from time to time, grant recognition, subject to any limit or condition that the Secretary thinks fit, to any document containing standards relating to the operational safety of any equipment. In this regulation, **recognition under subclause (1)** means any such recognition and any limit or condition to which it is subject.
+(1) WorkSafe may, from time to time, grant recognition, subject to any limit or condition that WorkSafe thinks fit, to any document containing standards relating to the operational safety of any equipment. In this regulation, **recognition under subclause (1)** means any such recognition and any limit or condition to which it is subject.
 
-(2) Standards in documents recognised by the Secretary may relate to, for example—
+(2) Standards in documents recognised by WorkSafe may relate to, for example—
 
 - (a) load:
 - (b) pressure:
@@ -312,13 +344,13 @@ The duties imposed on designers, manufacturers, and suppliers under this Part co
 - (e) design verification and fabrication inspection:
 - (f) hazard levels.
 
-(3) On granting recognition under subclause (1), the Secretary must publish a notice in the *Gazette*—
+(3) On granting recognition under subclause (1), WorkSafe must publish a notice in the *Gazette*—
 
 - (a) specifying the title of the document; and
 - (b) stating that the document has been granted recognition; and
 - (c) setting out any limit or condition to which the recognition is subject.
 
-(4) The Secretary may, at any time, withdraw a recognition under subclause (1) and, on doing so, must publish a notice in the *Gazette* to that effect.
+(4) WorkSafe may, at any time, withdraw a recognition under subclause (1) and, on doing so, must publish a notice in the *Gazette* to that effect.
 
 (5) In the absence of evidence to the contrary, a document is the subject of a current recognition under subclause (1) if its title is specified in a *Gazette* notice published under subclause (3) and no *Gazette* notice notifying the withdrawal of that recognition has been published under subclause (4).
 
@@ -326,6 +358,15 @@ The duties imposed on designers, manufacturers, and suppliers under this Part co
 
 - (a) contains standards relating to the doing of that thing; and
 - (b) is the subject of a current recognition under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 17(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 17(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 17(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Designers
 
@@ -409,15 +450,15 @@ Every designer must take all practicable steps to do the following in accordance
 
 #### 22 Sufficient compliance with functions in regulations 23 to 35
 
-(1) The Secretary may, from time to time, grant recognition, subject to any limit or condition that the Secretary thinks fit, to any document containing requirements relating to the subject matter of any of [regulations 23 to 35](#DLM284495). In this regulation, **recognition under subclause (1)** means any such recognition and any limit or condition to which it is subject.
+(1) WorkSafe may, from time to time, grant recognition, subject to any limit or condition that WorkSafe thinks fit, to any document containing requirements relating to the subject matter of any of [regulations 23 to 35](#DLM284495). In this regulation, **recognition under subclause (1)** means any such recognition and any limit or condition to which it is subject.
 
-(2) On granting recognition under subclause (1), the Secretary must publish a notice in the *Gazette*—
+(2) On granting recognition under subclause (1), WorkSafe must publish a notice in the *Gazette*—
 
 - (a) specifying the title of the document; and
 - (b) stating that the document has been granted recognition; and
 - (c) setting out any limit or condition to which the recognition is subject.
 
-(3) The Secretary may, at any time, withdraw a recognition under subclause (1) and, on doing so, must publish a notice in the *Gazette* to that effect.
+(3) WorkSafe may, at any time, withdraw a recognition under subclause (1) and, on doing so, must publish a notice in the *Gazette* to that effect.
 
 (4) In the absence of evidence to the contrary, a document is the subject of a current recognition under subclause (1) if its title is specified in a *Gazette* notice published under subclause (2) and no *Gazette* notice notifying the withdrawal of that recognition has been published under subclause (3).
 
@@ -426,28 +467,46 @@ Every designer must take all practicable steps to do the following in accordance
 - (a) contains requirements relating to the subject matter of the regulation; and
 - (b) is the subject of a current recognition under subclause (1).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 22(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 22(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM284495"></a>
 
 #### 23 Recognition procedures
 
-(1) The Secretary may, on application in writing, grant recognition under [regulation 25(1) or (2)](#DLM284498) or [regulation 29(2)](#DLM284805).
+(1) WorkSafe may, on application in writing, grant recognition under [regulation 25(1) or (2)](#DLM284498) or [regulation 29(2)](#DLM284805).
 
-(2) The Secretary must notify the applicant of the grant of recognition in a written notice that—
+(2) WorkSafe must notify the applicant of the grant of recognition in a written notice that—
 
 - (a) specifies the period for which the recognition is current; and
 - (b) specifies the limits of the recognition, which may be by reference to activities or equipment; and
 - (c) specifies the conditions of the recognition that,—
-  - (i) in any case, the Secretary determines are necessary in the interests of safety; or
+  - (i) in any case, WorkSafe determines are necessary in the interests of safety; or
   - (ii) in the case of a qualification issuing agency, the agency must comply with, if recognition is not to be withdrawn.
 
-(3) The Secretary may, on application or otherwise, withdraw a condition of a recognition.
+(3) WorkSafe may, on application or otherwise, withdraw a condition of a recognition.
 
-(4) If the Secretary is satisfied on reasonable grounds that a condition of a recognition under these regulations has not been complied with, or that it is in the interests of safety to do so, the Secretary—
+(4) If WorkSafe is satisfied on reasonable grounds that a condition of a recognition under these regulations has not been complied with, or that it is in the interests of safety to do so, WorkSafe—
 
 - (a) may, after giving the individual or organisation concerned an opportunity to be heard, withdraw a recognition; and
 - (b) must notify the individual or organisation accordingly.
 
 (5) Every individual or organisation to whom recognition is granted under [regulation 25(1) or (2)](#DLM284498) or [regulation 29(2)](#DLM284805) must comply with the conditions of that recognition.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 23(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 23(2)(c)(i): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 23(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 23(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Inspection bodies
 
@@ -463,17 +522,23 @@ Every designer must take all practicable steps to do the following in accordance
 - (d) giving a unique identifier to equipment issued for the first time with a certificate of inspection:
 - (e) issuing certificates of inspection, on the recommendation of equipment inspectors, and renewing, suspending, or cancelling such certificates, on the recommendation of equipment inspectors:
 - (f) suspending or cancelling certificates of inspection issued by other inspection bodies, on the recommendation of equipment inspectors:
-- (g) advising the Secretary of any equipment that is so unsafe that the inspection body has refused to issue or renew a certificate of inspection for it, or has suspended or cancelled its certificate of inspection.
+- (g) advising WorkSafe of any equipment that is so unsafe that the inspection body has refused to issue or renew a certificate of inspection for it, or has suspended or cancelled its certificate of inspection.
 
 (2) An inspection body carries out the functions described in subclause (1) through design verifiers or equipment inspectors or both, depending on the functions it is accredited to perform, that it employs or engages.
 
 (3) An inspection body accredited to perform the functions described in subclause (1)(f) may carry them out through equipment inspectors that someone else employs or engages.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1)(g): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
+
 <a id="DLM284498"></a>
 
 #### 25 Inspection bodies: recognition
 
-(1) The Secretary may recognise an organisation as an inspection body if satisfied that—
+(1) WorkSafe may recognise an organisation as an inspection body if satisfied that—
 
 - (a) it is currently accredited, to a recognised industry standard, by International Accreditation New Zealand on behalf of the Testing Laboratory Registration Council or by the National Association of Testing Authorities, Australia; and
 - (b) it operates in Australia or New Zealand; and
@@ -481,14 +546,22 @@ Every designer must take all practicable steps to do the following in accordance
 - (d) it has a procedure in place to ensure that every person employed or engaged by it as a trainee design verifier or a trainee equipment inspector is appropriately qualified, is a fit and proper person, and is effectively supervised; and
 - (e) it has a procedure in place to ensure that design verification is carried out only by a design verifier holding an appropriate qualification; and
 - (f) it has a procedure in place to ensure that equipment inspection is carried out only by an equipment inspector holding an appropriate qualification; and
-- (g) it has afforded an employee of the department nominated by the Secretary an opportunity of participating in assessments of the organisation's management system by, in New Zealand, International Accreditation New Zealand on behalf of the Testing Laboratory Registration Council or, in Australia, the National Association of Testing Authorities, Australia; and
+- (g) it has afforded an employee of the department nominated by WorkSafe an opportunity of participating in assessments of the organisation's management system by, in New Zealand, International Accreditation New Zealand on behalf of the Testing Laboratory Registration Council or, in Australia, the National Association of Testing Authorities, Australia; and
 - (h) it is likely to carry out its inspection work in an objective fashion that promotes safety and the public interest; and
 - (i) there is no reasonably foreseeable conflict of interest between its design verification work, its inspection work, and any other work it does or is likely to do.
 
-(2) The Secretary may recognise as an inspection body an organisation that does not operate in Australia or New Zealand if satisfied that—
+(2) WorkSafe may recognise as an inspection body an organisation that does not operate in Australia or New Zealand if satisfied that—
 
 - (a) it is accredited, to a recognised industry standard, by an organisation that has made a mutual recognition arrangement on inspection body accreditation with International Accreditation New Zealand; or
 - (b) it has a status equivalent to an inspection body under the law of the country in which it has its headquarters, and that law imposes requirements comparable to those imposed by these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 25(1)(g): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 25(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Design verifiers and equipment inspectors
 
@@ -524,9 +597,15 @@ The functions of a design verifier are to—
 (1) A controller has a quality management system in relation to equipment if—
 
 - (a) the controller's system is currently certified, to a recognised industry standard, by a body accredited by the Joint Accreditation System of Australia and New Zealand; and
-- (b) the controller has afforded an employee of the department nominated by the Secretary an opportunity of participating in assessments of the system carried out by the body.
+- (b) the controller has afforded an employee of the department nominated by WorkSafe an opportunity of participating in assessments of the system carried out by the body.
 
 (2) A controller who has a quality management system in relation to equipment must take all practicable steps to comply with it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Qualification issuing agencies
 
@@ -539,11 +618,18 @@ The functions of a design verifier are to—
 - (a) issuing certificates of competence; and
 - (b) advising applicants seeking certificates of competence on the equivalence of qualifications obtained outside New Zealand to certificates of competence.
 
-(2) The Secretary may recognise an organisation as a qualification issuing agency if satisfied that it employs or engages persons who are competent to assess whether or not applicants seeking certificates of competence are competent to carry out specified activities.
+(2) WorkSafe may recognise an organisation as a qualification issuing agency if satisfied that it employs or engages persons who are competent to assess whether or not applicants seeking certificates of competence are competent to carry out specified activities.
 
 (3) A qualification issuing agency must ensure that it issues a certificate of competence only after a determination (by way of examination, assessment, or otherwise) that the person concerned has the knowledge, training, skills, and experience to perform competently every activity that a holder of the certificate of competence would be expected to perform competently.
 
-(4) The Secretary may request a qualification issuing agency to provide him or her with the names of persons who hold a specified kind of certificate of competence.
+(4) WorkSafe may request a qualification issuing agency to provide him or her with the names of persons who hold a specified kind of certificate of competence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 29(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM284806"></a>
 
@@ -670,12 +756,19 @@ The functions of a design verifier are to—
   - (ii) cancel the certificate of inspection; and
 - (b) must notify the controller accordingly.
 
-(3) If the Secretary is satisfied on reasonable grounds that equipment that has a current certificate of inspection is, for any reason, unsafe or unfit for use, the Secretary—
+(3) If WorkSafe is satisfied on reasonable grounds that equipment that has a current certificate of inspection is, for any reason, unsafe or unfit for use, WorkSafe—
 
 - (a) may, after giving the controller an opportunity to be heard,—
-  - (i) suspend the certificate of inspection for such period as the Secretary thinks fit; or
+  - (i) suspend the certificate of inspection for such period as WorkSafe thinks fit; or
   - (ii) cancel the certificate of inspection; and
 - (b) must notify the controller accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 34(3)(a)(i): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 ### Competence
 
@@ -683,14 +776,21 @@ The functions of a design verifier are to—
 
 #### 35 Certificates of competence
 
-(1) A certificate of competence is a certificate issued by a qualification issuing agency or by the Secretary stating that the holder is suitably qualified to carry out a specified activity in relation to specified equipment.
+(1) A certificate of competence is a certificate issued by a qualification issuing agency or by WorkSafe stating that the holder is suitably qualified to carry out a specified activity in relation to specified equipment.
 
 (2) A certificate of competence remains in force for the period specified in it and may be renewed from time to time.
 
-(3) The Secretary may cancel a certificate of competence, or suspend a certificate of competence for such period as he or she thinks fit, if, after giving the holder an opportunity to be heard, he or she is satisfied on reasonable grounds—
+(3) WorkSafe may cancel a certificate of competence, or suspend a certificate of competence for such period as he or she thinks fit, if, after giving the holder an opportunity to be heard, he or she is satisfied on reasonable grounds—
 
 - (a) that the holder has been so negligent in carrying out any task that the holder of the certificate could reasonably be expected to perform to a reasonable standard that the safety of any person has been or could have been endangered; or
 - (b) that the holder has shown himself or herself unfit to be the holder of the certificate by the improper manner in which he or she has carried out any task that the holder of the certificate could reasonably be expected to perform in a proper manner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 35(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM284816"></a>
 
@@ -709,10 +809,16 @@ The functions of a design verifier are to—
 (1) Subclause (2) applies to a certificate held by a controller immediately before the commencement of these regulations—
 
 - (a) that allows equipment to be operated; and
-- (b) that was issued by an inspection body that held, immediately before the commencement of these regulations, recognition issued by the Secretary; and
+- (b) that was issued by an inspection body that held, immediately before the commencement of these regulations, recognition issued by WorkSafe; and
 - (c) that is current.
 
 (2) Such a certificate is deemed to be a current certificate of inspection, and the provisions of these regulations, with any necessary modifications, apply to it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+
+</details>
 
 <a id="DLM284819"></a>
 
@@ -1166,54 +1272,27 @@ Vehicles—equipment excluded is—
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 May 1999.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
