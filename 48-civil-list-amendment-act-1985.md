@@ -9,11 +9,21 @@ assent: "1985-03-08"
 
 # Civil List Amendment Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/48-civil-list-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/48-civil-list-amendment-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/48-civil-list-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/48/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/48-civil-list-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/48-civil-list-amendment-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/48-civil-list-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/48/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 December 2013
 
 **Assent:** 8 March 1985
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
 This Act is administered in the Prime Minister's Department.
+
+<details><summary>Amendment history</summary>
+
+- Civil List Amendment Act 1985: repealed, on 16 December 2013, pursuant to [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+
+</details>
 
 An Act to amend the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md)
 
@@ -84,3 +94,17 @@ The payment to the Honourable Sir David Stuart Beattie, the Governor-General, of
 </details>
 
 *\[Repealed\]*
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Civil List Amendment Act 1985 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
