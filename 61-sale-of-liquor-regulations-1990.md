@@ -10,9 +10,9 @@ gazetted: "1990-03-15"
 
 # Sale of Liquor Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/61/en/2013-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/61/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2013
+**Version as at:** 18 December 2013
 
 Paul Reeves, Governor-General
 
@@ -22,13 +22,19 @@ At Wellington this 12th day of March 1990
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Sale of Liquor Regulations 1990: revoked, on 18 December 2013, by [regulation 43(a)](../2013/459-sale-and-supply-of-alcohol-regulations-2013.md#DLM5737137) of the Sale and Supply of Alcohol Regulations 2013 (SR 2013/459).
+
+</details>
+
+Pursuant to [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -204,7 +210,7 @@ A reference to a numbered form is a reference to the form so numbered in [Schedu
 
 #### 8 Application for off-licence
 
-(1) An application for an off-licence shall be in form 6.
+(1) An application for an off-licence shall be in [form 6](#DLM136351).
 
 (2) Every application for an off-licence shall be accompanied by the following:
 
@@ -223,7 +229,7 @@ A reference to a numbered form is a reference to the form so numbered in [Schedu
 - (h) (*where the application relates to premises in which the principal business is the manufacture or sale of liquor*) particulars of the principal business conducted on the premises, and (*where that principal business is wine making*) the number of the licence held under the Wine Makers Act 1981:
 - (i) (*where the application relates to a supermarket*) particulars of the floor area of the supermarket, including any separate departments set aside for such foodstuffs as fresh meat, fresh fruit and vegetables, and delicatessen items:
 - (j) (*where the application relates to a grocery store*) particulars of the principal business of the store, including evidence and certified accounts showing the percentage of turnover that is derived from the sale of main order household foodstuffs:
-- (k) (*where the application is made in reliance on [section 36(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act*) evidence to show that the sale of liquor in premises of a kind described in paragraph (c) or paragraph (d) of section 36(1) of the Act would not be economic:
+- (k) (*where the application is made in reliance on [section 36(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)* of the Act) evidence to show that the sale of liquor in premises of a kind described in paragraph (c) or paragraph (d) of section 36(1) of the Act would not be economic:
 - (l) (*where the application is made in reliance on [section 36(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act*) particulars of the kind of goods sold in the premises to which it is claimed the sale of liquor would be complementary:
 - (m) (*where the application is made by the holder of an auctioneer's licence*) the number of the licence held under the [Auctioneers' Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md):
 - (ma) (*where the application relates to the business of a caterer*) evidence to show that the applicant is or will be conducting the business of a caterer, including the frequency and types of functions that are or are proposed to be catered for:
@@ -258,7 +264,7 @@ A reference to a numbered form is a reference to the form so numbered in [Schedu
 - (b) the part or parts of the premises designated as restricted areas or as supervised areas; and
 - (c) (*except where the licensee is a club*) each entrance to the premises designated as a principal entrance.
 
-(3) No such scale plan shall be deemed to be part of the licence for the purposes of [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or [section 48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act.
+(3) No such scale plan shall be deemed to be part of the licence for the purposes of [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or section 48(3) of the Act.
 
 (4) Where a scale plan is attached to the licence, the licensee shall produce it for inspection whenever required to do so by a constable or an inspector.
 
@@ -283,7 +289,7 @@ A reference to a numbered form is a reference to the form so numbered in [Schedu
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10(1): amended, on 1 April 2000, by [regulation12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) of the Sale of Liquor Amendment Regulations 2000 (SR 2000/16).
+- Regulation 10(1): amended, on 1 April 2000, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) of the Sale of Liquor Amendment Regulations 2000 (SR 2000/16).
 - Regulation 10(2): amended, on 1 April 2000, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) of the Sale of Liquor Amendment Regulations 2000 (SR 2000/16).
 - Regulation 10(3): amended, on 1 April 2005, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/25-sale-of-liquor-amendment-regulations-2005.md) of the Sale of Liquor Amendment Regulations 2005 (SR 2005/25).
 - Regulation 10(4): amended, on 1 April 2005, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/25-sale-of-liquor-amendment-regulations-2005.md) of the Sale of Liquor Amendment Regulations 2005 (SR 2005/25).
@@ -769,10 +775,10 @@ Every notice of objection filed with the Secretary of the Licensing Authority or
 |  |  | **$** |
 | --- | --- | --- |
 | (a) | on making application under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the grant of an on-licence, or under [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the variation or cancellation of any condition of an on-licence, or under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the renewal of an on-licence, (except in any case where the licence is endorsed under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act) | 776 |
-| (b) | on making application under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for an on-licence to be endorsed under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act, or under [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the variation or cancellation of any condition of an on-licence endorsed under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act, or under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the renewal of an on-licence endorsed under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act | 132 |
+| (b) | on making application under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for an on-licence to be endorsed under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act, or under [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the variation or cancellation of any condition of an on-licence endorsed under section 28 of the Act, or under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the renewal of an on-licence endorsed under section 28 of the Act | 132 |
 | (c) | on making application under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for authority to carry on the sale and supply of liquor on any premises or conveyance in respect of which an on-licence is in force, or under [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for authority to carry on the sale and delivery of liquor on or from any premises in respect of which an off-licence is in force | 132 |
 | (d) | on making application under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for an off-licence, or under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the variation or cancellation of any condition of an off-licence, or under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the renewal of an off-licence, (except where the licence is endorsed under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act) | 776 |
-| (e) | on making application under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for an off-licence to be endorsed under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act, or under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the variation or cancellation of any condition of an off-licence endorsed under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act, or under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the renewal of an off-licence endorsed under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act | 132 |
+| (e) | on making application under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for an off-licence to be endorsed under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act, or under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the variation or cancellation of any condition of an off-licence endorsed under section 51 or section 52 of the Act, or under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the renewal of an off-licence endorsed under section 51 or section 52 of the Act | 132 |
 | (f) | on making application under [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the grant of a club licence, or under [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the variation or cancellation of any condition of a club licence, or under [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the renewal of a club licence | 776 |
 | (g) | on making application under [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for a special licence | 63 |
 | (h) | on making application under [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act for the grant of a manager's certificate, or under [section 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) for the renewal of a manager's certificate | 132 |
@@ -842,7 +848,7 @@ A licensing trust may pay to each of its members, other than the president, in r
 
 #### 34 Request to constitute licensing trust
 
-A written request to the Minister under [section 185(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act to constitute a licensing trust in respect of any area shall be in [form 26](#DLM136522), and shall include a description of the area that is proposed as the trust district.
+A written request to the Minister under [185(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act to constitute a licensing trust in respect of any area shall be in [form 26](#DLM136522), and shall include a description of the area that is proposed as the trust district.
 
 <details><summary>Amendment history</summary>
 
@@ -865,7 +871,7 @@ A written request to the Minister under [section 185(2)](https://github.com/josh
 
 #### 36 Note of proposal to amalgamate
 
-Where a licensing trust gives public notice under subsection (2) of section 211 of the Act of a proposal to amalgamate with any other licensing trust, the notice shall include a statement of the right of the electors of the trust under subsection (4) of that section to require a poll of electors to be held on the amalgamation proposal.
+Where a licensing trust gives public notice under subsection (2) of [211](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act of a proposal to amalgamate with any other licensing trust, the notice shall include a statement of the right of the electors of the trust under subsection (4) of that section to require a poll of electors to be held on the amalgamation proposal.
 
 <a id="DLM135999"></a>
 
@@ -916,7 +922,7 @@ Where written notice is to be given to a licensing trust requiring the holding o
 
 (4) Every poll under this section shall be a poll of the persons who are residing, on the date fixed for the closing of the rolls, in the area and who are qualified as electors of any local authority having jurisdiction in that area.
 
-(5) Subject to any directions given by the Licensing Authority, the provisions of the Local Electoral Act 2001, so far as they are applicable and with any necessary modifications, shall apply to the poll.
+(5) Subject to any directions given by the Licensing Authority, the provisions of the [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93300), so far as they are applicable and with any necessary modifications, shall apply to the poll.
 
 <details><summary>Amendment history</summary>
 
@@ -1398,11 +1404,11 @@ Dated at: \[*place*, *date*\]
 
 **Authority** (*omit this section in any case where the licence is endorsed under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act*)
 
-**Pursuant** to the Sale of Liquor Act 1989, \[*full name*\] is authorised to sell and supply liquor, on the \[*type of conveyance*\] known as \[*name of conveyance*\], based at \[*home base*\], for consumption on the conveyance, and to allow the consumption of liquor on the conveyance.
+**Pursuant** to the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), \[*full name*\] is authorised to sell and supply liquor, on the \[*type of conveyance*\] known as \[*name of conveyance*\], based at \[*home base*\], for consumption on the conveyance, and to allow the consumption of liquor on the conveyance.
 
 **Endorsement** (*to be included only in the case of a BYO restaurant where the licence is endorsed under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act*)
 
-Section 28 of the Act applies to this licence.
+[Section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act applies to this licence.
 
 \[*Full name*\] is authorised—
 
@@ -1551,7 +1557,7 @@ Application for an off-licence is made in accordance with the details set out be
     If No,—
 
     - (i) what is intended to be the principal purpose of the business? \[*specify*\]
-    - (ii) what part of section 36 of the Act is applicable to this application? \[*specify*\]
+    - (ii) what part of [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act is applicable to this application? \[*specify*\]
   - (d) Is the applicant engaged, or intending to be engaged, in the sale or supply of any goods other than liquor and food, or in the provision of any services other than those directly related to the sale or supply of liquor and food? Yes/No
 
     If Yes, what is the nature of those other goods or services? \[*specify*\]
@@ -1591,26 +1597,26 @@ Signature of applicant:
 
 **Pursuant** to the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), \[*full name*\] is authorised to sell or deliver liquor on or from the premises situated at \[*number, street, and town*\] and known as \[*trading name of premises*\], to any person for consumption off the premises and to supply complimentary samples of liquor on the premises.
 
-**Endorsement** (*to be included only where the licence is endorsed under section 51 of the Act*)
+**Endorsement** (*to be included only where the licence is endorsed under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act*)
 
 [Section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act applies to this licence.
 
 \[*Full name*\], carrying on business as a caterer, is authorised to deliver liquor from the premises situated at \[*number, street, and town*\] and known as \[*trading name of premises*\] and sell it on any other premises for consumption on those other premises by persons attending any reception, function, or other social gathering promoted by any person or association of persons other than the holder of this licence.
 
-**Endorsement** (*to be included only where the licence is endorsed under section 52 of the Act*)
+**Endorsement** (*to be included only where the licence is endorsed under [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act*)
 
 [Section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act applies to this licence.
 
 \[*Full name*\], carrying on business as an auctioneer, is authorised to sell liquor by auction in the course of that business.
 
-(*Except in the case of a licence endorsed under section 52 of the Act*) the authority conferred by this licence must be exercised through a manager or managers appointed by the licensee in accordance with Part 6 of the Act.
+(*Except in the case of a licence endorsed under [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act*) the authority conferred by this licence must be exercised through a manager or managers appointed by the licensee in accordance with [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act.
 
 ###### Conditions
 
 This licence is subject to the following conditions:
 
-- (a) (*Except in the case of a licence endorsed under section 51 of the Act*) no liquor is to be sold or delivered on Good Friday, Christmas Day, or before 1 pm on Anzac Day:
-- (ab) (*Except in the case of a licence endorsed under section 51 of the Act*) no liquor is to be sold or delivered on Easter Sunday unless the liquor is grape wine or fruit wine that is made—
+- (a) (*Except in the case of a licence endorsed under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act*) no liquor is to be sold or delivered on Good Friday, Christmas Day, or before 1 pm on Anzac Day:
+- (ab) (*Except in the case of a licence endorsed under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act*) no liquor is to be sold or delivered on Easter Sunday unless the liquor is grape wine or fruit wine that is made—
   - (i) on the premises; or
   - (ii) from grapes or fruit harvested from land on which the premises are situated:
 - (b) (*In the case only where the licensee is the holder of a club licence*) liquor may be sold or supplied only to—
@@ -1630,7 +1636,7 @@ This licence is subject to the following conditions:
   - (ii) a supervised area: \[*specify*\]
 - (\*(f) The following steps must be taken by the licensee to ensure that the provisions of the Act relating to the sale of liquor to prohibited persons are observed: \[*specify*\]
 - (\*(g) (*In the case only where the principal business in the premises is other than the manufacture or sale of liquor*) no liquor may be sold or delivered other than the following kind or kinds: \[*specify*\]
-- (\*(h) (*In the case only where the licence is endorsed under section 51 of the Act*) the licensee must have available for consumption on the premises on which liquor is being sold—
+- (\*(h) (*In the case only where the licence is endorsed under [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act*) the licensee must have available for consumption on the premises on which liquor is being sold—
   - (i) a reasonable range of non-alcoholic refreshments; and
   - (ii) food
 
@@ -1761,7 +1767,7 @@ Signed on behalf of the \[*specify*\] club by:
 - (b) any person who is a guest of, and is accompanied by, a member of the club; or
 - (c) any member of any other club with which the holder of the licence has an arrangement for reciprocal visiting rights for members of the clubs.
 
-The authority conferred by this licence must be exercised through a manager or managers appointed by the club in accordance with Part 6 of the Act.
+The authority conferred by this licence must be exercised through a manager or managers appointed by the club in accordance with [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act.
 
 ###### Conditions
 
@@ -2026,7 +2032,7 @@ Dated at: \[*place*, *date*\]
 
 ###### Authority
 
-**Pursuant** to the Sale of Liquor Act 1989, \[*full name*\] is authorised to sell and supply liquor, on the \[*type of conveyance*\] known as \[*name of conveyance*\], based at \[*home base*\] to any person attending the following occasion or event (*or* series of occasions or events): \[*specify*\]
+**Pursuant** to the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), \[*full name*\] is authorised to sell and supply liquor, on the \[*type of conveyance*\] known as \[*name of conveyance*\], based at \[*home base*\] to any person attending the following occasion or event (*or* series of occasions or events): \[*specify*\]
 
 (*Except where the District Licensing Agency grants an exemption under [section 84(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act*) the authority conferred by this licence must be exercised through a manager or managers appointed by the licensee in accordance with [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act.
 
@@ -2530,7 +2536,7 @@ Application for the variation (*or* suspension *or* cancellation) of a licence i
   - (b) In what respect does the applicant seek to vary the condition? \[*specify*\]
 - (7) **Grounds of application**
   - (\*(a) That the licensed premises have been conducted:
-    - (\*(i) in breach of the following provisions of the Sale of Liquor Act 1989 \[*specify provisions*\]; and in particular it is alleged as follows: \[*specify details of each alleged breach*\]; or
+    - (\*(i) in breach of the following provisions of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) \[*specify provisions*\]; and in particular it is alleged as follows: \[*specify details of each alleged breach*\]; or
     - (\*(ii) in breach of the following conditions of the licence \[*specify conditions*\]; and in particular it is alleged as follows: \[*specify details of each alleged breach*\]; or
     - (\*(iii) otherwise in an improper manner; and in particular it is alleged as follows: \[*specify details of the improper manner in which it is alleged the licensed premises have been conducted*\]:
   - (\*(b) that the conduct of the licensee is such as to show that he (*or* she) is not a suitable person to hold the licence; and in particular it is alleged as follows: \[*specify details of the reasons for alleging that the licensee is unsuitable*\]:
@@ -2585,7 +2591,7 @@ Application for the variation (*or* suspension *or* cancellation) of a special l
 
 |  |  |
 | --- | --- |
-| Section 73 □ | Section 74 □ |
+| [Section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) □ | [Section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)□ |
 
   - (b) Number: \[*specify*\]
 - (4) **Details of premises** (*to be included only where the licence applies to any premises*)
@@ -2954,7 +2960,7 @@ Special Licensing Polls Regulations 1954 (SR 1954/187)
 
 Marie Shroff, <br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 15 March 1990.
 
@@ -2984,6 +2990,8 @@ These regulations are the [Sale of Liquor Amendment Regulations (No 2) 2007](htt
 
 These regulations come into force on 30 November 2007.
 
+<a id="LMS161903"></a>
+
 #### 3 Principal regulations amended
 
 These regulations amend the Sale of Liquor Regulations 1990.
@@ -3004,46 +3012,19 @@ Date of notification in *Gazette*: 1 November 2007.
 
 ### 1 General
 
-This is a reprint of the Sale of Liquor Regulations 1990. The reprint incorporates all the amendments to the regulations as at 24 May 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Sale of Liquor Regulations 1990 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Sale and Supply of Alcohol Regulations 2013 (SR 2013/459): [regulation 43(a)](../2013/459-sale-and-supply-of-alcohol-regulations-2013.md#DLM5737137)
 
 [Sale of Liquor Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/188-sale-of-liquor-amendment-regulations-2013.md) (SR 2013/188)
 
@@ -3053,7 +3034,7 @@ Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349), [130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
 
-Sale of Liquor Amendment Regulations (No 2) 2007 (SR 2007/331)
+[Sale of Liquor Amendment Regulations (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/331-sale-of-liquor-amendment-regulations-no-2-2007.md) (SR 2007/331)
 
 [Sale of Liquor Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/41-sale-of-liquor-amendment-regulations-2007.md) (SR 2007/41)
 
