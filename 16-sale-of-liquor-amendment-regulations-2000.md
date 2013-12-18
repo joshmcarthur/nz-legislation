@@ -2,6 +2,7 @@
 title: "Sale of Liquor Amendment Regulations 2000"
 work: "secondary-legislation/pco-drafted/2000/16"
 number: "SR 2000/16"
+made: "2000-02-28"
 gazetted: "2000-03-02"
 ---
 
@@ -9,11 +10,21 @@ gazetted: "2000-03-02"
 
 # Sale of Liquor Amendment Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/16/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/16/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Justice.
+**Version as at:** 18 December 2013
 
-Pursuant to section [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Sale of Liquor Amendment Regulations 2000: revoked, on 18 December 2013, pursuant to [regulation 43(a)](../2013/459-sale-and-supply-of-alcohol-regulations-2013.md#DLM5737137) of the Sale and Supply of Alcohol Regulations 2013 (SR 2013/459).
+
+</details>
+
+Pursuant to [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 <a id="DLM2727"></a>
 
@@ -33,31 +44,31 @@ These regulations come into force on 1 April 2000.
 
 #### 3 Interpretation
 
-(1) Regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking the definition of the term Medical Officer of Health, and substituting the following definition:
+(1) [Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking the definition of the term Medical Officer of Health, and substituting the following definition:
 
 > **Medical Officer of Health** has the meaning given to that term in section 2(1) of the Health Act 1956.
 
-(2) Regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the words “the First Schedule to these regulations”, and substituting the expression “Schedule 1”.
+(2) [Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the words “the First Schedule to these regulations”, and substituting the expression “Schedule 1”.
 
 <a id="DLM2733"></a>
 
 #### 4 Forms prescribed
 
-Regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the words “the First Schedule to these regulations”, and substituting the expression “Schedule 1”.
+[Regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the words “the First Schedule to these regulations”, and substituting the expression “Schedule 1”.
 
 <a id="DLM2734"></a>
 
 #### 5 Notice of application
 
-Regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking subclause [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and substituting the following subclause:
+[Regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking subclause (2), and substituting the following subclause:
 
 > (2) As soon as possible after the second publication of the notice, and before the hearing or determination of the application, the applicant must deliver a copy of each public notice and details of the dates and newspapers in which the notice was published for the first and second time to the Secretary of the District Licensing Agency or (as the case may require) to the Secretary of the Licensing Authority.
 
 <a id="DLM2735"></a>
 
-#### 6 New regulation [4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) inserted
+#### 6 New regulation 4A inserted
 
-The principal regulations are amended by inserting, after regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), the following regulation:
+The principal regulations are amended by inserting, after [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), the following regulation:
 
 > #### 4A Fixing copies of applications
 >
@@ -69,17 +80,17 @@ The principal regulations are amended by inserting, after regulation [4](https:/
 
 #### 7 Application for on-licence
 
-(1) Regulation [5(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the words “or under the provisions of any previous enactment relating to the sale of liquor”.
+(1) [Regulation 5(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the words “or under the provisions of any previous enactment relating to the sale of liquor”.
 
-(2) Regulation [5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and substituting the following paragraph:
+(2) [Regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraph (d), and substituting the following paragraph:
 
 > - (d) (*where the applicant is a board, organisation, or body to which section 8(1)(bb) of the Act applies*) a reference to the Act under which the applicant is authorised to sell liquor or hold an on-licence under the Act:.
 
-(3) Regulation [5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), the following paragraph:
+(3) [Regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after paragraph (e), the following paragraph:
 
 > - (ea) (*where the application is made in respect of any conveyance that is a ship, ferry, hovercraft, or aircraft*) a current Safe Ship Management Certificate (if a ship, ferry, or hovercraft) or a current certificate of airworthiness (if an aircraft):.
 
-(4) Regulation [5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after paragraph [(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), the following paragraph:
+(4) [Regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after paragraph (j), the following paragraph:
 
 > - (ja) a menu or other indication of the standard and style of food to be provided or proposed to be provided:.
 
@@ -87,31 +98,31 @@ The principal regulations are amended by inserting, after regulation [4](https:/
 
 #### 8 On-licence
 
-Regulation [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the words “Licensing Authority”, the words “or District Licensing Agency, as the case may be”,.
+[Regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the words “Licensing Authority”, the words “or District Licensing Agency, as the case may be”,.
 
 <a id="DLM2739"></a>
 
 #### 9 Definition of licensed premises
 
-(1) Regulation [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
+(1) [Regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
 
-(2) Regulation [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
+(2) [Regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
 
 <a id="DLM2740"></a>
 
 #### 10 Application for off-licence
 
-(1) Regulation [8(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the words “or under the provisions of any previous enactment relating to the sale of liquor”.
+(1) [Regulation 8(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the words “or under the provisions of any previous enactment relating to the sale of liquor”.
 
-(2) Regulation [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and substituting the following paragraph:
+(2) [Regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraph (d), and substituting the following paragraph:
 
 > - (d) (*where the applicant is a board, organisation, or body to which section 30(1)(bb) of the Act applies*) a reference to the Act under which the applicant is authorised to sell liquor or hold an off-licence under the Act:.
 
-(3) Regulation [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraph [(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and substituting the following paragraph:
+(3) [Regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraph (j), and substituting the following paragraph:
 
 > - (j) (*where the application relates to a grocery store*) particulars of the principal business of the store, including evidence and certified accounts showing the percentage of turnover that is derived from the sale of main order household foodstuffs:.
 
-(4) Regulation [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after paragraph [(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), the following paragraph:
+(4) [Regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after paragraph (m), the following paragraph:
 
 > - (ma) (*where the application relates to the business of a caterer*) evidence to show that the applicant is or will be conducting the business of a caterer, including the frequency and types of functions that are or are proposed to be catered for:.
 
@@ -119,21 +130,21 @@ Regulation [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 11 Off-licence
 
-Regulation [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the words “Licensing Authority”, the words “or District Licensing Agency, as the case may be”,.
+[Regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the words “Licensing Authority”, the words “or District Licensing Agency, as the case may be”,.
 
 <a id="DLM2742"></a>
 
 #### 12 Definition of licensed premises
 
-(1) Regulation [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
+(1) [Regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
 
-(2) Regulation [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
+(2) [Regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
 
 <a id="DLM2743"></a>
 
 #### 13 Application for club licence
 
-Regulation [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after paragraph [(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), the following paragraph:
+[Regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after paragraph (i), the following paragraph:
 
 > - (ia) a schedule of the club's activities that includes the days and hours during which the premises are used for those activities.
 
@@ -141,23 +152,23 @@ Regulation [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 14 Club licence
 
-(1) Regulation [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the words “Licensing Authority”, the words “or District Licensing Agency, as the case may be”,.
+(1) [Regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the words “Licensing Authority”, the words “or District Licensing Agency, as the case may be”,.
 
-(2) Regulation [12(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by adding the words **or supplied or consumed**.
+(2) [Regulation 12(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by adding the words **or supplied or consumed**.
 
 <a id="DLM2745"></a>
 
 #### 15 Definition of licensed premises
 
-(1) Regulation [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
+(1) [Regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
 
-(2) Regulation [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
+(2) [Regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, after the word “Authority”, the words “or District Licensing Agency”.
 
 <a id="DLM2746"></a>
 
 #### 16 Application for special licence
 
-Regulation [14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and substituting the following paragraph:
+[Regulation 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraph (b), and substituting the following paragraph:
 
 > - (b) (*where the applicant is a board, organisation, or body to which section 75(bb) of the Act applies*) a reference to the Act under which the applicant is authorised to sell liquor or hold an on-licence under the Act:.
 
@@ -165,7 +176,7 @@ Regulation [14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 17 Application for manager's certificate
 
-Regulation [20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraphs [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) and [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and substituting the following paragraphs:
+[Regulation 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraphs (b) and (c), and substituting the following paragraphs:
 
 > - (b) (*where the applicant claims previous experience in managing licensed premises*) evidence in duplicate of previous experience, in particular recent experience:
 > - (c) (*where the applicant claims relevant training or qualifications*) evidence in duplicate of relevant training, in particular recent training, and evidence of relevant qualifications:.
@@ -174,26 +185,26 @@ Regulation [20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 18 Annual return
 
-Regulation [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is revoked.
+[Regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is revoked.
 
 <a id="DLM2749"></a>
 
 #### 19 Records to be kept by Secretary of Licensing Authority
 
-(1) Regulation [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and substituting the following paragraphs:
+(1) [Regulation 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by revoking paragraph (a), and substituting the following paragraphs:
 
 > - (a) where the application is to be determined by the Licensing Authority, the date on which a complete file relating to an application under the Act is received from a District Licensing Agency:
 > - (aa) where the application has been determined by a District Licensing Agency, the date on which the particulars required by section 221(4) of the Act are received from the District Licensing Agency:.
 
-(2) Regulation [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulation is amended by adding the following paragraph:
+(2) [Regulation 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulation is amended by adding the following paragraph:
 
 > - (g) a copy of the licence or certificate, or renewal of licence or certificate, as the case may be.
 
 <a id="DLM2750"></a>
 
-#### 20 New regulations [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) and [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) substituted
+#### 20 New regulations 29 and 30 substituted
 
-The principal regulations are amended by revoking regulations [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) and [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and substituting the following regulations:
+The principal regulations are amended by revoking [regulations 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) and [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and substituting the following regulations:
 
 > #### 29 Fees payable to District Licensing Agency
 >
@@ -231,37 +242,37 @@ The principal regulations are amended by revoking regulations [29](https://githu
 
 #### 21 Request to constitute licensing trust
 
-Regulation [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the expression “28”, and substituting the expression “26”.
+[Regulation 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the expression “28”, and substituting the expression “26”.
 
 <a id="DLM2756"></a>
 
 #### 22 Written notice requiring poll
 
-Regulation [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the expression “29”, and substituting the expression “27”.
+[Regulation 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by omitting the expression “29”, and substituting the expression “27”.
 
 <a id="DLM2757"></a>
 
 #### 23 Transitional regulations revoked
 
-The principal regulations are amended by revoking regulations [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md).
+The principal regulations are amended by revoking [regulations 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md).
 
 <a id="DLM2758"></a>
 
-#### 24 New Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) substituted
+#### 24 New Schedule 1 substituted
 
-The principal regulations are amended by revoking Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and substituting the Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) set out in the Schedule.
+The principal regulations are amended by revoking [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), and substituting the Schedule 1 set out in the [Schedule](#DLM2760).
 
 <a id="DLM2759"></a>
 
 #### 25 Revocations
 
-Regulations [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md), and the Schedule of the [Sale of Liquor Amendment Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md) (SR 1999/335) are revoked.
+[Regulations 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md), and the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md) of the Sale of Liquor Amendment Regulations 1999 (SR 1999/335) are revoked.
 
 <a id="DLM2760"></a>
 
 ## Schedule New Schedule 1 substituted
 
-r [24](#DLM2758)
+[r 24](#DLM2758)
 
 > ## Schedule 1 Prescribed forms
 >
@@ -307,13 +318,13 @@ r [24](#DLM2758)
 >
 > ###### Section 9, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.2_gph.2_v2.jpg)
+> ![Application for on-licence (for premises) page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.2_gph.2_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.2_gph.3_v2.jpg)
+> ![Application for on-licence (for premises) page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.2_gph.3_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.2_gph.4_v2.jpg)
+> ![Application for on-licence (for premises) page 3](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.2_gph.4_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.2_gph.5_v2.jpg)
+> ![Application for on-licence (for premises) page 4](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.2_gph.5_v2.jpg)
 >
 > ### 3 Application for on-licence (for conveyance)
 >
@@ -321,13 +332,13 @@ r [24](#DLM2758)
 >
 > ###### Section 9, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.3_gph.6_v2.jpg)
+> ![Application for on-licence (for conveyance) page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.3_gph.6_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.3_gph.7_v2.jpg)
+> ![Application for on-licence (for conveyance) page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.3_gph.7_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.3_gph.8_v2.jpg)
+> ![Application for on-licence (for conveyance) page 3](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.3_gph.8_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.3_gph.9_v2.jpg)
+> ![Application for on-licence (for conveyance) page 4](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.3_gph.9_v2.jpg)
 >
 > ### 4 On-licence (for premises)
 >
@@ -459,13 +470,13 @@ r [24](#DLM2758)
 >
 > ###### Section 31, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.6_gph.17_v2.jpg)
+> ![Application for off-licence page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.6_gph.17_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.6_gph.18_v2.jpg)
+> ![Application for off-licence page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.6_gph.18_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.6_gph.19_v2.jpg)
+> ![Application for off-licence page 3](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.6_gph.19_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.6_gph.20_v2.jpg)
+> ![Application for off-licence page 4](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.6_gph.20_v2.jpg)
 >
 > ### 7 Off-licence
 >
@@ -540,11 +551,11 @@ r [24](#DLM2758)
 >
 > ###### Section 55, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.8_gph.24_v2.jpg)
+> ![Application for club licence page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.8_gph.24_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.8_gph.25_v1.jpg)
+> ![Application for club licence page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.8_gph.25_v1.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.8_gph.70_v1.jpg)
+> ![Application for club licence page 3](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.8_gph.70_v1.jpg)
 >
 > ### 9 Club licence
 >
@@ -604,11 +615,11 @@ r [24](#DLM2758)
 >
 > ###### Section 76, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.10_gph.33_v2.jpg)
+> ![Application for special licence(for premises) page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.10_gph.33_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.10_gph.34_v2.jpg)
+> ![Application for special licence(for premises) page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.10_gph.34_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.10_gph.35_v2.jpg)
+> ![Application for special licence(for premises) page 3](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.10_gph.35_v2.jpg)
 >
 > ### 11 Application for special licence (for conveyance)
 >
@@ -616,11 +627,11 @@ r [24](#DLM2758)
 >
 > ###### Section 76, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.11_gph.36_v2.jpg)
+> ![Application for special licence (for conveyance) page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.11_gph.36_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.11_gph.37_v2.jpg)
+> ![Application for special licence (for conveyance) page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.11_gph.37_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.11_gph.38_v2.jpg)
+> ![Application for special licence (for conveyance) page 3](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.11_gph.38_v2.jpg)
 >
 > ### 12 Special licence(for premises)
 >
@@ -724,9 +735,9 @@ r [24](#DLM2758)
 >
 > ###### Sections 16, 39, and 62, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.14_gph.41_v2.jpg)
+> ![Application for variation or cancellation of conditions of licence page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.14_gph.41_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.14_gph.42_v2.jpg)
+> ![Application for variation or cancellation of conditions of licence page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.14_gph.42_v2.jpg)
 >
 > ### 15 Application for renewal of licence (for on-licence, off-licence, or club licence)
 >
@@ -734,9 +745,9 @@ r [24](#DLM2758)
 >
 > ###### Sections 18, 41, and 64, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.15_gph.43_v2.jpg)
+> ![Application for renewal of licence (for on-licence, off-licence, or club licence) page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.15_gph.43_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.15_gph.44_v2.jpg)
+> ![Application for renewal of licence (for on-licence, off-licence, or club licence) page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.15_gph.44_v2.jpg)
 >
 > ### 16 Notice of renewal of licence
 >
@@ -770,9 +781,9 @@ r [24](#DLM2758)
 >
 > ###### Sections 24 and 47, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.17_gph.45_v2.jpg)
+> ![Application for temporary authority page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.17_gph.45_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.17_gph.46_v2.jpg)
+> ![Application for temporary authority page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.17_gph.46_v2.jpg)
 >
 > ### 18 Application for manager's certificate
 >
@@ -780,9 +791,9 @@ r [24](#DLM2758)
 >
 > ###### Section 118, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.18_gph.47_v2.jpg)
+> ![Application for manager's certificate page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.18_gph.47_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.18_gph.48_v2.jpg)
+> ![Application for manager's certificate page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.18_gph.48_v2.jpg)
 >
 > ### 19 General (*or* club) manager's certificate
 >
@@ -810,9 +821,9 @@ r [24](#DLM2758)
 >
 > ###### Section 123, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.20_gph.49_v2.jpg)
+> ![Application for renewal of manager's certificate page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.20_gph.49_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.20_gph.71_v2.jpg)
+> ![Application for renewal of manager's certificate page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.20_gph.71_v2.jpg)
 >
 > ### 21 Notice of renewal of manager's certificate
 >
@@ -836,25 +847,25 @@ r [24](#DLM2758)
 >
 > ###### Section 132, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.22_gph.50_v2.jpg)
+> ![Application for variation, suspension, or cancellation of licence (for on-licence, off-licence, or club licence) page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.22_gph.50_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.22_gph.51_v2.jpg)
+> ![Application for variation, suspension, or cancellation of licence (for on-licence, off-licence, or club licence) page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.22_gph.51_v2.jpg)
 >
 > ### 23 Application for variation, suspension, or cancellation of special licence
 >
 > ###### Section 133, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.23_gph.52_v2.jpg)
+> ![Application for variation, suspension, or cancellation of special licence page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.23_gph.52_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.23_gph.53_v2.jpg)
+> ![Application for variation, suspension, or cancellation of special licence page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.23_gph.53_v2.jpg)
 >
 > ### 24 Application for suspension, or cancellation of manager's certificate
 >
 > ###### Section 135, Sale of Liquor Act 1989
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.24_gph.54_v2.jpg)
+> ![Application for suspension, or cancellation of manager's certificate page 1](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.24_gph.54_v2.jpg)
 >
-> ![Image](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.24_gph.55_v2.jpg)
+> ![Application for suspension, or cancellation of manager's certificate page 2](16-sale-of-liquor-amendment-regulations-2000/reg_nzl_pub.2000_016_end_sch.1_frm.24_gph.55_v2.jpg)
 >
 > ### 24A Infringement notice
 >
@@ -1038,12 +1049,26 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on 1 April 2000, amend the [Sale of Liquor Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md). The amendments—
 
-- • update the regulations (including the prescribed forms) following certain amendments made to the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) by the [Sale of Liquor Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md):
-- • make minor additions to the requirements for the provision of information by applicants for licences:
-- • add to the particulars required to be recorded in the register kept by the Liquor Licensing Authority under section [220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act:
-- • increase the fees to be paid in respect of applications, licences, or certificates made or issued under the Act:
-- • revoke spent regulations.
+- update the regulations (including the prescribed forms) following certain amendments made to the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) by the [Sale of Liquor Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md):
+- make minor additions to the requirements for the provision of information by applicants for licences:
+- add to the particulars required to be recorded in the register kept by the Liquor Licensing Authority under [section 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act:
+- increase the fees to be paid in respect of applications, licences, or certificates made or issued under the Act:
+- revoke spent regulations.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 March 2000.
+
+**Reprint notes**
+
+### 1 General
+
+This is a reprint of the Sale of Liquor Amendment Regulations 2000 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Sale and Supply of Alcohol Regulations 2013 (SR 2013/459): [regulation 43(a)](../2013/459-sale-and-supply-of-alcohol-regulations-2013.md#DLM5737137)
