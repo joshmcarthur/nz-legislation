@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 27 May 1989
 
@@ -6378,13 +6378,14 @@ The chief executive may, from time to time, make such grants or provide such fin
 - (a) murder; or
 - (b) manslaughter; or
 - (ba) an infringement offence against the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900); or
-- (c) a traffic offence not punishable by imprisonment—
+- (c) a traffic offence not punishable by imprisonment; or
+- (d) an infringement offence against the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) or the [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347), or section 239A of the Local Government Act 2002.
 
 shall be brought before a Youth Court to be dealt with in accordance with the provisions of this Act.
 
 (4) If a young person is charged with murder or manslaughter, [section 275](#DLM153422) applies.
 
-(5) Notwithstanding subsection (3)(ba) or (c), where a young person is charged with an infringement offence referred to in subsection (3)(ba) or a traffic offence not punishable by imprisonment, a Youth Court shall hear and determine that charge if—
+(5) Notwithstanding subsection (3)(ba) or (c) or (d), where a young person is charged with an infringement offence referred to in subsection (3)(ba) or a traffic offence not punishable by imprisonment or an infringement offence referred to in subsection (3)(d), a Youth Court shall hear and determine that charge if—
 
 - (a) the young person is charged with any other offence, being an offence in respect of which the young person is required to be brought before a Youth Court to be dealt with; and
 - (b) both offences arise out of the same event or series of events; and
@@ -6407,7 +6408,11 @@ shall be brought before a Youth Court to be dealt with in accordance with the pr
 - Section 272(2A): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(3)(ba): inserted, on 18 July 2013, by [section 109(2)](../2013/53-psychoactive-substances-act-2013.md#DLM5043147) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 272(3)(c): amended, on 18 December 2013, by [section 416(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 272(3)(d): inserted, on 18 December 2013, by [section 416(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 272(4): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272(5): amended, on 18 December 2013, by [section 416(3)(a)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 272(5): amended, on 18 December 2013, by [section 416(3)(b)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 272(5): amended, on 18 July 2013, by [section 109(3)](../2013/53-psychoactive-substances-act-2013.md#DLM5043147) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 272(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
@@ -11792,6 +11797,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Bail Amendment Act 2013 (2013 No 66): [section 41](../2013/66-bail-amendment-act-2013.md#DLM4454301)
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 109](../2013/53-psychoactive-substances-act-2013.md#DLM5043147)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 416](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982)
 
 [Children, Young Persons, and Their Families Amendment Act 2012](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989452) (2012 No 99)
 
