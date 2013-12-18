@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 29 May 2001
 
@@ -4531,7 +4531,7 @@ Every person commits an offence, and is liable on conviction to imprisonment for
 - (b) for the purpose of obtaining his or her election; or
 - (c) on account of that person or any other person having voted or refrained from voting, or being about to vote or refrain from voting.
 
-(2) Every holder of a licence under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) commits the offence of treating who knowingly supplies any food, drink, entertainment, or provision—
+(2) Every holder of a licence under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) commits the offence of treating who knowingly supplies any food, drink, entertainment, or provision—
 
 - (a) to any person, if the supply is demanded for 1 or more of the purposes specified in subsection (1); or
 - (b) to any person, whether an elector or not, for the purpose of obtaining the election of a candidate or affecting the result of a poll, and without receiving payment for it at the time when it is supplied.
@@ -4546,6 +4546,7 @@ Every person commits an offence, and is liable on conviction to imprisonment for
 
 <details><summary>Amendment history</summary>
 
+- Section 126(2): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 126(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -5636,6 +5637,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Local Electoral Amendment Act (No 2) 2013](../2013/123-local-electoral-amendment-act-no-2-2013.md#DLM5623403) (2013 No 123)
 
 [Local Electoral Amendment Act 2013](../2013/40-local-electoral-amendment-act-2013.md#DLM4803501) (2013 No 40)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
