@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 17 August 1993
 
@@ -6123,7 +6123,7 @@ The provisions of this Act as to an equality of votes between constituency candi
 
 (2) The polling places appointed for any district may include polling places that are not within the limits of that district.
 
-(3) No polling place shall be appointed in any licensed premises under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) that will, at any time on polling day, be open for the sale, supply, or consumption of liquor.
+(3) No polling place shall be appointed in any licensed premises under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) that will, at any time on polling day, be open for the sale, supply, or consumption of alcohol (within the meaning of [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012).
 
 (4) At least 12 polling places within the limits of each district shall have access that is suitable for persons who are physically disabled.
 
@@ -6138,6 +6138,7 @@ The provisions of this Act as to an equality of votes between constituency candi
 - Section 155(1): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 155(1): amended, on 28 February 2002, by [section 62(1)](../2002/1-electoral-amendment-act-2002.md#DLM130645) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 155(3): substituted, on 6 December 1995, by [section 43(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370850) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 155(3): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 155(4): amended, on 6 December 1995, by [section 43(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370850) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 155(5): substituted, on 28 February 2002, by [section 62(2)](../2002/1-electoral-amendment-act-2002.md#DLM130645) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 155(5): amended, on 1 October 2010, by [section 32(1)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -10942,7 +10943,7 @@ or who, upon or in consequence of any such gift or procurement as aforesaid, pro
 - (b) for the purpose of procuring himself or herself to be elected; or
 - (c) on account of that person or any other person having voted or refrained from voting, or being about to vote or refrain from voting.
 
-(3) Every person commits the offence of treating who, being the holder of a licence for the sale by retail of intoxicating liquor, knowingly supplies any food, drink, entertainment, or provision—
+(3) Every person commits the offence of treating who, being the holder of a licence for the sale by retail of alcohol (within the meaning of [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012), knowingly supplies any food, drink, entertainment, or provision—
 
 - (a) to any person where the supply thereof is demanded for the purpose of treating, or for any corrupt or illegal practice; or
 - (b) to any persons, whether electors or not, for the purpose of procuring the return of a candidate or candidates at an election, and without receiving payment for it at the time when it is supplied.
@@ -10952,6 +10953,12 @@ or who, upon or in consequence of any such gift or procurement as aforesaid, pro
 (5) Notwithstanding anything in this section, the provision of a light supper after any election meeting shall be deemed not to constitute the offence of treating.
 
 1956 No 107 s 142; 1975 No 28 s 41
+
+<details><summary>Amendment history</summary>
+
+- Section 217(3): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 <a id="DLM310403"></a>
 
@@ -13479,6 +13486,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
 Electoral (Expenditure Limit) Order 2013 (SR 2013/136): [clauses 3–6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/136-electoral-expenditure-limit-order-2013.md)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
