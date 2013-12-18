@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 27 May 1989
 
@@ -71,6 +71,8 @@ An Act—
   - (ii) that promotes only a station identity on behalf of a broadcaster; or
   - (iii) that constitutes an election programme
 
+**alcohol** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
+
 **approved code of broadcasting practice** means a code of broadcasting practice—
 
 - (a) developed and issued under [section 21(1)(f)](#DLM157457); or
@@ -101,8 +103,6 @@ An Act—
 - (b) in [Part 6](#DLM158148), has the meaning given to it by [section 69](#DLM158150)
 
 **individual** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
-
-**liquor** has the meaning given to that term by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989
 
 **Minister** means, in relation to a Part of this Act, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Part
 
@@ -142,12 +142,13 @@ An Act—
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **advertising programme**: substituted, on 8 July 1993, by [section 2](../1993/69-broadcasting-amendment-act-1993.md#DLM303777) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 2(1) **alcohol**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) **approved financial reporting standard**: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2(1) **broadcaster**: substituted, on 28 August 1990, by [section 3(1)](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222618) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 - Section 2(1) **content**: inserted, on 14 March 2008, by [section 4](../2008/3-broadcasting-amendment-act-2008.md#DLM1123212) of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(1) **election programme**: inserted, on 20 December 2007, by [section 4](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093328) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 2(1) **individual**: inserted, on 1 July 2000, by [section 3(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53452) of the Broadcasting Amendment Act 2000 (2000 No 3).
-- Section 2 **liquor**: amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
+- Section 2(1) **liquor**: repealed, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) **Minister**: substituted, on 1 July 2000, by [section 3(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53452) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 2(1) **series**: inserted, on 1 July 1996, by [section 2](../1996/53-broadcasting-amendment-act-1996.md#DLM392909) of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 2(1) **total operating revenue**: repealed, on 20 September 2007, by [section 4(1)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
@@ -662,7 +663,7 @@ shall be admissible in evidence against any person in any court or in any inquir
   - (ii) the portrayal of violence:
   - (iii) fair and accurate programmes and procedures for correcting factual errors and redressing unfairness:
   - (iv) safeguards against the portrayal of persons in programmes in a manner that encourages denigration of, or discrimination against, sections of the community on account of sex, race, age, disability, or occupational status or as a consequence of legitimate expression of religious, cultural, or political beliefs:
-  - (v) restrictions on the promotion of liquor:
+  - (v) restrictions on the promotion of alcohol:
   - (vi) presentation of appropriate warnings in respect of programmes, including programmes that have been classified as suitable only for particular audiences:
   - (vii) the privacy of the individual:
 - (f) to develop and issue codes of broadcasting practice of the kinds described in paragraph (e) in any case where the Authority considers it appropriate:
@@ -682,13 +683,14 @@ shall be admissible in evidence against any person in any court or in any inquir
 
 <details><summary>Amendment history</summary>
 
-- Section 21(1)(b): substituted, on 20 December 2007, by [section 7](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093334) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 21(1)(b): replaced, on 20 December 2007, by [section 7](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093334) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 21(1)(ba): inserted, on 20 December 2007, by [section 7](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093334) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
-- Section 21(1)(e)(vii): added, on 1 July 2000, by [section 4(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53457) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 21(1)(e)(v): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 21(1)(e)(vii): inserted, on 1 July 2000, by [section 4(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53457) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 21(2): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 21(3): added, on 1 July 1993, by [section 5](../1993/69-broadcasting-amendment-act-1993.md#DLM303780) of the Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 21(4): added, on 1 July 2000, by [section 4(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53457) of the Broadcasting Amendment Act 2000 (2000 No 3).
-- Section 21(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 21(3): inserted, on 1 July 1993, by [section 5](../1993/69-broadcasting-amendment-act-1993.md#DLM303780) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 21(4): inserted, on 1 July 2000, by [section 4(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53457) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 21(5): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3126,6 +3128,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
+
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
@@ -3187,5 +3191,3 @@ Broadcasting Amendment Act 1991 (1991 No 21)
 Commerce Amendment Act 1990 (1990 No 41): [section 46](../1990/41-commerce-amendment-act-1990.md#DLM210900)
 
 Broadcasting Amendment Act 1990 (1990 No 2)
-
-Sale of Liquor Act 1989 (1989 No 63): [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
