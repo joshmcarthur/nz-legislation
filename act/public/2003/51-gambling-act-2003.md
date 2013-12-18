@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 18 September 2003
 
@@ -92,6 +92,8 @@ The purpose of this Act is to—
 (1) In this Act, unless the context otherwise requires,—
 
 **allocation**, in relation to an instant game (including a New Zealand lottery that is an instant game), means the determination of the winning tickets or the money or other reward that tickets bear, conducted before or simultaneously with the sale of tickets, randomly or wholly by chance
+
+**approved evidence of age document** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
 **approved surety**—
 
@@ -303,9 +305,9 @@ The purpose of this Act is to—
   - (ii) venue personnel:
   - (iii) a venue operator:
   - (iv) a person who is a director, chief executive, or senior manager of a venue operator:
-  - (iva) any other person whom the Secretary reasonably believes to have a significant interest in the management, ownership, or operation of a venue operator, except for the following persons holding office, elected, or appointed under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md):
-    - (A) a member of a licensing trust elected in accordance with [sections 191 to 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of that Act or appointed under [section 195](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of that Act; or
-    - (B) a trustee of a community trust holding office under [section 219Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of that Act or elected in accordance with [section 219R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of that Act or appointed under [section 219U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of that Act:
+  - (iva) any other person whom the Secretary reasonably believes to have a significant interest in the management, ownership, or operation of a venue operator, except for the following persons holding office, elected, or appointed under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302):
+    - (A) a member of a licensing trust elected in accordance with [sections 308 to 314](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339841) of that Act or appointed under [section 315](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339848) of that Act; or
+    - (B) a trustee of a community trust holding office under [section 369](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339922) of that Act or elected in accordance with [sections 370 to 373](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339923) of that Act or appointed under [section 374](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339927) of that Act:
   - (v) a person contracted to service gambling equipment at a class 4 venue; and
 - (c) in relation to a licensed promoter’s licence, a person who—
   - (i) is a director of, or holds office in, a company that is an applicant for, or holder of, a licensed promoter’s licence:
@@ -504,17 +506,19 @@ The purpose of this Act is to—
 
 **venue personnel** means a person who works at a class 4 venue or a casino and whose work involves dealing with gambling equipment, gamblers, or the proceeds of gambling.
 
-(2) For the purposes of this Act, an **evidence of age document** means a document as defined in [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989.
+(2) *\[Repealed\]*
 
 (3) References to this Act include regulations made or continued under this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **approved evidence of age document**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 4(1) **game rules**: amended, on 15 December 2005, by [section 3(1)](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361751) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
 - Section 4(1) **harm** paragraph (b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4(1) **housie** paragraph (a): amended, on 15 December 2005, by [section 3(2)](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361751) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
 - Section 4(1) **key person** paragraph (b)(iv): substituted, on 21 April 2005, by [section 3](../2005/35-gambling-amendment-act-2005.md#DLM341222) of the Gambling Amendment Act 2005 (2005 No 35).
-- Section 4(1) **key person** paragraph (b)(iva): inserted, on 21 April 2005, by [section 3](../2005/35-gambling-amendment-act-2005.md#DLM341222) of the Gambling Amendment Act 2005 (2005 No 35).
+- Section 4(1) **key person** paragraph (b)(iva): replaced, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(2): repealed, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
 
@@ -3837,11 +3841,15 @@ If the holder of a certificate of approval is employed in a casino or engaged by
 
 <a id="DLM209352"></a>
 
-#### 173 Liquor licence
+#### 173 On-licences under Sale and Supply of Alcohol Act 2012
 
-Despite the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), an on-licence granted under that Act for a licensed casino must be treated as authorising the sale of liquor for consumption in the casino while the casino is lawfully operated.
+Despite the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302), an on-licence granted under that Act for a licensed casino must be treated as authorising the sale of alcohol for consumption in the casino while the casino is lawfully operated.
 
-1990 No 62 s 62
+<details><summary>Amendment history</summary>
+
+- Section 173: replaced, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 <a id="DLM209353"></a>
 
@@ -8879,6 +8887,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Gambling (Gambling Harm Reduction) Amendment Act 2013](../2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md#DLM3224800) (2013 No 71)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
