@@ -9,17 +9,17 @@ assent: "1969-10-24"
 
 # Hotel Association of New Zealand Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/139/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/139/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 24 October 1969
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -39,6 +39,8 @@ An Act to constitute the Hotel Association of New Zealand and to provide for the
 
 In this Act, unless the context otherwise requires,—
 
+**alcohol** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
+
 **association** means the Hotel Association of New Zealand established by this Act
 
 **disciplinary committee** means the Disciplinary Committee of the Association
@@ -46,20 +48,23 @@ In this Act, unless the context otherwise requires,—
 **hotel** means any premises used or intended to be used in the course of business principally for the provision to the public of—
 
 - (a) lodging; and
-- (b) liquor, meals, and refreshments for consumption on the premises
+- (b) alcohol, meals, and refreshments for consumption on the premises
 
 **hotel industry** includes the business of operating hotels, taverns, and tourist-houses; and includes any other business or activity that may lawfully be conducted in conjunction therewith
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**tavern** means any premises used or intended to be used in the course of business principally for the provision to the public of liquor and other refreshments; but does not include an airport bar
+**tavern** means any premises used or intended to be used in the course of business principally for the provision to the public of alcohol and other refreshments; but does not include an airport bar
 
 **tourist-house** means a hotel in which liquor is sold to members of the public only if they are lodging on the premises, or are on the premises for the purpose of having a meal.
 
 <details><summary>Amendment history</summary>
 
 - Section 2: substituted, on 1 July 1994, by [section 2](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331598) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 2 **alcohol**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 2 **hotel** paragraph (b): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2 **Minister**: substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2 **tavern**: amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
 
@@ -75,11 +80,11 @@ In this Act, unless the context otherwise requires,—
 
 - (a) an on-licence; or
 - (b) an off-licence; or
-- (c) a general manager's certificate—
+- (c) a manager's certificate—
 
-granted under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) in respect of a hotel, a tavern, or a tourist-house, is eligible to be a member of the association.
+granted under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) in respect of a hotel, a tavern, or a tourist-house, is eligible to be a member of the association.
 
-(3) Every member of the association who ceases to hold such a licence or general manager's certificate shall cease to be a member of the association, unless he retains his membership in accordance with its rules.
+(3) Every member of the association who ceases to hold such a licence or manager's certificate shall cease to be a member of the association, unless he retains his membership in accordance with its rules.
 
 (4) The association shall be a body corporate with perpetual succession and a common seal, and with power to sue and be sued and to hold real and personal property and to do and suffer all that bodies corporate may do and suffer.
 
@@ -96,7 +101,9 @@ granted under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-l
 <details><summary>Amendment history</summary>
 
 - Section 3(2): substituted, on 1 July 1994, by [section 3(1)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331599) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
-- Section 3(3): amended, on 1 July 1994, by [section 3(2)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331599) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 3(2): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 3(2)(c): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 3(3): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
 
@@ -236,7 +243,7 @@ It shall be lawful for the association—
 
 #### 10 Charges before disciplinary committee
 
-(1) Where a charge has been made to the disciplinary committee by any person that any person has, while a member of the association, failed to fulfil that member's responsibilities under any of the provisions of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), or has committed any breach of the code of ethics or of any other rules in force under this Act, the disciplinary committee may, whether or not that person is still a member of the association, inquire into the charge.
+(1) Where a charge has been made to the disciplinary committee by any person that any person has, while a member of the association, failed to fulfil that member's responsibilities under any of the provisions of the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302), or has committed any breach of the code of ethics or of any other rules in force under this Act, the disciplinary committee may, whether or not that person is still a member of the association, inquire into the charge.
 
 (2) If, after inquiring into the charge, the disciplinary committee is satisfied that it is established, it may if it thinks fit do any 1 or more of the following things:
 
@@ -254,6 +261,7 @@ It shall be lawful for the association—
 <details><summary>Amendment history</summary>
 
 - Section 10(1): substituted, on 1 July 1994, by [section 10(1)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331806) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 10(1): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 10(2)(d): repealed, on 1 July 1994, by [section 10(2)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331806) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
 
 </details>
@@ -369,11 +377,12 @@ Subject to [section 15](#DLM394383), neither the association nor any branch ther
 
 #### 20 Jurisdiction of other authorities not to be limited
 
-Except as expressly provided in this Act, nothing in this Act shall be construed to limit the jurisdiction of any court or of the Licensing Authority or any District Licensing Agency, or to limit the liability of any person to be prosecuted for any offence against the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or any other enactment.
+Except as expressly provided in this Act, nothing in this Act shall be construed to limit the jurisdiction of any court or of the Licensing Authority or any licensing committee, or to limit the liability of any person to be prosecuted for any offence against the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or any other enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 20: substituted, on 1 July 1994, by [section 14](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331810) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 20: amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
 
@@ -416,56 +425,29 @@ This Act may be cited as the [Hotel Association of New Zealand Amendment Act 199
 
 Notwithstanding the provisions of section 3(2) of the principal Act (as substituted by section 3 of this Act), any person who was a member of the association immediately before the commencement of this Act shall, subject to this Act, be deemed to continue to be a member after the commencement of this Act.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Hotel Association of New Zealand Act 1969. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hotel Association of New Zealand Act 1969 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
-[Hotel Association of New Zealand Amendment Act 1994](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331592) (1995 No 38)
+[Hotel Association of New Zealand Amendment Act 1994](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331592) (1994 No 38)
 
 District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
