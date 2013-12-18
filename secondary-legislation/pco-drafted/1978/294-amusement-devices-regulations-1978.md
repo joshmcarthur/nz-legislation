@@ -10,9 +10,9 @@ gazetted: "1978-11-30"
 
 # Amusement Devices Regulations 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/294/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/294/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 18 December 2013
 
 Keith Holyoake, Governor-General
 
@@ -389,8 +389,14 @@ No person shall operate an amusement device—
 
 - (a) in a reckless or negligent manner; or
 - (b) at a speed in excess of the maximum safe operating speed; or
-- (c) while he is under the influence of intoxicating liquor or drugs; or
+- (c) while he is intoxicated (within the meaning of [section 5](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012): or
 - (d) without first ensuring that all items of safety apparatus required pursuant to these regulations are provided and operative.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(c): replaced, on 18 December 2013, by [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 <a id="DLM64264"></a>
 
@@ -733,6 +739,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 [Amusement Devices Amendment Regulations 2011](../2011/234-amusement-devices-amendment-regulations-2011.md#DLM3822700) (SR 2011/234)
 
