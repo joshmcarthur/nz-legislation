@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 18 December 2012
 
@@ -843,13 +843,19 @@ The licensing authority or licensing committee concerned must not direct that an
 (1) The licensing authority or licensing committee concerned must, when directing that an off-licence should be issued, direct that it should be endorsed to indicate that this section applies to it if (and only if),—
 
 - (a) when applying for it, the holder asked for it to be endorsed under this section; and
-- (b) the authority or committee is satisfied that the holder holds an auctioneer's licence under the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md).
+- (b) the authority or committee is satisfied that the holder is registered as an auctioneer under the [Auctioneers Act 2013](../2013/148-auctioneers-act-2013.md#DLM5788503).
 
 (2) [Sections 101 to 103](#DLM3339580) do not apply to an application for an off-licence if, when applying for it, the applicant asked for it to be endorsed under this section.
 
 (3) [Sections 56](#DLM3339531), [57](#DLM3339532), and [212](#DLM3951572) do not apply to an off-licence endorsed under this section.
 
 1989 No 63 [s 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1)(b): amended, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
+
+</details>
 
 <a id="DLM3924800"></a>
 
@@ -7160,7 +7166,7 @@ Definition of **occupier** in [regulation 28](https://github.com/joshmcarthur/nz
 
 [Regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md): insert in its appropriate alphabetical order:
 
-> **alcohol** has the meaning given by section 5 of the Sale and Supply of Alcohol Act 2012
+> **alcohol** has the meaning given by section 5 of the Sale and Supply of Alcohol Act 2012 as
 
 .
 
@@ -7189,6 +7195,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
 [Sale and Supply of Alcohol Amendment Act 2013](../2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md#DLM5627301) (2013 No 131)
 
