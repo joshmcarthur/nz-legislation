@@ -10,7 +10,9 @@ gazetted: "2013-02-28"
 
 # Social Security (Rates of Benefits and Allowances) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/19/en/2013-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/19-social-security-rates-of-benefits-and-allowances-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/19/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 December 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 25th day of February 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Social Development.
 
 Pursuant to [sections 61H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [61HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and [sections 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) and [16](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of the New Zealand Superannuation and Retirement Income Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -41,6 +49,12 @@ This order is the Social Security (Rates of Benefits and Allowances) Order 2013.
 - (a) [clause 4](#DLM5032538) comes into force on 1 April 2013 by virtue of [section 61HA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
 - (b) [clause 5](#DLM5032526) comes into force on 1 April 2013 by virtue of [sections 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) and [16](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of the New Zealand Superannuation and Retirement Income Act 2001:
 - (c) [clause 6](#DLM5032546) comes into force immediately after [clauses 4](#DLM5032538) and [5](#DLM5032526) come into force.
+
+<details><summary>Amendment history</summary>
+
+- Order: validated and confirmed, on 18 December 2013, by [section 13(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/142-subordinate-legislation-confirmation-and-validation-act-2013.md) of the Subordinate Legislation (Confirmation and Validation) Act 2013 (2013 No 142).
+
+</details>
 
 <a id="DLM5032518"></a>
 
@@ -233,8 +247,24 @@ Annual CPI increases are also required, under [section 15](../../../act/public/2
 
 The discretionary increases made under [section 61H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 are to the funeral grant payable under that Act *([clause 3](#DLM5032518))*, and schedules that set out the maximum amount that a blind beneficiary may earn, and various assets limits. The increases are set out in *[Part 1](#DLM5032520) of Schedule 2*. Increases to superannuation entitlements, which build on the increases set out in *[Part 2](#DLM5032515) of Schedule 1*, are also made, in order to implement the Government's commitment to ensure that the net married couple rate of New Zealand superannuation is set at 66% of the net average wage. These increases are set out in *[Part 2](#DLM5032523) of Schedule 2*. The rates of New Zealand superannuation that are amended in all cases are the gross rates, but the increase has been calculated in relation to the net rate in each case.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 February 2013.
 
-This order is administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Social Security (Rates of Benefits and Allowances) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Subordinate Legislation (Confirmation and Validation) Act 2013 (2013 No 142): [section 13(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/142-subordinate-legislation-confirmation-and-validation-act-2013.md)
