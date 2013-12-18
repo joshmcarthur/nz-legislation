@@ -9,17 +9,17 @@ assent: "2004-07-06"
 
 # Secondhand Dealers and Pawnbrokers Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 6 July 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -99,7 +99,9 @@ In this Act, unless the context otherwise requires,—
 
 **promoter** means a person who carries on a business of letting or otherwise providing space to stallholders for the purpose of running a market or fair at which any of the stalls are or may be used for the purpose of secondhand dealing
 
-**public auction** means an auction that complies with the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md), the [Auctioneers Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/25-auctioneers-regulations-1958.md), and any relevant regulations made under this Act
+**public auction** means an auction conducted by a registered auctioneer in the course of the registered auctioneer's business
+
+**registered auctioneer** means a person who is registered as an auctioneer under the [Auctioneers Act 2013](../2013/148-auctioneers-act-2013.md#DLM5788503)
 
 **responsible Minister** means the Minister of the Crown who is responsible for the department that is authorised by the Prime Minister to provide administrative support to the Licensing Authority
 
@@ -112,7 +114,7 @@ In this Act, unless the context otherwise requires,—
 
 **secondhand dealer** means a person—
 
-- (a) who buys (for the purpose of trade), sells, exchanges, or otherwise deals in secondhand articles or scrap metal; and
+- (a) who buys (other than for personal use or enjoyment or as a gift), sells, exchanges, or otherwise deals in secondhand articles or scrap metal; and
 - (b) who is not a pawnbroker or the employee of a secondhand dealer and pawnbroker
 
 **secondhand dealer and pawnbroker** means any 1 or more of the following:
@@ -129,6 +131,14 @@ In this Act, unless the context otherwise requires,—
 **transaction** means the passing of possession of goods from a seller to a secondhand dealer, or from a seller or pledger to a pawnbroker
 
 **transaction date** means the date on which a particular transaction takes place.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **public auction**: replaced, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
+- Section 4 **registered auctioneer**: inserted, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
+- Section 4 **secondhand dealer** paragraph (a): replaced, on 18 December 2013, by [section 4](../2013/146-secondhand-dealers-and-pawnbrokers-amendment-act-2013.md#DLM5788207) of the Secondhand Dealers and Pawnbrokers Amendment Act 2013 (2013 No 146).
+
+</details>
 
 <a id="DLM305166"></a>
 
@@ -150,16 +160,16 @@ This Act binds the Crown.
 
 (2) If 2 or more people engage in business as secondhand dealers in partnership, each partner must hold a licence.
 
-(3) For the purposes of this Act, a person is presumed (in the absence of evidence to the contrary) to be engaged in business as a secondhand dealer if, in any 12-month period, the person—
+(3) For the purposes of this Act, a person is presumed (in the absence of evidence to the contrary) to be engaged in business as a secondhand dealer if the person—
 
-- (a) buys secondhand articles or scrap metal, for the purpose of trade, on 6 or more different days; or
-- (b) sells, exchanges, or otherwise deals in secondhand articles or scrap metal (being articles or scrap metal acquired for the purpose of trade)—
-  - (i) on 6 or more different days; or
-  - (ii) so as to receive revenue of $2,000 or more from the sale, exchange, or dealing.
+- (a) on 6 or more different days within a 12-month period—
+  - (i) buys secondhand articles or scrap metal for purposes other than personal use or enjoyment or as a gift; or
+  - (ii) sells or exchanges secondhand articles or scrap metal that was acquired by the person for purposes other than personal use or enjoyment or as a gift; or
+- (b) within a 12-month period, obtains revenue of more than $2,000 from the sale of secondhand articles or scrap metal that was acquired by the person for purposes other than personal use or enjoyment or as a gift.
 
 (4) For the purposes of this Act, the following are not engaged in business as secondhand dealers when selling secondhand articles or scrap metal:
 
-- (a) an auctioneer who is licensed under the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) and is selling the secondhand articles or scrap metal at auction under that Act:
+- (a) a registered auctioneer selling secondhand articles or scrap metal in the course of the registered auctioneer's business:
 - (b) a charitable or non-profit organisation that sells secondhand articles or scrap metal, but only if—
   - (i) no article, and none of the scrap metal, sold is acquired by the organisation by purchase or for valuable consideration; and
   - (ii) any proceeds of sale are used solely for the purposes of the organisation:
@@ -175,6 +185,8 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 6(3): replaced, on 18 December 2013, by [section 5](../2013/146-secondhand-dealers-and-pawnbrokers-amendment-act-2013.md#DLM5788209) of the Secondhand Dealers and Pawnbrokers Amendment Act 2013 (2013 No 146).
+- Section 6(4)(a): replaced, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
 - Section 6(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -225,7 +237,7 @@ This Act binds the Crown.
 - (a) the applicant’s name:
 - (b) the registered address of the company:
 - (c) the street address of the principal place of business used by the applicant for business purposes (unless the applicant is or proposes to be an itinerant secondhand dealer) and the street address of every other place of business used by the applicant:
-- (d) the full name and date of birth of every person involved in the management of the company:
+- (d) the full name and date of birth of every person concerned in the management of the company:
 - (e) any other prescribed matters.
 
 1908 No 141 s 4; 1963 No 10 s 4
@@ -255,7 +267,7 @@ This Act binds the Crown.
   - (ii) only 1 person is concerned in the management of the company and that person holds a certificate; and
 - (c) the application complies with the requirements of [section 8(2)](#DLM305172).
 
-(2) If more than 1 person is concerned in the management of an applicant that is a company, every person involved in the management must be checked under [sections 24 to 27](#DLM305190) to ascertain whether the person is currently eligible to hold a certificate, whether or not the person holds a certificate.
+(2) If more than 1 person is concerned in the management of an applicant that is a company, every person concerned in the management must be checked under [sections 24 to 27](#DLM305190) to ascertain whether the person is currently eligible to hold a certificate, whether or not the person holds a certificate.
 
 (3) A company is disqualified from holding a licence if it—
 
@@ -939,11 +951,17 @@ A person is disqualified from holding a certificate if he or she—
 
 (3) A secondhand dealer need not obtain evidence of the identity of a person from whom goods are acquired in the following situations:
 
-- (a) where the goods are acquired at a public auction conducted by a licensed auctioneer:
+- (a) where the goods are acquired at a public auction conducted by a registered auctioneer:
 - (b) where the goods are acquired through an Internet auction run by an Internet auction provider that complies with any prescribed requirements:
 - (c) where the goods are acquired at a garage sale and the secondhand dealer keeps a record of the address at which the goods were sold:
 - (d) where the goods are acquired from a seller who is overseas:
 - (e) in any other prescribed situation.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(3)(a): amended, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
+
+</details>
 
 <a id="DLM305618"></a>
 
@@ -1853,50 +1871,25 @@ The forms of identification that are authorised identification for the purposes 
 
 *Amendment(s) incorporated in the [rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Secondhand Dealers and Pawnbrokers Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Secondhand Dealers and Pawnbrokers Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Secondhand Dealers and Pawnbrokers Amendment Act 2013](../2013/146-secondhand-dealers-and-pawnbrokers-amendment-act-2013.md#DLM5788202) (2013 No 146)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
