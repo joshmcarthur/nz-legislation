@@ -9,9 +9,9 @@ assent: "2003-03-10"
 
 # Racing Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/3-racing-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/3-racing-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/3/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/3-racing-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/3-racing-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/3/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 10 March 2003
 
@@ -1183,16 +1183,18 @@ The Board is authorised to amalgamate the amount available for an event or event
 
 (6) In this section and [section 63A](#DLM185039),—
 
-**bet** means a bet made with the Board (whether directly or through a racing club or other agent) or a racing club conducting equalisator betting
+**approved evidence of age document** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
-**evidence of age document** has the same meaning as in [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989.
+**bet** means a bet made with the Board (whether directly or through a racing club or other agent) or a racing club conducting equalisator betting.
 
 1971 No 155 s 100(1)–(3), (7)
 
 <details><summary>Amendment history</summary>
 
-- Section 63: substituted, on 19 September 2003, by [section 374](51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
+- Section 63: replaced, on 19 September 2003, by [section 374](51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 63(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 63(6) **approved evidence of age document**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 63(6) **evidence of age document**: repealed, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
 
@@ -2537,6 +2539,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
