@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 5 May 2002
 
@@ -6026,7 +6026,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 (1) Subject to [section 138](#DLM136867), as soon as practicable after a motor vehicle is delivered into a Registrar's custody under [section 132](#DLM136861), the Registrar must arrange for the sale of the motor vehicle by public auction or in any other manner that the Registrar, subject to any direction by the court, thinks fit.
 
-(2) The Registrar, or any officer of the Ministry of Justice authorised by the Registrar, may conduct the auction even if the Registrar or that officer does not hold a licence under the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) or the Motor Vehicle Dealers Act 1975.
+(2) *\[Repealed\]*
 
 (3) Subject to subsection (4), the proceeds of the sale must be applied in the following manner and order of priority:
 
@@ -6059,8 +6059,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 <details><summary>Amendment history</summary>
 
 - Section 137(1): amended, on 1 December 2009, by [section 15(1)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470235) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
-- Section 137(2): amended, on 1 August 2012, by [section 27(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
-- Section 137(2): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 137(2): repealed, on 18 December 2013, by [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557) of the Auctioneers Act 2013 (2013 No 148).
 - Section 137(3): substituted, on 1 December 2009, by [section 15(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470235) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 137(3)(c): replaced, on 1 August 2012, by [section 27(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 137(3)(e): amended, on 1 August 2012, by [section 27(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
@@ -7759,6 +7758,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Auctioneers Act 2013 (2013 No 148): [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557)
 
 Administration of Community Sentences and Orders Act 2013 (2013 No 88): [sections 38](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825722), [43](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088253)
 
