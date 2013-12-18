@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smoke-free Environments Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 28 August 1990
 
@@ -66,6 +66,8 @@ Title
   - (ii) any wrapping forming part of the product that is not itself dried, or dried and cured, vegetable matter
 
 **aircraft** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+
+**approved evidence of age document** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
 **automatic vending machine** means any self-service machine that,—
 
@@ -136,7 +138,7 @@ Title
   - (ii) a person (whether the purchaser or a person acting on the purchaser's behalf) who is at a distance from the seller's place of business; and
 - (b) contains a term providing for the product to be delivered by or on behalf of the seller to, or to a place or person chosen by, the purchaser
 
-**licensed premises** means any premises, or any part of any premises, on which liquor may be sold pursuant to a licence under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+**licensed premises** means any premises, or any part of any premises, on which alcohol is sold pursuant to a licence under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302)
 
 **managers**, in relation to a school, or premises to which [section 7A(4)](#DLM223933) applies, means all the people who control and manage the school or premises, whether or not they have a proprietary interest in the school or premises
 
@@ -300,6 +302,7 @@ and **advertise** has a corresponding meaning
 
 - Section 2(1) **additive**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **approved evidence of age document**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) **area health board**: repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **automatic vending machine**: inserted, on 29 July 1997, by [section 2(1)](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409915) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 2(1) **casino**: substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
@@ -330,7 +333,7 @@ and **advertise** has a corresponding meaning
 - Section 2(1) **hospital care institution**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **internal area**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **Internet sale**: inserted, on 23 July 2012, by [section 7(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418518) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
-- Section 2(1) **licensed premises**: substituted, on 10 December 2004, by [section 3(2)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) **licensed premises**: replaced, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) **managers**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **manufacturer**: amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) **manufacturer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -1362,7 +1365,7 @@ Every person who offers a tobacco product or herbal smoking product for sale (by
 
 (2) It is a defence to a charge in respect of a contravention of subsection (1) if the person charged proves that the contravention occurred without his or her knowledge and that he or she took reasonable precautions and exercised due diligence to prevent the contravention of that subsection.
 
-(2A) For the purposes of subsection (2), a person charged in respect of a contravention of subsection (1) who proves that he or she sighted an evidence of age document (within the meaning of [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989) of the person to whom the product concerned was sold, indicating that the person was of or over the age of 18 years, proves that the contravention occurred without his or her knowledge and that he or she took reasonable precautions and exercised due diligence to prevent the contravention of that subsection.
+(2A) For the purposes of subsection (2), a person charged in respect of a contravention of subsection (1) who proves that he or she sighted an evidence of age document of the person to whom the product concerned was sold, indicating that the person was of or over the age of 18 years, proves that the contravention occurred without his or her knowledge and that he or she took reasonable precautions and exercised due diligence to prevent the contravention of that subsection.
 
 (2B) Subsection (2A) does not affect the generality of subsection (2).
 
@@ -1388,6 +1391,7 @@ Every person who offers a tobacco product or herbal smoking product for sale (by
 - Section 30: substituted, on 11 December 2003, by [section 21](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235572) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 30 heading: amended, on 23 July 2011, by [section 13(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418536) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 30(1): amended, on 23 July 2011, by [section 13(2)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418536) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 30(2A): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 30(6): replaced, on 23 July 2012, by [section 13(3)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418536)of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 30(6A): inserted, on 23 July 2012, by [section 13(3)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418536)of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 30(6B): inserted, on 23 July 2012, by [section 13(3)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418536)of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
@@ -1405,7 +1409,7 @@ Every person who offers a tobacco product or herbal smoking product for sale (by
 
 (2) It is a defence to a charge in respect of a contravention of subsection (1) if the person charged proves that he or she had no reasonable grounds to suspect that the person supplied was younger than 18 years.
 
-(3) For the purposes of subsection (2), a person charged in respect of a contravention of subsection (1) who proves that he or she sighted an evidence of age document (within the meaning of [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989) of the person to whom the product concerned was supplied, indicating that the person was of or over the age of 18 years, proves that he or she had no reasonable grounds to suspect that the person supplied was younger than 18 years.
+(3) For the purposes of subsection (2), a person charged in respect of a contravention of subsection (1) who proves that he or she sighted an evidence of age document of the person to whom the product concerned was supplied, indicating that the person was of or over the age of 18 years, proves that he or she had no reasonable grounds to suspect that the person supplied was younger than 18 years.
 
 (4) It is not a defence to a charge in respect of a contravention of subsection (1)—
 
@@ -1417,6 +1421,7 @@ Every person who offers a tobacco product or herbal smoking product for sale (by
 <details><summary>Amendment history</summary>
 
 - Section 30AA: inserted, on 11 December 2003, by [section 21](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235572) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 30AA(3): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
 
@@ -1766,7 +1771,7 @@ commits an offence and is liable to a fine not exceeding $10,000.
 
 (3) It is a defence to a charge in respect of a contravention of subsection (1) if the person charged proves that the contravention occurred without his or her knowledge and that he or she took reasonable precautions and exercised due diligence to prevent the contravention of that subsection.
 
-(4) For the purposes of subsection (3), a person charged in respect of a contravention of subsection (1) who proves that he or she sighted an evidence of age document (within the meaning of [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989) of the person to whom the product concerned was sold, indicating that the person was of or over the age of 18 years, proves that the contravention occurred without his or her knowledge and that he or she took reasonable precautions and exercised due diligence to prevent the contravention of that subsection.
+(4) For the purposes of subsection (3), a person charged in respect of a contravention of subsection (1) who proves that he or she sighted an evidence of age document of the person to whom the product concerned was sold, indicating that the person was of or over the age of 18 years, proves that the contravention occurred without his or her knowledge and that he or she took reasonable precautions and exercised due diligence to prevent the contravention of that subsection.
 
 (5) Subsection (4) does not affect the generality of subsection (3).
 
@@ -1778,6 +1783,7 @@ commits an offence and is liable to a fine not exceeding $10,000.
 <details><summary>Amendment history</summary>
 
 - Section 36A: inserted, on 11 December 2003, by [section 27](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235590) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 36A(4): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
 
@@ -2618,6 +2624,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Corrections Amendment Act 2013 (2013 No 5): [section 48](../2013/5-corrections-amendment-act-2013.md#DLM5016205)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md)
 
