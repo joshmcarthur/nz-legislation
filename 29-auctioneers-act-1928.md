@@ -9,19 +9,23 @@ assent: "1928-10-09"
 
 # Auctioneers Act 1928
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/29-auctioneers-act-1928.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1928/29-auctioneers-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/29/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/29-auctioneers-act-1928.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1928/29-auctioneers-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/29/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 9 October 1928
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by the Ministry of Consumer Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Auctioneers Act 1928: repealed, on 18 December 2013, by [section 28(1)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
+
+</details>
 
 An Act to make better provisions with respect to the licensing of and the conduct of business by auctioneers
 
@@ -83,13 +87,13 @@ In this Act, if not inconsistent with the context,—
 
 No licence shall be issued under this Act to—
 
-- (a) the holder of an on-licence under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md):
+- (a) the holder of an on-licence under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302):
 - (b) *\[Repealed\]*
 - (c) a bankrupt who has not obtained his order of discharge, or whose order of discharge is suspended for a term not yet expired or is subject to conditions not yet fulfilled.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(a): amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
+- Section 4(a): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 4(a): amended, on 1 April 1990, pursuant to [section 231(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
 - Section 4(b): repealed, on 1 April 2005, by [section 89](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677) of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
 
@@ -750,17 +754,19 @@ Signed, sealed, and delivered, etc.
 
 ### 1 General
 
-This is an eprint of the Auctioneers Act 1928. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Auctioneers Act 1928 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Auctioneers Act 2013 (2013 No 148): [section 28(1)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
 [Auctioneers Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/26-auctioneers-amendment-act-2013.md) (2013 No 26)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
