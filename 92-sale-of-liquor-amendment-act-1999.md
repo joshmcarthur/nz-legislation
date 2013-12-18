@@ -9,9 +9,21 @@ assent: "1999-08-31"
 
 # Sale of Liquor Amendment Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/92/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/92/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 December 2013
 
 **Assent:** 31 August 1999
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Sale of Liquor Amendment Act 1999: repealed, on 18 December 2013, pursuant to [section 418(3)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 An Act to amend the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
 
@@ -23,31 +35,31 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Sale of Liquor Amendment Act 1999, and is part of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (“the principal Act”).
 
-(2) The following provisions in Part [1](#DLM32610) come into force on the day after the date on which this Act receives the Royal assent:
+(2) The following provisions in [Part 1](#DLM32610) come into force on the day after the date on which this Act receives the Royal assent:
 
-- (a) Section [3](#DLM32616):
-- (b) Section [114](#DLM33163).
+- (a) [Section 3](#DLM32616):
+- (b) [Section 114](#DLM33163).
 
-(3) The following provisions in Part [1](#DLM32610) come into force on 1 December 1999:
+(3) The following provisions in [Part 1](#DLM32610) come into force on 1 December 1999:
 
-- (a) Section [2(2) to (5)](#DLM32611):
-- (b) Section [5](#DLM32622):
-- (c) Section [13(1)](#DLM32635):
-- (d) Section [30(1)](#DLM32655) and [(2)](#DLM32655):
-- (e) Section [62](#DLM32693):
-- (f) Sections [75](#DLM33109) and [76](#DLM33110):
-- (g) Sections [78 to 106](#DLM33113):
-- (h) Sections [110](#DLM33158) and [111](#DLM33159):
-- (i) Section [117](#DLM33166):
-- (j) So much of Schedule [2](#DLM33199) as relates to the [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347).
+- (a) [Section 2(2) to (5)](#DLM32611):
+- (b) [Section 5](#DLM32622):
+- (c) [Section 13(1)](#DLM32635):
+- (d) [Section 30(1)](#DLM32655) and [(2)](#DLM32655):
+- (e) [Section 62](#DLM32693):
+- (f) [Sections 75](#DLM33109) and [76](#DLM33110):
+- (g) [Sections 78 to 106](#DLM33113):
+- (h) [Sections 110](#DLM33158) and [111](#DLM33159):
+- (i) [Section 117](#DLM33166):
+- (j) So much of [Schedule 2](#DLM33199) as relates to the [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347).
 
-(4) The rest of the provisions in Part [1](#DLM32610) come into force on 1 April 2000.
+(4) The rest of the provisions in [Part 1](#DLM32610) come into force on 1 April 2000.
 
-(5) Part [2](#DLM33169) (except section [123](#DLM33177)) comes into force on a date to be appointed by the Governor-General by Order in Council.
+(5) [Part 2](#DLM33169) (except [section 123](#DLM33177)) comes into force on a date to be appointed by the Governor-General by Order in Council.
 
-(6) The date appointed under subsection [(5)](#DLM32609) must not be a date earlier than 1 December 2002.
+(6) The date appointed under subsection (5) must not be a date earlier than 1 December 2002.
 
-(7) Parts [3](#DLM33179), [4](#DLM33181), and [5](#DLM33184) come into force on the day after the date on which this Act receives the Royal assent.
+(7) [Parts 3](#DLM33179), [4](#DLM33181), and [5](#DLM33184) come into force on the day after the date on which this Act receives the Royal assent.
 
 <a id="DLM32610"></a>
 
@@ -538,7 +550,7 @@ Section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 6 April 2004, by section [16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Subsection (1) was repealed, as from 6 April 2004, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) Sale of Liquor Amendment Act 2004 (2004 No 21).
 
 </details>
 
@@ -1189,7 +1201,7 @@ Section [159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM33129"></a>
 
-#### 91 New sections [162A to 162D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) inserted
+#### 91 New sections 162A to 162D inserted
 
 The principal Act is amended by inserting, after section [162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), the following sections:
 
@@ -1567,7 +1579,7 @@ The principal Act is amended by repealing section [121(1)](https://github.com/jo
 
 <details><summary>Amendment history</summary>
 
-- Section 123 was repealed, as from 6 April 2004, by section [27(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 123 was repealed, as from 6 April 2004, by [section 27(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) Sale of Liquor Amendment Act 2004 (2004 No 21).
 
 </details>
 
@@ -1583,15 +1595,15 @@ The principal Act is amended by repealing section [121(1)](https://github.com/jo
 
 (1) Every off-licence granted before the commencement of this Part that contains a condition or statement that appears or is intended to permit the sale or delivery of liquor during the period from midnight on a Saturday to 3 am on a Sunday or during a part of that period must be treated as permitting and as having always permitted the sale or delivery of liquor during that period or during that part of that period, as the case may be.
 
-(2) Subsection [(1)](#DLM33180) does not apply in respect of any Easter Sunday or Anzac Day (where that day falls on a Sunday) occurring after this part comes into force.
+(2) Subsection (1) does not apply in respect of any Easter Sunday or Anzac Day (where that day falls on a Sunday) occurring after this part comes into force.
 
 <a id="DLM33181"></a>
 
-## Part 4 Amendment to [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+## Part 4 Amendment to Privacy Act 1993
 
 <a id="DLM33182"></a>
 
-#### 125 Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) amended
+#### 125 Schedule 2 of Privacy Act 1993 amended
 
 Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by inserting, in Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), after the item relating to the Motor Vehicle Securities Act 1989, the following item:
 
@@ -1603,11 +1615,11 @@ Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 <a id="DLM33184"></a>
 
-## Part 5 Amendment to [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347)
+## Part 5 Amendment to Summary Offences Act 1981
 
 <a id="DLM33185"></a>
 
-#### 126 [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347) amended
+#### 126 Summary Offences Act 1981 amended
 
 The [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347) is amended by inserting, after section [38](../1981/113-summary-offences-act-1981.md#DLM53710), the following heading and sections:
 
@@ -1671,8 +1683,8 @@ Section [118](#DLM33167)
 
 <details><summary>Amendment history</summary>
 
-- The item relating to the Building Act 1991 was substituted, as from 31 August 1999, by section [28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) Sale of Liquor Amendment Act 2004 (2004 No 21).
-- The item relating to the Company Law Reform (Transitional Previsions) Act 1994 was inserted, as from 31 August 1999, by section [28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- The item relating to the Building Act 1991 was substituted, as from 31 August 1999, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- The item relating to the Company Law Reform (Transitional Previsions) Act 1994 was inserted, as from 31 August 1999, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) Sale of Liquor Amendment Act 2004 (2004 No 21).
 
 </details>
 
@@ -1684,6 +1696,20 @@ Section [119](#DLM33168)
 
 | Enactment | Amendment |
 | --- | --- |
-| 1981, No 113—The [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347) (RS Vol 28, p 887) | By omitting from section [38(3)](../1981/113-summary-offences-act-1981.md#DLM53710)—<br>- (a) The expression “20”, and substituting the expression “18”; and<br>- (b) The words “spouse (being an adult) or by his parent or guardian or any other person (being an adult) acting in the place of his parent”, and substituting the words “or her parent or legal guardian”. |
+| 1981, No 113—The [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347) (RS Vol 28, p 887) | By omitting from [section 38(3)](../1981/113-summary-offences-act-1981.md#DLM53710)—<br>- (a) The expression “20”, and substituting the expression “18”; and<br>- (b) The words “spouse (being an adult) or by his parent or guardian or any other person (being an adult) acting in the place of his parent”, and substituting the words “or her parent or legal guardian”. |
 | 1981, No 125—The Wine Makers Act 1981 | By repealing the definition of the term **chartered club** in section 2. |
-| 1990, No 98—The [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (RS Vol 32, p 1) | By omitting from section [96(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “20” in each place where it occurs, and substituting in each case the expression “18”. |
+| 1990, No 98—The [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (RS Vol 32, p 1) | By omitting from [section 96(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) the expression “20” in each place where it occurs, and substituting in each case the expression “18”. |
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Sale of Liquor Amendment Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 418(3)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985)
