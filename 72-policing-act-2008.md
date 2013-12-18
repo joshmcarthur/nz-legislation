@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 16 September 2008
 
@@ -804,9 +804,15 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 
 (5) Property (whether perishable or not) that has no monetary value, or only negligible monetary value, may be destroyed.
 
-(6) The Commissioner may, if he or she thinks fit, appoint any person, whether or not the holder of any licence required to conduct an auction under the Auctioneers Act 1928, to conduct an auction under this section.
+(6) *\[Repealed\]*
 
 1958 No 109 [s 59(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 41(6): repealed, on 18 December 2013, by [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557) of the Auctioneers Act 2013 (2013 No 148).
+
+</details>
 
 <a id="DLM1102242"></a>
 
@@ -857,7 +863,7 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 - (a) the Court trying it must enter a verdict for the Police employee concerned; and
 - (b) the employee may recover his or her costs.
 
-(4) In this section, **court process** includes a computer printout to which section 88AA or [98](../1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957 applies.
+(4) In this section, **court process** includes a computer printout to which [section 88AA](../1957/87-summary-proceedings-act-1957.md#DLM4290126) or [98](../1957/87-summary-proceedings-act-1957.md#DLM312558) of the Summary Proceedings Act 1957 applies.
 
 1958 No 109 [s 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
 
@@ -874,9 +880,15 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 A Police employee who is to appear (otherwise than as a witness) in the execution of his or her duty may appear by another Police employee in any proceedings—
 
 - (a) in a District Court; or
-- (b) before the Liquor Licensing Authority, a District Licensing Agency, or any other Commission, Inquiry, Board, or Tribunal.
+- (b) before the Alcohol Regulatory and Licensing Authority, a licensing committee, or any other Commission, Inquiry, Board, or Tribunal.
 
 1958 No 109 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 45(b): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 <a id="DLM1102248"></a>
 
@@ -1719,7 +1731,7 @@ In any proceedings,—
 
 #### 100 Scope of review by State Services Commissioner
 
-If the State Services Commissioner is directed or requested under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 to carry out, under [section 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)of that Act, a review of the performance of the Police, that review may relate only to the matters referred to in [section 16(1)](#DLM1102195).
+If the State Services Commissioner is directed or requested under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 to carry out, under [section 6(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act, a review of the performance of the Police, that review may relate only to the matters referred to in [section 16(1)](#DLM1102195).
 
 <a id="DLM1102339"></a>
 
@@ -3192,7 +3204,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Auctioneers Act 2013 (2013 No 148): [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557)
+
 [Policing (Constable’s Oaths Validation) Amendment Act 2013](../2013/90-policing-constables-oaths-validation-amendment-act-2013.md#DLM5641901) (2013 No 90)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
