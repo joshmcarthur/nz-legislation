@@ -9,9 +9,9 @@ assent: "1967-10-26"
 
 # Trustee Companies Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 26 October 1967
 
@@ -550,12 +550,13 @@ provided that no regard shall be had to this subsection in determining whether a
 
 #### 27 Sale of goods by auction
 
-Where any trustee company is realising the goods, chattels, and effects of any estate administered by it, and those goods, chattels, and effects are not in the opinion of the company of greater value than $5,000, or such higher amount as is prescribed by regulations, and are situated at a distance of more than 10 miles from the usual place of business of a licensed auctioneer, those goods, chattels, and effects may be offered for sale by auction by some person to be appointed by the company; and that person, for the purpose of the sale, shall not require to take out an auctioneer's licence.
+Where any trustee company is realising the goods, chattels, and effects of any estate administered by it, and those goods, chattels, and effects are not in the opinion of the company of greater value than $5,000, or such higher amount as is prescribed by regulations, and are situated at a distance of more than 10 miles from the usual place of business of a registered auctioneer, those goods, chattels, and effects may be offered for sale by auction by some person to be appointed by the company; and that person, for the purpose of the sale, shall not be required to be a registered auctioneer.
 
 1957 No 36 s 102
 
 <details><summary>Amendment history</summary>
 
+- Section 27: amended, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
 - Section 27: amended, on 27 November 2002, by [section 4](../2002/48-trustee-companies-amendment-act-2002.md#DLM164225) of the Trustee Companies Amendment Act 2002 (2002 No 48).
 
 </details>
@@ -1221,6 +1222,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
