@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 25 October 1956
 
@@ -4590,13 +4590,14 @@ If the death of any person is suspected to have been due to a notifiable disease
 
 (3) For the purposes of this section, the expression **public place** has the same meaning as in [section 2](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981.
 
-(4) For the purposes of this section, the keeper of a lodginghouse or boardinghouse or the licensee or person charged with the management of any premises licensed or deemed to be licensed under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) shall be deemed to let part of a house for hire to any person admitted as a guest or lodger to the lodginghouse or boardinghouse or premises.
+(4) For the purposes of this section, the keeper of a lodginghouse or boardinghouse or the licensee or person charged with the management of any premises licensed or deemed to be licensed under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) shall be deemed to let part of a house for hire to any person admitted as a guest or lodger to the lodginghouse or boardinghouse or premises.
 
 1920 No 45 ss 85(1)(a)–(c), (3), 86
 
 <details><summary>Amendment history</summary>
 
 - Section 80(3): amended, on 1 February 1982, pursuant to [section 51(3)](../1981/113-summary-offences-act-1981.md#DLM53759) of the Summary Offences Act 1981 (1981 No 113).
+- Section 80(4): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 80(4): amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
 
 </details>
@@ -8286,6 +8287,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Infectious and Notifiable Diseases Order 2013](../../../secondary-legislation/pco-drafted/2013/355-infectious-and-notifiable-diseases-order-2013.md#DLM5553700) (SR 2013/355)
 
 Education Amendment Act 2013 (2013 No 34): [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
