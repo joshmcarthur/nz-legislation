@@ -10,7 +10,9 @@ gazetted: "2013-02-28"
 
 # War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/30/en/2013-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/30-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/30/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 December 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 25th day of February 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the New Zealand Defence Force.
 
 Pursuant to [sections 74C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) and [75C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -37,6 +45,12 @@ This order is the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowa
 (1) This order (except [clause 5](#DLM5031802) and [Schedule 2](#DLM5031804)) comes into force on 1 April 2013.
 
 (2) [Clause 5](#DLM5031802) and [Schedule 2](#DLM5031804) come into force immediately after the commencement of the rest of this order.
+
+<details><summary>Amendment history</summary>
+
+- Order: validated and confirmed, on 18 December 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/142-subordinate-legislation-confirmation-and-validation-act-2013.md) of the Subordinate Legislation (Confirmation and Validation) Act 2013 (2013 No 142).
+
+</details>
 
 <a id="DLM5031837"></a>
 
@@ -152,8 +166,24 @@ First, *[clause 4](#DLM5031815)* and *[Schedule 1](#DLM5031817)* increase the fo
 
 Secondly, *[clause 5](#DLM5031802)* and *[Schedule 2](#DLM5031804)* make some additional increases to figures already increased by *[clause 4](#DLM5031815)* and *[Schedule 1](#DLM5031817)* in order to honour the Government's commitments in relation to the level of veterans' pensions.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 February 2013.
 
-This order is administered by the New Zealand Defence Force.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Subordinate Legislation (Confirmation and Validation) Act 2013 (2013 No 142): [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/142-subordinate-legislation-confirmation-and-validation-act-2013.md)
