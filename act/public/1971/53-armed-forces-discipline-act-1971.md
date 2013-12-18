@@ -2,16 +2,16 @@
 title: "Armed Forces Discipline Act 1971"
 work: "act/public/1971/53"
 number: "1971 No 53"
-assent: "1971-11-12"
+assent: "1971-11-11"
 ---
 
 <a id="DLM401062"></a>
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 12 November 1971
 
@@ -72,6 +72,8 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - (e) any fuel used for the propulsion of aircraft and any material used as a lubricant for aircraft or aircraft material
 
 **airman** has the meaning assigned to that term by [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
+
+**alcohol** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
 **Allied force** means a force or part of a force of another country acting in co-operation with a part of the Armed Forces
 
@@ -186,7 +188,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **member of the Court Martial** means a Judge or a military member
 
-**military member**, in relation to the Court Martial, means an officer or a warrant officer who is assigned by the Registrar of the Court Martial to be a member of that Court
+**military member**, in relation to the Court Martial, means an officer or a warrant officer who is assigned by the Registrar of the Court Martial to be a member of that court
 
 **military tribunal** means any of the following:
 
@@ -325,6 +327,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **Air Force base**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) **aircraft**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) **airman**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
+- Section 2(1) **alcohol**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) **Army**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) **Army camp**: amended, on 28 July 1997, by [section 4](../1997/34-armed-forces-discipline-amendment-act-1997.md#DLM409940) of the Armed Forces Discipline Amendment Act 1997 (1997 No 34).
 - Section 2(1) **Authority**: inserted, on 1 July 2009, by [section 4(13)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -917,7 +920,7 @@ he shall not subsequently be charged before a civil court with having committed 
 (5) For the purposes of this section,—
 
 - (a) a reference to an offence that is substantially the same as another offence is a reference to an offence of which the accused could have been convicted, under this Act or otherwise, on the same facts:
-- (b) a reference to a person having been convicted by the Court Martial includes a reference to a person in respect of whom that Court found the charge proved but did not convict him or her:
+- (b) a reference to a person having been convicted by the Court Martial includes a reference to a person in respect of whom that court found the charge proved but did not convict him or her:
 - (c) a reference to a person having been convicted by a competent court of ordinary criminal jurisdiction or by a court-martial or other military tribunal of the armed forces of another State includes a reference to a person in respect of whom that court, court-martial, or tribunal found the charge proved but did not convict him or her:
 - (d) a person must not be considered to have had an offence taken into consideration if the sentence passed on him or her is subsequently quashed, or if the decision to take the offence into consideration has been annulled by an appellate court:
 - (e) a person is deemed to have been found guilty of an offence by a disciplinary officer even if the finding made by that officer has been quashed or the punishment imposed and any order made by the officer was quashed or varied on appeal.
@@ -1464,7 +1467,13 @@ Army Act 1955 s 41 (UK); Air Force Act 1955 s 41 (UK)
 
 1950 No 39 s 38(a)–(c); 1950 No 40 s 38(a)–(c); Army Act 1955 s 42 (UK); Air Force Act 1955 s 42 (UK); Naval Discipline Act 1957 s 27 (UK)
 
-### Offences involving alcoholic liquor and drugs
+### Offences involving alcohol and drugs
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 <a id="DLM402734"></a>
 
@@ -1481,17 +1490,20 @@ Army Act 1955 s 41 (UK); Air Force Act 1955 s 41 (UK)
 
 <a id="DLM402735"></a>
 
-#### 52 Being in possession of alcoholic liquor in a ship, establishment, camp, or base
+#### 52 Being in possession of alcohol in a ship, establishment, camp, or base
 
-(1) Every person subject to this Act commits an offence, and is liable to imprisonment for a term not exceeding 6 months, who, knowingly and without authority, is in possession of alcoholic liquor within the bounds of any naval ship or defence area, or any other place where members of the Armed Forces are quartered, stationed, or serving, or are undergoing exercises or training.
+(1) Every person subject to this Act commits an offence, and is liable to imprisonment for a term not exceeding 6 months, who, knowingly and without authority, is in possession of alcohol within the bounds of any naval ship or defence area, or any other place where members of the Armed Forces are quartered, stationed, or serving, or are undergoing exercises or training.
 
-(2) Where any person is convicted of an offence under subsection (1), the liquor in respect of which the offence was committed, together with the receptacles containing it, shall be forfeited to the Crown, and may be disposed of by public auction or private contract as the Chief of Defence Force directs, and the proceeds of the sale shall be paid into an appropriate bank account in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+(2) Where any person is convicted of an offence under subsection (1), the alcohol in respect of which the offence was committed, together with the receptacles containing it, shall be forfeited to the Crown, and may be disposed of by public auction or private contract as the Chief of Defence Force directs, and the proceeds of the sale shall be paid into an appropriate bank account in accordance with the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
 
 1950 No 39 s 40; 1950 No 40 s 40
 
 <details><summary>Amendment history</summary>
 
+- Section 52(1) heading: amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 52(1): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 52(1): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+- Section 52(2): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 52(2): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 
 </details>
@@ -1787,7 +1799,7 @@ without lawful excuse, fails to carry out his duty as soon as practicable after 
 
 (2) A person who commits an offence under subsection (1) is liable to imprisonment for a term not exceeding 6 months.
 
-(3) Despite subsection (2), if a person commits an offence against subsection (1)(e) to (i) in relation to the Court Martial, that Court may, by order of the Judge, sentence the person for the offence,—
+(3) Despite subsection (2), if a person commits an offence against subsection (1)(e) to (i) in relation to the Court Martial, that court may, by order of the Judge, sentence the person for the offence,—
 
 - (a) in the case of a convicted member of the Armed Forces,—
   - (i) to imprisonment for a term not exceeding 21 days; or
@@ -2635,7 +2647,7 @@ The powers conferred on commanding officers by [sections 95](#DLM403066) and [96
 (1) Where any property is taken from the possession of any person as the result of a search carried out under this Part, the following provisions shall apply:
 
 - (a) if the property is not required as evidence in proceedings in respect of an offence against this Act, or if the Court Martial or, as the case may be, a disciplinary officer finds that the property was not used in the commission of any such offence, it shall be returned to the person from whose possession it was taken or to such other person as may lawfully be entitled to it:
-- (b) subject to [section 87](#DLM403024) and except as provided in [section 52](#DLM402735), any property found by the Court Martial or, as the case may be, a disciplinary officer to be used in the commission of an offence against this Act and appearing to that Court or officer to belong to the offender or to be in his possession with the consent of its owner shall, if the Court or officer so directs, be forfeited to the Crown; and in that event the Chief of Defence Force shall cause the property to be sold either by public auction or private contract, and, on the completion of any such sale, shall cause the proceeds of the sale to be paid into a Crown Bank Account:
+- (b) subject to [section 87](#DLM403024) and except as provided in [section 52](#DLM402735), any property found by the Court Martial or, as the case may be, a disciplinary officer to be used in the commission of an offence against this Act and appearing to that court or officer to belong to the offender or to be in his possession with the consent of its owner shall, if the Court or officer so directs, be forfeited to the Crown; and in that event the Chief of Defence Force shall cause the property to be sold either by public auction or private contract, and, on the completion of any such sale, shall cause the proceeds of the sale to be paid into a Crown Bank Account:
 
 provided that if it would, apart from this section, be unlawful to sell the property, or if it appears to the Chief of Defence Force that the property has no value, he shall cause it to be destroyed or to be otherwise disposed of in such manner as he thinks fit.
 
@@ -2946,7 +2958,7 @@ The Director of Military Prosecutions must, not later than 30 June in each year,
 
 (3) The power of the Director of Military Prosecutions to delegate under this section does not limit any power of delegation conferred on the Director by any other Act or prevent the Director delegating to any other person, under that power, any of the functions, duties, and powers of the Director under this Act.
 
-(4) Every person who appears to he acting under a delegation under this section is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+(4) Every person who appears to be acting under a delegation under this section is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
 
 (5) A delegation under this section does not—
 
@@ -5493,7 +5505,7 @@ A person who is not subject to this Act commits a contempt of a military tribuna
 - (a) any conduct of counsel that would be liable to censure or would constitute contempt of court if it took place before the High Court is similarly liable to censure by the military tribunal or court of inquiry or, as the case may be, similarly constitutes contempt of the military tribunal or court of inquiry:
 - (b) the rules of procedure and any rules prescribed for the guidance of counsel appearing before the military tribunal or court of inquiry are binding on counsel:
 - (c) counsel—
-  - (i) is guilty of professional misconduct if lie or she disobeys any of those rules; and
+  - (i) is guilty of professional misconduct if he or she disobeys any of those rules; and
   - (ii) commits a contempt of the military tribunal or court of inquiry if he or she perseveres in the disobedience:
 - (d) if counsel is alleged to have committed conduct liable to censure, or a contempt of the military tribunal or court of inquiry, he or she may be dealt with in the same manner as a person who is alleged to have committed a contempt of the military tribunal or court of inquiry under [section 150E](#DLM2098922).
 
@@ -5983,7 +5995,7 @@ provided that a service detainee who has once been transferred to a detention qu
 
 <a id="DLM403817"></a>
 
-#### 169 Committal, removal, release, etc, of servicemen serving imprisonment or detention
+#### 169 Committal, removal, release, etc, of members of the Armed Forces serving imprisonment or detention
 
 (1) An order of a competent service authority shall be sufficient authority for the committal—
 
@@ -6013,6 +6025,7 @@ provided that a service detainee who has once been transferred to a detention qu
 
 <details><summary>Amendment history</summary>
 
+- Section 169 heading: amended, on 1 April 1990, pursuant to [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 169(1): substituted, on 1 December 1983, by section 14 of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
 - Section 169(1)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 169(2): amended, on 1 July 2009, by [section 46(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034296) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -6024,7 +6037,7 @@ provided that a service detainee who has once been transferred to a detention qu
 - Section 169(4): amended, on 1 July 2009, by [section 46(2)(a)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034296) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 169(4): amended, on 1 July 2009, by [section 46(2)(b)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034296) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 169(4): amended, on 1 July 2009, by [section 46(2)(c)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034296) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Seciton 169(4): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+- Section 169(4): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 
 </details>
 
@@ -6135,7 +6148,7 @@ provided that, if the term of his sentence exceeds 12 months, he shall be transf
 
 <a id="DLM403833"></a>
 
-#### 174 Interim custody of serviceman serving imprisonment or detention
+#### 174 Interim custody of member of Armed Forces serving imprisonment or detention
 
 A service prisoner or a service detainee may, until he is delivered to the prison or service penal establishment in which he is to serve his sentence, be kept (whether in New Zealand or elsewhere) in service custody or in civil custody, or partly in service custody and partly in civil custody, and may, by order of a competent service authority, from time to time be transferred from service custody to civil custody, or from civil custody to service custody, as the occasion requires.
 
@@ -6143,6 +6156,7 @@ A service prisoner or a service detainee may, until he is delivered to the priso
 
 <details><summary>Amendment history</summary>
 
+- Section 174 heading: amended, on 1 April 1990, pursuant to [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 174: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
@@ -7464,7 +7478,7 @@ Naval Discipline Act 1957 s 131 (UK)
 
 </details>
 
-### Regulations and Defence Council Orders
+### Regulations and Defence Force Orders
 
 <a id="DLM404217"></a>
 
@@ -8122,6 +8136,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Armed Forces Discipline Amendment Act](../2013/108-armed-forces-discipline-amendment-act-2013.md#DLM5619802) 2013 (2013 No 108)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Criminal Procedure Act 2011 (2011 No 81): [sections 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810), [413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
