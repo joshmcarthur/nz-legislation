@@ -9,17 +9,17 @@ assent: "1981-10-23"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 23 October 1981
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -49,7 +49,7 @@ An Act to reform and restate the law relating to summary offences, and to replac
 
 **crime involving dishonesty** has the meaning given to it in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
 
-**intoxicating liquor** means any spirits, wine, ale, beer, porter, stout, cider, or perry, or any other fermented, distilled, or spirituous liquor, which on analysis is found to contain more than 2 parts percent of proof spirit
+**intoxicating liquor** means alcohol within the meaning of [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
 **is liable** means is liable on conviction
 
@@ -98,6 +98,7 @@ An Act to reform and restate the law relating to summary offences, and to replac
 - Section 2(1) **crime**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **crime involving dishonesty**: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **crime involving violence**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) **intoxicating liquor**: replaced, on 18 December 2013, by [section 4](../2012/122-summary-offences-alcohol-reform-amendment-act-2012.md#DLM4925808) of the Summary Offences (Alcohol Reform) Amendment Act 2012 (2012 No 122).
 - Section 2(1) **is liable**: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **offence involving violence**: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1068,7 +1069,7 @@ Every person is liable to a fine not exceeding $200 who, in any public place, un
 
 (2) For the purposes of subsection (1), if any aircraft, hovercraft, ship or ferry or other vessel, train, or vehicle carries any passengers while under charter it shall be deemed to be carrying those passengers for reward.
 
-(3) Without limiting subsection (1), every person under the age of 18 years commits an offence and is liable to a fine not exceeding $300 who, in any public place and while not accompanied by his or her parent or legal guardian,—
+(3) Without limiting subsection (1), every person under the age of 18 years commits an offence and is liable to a fine not exceeding $300 who, in any public place (or in a vehicle in any public place) and while not accompanied by his or her parent or legal guardian,—
 
 - (a) drinks any intoxicating liquor; or
 - (b) has in his possession or under his control any intoxicating liquor for consumption there.
@@ -1080,6 +1081,7 @@ Every person is liable to a fine not exceeding $200 who, in any public place, un
 <details><summary>Amendment history</summary>
 
 - Section 38(1): amended, on 12 March 1987, by section 2 of the Summary Offences Amendment Act 1987 (1987 No 2).
+- Section 38(3): amended, on 18 December 2013, by [section 5](../2012/122-summary-offences-alcohol-reform-amendment-act-2012.md#DLM4925811) of the Summary Offences (Alcohol Reform) Amendment Act 2012 (2012 No 122).
 - Section 38(3): amended, on 1 December 1999, by [section 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 - Section 38(3): amended, on 12 March 1987, by section 2 of the Summary Offences Amendment Act 1987 (1987 No 2).
 - Section 38(4): substituted, on 1 April 1990, by [section 230(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
@@ -1274,21 +1276,42 @@ Where the commission of an offence against [section 3](#DLM53398) is not proved,
 
 </details>
 
-<a id="DLM53738"></a>
+<a id="DLM5847811"></a>
 
-#### 45 Seizure and forfeiture
+#### 44A Seizure and forfeiture of burglary instruments
 
-(1) Any constable may seize and remove any intoxicating liquor which there is reasonable ground to suppose is intended for consumption in contravention of subsection (1) or subsection (3) of [section 38](#DLM53710), and the vessels containing the liquor.
+If a person is found guilty of an offence against [section 14](#DLM53549), the court—
 
-(2) On the conviction of any person of an offence against either of those provisions, any liquor or vessels so seized shall become forfeited to the Crown.
-
-(3) If any person is convicted of an offence against [section 14](#DLM53549), the court may, if it thinks fit, order the instrument or instruments to be forfeited to the Crown or disposed of as the court directs at the expense of the convicted person, and may order the person to pay any reasonable cost incurred by the Commissioner of Police in retaining the instrument or instruments.
-
-1927 No 35 ss 3E(3), (4), 52(2); 1960 No 119 s 3(1)
+- (a) may order the instrument or instruments concerned to be forfeited to the Crown, or disposed of as the court directs at the expense of the person convicted; and
+- (b) may also order the person to pay any reasonable costs incurred by the Commissioner of Police in holding the instrument or instruments.
 
 <details><summary>Amendment history</summary>
 
-- Section 45(3): substituted, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 44A: inserted, on 18 December 2013, by [section 6](../2012/122-summary-offences-alcohol-reform-amendment-act-2012.md#DLM4925812) of the Summary Offences (Alcohol Reform) Amendment Act 2012 (2012 No 122).
+
+</details>
+
+<a id="DLM53738"></a>
+
+#### 45 Seizure and forfeiture of alcohol
+
+(1) A constable who believes on reasonable grounds that any intoxicating liquor is intended for consumption in contravention of [section 38](#DLM53710) may seize and remove it and the vessels containing it.
+
+(2) On a person's being found guilty of an offence against [section 38](#DLM53710) in respect of any intoxicating liquor seized, the intoxicating liquor and the vessels containing it are forfeit to the Crown.
+
+(3) Intoxicating liquor and the vessels containing it are forfeit to the Crown if—
+
+- (a) it is seized by the Police from a person under the age of 18 years who is issued with an infringement notice in respect of an offence against [section 38(3)](#DLM53710) alleged to have been committed by the young person's drinking it, or having it in his or her possession or control, in a public place; and
+- (b) the infringement fee is later paid.
+
+(4) If a person is acquitted of an offence against [section 38](#DLM53710), intoxicating liquor seized under that section in relation to the offence—
+
+- (a) may be collected from the relevant Police station within 28 days of the acquittal by or on behalf of the person or, if the person is under the age of 18 years, by his or her parent or guardian; and
+- (b) if not collected within that time, may be disposed of in any manner the Commissioner of Police directs.
+
+<details><summary>Amendment history</summary>
+
+- Section 45: replaced, on 18 December 2013, by [section 6](../2012/122-summary-offences-alcohol-reform-amendment-act-2012.md#DLM4925812) of the Summary Offences (Alcohol Reform) Amendment Act 2012 (2012 No 122).
 
 </details>
 
@@ -1637,52 +1660,25 @@ This Act amends the Crimes Act 1961.
 
 (2) Section 414 of the principal Act has effect (with any necessary modifications) if the date on which the offence was committed cannot be established with sufficient certainty.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Summary Offences Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Summary Offences Act 1981 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 [Summary Offences Amendment Act 2013](../2013/33-summary-offences-amendment-act-2013.md#DLM5189129) (2013 No 33)
+
+[Summary Offences (Alcohol Reform) Amendment Act 2012](../2012/122-summary-offences-alcohol-reform-amendment-act-2012.md#DLM4925804) (2012 No 122)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
