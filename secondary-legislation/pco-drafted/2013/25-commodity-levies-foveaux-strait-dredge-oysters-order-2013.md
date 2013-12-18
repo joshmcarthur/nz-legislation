@@ -10,7 +10,9 @@ gazetted: "2013-02-28"
 
 # Commodity Levies (Foveaux Strait Dredge Oysters) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/25-commodity-levies-foveaux-strait-dredge-oysters-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/25-commodity-levies-foveaux-strait-dredge-oysters-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/25-commodity-levies-foveaux-strait-dredge-oysters-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/25/en/2013-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/25-commodity-levies-foveaux-strait-dredge-oysters-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/25-commodity-levies-foveaux-strait-dredge-oysters-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/25-commodity-levies-foveaux-strait-dredge-oysters-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/25/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 December 2013
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 25th day of February 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for Primary Industries.
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990 (as applied by [section 305](../../../act/public/1996/88-fisheries-act-1996.md#DLM399938) of the Fisheries Act 1996), His Excellency the Governor-General makes the following order, acting—
 
@@ -39,11 +47,17 @@ This order is the Commodity Levies (Foveaux Strait Dredge Oysters) Order 2013.
 
 This order comes into force on 1 April 2013.
 
-2019-02-26
+2019-02-25
 
 [Commodity Levies (Foveaux Strait Dredge Oysters) Order 2013](#DLM5027531)
 
 See Explanatory Note for date of expiry if not already expired or revoked
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 18 December 2013, by [section 9(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/142-subordinate-legislation-confirmation-and-validation-act-2013.md) of the Subordinate Legislation (Confirmation and Validation) Act 2013 (2013 No 142).
+
+</details>
 
 <a id="DLM5027537"></a>
 
@@ -414,8 +428,24 @@ This order, which comes into force on 1 April 2013, imposes a levy on Foveaux St
 
 Under [section 12](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227337) of the Commodity Levies Act 1990, this order will be deemed to be revoked at the close of 30 June 2014 unless it is confirmed by an Act of Parliament passed on or before that date. If the order is confirmed, it will be deemed to be revoked 6 years after it is made, by virtue of [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990, unless the order is earlier revoked or extended.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 February 2013.
 
-This order is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Commodity Levies (Foveaux Strait Dredge Oysters) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Subordinate Legislation (Confirmation and Validation) Act 2013 (2013 No 142): [section 9(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/142-subordinate-legislation-confirmation-and-validation-act-2013.md)
