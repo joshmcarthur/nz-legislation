@@ -9,21 +9,25 @@ assent: "1987-03-16"
 
 # Weights and Measures Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 16 March 1987
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
-An Act to consolidate and amend the law relating to weights and measures
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 18 December 2013, by section 4 of the Weights and Measures Amendment Act 2013 (2013 No 145).
+
+</details>
 
 <a id="DLM102246"></a>
 
@@ -32,6 +36,27 @@ An Act to consolidate and amend the law relating to weights and measures
 (1) This Act may be cited as the Weights and Measures Act 1987.
 
 (2) Subject to [sections 17(2)](#DLM102576) and [18(4)](#DLM102577), this Act shall come into force on 1 April 1987.
+
+<a id="DLM5859602"></a>
+
+#### 1A Purpose
+
+(1) The purpose of this Act is to contribute to a trading environment in which—
+
+- (a) the interests of consumers are protected; and
+- (b) businesses compete effectively; and
+- (c) consumers and businesses participate confidently.
+
+(2) To this end, the Act—
+
+- (a) establishes a system of weights and measures to be used for trade; and
+- (b) regulates the use of weights and measures for trade.
+
+<details><summary>Amendment history</summary>
+
+- Section 1A: inserted, on 18 December 2013, by [section 5](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788008) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+
+</details>
 
 <a id="DLM102247"></a>
 
@@ -59,8 +84,6 @@ In this Act, unless the context otherwise requires,—
 
 **desiccating goods** means any goods made up in a package that lose weight or volume solely through evaporation when the package is made up
 
-**district standards** means the standards of weights and measures provided pursuant to [section 6](#DLM102542)
-
 **document** has the meaning given to it by [section 2(1)](../1982/156-official-information-act-1982.md#DLM64790) of the Official Information Act 1982
 
 **food** means anything that is used or represented for use as food or drink for human beings; and includes—
@@ -73,11 +96,13 @@ In this Act, unless the context otherwise requires,—
 
 **inadequate package** means a package enclosing goods that contains less than the quantity stated on the package or a label attached to it, where the deficiency is more than twice the amount of error specified for the purpose in regulations made under [section 41A](#DLM102976)
 
-**infringement fee**, in relation to an infringement offence, means the amount fixed by [section 33A](#DLM102950) as the infringement fee for the offence
+**infringement fee** means the amount prescribed by regulations made under [section 41B](#DLM5860143) as the amount payable in respect of an infringement offence for which an infringement notice has been issued
+
+**infringement notice** means a notice, in the form prescribed by regulations made under [section 41B](#DLM5860143) and issued under [section 32A(1)(b)](#DLM102942), in respect of an infringement offence
 
 **infringement offence** means—
 
-- (a) an offence against any of [sections 10](#DLM102555), [14](#DLM102560), [15](#DLM102561), [16](#DLM102562), [16A](#DLM102564), [17](#DLM102576), [21](#DLM102582), and [24](#DLM102588):
+- (a) an offence against any of [sections 8](#DLM102553), [10](#DLM102555), [14](#DLM102560), [15](#DLM102561), [15A](#DLM5859643), [16](#DLM102562), [16A](#DLM102564), [17](#DLM102576), [18](#DLM102577), [21](#DLM102582), [22B](#DLM5860100), and [24](#DLM102588):
 - (b) a breach of any regulation made under this Act that is prescribed as an infringement offence
 
 **Inspector** means an Inspector of Weights and Measures appointed pursuant to [section 26](#DLM102594)
@@ -101,6 +126,8 @@ In this Act, unless the context otherwise requires,—
 **package** includes anything in or by which goods are cased, covered, contained, or packed
 
 **public weighing instrument** means any weighing instrument available for use by the public, or for the use of which a charge is made
+
+**reference standards** means the standards of weights and measures maintained under section 6
 
 **sale by retail** does not include a sale of goods to any person who is a dealer in goods of that kind and who buys those goods to sell again
 
@@ -137,16 +164,19 @@ and **have in possession for use for trade** has a corresponding meaning
 - Section 2 **Chief Inspector**: repealed, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2 **Deputy Chief Inspector**: repealed, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2 **desiccating goods**: inserted, on 14 November 2001, by [section 6(1)](../2000/86-weights-and-measures-amendment-act-2000.md#DLM79024) of the Weights and Measures Amendment Act 2000 (2000 No 86).
+- Section 2 **district standards**: repealed, on 18 December 2013, by [section 6(1)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788010) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 2 **document**: inserted, on 1 July 1991, by section 2(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2 **food**: inserted, on 27 September 2001, by [section 3](../2001/81-weights-and-measures-amendment-act-2001.md#DLM113392) of the Weights and Measures Amendment Act 2001 (2001 No 81).
 - Section 2 **inadequate package**: inserted, on 14 November 2001, by [section 6(1)](../2000/86-weights-and-measures-amendment-act-2000.md#DLM79024) of the Weights and Measures Amendment Act 2000 (2000 No 86).
-- Section 2 **infringement fee**: inserted, on 1 July 1991, by section 2(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 2 **infringement fee**: replaced, on 18 December 2013, by [section 6(2)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788010) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 2 **infringement notice**: inserted, on 18 December 2013, by [section 6(4)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788010) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 2 **infringement offence**: substituted, on 4 June 1999, by [section 2](../1999/51-weights-and-measures-amendment-act-1999.md#DLM25218) of the Weights and Measures Amendment Act 1999 (1999 No 51).
-- Section 2 **infringement offence**: amended, on 14 November 2001, by [section 6(2)](../2000/86-weights-and-measures-amendment-act-2000.md#DLM79024) of the Weights and Measures Amendment Act 2000 (2000 No 86).
+- Section 2 **infringement offence** paragraph (a): amended, on 18 December 2013, by [section 6(3)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788010) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 2 **Inspector**: amended, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 2 **lot of packages**: inserted, on 14 November 2001, by [section 6(1)](../2000/86-weights-and-measures-amendment-act-2000.md#DLM79024) of the Weights and Measures Amendment Act 2000 (2000 No 86).
 - Section 2 **Minister**: substituted, on 14 November 2001, by [section 6(1)](../2000/86-weights-and-measures-amendment-act-2000.md#DLM79024) of the Weights and Measures Amendment Act 2000 (2000 No 86).
 - Section 2 **non-standard package**: inserted, on 14 November 2001, by [section 6(1)](../2000/86-weights-and-measures-amendment-act-2000.md#DLM79024) of the Weights and Measures Amendment Act 2000 (2000 No 86).
+- Section 2 **reference standards**: inserted, on 18 December 2013, by [section 6(4)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788010) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 2 **Secretary**: inserted, on 1 July 1991, by section 2(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 
 </details>
@@ -202,23 +232,32 @@ This Act binds the Crown.
 
 <a id="DLM102542"></a>
 
-#### 6 District standards
+#### 6 Reference standards
 
-(1) The Secretary shall provide, for the purposes of this Act, copies of the departmental standards to be known as district standards, which shall be maintained in each district in the custody of an Inspector nominated by the Secretary.
+(1) The Secretary must nominate 1 or more Inspectors, and may nominate 1 or more accredited persons, to maintain, as reference standards for the purposes of this Act,—
 
-(2) District standards shall be verified from time to time, at intervals not exceeding 5 years, by reference to—
+- (a) copies of the departmental standards; or
+- (b) standards that are of the same or greater accuracy as the departmental standards.
+
+(2) Reference standards must be verified from time to time, at intervals not exceeding 5 years, by reference to—
 
 - (a) the departmental standards; or
-- (b) the standards referred to in paragraph (a) or paragraph (b) of [section 5(3)](#DLM102538).
+- (b) the standards referred to in [section 5(3)(a) or (b)](#DLM102538).
 
-(3) Unless it is impracticable to do so, every district standard shall be marked with an impression of—
+(3) Unless it is impracticable to do so, a reference standard must be marked with all of the following:
 
-- (a) a Crown and the letters “ER” and “NZ”, which impressions shall be in close proximity to one another; and
-- (b) figures indicating the unit of that weight or measure and the numerical value of that unit.
+- (a) a Crown and the letters NZ:
+- (b) figures indicating the unit of the weight or measure and the numerical value of that unit:
+- (c) any other symbols, letters, or figures prescribed by regulations made under [section 41(ab)](#DLM102968).
+
+(4) The marks must, where practicable, appear on the reference standard,—
+
+- (a) in the case of the marks described in subsection (3)(a), in close proximity to each other; and
+- (b) in the case of the marks described in subsection (3)(c), in the form and manner (if any) prescribed by regulations made under [section 41(ac)](#DLM102968).
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 1 July 1991, by section 4 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 6: replaced, on 18 December 2013, by [section 7](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788020) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 
 </details>
 
@@ -226,27 +265,38 @@ This Act binds the Crown.
 
 #### 7 Inspectors' working standards
 
-(1) The Secretary shall provide, for the purposes of this Act, copies of the district standards to be known as Inspectors' working standards, which shall be issued to Inspectors and shall be—
+(1) The Secretary shall provide, for the purposes of this Act, copies of the reference standards to be known as Inspectors' working standards, which shall be issued to Inspectors and shall be—
 
 - (a) maintained in the custody and control of the Inspectors to whom they are issued; and
 - (b) used by them for the purposes of this Act.
 
-(2) Inspectors' working standards, except those that are used to determine a measure of volume and are constructed of glass, shall be verified from time to time by comparison with the district standards at intervals not exceeding 12 months.
+(2) Inspectors' working standards, except those that are used to determine a measure of volume and are constructed of glass, shall be verified from time to time by comparison with the reference standards at intervals not exceeding 12 months.
 
-(2A) Inspectors' working standards that are used to determine a measure of volume and are constructed of glass must be verified by comparison with the district standards at intervals not exceeding 10 years.
+(2A) Inspectors' working standards that are used to determine a measure of volume and are constructed of glass must be verified by comparison with the reference standards at intervals not exceeding 10 years.
 
-(3) Unless it is impracticable to do so, every Inspectors' working standard shall be marked with an impression of either—
+(3) Unless it is impracticable to do so, an Inspectors' working standard must be marked with all of the following:
 
-- (a) a Crown and the letters “ER” and “NZ”, together with figures indicating the unit of the weight or measure and the numerical value of that unit, which impressions shall be in close proximity to one another; or
-- (b) a Crown and the letters “SW” (signifying standard weight), in the case of any weight, and the letters “SM” (signifying standard measure), in the case of any measure, together with figures indicating the unit of the weight or measure and the numerical value of that unit, which impressions shall be in close proximity to one another.
+- (a) a Crown and either—
+  - (i) the letters NZ; or
+  - (ii) the letters SW (signifying standard weight) in the case of a weight or SM (signifying standard measure) in the case of a measure:
+- (b) figures indicating the unit of the weight or measure and the numerical value of that unit:
+- (c) any other symbols, letters, or figures prescribed by regulations made under [section 41(ab)](#DLM102968).
 
-(4) For the purposes of this Act, the fact that any weight or measure in the possession of an Inspector is stamped in accordance with this section shall be sufficient proof that such weight or measure is an Inspectors' working standard.
+(4) The marks must, where practicable, appear on the Inspectors' working standard,—
+
+- (a) in the case of the marks described in subsection (3)(a), in close proximity to each other; and
+- (b) in the case of the marks described in subsection (3)(c), in the form and manner (if any) prescribed by regulations made under [section 41(ac)](#DLM102968).
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1): amended, on 18 December 2013, by [section 8(1)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788022) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 7(1): amended, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 7(2): amended, on 18 December 2013, by [section 8(1)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788022) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 7(2): amended, on 15 December 2005 (applying only to Inspectors' working standards verified after that date), by [section 3(1)](../2005/118-weights-and-measures-amendment-act-2005.md#DLM362672) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 - Section 7(2A): inserted, on 15 December 2005 (applying only to Inspectors' working standards verified after that date), by [section 3(2)](../2005/118-weights-and-measures-amendment-act-2005.md#DLM362672) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 7(2A): amended, on 18 December 2013, by [section 8(1)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788022) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 7(3): replaced, on 18 December 2013, by [section 8(2)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788022) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 7(4): inserted, on 18 December 2013, by [section 8(2)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788022) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 
 </details>
 
@@ -259,20 +309,22 @@ This Act binds the Crown.
 (2) Every accredited person shall from time to time, at intervals not exceeding 12 months, cause the standards maintained by that person pursuant to subsection (1), except those that are used to determine a measure of volume and are constructed of glass, to be verified by reference to—
 
 - (a) the departmental standards; or
-- (b) any district standards; or
+- (b) any reference standards; or
 - (c) the standards referred to in paragraph (a) or paragraph (b) of [section 5(3)](#DLM102538).
 
 (3) Every accredited person must, at intervals not exceeding 10 years, cause the standards maintained by that person under subsection (1) that are used to determine a measure of volume and are constructed of glass to be verified by reference to—
 
 - (a) the departmental standards; or
-- (b) any district standards; or
+- (b) any reference standards; or
 - (c) the standards referred to in [section 5(3)(a) or (b)](#DLM102538).
 
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 1 July 1991, by section 5 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 7A(2): amended, on 15 December 2005 (applying only to standards maintained by an accredited person that are verified after that date), by [section 4(1)](../2005/118-weights-and-measures-amendment-act-2005.md#DLM362673) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 7A(2)(b): amended, on 18 December 2013, by [section 9](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788023) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 7A(3): added, on 15 December 2005 (applying only to standards maintained by an accredited person that are verified after that date), by [section 4(2)](../2005/118-weights-and-measures-amendment-act-2005.md#DLM362673) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 7A(3)(b): amended, on 18 December 2013, by [section 9](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788023) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 
 </details>
 
@@ -343,17 +395,22 @@ Nothing in [section 10](#DLM102555) applies to the use by any person of any unit
 
 #### 13 Obligation in respect of invoice or delivery note
 
-(1) Subject to subsection (2), every person who delivers to any purchaser at any place other than the premises of the seller any goods sold by weight or measure shall forthwith deliver or send to the purchaser an invoice or delivery note showing the true net weight or measure of those goods.
+(1) This section applies to a person who delivers to a purchaser at a place other than the premises of the seller any goods sold by weight or measure other than goods that are—
 
-(2) Nothing in subsection (1) applies to—
+- (a) weighed or measured at the premises of the purchaser in the purchaser's presence; or
+- (b) enclosed in a package that is marked or labelled with a statement of the net weight or measure of the goods; or
+- (c) exempted from the provisions of this section by regulations made under [section 41(x)](#DLM102968).
 
-- (a) bread; or
-- (b) milk; or
-- (c) any goods weighed or measured at the premises of the purchaser in the purchaser's presence; or
-- (d) any goods enclosed in a package that has a statement of the net weight or measure of the goods marked thereon, or on a label attached thereto; or
-- (e) goods exempted from the provisions of this section by regulations made under [section 41](#DLM102968).
+(2) The person must, as soon as practicable, deliver or send to the purchaser an invoice or delivery note that shows, in the form and manner (if any) prescribed by regulations made under [section 41(xaa)](#DLM102968),—
 
-1925 No 26 s 18(2), (4); 1968 No 118 s 3
+- (a) the true net weight or measure of those goods; and
+- (b) the address, telephone numbers, and email address (if any) of the seller.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 18 December 2013, by [section 10](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788024) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+
+</details>
 
 <a id="DLM102560"></a>
 
@@ -370,25 +427,47 @@ Nothing in [section 10](#DLM102555) applies to the use by any person of any unit
 
 <a id="DLM102561"></a>
 
-#### 15 Weighing, measuring, and counting of goods sold by retail
+#### 15 Counting of goods sold by retail
 
-(1) Every person who offers or exposes for sale by retail by weight or measure or number goods which are not prepackaged when so offered or exposed for sale shall weigh or measure or count the goods—
+(1) This section applies if a person offers or exposes goods for retail sale by number.
 
-- (a) at the time of sale; and
-- (b) in the presence of the purchaser; and
-- (c) in the case of goods sold by weight or measure, by means of a suitable weighing or measuring instrument.
+(2) If the goods are not prepackaged when offered or exposed for sale, the person must ensure that the goods are counted—
 
-(2) Nothing in subsection (1) applies to bread.
+- (a) before or at the time of sale; and
+- (b) by or in the presence of the purchaser.
 
-(3) Every person who offers or exposes for sale by retail by weight any loaf of bread which is not enclosed in a package and which was baked at the premises where it is offered or exposed for sale shall, at the request of the purchaser, weigh that loaf in the presence of the purchaser by means of a suitable weighing instrument.
+(3) If the goods are prepackaged and counted at the premises or place where they are offered or exposed for sale before they are offered or exposed for sale, the person must, at the request of the purchaser, count the goods in the presence of the purchaser.
 
-(4) Every person who offers or exposes for sale by retail by weight or measure or number goods which are prepackaged and weighed or measured or counted at the premises or place where they are offered or exposed for sale before they are offered or exposed for sale shall, at the request of the purchaser, weigh or measure or count the goods in the presence of the purchaser and, in the case of goods sold by weight or measure, by means of a suitable weighing or measuring instrument.
+(4) A person who contravenes this section commits an offence.
 
-(5) Every weighing or measuring instrument used to weigh or measure goods for the purposes of subsection (1) or subsection (3) or subsection (4) and any necessary weights or measures shall be so situated that the weighing or measuring of the goods and the recorded or indicated weight or measurement of the goods can be easily seen by the purchaser.
+<details><summary>Amendment history</summary>
 
-(6) Every person who contravenes this section commits an offence.
+- Section 15: replaced, on 18 December 2013, by [section 11](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788026) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 
-1925 No 26 s 20(1); 1977 No 182 s 2
+</details>
+
+<a id="DLM5859643"></a>
+
+#### 15A Weighing and measuring of goods sold by retail
+
+(1) This section applies if a person offers or exposes goods for retail sale by weight or measure.
+
+(2) If the goods are not prepackaged when offered or exposed for sale, the person must ensure that the goods are weighed or measured, by or in the presence of the purchaser, in accordance with subsection (4).
+
+(3) If the goods are prepackaged and weighed or measured at the premises or place where they are offered or exposed for sale before they are offered or exposed for sale, the person must, at the request of the purchaser, weigh or measure the goods in the presence of the purchaser in accordance with subsection (4).
+
+(4) For the purposes of subsections (2) and (3), the goods must be weighed or measured—
+
+- (a) before or at the time of sale; and
+- (b) using a weighing or measuring instrument that is situated where the purchaser can easily see that instrument, any necessary weights or measures, and the recorded or indicated weight or measurement of the goods.
+
+(5) A person who contravenes this section commits an offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 18 December 2013, by [section 11](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788026) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+
+</details>
 
 <a id="DLM102562"></a>
 
@@ -534,6 +613,22 @@ Nothing in [section 20](#DLM102580) and [section 21](#DLM102582) shall apply to 
 <details><summary>Amendment history</summary>
 
 - Section 22A: inserted, on 1 July 1991, by section 6 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+
+</details>
+
+<a id="DLM5860100"></a>
+
+#### 22B Certificate of accuracy required for certain weighing or measuring instruments
+
+(1) A person who uses for trade, or has in that person's possession for use for trade, a specified weighing or measuring instrument must have a current certificate of accuracy for that instrument.
+
+(2) A person who contravenes subsection (1) commits an offence.
+
+(3) In this section, **specified weighing or measuring instrument** means an instrument specified in regulations made under [section 41(ba)](#DLM102968) as a weighing or measuring instrument to which this section applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 22B: inserted, on 18 December 2013, by [section 12](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788029) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 
 </details>
 
@@ -1037,6 +1132,8 @@ Every person commits an offence who—
 - (a) that person may be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) the Inspector may issue an infringement notice in respect of the alleged offence.
 
+(1A) Despite [section 21(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, leave of a District Court Judge or Registrar to file a charging document is not necessary if the Secretary commences proceedings for an infringement offence by filing a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
 (2) Any Inspector (not necessarily the Inspector who issued the infringement notice) may do any 1 or more of the following things:
 
 - (a) attach an infringement notice, or a copy of an infringement notice, to the weight, measure, weighing or measuring instrument, or goods to which the notice relates:
@@ -1048,22 +1145,29 @@ Every person commits an offence who—
 - (a) attached to the weight, measure, weighing or measuring instrument, or goods to which the notice relates pursuant to subsection (2)(a), the notice or copy is deemed to have been served on every person liable in respect of the alleged offence and to have been served when the notice or copy was attached to the weight, measure, weighing or measuring instrument, or goods:
 - (b) sent to a person by post addressed to the person at the person's last known place of residence or business pursuant to subsection (2)(c), the notice or copy is deemed to have been served on the person when it was so posted.
 
+(4) The Secretary may revoke an infringement notice before the infringement fee is paid, or before an order for payment of a fine is made or deemed to be made by a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+(5) An infringement notice is revoked by giving written notice to the person to whom it was issued that the notice is revoked.
+
 <details><summary>Amendment history</summary>
 
 - Section 32A: inserted, on 1 July 1991, by section 15 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 32A(1)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32A(1A): inserted, on 18 December 2013, by [section 13(1)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788032) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 32A(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32A(4): inserted, on 18 December 2013, by [section 13(2)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788032) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 32A(5): inserted, on 18 December 2013, by [section 13(2)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788032) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 
 </details>
 
 <a id="DLM102944"></a>
 
-#### 32B Form and content of infringement notice
+#### 32B Procedural requirements relating to infringement notices
 
 (1) Every infringement notice shall be in a form prescribed by regulations made under this Act, and shall contain the following particulars:
 
 - (a) such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence; and
-- (b) the amount of the infringement fee specified in respect of that offence in [section 33A](#DLM102950); and
+- (b) the amount of the infringement fee prescribed in respect of that offence; and
 - (c) the address of the place at which the infringement fee may be paid; and
 - (d) the time within which the infringement fee may be paid; and
 - (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
@@ -1073,9 +1177,29 @@ Every person commits an offence who—
 
 (2) Different forms of infringement notice may be prescribed in respect of different kinds of infringement offences.
 
+(3) If an infringement notice has been issued, proceedings in respect of the infringement offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and in that case, section 21 of the Summary Proceedings Act 1957 applies, with all necessary modifications.
+
+(4) Reminder notices must be prescribed by regulations made under [section 41B](#DLM5860143) and must contain the information referred to in subsection (1).
+
 <details><summary>Amendment history</summary>
 
 - Section 32B: inserted, on 1 July 1991, by section 15 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 32B heading: replaced, on 18 December 2013, by [section 14(1)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788033) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 32B(1)(b): amended, on 18 December 2013, by [section 14(2)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788033) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 32B(3): inserted, on 18 December 2013, by [section 14(3)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788033) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 32B(4): inserted, on 18 December 2013, by [section 14(3)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788033) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+
+</details>
+
+<a id="DLM5860122"></a>
+
+#### 32BA Effect of infringement notice
+
+If an infringement notice is issued, a criminal record must not be created in respect of the infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 32BA: inserted, on 18 December 2013, by [section 15](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788034) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 
 </details>
 
@@ -1096,18 +1220,18 @@ All infringement fees shall be payable to the Secretary, and all such fees recei
 
 #### 33 Penalties
 
-(1) Every person who commits an offence against this Act shall be liable on conviction,—
+(1) Every person who commits an infringement offence is, on being found guilty of, or on pleading guilty to, the offence, liable to a fine not exceeding $10,000.
 
-- (a) in the case of an offence against [section 32(a)](#DLM102939), to imprisonment for a term not exceeding 3 months or to a fine not exceeding $10,000:
-- (b) in the case of an offence against any of the provisions of paragraphs (aa), (b), (c), (e), (f), (fa), (g), (h), (i), (j), (k), and (l) of [section 32](#DLM102939), to a fine not exceeding $10,000, and, in the case of a continuing offence, to a further fine not exceeding $250 for every day or part of a day on which the offence has continued:
-- (c) in every other case (other than the case of an infringement offence) to a fine not exceeding $5,000, and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day on which the offence has continued.
+(2) Every person who commits an offence against [section 32(a)](#DLM102939) is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $10,000.
 
-(2) Every person who commits an infringement offence shall, on being found guilty of, or on pleading guilty to, the offence, be liable to a fine not exceeding $5,000.
+(3) Every person who commits any other offence against this Act is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $10,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day on which the offence has continued; and
+- (b) in the case of a body corporate, to a fine not exceeding $30,000 and, in the case of a continuing offence, to a further fine not exceeding $250 for every day or part of a day on which the offence has continued.
 
 <details><summary>Amendment history</summary>
 
-- Section 33: substituted, on 1 July 1991, by section 16 of the Weights and Measures Amendment Act 1991 (1991 No 9).
-- Section 33(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 33: replaced, on 18 December 2013, by [section 16](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788036) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 
 </details>
 
@@ -1115,17 +1239,13 @@ All infringement fees shall be payable to the Secretary, and all such fees recei
 
 #### 33A Infringement fee
 
-The infringement fee for an infringement offence is,—
-
-- (a) in the case of an infringement offence against [section 16](#DLM102562), [section 16A](#DLM102564), [section 17](#DLM102576), or [section 24](#DLM102588), $500; or
-- (b) in the case of an infringement offence against [section 10](#DLM102555), [section 14](#DLM102560), [section 15](#DLM102561), [section 21](#DLM102582), or against any regulations made under this Act that is prescribed as an infringement offence, $200.
-
 <details><summary>Amendment history</summary>
 
-- Section 33A: substituted, on 4 June 1999, by [section 4](../1999/51-weights-and-measures-amendment-act-1999.md#DLM25220) of the Weights and Measures Amendment Act 1999 (1999 No 51).
-- Section 33A(a): amended, on 14 November 2001, by [section 8](../2000/86-weights-and-measures-amendment-act-2000.md#DLM79043) of the Weights and Measures Amendment Act 2000 (2000 No 86).
+- Section 33A: repealed, on 18 December 2013, by [section 17](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788038) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM102954"></a>
 
@@ -1267,7 +1387,10 @@ the court may make such order as the court thinks just and expedient for the pay
 The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) defining the duties of the Secretary and of Inspectors under this Act:
+- (ab) prescribing symbols, letters, or figures that must be impressed on a reference standard or an Inspectors' working standard:
+- (ac) prescribing the form and manner in which marks must appear on a reference standard or an Inspectors' working standard:
 - (b) regulating the issuing of certificates of accuracy, and the cancellation of such certificates; prescribing the class or classes of weights, measures, and weighing or measuring instruments in respect of which certificates of accuracy may be issued; and prescribing the period for which certificates of accuracy are to be in force (which period may differ for different classes of weights, measures, and weighing or measuring instruments):
+- (ba) specifying the weighing or measuring instruments, or classes of weighing or measuring instruments, that are specified weighing or measuring instruments for the purposes of [section 22B](#DLM5860100):
 - (c) regulating the verifying, inspection, and stamping of weights, measures, and weighing or measuring instruments, and prescribing the manner in which and the means by which such verification, inspection, and stamping shall be done:
 - (d) prescribing the maximum amount of error that may be tolerated in weights, measures, and weighing or measuring instruments:
 - (e) prescribing the numerical values of weight or measurement to be adhered to in weights or measures or both:
@@ -1294,8 +1417,9 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 - (v) prescribing the method of marking on goods their weight or measure:
 - (w) prescribing goods or classes of goods to be sold by weight or volume or length and regulating the sale of such goods:
 - (x) exempting any goods or class of goods from the provisions of [section 12](#DLM102558) or [section 13](#DLM102559):
+- (xaa) prescribing the form and manner in which information must appear on an invoice or delivery note for the purposes of [section 13(2)](#DLM102559):
 - (xa) prescribing the requirements for accreditation as an accredited person:
-- (y) prescribing forms of certificates, notices (including infringement notices), and registers, and such other forms as may be required for the purposes of this Act:
+- (y) prescribing forms of certificates, notices, and registers, and such other forms as may be required for the purposes of this Act:
 - (ya) prescribing infringement offences in respect of the contravention of or non-compliance with any regulations made under this Act:
 - (z) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and prescribing the amounts of the fines that may be imposed in respect of such offences, which fines shall be an amount not exceeding $2,000:
 - (za) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
@@ -1305,11 +1429,16 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 <details><summary>Amendment history</summary>
 
 - Section 41(a): amended, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 41(ab): inserted, on 18 December 2013, by [section 18(1)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788039) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 41(ac): inserted, on 18 December 2013, by [section 18(1)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788039) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 41(b): substituted, on 1 July 1991, by section 19(1) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 41(ba): inserted, on 18 December 2013, by [section 18(2)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788039) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 41(h): amended, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 41(k): amended, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 41(ua): inserted, on 27 September 2001, by [section 4](../2001/81-weights-and-measures-amendment-act-2001.md#DLM113395) of the Weights and Measures Amendment Act 2001 (2001 No 81).
+- Section 41(xaa): inserted, on 18 December 2013, by [section 18(3)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788039) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 41(xa): inserted, on 1 July 1991, by section 19(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 41(y): amended, on 18 December 2013, by [section 18(4)](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788039) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 41(y): amended, on 1 July 1991, by section 19(3) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 41(ya): inserted, on 4 June 1999, by [section 3](../1999/51-weights-and-measures-amendment-act-1999.md#DLM25219) of the Weights and Measures Amendment Act 1999 (1999 No 51).
 
@@ -1343,6 +1472,22 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 15 November 2000, by [section 10](../2000/86-weights-and-measures-amendment-act-2000.md#DLM79045) of the Weights and Measures Amendment Act 2000 (2000 No 86).
+
+</details>
+
+<a id="DLM5860143"></a>
+
+#### 41B Regulations relating to infringement fees
+
+The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the following purposes:
+
+- (a) prescribing the form of infringement notices and reminder notices:
+- (b) prescribing any particulars that must be included in those notices:
+- (c) prescribing the amount of an infringement fee, which must not exceed $2,000, payable in respect of an infringement offence for which an infringement notice has been issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 41B: inserted, on 18 December 2013, by [section 19](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788040) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 
 </details>
 
@@ -1624,50 +1769,23 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 #### Weights and Measures Metric Equivalents Order 1972, Amendment No 1 (SR 1976/259)
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Weights and Measures Act 1987. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Weights and Measures Act 1987 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Weights and Measures Amendment Act 2013](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788002) (2013 No 145)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 322](../2012/24-search-and-surveillance-act-2012.md#DLM2137113)
 
