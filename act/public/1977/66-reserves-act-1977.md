@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 23 December 1977
 
@@ -3391,7 +3391,7 @@ provided that any money awarded by a court in respect of loss or damage or the c
 - (c) prescribing the conditions on which persons shall have access to or be excluded from any reserve or any part of a reserve, or on which persons may use any facility (including any building) in a reserve, and fixing charges for the admission of persons to any part of a reserve and for the use of any such facility:
 - (d) regulating the times of admission thereto and exclusion therefrom of persons, horses, dogs, or other animals, and vehicles or boats or aircraft or hovercraft of any description:
 - (e) the control of all persons, horses, dogs, and other animals, and vehicles or boats or aircraft or hovercraft of any description using or frequenting a reserve:
-- (f) prohibiting the bringing into a reserve or the possession or consumption in a reserve of intoxicating liquor, either generally or on specified occasions or during specified periods:
+- (f) prohibiting the bringing into a reserve or the possession or consumption in a reserve of alcohol (within the meaning of [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012), either generally or on specified occasions or during specified periods:
 - (g) prescribing the safety devices to be fitted to any machinery or devices operating in a reserve under the authority of any agreement, lease, or licence, and regulating the operation and maintenance of such machinery or devices:
 - (h) prescribing conditions on which persons may be permitted to enter and remain on any wilderness area within a reserve:
 - (i) prescribing conditions upon which operators and pilots in command of aircraft and persons in charge of hovercraft may set down or pick up or recover within the reserve any person, livestock, carcass, or article of any description:
@@ -3407,7 +3407,8 @@ provided that any money awarded by a court in respect of loss or damage or the c
 
 <details><summary>Amendment history</summary>
 
-- Section 106(1)(c): substituted, on 10 April 1990, by [section 104](../1990/31-conservation-law-reform-act-1990.md#DLM209170) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 106(1)(c): replaced, on 10 April 1990, by [section 104](../1990/31-conservation-law-reform-act-1990.md#DLM209170) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 106(1)(f): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 106(2A): inserted, on 27 December 1983, by section 13 of the Reserves Amendment Act 1983 (1983 No 43).
 
 </details>
@@ -4144,6 +4145,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 3](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425525)
 
 [Reserves Amendment Act 2013](../2013/17-reserves-amendment-act-2013.md#DLM5138103) (2013 No 17)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 299](../2012/24-search-and-surveillance-act-2012.md#DLM2137067)
 
