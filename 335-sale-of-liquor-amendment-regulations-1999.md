@@ -2,6 +2,7 @@
 title: "Sale of Liquor Amendment Regulations 1999"
 work: "secondary-legislation/pco-drafted/1999/335"
 number: "SR 1999/335"
+made: "1999-10-04"
 gazetted: "1999-10-07"
 ---
 
@@ -9,11 +10,21 @@ gazetted: "1999-10-07"
 
 # Sale of Liquor Amendment Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/335/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/335-sale-of-liquor-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/335/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Justice.
+**Version as at:** 18 December 2013
 
-PURSUANT to section [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Sale of Liquor Amendment Regulations 1999: revoked, on 18 December 2013, pursuant to [regulation 43(a)](../2013/459-sale-and-supply-of-alcohol-regulations-2013.md#DLM5737137) of the Sale and Supply of Alcohol Regulations 2013 (SR 2013/459).
+
+</details>
+
+PURSUANT to [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 <a id="DLM296852"></a>
 
@@ -21,23 +32,21 @@ PURSUANT to section [229](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 (1) These regulations may be cited as the Sale of Liquor Amendment Regulations 1999, and are part of the [Sale of Liquor Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) (footnote: SR 1990/61<br>- Amendment No 1: SR 1991/292) (“the principal regulations”).
 
-(2) Regulations [2](#DLM296854) and [3](#DLM296862) come into force on the day after the date on which these regulations are notified in the *Gazette*.
+(2) [Regulations 2](#DLM296854) and [3](#DLM296862) come into force on the day after the date on which these regulations are notified in the *Gazette*.
 
-(3) Regulations [4](#DLM296871) to [7](#DLM296877) and the Schedule come into force on 1 December 1999.
+(3) [Regulations 4 to 7](#DLM296871) and the [Schedule](#DLM296879) come into force on 1 December 1999.
 
 <a id="DLM296854"></a>
 
 #### 2 Interpretation
 
-Regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, in their appropriate alphabetical order, the following definitions:
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of the principal regulations is amended by inserting, in their appropriate alphabetical order, the following definitions:
 
 > **Evidence of age document** means an evidence of age document of the type described in section 2A(2)(d) of the Act
 >
 > **Issuer**, in relation to an evidence of age document, means a person, organisation, body corporate, Government department, Crown agency, or statutory board specified under section 2A of the Act
 >
 > **New Zealand driver licence** means a driver licence issued under the Land Transport Act 1998
-
-.
 
 <a id="DLM296861"></a>
 
@@ -47,7 +56,7 @@ Regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seconda
 
 #### 3 New regulations inserted
 
-The principal regulations are amended by inserting, after regulation [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), the following heading and regulations:
+The principal regulations are amended by inserting, after [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md), the following heading and regulations:
 
 > ### Applications for evidence of age documents
 >
@@ -130,7 +139,7 @@ The principal regulations are amended by inserting, after regulation [21](https:
 
 #### 4 Amount of infringement fee
 
-The infringement fee payable in respect of an infringement offence (as defined in section [162A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act) is $200.
+The infringement fee payable in respect of an infringement offence (as defined in [section 162A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Act) is $200.
 
 <a id="DLM296872"></a>
 
@@ -142,7 +151,7 @@ The infringement fee payable in respect of an infringement offence (as defined i
 
 <details><summary>Amendment history</summary>
 
-- Regulations 5, 6 and 7, and the Schedule were revoked, as from 1 April 2000, by regulation [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) Sale of Liquor Amendment Regulations 2000 (SR 2000/16).
+- Regulations 5, 6 and 7, and the Schedule were revoked, as from 1 April 2000, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) Sale of Liquor Amendment Regulations 2000 (SR 2000/16).
 
 </details>
 
@@ -150,11 +159,11 @@ The infringement fee payable in respect of an infringement offence (as defined i
 
 <a id="DLM296875"></a>
 
-#### 6 Form [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) of Schedule 1 amended
+#### 6 Form 7 of Schedule 1 amended
 
 <details><summary>Amendment history</summary>
 
-- Regulations 5, 6 and 7, and the Schedule were revoked, as from 1 April 2000, by regulation [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) Sale of Liquor Amendment Regulations 2000 (SR 2000/16).
+- Regulations 5, 6 and 7, and the Schedule were revoked, as from 1 April 2000, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) Sale of Liquor Amendment Regulations 2000 (SR 2000/16).
 
 </details>
 
@@ -166,7 +175,7 @@ The infringement fee payable in respect of an infringement offence (as defined i
 
 <details><summary>Amendment history</summary>
 
-- Regulations 5, 6 and 7, and the Schedule were revoked, as from 1 April 2000, by regulation [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) Sale of Liquor Amendment Regulations 2000 (SR 2000/16).
+- Regulations 5, 6 and 7, and the Schedule were revoked, as from 1 April 2000, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) Sale of Liquor Amendment Regulations 2000 (SR 2000/16).
 
 </details>
 
@@ -176,11 +185,11 @@ The infringement fee payable in respect of an infringement offence (as defined i
 
 ## Schedule Form of infringement notice inserted into Schedule 1 of principal regulations
 
-Reg [7](#DLM296877)
+[Reg 7](#DLM296877)
 
 <details><summary>Amendment history</summary>
 
-- Regulations 5, 6 and 7, and the Schedule were revoked, as from 1 April 2000, by regulation [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) Sale of Liquor Amendment Regulations 2000 (SR 2000/16).
+- Regulations 5, 6 and 7, and the Schedule were revoked, as from 1 April 2000, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/16-sale-of-liquor-amendment-regulations-2000.md) Sale of Liquor Amendment Regulations 2000 (SR 2000/16).
 
 </details>
 
@@ -197,12 +206,26 @@ Clerk of the Executive Council.
 These regulations amend the [Sale of Liquor Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md). The amendments—
 
 - (a) Set out the requirements for applications for evidence of age documents:
-- (b) Alter the forms of on-licence and off-licence to take account of Sunday trading and sales of beer in supermarkets permitted by the Sale of [Liquor Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) from 1 December 1999:
+- (b) Alter the forms of on-licence and off-licence to take account of Sunday trading and sales of beer in supermarkets permitted by the [Sale of Liquor Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) from 1 December 1999:
 - (c) Prescribe $200 as the amount of the infringement fee payable in respect of infringement offences:
 - (d) Prescribe the form of the infringement notice for infringement offences.
 
 The amendments described in paragraph (a) come into force on the day after the date on which these regulations are notified in the *Gazette*. The rest of the amendments come into force on 1 December 1999.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Date of notification in *Gazette*: 7 October 1999.
+
+**Reprint notes**
+
+### 1 General
+
+This is a reprint of the Sale of Liquor Amendment Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Sale and Supply of Alcohol Regulations 2013 (SR 2013/459): [regulation 43(a)](../2013/459-sale-and-supply-of-alcohol-regulations-2013.md#DLM5737137)
