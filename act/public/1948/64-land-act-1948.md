@@ -2,24 +2,24 @@
 title: "Land Act 1948"
 work: "act/public/1948/64"
 number: "1948 No 64"
-assent: "1948-12-02"
+assent: "1948-12-01"
 ---
 
 <a id="DLM250585"></a>
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 2 December 1948
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Land Information New Zealand.
 
@@ -415,7 +415,7 @@ provided that no such appeal shall lie—
 
 (4) The court, if it thinks fit, instead of deciding any question of fact in dispute upon affidavit or personal examination by it of witnesses, may order that question to be found and determined by a jury, and may settle an issue or issues for that purpose.
 
-(5) After hearing the parties the court shall give its decision, and cause the same to be certified in writing by the Registrar of the court to the Board, and the Board shall be bound to follow that decision, and shall reverse, alter, modify, or confirm its own decision in accordance therewith.
+(5) After hearing the parties, the court shall give its decision, and cause the same to be certified in writing by the Registrar of the court to the Board, and the Board shall be bound to follow that decision, and shall reverse, alter, modify, or confirm its own decision in accordance therewith.
 
 (6) The court may make such order as to payment of costs to either party as it thinks fit.
 
@@ -604,7 +604,7 @@ The Commissioner may, under [section 41](https://github.com/joshmcarthur/nz-legi
 
 (1) When any person, without any right, title, or licence, or whose right, title, or licence has expired or been forfeited or cancelled, is in occupation of any Crown land, or of any public reserve not granted to or vested in any local body, trustees, or other persons, the Commissioner, or some person appointed in writing by him, may enter a plaint in any District Court within the district in which the land is situated to recover possession thereof; and the jurisdiction of the court or District Court Judge shall not be ousted on the plea that a question of title is involved in any such case, or that the value of the premises of which possession is sought to be recovered is in excess of the jurisdiction of the court or District Court Judge.
 
-(2) If on the hearing of the plaint the defendant does not appear, or appears but fails to establish in himself an absolute right or title to the possession of the land, or if it is shown by or on behalf of the plaintiff, to the satisfaction of the court hearing the plaint, that the title under which the defendant claims has, as between himself and Her Majesty, expired or become liable to forfeiture or cancellation, the court shall declare such title to be extinguished, and may order that possession of the land sought to be recovered be given by the defendant to the plaintiff, either forthwith or on or before such a day as the court thinks fit to name, and that the defendant do pay the costs.
+(2) If, on the hearing of the plaint, the defendant does not appear, or appears but fails to establish in himself an absolute right or title to the possession of the land, or if it is shown by or on behalf of the plaintiff, to the satisfaction of the court hearing the plaint, that the title under which the defendant claims has, as between himself and Her Majesty, expired or become liable to forfeiture or cancellation, the court shall declare such title to be extinguished, and may order that possession of the land sought to be recovered be given by the defendant to the plaintiff, either forthwith or on or before such a day as the court thinks fit to name, and that the defendant do pay the costs.
 
 (3) If possession is not given pursuant to that order, the District Court Judge or any Justice may issue a warrant requiring the bailiff of the court, or any constable, to give possession of those lands to the plaintiff.
 
@@ -916,8 +916,8 @@ comprises the whole of the land for which any instrument of title has been issue
 
 (2) Where before the commencement of this Act any private land or Maori land has been purchased or acquired by the Crown for the purposes of any former Land Act and is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or to the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134),—
 
-- (a) in the case of land that is, or was at the date of the purchase or acquisition, subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any former Land Transfer Act the District Land Registrar shall, on the written request of the Commissioner and on the surrender to the Registrar of any outstanding instrument of title in the name of the Crown, cancel the instrument of title:
-- (b) in the case of land that is, or was at the date of the purchase or acquisition, subject to the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) the Registrar of Deeds shall, on the written request of the Commissioner and on the surrender to the Registrar of the instrument of title by which the land was vested in the Crown and any earlier instruments of title affecting that land, cancel the instruments of title and the relative entries in the index book.
+- (a) in the case of land that is, or was at the date of the purchase or acquisition, subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any former Land Transfer Act, the District Land Registrar shall, on the written request of the Commissioner and on the surrender to the Registrar of any outstanding instrument of title in the name of the Crown, cancel the instrument of title:
+- (b) in the case of land that is, or was at the date of the purchase or acquisition, subject to the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the Registrar of Deeds shall, on the written request of the Commissioner and on the surrender to the Registrar of the instrument of title by which the land was vested in the Crown and any earlier instruments of title affecting that land, cancel the instruments of title and the relative entries in the index book.
 
 (3) Where any such land comprises part of the land for which any instrument of title has been issued, the instrument of title shall be cancelled so far as it relates to that part of the land. The District Land Registrar shall retain the partially cancelled instrument, and when required by the person entitled thereto shall issue to that person, without payment of any fee, a certificate of title for the balance of the land included in the partially cancelled instrument.
 
@@ -953,7 +953,7 @@ comprises the whole of the land for which any instrument of title has been issue
 
 (1) For the purpose of preparing any Crown land for settlement, the Board, with the approval of the Minister, may undertake and carry out such development works as it thinks fit, including, but without limiting the generality of the foregoing provisions, the survey, roading, subdivision, draining, reclamation, fencing, clearing, and grassing of the land, the erection of buildings, the provision of electric power and water, and any other works calculated to improve the quality or condition of the land or to make it fit for settlement under this Act.
 
-(2) For the purposes mentioned in the last preceding subsection the Board may from time to time purchase or otherwise acquire all such livestock, chattels, machinery, equipment, manures, seeds, fencing material, stores, and other materials or things as may in its opinion be required for the proper development of the land.
+(2) For the purposes mentioned in the last preceding subsection, the Board may from time to time purchase or otherwise acquire all such livestock, chattels, machinery, equipment, manures, seeds, fencing material, stores, and other materials or things as may in its opinion be required for the proper development of the land.
 
 (3) The Board may from time to time as it thinks fit sell any of the livestock or other things purchased or acquired pursuant to the last preceding subsection, or any livestock, crops, produce, or other things produced on or from the said land.
 
@@ -983,7 +983,7 @@ The Board may, with the approval of the Minister, construct or join with any per
 
 #### 46 Board may enter into arrangements with trustees of certain institutions to prepare land for settlement
 
-In exercise of the powers conferred by subsection (1) of [section 44](#DLM251434) the Board with the approval of the Minister, may enter into such arrangements as it thinks fit with the trustees of any institution or with any other authority actively concerned in the training of youths for the business of farming in any of its branches, whereby the whole or any defined portion of the work required to be done in order to prepare lands for settlement will be undertaken by that institution or authority.
+In exercise of the powers conferred by subsection (1) of [section 44](#DLM251434), the Board with the approval of the Minister, may enter into such arrangements as it thinks fit with the trustees of any institution or with any other authority actively concerned in the training of youths for the business of farming in any of its branches, whereby the whole or any defined portion of the work required to be done in order to prepare lands for settlement will be undertaken by that institution or authority.
 
 1930 No 35 s 9
 
@@ -1091,13 +1091,13 @@ provided that no lease or licence granted under this subsection shall confer on 
 - (e) supplying water to its members and to other persons on such conditions and subject to payment of such charges as the association from time to time by resolution determines:
 - (f) doing all such acts, matters, and things as may be necessary or expedient for carrying into effect all or any of the matters specified in the foregoing provisions of this subsection.
 
-(4A) For the purposes of subsection (4), the association shall have full rights, powers and privileges.
+(4A) For the purposes of subsection (4), the association shall have full rights, powers, and privileges.
 
 (5) Every association shall, for the purposes of [section 50](#DLM251453), be deemed to be an association comprised of or acting on behalf of the owners, lessees, and licensees of land in the water area, and shall have, in respect of the waterworks comprised in the community water supply scheme (whether constructed by the association or purchased by it), the powers conferred on the Board by subsections (3), (4), and (5) of that section as if references in those subsections to the Board were references to the association.
 
 (6) An association may from time to time invest any of its funds in any securities that are for the time being authorised by law for the investment of trust funds, or in such other securities as the Board from time to time approves.
 
-(7) In this section and in the next 5 succeeding sections—
+(7) In this section and in the next 5 succeeding sections,—
 
 **association** means a community water supply association constituted under this section
 
@@ -1162,7 +1162,7 @@ provided that no lease or licence granted under this subsection shall confer on 
 
 (6) Where any member fails to comply with the provisions of subsection (5) within a period of 3 months after the sale or disposal of his interest in the land or, in any case where only part of his interest in the land is sold or disposed of, within 3 months after the determination of the Board under that subsection is communicated to him, the shares which he is required by that subsection to transfer to the purchaser or transferee shall, at the expiration of that period be deemed to have been surrendered to the association and shall be reissued by the association to the purchaser or transferee as if they had not been previously issued.
 
-(7) For the purposes of this section a member shall be deemed to have sold or disposed of his land or part thereof if he enters into a binding agreement to sell or dispose of the land or part thereof.
+(7) For the purposes of this section, a member shall be deemed to have sold or disposed of his land or part thereof if he enters into a binding agreement to sell or dispose of the land or part thereof.
 
 (8) A member shall not mortgage, charge, or otherwise encumber his shares.
 
@@ -1185,7 +1185,7 @@ provided that no lease or licence granted under this subsection shall confer on 
 
 (3) Where the association exercises its power of sale under a mortgage given to it pursuant to subsection (1), the shares of the mortgagor in the association shall be deemed to have been surrendered to the association and shall be reissued by the association to the purchaser as if they had not been previously issued, or, where the association is the purchaser in exercise of its power of sale, shall be held by the association and shall be so reissued to the purchaser when the land is subsequently resold.
 
-(4) Where any other mortgagee of land of a member within a water area exercises his power of sale under the mortgage—
+(4) Where any other mortgagee of land of a member within a water area exercises his power of sale under the mortgage,—
 
 - (a) the shares of the member in the association, or, where the land forms a part of the land of the member within the water area, such proportion of his shares as the Board determines, shall be deemed to have been surrendered to the association, and shall be reissued to the purchaser as if they had not previously been issued:
 - (b) the association, in any case where the mortgage has priority over a mortgage to the association given to it pursuant to subsection (1), may refuse to supply water to the purchaser until he executes in favour of the association a registrable mortgage as a charge on his interest in the land securing to the association payment of the same amount as was secured at the date of the sale by the mortgage given to the association by the former mortgagor.
@@ -1288,7 +1288,7 @@ Advances and readvances to any association may from time to time be made out of 
 
 provided that in special circumstances the Board may reduce the time to not less than 10 days.
 
-(4) Any officer of the department may conduct an auction under this section, and for the purposes of that auction he shall not require to be the holder of an auctioneer's licence.
+(4) *\[Repealed\]*
 
 (5) The Board may refuse to accept any bid or tender for any reason for which it may refuse or reject any application under [section 75](#DLM252100) or [section 175](#DLM253219).
 
@@ -1303,7 +1303,7 @@ provided that in special circumstances the Board may reduce the time to not less
 - Section 52(2): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).
 - Section 52(2): amended, on 19 October 1965, by [section 6](../1965/48-land-amendment-act-1965.md#DLM373732) of the Land Amendment Act 1965 (1965 No 48).
 - Section 52(3): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).
-- Section 52(4): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).
+- Section 52(4): repealed, on 18 December 2013, by [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557) of the Auctioneers Act 2013 (2013 No 148).
 - Section 52(5): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).
 - Section 52(6): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).
 - Section 52(7): inserted, on 1 December 1950, by section 5(1) of the Land Amendment Act 1950 (1950 No 96).
@@ -1350,7 +1350,7 @@ provided that the Board may, without notice, vary such terms from time to time b
 - (e) where the Crown land is required for a charitable, religious, or educational purpose, or for any purpose which in the opinion of the Board makes the alienation desirable in the public interest, or in the interest of the inhabitants of any particular locality:
 - (f) where because of the special circumstances of the applicant and the hardship which would be caused to him by the calling of public applications it would be equitable to allot him the land without competition.
 
-(2) Before approving any application under this section the Board may require the applicant to advertise his application in some newspaper or newspapers circulating in the locality; and it may also require him to serve notice of his application on the owner, lessee, licensee, or occupier of any land adjacent to the Crown land applied for.
+(2) Before approving any application under this section, the Board may require the applicant to advertise his application in some newspaper or newspapers circulating in the locality; and it may also require him to serve notice of his application on the owner, lessee, licensee, or occupier of any land adjacent to the Crown land applied for.
 
 (3) Where any land is disposed of by way of lease or licence under this section to an applicant who already holds land under lease or licence from the Crown, the Board may, in lieu of issuing a lease or licence over the additional land, incorporate it in his existing lease or licence, subject to such increase in the price or rental value or rent as the Board may determine, but otherwise subject to the same terms and conditions as apply to the existing lease or licence. In this subsection the expression **lease or licence from the Crown** includes a lease, registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and current at the date when the land first became Crown land subject to this Act, of land of which Her Majesty the Queen is the registered proprietor under a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
@@ -1506,7 +1506,7 @@ Despite any enactment or rule of law, the Commissioner may under [section 60](#D
 
 (3) No action shall lie against the Crown under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 by reason of the fact that any pipeline in existence on the land at the time of the grant or reservation, if registered under that Act, was not on the line or lines indicated in the instrument making the grant or reservation.
 
-(4) In this section the term **pipeline** means any pipes or system of pipes for the supply of water or for the disposal of storm water or sewage; and includes any septic tank, any drain, any well, and any water bore.
+(4) In this section, the term **pipeline** means any pipes or system of pipes for the supply of water or for the disposal of storm water or sewage; and includes any septic tank, any drain, any well, and any water bore.
 
 <details><summary>Amendment history</summary>
 
@@ -1560,7 +1560,7 @@ provided that no renewable lease under this Act of land comprised in a reserve o
 
 (2) The term of 33 years shall commence on the next 1 January or 1 July following the date of the lease, and there shall be added to the term the period between the date of the lease and the said day. In the case of a renewal lease, the term shall commence on 1 January or 1 July next following the determination of the former lease.
 
-(3) The yearly rent payable during the first term of a renewable lease shall be—
+(3) The yearly rent payable during the first term of a renewable lease shall be,—
 
 - (a) for the first 11 years of the term, 4.5% of the rental value of the land as determined by the Board, or, where the land is disposed of at auction or by tender, as fixed in the contract:
 - (b) for the next 2 successive periods of 11 years of the term, at a rent determined in respect of each of those periods in the manner provided in [section 132A](#DLM252491).
@@ -1594,7 +1594,7 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 
 #### 64 Purchases for cash
 
-(1) Where land available for disposal under this Act is purchased for cash the purchaser shall pay the balance of the purchase price (over and above the deposit required by this Act) within 1 month after the approval of the application or, in the case of land which requires to be surveyed, within 1 month after he has received notice from the Commissioner of the completion of the survey thereof.
+(1) Where land available for disposal under this Act is purchased for cash, the purchaser shall pay the balance of the purchase price (over and above the deposit required by this Act) within 1 month after the approval of the application or, in the case of land which requires to be surveyed, within 1 month after he has received notice from the Commissioner of the completion of the survey thereof.
 
 (2) Where the balance of the purchase price is not paid as provided in the last preceding subsection, the contract for the sale of the land may be cancelled by the Board, and thereupon, unless the Board otherwise determines, the deposit shall be deemed to be forfeited.
 
@@ -1602,7 +1602,7 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 
 #### 65 Purchases on deferred payments
 
-(1) Where land available for disposal under this Act is purchased on deferred payments the purchaser shall on the approval of his application pay the deposit required by this Act, and shall thereupon be entitled to receive a deferred-payment licence in respect of the land.
+(1) Where land available for disposal under this Act is purchased on deferred payments, the purchaser shall on the approval of his application pay the deposit required by this Act, and shall thereupon be entitled to receive a deferred-payment licence in respect of the land.
 
 (2) The licence shall be for such period, not exceeding 30 years, as may be fixed by the Board, to commence on the next 1 January or 1 July following the date thereof.
 
@@ -1671,7 +1671,7 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 
 (3) The Board shall not grant a recreation permit in respect of any land for any purpose that, in the opinion of the Board, is incompatible with any water or soil conservation objectives relating to the land.
 
-(4) As a condition of granting a recreation permit to the holder of any pastoral lease or pastoral occupation licence the Board may require the holder to surrender to the Board any part of the land comprised in the lease or licence in order to facilitate erosion prevention measures.
+(4) As a condition of granting a recreation permit to the holder of any pastoral lease or pastoral occupation licence, the Board may require the holder to surrender to the Board any part of the land comprised in the lease or licence in order to facilitate erosion prevention measures.
 
 (5) Every recreation permit shall be deemed to be issued subject to the condition that the holder will comply with all local authority bylaws, rules, regulations, and requisitions, and with the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
@@ -1694,13 +1694,13 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 
 #### 67 Disposal of land in special cases
 
-(1) Where in the opinion of the Board any Crown land available for disposal under this Act cannot properly be classified under subsection (1) of [section 51](#DLM251497) as farm land, urban land, or commercial or industrial land, the Board may sell that land or grant a lease thereof for any term not exceeding 33 years, with or without a right of renewal, perpetual or otherwise, for the same term. Any such sale or lease and every renewal lease shall be at such price or rent and subject to such terms and conditions as the Board may in each case determine.
+(1) Where, in the opinion of the Board, any Crown land available for disposal under this Act cannot properly be classified under subsection (1) of [section 51](#DLM251497) as farm land, urban land, or commercial or industrial land, the Board may sell that land or grant a lease thereof for any term not exceeding 33 years, with or without a right of renewal, perpetual or otherwise, for the same term. Any such sale or lease and every renewal lease shall be at such price or rent and subject to such terms and conditions as the Board may in each case determine.
 
-(2) Any Crown land available for disposal under this Act which in the opinion of the Board ought not for any reason to be permanently alienated from the Crown by way of sale may be leased for any term, not exceeding 33 years, with or without a right of renewal, perpetual or otherwise, for the same term. Any such lease and any renewal thereof shall be at such rent and subject to such terms and conditions as the Board in each case determines, but no such lease and no renewal of any such lease shall confer any right of acquiring the fee simple.
+(2) Any Crown land available for disposal under this Act, that, in the opinion of the Board, ought not for any reason to be permanently alienated from the Crown by way of sale, may be leased for any term, not exceeding 33 years, with or without a right of renewal, perpetual or otherwise, for the same term. Any such lease and any renewal thereof shall be at such rent and subject to such terms and conditions as the Board in each case determines, but no such lease and no renewal of any such lease shall confer any right of acquiring the fee simple.
 
-(3) Any Crown land in the vicinity of a national park available for disposal under this Act which in the opinion of the Board is suitable or adaptable for residential or commercial purposes may be classified by the Board as a special leasing area, and may be subdivided for residential or commercial purposes and disposed of by way of lease in accordance with subsection (2). All money received by way of rent or otherwise from any such disposal shall be paid by the department into a Departmental Bank Account and, subject to the approval of the Minister, may, without further appropriation than this section, be paid out of that Departmental Bank Account and paid and applied under [section 57](../1980/66-national-parks-act-1980.md#DLM38275) of the National Parks Act 1980 as if it were money received under that Act.
+(3) Any Crown land in the vicinity of a national park available for disposal under this Act, that, in the opinion of the Board, is suitable or adaptable for residential or commercial purposes, may be classified by the Board as a special leasing area, and may be subdivided for residential or commercial purposes and disposed of by way of lease in accordance with subsection (2). All money received by way of rent or otherwise from any such disposal shall be paid by the department into a Departmental Bank Account and, subject to the approval of the Minister, may, without further appropriation than this section, be paid out of that Departmental Bank Account and paid and applied under [section 57](../1980/66-national-parks-act-1980.md#DLM38275) of the National Parks Act 1980 as if it were money received under that Act.
 
-(4) Any Crown land available for disposal under this Act which in the opinion of the Board ought not for any reason to be permanently alienated from the Crown by way of sale until a period of time has elapsed or certain conditions have been fulfilled may be leased for any term, not exceeding 33 years, at such rent and subject to such terms and conditions as the Board in each case determines. Any such lease may confer on the lessee the right on the expiry thereof, if all the terms and conditions have been complied with, to elect to purchase the land for cash or on deferred payments or to take a renewable lease under this Act at such price or rental value and subject to such terms and conditions as the Board may then in each case determine. If the lessee is dissatisfied with the price or rental value determined by the Board, he may require the price or rental value to be determined by the Land Valuation Tribunal, and thereupon the provisions of this Act relating to appeals to the Land Valuation Tribunal shall, with the necessary modifications, apply, as if the lessee were the lessee under a renewable lease exercising his right to acquire the fee simple or his right of renewal of his lease, as the case may be.
+(4) Any Crown land available for disposal under this Act, that, in the opinion of the Board, ought not for any reason to be permanently alienated from the Crown by way of sale until a period of time has elapsed or certain conditions have been fulfilled, may be leased for any term, not exceeding 33 years, at such rent and subject to such terms and conditions as the Board in each case determines. Any such lease may confer on the lessee the right on the expiry thereof, if all the terms and conditions have been complied with, to elect to purchase the land for cash or on deferred payments or to take a renewable lease under this Act at such price or rental value and subject to such terms and conditions as the Board may then in each case determine. If the lessee is dissatisfied with the price or rental value determined by the Board, he may require the price or rental value to be determined by the Land Valuation Tribunal, and thereupon the provisions of this Act relating to appeals to the Land Valuation Tribunal shall, with the necessary modifications, apply, as if the lessee were the lessee under a renewable lease exercising his right to acquire the fee simple or his right of renewal of his lease, as the case may be.
 
 1924 No 31 ss 152, 366; 1930 No 35 s 2
 
@@ -1720,7 +1720,7 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 
 #### 67A Special leases may limit or exclude trespass rights
 
-(1) A lease under [section 67](#DLM251778) may provide that specified people or kinds of people have the right to enter and remain on the land held under it or any specified part of it without the consent of the lessee, either unconditionally or subject to the observance of any conditions specified in the lease; and in that case—
+(1) A lease under [section 67](#DLM251778) may provide that specified people or kinds of people have the right to enter and remain on the land held under it or any specified part of it without the consent of the lessee, either unconditionally or subject to the observance of any conditions specified in the lease; and in that case,—
 
 - (a) subject to paragraph (b), when any person (or person of the kind) specified enters or remains on the land or part, the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926) applies as if the person were not a trespasser on it; but
 - (b) if the right is subject to the observance of a condition and the person fails or refuses to observe it,—
@@ -1729,7 +1729,7 @@ provided also that on the death of the lessee the Board may, in its discretion, 
   - (iii) if the person was warned to leave the land or part, the warning has effect as a warning under [section 3](../1980/65-trespass-act-1980.md#DLM36943) of that Act; and
   - (iv) if the person was warned to stay off the land or part, the warning has effect as a warning under [section 4](../1980/65-trespass-act-1980.md#DLM36944) of that Act.
 
-(2) A lease under [section 67](#DLM251778) may empower the Commissioner to authorise people (whether specified people or people of any specified kind) to enter and remain on the land held under it or any specified part of it without the consent of the lessee, either unconditionally or subject to the observance of any conditions specified in the authority; and in that case—
+(2) A lease under [section 67](#DLM251778) may empower the Commissioner to authorise people (whether specified people or people of any specified kind) to enter and remain on the land held under it or any specified part of it without the consent of the lessee, either unconditionally or subject to the observance of any conditions specified in the authority; and in that case,—
 
 - (a) subject to paragraph (b), when any person (or person of the kind) authorised enters or remains on the land or part, the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926) applies as if the person were not a trespasser on it; but
 - (b) if the authority is subject to the observance of a condition and the person fails or refuses to observe it,—
@@ -1864,7 +1864,7 @@ Two or more persons may make application to purchase or take on lease or licence
 
 (2) A director, attorney, or agent of a body corporate may make on its behalf any of the declarations required by this Act or by any former Land Act.
 
-(3) If any person in any statutory declaration required under this Act or any former Land Act wilfully declares to anything which is false, any lease or licence acquired through any such declaration shall on conviction of the declarant for making a false declaration, be deemed to be forfeited.
+(3) If any person in any statutory declaration required under this Act or any former Land Act wilfully declares to anything which is false, any lease or licence acquired through any such declaration shall, on conviction of the declarant for making a false declaration, be deemed to be forfeited.
 
 (4) Where the Commissioner has reason to believe that any statement in any declaration made by any applicant for land is false, or that the applicant in making the same had in any manner evaded or attempted to evade the requirements of this Act in their true intent and spirit, the Board, on the report of the Commissioner, may, in its discretion, hold an inquiry into the case, and may declare forfeited all the rights of the applicant to the land and all moneys paid in respect thereof; and in such case the land shall again be open for disposal as if it had not been allotted, or, if the applicant has purchased and subsequently parted with the land, he shall be liable to a fine of an amount equal to 25% of the purchase money, to be recovered in a summary manner.
 
@@ -1876,7 +1876,7 @@ Two or more persons may make application to purchase or take on lease or licence
 
 #### 75 Board may reject application
 
-(1) The Board shall at all times have power, in the public interest and in its discretion, to refuse any application whatsoever, and in the event of any such refusal the Board shall cause an entry to be made in its minutes of the ground on which that refusal was based.
+(1) The Board shall at all times have power, in the public interest and in its discretion, to refuse any application whatsoever and, in the event of any such refusal, the Board shall cause an entry to be made in its minutes of the ground on which that refusal was based.
 
 (2) Before taking a ballot or otherwise disposing of any application for land the Board may, in such manner as it thinks fit, inquire into all matters affecting an applicant's suitability or his right of preference under this Act, and may reject any application where the applicant refuses or fails to answer any such inquiries to the satisfaction of the Board.
 
@@ -1932,13 +1932,13 @@ provided, however, that the further ballot shall be taken not later than 2 month
 
 #### 79 Approval of application and payment of deposit
 
-(1) Where public applications have been called for any land the Commissioner, as soon as possible after the date fixed for making applications, shall notify each applicant of the result of his application and of the name of the successful applicant.
+(1) Where public applications have been called for any land, the Commissioner, as soon as possible after the date fixed for making applications, shall notify each applicant of the result of his application and of the name of the successful applicant.
 
 (2) The successful applicant shall forthwith after he is notified of the approval of his application pay the required deposit and the value or portion thereof of any improvements purchased by him, in accordance with the next 2 succeeding subsections:
 
 provided that the Commissioner may in his discretion allow such further time for payment as in the circumstances appears to him to be reasonable.
 
-(3) The required deposit shall be—
+(3) The required deposit shall be,—
 
 - (a) where land is acquired on lease or licence, other than a deferred-payment licence, an amount equal to half of the annual rent payable under the lease or licence:
 - (b) where land is purchased for cash, one-fifth of the purchase price:
@@ -1956,7 +1956,7 @@ provided that the Commissioner may in his discretion allow such further time for
 
 #### 80 Applications for unsurveyed land
 
-(1) Where application is made to acquire land under this Act and the land requires to be surveyed, the Commissioner may require the applicant to pay the estimated cost of survey to the department, and until that amount is paid the Board may decline to consider the application.
+(1) Where application is made to acquire land under this Act and the land requires to be surveyed, the Commissioner may require the applicant to pay the estimated cost of survey to the department and, until that amount is paid, the Board may decline to consider the application.
 
 (2) If the application is refused, or the land is withdrawn from disposal, the survey deposit shall be refunded; but if the application is approved and the applicant refuses or delays to complete, within such time as the Board requires, the purchase or lease or licence of the land after survey, the survey deposit shall be deemed to be forfeited unless the Board, having regard to the circumstances of the case, directs that it be refunded in whole or in part.
 
@@ -2086,7 +2086,7 @@ provided that the Commissioner may in his discretion allow such further time for
 
 (3) The holder of a deferred-payment licence under this Act who is not in arrear with any instalment of purchase money and interest shall be entitled to a rebate of part of the interest portion of each half-yearly instalment calculated as if the interest portion of that instalment were at such rate as may be fixed by the Minister of Finance, if that instalment is paid within 1 month after the day appointed for the payment thereof.
 
-(4) For the purpose of this section payment of a half-yearly instalment shall be deemed to have been made within the period of 1 month if within that period it is in course of transmission by post to the department.
+(4) For the purpose of this section, payment of a half-yearly instalment shall be deemed to have been made within the period of 1 month if within that period it is in course of transmission by post to the department.
 
 (5) Any rebate to which a lessee or licensee is entitled under this section may be deducted and retained by him from the full amount when payment is being made.
 
@@ -2119,9 +2119,9 @@ Where, pursuant to any authority conferred by this Act or any other enactment, a
 
 (1) The holder of every lease of Crown land on which there are improvements belonging to the Crown may, with the approval of the Board, at any time elect to purchase those improvements at the value at which they are included in the rental value of the land. Any such purchase may be for cash or over such period as the Board approves.
 
-(2) Where the purchase price is payable otherwise than in cash the amount owing to the Crown shall be deemed to have been advanced to the lessee by the Board and shall be secured and made payable in such manner and subject to such conditions as the Board determines, together with interest thereon at such rate as may be determined by the Minister of Finance.
+(2) Where the purchase price is payable otherwise than in cash, the amount owing to the Crown shall be deemed to have been advanced to the lessee by the Board and shall be secured and made payable in such manner and subject to such conditions as the Board determines, together with interest thereon at such rate as may be determined by the Minister of Finance.
 
-(3) Where a lessee elects to purchase improvements belonging to the Crown in accordance with the provisions of this section the rental value of the land and the rent payable under the lease shall be reduced proportionately as follows:
+(3) Where a lessee elects to purchase improvements belonging to the Crown in accordance with the provisions of this section, the rental value of the land and the rent payable under the lease shall be reduced proportionately as follows:
 
 - (a) where the purchase is made concurrently with the renewal of the lease, or with the exchange of the lease pursuant to [Part 7](#DLM252437), as from the commencement of the term of the renewal or exchanged lease:
 - (b) where the purchase is made during the currency of the lease, as from the date on which the purchase price is paid (where the improvements are purchased for cash), or as from the date on which the purchase money is deemed to be advanced to the lessee by the Board (where the improvements are purchased over a period of time).
@@ -2145,7 +2145,7 @@ Where, pursuant to any authority conferred by this Act or any other enactment, a
 
 (4) Notwithstanding anything in subsection (3), the Land Valuation Tribunal shall not determine the value of the improvements to be less than the value of improvements on the land at the commencement of the lease as recorded in the schedule to the lease:
 
-provided that where, on a revaluation under [section 139](#DLM252709) or the corresponding provisions of any former Land Act, the value of those improvements has been reduced, then, for the purposes of this section the value of those improvements as determined on that revaluation shall be deemed to be their value at the commencement of the lease.
+provided that where, on a revaluation under [section 139](#DLM252709) or the corresponding provisions of any former Land Act, the value of those improvements has been reduced, then, for the purposes of this section, the value of those improvements as determined on that revaluation shall be deemed to be their value at the commencement of the lease.
 
 (5) *\[Repealed\]*
 
@@ -2380,7 +2380,7 @@ The executors, administrators, or trustees of the deceased owner of any lease or
 
 #### 99 Land to be properly farmed
 
-In every lease or licence under this Act or any former Land Act of farm land or pastoral land there shall be implied on the part of the lessee or licensee a covenant that he will throughout the term of the lease or licence,—
+In every lease or licence under this Act or any former Land Act of farm land or pastoral land, there shall be implied on the part of the lessee or licensee a covenant that he will throughout the term of the lease or licence,—
 
 - (a) farm the land diligently and in a husbandlike manner according to the rules of good husbandry, and will not in any way commit waste:
 - (b) keep the land free from wild animals, rabbits, and other vermin, and generally comply with the provisions of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
@@ -2414,7 +2414,7 @@ provided that the consent of the Commissioner shall not be necessary where any t
 
 #### 101 Implied covenants as to improvements
 
-In every lease or licence under this Act or any former Land Act there shall be implied a covenant on the part of the lessee or licensee that he will to the satisfaction of the Commissioner throughout the term of the lease or licence,—
+In every lease or licence under this Act or any former Land Act, there shall be implied a covenant on the part of the lessee or licensee that he will to the satisfaction of the Commissioner throughout the term of the lease or licence,—
 
 - (a) cut and trim all live fences and hedges, clear the land of all noxious weeds, and comply with the provisions of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
 - (b) maintain all improvements belonging to the Crown (including improvements which are being purchased by the lessee or licensee by instalments over a period of years), and repair and maintain and keep in good substantial repair, order, and condition all buildings, fences, gates, and other erections then existing or thereafter erected on the said land, and will not, without the prior written consent of the Commissioner, pull down or remove them, or any part of them:
@@ -2432,7 +2432,7 @@ In every lease or licence under this Act or any former Land Act there shall be i
 
 #### 102 Covenants to be binding on executors and assigns
 
-(1) Every covenant implied by any of the last 3 preceding sections shall be deemed to be entered into on the part of the lessee or licensee for himself, his executors, administrators, and permitted assigns; and in those sections the words **lessee or licensee** shall, where the context so requires or admits, be deemed to include the lessee or licensee and his executors, administrators, and permitted assigns.
+(1) Every covenant implied by any of the last 3 preceding sections shall be deemed to be entered into on the part of the lessee or licensee for himself, his executors, administrators, and permitted assigns; and, in those sections, the words **lessee or licensee** shall, where the context so requires or admits, be deemed to include the lessee or licensee and his executors, administrators, and permitted assigns.
 
 (2) Every covenant implied by any of the last 3 preceding sections shall be binding on the lessee or licensee as if fully set out in the lease or licence; and non-fulfilment of any such covenant shall be a breach of the covenants and conditions of the lease or licence entitling the Board to declare the lease or licence to be forfeit under the provisions of this Act.
 
@@ -2598,7 +2598,7 @@ the Commissioner may prepare and sign a certificate setting forth such particula
 
 (3) Any land so incorporated in a lease or licence shall be subject to the same reservations, trusts, rights, titles, interests, and encumbrances as those to which the land with which it is incorporated is subject.
 
-(4) In this section the expression **lease or licence** includes a lease current at the date when the land first became Crown land subject to this Act of land of which Her Majesty the Queen is the registered proprietor under a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md). Where land is incorporated in any such last-mentioned lease the District Land Registrar, on production of the certificate by the Commissioner referred to in subsection (1), shall, without further authority than this subsection, issue a certificate of title in the name of Her Majesty the Queen for the land incorporated in the lease. Every such last-mentioned certificate of title shall continue in force until the expiration or sooner determination of the lease, and shall then be cancelled by the District Land Registrar.
+(4) In this section, the expression **lease or licence** includes a lease current at the date when the land first became Crown land subject to this Act of land of which Her Majesty the Queen is the registered proprietor under a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md). Where land is incorporated in any such last-mentioned lease the District Land Registrar, on production of the certificate by the Commissioner referred to in subsection (1), shall, without further authority than this subsection, issue a certificate of title in the name of Her Majesty the Queen for the land incorporated in the lease. Every such last-mentioned certificate of title shall continue in force until the expiration or sooner determination of the lease, and shall then be cancelled by the District Land Registrar.
 
 1924 No 31 s 105
 
@@ -2667,7 +2667,7 @@ the new, renewed, or substituted lease or licence is subject to (or has the bene
 
 (3) On completion of all necessary surveys (if any) the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor may file in the office of the District Land Registrar a certificate in the form set out in [Schedule 2](#DLM253256) of this Act certified as correct by the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor. Every such certificate shall have the same effect as a warrant issued under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, and the District Land Registrar shall issue a certificate of title for the land under that Act accordingly.
 
-(4) The land comprised in any certificate of title issued pursuant to such a certificate by the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall be deemed to be subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) as from the date fixed by the last-mentioned certificate as the date of acquisition of title thereto, and that date shall for all purposes whatsoever be deemed the ante-vesting date in the same manner as if the ante-vesting date had been inserted in a Crown grant of the land.
+(4) The land comprised in any certificate of title issued pursuant to such a certificate by the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall be deemed to be subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) as from the date fixed by the last-mentioned certificate as the date of acquisition of title thereto, and that date shall for all purposes whatsoever be deemed the antevesting date in the same manner as if the antevesting date had been inserted in a Crown grant of the land.
 
 (5) The date fixed by the certificate of the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor as the date of acquisition of title to the land comprised in that certificate shall,—
 
@@ -2742,14 +2742,14 @@ the new, renewed, or substituted lease or licence is subject to (or has the bene
 (1) For the purpose of facilitating the settlement of Crown land or of assisting lessees or licensees of Crown land in the development of their holdings, the Board may make advances or readvances for—
 
 - (a) the erection, protection, preservation, and improvement of buildings on the land:
-- (b) the clearing, draining, fencing, cultivation, grassing or general improvement of the land:
+- (b) the clearing, draining, fencing, cultivation, grassing, or general improvement of the land:
 - (c) the provision of electric power, telephone services, and water:
 - (d) the purchase of fencing materials, grass seed, lime, manure, implements, farm machinery, and other things required for the profitable occupation of the land:
 - (e) the purchase of livestock to depasture on the land.
 
 (2) The amount of any advance under this section may be paid from time to time by progress payments.
 
-(3) The power to make readvances under subsection (1) is hereby declared to include power to readvance on current account for the purposes set out in that subsection, or for the purpose of enabling lessees or licensees to liquidate seasonal or other expenditure relative to their farming operations, any proceeds derived from the sale of livestock, chattels, or produce and credited to the current account.
+(3) The power to make readvances under subsection (1) is hereby declared to include power to readvance on current account for the purposes set out in that subsection, or for the purpose of enabling lessees or licensees to liquidate seasonal or other expenditure relative to their farming operations, any proceeds derived from the sale of livestock, chattels, or produce, and credited to the current account.
 
 (4) *\[Repealed\]*
 
@@ -2773,7 +2773,7 @@ Where the Board is satisfied that the area of Crown land held by any lessee or l
 
 (1) All moneys advanced under the last 2 preceding sections shall be secured by way of mortgage to the Crown over the lessee's or licensee's interest in the land and, in the case of an advance for the purchase of livestock and chattels, by a bill of sale over his livestock and chattels. Any such mortgage and bill of sale shall be in such form, for such term, and subject to such conditions as the Board may approve, and at such rate of interest as may be approved by the Minister of Finance.
 
-(2) If any such advance is secured by mortgage providing for payment of principal and interest by instalments, and the lessee or licensee (not being in arrear with any previous instalment or other payment due under his lease or licence) pays an instalment on or before its due date, or within 1 month after its due date, he shall be entitled to a rebate of such proportion as may be fixed by the Minister of Finance of so much of the instalment as consists of interest. Any rebate under this subsection may be deducted and retained by the lessee or licensee from the full amount of the instalment when making the payment. For the purposes of this subsection a payment of an instalment shall be deemed to have been made within the period of 1 month if within that period it is in course of transmission by post to the department.
+(2) If any such advance is secured by mortgage providing for payment of principal and interest by instalments, and the lessee or licensee (not being in arrear with any previous instalment or other payment due under his lease or licence) pays an instalment on or before its due date, or within 1 month after its due date, he shall be entitled to a rebate of such proportion as may be fixed by the Minister of Finance of so much of the instalment as consists of interest. Any rebate under this subsection may be deducted and retained by the lessee or licensee from the full amount of the instalment when making the payment. For the purposes of this subsection, a payment of an instalment shall be deemed to have been made within the period of 1 month if within that period it is in course of transmission by post to the department.
 
 (3) In cases of hardship the Board may postpone or remit the payment of interest on any such advance or, in the case of an advance repayable by instalments, may postpone the payment of any instalment, and may also remit the interest portion of any instalment. Moneys postponed under this subsection shall not be deemed to be payments in arrear for the purposes of the last preceding subsection.
 
@@ -2824,7 +2824,7 @@ provided that, subject to the provisions of this Act,—
 
 - (a) the Board shall first ascertain—
   - (i) the amount of the yearly rent on the purchase price of the land established under subsection (7) (excluding any provision for goodwill) calculated at a percentage of that purchase price, which percentage shall be determined in accordance with subsection (7B):
-  - (ii) the unexpired term of the lease, which for the purposes of this subsection shall be the unexpired term of the current period of 11 years of the lease, or, where there is no provision in the lease for a review of rent at successive periods of 11 years, the unexpired term of the lease or 11 years, whichever is the lesser:
+  - (ii) the unexpired term of the lease that, for the purposes of this subsection, shall be the unexpired term of the current period of 11 years of the lease or, where there is no provision in the lease for a review of rent at successive periods of 11 years, the unexpired term of the lease or 11 years, whichever is the lesser:
 - (b) the value of the lessee's goodwill in the lease shall then be calculated on an actuarial basis as the lessee's interest in the present value of the excess (if any) of the annual rent, established under subparagraph (i) of paragraph (a), over the annual rent payable under the lease for the unexpired term ascertained under subparagraph (ii) of that paragraph. The rate of interest for the purpose of the calculation shall be equal to the percentage of the purchase price adopted in order to ascertain the amount of the yearly rent for the purposes of subparagraph (i) of paragraph (a), calculated with half-yearly rests:
 - (c) where the Board is of the opinion that, in the case of a lease of farm land, the value ascertained under paragraph (c) of subsection (5) includes a potential value for purposes other than farming purposes, the Board shall also ascertain the value of the land as if unaffected by that potential value, and the value so ascertained shall, notwithstanding the provisions of subparagraph (i) of paragraph (a), be used for the purpose of calculating the value of the lessee's goodwill in the lease under this subsection.
 
@@ -2845,7 +2845,7 @@ provided that, subject to the provisions of this Act,—
 
 (10) Within 1 month after the receipt of the notice referred to in subsection (8), the lessee shall elect by notice in writing to the Commissioner whether to purchase the land for cash or on deferred payments, and shall state in the notice whether he agrees to the purchase price set out in the notice given him by the Commissioner, or whether he requires the purchase price to be determined by the Land Valuation Tribunal as hereinafter provided. If the lessee omits to give to the Commissioner within the time limited therefor notice of his election as aforesaid, he shall be deemed to have agreed to the values set out in the notice given him by the Commissioner and to have elected to purchase the fee simple for cash at the purchase price set out therein.
 
-(11) The right of purchase conferred by this section on the holder of a lease in perpetuity or of a licence for occupation with right of purchase or of any lease under which the lessee or licensee has the right to acquire the fee simple at a price specified in the lease or licence or of any lease over any land acquired by the Crown under [section 85](../1955/38-maori-reserved-land-act-1955.md#DLM290456) of the Maori Reserved Land Act 1955 or any former Maori Townships Act shall be in addition to and not in substitution for any right which the lessee or licensee already has of acquiring the fee simple of the land conferred by his lease or licence or by any former Land Act. In the case of any other lease the right conferred by this section is in substitution for any right (absolute or conditional) which the lessee already has of acquiring the fee simple, and no such right conferred by any such lease current at the commencement of this Act shall be exercisable after the commencement of this Act.
+(11) The right of purchase conferred by this section on the holder of a lease in perpetuity, or of a licence for occupation with right of purchase, or of any lease under which the lessee or licensee has the right to acquire the fee simple at a price specified in the lease or licence, or of any lease over any land acquired by the Crown under [section 85](../1955/38-maori-reserved-land-act-1955.md#DLM290456) of the Maori Reserved Land Act 1955 or any former Maori Townships Act, shall be in addition to, and not in substitution for, any right which the lessee or licensee already has of acquiring the fee simple of the land conferred by his lease or licence or by any former Land Act. In the case of any other lease, the right conferred by this section is in substitution for any right (absolute or conditional) that the lessee already has of acquiring the fee simple, and no such right conferred by any such lease current at the commencement of this Act shall be exercisable after the commencement of this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -2870,7 +2870,7 @@ provided that, subject to the provisions of this Act,—
 
 (1) Where the lessee requires the values set out in subsection (5) or the value ascertained by the Board pursuant to paragraph (c) of subsection (7A) of the last preceding section to be determined by the Land Valuation Tribunal, the Commissioner shall, as soon as possible after the notice of the lessee's requirement in that behalf has been received, file in the appropriate office of the District Court (as defined in [section 2](50-land-valuation-court-act-1948.md#DLM249219) of the Land Valuation Proceedings Act 1948) an application to have the said values or, as the case may be, the value so ascertained determined by the Land Valuation Tribunal. The application shall be accompanied by a copy of the Commissioner's notification to the lessee pursuant to subsection (8) of the last preceding section, and a copy of the lessee's notice given pursuant to subsection (10) of that section.
 
-(2) After hearing the application the Land Valuation Tribunal shall determine the values set out in subsection (5) or the value ascertained by the Board pursuant to paragraph (c) of subsection (7A) of the last preceding section. Subject to the right of appeal to the Administrative Division of the High Court vested in any party, the purchase price of the land shall be fixed in accordance with the values so determined by the Tribunal:
+(2) After hearing the application, the Land Valuation Tribunal shall determine the values set out in subsection (5) or the value ascertained by the Board pursuant to paragraph (c) of subsection (7A) of the last preceding section. Subject to the right of appeal to the Administrative Division of the High Court vested in any party, the purchase price of the land shall be fixed in accordance with the values so determined by the Tribunal:
 
 provided that, notwithstanding anything hereinbefore contained, the Land Valuation Tribunal or the Administrative Division of the High Court shall not determine the value of the improvements referred to in paragraph (b) of subsection (5) of [section 122](#DLM252438) to be less than the value of improvements on the land at the commencement of the lease as recorded in the schedule to the lease:
 
@@ -2906,7 +2906,7 @@ provided also that where, on a revaluation under [section 139](#DLM252709) or th
 
 (1) If the lessee elects to purchase for cash, he shall within 3 months after the delivery of the notice required to be given to him by subsection (8) of [section 122](#DLM252438), or, as the case may be, within 3 months after the making of the order of the Land Valuation Tribunal (where the lessee has required the values referred to in subsection (5) of that section to be determined by the Tribunal), pay the purchase price together with all rent accrued and accruing due under the lease up to the date of receipt of that payment by the Commissioner and the balance of purchase price owing by the lessee in respect of the purchase by the lessee from the lessor of any improvements on the land included in the lease, and not secured by any encumbrance registered against the lease, and upon those payments being made in full the purchase shall be deemed to have been completed and the lessee shall be entitled to a certificate of title in respect of the land purchased.
 
-(2) If the lessee elects to purchase upon deferred payments the following provisions shall apply:
+(2) If the lessee elects to purchase upon deferred payments, the following provisions shall apply:
 
 - (a) he shall within 3 months after the delivery of the notice required to be given to him pursuant to subsection (8) of [section 122](#DLM252438), or, as the case may be, within 3 months after the making of the order of the Land Valuation Tribunal (where the lessee has required the said values to be determined by the Tribunal), pay a deposit of such amount as may be fixed by the Board, together with all rent accrued and accruing due under the lease up to the date of receipt of that deposit by the Commissioner:
 - (b) upon such payment the lease shall determine, and the lessee shall hold the land under deferred-payment licence from the date of payment.
@@ -3028,7 +3028,7 @@ provided that any amount outstanding in respect of interest at the date of comme
 
 #### 128 Special provisions as to leases of unclaimed land granted under the Public Trust Office Act 1908
 
-(1) The provisions of [sections 122 to 126](#DLM252438) shall apply to every lease current at the commencement of this Act granted under section 68 of the Public Trust Office Act 1908 of unclaimed land which by virtue of section 76 of that Act has become the property of the Crown before the commencement of this Act, or becomes the property of the Crown at any time after the commencement of this Act, as if those leases were renewable leases under a former Land Act.
+(1) The provisions of [sections 122 to 126](#DLM252438) shall apply to every lease current at the commencement of this Act granted under section 68 of the Public Trust Office Act 1908 of unclaimed land that, by virtue of section 76 of that Act, has become the property of the Crown before the commencement of this Act, or becomes the property of the Crown at any time after the commencement of this Act, as if those leases were renewable leases under a former Land Act.
 
 (2) *\[Repealed\]*
 
@@ -3069,7 +3069,7 @@ Notwithstanding anything contained in any lease or in any former Land Act, the y
 
 #### 131 Valuation for calculation of renewal rent
 
-(1) Not earlier than 2 years and not later than 1 year before the expiry of a renewable lease the Board shall cause the following values to be ascertained:
+(1) Not earlier than 2 years and not later than 1 year before the expiry of a renewable lease, the Board shall cause the following values to be ascertained:
 
 - (a) the value of the improvements which are then in existence and unexhausted on the land included in the lease:
 - (b) the value at the commencement of the lease of all improvements included in the rental value at the commencement of the lease:
@@ -3164,7 +3164,7 @@ provided that, subject to the provisions of this Act,—
 
 (1) Where the lessee requires the values specified in subsection (1) of [section 132](#DLM252488) or subsection (1) of [section 132A](#DLM252491) to be determined by the Land Valuation Tribunal as provided in subsection (1) of the said section 132 or subsection (2) of the said section 132A, as the case may be, the Commissioner shall, as soon as possible after the lessee's notification of his election is received, file in the appropriate office of the District Court (as defined in [section 2](50-land-valuation-court-act-1948.md#DLM249219) of the Land Valuation Proceedings Act 1948) an application to have the said values determined by the Tribunal. The application shall be accompanied by a copy of the Commissioner's notification to the lessee pursuant to subsection (6) of the said [section 131](#DLM252480) or subsection (2) of the said section 132A, as the case may be, and a copy of the lessee's notice of election pursuant to subsection (1) of the said section 132 or subsection (2) of the said section 132A.
 
-(2) After hearing the application, the Land Valuation Tribunal shall determine the values as required by the lessee or any of those values, as the case may be. Subject to any right of appeal to the High Court vested in any party, the rental value of the land for the purposes of any renewal lease or, as the case may be, for the next ensuing period of 11 years of the term of a renewable lease shall be fixed in accordance with the value of the land included in the lease exclusive of improvements as so determined by the Tribunal and the value of improvements, if any, as ascertained by the Board under paragraph (b) of subsection (1) of [section 131](#DLM252480):
+(2) After hearing the application, the Land Valuation Tribunal shall determine the values as required by the lessee or any of those values, as the case may be. Subject to any right of appeal to the High Court vested in any party, the rental value of the land for the purposes of any renewal lease or, as the case may be, for the next ensuing period of 11 years of the term of a renewable lease, shall be fixed in accordance with the value of the land included in the lease exclusive of improvements as so determined by the Tribunal and the value of improvements, if any, as ascertained by the Board under paragraph (b) of subsection (1) of [section 131](#DLM252480):
 
 provided that, notwithstanding anything hereinbefore contained, the Land Valuation Tribunal or the High Court shall not determine the value of the improvements referred to in paragraph (b) of subsection (1) of [section 131](#DLM252480) to be less than the value of improvements on the land at the commencement of the lease as recorded in the schedule to the lease:
 
@@ -3314,7 +3314,7 @@ provided that no remission or postponement of rent shall be granted hereunder to
 
 #### 140 Appeal to Land Valuation Tribunal
 
-(1) Any lessee who is dissatisfied with the determination of the Board under the last preceding section may within 2 months after receipt of notice of the determination, appeal from that determination to the Land Valuation Tribunal. Every such appeal shall be filed in the appropriate office of the District Court (as defined in [section 2](50-land-valuation-court-act-1948.md#DLM249219) of the Land Valuation Proceedings Act 1948), and a copy of the appeal shall be served on the Commissioner.
+(1) Any lessee who is dissatisfied with the determination of the Board under the last preceding section may, within 2 months after receipt of notice of the determination, appeal from that determination to the Land Valuation Tribunal. Every such appeal shall be filed in the appropriate office of the District Court (as defined in [section 2](50-land-valuation-court-act-1948.md#DLM249219) of the Land Valuation Proceedings Act 1948), and a copy of the appeal shall be served on the Commissioner.
 
 (2) Every appeal under this section shall contain or be accompanied by such particulars, information, or documents as may be prescribed or as may be required by the Tribunal, and shall be verified by the statutory declaration of the applicant.
 
@@ -3338,9 +3338,9 @@ provided that no remission or postponement of rent shall be granted hereunder to
 
 (2) Where the holder of a deferred-payment licence applies for a revaluation and the rental value of the land as determined by the Board or by the Land Valuation Tribunal, as the case may be, is less than the amount outstanding in respect of the purchase money at the date of the determination, the purchase price shall be reduced to the amount of the rental value as so determined as from 1 January or 1 July, as the case may be, next following the receipt by the Board of the application.
 
-(3) Where the purchase price is reduced in accordance with the last preceding subsection the Board shall make such adjustments as may be appropriate in the half-yearly instalments of purchase money and interest payable.
+(3) Where the purchase price is reduced in accordance with the last preceding subsection, the Board shall make such adjustments as may be appropriate in the half-yearly instalments of purchase money and interest payable.
 
-(4) Where the purchase price is reduced in accordance with this section no adjustment shall be made on account of interest or purchase money paid or payable before the date from which the reduced purchase price operates.
+(4) Where the purchase price is reduced in accordance with this section, no adjustment shall be made on account of interest or purchase money paid or payable before the date from which the reduced purchase price operates.
 
 1926 No 49 s 3(5); 1927 No 33 s 12
 
@@ -3354,11 +3354,11 @@ provided that no remission or postponement of rent shall be granted hereunder to
 
 #### 142 Revaluation of improvements
 
-(1) A lessee or licensee who, pursuant to [section 56](#DLM251714), is purchasing any improvement belonging to the Crown may, not earlier than 3 years nor later than 6 years after the commencement of his lease or licence, apply for a revaluation of those improvements. The provisions of [sections 139](#DLM252709) and [140](#DLM252711) shall apply, with the necessary modifications to any applications for a revaluation of improvements under this section.
+(1) A lessee or licensee who, pursuant to [section 56](#DLM251714), is purchasing any improvement belonging to the Crown may, not earlier than 3 years nor later than 6 years after the commencement of his lease or licence, apply for a revaluation of those improvements. The provisions of [sections 139](#DLM252709) and [140](#DLM252711) shall apply, with the necessary modifications, to any applications for a revaluation of improvements under this section.
 
 (2) Where the value of the improvements as determined by the Board or the Land Valuation Tribunal, as the case may be, is less than the amount outstanding in respect of the purchase price of those improvements at the date of the determination, the purchase price shall be reduced to the amount so determined as from the next half-yearly date for payment of an instalment of the purchase money and interest following the receipt by the Board of the application.
 
-(3) Where the purchase price of the improvements is reduced in accordance with the last preceding subsection the Board shall make such adjustments as may be appropriate in the half-yearly instalments of purchase money and interest payable.
+(3) Where the purchase price of the improvements is reduced in accordance with the last preceding subsection, the Board shall make such adjustments as may be appropriate in the half-yearly instalments of purchase money and interest payable.
 
 (4) Where the purchase price of the improvements is reduced pursuant to the provisions of this section no adjustment shall be made on account of interest or purchase money paid or payable before the date from which the reduced purchase price operates.
 
@@ -3376,7 +3376,7 @@ provided that no remission or postponement of rent shall be granted hereunder to
 
 (1) Where the productivity of any Crown land held under lease or licence has by reason of reversion, deterioration, erosion, national disaster, or other cause been seriously diminished, or where the land has become incapable of being successfully occupied as an independent farm unit, the Board may reduce the rental value or rent or purchase price, as the case may be, to such amount as in the circumstances it considers appropriate, or may accept a surrender of the lease or licence and again allot the land, or any part thereof to the lessee or licensee, together with such further area of Crown land as may be necessary to provide a holding which may be successfully occupied as an independent farm unit.
 
-(2) In allotting any land under the last preceding subsection the Board may determine that the lease or licence shall be exempt either wholly or in part from the payment of rent and of interest on the improvements (if any) for such period and subject to such conditions as it considers in the circumstances to be equitable.
+(2) In allotting any land under the last preceding subsection, the Board may determine that the lease or licence shall be exempt either wholly or in part from the payment of rent and of interest on the improvements (if any) for such period and subject to such conditions as it considers in the circumstances to be equitable.
 
 (3) No surrender shall be accepted under subsection (1) without the consent in writing of every person having a registered interest in the lease or licence; and any land allotted under subsection (2) may be subject to the condition that the lessee or licensee shall execute an appropriate instrument granting to any person having a registered interest in the surrendered lease or licence a similar interest in the new lease or licence.
 
@@ -3425,7 +3425,7 @@ Any lessee or licensee may, with the approval of the Board given on such terms a
 
 (2) Subject to the right of appeal under [section 18](#DLM251170), the production of a copy of the *Gazette* containing a notice of the forfeiture of any lease or licence shall be conclusive evidence that the lease or licence has been lawfully forfeited.
 
-(3) Where any lease or licence is forfeited the Commissioner may send a notice of the forfeiture to the District Land Registrar, who shall enter a memorial thereof upon the register.
+(3) Where any lease or licence is forfeited, the Commissioner may send a notice of the forfeiture to the District Land Registrar, who shall enter a memorial thereof upon the register.
 
 1924 No 31 ss 118, 119
 
@@ -3433,7 +3433,7 @@ Any lessee or licensee may, with the approval of the Board given on such terms a
 
 #### 148 Liability for rent up to forfeiture
 
-In every case of the forfeiture of a lease or licence the lessee or licensee shall be liable for rent or other payments in respect of his lease or licence accruing up to the date of forfeiture or the time when possession of the land comprised therein has been obtained by or on behalf of the Board, whichever is the later, but not afterwards.
+In every case of the forfeiture of a lease or licence, the lessee or licensee shall be liable for rent or other payments in respect of his lease or licence accruing up to the date of forfeiture or the time when possession of the land comprised therein has been obtained by or on behalf of the Board, whichever is the later, but not afterwards.
 
 1924 No 31 s 121
 
@@ -3441,7 +3441,7 @@ In every case of the forfeiture of a lease or licence the lessee or licensee sha
 
 #### 149 Reoffering of land after forfeiture
 
-(1) Where a lease or licence is declared to be forfeited the Board shall, as soon as possible after the date of the forfeiture or after recovering possession of the land, cause a valuation to be made in such manner as the Board directs of the improvements effected or purchased by the former lessee or licensee.
+(1) Where a lease or licence is declared to be forfeited, the Board shall, as soon as possible after the date of the forfeiture or after recovering possession of the land, cause a valuation to be made in such manner as the Board directs of the improvements effected or purchased by the former lessee or licensee.
 
 (2) Subject to the provisions of [section 151](#DLM252729), as soon as possible after the valuation referred to in the last preceding subsection is made, the land shall be offered for acquisition in accordance with the provisions of this Act, weighted with the value of the improvements effected or purchased by the former lessee or licensee as determined by the said valuation.
 
@@ -3501,9 +3501,9 @@ and the balance of the amount after the deductions aforesaid shall, without furt
 
 (1) This Part shall apply only to servicemen or discharged servicemen.
 
-(2) For the purposes of this Part the terms **servicemen** and **discharged servicemen** shall be deemed to include the wife or widow or civil union partner or surviving civil union partner of a serviceman or of a discharged serviceman.
+(2) For the purposes of this Part, the terms **servicemen** and **discharged servicemen** shall be deemed to include the wife or widow or civil union partner or surviving civil union partner of a serviceman or of a discharged serviceman.
 
-(3) In this Part the expression **1942 basic value**, in relation to any land, means the basic value thereof as determined for the purposes of this Part in accordance with the provisions of section 53 of the Servicemen's Settlement and Land Sales Act 1943.
+(3) In this Part, the expression **1942 basic value**, in relation to any land, means the basic value thereof as determined for the purposes of this Part in accordance with the provisions of section 53 of the Servicemen's Settlement and Land Sales Act 1943.
 
 <details><summary>Amendment history</summary>
 
@@ -3585,7 +3585,7 @@ provided that no such application shall be made by any transferee except within 
 
 #### 156 Review by the Board
 
-(1) On receipt of an application made under [section 155](#DLM252746) the Board, after considering such evidence as it thinks fit, shall review its determination of the 1942 basic value made as at the date of the disposal of the land, and, should the Board consider that that basic value exceeds the true 1942 basic value of the land, the Board shall determine—
+(1) On receipt of an application made under [section 155](#DLM252746), the Board, after considering such evidence as it thinks fit, shall review its determination of the 1942 basic value made as at the date of the disposal of the land, and, should the Board consider that that basic value exceeds the true 1942 basic value of the land, the Board shall determine—
 
 - (a) the true 1942 basic value of the land; and
 - (b) what consequential reductions shall be made in respect of the rental value and rent or the purchase price of the land or the principal moneys originally secured by any mortgage or instrument by way of security to the Crown or to the State Advances Corporation of New Zealand in order to put the applicant in the same monetary position as he would have been in had the 1942 basic value been correctly determined as at the date of the disposal of the land, and the Board and the said Corporation shall make such adjustments as are thereby rendered necessary in the liabilities of the applicant to the Crown or to the Corporation, as the case may be.
@@ -3623,7 +3623,7 @@ provided that no such application shall be made by any transferee except within 
 
 #### 158 Determination of 1942 basic value by Land Valuation Tribunal
 
-(1) On every such application the Land Valuation Tribunal shall by order determine the 1942 basic value of the fee simple of the land as at the date of the commencement of the term of the lease or licence or, as the case may require, as at the date on which the land was otherwise disposed of by the Crown.
+(1) On every such application, the Land Valuation Tribunal shall by order determine the 1942 basic value of the fee simple of the land as at the date of the commencement of the term of the lease or licence or, as the case may require, as at the date on which the land was otherwise disposed of by the Crown.
 
 (2) Where the Land Valuation Tribunal determines that the true 1942 basic value of the land is less than the 1942 basic value as determined by the Board as at the date of the disposal of the land, the Board shall determine what consequential adjustments should be made in the rental value and rent or the purchase price of the land or the principal moneys secured by any mortgage or instrument by way of security to the Crown or to the State Advances Corporation of New Zealand so as to put the applicant in the same monetary position as he would have been in had the 1942 basic value been correctly determined by the Board as at the date of the disposal of the land. The decision of the Board as to what consequential adjustments should be made shall be final and conclusive.
 
@@ -3722,7 +3722,7 @@ Subject to the provisions of [section 157](#DLM252752) relating to applications 
 (1) Where on or after 1 November 1950,—
 
 - (a) the Board sells farm land or farm land and improvements, whether for cash or on deferred payments, to a serviceman or discharged serviceman who has been granted a loan by the Rehabilitation Board constituted under the Rehabilitation Act 1941 to enable him to complete the purchase; or
-- (b) the Board grants to such a serviceman or discharged serviceman a lease of farm land and at the same time sells to him the improvements thereon—
+- (b) the Board grants to such a serviceman or discharged serviceman a lease of farm land and at the same time sells to him the improvements thereon,—
 
 the Board may, in order to prevent the land or any interest therein being used for speculative purposes, require the purchaser, as a condition of the sale, to give a mortgage over the land or interest to Her Majesty the Queen or to the State Advances Corporation of New Zealand to secure, on such terms and conditions as the Board prescribes, an amount not exceeding that part of the purchase price which is equal to the amount by which the value of the land or the land and improvements or the improvements only, as the case may be, determined as if the Servicemen's Settlement and Land Sales Act 1943 had not been repealed, is less than the current market value as at the date of the purchase.
 
@@ -3798,7 +3798,7 @@ the Board may, in order to prevent the land or any interest therein being used f
 
 #### 166 Flax leases
 
-(1) For the purpose of growing, cutting, or removing flax the Board may lease any area of Crown land for a term not exceeding 33 years, with or without a right of renewal for a like term.
+(1) For the purpose of growing, cutting, or removing flax, the Board may lease any area of Crown land for a term not exceeding 33 years, with or without a right of renewal for a like term.
 
 (2) Any lease under this section may be granted by public application or without competition, and shall be at such yearly rent and subject to such conditions as to the payment of royalty or otherwise as the Board determines.
 
@@ -3820,9 +3820,9 @@ the Board may, in order to prevent the land or any interest therein being used f
 
 (3) Crown land may be set apart as a reserve under this section notwithstanding that it is subject to a pastoral lease or a pastoral occupation licence granted under this Act.
 
-(4) Where any Crown land is set apart as a reserve under this section for any public purpose which is a Government work within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the land so set apart shall be deemed to be subject to that Act, save that [section 35](../1981/35-public-works-act-1981.md#DLM46039) of that Act, other than the second and third provisoes to that section, shall have no application thereto.
+(4) Where any Crown land is set apart as a reserve under this section for any public purpose that is a Government work within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the land so set apart shall be deemed to be subject to that Act, save that [section 35](../1981/35-public-works-act-1981.md#DLM46039) of that Act, other than the second and third provisos to that section, shall have no application thereto.
 
-(5) For the purposes of this section the balance of the lands described in [Schedules 3](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13752) and [4](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13754) of the Westland and Nelson Coalfields Administration Act 1877, as amended by the [Westland and Nelson Coalfields Administration Act 1901](../1901/51-westland-and-nelson-coalfields-administration-act-1901.md#DLM134498), and by [section 7](../1932/24-reserves-and-other-lands-disposal-act-1932.md#DLM212890) of the Reserves and other Lands Disposal Act 1932, remaining vested in the Crown, and which has not been set apart for any public purpose, shall be deemed to be Crown land:
+(5) For the purposes of this section, the balance of the lands described in [Schedules 3](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13752) and [4](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13754) of the Westland and Nelson Coalfields Administration Act 1877, as amended by the [Westland and Nelson Coalfields Administration Act 1901](../1901/51-westland-and-nelson-coalfields-administration-act-1901.md#DLM134498), and by [section 7](../1932/24-reserves-and-other-lands-disposal-act-1932.md#DLM212890) of the Reserves and other Lands Disposal Act 1932, remaining vested in the Crown, and which has not been set apart for any public purpose, shall be deemed to be Crown land:
 
 provided that no part of the said lands shall be set apart as a reserve without the approval of the Minister of Transport.
 
@@ -4030,7 +4030,7 @@ Where any person is employed to make a valuation for the purposes of this Act he
 
 #### 176 Trespass on or damage to Crown land
 
-(1) In this section the expression **lands of the Crown** means:
+(1) In this section, the expression **lands of the Crown** means:
 
 - (a) Crown land and any other lands administered by the Board under this Act which respectively are not for the time being subject to any lease, licence, or demise serving to vest the exclusive occupation thereof in any person other than the Crown:
 - (b) any public reserve not granted to or vested in any local body, trustees, or other persons,—
@@ -4050,7 +4050,7 @@ but shall not include any lands which are subject to the [Forests Act 1949](../1
 
 (4) If any person is found on any lands of the Crown having in his possession any live or dead timber, trees, bark, flax, mineral, gravel, guano, or other substance, he shall for the purposes of this section be deemed, in the absence of proof to the contrary, to have cut, stripped, dug, or removed the same from the lands of the Crown, and the onus shall lie on him of proving that he did not do so or that he had authority to do so.
 
-(5) In any proceedings under this section the onus of proving that the defendant had a right, title, or licence to do the act in respect of which the proceedings are laid shall lie on the defendant.
+(5) In any proceedings under this section, the onus of proving that the defendant had a right, title, or licence to do the act in respect of which the proceedings are laid shall lie on the defendant.
 
 (6) In any such proceedings the averment that any lands in question are lands of the Crown shall be sufficient without proof of that fact, unless the defendant proves to the contrary, and all plans, maps, leases, licences, certificates, and copies certified as true under the hand of the Commissioner or Chief Surveyor shall be sufficient evidence of their contents without production of original records, and without the personal attendance of those officers or proof of their signatures.
 
@@ -4716,50 +4716,23 @@ Signature:<br>(Director-General within the meaning of section 2 of the Survey Ac
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Land Act 1948. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Act 1948 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Auctioneers Act 2013 (2013 No 148): [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
