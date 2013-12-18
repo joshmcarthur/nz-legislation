@@ -9,9 +9,21 @@ assent: "2004-04-05"
 
 # Sale of Liquor Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/21/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/21-sale-of-liquor-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/21/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 December 2013
 
 **Assent:** 5 April 2004
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Sale of Liquor Amendment Act 2004: repealed, on 18 December 2013, pursuant to [section 418(3)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -56,7 +68,7 @@ The purpose of this Part is—
 
 #### 4 Interpretation
 
-Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
 
 > **community trust** means—
 >
@@ -80,13 +92,11 @@ Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public
 >   - (i) circulating in the district of the licensing trust concerned or the region of the community trust concerned (as the case may be); and
 >   - (ii) with an interval of not less than 5 nor more than 10 days between each notification
 
-.
-
 <a id="DLM243518"></a>
 
 #### 5 Yearly balance sheet and statements
 
-Section [207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by repealing subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and substituting the following subsections:
+[Section 207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by repealing subsection (1), and substituting the following subsections:
 
 > (1) On or before 30 June in each year, a licensing trust must prepare—
 >
@@ -104,7 +114,7 @@ Section [207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM243519"></a>
 
-#### 6 New section [207A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) inserted
+#### 6 New section 207A inserted
 
 The principal Act is amended by inserting, after section [207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), the following section:
 
@@ -123,15 +133,15 @@ The principal Act is amended by inserting, after section [207](https://github.co
 
 <a id="DLM243521"></a>
 
-#### 7 Sections [217 to 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) repealed
+#### 7 Sections 217 to 219 repealed
 
-(1) Sections [217 to 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act are repealed.
+(1) [Sections 217 to 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act are repealed.
 
-(2) Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) is consequentially amended by repealing so much of that schedule as relates to section [219](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act.
+(2) Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the [Company Law Reform (Transitional Provisions) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) is consequentially amended by repealing so much of that schedule as relates to [section 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act.
 
 <a id="DLM243522"></a>
 
-#### 8 New Part [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) inserted
+#### 8 New Part 9A inserted
 
 (1) The principal Act is amended by inserting, after Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), the following Part:
 
@@ -481,7 +491,7 @@ The principal Act is amended by inserting, after section [207](https://github.co
 
 <a id="DLM243563"></a>
 
-## Part 2 Other amendments to principal Act and [Sale of Liquor Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md)
+## Part 2 Other amendments to principal Act and Sale of Liquor Amendment Act 1999
 
 <a id="DLM243564"></a>
 
@@ -500,7 +510,7 @@ The purpose of this Part is—
 
 #### 10 Unopposed applications may be granted by District Licensing Agency, opposed applications to be forwarded to Licensing Authority
 
-Section [12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding to paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the expression “; and”, and adding the following paragraph:
+[Section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding to paragraph (d) the expression “; and”, and adding the following paragraph:
 
 > - (e) the certificate referred to in section 9(1)(e).
 
@@ -508,14 +518,14 @@ Section [12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 11 Unopposed applications to be granted, opposed applications to be forwarded to Licensing Authority
 
-(1) Section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by omitting the words “on the conditions presently attaching to it for a further period of 3 years.”, and substituting the words “for a further period of 3 years on—”.
+(1) [Section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by omitting the words “on the conditions presently attaching to it for a further period of 3 years.”, and substituting the words “for a further period of 3 years on—”.
 
-(2) Section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following paragraphs:
+(2) [Section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following paragraphs:
 
 > - (c) the conditions presently attaching to it; or
 > - (d) such different conditions, relating to any matters specified in section 14(5), as the District Licensing Agency thinks fit.
 
-(3) Section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), the following subsection:
+(3) [Section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) The District Licensing Agency must not exercise its power under subsection (1)(d) except in response to a request by the applicant.
 
@@ -523,7 +533,7 @@ Section [12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 12 Unopposed applications may be granted by District Licensing Agency, opposed applications to be forwarded to Licensing Authority
 
-Section [34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding to paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the expression “; and”, and adding the following paragraph:
+[Section 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding to paragraph (d) the expression “; and”, and adding the following paragraph:
 
 > - (e) the certificate referred to in section 31(1)(e).
 
@@ -531,9 +541,9 @@ Section [34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 13 Types of premises in respect of which off-licences may be granted
 
-(1) Section [36(1)(d)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after the words “Licensing Authority”, the words “or District Licensing Agency, as the case may be,”.
+(1) [Section 36(1)(d)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after the words “Licensing Authority”, the words “or District Licensing Agency, as the case may be,”.
 
-(2) Section [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following subsection:
+(2) [Section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following subsection:
 
 > (5) This section applies subject to sections 51 and 52.
 
@@ -541,21 +551,21 @@ Section [34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 14 Conditions of off-licences
 
-(1) Section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), the following subsection:
+(1) [Section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) However, it is a condition of an off-licence that a person may sell or deliver grape wine or fruit wine on Easter Sunday if the grape wine or fruit wine is made—
 >
 > - (a) on the premises; or
 > - (b) from grapes or fruit harvested from land on which the premises are situated.
 
-(2) Section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and substituting the following subsection:
+(2) [Section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
 
 > (2) It is a condition of every off-licence granted to the holder of a club licence that liquor may be sold or supplied pursuant to the off-licence only to—
 >
 > - (a) any member of the club; or
 > - (b) any member of any other club with which the holder of the licence has an arrangement for reciprocal visiting rights for members of the club.
 
-(3) Section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), the following subsection:
+(3) [Section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after subsection (3), the following subsection:
 
 > (3A) However, it is also a condition of every off-licence granted in respect of any premises described in section 36(1)(d) that any food condiment containing liquor may be sold or supplied if the food condiment has been—
 >
@@ -567,11 +577,11 @@ Section [34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 - (a) not only to licences issued on or after the commencement of this section; but
 - (b) also to licences in force immediately before the commencement of this section.
 
-(5) Subsection [(4)](#DLM243570) applies to avoid doubt.
+(5) Subsection (4) applies to avoid doubt.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (4) and (5) were inserted, as from 6 April 2004, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/69-sale-of-liquor-amendment-act-2005.md) Sale of Liquor Amendment Act 2005 (2005 No 69).
+- Subsections (4) and (5) were inserted, as from 6 April 2004, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/69-sale-of-liquor-amendment-act-2005.md) Sale of Liquor Amendment Act 2005 (2005 No 69).
 
 </details>
 
@@ -579,14 +589,14 @@ Section [34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 15 Unopposed applications to be granted, opposed applications to be forwarded to Licensing Authority
 
-(1) Section [44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by omitting the words “on the conditions presently attaching to it for a further period of 3 years.”, and substituting the words “for a further period of 3 years on—”.
+(1) [Section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by omitting the words “on the conditions presently attaching to it for a further period of 3 years.”, and substituting the words “for a further period of 3 years on—”.
 
-(2) Section [44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following paragraphs:
+(2) [Section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following paragraphs:
 
 > - (c) the conditions presently attaching to it, or
 > - (d) such different conditions, relating to any matters specified in section 37(4) and (6) as the District Licensing Agency thinks fit.
 
-(3) Section [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal act is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), the following subsection:
+(3) [Section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) The District Licensing Agency must not exercise its power under subsection (1)(d) except in response to a request by the applicant.
 
@@ -594,7 +604,7 @@ Section [34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 16 Special provisions relating to caterers
 
-(1) Section [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by repealing subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and substituting the following subsections:
+(1) [Section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by repealing subsection (1), and substituting the following subsections:
 
 > (1) An off-licence may be granted to a person who is conducting the business of a caterer.
 >
@@ -606,26 +616,26 @@ Section [34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 17 Renumbering of subsection
 
-Section [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by renumbering subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (as inserted by section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the [Sale of Liquor Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md)) as subsection (1A).
+[Section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by renumbering subsection (2) (as inserted by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the Sale of Liquor Amendment Act 1999) as subsection (1A).
 
 <a id="DLM243575"></a>
 
 #### 18 Unopposed applications may be granted by District Licensing Agency, opposed applications to be forwarded to Licensing Authority
 
-Section [58(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by omitting the words “of approval”.
+[Section 58(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by omitting the words “of approval”.
 
 <a id="DLM243576"></a>
 
 #### 19 Unopposed applications to be granted, opposed applications to be forwarded to Licensing Authority
 
-(1) Section [67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by omitting the words “on the conditions presently attaching to it for a further period of 3 years.”, and substituting the words “for a further period of 3 years on—”.
+(1) [Section 67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by omitting the words “on the conditions presently attaching to it for a further period of 3 years.”, and substituting the words “for a further period of 3 years on—”.
 
-(2) Section [67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following paragraphs:
+(2) [Section 67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following paragraphs:
 
 > - (c) the conditions presently attaching to it; or
 > - (d) such different conditions, relating to any matters specified in section 60(2), as the District Licensing Agency thinks fit.
 
-(3) Section [67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), the following subsection:
+(3) [Section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) The District Licensing Agency must not exercise its power under subsection (1)(d) except in response to a request by the applicant.
 
@@ -633,13 +643,13 @@ Section [58(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 #### 20 Kinds of managers' certificates
 
-Section [117(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after the words “club licence”, the words “or a special licence”.
+[Section 117(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after the words “club licence”, the words “or a special licence”.
 
 <a id="DLM243578"></a>
 
-#### 21 New section [117A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) substituted
+#### 21 New section 117A substituted
 
-The principal Act is amended by repealing section [117A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and substituting the following section:
+The principal Act is amended by repealing [section 117A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and substituting the following section:
 
 > #### 117A General manager must hold prescribed qualification
 >
@@ -654,7 +664,7 @@ The principal Act is amended by repealing section [117A](https://github.com/josh
 
 #### 22 Unopposed applications to be granted, opposed applications to be forwarded to Licensing Authority
 
-Section [125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), the following subsections:
+[Section 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by inserting, after subsection (1), the following subsections:
 
 > (1A) However, if the District Licensing Agency renews a general manager's certificate during the period specified in subsection (1B) and the certificate is for a manager who does not hold a prescribed qualification referred to in section 117A (as substituted by the Sale of Liquor Amendment Act 2004), the District Licensing Agency must renew the certificate for a further period of 2 years.
 >
@@ -667,7 +677,7 @@ Section [125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 23 Decision on application for renewal
 
-Section [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following subsections:
+[Section 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following subsections:
 
 > (3) However, if the Licensing Authority renews a general manager's certificate during the period specified in subsection (4) and the certificate is for a manager who does not hold a prescribed qualification referred to in section 117A (as substituted by the Sale of Liquor Amendment Act 2004), the Licensing Authority must specify an expiry date that is no later than 2 years after the date on which the renewal takes effect.
 >
@@ -680,13 +690,13 @@ Section [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 24 Notice of appointment, etc, of manager, temporary manager, or acting manager
 
-Section [130(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by omitting the expression “subsection (1)(b)”, and substituting the expression “subsection (1A)(c)”.
+[Section 130(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by omitting the expression “subsection (1)(b)”, and substituting the expression “subsection (1A)(c)”.
 
 <a id="DLM243584"></a>
 
 #### 25 Purchasing of liquor by minors
 
-Section [162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following subsection:
+[Section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following subsection:
 
 > (5) Subsection (1) does not apply to a person who purchases liquor on or from licensed premises at the request of a member of the police acting in the course of his or her duties.
 
@@ -694,7 +704,7 @@ Section [162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 26 Minors in restricted areas or supervised areas
 
-Section [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following subsection:
+[Section 163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by adding the following subsection:
 
 > (4) Subsections (1) and (2) do not apply to a person who is in a restricted area or supervised area on licensed premises at the request of a member of the police acting in the course of his or her duties.
 
@@ -702,20 +712,16 @@ Section [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 27 Regulations
 
-(1) Section [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by repealing paragraph [(aa)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and substituting the following paragraphs:
+(1) [Section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by repealing paragraph (aa), and substituting the following paragraphs:
 
 > - (aa) prescribing—
 >   - (i) the qualification to be held by a person before the person is entitled to hold a general manager's certificate:
 >   - (ii) 1 or more requirements or criteria for the qualification or for a course of training which, if successfully completed, is to be treated as entitling a person to hold a general manager's certificate:
 > - (ab) prescribing the circumstances and conditions under which persons holding a general manager's certificate at the commencement of section 117A (as substituted by the Sale of Liquor Amendment Act 2004) and applying to renew them on or after that commencement are to be treated as if they held a prescribed qualification for the purposes of that section:
 
-.
-
-(2) Section [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by repealing paragraph [(eb)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), and substituting the following paragraph:
+(2) [Section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the principal Act is amended by repealing paragraph (eb), and substituting the following paragraph:
 
 > - (eb) for the purposes of describing premises in licences, requiring licences or any class of licence to have endorsed on, or attached to, them a description of the premises or part or parts of the premises they relate to:
-
-.
 
 (3) Section [123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the [Sale of Liquor Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) is consequentially repealed.
 
@@ -723,7 +729,7 @@ Section [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM243588"></a>
 
-#### 28 Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of [Sale of Liquor Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) amended
+#### 28 Schedule 1 of Sale of Liquor Amendment Act 1999 amended
 
 (1) Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) of the [Sale of Liquor Amendment Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/92-sale-of-liquor-amendment-act-1999.md) is amended by omitting the item relating to the Building Act 1991, and substituting the following item:
 
@@ -737,12 +743,16 @@ Section [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 >
 > So much of Schedule 1 as relates to sections 8, 30, and 75 of the Sale of Liquor Act 1989.
 
-**Legislative history**
+**Consolidation notes**
 
-11 November 2003 Introduction (Bill 87-1)
+### 1 General
 
-19 November 2003 First reading and referral to Commerce Committee
+This is a consolidation of the Sale of Liquor Amendment Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-26 February 2004 Reported from Commerce Committee (Bill 87-2)
+### 2 About this consolidation
 
-30 March 2004 Second reading, committee of the whole House, third reading
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 418(3)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985)
