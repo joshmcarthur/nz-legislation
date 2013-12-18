@@ -9,9 +9,9 @@ assent: "2010-09-20"
 
 # Private Security Personnel and Private Investigators Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 20 September 2010
 
@@ -216,7 +216,13 @@ In this Act, **confidential document destruction agent** means a person who for 
 In this Act, **personal guard** means a person who for valuable consideration, either by himself or herself or in partnership with any other person, carries on a business—
 
 - (a) guarding a specific person or persons; or
-- (b) guarding a specific person or persons and keeping order at any place (not being premises or a conveyance licensed under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)) where the person or persons being guarded may be.
+- (b) guarding a specific person or persons and keeping order at any place (not being premises or a conveyance licensed under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302)) where the person or persons being guarded may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(b): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 <a id="DLM1594509"></a>
 
@@ -302,7 +308,13 @@ In this Act, **property guard employee** means an individual who in the course o
 In this Act, **personal guard employee** means an individual who in the course of his or her employment, or engagement as a contractor, by a personal guard—
 
 - (a) guards a specific person or persons; or
-- (b) guards a specific person or persons and keeps order at any place (not being premises or a conveyance licensed under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)) where the person or persons being guarded may be.
+- (b) guards a specific person or persons and keeps order at any place (not being premises or a conveyance licensed under the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302)) where the person or persons being guarded may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(b): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 <a id="DLM2840725"></a>
 
@@ -2322,5 +2334,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Private Security Personnel and Private Investigators Amendment Act 2013](../2013/128-private-security-personnel-and-private-investigators-amendment-act-2013.md#DLM5623800) (2013 No 128)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
