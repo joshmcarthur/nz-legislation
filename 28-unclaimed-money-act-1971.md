@@ -9,9 +9,9 @@ assent: "1971-10-16"
 
 # Unclaimed Money Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 16 October 1971
 
@@ -143,7 +143,7 @@ the holder or that personal representative may, if he thinks fit, pay the money 
 - (d) any building society within the meaning of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767):
 - (e) any person, firm, body, or institution carrying on the business of borrowing and lending money in New Zealand, in respect of money borrowed:
 - (f) any insurance office or company carrying on business in New Zealand, including the Government Life Insurance Corporation:
-- (g) any auctioneer within the meaning of the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md), whether or not a company, in respect of any balance of proceeds of any auction sale:
+- (g) any person registered as an auctioneer under the [Auctioneers Act 2013](../2013/148-auctioneers-act-2013.md#DLM5788503):
 - (h) any agent within the meaning of the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900), whether or not a company, in respect of money held in a trust account:
 - (ha) any conveyancing practitioner within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), in respect of money held in a trust account:
 - (i) any sharebroker within the meaning of the [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md), whether or not a company, in respect of money held on behalf of clients:
@@ -164,6 +164,7 @@ and in that case he or it shall be deemed to be the holder in respect of that mo
 <details><summary>Amendment history</summary>
 
 - Section 5(1)(f): amended, on 1 April 1987, pursuant to section 34(3) of the Government Life Insurance Corporation Act 1987 (1987 No 70).
+- Section 5(1)(g): replaced, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
 - Section 5(1)(h): amended, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 5(1)(ha): inserted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 5(1)(j): replaced, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39).
@@ -383,6 +384,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
