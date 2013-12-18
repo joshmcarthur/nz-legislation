@@ -2,24 +2,24 @@
 title: "New Zealand Railways Corporation Act 1981"
 work: "act/public/1981/119"
 number: "1981 No 119"
-assent: "1981-10-23"
+assent: "1981-10-22"
 ---
 
 <a id="DLM57005"></a>
 
 # New Zealand Railways Corporation Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 23 October 1981
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Treasury.
 
@@ -2224,10 +2224,10 @@ provided that while any such notice imposing terms and conditions relating to th
 
 provided that, with respect to any of those matters for which special scales of charges are fixed, the Corporation or any employee duly authorised by it may impose special terms and conditions in addition to or in lieu of the ordinary ones; and it shall not be necessary to publish them in the *Gazette*.
 
-(6) Without restricting the generality of subsection (5) it is hereby declared that any terms and conditions imposed under subsection (4) may include—
+(6) Without restricting the generality of subsection (5), it is hereby declared that any terms and conditions imposed under subsection (4) may include—
 
 - (a) terms and conditions exempting the Corporation from liability for any loss, damage, or expense, whether due to delays in transit or any other cause, where the loss or damage or expense—
-  - (i) it is not occasioned by the negligence or wrongful act in the Corporation or its employees or agents; or
+  - (i) is not occasioned by the negligence or wrongful act in the Corporation or its employees or agents; or
   - (ii) in the case of goods, arises from the negligence of the consignor or his employees or agents:
 - (b) terms and conditions giving the Corporation the right to recover from consignors the cost of damage to Corporation property or other goods where the damage or loss is caused by the inherent defect, quality, or vice of the goods causing the damage:
 - (c) terms and conditions exempting the Corporation from liability—
@@ -2296,35 +2296,39 @@ provided that, with respect to any of those matters for which special scales of 
 - (a) places any rolling stock on a railway, not having lawful authority to do so; or
 - (b) moves any part of the rolling stock on a railway, or leaves the same on any part of a railway, not having lawful authority to do so; or
 - (c) moves any signal, points, or stop blocks without lawful authority, or shows any signal likely to mislead; or
-- (d) obstructs any employee in the performance of his duty; or
-- (e) except when acting in the course of his duties in connection with the purchase, sale, or disposal of intoxicating liquor pursuant to [section 26](#DLM57644) or [section 27](#DLM57646) gives or offers to give any intoxicating liquor to any employee while he is on duty; or places any intoxicating liquor in the possession or care of any such employee otherwise than for conveyance of storage on any railway in the ordinary course of business; or
+- (d) obstructs any employee in the performance of his or her duty; or
+- (e) except when acting in the course of his or her duties in connection with the purchase, sale, or disposal of alcohol pursuant to [section 26](#DLM57644) or [section 27](#DLM57646) gives or offers to give any alcohol to any employee while he or she is on duty; or places any alcohol in the possession or care of any such employee otherwise than for conveyance of storage on any railway in the ordinary course of business; or
 - (f) alters any ticket, certificate, or order with intent to avoid payment of the proper fare or any part thereof; or
 - (g) uses any ticket the time for the proper use of which has expired, or which has already been used to the full extent to which the holder is entitled to use it; or
 - (h) sells or transfers, or offers for sale or transfer, any ticket which is not transferable, or permits any person other than the person to whom or on whose behalf the ticket is issued to make use of the ticket; or
 - (i) sells or transfers, or offers for sale or transfer, a ticket or any portion of a ticket which has been used for the whole or any part of the journey, period, or trips for which the ticket was issued, or travels or attempts to travel with any such ticket or portion of such a ticket sold or transferred by any person; or
 - (j) sells, or transfers, or offers for sale or transfer, or permits any person (other than the person in whose name or on whose behalf it is made out) to use, any certificate or order for the purpose of obtaining a concession ticket or reduction in fare; or
 - (k) uses or attempts to use any certificate or order for a concession ticket or reduction in fare without being entitled to do so; or
-- (l) uses or attempts to use any ticket which is not transferable and has not been issued to him or to some person on his behalf; or
+- (l) uses or attempts to use any ticket which is not transferable and has not been issued to him or her or to some person on his or her behalf; or
 - (m) makes or procures to be made to any employee, or to any agent of the Corporation, or in any document delivered to any such employee or agent, any false statement respecting the age or occupation of any person, or respecting any other matter on which the charge for any ticket is dependent,—
 
 that person commits an offence and shall, in respect of each offence, be liable on conviction to imprisonment for a term not exceeding 6 months, or to a fine not exceeding $2,000.
 
 (2) If any person knowingly does, or causes or procures to be done, any of the following things,—
 
-- (a) neglects, delays, or refuses to produce or deliver up his ticket immediately it is called for by any employee on any train or other vehicle or elsewhere on the railway; or
+- (a) neglects, delays, or refuses to produce or deliver up his or her ticket immediately it is called for by any employee on any train or other vehicle or elsewhere on the railway; or
 - (b) without reasonable cause uses, or attempts to use, or interferes with any braking appliances provided in any railway carriage, or any door in any omnibus for use in cases of emergency; or
 - (c) writes, draws, affixes, impresses, or exhibits any placard, bill, statement, word, picture, drawing, or sign on any railway, or sells or attempts to sell any articles on any railway, without being authorised to do so by the Corporation; or
 - (d) neglects to shut any gate or slip panel in any fence forming the boundary of, or upon adjoining, any railway,—
 
 that person commits an offence and shall, in respect of each offence, be liable on conviction to a fine not exceeding $500.
 
+(3) In this section, **alcohol** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012.
+
 1949 No 40 ss 26, 27, 28; 1968 No 40 s 3(2)
 
 <details><summary>Amendment history</summary>
 
 - Section 115(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 115(1)(e): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 115(1)(m): amended, on 16 December 1983, by section 5 of the New Zealand Railways Corporation Amendment Act (No 2) 1983 (1983 No 127).
 - Section 115(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 115(3): inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
 
@@ -2452,7 +2456,7 @@ Notwithstanding [section 4(1)](#DLM57605), or any other enactment or rule of law
 
 ### Part 1 Wellington–Johnsonville railway area
 
-All that area in the Wellington Land District: bounded by a line commencing at the intersection of the left bank of the Kaiwharwhara Stream with the north-western side of the Hutt Road and proceeding north-easterly along that roadside to its intersection with the north-eastern boundary of Section 7, Harbour Registration District; thence generally north-westerly along the north-eastern and north-western boundaries of the said Section 7, and the north-eastern boundary of Section 4, Porirua Registration District, to the eastern boundary of the Johnsonville Branch Railway (formerly Wellington–Manawatu Railway); thence north-easterly along a right line to Mitchell's Trig (Johnsonville No 1); thence northerly along a right line to a point on the north side of Helston (formerly Aurora) Road, being the south-eastern corner of Section 41 (formerly Section 3A), Paparangi Settlement; thence north-westerly along a right line to a point on Porirua Road, being the original north-eastern corner of Section 3, Block III, Hawtrey Settlement; thence westerly and southerly along the northern and western boundaries of Hawtrey Settlement to the south-western corner of Section 4, Block I, Hawtrey Settlement; thence along the eastern boundary of Section 105, Ohariu Registration District, to the southernmost corner of the said Section 105; thence north-westerly along the south-western boundary of the said Section 105 to the northern corner of Section 96, Ohariu Registration District; thence south-westerly along the north-western boundary of the said Section 96 to the north-eastern side of old Ohariu Road; thence north-westerly along that roadside to the southernmost corner of Section 91, Ohariu Registration District; thence south-westerly along a right line to the northernmost corner of the former Section 93, Ohariu Registration District; thence along the north-western boundary to the westernmost corner of the said Section 93; thence along a right line to the northernmost corner of Section 9, Kaiwharawhara Registration District; thence along the north-western boundary to and south-easterly along the south-western boundary of the said Section 9, to the northernmost corner of Section 7, Kaiwharawhara Registration District; thence south-westerly along the north-western boundary of the said Section 7, to and south-easterly along the south-western boundary of that section to the northernmost corner of Lot 1, Kaiwharawhara Registration District; thence south-westerly along the north-western boundaries of Lots I, II and III, Kaiwharawhara Registration District to the westernmost corner of Lot III aforesaid; thence south-easterly along the south-western boundary of the said Lot III and its production to the left bank of the Kaiwharawhara Stream; thence generally easterly along that bank to the point of commencement: as the same is delineated on a plan marked LO 3697B, deposited in the office of the Corporation, Wellington, and thereon bordered red.
+All that area in the Wellington Land District: bounded by a line commencing at the intersection of the left bank of the Kaiwharawhara Stream with the north-western side of the Hutt Road and proceeding north-easterly along that roadside to its intersection with the north-eastern boundary of Section 7, Harbour Registration District; thence generally north-westerly along the north-eastern and north-western boundaries of the said Section 7, and the north-eastern boundary of Section 4, Porirua Registration District, to the eastern boundary of the Johnsonville Branch Railway (formerly Wellington–Manawatu Railway); thence north-easterly along a right line to Mitchell's Trig (Johnsonville No 1); thence northerly along a right line to a point on the north side of Helston (formerly Aurora) Road, being the south-eastern corner of Section 41 (formerly Section 3A), Paparangi Settlement; thence north-westerly along a right line to a point on Porirua Road, being the original north-eastern corner of Section 3, Block III, Hawtrey Settlement; thence westerly and southerly along the northern and western boundaries of Hawtrey Settlement to the south-western corner of Section 4, Block I, Hawtrey Settlement; thence along the eastern boundary of Section 105, Ohariu Registration District, to the southernmost corner of the said Section 105; thence north-westerly along the south-western boundary of the said Section 105 to the northern corner of Section 96, Ohariu Registration District; thence south-westerly along the north-western boundary of the said Section 96 to the north-eastern side of old Ohariu Road; thence north-westerly along that roadside to the southernmost corner of Section 91, Ohariu Registration District; thence south-westerly along a right line to the northernmost corner of the former Section 93, Ohariu Registration District; thence along the north-western boundary to the westernmost corner of the said Section 93; thence along a right line to the northernmost corner of Section 9, Kaiwharawhara Registration District; thence along the north-western boundary to and south-easterly along the south-western boundary of the said Section 9, to the northernmost corner of Section 7, Kaiwharawhara Registration District; thence south-westerly along the north-western boundary of the said Section 7, to and south-easterly along the south-western boundary of that section to the northernmost corner of Lot 1, Kaiwharawhara Registration District; thence south-westerly along the north-western boundaries of Lots I, II and III, Kaiwharawhara Registration District to the westernmost corner of Lot III aforesaid; thence south-easterly along the south-western boundary of the said Lot III and its production to the left bank of the Kaiwharawhara Stream; thence generally easterly along that bank to the point of commencement: as the same is delineated on a plan marked LO 3697B, deposited in the office of the Corporation, Wellington, and thereon bordered red.
 
 <a id="DLM58284"></a>
 
@@ -2630,48 +2634,21 @@ As the same are delineated on the plan marked MD 10168 deposited in the office o
 
 ### 1 General
 
-This is a reprint of the New Zealand Railways Corporation Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand Railways Corporation Act 1981 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 [New Zealand Railways Corporation Amendment Act 2012](../2012/15-new-zealand-railways-corporation-amendment-act-2012.md#DLM4014600) (2012 No 15)
 
