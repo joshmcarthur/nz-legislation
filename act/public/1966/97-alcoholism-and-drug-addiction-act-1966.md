@@ -9,17 +9,17 @@ assent: "1966-10-20"
 
 # Alcoholism and Drug Addiction Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/97/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/97/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 20 October 1966
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Health.
 
@@ -45,7 +45,9 @@ An Act to consolidate and amend the Reformatory Institutions Act 1909 and its am
 
 In this Act, unless the context otherwise requires,—
 
-**alcoholic** means a person whose persistent and excessive indulgence in alcoholic liquor is causing or is likely to cause serious injury to his health or is a source of harm, suffering, or serious annoyance to others or renders him incapable of properly managing himself or his affairs
+**alcohol** has the meaning given by [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
+
+**alcoholic** means a person whose persistent and excessive indulgence in alcohol is causing or is likely to cause serious injury to his health or is a source of harm, suffering, or serious annoyance to others or renders him incapable of properly managing himself or his affairs
 
 **committal order** means an order requiring a person to be detained in an institution for treatment for alcoholism (other than an order made under [section 8](#DLM380321))
 
@@ -67,6 +69,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **alcohol**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 2 **alcoholic**: amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2 **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -402,7 +406,7 @@ Where a patient is on leave of absence under paragraph (c) of subsection (1) of 
 
 (1) Where any patient who is absent on leave from an institution is convicted in any court of any offence of which drunkenness forms a necessary element, or of any offence which is shown to have been committed under the influence of alcohol or in which drunkenness is shown to be a contributing cause, the Judge or District Court Judge, as the case may be, may if he thinks fit revoke the order under which the patient was released on leave of absence and order that he be returned to the institution or removed to any other institution of a like kind, to be detained there in accordance with the original order for detention.
 
-(2) Where any District Court Judge, on the application of any constable or of any other reputable person, is satisfied that any patient who is absent on leave from an institution has been taking or using in excess alcoholic liquor or any intoxicating, stimulating, narcotic, or sedative drug or drugs, or has contravened or failed to comply with any of the terms or conditions on or subject to which he was released on leave, the District Court Judge may if he thinks fit revoke the order under which the patient was released on leave and order that he be returned to the institution or removed to any other institution of a like kind, to be detained there in accordance with the original order for detention.
+(2) Where any District Court Judge, on the application of any constable or of any other reputable person, is satisfied that any patient who is absent on leave from an institution has been taking or using in excess alcohol or any intoxicating, stimulating, narcotic, or sedative drug or drugs, or has contravened or failed to comply with any of the terms or conditions on or subject to which he was released on leave, the District Court Judge may if he thinks fit revoke the order under which the patient was released on leave and order that he be returned to the institution or removed to any other institution of a like kind, to be detained there in accordance with the original order for detention.
 
 (3) On any application under subsection (2) the District Court Judge may, if he thinks fit, issue his warrant for the arrest of the patient.
 
@@ -417,6 +421,7 @@ Where a patient is on leave of absence under paragraph (c) of subsection (1) of 
 <details><summary>Amendment history</summary>
 
 - Section 20(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 20(2): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 20(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 20(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 20(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
@@ -557,14 +562,16 @@ Every patient commits an offence against this Act who is wilfully guilty of any 
 
 <a id="DLM380376"></a>
 
-#### 27 Supplying liquor or drugs to patients
+#### 27 Supplying alcohol or drugs to patients
 
-Every person commits an offence against this Act who, not being a medical practitioner or a person acting pursuant to the written authority of a medical practitioner, procures or attempts to procure any intoxicating liquor or any stimulating, narcotic, or sedative drug for, or sends, takes, or delivers, or attempts to send, take, or deliver any such liquor or drug to, any person whom he knows to be a patient, whether that patient is detained in the institution or is absent therefrom on leave or otherwise howsoever.
+Every person commits an offence against this Act who, not being a medical practitioner or a person acting pursuant to the written authority of a medical practitioner, procures or attempts to procure any alcohol or any stimulating, narcotic, or sedative drug for, or sends, takes, or delivers, or attempts to send, take, or deliver any such alcohol or drug to, any person whom he knows to be a patient, whether that patient is detained in the institution or is absent therefrom on leave or otherwise howsoever.
 
 1909 No 30 s 28
 
 <details><summary>Amendment history</summary>
 
+- Section 27 heading: amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 27: amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 27: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -845,46 +852,19 @@ There shall be payable to medical practitioners, out of money appropriated by Pa
 
 ### 1 General
 
-This is a reprint of the Alcoholism and Drug Addiction Act 1966. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Alcoholism and Drug Addiction Act 1966 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
