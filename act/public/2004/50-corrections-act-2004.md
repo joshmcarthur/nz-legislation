@@ -9,17 +9,17 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2013-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 July 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 3 June 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of Corrections.
 
@@ -45,7 +45,7 @@ This Act is the Corrections Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): Corrections Act 2004 (except sections 182A–182E, 200–203) brought into force, on 1 June 2005, by the [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 2(1): this Act (except sections 182A–182E and 200–203) brought into force, on 1 June 2005, by the [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Section 2(1A): sections 182A–182E brought into force, on 7 July 2004, by the [Parole (Extended Supervision) Amendment Act 2004](67-parole-extended-supervision-amendment-act-2004.md#DLM304060) (2004 No 67).
 - Section 2(1): amended, on 7 July 2004, by [section 14(1)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 2(1A): inserted, on 7 July 2004, by [section 14(2)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
@@ -182,7 +182,7 @@ This Act is the Corrections Act 2004.
 **legal adviser**—
 
 - (a) means a lawyer (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) who represents a prisoner; and
-- (b) includes, in relation to any member of the armed forces detained in a prison, any other member of the armed forces responsible for representing that member in the Court Martial or other proceedings
+- (b) includes, in relation to any member of the Armed Forces detained in a prison, any other member of the Armed Forces responsible for representing that member in the Court Martial or other proceedings
 
 **mail** means any letter, package, parcel, or postcard sent or delivered to or by a prisoner
 
@@ -378,28 +378,28 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **contractor**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **electronic communication device**: inserted, on 3 April 2009, by [section 4(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 3(1) **family** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(1) **family** paragraph (b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) **health centre manager**: inserted, on 4 June 2013, by [section 4(5)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **Independent Police Conduct Authority**: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 3(1) **legal adviser** paragraph (a): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1) **legal adviser** paragraph (a): replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) **legal adviser** paragraph (b): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) **monitor**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **nurse**: inserted, on 4 June 2013, by [section 4(5)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **offender** paragraph (c)(ii): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 3(1) **officer** paragraph (a)(v): amended, on 3 April 2009, by [section 4(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **officer** paragraph (a)(v): amended, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) **officer** paragraph (a)(vi): added, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) **officer** paragraph (a)(vi): inserted, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **official agency** paragraph (i): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **official agency** paragraph (j): amended, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) **official agency** paragraph (k): added, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) **person under control or supervision**: substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) **official agency** paragraph (k): inserted, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) **person under control or supervision**: replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) **Police Complaints Authority**: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **prison management contract**: inserted, on 8 December 2009, by [section 4](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888317) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **staff member of a prison** or **staff member** paragraph (a)(ii): amended, on 3 April 2009, by [section 4(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **staff member of a prison** or **staff member** paragraph (b)(ii): amended, on 3 April 2009, by [section 4(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **unauthorised item** paragraph (ba): inserted, on 5 March 2013, by [section 4(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **unauthorised item** paragraph (bb): inserted, on 5 March 2013, by [section 4(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 3(1) **unauthorised item** paragraph (c): substituted, on 3 April 2009, by [section 4(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) **unauthorised item** paragraph (c): replaced, on 3 April 2009, by [section 4(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **unauthorised item** paragraph (f): amended, on 5 March 2013, by [section 4(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **unauthorised item** paragraph (fa): inserted, on 3 April 2009, by [section 4(7)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **unauthorised item** paragraph (fa): amended, on 4 June 2013, by [section 4(4)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
@@ -490,7 +490,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1)(e): substituted, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 7(1)(e): replaced, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 
 </details>
 
@@ -527,7 +527,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1)(c): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 8(1)(c): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -817,11 +817,11 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 #### 23 Restrictions on exercise of certain powers
 
-(1) Despite [sections 21](#DLM295419) and [22](#DLM295420), [sections 121](../2012/24-search-and-surveillance-act-2012.md#DLM2136818), [128](../2012/24-search-and-surveillance-act-2012.md#DLM4355802), [129](../2012/24-search-and-surveillance-act-2012.md#DLM2136830), and [177](../2012/24-search-and-surveillance-act-2012.md#DLM2136893) of the Search and Surveillance Act 2012 (which relate to a general power to stop vehicles) do not apply to a member of the armed forces, or an officer who is not also a constable.
+(1) Despite [sections 21](#DLM295419) and [22](#DLM295420), [sections 121](../2012/24-search-and-surveillance-act-2012.md#DLM2136818), [128](../2012/24-search-and-surveillance-act-2012.md#DLM4355802), [129](../2012/24-search-and-surveillance-act-2012.md#DLM2136830), and [177](../2012/24-search-and-surveillance-act-2012.md#DLM2136893) of the Search and Surveillance Act 2012 (which relate to a general power to stop vehicles) do not apply to a member of the Armed Forces, or an officer who is not also a constable.
 
-(2) Despite [sections 21](#DLM295419) and [22](#DLM295420), [section 3(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (which authorises the possession of firearms and restricted weapons by members of the Police) does not apply to a member of the armed forces, or an officer who is not also a member of the Police..
+(2) Despite [sections 21](#DLM295419) and [22](#DLM295420), [section 3(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (which authorises the possession of firearms and restricted weapons by members of the Police) does not apply to a member of the Armed Forces, or an officer who is not also a member of the Police.
 
-(3) Despite [sections 21](#DLM295419) and [22](#DLM295420), the following provisions do not apply to a member of the armed forces, or an officer who is not also a constable:
+(3) Despite [sections 21](#DLM295419) and [22](#DLM295420), the following provisions do not apply to a member of the Armed Forces, or an officer who is not also a constable:
 
 - (a) [section 18](../1975/116-misuse-of-drugs-act-1975.md#DLM436426) of the Misuse of Drugs Act 1975 (which confers powers of search and seizure):
 - (b) [section 13A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23471) of the Misuse of Drugs Amendment Act 1978 (which confers powers in relation to internal concealment):
@@ -836,7 +836,7 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 - Section 23(1): amended, on 1 October 2012, by [section 324(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137118) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 23(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 23(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 23(3): substituted, on 3 April 2009, by [section 5](../2009/3-corrections-amendment-act-2009.md#DLM1098322) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 23(3): replaced, on 3 April 2009, by [section 5](../2009/3-corrections-amendment-act-2009.md#DLM1098322) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 23(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 23(3)(a): replaced, on 1 October 2012, by [section 324(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137118) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 23(3)(c): repealed, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
@@ -849,7 +849,7 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Heading: replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -902,11 +902,11 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 <details><summary>Amendment history</summary>
 
-- Section 25(1)(a): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 25(1)(a): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 25(1)(ab): inserted, on 7 July 2004, by [section 14(3)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 25(1)(ac): inserted, on 15 December 2005, by [section 4](../2005/97-corrections-amendment-act-2005.md#DLM361179) of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 25(1)(ad): inserted, on 15 December 2005, by [section 4](../2005/97-corrections-amendment-act-2005.md#DLM361179) of the Corrections Amendment Act 2005 (2005 No 97).
-- Section 25(1)(b): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 25(1)(b): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 25(1)(c): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
@@ -1392,7 +1392,7 @@ SR 2000/81 r 114
 - (a) a dangerous item or substance; or
 - (b) a health hazard; or
 - (c) inflammable; or
-- (d) intoxicating liquor; or
+- (d) alcohol; or
 - (e) a controlled drug (within the meaning of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)); or
 - (f) objectionable; or
 - (g) perishable.
@@ -1405,6 +1405,12 @@ SR 2000/81 r 114
 - (b) the prisoner cannot be identified or located.
 
 SR 2000/81 r 120
+
+<details><summary>Amendment history</summary>
+
+- Section 45(1)(d): replaced, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 <a id="DLM5265634"></a>
 
@@ -2184,7 +2190,7 @@ SR 2000/81 r 45
 
 <details><summary>Amendment history</summary>
 
-- Section 79(3): added, on 3 April 2009, by [section 6](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 79(3): inserted, on 3 April 2009, by [section 6](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -2403,10 +2409,10 @@ SR 2000/81 r 50
 <details><summary>Amendment history</summary>
 
 - Section 86 heading: amended, on 3 April 2009, by [section 7(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 86(1): substituted, on 3 April 2009, by [section 7(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(1): replaced, on 3 April 2009, by [section 7(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 86(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 86(3): added, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 86(4): added, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(3): inserted, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(4): inserted, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -2516,7 +2522,7 @@ Particulars of the use of force, non-lethal weapons, and mechanical restraints m
 <details><summary>Amendment history</summary>
 
 - Section 90(2)(f): replaced, on 4 June 2013, by [section 22(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035963) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 90(2)(g): added, on 3 April 2009, by [section 8(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098325) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 90(2)(g): inserted, on 3 April 2009, by [section 8(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098325) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 90(3): replaced, on 4 June 2013, by [section 22(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035963) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 90(4): repealed, on 4 June 2013, by [section 22(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035963) of the Corrections Amendment Act 2013 (2013 No 5).
 
@@ -2613,7 +2619,7 @@ Authority conferred by this Act to search any person includes the authority to d
 
 <details><summary>Amendment history</summary>
 
-- Section 96(7): added, on 3 April 2009, by [section 9](../2009/3-corrections-amendment-act-2009.md#DLM1485303) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 96(7): inserted, on 3 April 2009, by [section 9](../2009/3-corrections-amendment-act-2009.md#DLM1485303) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -2626,7 +2632,7 @@ Authority conferred by this Act to search any person includes the authority to d
 (2) Any dog used for searching may be under the control of—
 
 - (a) the officer conducting the search; or
-- (b) any other person (being a constable, an officer of Customs, or any member of the armed forces) who may accompany the officer for the purposes of the search.
+- (b) any other person (being a constable, an officer of Customs, or any member of the Armed Forces) who may accompany the officer for the purposes of the search.
 
 (3) While any officer is using a dog for the purposes of searching any person, the person who has control of the dog must not allow that dog to come into physical contact with the person being searched.
 
@@ -2715,8 +2721,8 @@ Authority conferred by this Act to search any person includes the authority to d
 
 - Section 98(6)(b): amended, on 4 June 2013, by [section 23(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(6)(g): amended, on 3 April 2009, by [section 10(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 98(6)(g)(iv): added, on 3 April 2009, by [section 10(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 98(6)(j): added, on 3 April 2009, by [section 10(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 98(6)(g)(iv): inserted, on 3 April 2009, by [section 10(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 98(6)(j): inserted, on 3 April 2009, by [section 10(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098326) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 98(7)(b): replaced, on 4 June 2013, by [section 23(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(7A): inserted, on 4 June 2013, by [section 23(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(7B): inserted, on 4 June 2013, by [section 23(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035964) of the Corrections Amendment Act 2013 (2013 No 5).
@@ -2771,7 +2777,7 @@ Authority conferred by this Act to search any person includes the authority to d
 
 <details><summary>Amendment history</summary>
 
-- Section 100(1): substituted, on 3 April 2009, by [section 11](../2009/3-corrections-amendment-act-2009.md#DLM1098327) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 100(1): replaced, on 3 April 2009, by [section 11](../2009/3-corrections-amendment-act-2009.md#DLM1098327) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -2932,7 +2938,7 @@ SR 2000/81 r 101
 
 <details><summary>Amendment history</summary>
 
-- Section 107(1): substituted, on 3 April 2009, by [section 15(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098334) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 107(1): replaced, on 3 April 2009, by [section 15(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098334) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 107(1): amended, on 4 June 2013, by [section 27(1)](../2013/5-corrections-amendment-act-2013.md#DLM4777709) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 107(2): amended, on 4 June 2013, by [section 27(2)](../2013/5-corrections-amendment-act-2013.md#DLM4777709) of the Corrections Amendment Act 2013 (2013 No 5).
 
@@ -2965,8 +2971,8 @@ SR 2000/81 r 102
 
 - Section 108(1)(d): amended, on 3 April 2009, by [section 16(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 108(1)(d)(iv): amended, on 3 April 2009, by [section 16(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 108(1)(d)(v): added, on 3 April 2009, by [section 16(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 108(1)(d)(vi): added, on 3 April 2009, by [section 16(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)(d)(v): inserted, on 3 April 2009, by [section 16(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)(d)(vi): inserted, on 3 April 2009, by [section 16(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -3403,7 +3409,7 @@ Particulars of a recording of a prisoner call must not be received in evidence b
 - Section 124(1): amended, on 5 March 2013, by [section 32(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035973) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 124(2)(a): amended, on 5 March 2013, by [section 32(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035973) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 124(2)(c)(i): amended, on 3 April 2009, by [section 20(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098342) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 124(2)(d): added, on 3 April 2009, by [section 20(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098342) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 124(2)(d): inserted, on 3 April 2009, by [section 20(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098342) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -3599,7 +3605,7 @@ SR 2000/81 r 143
 
 - Section 133(3)(a): amended, on 4 June 2013, by [section 36(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035977) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 133(3A): inserted, on 4 June 2013, by [section 36(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035977) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 133(4)(a): substituted, on 3 April 2009, by [section 23](../2009/3-corrections-amendment-act-2009.md#DLM1485304) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 133(4)(a): replaced, on 3 April 2009, by [section 23](../2009/3-corrections-amendment-act-2009.md#DLM1485304) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -3708,7 +3714,7 @@ SR 2000/81 r 143
 
 - Section 137(3)(a): amended, on 4 June 2013, by [section 37(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035978) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 137(3A): inserted, on 4 June 2013, by [section 37(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035978) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 137(4)(a): substituted, on 3 April 2009, by [section 24](../2009/3-corrections-amendment-act-2009.md#DLM1485305) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 137(4)(a): replaced, on 3 April 2009, by [section 24](../2009/3-corrections-amendment-act-2009.md#DLM1485305) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -3790,8 +3796,8 @@ Any hearing or application under any of [sections 133 to 138](#DLM296508) may be
 - Section 141(1): amended, on 3 April 2009, by [section 25(2)(b)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1)(e): amended, on 3 April 2009, by [section 25(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1)(f): amended, on 3 April 2009, by [section 25(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1)(g): substituted, on 3 April 2009, by [section 25(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1)(h): added, on 3 April 2009, by [section 25(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1)(g): replaced, on 3 April 2009, by [section 25(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1)(h): inserted, on 3 April 2009, by [section 25(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1A): inserted, on 3 April 2009, by [section 25(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1B): inserted, on 3 April 2009, by [section 25(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098345) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1B): amended, on 1 July 2013, by [section 6](../2011/84-corrections-amendment-act-2011.md#DLM4057614) of the Corrections Amendment Act 2011 (2011 No 84).
@@ -3906,7 +3912,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 Every person who acts in contravention of [section 110A](#DLM1955267) or [118](#DLM296090) commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
-1954 s 21U(5)
+1954 No 51 s 21U(5)
 
 <details><summary>Amendment history</summary>
 
@@ -3992,7 +3998,7 @@ Any constable or officer who has reasonable grounds to believe that any person h
 <details><summary>Amendment history</summary>
 
 - Section 150(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 150(3): added, on 3 April 2009, by [section 29](../2009/3-corrections-amendment-act-2009.md#DLM1098350) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 150(3): inserted, on 3 April 2009, by [section 29](../2009/3-corrections-amendment-act-2009.md#DLM1098350) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -4096,7 +4102,7 @@ A person who is or was under control or supervision may, at any time, seek assis
 
 <details><summary>Amendment history</summary>
 
-- Section 156(2)(b)(ii): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 156(2)(b)(ii): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 156(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -4661,7 +4667,7 @@ In this section and [sections 179D](#DLM1955940) and [179E](#DLM1955941), unless
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Heading: replaced, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 
 </details>
 
@@ -4686,7 +4692,7 @@ In this section and [sections 179D](#DLM1955940) and [179E](#DLM1955941), unless
 
 <details><summary>Amendment history</summary>
 
-- Section 180: substituted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180: replaced, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 
 </details>
 
@@ -4831,7 +4837,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 <details><summary>Amendment history</summary>
 
-- Section 181(1): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 181(1): replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 181(2): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 181(2)(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 181(2)(ab): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -4952,9 +4958,8 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 <details><summary>Amendment history</summary>
 
 - Section 182A: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 182A heading: amended, on 7 July 2004, by [section 32(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098380) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 182A(3)(a): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 182A(4): added, on 3 April 2009, by [section 33](../2009/3-corrections-amendment-act-2009.md#DLM1098381) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 182A(3)(a): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182A(4): inserted, on 3 April 2009, by [section 33](../2009/3-corrections-amendment-act-2009.md#DLM1098381) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -4976,7 +4981,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 <details><summary>Amendment history</summary>
 
 - Section 182B: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 182B(1)(c): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182B(1)(c): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182B(2)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
@@ -5469,7 +5474,7 @@ Nothing in this Act limits or affects in any way the Royal prerogative of mercy.
 
 <details><summary>Amendment history</summary>
 
-- Section 198: substituted, on 8 December 2009, by [section 5](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888320) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 198: replaced, on 8 December 2009, by [section 5](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888320) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 
 </details>
 
@@ -5516,7 +5521,7 @@ Nothing in this Act limits or affects in any way the Royal prerogative of mercy.
 
 <details><summary>Amendment history</summary>
 
-- Section 199: substituted, on 8 December 2009, by [section 5](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888320) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 199: replaced, on 8 December 2009, by [section 5](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888320) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 
 </details>
 
@@ -5920,7 +5925,7 @@ Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/bl
 
 <details><summary>Amendment history</summary>
 
-- Section 200(1)(b)(v): added, on 15 December 2005, by [section 6](../2005/97-corrections-amendment-act-2005.md#DLM361181) of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 200(1)(b)(v): inserted, on 15 December 2005, by [section 6](../2005/97-corrections-amendment-act-2005.md#DLM361181) of the Corrections Amendment Act 2005 (2005 No 97).
 
 </details>
 
@@ -6004,7 +6009,7 @@ Regulations made under [section 200(1)(d)](#DLM297121) may include (without limi
 <details><summary>Amendment history</summary>
 
 - Section 203(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 203(c): substituted, on 19 September 2011, by [section 6](../2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131610) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Section 203(c): replaced, on 19 September 2011, by [section 6](../2008/88-corrections-mothers-with-babies-amendment-act-2008.md#DLM1131610) of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
 
 </details>
 
@@ -6922,54 +6927,27 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) Despite subsection (1), the contractor and the chief executive, in the name and on behalf of the Crown, may make any arrangements that they consider necessary or desirable to determine the respective liabilities of the Crown and the contractor in relation to any matter referred to in subsection (1).
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 18 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
-
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
 [Corrections Amendment Act 2013](../2013/5-corrections-amendment-act-2013.md#DLM4035902) (2013 No 5)
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 324](../2012/24-search-and-surveillance-act-2012.md#DLM2137118)
 
@@ -6979,7 +6957,7 @@ Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan
 
 [Corrections (Use of Court Cells) Amendment Act 2009](../2009/60-corrections-use-of-court-cells-amendment-act-2009.md#DLM2581000) (2009 No 60)
 
-Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59)
+[Corrections (Contract Management of Prisons) Amendment Act 2009](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888300) (2009 No 59)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
