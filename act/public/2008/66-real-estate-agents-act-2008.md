@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 16 September 2008
 
@@ -185,7 +185,13 @@ This Act binds the Crown.
 
 #### 8 Exemption for licensed auctioneers
 
-A person who is licensed as an auctioneer under the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) may sell or offer to sell any land by auction.
+A person who is registered as an auctioneer under the [Auctioneers Act 2013](../2013/148-auctioneers-act-2013.md#DLM5788503) may sell or offer to sell any land by auction.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: amended, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
+
+</details>
 
 <a id="DLM1151974"></a>
 
@@ -793,7 +799,16 @@ A licence may not be transferred and may not vest by operation of law in any per
 
 (1) An agent's licence authorises the licensee to carry out real estate agency work on his or her own account, whether in partnership or otherwise.
 
-(2) The licence also authorises the licensee to sell or to offer to sell any land by auction without having to be licensed under the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md).
+(2) An agent's licence authorises the licensee to sell or offer to sell land by auction, and operates as an exemption from the requirement in the [Auctioneers Act 2013](../2013/148-auctioneers-act-2013.md#DLM5788503) to be registered as an auctioneer.
+
+(3) However, every licensee who conducts an auction of land must comply with the rules about the conduct of auctions set out in sections 36Y to 36ZE (but not the rule in section 36ZF) of the Fair Trading Act 1986.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(2): replaced, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
+- Section 48(3): inserted, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
+
+</details>
 
 <a id="DLM1152023"></a>
 
@@ -2742,6 +2757,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
 [Real Estate Agents Amendment Act 2013](../2013/129-real-estate-agents-amendment-act-2013.md#DLM5624100) (2013 No 129)
 
