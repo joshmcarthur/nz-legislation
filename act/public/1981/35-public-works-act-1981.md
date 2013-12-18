@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 3 October 1981
 
@@ -5065,13 +5065,14 @@ Notwithstanding anything to the contrary in any Act, it shall be lawful and be d
 
 #### 230 Minister of Crown may appoint person to sell stores, etc, by auction
 
-Any Minister of the Crown may from time to time appoint any person to conduct the sale by auction of any chattels which have been acquired or used for the purpose of any Government work under this Act, and which are required to be sold, or for the sale of which lawful authority exists, and it shall not be necessary in any such case that the person so appointed should be the holder of an auctioneer's licence.
+Any Minister of the Crown may from time to time appoint a registered auctioneer to conduct the sale by auction of any chattels which have been acquired or used for the purpose of any Government work under this Act, and which are required to be sold, or for the sale of which lawful authority exists.
 
 1928 No 21 s 331
 
 <details><summary>Amendment history</summary>
 
 - Section 230 heading: amended, on 1 April 1988, by section 74 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 230: amended, on 18 December 2013, by [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557) of the Auctioneers Act 2013 (2013 No 148).
 - Section 230: amended, on 1 April 1988, by section 74(a) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 230: amended, on 1 April 1988, by section 74(b) of the Public Works Amendment Act 1988 (1988 No 43).
 
@@ -6094,6 +6095,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Auctioneers Act 2013 (2013 No 148): [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
