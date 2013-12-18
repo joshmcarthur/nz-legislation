@@ -9,9 +9,9 @@ assent: "1989-08-17"
 
 # Sale of Liquor Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/63-sale-of-liquor-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/63/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 18 December 2013
 
 **Assent:** 17 August 1989
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Sale of Liquor Act 1989: repealed, on 18 December 2013, by [section 418(3)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+
+</details>
 
 An Act to reform the law relating to the sale of liquor to the public
 
@@ -6660,7 +6666,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
-Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 418(1), (2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985)
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 418](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339985)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 301](../2012/24-search-and-surveillance-act-2012.md#DLM2137072)
 
