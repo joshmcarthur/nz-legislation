@@ -10,9 +10,9 @@ gazetted: "1974-07-04"
 
 # Food Hygiene Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/169/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/169/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 18 December 2013
 
 Denis Blundell, Governor-General
 
@@ -76,7 +76,7 @@ Pursuant to the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md
 - (a) a designated officer; or
 - (b) the environmental health officer of a territorial authority within the meaning of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)
 
-**liquor** has the same meaning as it has in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989
+**liquor** means alcohol (within the meaning of [section 5](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
 **milk** includes any liquid form of milk from a milking animal, but does not include—
 
@@ -122,7 +122,7 @@ Pursuant to the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md
 
 **stall** includes any movable stand, mobile shop, road vehicle, fishing vessel, or similar structure, vehicle, or vessel, on or at or from which food is sold
 
-**wine** has the same meaning as it has in section 2 of the Sale of Liquor Act 1962
+**wine** has the same meaning as it has in [section 5](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
 **worker** means, in relation to food premises,—
 
@@ -150,9 +150,10 @@ only that part of the room or place shall be deemed for the purposes of these re
 - Regulation 2(1) **Director-General**: inserted, on 1 July 2002, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
 - Regulation 2(1) **frozen confection**: inserted, on 1 June 2006, by [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 - Regulation 2(1) **inspector**: replaced, on 1 July 2002, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/26-food-amendment-act-2002.md) of the Food Amendment Act 2002 (2002 No 26).
-- Regulation 2(1) **liquor**: amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
+- Regulation 2(1) **liquor**: replaced, on 18 December 2013, by [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Regulation 2(1) **milk**: replaced, on 1 June 2006, by [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 - Regulation 2(1) **readily perishable food**: amended, on 1 June 2006, by [section 11(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/27-animal-products-ancillary-and-transitional-provisions-amendment-act-2005.md) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Regulation 2(1) **wine**: amended, on 18 December 2013, by [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
 
@@ -225,7 +226,7 @@ unless the premises are registered under the [Health (Registration of Premises) 
 - (d) any eatinghouse that is not open to the public and is not used for any other purpose specified in subclause (1) or subclause (2); or
 - (e) any registered apiary within the meaning of subsection (1) of section 2 of the Apiaries Act 1969 in which no food is prepared or packed; or
 - (f) *\[Revoked\]*
-- (g) any licensed premises within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (not being a restaurant within the meaning of that subsection); or
+- (g) any licensed premises within the meaning of [section 5](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012 (not being a restaurant within the meaning of that subsection); or
 - (ga) any premises in respect of which there is in force a licence under the Wine Makers Act 1981:
 - (h) *\[Revoked\]*
 - (i) any premises that are controlled by a licensing trust constituted under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md); or
@@ -247,7 +248,7 @@ unless the premises are registered under the [Health (Registration of Premises) 
 - Regulation 4(3B): inserted, on 21 October 1976, by regulation 2(1) of the Food Hygiene Regulations 1974, Amendment No 1 (SR 1976/268).
 - Regulation 4(4)(e): amended, on 1 April 1979, by regulation 2(2) of the Food Hygiene Regulations 1974, Amendment No 1 (SR 1976/268).
 - Regulation 4(4)(f): revoked, on 1 July 1997, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/101-food-hygiene-amendment-regulations-1997.md) of the Food Hygiene Amendment Regulations 1997 (SR 1997/101).
-- Regulation 4(4)(g): amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
+- Regulation 4(4)(g): amended, on 18 December 2013, by [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Regulation 4(4)(ga): inserted, on 1 April 1982, by regulation 19 of the Wine Makers Regulations 1982 (SR 1982/63).
 - Regulation 4(4)(h): revoked, on 1 July 1997, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/101-food-hygiene-amendment-regulations-1997.md) of the Food Hygiene Amendment Regulations 1997 (SR 1997/101).
 - Regulation 4(4)(i): amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
@@ -859,17 +860,18 @@ In this Part,—
 
 **licensed premises** means—
 
-- (a) any food premises that are or are part of any licensed premises within the meaning of section 2 of the Sale of Liquor Act 1962, other than premises in respect of which a licence is held under Part 4 of that Act; or
+- (a) any food premises that are or are part of any licensed premises within the meaning of [section 5](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012, other than premises in respect of which a licence is held under Part 4 of that Act; or
 - (b) in relation to a ship in respect of which a ship licence is in force under that Act, every part of the ship in which liquor is sold for consumption on board; or
 - (c) any food premises controlled by a licensing trust constituted under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), in which liquor is sold or supplied for consumption on the premises
 
-**occupier** includes every member of the committee of any club or association occupying or using any racecourse, showground, or other premises in respect of which a booth licence is in force under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md).
+**occupier** includes every member of the committee of any club or association occupying or using any racecourse, showground, or other premises in respect of which a booth licence is in force under the [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 28 **licensed premises** paragraph (a): amended, on 18 December 2013, by [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Regulation 28 **licensed premises** paragraph (a): amended, on 21 October 1976, by regulation 11 of the Food Hygiene Regulations 1974, Amendment No 1 (SR 1976/268).
 - Regulation 28 **licensed premises** paragraph (c): amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
-- Regulation 28 **occupier**: amended, on 1 April 1990, pursuant to [section 230(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the Sale of Liquor Act 1989 (1989 No 63).
+- Regulation 28 **occupier**: amended, on 18 December 2013, by [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
 
@@ -2221,6 +2223,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
