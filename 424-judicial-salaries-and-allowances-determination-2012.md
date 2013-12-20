@@ -10,9 +10,9 @@ gazetted: "2012-12-20"
 
 # Judicial Salaries and Allowances Determination 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/424-judicial-salaries-and-allowances-determination-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/424-judicial-salaries-and-allowances-determination-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/424-judicial-salaries-and-allowances-determination-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/424/en/2013-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/424-judicial-salaries-and-allowances-determination-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/424-judicial-salaries-and-allowances-determination-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/424-judicial-salaries-and-allowances-determination-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/424/en/2013-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2013
+**Version as at:** 20 December 2013
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Judicial Salaries and Allowances Determination 2012: expired, on 30 September 2013, by [clause 3](#DLM4940724).
+- Judicial Salaries and Allowances Determination 2012: revoked (with effect on 1 October 2013), on 20 December 2013 (after expiring on 30 September 2012), by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/498-judicial-salaries-and-allowances-determination-2013.md) of the Judicial Salaries and Allowances Determination 2013 (SR 2013/498).
 
 </details>
 
@@ -173,7 +173,7 @@ Against that background, the Authority has made an increase of around 2.5% in sa
 
 No change has been made to the yearly principal allowance for general expenses. The Authority recognises the need to review the appropriateness and intended scope of this allowance and continues to work with the judiciary on this.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 December 2012.
 
@@ -192,5 +192,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Salaries and Allowances Determination 2013 (SR 2013/498): [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/498-judicial-salaries-and-allowances-determination-2013.md)
 
 Judicial Salaries and Allowances Determination 2012 (SR 2012/424): [clause 3](#DLM4940724)
