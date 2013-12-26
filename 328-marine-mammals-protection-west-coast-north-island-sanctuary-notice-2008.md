@@ -10,7 +10,15 @@ gazetted: "2008-09-25"
 
 # Marine Mammals Protection (West Coast North Island Sanctuary) Notice 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/328/en/2008-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/328/en/2013-12-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 December 2013
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Department of Conservation.
 
 Pursuant to [section 22](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25372) of the Marine Mammals Protection Act 1978, the Minister of Conservation gives the following notice, and the Minister of Energy, the Minister of Fisheries, and the Minister of Transport consent to the declaration in [clause 4(2)](#DLM1612361).
 
@@ -210,6 +218,32 @@ This notice comes into force on the 28th day after the date of its notification 
 
 (2) Subclause (1) does not affect operations carried out under [section 57](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246710) of the Crown Minerals Act 1991.
 
+<a id="DLM5862801"></a>
+
+#### 7 Prohibition on commercial and recreational set net fishing
+
+(1) No person may carry out commercial or recreational set net fishing in the area of the West Coast North Island Marine Mammal Sanctuary described in [Schedule 4](#DLM5862813) and shown on the map in that schedule as the area subject to a commercial and recreational set net fishing prohibition.
+
+(2) The map set out in [Schedule 4](#DLM5862813) is indicative only, and if there is a conflict between it (or the map of the area available for inspection on the Internet site of the Department of Conservation) and the verbal description in Schedule 4, the verbal description prevails.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: inserted, on 26 December 2013, by [regulation 4](../2013/474-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#DLM5732817) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2013 (SR 2013/474).
+
+</details>
+
+<a id="DLM5862802"></a>
+
+#### 8 Status of notice under Legislation Act 2012
+
+This notice is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: inserted, on 26 December 2013, by [regulation 4](../2013/474-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#DLM5732817) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2013 (SR 2013/474).
+
+</details>
+
 <a id="DLM1612364"></a>
 
 ## Schedule 1 West Coast North Island Marine Mammal Sanctuary
@@ -244,6 +278,32 @@ All the areas of the sea enclosed—
 
 excluding all the areas of the sea contained in the internal waters within the north-south extent of the area defined above between the point on Maunganui Bluff (approximately 35°45.54′S and 173°33.30′E), to the point on Oakura Beach (approximately 39°07.08′S and 173°55.87′E).
 
+<a id="DLM5862813"></a>
+
+## Schedule 4 Set net fishing prohibition area
+
+[cl 7](#DLM5862801)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: inserted, on 26 December 2013, by [regulation 5](../2013/474-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#DLM5732806) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2013 (SR 2013/474).
+
+</details>
+
+All the areas of the sea enclosed by a line—
+
+- (a) commencing at a point 2 nautical miles from mean high-water springs (approximately 174°4.96′E and 39°0.43′S) (footnote: All co-ordinates are expressed in terms of NZTM 2000.) that is the continuation of a line extending at 331° from the mouth of the Waiwhakaiho River, Taranaki (approximately 174°6.27′E and 39°2.21′S); and
+- (b) proceeding along that line to a point 7 nautical miles (approximately 174°1.78′E and 38°56.06′S) from mean high-water springs; and
+- (c) proceeding generally north-east along a line 7 nautical miles from mean high-water springs to the point with the co-ordinates 174°23.23′E and 38°49.23′S; and
+- (d) proceeding generally south-east in a straight line to the point with the co-ordinates 174°28.27′E and 38°52.23′S; and
+- (e) proceeding along a line 2 nautical miles from mean high-water springs back to the point of commencement.
+
+<a id="DLM5862806"></a>
+
+##### Map of sanctuary
+
+![Map of set net fishing prohibition area](328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008/marinesch4g1v5.jpg)
+
 Dated at Wellington this 23rd day of September 2008.
 
 Steve Chadwick,<br>Minister of Conservation.
@@ -254,18 +314,24 @@ Jim Anderton,<br>Minister of Fisheries.
 
 Annette King,<br>Minister of Transport.
 
-<a id="DLM1612369"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force 28 days after notification in the *Gazette*, creates a marine mammal sanctuary along part of the west coast of the North Island, and restricts seismic surveys in the whole of the sanctuary and mining activities in part of the sanctuary. The sanctuary includes areas where Hector's dolphins are found.
-
-A map of the sanctuary is available for inspection on the Internet site of the Department of Conservation at www.doc.govt.nz.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 25 September 2008.
 
-This notice is administered by the Department of Conservation.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Marine Mammals Protection (West Coast North Island Sanctuary) Notice 2008 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2013](../2013/474-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#DLM5732809) (SR 2013/474)
